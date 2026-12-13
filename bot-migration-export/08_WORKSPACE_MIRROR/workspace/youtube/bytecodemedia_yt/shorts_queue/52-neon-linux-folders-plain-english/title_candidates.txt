@@ -1,0 +1,4 @@
+90 | Linux File System Explained: There Is No Settings Folder | keyword first (linux file system explained), curiosity (so where do settings go?), spoken: "Linux has no settings folder"
+86 | Linux Folders Explained: Where Settings Actually Live | keyword first, curiosity, matches the Reel title idea
+82 | Linux Directory Structure in Plain English: /etc, /bin, /var | search keyword + series name, concrete folder names, less curiosity
+74 | What Is /etc in Linux? The 5 Folders Every Dev Should Know | question keyword, narrower

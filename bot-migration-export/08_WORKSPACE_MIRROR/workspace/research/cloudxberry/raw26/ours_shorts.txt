@@ -1,0 +1,40 @@
+5jl9tOtbHZU|26|JavaScript sort() Puts 10 Before 2. Python Doesn't. Here's Why.
+fKL5nPvFl1c|97|REST vs GraphQL vs gRPC vs WebSocket: Every API Style Explained
+v-48F9y8j3w|118|Kafka Explained in Plain English
+BA7OF6SRzf0|15|Python round(2.5) Gives 2, Not 3: Here's Why
+mHZWsJJr9XU|5|Java Integer Cache: Why 128 == 128 Is False
+byYhKrsHvPE|31|SQL COUNT(*) vs COUNT(column): Why Your Count Is Wrong
+7s7Uts8MyVI|46|PUT vs PATCH: Why PUT Wiped My Other Fields (REST API)
+RztyIESxQ-c|2|Left Join vs Inner Join: 1 WHERE Line Deleted 2 Users
+Di_J4XgtZRY|13|setTimeout 0 Runs LAST: JavaScript Event Loop Interview Question
+1Z8wwvz7C-E|46|Java Interview Question #8: == vs equals() on Strings
+oygKJ69kB-A|118|SQL Interview Question #7: Why = NULL Finds 0 Rows
+IldS1Xz2ueI|9|What Happens When You Type a URL? 9 Stops
+gDk_AlEHEUw|14|JavaScript Interview Question #6: == vs === ('0' == 0 Is True?)
+nyizRU9EinU|5|Interview Question #5: Python Mutable Default Argument
+_mpmy-T1Mcg|19|Circuit Breaker Interview Question: Stop Cascading Failures
+TRNY_YTcOFc|44|Deadlock Interview Question: Why Your App Freezes
+sj1Qx20OBMs|43|Dead Letter Queue Interview Question: Poison Message Fix
+o0UR_lkFFbc|71|Python Interview Questions: Why Threads Don't Speed Up (GIL Explained)
+zJ5ZOpw5nlM|32|Fine-Tuning vs RAG vs Prompting: Which to Try First
+SX63cRlf0no|102|LLM Reasoning Tokens: The Hidden Cost of Thinking Mode
+zEm2MECpoUs|98|CORS Error Explained: Works in Postman, Fails in Chrome #shorts
+jZGALcZt27I|160|Slopsquatting: When AI Suggests Fake npm Packages #shorts
+tog0huZnOUw|86|Docker Container vs Virtual Machine: Why VMs Boot Slow #shorts
+wLVqFAhMh1E|112|Logged Out After Adding a Server? Sticky Sessions Explained #shorts
+rzMCj_vqH0A|140|Process vs Thread: Why One Crashed Tab Survives #shorts
+cfXYye3ioGg|247|NestJS Race Condition: Customer Charged Twice, 8ms Apart #shorts
+6tmUE5Q5Jzg|50|Indirect Prompt Injection: AI Agent Hijacked by a README #shorts
+_fYhFnz0ht0|78|N+1 Query Problem: 101 Database Queries for One Page #shorts
+Yb7YMhVIy-c|41|LLM Structured Outputs: Stop Parsing AI Replies With Regex #shorts
+U_-2eAMZRk0|21|Go defer Order: Guess the Output of 3 Deferred Prints #shorts
+PmS8Yf8A_yM|67|React Stale Closure: Counter Stuck at 1 in setInterval #shorts
+vOF6d-9dPx4|47|SQL vs NoSQL: How to Choose a Database (Not by Speed) #shorts
+3yl6bE9aCZg|293|JavaScript async/await in forEach Doesn't Wait: 2 Fixes #shorts
+c52rzQlk3uk|66|TCP vs UDP: Why Your Video Call Drops Frames on Purpose #shorts
+9FftLKbTmh4|60|Works in Postman, Blocked in the Browser? CORS in 4 Steps #shorts
+bGynoKk9ZVU|92|SQL NULL Trap: Why NOT IN Returns Zero Rows #shorts
+EXup8RlJbHQ|557|What Happens When You Type a URL? 5 Steps in Under a Second #shorts
+Y6z6YbpgYYM|238|Java HashMap Internals: What map.put Really Does #shorts
+dlQ04yx786c|213|SQL Injection: This One Quote Logs You In as Admin #shorts
+Cn3qsdcRFAU|282|401 vs 403: Most Devs Get This HTTP Error Wrong #shorts

@@ -1,0 +1,9 @@
+0: Java is not dead. Check evidence. | words=6 | lines=2 | intersections=none | PASS (preserved original opening)
+1: Java ranks #3 on TIOBE | words=5 | lines=1 | intersections=none | PASS
+2: Android still supports Java | words=4 | lines=1 | intersections=none | PASS
+3: Spring builds Java backends | words=4 | lines=1 | intersections=none | PASS
+4: Banks use Java and Spring | words=5 | lines=1 | intersections=none | PASS
+5: Minecraft Java Edition still exists | words=5 | lines=1 | intersections=none | PASS
+6: Older is not obsolete | words=4 | lines=1 | intersections=none | PASS
+7: Do not choose from memes | words=5 | lines=1 | intersections=none | PASS
+8: Java is not dead | words=4 | lines=1 | intersections=none | PASS

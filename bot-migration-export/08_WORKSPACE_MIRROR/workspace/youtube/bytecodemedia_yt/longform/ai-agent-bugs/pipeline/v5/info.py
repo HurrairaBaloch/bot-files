@@ -1,0 +1,1206 @@
+"""Infographic / architecture-diagram renderer for '5 System Design Mistakes' (1920x1080).
+Dark navy canvas, gradient headlines, glass node cards with brand-original vector icons, animated dashed
+edges with flowing packets, colored callout pills with leader lines, failure animations (melt / overload /
+down), stamps, gantt bars, cheat-sheet cards and kinetic gradient-pill captions.
+Shapes are drawn at 2x and downsampled (anti-aliasing); text is drawn at 1x on top."""
+from __future__ import annotations
+
+import gc
+import math
+import random
+from functools import lru_cache
+
+import numpy as np
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+import render as R
+
+W, H, SS = 1920, 1080, 2
+FD = "/usr/share/fonts/truetype/sand-box/google/"
+JK = FD + "Plus Jakarta Sans/PlusJakartaSans-VariableFont_wght.ttf"
+INTER = FD + "Inter/Inter-VariableFont_opsz,wght.ttf"
+MONO = FD + "JetBrains Mono/JetBrainsMono-VariableFont_wght.ttf"
+
+C = {"cyan": (34, 211, 238), "blue": (96, 165, 250), "violet": (167, 139, 250), "pink": (244, 114, 182),
+     "amber": (251, 191, 36), "teal": (45, 212, 191), "green": (74, 222, 128), "red": (248, 81, 73),
+     "gray": (148, 163, 184), "white": (241, 245, 249), "orange": (251, 146, 60), "lime": (163, 230, 53)}
+CARD, CARD2 = (17, 25, 50), (24, 34, 66)
+MUTED = (148, 163, 196)
+GRADS = {"brand": [(34, 211, 238), (96, 165, 250), (167, 139, 250)],
+         "fire": [(255, 214, 102), (251, 146, 60), (248, 81, 73)],
+         "fresh": [(163, 230, 53), (74, 222, 128), (34, 211, 238)],
+         "violet": [(244, 114, 182), (167, 139, 250), (96, 165, 250)]}
+
+
+def clamp(x, a=0.0, b=1.0): return max(a, min(b, x))
+def eo(x): x = clamp(x); return 1 - (1 - x) ** 3
+def eio(x): x = clamp(x); return x * x * (3 - 2 * x)
+def eb(x, s=1.6):
+    x = clamp(x) - 1
+    return x * x * ((s + 1) * x + s) + 1
+def mix(a, b, k): return tuple(int(a[i] + (b[i] - a[i]) * k) for i in range(3))
+def col(n): return C.get(n, n) if isinstance(n, str) else tuple(n)
+def A(c_, a): return tuple(c_[:3]) + (int(255 * clamp(a)),)
+
+
+@lru_cache(maxsize=512)
+def F(path, size, w=700):
+    f = ImageFont.truetype(path, max(8, int(size)))
+    try:
+        vals = []
+        for ax in f.get_variation_axes():
+            nm = ax.get("name", b"")
+            nm = nm.decode() if isinstance(nm, bytes) else str(nm)
+            if "eight" in nm:
+                vals.append(clamp(w, ax["minimum"], ax["maximum"]))
+            elif "ptical" in nm:
+                vals.append(clamp(size, ax["minimum"], ax["maximum"]))
+            else:
+                vals.append(ax["default"])
+        f.set_variation_by_axes(vals)
+    except Exception:
+        pass
+    return f
+
+
+# ------------------------------------------------------------------ background
+@lru_cache(maxsize=3)
+def background(state="neutral"):
+    w, h = W * SS, H * SS
+    yy = np.linspace(0, 1, h, dtype=np.float32)[:, None]
+    xx = np.linspace(0, 1, w, dtype=np.float32)[None, :]
+    top, bot = np.array([10, 15, 34.0], np.float32), np.array([4, 7, 18.0], np.float32)
+    img = top[None, None, :] * (1 - yy[..., None]) + bot[None, None, :] * yy[..., None]
+    img = np.broadcast_to(img, (h, w, 3)).copy()
+    def glow(cx, cy, r, c_, a):
+        d2 = ((xx - cx) * 16 / 9) ** 2 + (yy - cy) ** 2
+        return np.exp(-d2 / (2 * r * r))[..., None] * (np.array(c_, np.float32)[None, None, :] * a)
+    img += glow(0.86, 0.10, 0.28, (110, 80, 230), 0.22)
+    img += glow(0.10, 0.92, 0.30, (20, 160, 220), 0.16)
+    if state == "bad":
+        img += glow(0.5, 0.55, 0.55, (230, 40, 40), 0.10)
+    elif state == "good":
+        img += glow(0.5, 0.55, 0.55, (40, 200, 120), 0.08)
+    im = Image.fromarray(np.clip(img, 0, 255).astype(np.uint8), "RGB")
+    d = ImageDraw.Draw(im)
+    for x in range(0, w, 48 * SS):
+        for y in range(0, h, 48 * SS):
+            d.ellipse([x - 2, y - 2, x + 2, y + 2], fill=(34, 46, 80))
+    return im
+
+
+@lru_cache(maxsize=96)
+def glow_mask(rq):
+    """Soft radial glow mask (2x space), radius quantised to 6 px (1x)."""
+    R2 = int(rq * SS)
+    y, x = np.mgrid[-R2:R2 + 1, -R2:R2 + 1]
+    m = np.exp(-(x * x + y * y) / (2 * (R2 / 2.4) ** 2)) * 255
+    return Image.fromarray(np.clip(m, 0, 255).astype(np.uint8), "L")
+
+
+@lru_cache(maxsize=64)
+def _lut(a100):
+    return [int(v * a100 / 100) for v in range(256)]
+
+
+class G2:
+    """2x painter: all coordinates in 1x space."""
+    def __init__(self, img):
+        self.img = img
+        self.d = ImageDraw.Draw(img, "RGBA")
+
+    def _p(self, pts): return [(x * SS, y * SS) for x, y in pts]
+    def rr(self, b, r, fill=None, outline=None, w=1):
+        x0, y0, x1, y1 = b
+        if x1 - x0 < 1 or y1 - y0 < 1:
+            return
+        self.d.rounded_rectangle([x0 * SS, y0 * SS, x1 * SS, y1 * SS], max(0, r * SS), fill=fill, outline=outline, width=int(w * SS))
+    def ell(self, b, fill=None, outline=None, w=1):
+        self.d.ellipse([v * SS for v in b], fill=fill, outline=outline, width=int(w * SS))
+    def circ(self, x, y, r, fill=None, outline=None, w=1): self.ell((x - r, y - r, x + r, y + r), fill, outline, w)
+    def line(self, pts, fill, w=2): self.d.line(self._p(pts), fill=fill, width=max(1, int(w * SS)), joint="curve")
+    def poly(self, pts, fill=None, outline=None): self.d.polygon(self._p(pts), fill=fill, outline=outline)
+    def arc(self, b, a0, a1, fill, w=2): self.d.arc([v * SS for v in b], a0, a1, fill=fill, width=int(w * SS))
+    def pie(self, b, a0, a1, fill): self.d.pieslice([v * SS for v in b], a0, a1, fill=fill)
+    def glow(self, x, y, r, c_, a=0.5):
+        if a <= 0.01 or r < 2:
+            return
+        rq = max(6, int(round(r / 6)) * 6)
+        mask = glow_mask(rq).point(_lut(int(clamp(a) * 100)))
+        n = mask.size[0]
+        self.img.paste(tuple(c_[:3]), (int(x * SS - n / 2), int(y * SS - n / 2), int(x * SS - n / 2) + n, int(y * SS - n / 2) + n), mask)
+
+
+# ------------------------------------------------------------------ icons (brand-original vector shapes)
+def icon(g, kind, cx, cy, s, c_, a=1.0):
+    """Draw icon centred at cx,cy, size s (1x px)."""
+    u = s / 2
+    P = lambda x, y: (cx + x * u, cy + y * u)
+    fc = A(c_, a)
+    dk = A(mix(c_, (10, 15, 34), 0.55), a)
+    wl = max(1.5, s / 22)
+    if kind == "users":
+        for ox, sc_ in ((-0.42, 0.78), (0.42, 0.78), (0, 1.0)):
+            hx, hy = P(ox, -0.38 * sc_ - 0.05)
+            r = 0.25 * u * sc_
+            col_ = fc if ox == 0 else dk
+            g.circ(hx, hy, r, fill=col_)
+            bx0, by0 = P(ox - 0.42 * sc_, 0.05)
+            bx1, by1 = P(ox + 0.42 * sc_, 0.05 + 0.95 * sc_)
+            g.pie((bx0, by0, bx1, by1 + (by1 - by0)), 180, 360, col_)
+    elif kind == "server":
+        for i in range(3):
+            y0 = -0.82 + i * 0.58
+            g.rr((*P(-0.8, y0), *P(0.8, y0 + 0.46)), u * 0.12, fill=dk, outline=fc, w=wl)
+            g.circ(*P(-0.52, y0 + 0.23), u * 0.07, fill=A((74, 222, 128), a))
+            g.line([P(-0.25, y0 + 0.23), P(0.55, y0 + 0.23)], fc, wl)
+    elif kind == "db":
+        x0, x1 = P(-0.75, 0)[0], P(0.75, 0)[0]
+        top, bot = P(0, -0.62)[1], P(0, 0.62)[1]
+        eh = u * 0.32
+        g.rr((x0, top, x1, bot), 0, fill=dk)
+        g.ell((x0, bot - eh, x1, bot + eh), fill=dk, outline=fc, w=wl)
+        g.d.rectangle([x0 * SS, top * SS, x1 * SS, bot * SS], fill=dk)
+        for yb in (top + (bot - top) / 3, top + 2 * (bot - top) / 3):
+            g.arc((x0, yb - eh, x1, yb + eh), 0, 180, fc, wl)
+        g.arc((x0, bot - eh, x1, bot + eh), 0, 180, fc, wl)
+        g.line([(x0, top), (x0, bot)], fc, wl)
+        g.line([(x1, top), (x1, bot)], fc, wl)
+        g.ell((x0, top - eh, x1, top + eh), fill=fc)
+    elif kind == "cache":
+        g.rr((*P(-0.8, -0.8), *P(0.8, 0.8)), u * 0.3, fill=dk, outline=fc, w=wl)
+        g.poly([P(0.12, -0.62), P(-0.38, 0.08), P(-0.02, 0.08), P(-0.14, 0.62), P(0.4, -0.12), P(0.04, -0.12)], fill=fc)
+    elif kind == "lb":
+        g.circ(*P(-0.55, 0), u * 0.22, fill=fc)
+        for ty in (-0.6, 0, 0.6):
+            g.line([P(-0.4, 0), P(0.1, ty), P(0.55, ty)], fc, wl * 1.2)
+            g.poly([P(0.8, ty), P(0.5, ty - 0.18), P(0.5, ty + 0.18)], fill=fc)
+    elif kind == "phone":
+        g.rr((*P(-0.48, -0.85), *P(0.48, 0.85)), u * 0.16, fill=dk, outline=fc, w=wl)
+        g.rr((*P(-0.36, -0.66), *P(0.36, 0.52)), u * 0.06, fill=A(mix(c_, (10, 15, 34), 0.3), a * 0.6))
+        g.circ(*P(0, 0.7), u * 0.06, fill=fc)
+    elif kind == "card":
+        g.rr((*P(-0.85, -0.55), *P(0.85, 0.6)), u * 0.14, fill=dk, outline=fc, w=wl)
+        g.d.rectangle([P(-0.85, -0.3)[0] * SS, P(0, -0.3)[1] * SS, P(0.85, 0)[0] * SS, P(0, -0.1)[1] * SS], fill=fc)
+        g.rr((*P(-0.62, 0.18), *P(-0.2, 0.38)), u * 0.05, fill=fc)
+    elif kind == "mail":
+        g.rr((*P(-0.85, -0.55), *P(0.85, 0.6)), u * 0.1, fill=dk, outline=fc, w=wl)
+        g.line([P(-0.8, -0.48), P(0, 0.12), P(0.8, -0.48)], fc, wl)
+    elif kind == "doc":
+        g.poly([P(-0.6, -0.85), P(0.25, -0.85), P(0.65, -0.45), P(0.65, 0.85), P(-0.6, 0.85)], fill=dk, outline=fc)
+        g.line([P(-0.6, -0.85), P(0.25, -0.85), P(0.65, -0.45), P(0.65, 0.85), P(-0.6, 0.85), P(-0.6, -0.85)], fc, wl)
+        g.poly([P(0.25, -0.85), P(0.25, -0.45), P(0.65, -0.45)], fill=fc)
+        for i, ly in enumerate((-0.1, 0.2, 0.5)):
+            g.line([P(-0.35, ly), P(0.4 - 0.2 * (i == 2), ly)], fc, wl)
+    elif kind == "chart":
+        g.line([P(-0.8, -0.8), P(-0.8, 0.75), P(0.85, 0.75)], fc, wl)
+        for i, hh in enumerate((0.5, 0.95, 0.7, 1.3)):
+            x = -0.55 + i * 0.37
+            g.rr((*P(x, 0.62 - hh), *P(x + 0.24, 0.62)), u * 0.04, fill=fc if i == 3 else dk, outline=fc, w=wl * 0.7)
+    elif kind == "queue":
+        g.rr((*P(-0.9, -0.45), *P(0.9, 0.45)), u * 0.45, fill=None, outline=fc, w=wl)
+        for i in range(3):
+            x = -0.62 + i * 0.47
+            g.rr((*P(x, -0.25), *P(x + 0.34, 0.25)), u * 0.06, fill=fc if i == 2 else dk, outline=fc, w=wl * 0.6)
+    elif kind == "inbox":
+        g.rr((*P(-0.8, -0.7), *P(0.8, 0.7)), u * 0.12, fill=dk, outline=fc, w=wl)
+        g.line([P(-0.8, 0.15), P(-0.3, 0.15), P(-0.2, 0.4), P(0.2, 0.4), P(0.3, 0.15), P(0.8, 0.15)], fc, wl)
+        g.line([P(-0.25, -0.45), P(0.25, -0.05)], fc, wl * 1.3)
+        g.line([P(0.25, -0.45), P(-0.25, -0.05)], fc, wl * 1.3)
+    elif kind == "shield":
+        g.poly([P(0, -0.9), P(0.75, -0.6), P(0.65, 0.25), P(0, 0.9), P(-0.65, 0.25), P(-0.75, -0.6)], fill=dk)
+        g.line([P(0, -0.9), P(0.75, -0.6), P(0.65, 0.25), P(0, 0.9), P(-0.65, 0.25), P(-0.75, -0.6), P(0, -0.9)], fc, wl)
+        for i in range(3):
+            g.rr((*P(-0.36 + i * 0.27, -0.1), *P(-0.18 + i * 0.27, 0.32)), u * 0.04, fill=fc)
+        g.line([P(-0.36, -0.3), P(0.36, -0.3)], fc, wl)
+    elif kind == "key":
+        g.circ(*P(-0.42, 0), u * 0.38, fill=None, outline=fc, w=wl * 1.3)
+        g.circ(*P(-0.42, 0), u * 0.12, fill=fc)
+        g.line([P(-0.05, 0), P(0.85, 0)], fc, wl * 1.5)
+        g.line([P(0.55, 0), P(0.55, 0.32)], fc, wl * 1.5)
+        g.line([P(0.78, 0), P(0.78, 0.26)], fc, wl * 1.5)
+    elif kind == "bell":
+        g.pie((*P(-0.62, -0.75), *P(0.62, 0.5)), 180, 360, fc)
+        g.d.rectangle([P(-0.62, 0)[0] * SS, P(0, -0.13)[1] * SS, P(0.62, 0)[0] * SS, P(0, 0.42)[1] * SS], fill=fc)
+        g.rr((*P(-0.82, 0.38), *P(0.82, 0.55)), u * 0.08, fill=fc)
+        g.circ(*P(0, 0.72), u * 0.14, fill=fc)
+    elif kind == "monitor":
+        g.rr((*P(-0.88, -0.7), *P(0.88, 0.5)), u * 0.1, fill=dk, outline=fc, w=wl)
+        g.line([P(-0.7, -0.05), P(-0.3, -0.05), P(-0.15, -0.45), P(0.05, 0.3), P(0.2, -0.15), P(0.7, -0.15)], fc, wl * 1.2)
+        g.line([P(0, 0.5), P(0, 0.75)], fc, wl)
+        g.line([P(-0.4, 0.8), P(0.4, 0.8)], fc, wl * 1.2)
+    elif kind == "clock":
+        g.circ(cx, cy, u * 0.85, fill=dk, outline=fc, w=wl * 1.2)
+        g.line([P(0, 0), P(0, -0.55)], fc, wl * 1.3)
+        g.line([P(0, 0), P(0.42, 0.18)], fc, wl * 1.3)
+        g.circ(cx, cy, u * 0.09, fill=fc)
+    elif kind == "edit":
+        g.rr((*P(-0.75, -0.7), *P(0.55, 0.75)), u * 0.1, fill=dk, outline=fc, w=wl)
+        g.poly([P(0.75, -0.75), P(0.95, -0.55), P(0.05, 0.35), P(-0.2, 0.42), P(-0.12, 0.17)], fill=fc)
+    elif kind == "lock":
+        g.arc((*P(-0.45, -0.85), *P(0.45, 0.15)), 180, 360, fc, wl * 1.6)
+        g.line([P(-0.45, -0.35), P(-0.45, -0.05)], fc, wl * 1.6)
+        g.line([P(0.45, -0.35), P(0.45, -0.05)], fc, wl * 1.6)
+        g.rr((*P(-0.7, -0.1), *P(0.7, 0.85)), u * 0.12, fill=fc)
+    elif kind == "bot":
+        g.line([P(0, -0.62), P(0, -0.86)], fc, wl * 1.2)
+        g.circ(*P(0, -0.9), u * 0.09, fill=fc)
+        g.rr((*P(-0.72, -0.62), *P(0.72, 0.42)), u * 0.26, fill=dk, outline=fc, w=wl)
+        g.circ(*P(-0.3, -0.12), u * 0.13, fill=fc)
+        g.circ(*P(0.3, -0.12), u * 0.13, fill=fc)
+        g.line([P(-0.25, 0.18), P(0.25, 0.18)], fc, wl)
+        g.rr((*P(-0.5, 0.52), *P(0.5, 0.86)), u * 0.1, fill=fc)
+    elif kind == "user":
+        g.circ(*P(0, -0.42), u * 0.32, fill=fc)
+        g.pie((*P(-0.68, 0.02), *P(0.68, 1.5)), 180, 360, fc)
+    elif kind == "package":
+        g.poly([P(0, -0.85), P(0.8, -0.45), P(0, -0.05), P(-0.8, -0.45)], fill=fc)
+        g.poly([P(-0.8, -0.45), P(0, -0.05), P(0, 0.88), P(-0.8, 0.45)], fill=dk, outline=fc)
+        g.poly([P(0.8, -0.45), P(0, -0.05), P(0, 0.88), P(0.8, 0.45)], fill=A(mix(c_, (10, 15, 34), 0.35), a), outline=fc)
+        g.line([P(0.4, -0.65), P(-0.4, -0.25)], dk, wl)
+    elif kind == "terminal":
+        g.rr((*P(-0.88, -0.7), *P(0.88, 0.7)), u * 0.12, fill=dk, outline=fc, w=wl)
+        g.line([P(-0.55, -0.25), P(-0.2, 0.02), P(-0.55, 0.3)], fc, wl * 1.3)
+        g.line([P(0.0, 0.32), P(0.5, 0.32)], fc, wl * 1.3)
+    elif kind == "void":
+        g.circ(cx, cy, u * 0.8, fill=dk, outline=fc, w=wl)
+        for r_, a0 in ((0.58, 20), (0.38, 140), (0.2, 260)):
+            g.arc((*P(-r_, -r_), *P(r_, r_)), a0, a0 + 230, fc, wl)
+    else:
+        g.circ(cx, cy, u * 0.7, fill=fc)
+
+
+def check_mark(g, x, y, s, c_, a=1.0, w=None):
+    g.line([(x - s * 0.5, y), (x - s * 0.12, y + s * 0.38), (x + s * 0.55, y - s * 0.42)], A(c_, a), w or max(2, s / 5))
+
+
+def x_mark(g, x, y, s, c_, a=1.0, w=None):
+    w = w or max(2, s / 5)
+    g.line([(x - s / 2, y - s / 2), (x + s / 2, y + s / 2)], A(c_, a), w)
+    g.line([(x + s / 2, y - s / 2), (x - s / 2, y + s / 2)], A(c_, a), w)
+
+
+# ------------------------------------------------------------------ text helpers (1x, deferred)
+def tw(text, f): return f.getlength(text)
+
+
+def T(c, xy, s, f, fill, anchor="la", rec=True, stroke=0, sfill=None):
+    def fn(d):
+        d.text(xy, s, font=f, fill=fill, anchor=anchor, stroke_width=stroke, stroke_fill=sfill)
+    c.txt.append(fn)
+    if rec:
+        bb = f.getbbox(s, anchor=anchor)
+        c.rec.append(((xy[0] + bb[0], xy[1] + bb[1], xy[0] + bb[2], xy[1] + bb[3]), s[:40], "text", 0))
+
+
+@lru_cache(maxsize=128)
+def grad_text(text, size, grad="brand", font=JK, w=800):
+    f = F(font, size, w)
+    bb = f.getbbox(text)
+    pad = 6
+    tw_, th = bb[2] - bb[0] + 2 * pad, bb[3] - bb[1] + 2 * pad
+    mask = Image.new("L", (tw_, th), 0)
+    ImageDraw.Draw(mask).text((pad - bb[0], pad - bb[1]), text, font=f, fill=255)
+    stops = GRADS[grad]
+    xs = np.linspace(0, 1, tw_)
+    cols = np.zeros((tw_, 3))
+    for i in range(tw_):
+        x = xs[i] * (len(stops) - 1)
+        j = min(len(stops) - 2, int(x))
+        k = x - j
+        cols[i] = np.array(stops[j]) * (1 - k) + np.array(stops[j + 1]) * k
+    arr = np.broadcast_to(cols[None, :, :], (th, tw_, 3)).astype(np.uint8)
+    im = Image.fromarray(np.ascontiguousarray(arr), "RGB").convert("RGBA")
+    im.putalpha(mask)
+    return im, bb[1] - pad
+
+
+def GT(c, x, y, text, size, grad="brand", k=1.0, anchor="l", rec=True):
+    """Gradient headline; y = baseline-ish top (font top). Wipe reveal with k."""
+    spr, oy = grad_text(text, size, grad)
+    w_ = spr.size[0]
+    x0 = x - (w_ / 2 if anchor == "m" else 0)
+    if rec:
+        c.rec.append(((x0, y + oy, x0 + w_, y + oy + spr.size[1]), text[:40], "text", 0))
+    if k <= 0:
+        return w_
+    kk = eo(k)
+    def fn(d, spr=spr):
+        cw = max(1, int(w_ * kk))
+        part = spr.crop((0, 0, cw, spr.size[1]))
+        if kk < 1:
+            a = part.getchannel("A").point(lambda v: int(v * kk))
+            part.putalpha(a)
+        c.img1.alpha_composite(part, (int(x0), int(y + oy + 14 * (1 - kk))))
+    c.txt.append(fn)
+    return w_
+
+
+def wrap(text, f, maxw):
+    words, lines, cur = text.split(), [], ""
+    for w_ in words:
+        t = (cur + " " + w_).strip()
+        if tw(t, f) <= maxw or not cur:
+            cur = t
+        else:
+            lines.append(cur); cur = w_
+    if cur:
+        lines.append(cur)
+    return lines
+
+
+# ------------------------------------------------------------------ timing
+def tc(c, v, dflt=0.5):
+    if v is None:
+        return None
+    if isinstance(v, (int, float)):
+        return c.at(v)
+    return c.cue(v, dflt)
+
+
+def Pk(c, t0, dur=0.45):
+    if t0 is None:
+        return 1.0
+    return clamp((c.lt - t0) / max(0.05, dur))
+
+
+# ------------------------------------------------------------------ components
+BOX = 124
+WORD = ["BUG"]
+
+
+def pill(c, g, x, y, text, c_, k=1.0, size=26, anchor="m", mono=False, fill_a=0.9, solid=False, rec=True):
+    """Rounded pill centred at x,y (anchor m) or left at x (anchor l). Returns bbox."""
+    if k <= 0:
+        return None
+    f = F(MONO if mono else INTER, size, 650)
+    w_ = tw(text, f) + size * 1.25
+    h_ = size * 1.75
+    s = eb(k)
+    x0 = x - w_ / 2 if anchor == "m" else x
+    cx, cy = x0 + w_ / 2, y
+    ww, hh = w_ * s, h_ * s
+    b = (cx - ww / 2, cy - hh / 2, cx + ww / 2, cy + hh / 2)
+    a = clamp(k * 2)
+    g.glow(cx, cy, max(ww, hh) * 0.45, c_, 0.18 * a)
+    if solid:
+        g.rr(b, hh / 2, fill=A(c_, 0.95 * a))
+    else:
+        g.rr(b, hh / 2, fill=A(mix(c_, (12, 18, 40), 0.82), fill_a * a), outline=A(c_, a), w=2)
+    if k > 0.35:
+        T(c, (cx, cy + 1), text, f, A((10, 14, 30) if solid else (241, 245, 249), clamp((k - 0.35) * 3)), anchor="mm", rec=rec)
+    return (cx - w_ / 2, cy - h_ / 2, cx + w_ / 2, cy + h_ / 2)
+
+
+def box_edge(n, tx, ty, pad=8):
+    x, y = n["x"], n["y"]
+    dx, dy = tx - x, ty - y
+    if abs(dx) < 1e-6 and abs(dy) < 1e-6:
+        return x, y
+    h = BOX / 2 + pad
+    t = min(h / abs(dx) if dx else 1e9, h / abs(dy) if dy else 1e9)
+    return x + dx * t, y + dy * t
+
+
+class Diagram:
+    def __init__(self, c, spec):
+        self.c, self.s = c, spec
+        self.nodes = {n["id"]: dict(n) for n in spec.get("nodes", [])}
+        inst = c.idx == 0
+        for i, n in enumerate(spec.get("nodes", [])):
+            nd = self.nodes[n["id"]]
+            t = tc(c, n.get("cue"))
+            nd["t"] = t if t is not None else (-1 if inst else 0.05 + 0.07 * i)
+            nd["shake"] = 0.0
+            nd["fail"] = None
+        self.fails = {}
+        for ev in spec.get("events", []):
+            if ev["type"] == "fail":
+                self.fails[ev["node"]] = (tc(c, ev["cue"]), ev["style"])
+
+    def failed(self, nid):
+        f = self.fails.get(nid)
+        if f and self.c.lt >= f[0]:
+            return f[1], self.c.lt - f[0]
+        return None, 0
+
+
+def draw_node(c, g, n, D):
+    k = Pk(c, n["t"], 0.5)
+    if k <= 0:
+        return
+    s = eb(k)
+    x, y = n["x"], n["y"]
+    c_ = col(n["col"])
+    st, ft = D.failed(n["id"])
+    if st in ("melt", "overload"):
+        amp = 5 if st == "melt" else 4
+        x += amp * math.sin(c.lt * 47) * (0.6 + 0.4 * math.sin(c.lt * 3))
+        y += amp * 0.5 * math.cos(c.lt * 39)
+    h = BOX / 2 * s
+    border = c_
+    fill = CARD
+    if st:
+        pulse = 0.5 + 0.5 * math.sin(c.lt * 9)
+        border = mix(c_, C["red"], clamp(ft * 3))
+        if st == "down":
+            border = mix(C["gray"], C["red"], 0.5 + 0.5 * pulse)
+            fill = (22, 24, 34)
+        g.glow(x, y, BOX * (1.05 + 0.15 * pulse), C["red"], (0.55 + 0.25 * pulse) * clamp(ft * 3))
+    else:
+        g.glow(x, y, BOX * 0.95, c_, 0.22 * k)
+    if D.s.get("state") == "good" and not st:
+        g.glow(x, y, BOX * 0.8, C["green"], 0.10 * k)
+    g.rr((x - h, y - h, x + h, y + h), 28 * s, fill=A(fill, 0.96 * clamp(k * 2)), outline=A(border, clamp(k * 2)), w=3)
+    g.rr((x - h + 6, y - h + 6, x + h - 6, y - h + 30 * s), 18 * s, fill=A((255, 255, 255), 0.035 * k))
+    ic = c_ if st != "down" else (110, 116, 135)
+    icon(g, n["icon"], x, y, 70 * s, ic, clamp(k * 2))
+    if st == "down":
+        x_mark(g, x, y, 84, C["red"], clamp(ft * 4), 9)
+    if st == "melt":
+        flames(g, x, y - h, c.lt, clamp(ft * 2))
+        drips(g, x, y + h, c.lt, ft)
+    elif st == "overload":
+        flames(g, x, y - h, c.lt, clamp(ft * 2), small=True)
+    if st:
+        bx, by = x + h - 4, y - h + 4
+        g.circ(bx, by, 17, fill=A(C["red"], clamp(ft * 3)))
+        def fn(d, bx=bx, by=by, a=clamp(ft * 3)):
+            d.text((bx, by), "!", font=F(JK, 24, 800), fill=A((255, 255, 255), a), anchor="mm")
+        c.txt.append(fn)
+    # label
+    if k > 0.3:
+        a = clamp((k - 0.3) * 2)
+        lab = n.get("lab", "below")
+        f1, f2 = F(INTER, 27, 650), F(INTER, 22, 500)
+        if lab == "right":
+            lx = n["x"] + BOX / 2 + 20
+            if n.get("sub"):
+                T(c, (lx, n["y"] - 16), n["label"], f1, A(C["white"], a), anchor="lm")
+                T(c, (lx, n["y"] + 18), n["sub"], f2, A(MUTED, a), anchor="lm")
+            else:
+                T(c, (lx, n["y"]), n["label"], f1, A(C["white"], a), anchor="lm")
+        else:
+            ly = n["y"] + BOX / 2 + 30
+            T(c, (n["x"], ly), n["label"], f1, A(C["white"], a), anchor="mm")
+            if n.get("sub"):
+                T(c, (n["x"], ly + 32), n["sub"], f2, A(MUTED, a), anchor="mm")
+
+
+def flames(g, x, y, t, a, small=False):
+    if a <= 0:
+        return
+    sc = 0.65 if small else 1.0
+    for i, (ox, hh, ph) in enumerate(((-30, 46, 0.0), (0, 70, 1.3), (30, 50, 2.1))):
+        fl = 1 + 0.18 * math.sin(t * 13 + ph) + 0.08 * math.sin(t * 29 + ph * 2)
+        hgt = hh * fl * sc
+        bx = x + ox * sc
+        for cc, kk in (((248, 81, 73), 1.0), ((251, 146, 60), 0.68), ((255, 214, 102), 0.38)):
+            hw = 20 * sc * kk + 4
+            hk = hgt * kk
+            g.poly([(bx - hw, y + 6), (bx - hw * 0.6, y - hk * 0.45), (bx + 3 * math.sin(t * 17 + ph), y - hk),
+                    (bx + hw * 0.6, y - hk * 0.45), (bx + hw, y + 6)], fill=A(cc, a * 0.95))
+    g.glow(x, y - 30 * sc, 70 * sc, (251, 146, 60), 0.35 * a)
+
+
+def drips(g, x, y, t, ft):
+    for i, ox in enumerate((-36, -8, 22, 44)):
+        ph = (t * (0.7 + 0.13 * i) + i * 0.37) % 1.0
+        ln = 6 + 16 * eo(clamp(ft * 1.2 - i * 0.15)) * (0.6 + 0.4 * ph)
+        if ln <= 8:
+            continue
+        cc = (248, 81, 73)
+        g.line([(x + ox, y - 10), (x + ox, y + ln - 6)], A(cc, 0.9), 8)
+        g.circ(x + ox, y + ln - 6, 6, fill=A(cc, 0.9))
+
+
+def edge_geom(D, e, idx):
+    a, b = D.nodes[e["a"]], D.nodes[e["b"]]
+    p0 = box_edge(a, b["x"], b["y"])
+    p1 = box_edge(b, a["x"], a["y"], pad=14)
+    off = e.get("offset", 0)
+    if not off:
+        for f in D.s["edges"]:
+            if f["a"] == e["b"] and f["b"] == e["a"]:
+                off = 24
+                break
+    if off:
+        dx, dy = p1[0] - p0[0], p1[1] - p0[1]
+        L = math.hypot(dx, dy) or 1
+        nx, ny = -dy / L * off, dx / L * off
+        p0, p1 = (p0[0] + nx, p0[1] + ny), (p1[0] + nx, p1[1] + ny)
+    return p0, p1
+
+
+def draw_edge(c, g, D, e, idx, layer):
+    """layer 0 = line, 1 = packets"""
+    p0, p1 = edge_geom(D, e, idx)
+    na, nb = D.nodes[e["a"]], D.nodes[e["b"]]
+    t_app = tc(c, e.get("cue"))
+    if t_app is None:
+        t_app = max(na["t"], nb["t"]) + 0.25 if c.idx else -1
+        if c.idx == 0:
+            t_app = -1
+    tb = tc(c, e.get("burst")) if e.get("burst") else None
+    if e.get("burst") and e.get("flow", 0) == 0 and e.get("cue") is None and not e.get("seq"):
+        t_app = min(t_app, tb) if tb is not None else t_app
+    k = Pk(c, t_app, 0.5)
+    if k <= 0:
+        return
+    c_ = col(e.get("col", "cyan"))
+    stopped = e.get("stop") and c.lt >= tc(c, e["stop"])
+    st, ft = D.failed(e["b"])
+    bursting = tb is not None and c.lt >= tb
+    if (st and D.s.get("state") == "bad") or bursting:
+        c_ = mix(c_, C["red"], clamp(max(ft, (c.lt - tb) if bursting else 0) * 3))
+    dx, dy = p1[0] - p0[0], p1[1] - p0[1]
+    L = math.hypot(dx, dy) or 1
+    ux, uy = dx / L, dy / L
+    kk = eo(k)
+    pe = (p0[0] + dx * kk, p0[1] + dy * kk)
+    if layer == 0:
+        if e.get("burst") and not bursting and e.get("flow", 0) == 0 and not e.get("seq"):
+            return
+        alpha = 0.35 if stopped else 0.85
+        dash, gap = 16, 11
+        off = (c.lt * 46) % (dash + gap)
+        s = -off
+        wdt = 4 if bursting else 3
+        while s < L * kk:
+            a0, a1 = max(0, s), min(L * kk, s + dash)
+            if a1 > a0:
+                g.line([(p0[0] + ux * a0, p0[1] + uy * a0), (p0[0] + ux * a1, p0[1] + uy * a1)], A(c_, alpha), wdt)
+            s += dash + gap
+        if kk > 0.95:
+            hx, hy = p1
+            g.poly([(hx + ux * 6, hy + uy * 6), (hx - ux * 16 - uy * 10, hy - uy * 16 + ux * 10),
+                    (hx - ux * 16 + uy * 10, hy - uy * 16 - ux * 10)], fill=A(c_, alpha))
+        return
+    if kk < 0.98:
+        return
+    pts = []
+    flow = e.get("flow", 0)
+    if e.get("ramp"):
+        r0, r1 = tc(c, e["ramp"][0]), tc(c, e["ramp"][1])
+        flow = flow + (e.get("to", flow) - flow) * eio((c.lt - r0) / max(0.1, r1 - r0))
+    if st == "down" and D.s.get("state") == "bad":
+        flow = min(flow, 2)
+    if not stopped and flow > 0:
+        n = int(round(flow))
+        speed = 0.55 + 0.04 * flow
+        for j in range(n):
+            u = (c.lt * speed + j / n + idx * 0.13) % 1.0
+            pts.append((u, c_, 7))
+    if bursting:
+        for j in range(22):
+            rng = random.Random(j * 7 + idx)
+            u = (c.lt * (1.1 + 0.6 * rng.random()) + rng.random()) % 1.0
+            if c.lt - tb < u * 0.8:
+                continue
+            pts.append((u, C["red"], 7))
+    cut_t = tc(c, e.get("cut")) if e.get("cut") else None
+    for cue, dur, cc in e.get("seq", []):
+        t0 = tc(c, cue)
+        u = (c.lt - t0) / dur
+        if cut_t is not None and c.lt >= cut_t:
+            uc = clamp((cut_t - t0) / dur, 0.15, 0.85)
+            if u > uc:
+                fade = clamp(1 - (c.lt - cut_t) / 0.6)
+                if fade > 0:
+                    pts.append((uc, col(cc), 10, fade))
+                mx, my = p0[0] + dx * uc, p0[1] + dy * uc
+                x_mark(g, mx, my - 30, 28, C["red"], clamp((c.lt - cut_t) * 4), 6)
+                continue
+        if 0 <= u <= 1:
+            pts.append((u, col(cc), 10))
+    if e.get("once"):
+        t0 = t_app + 0.3
+        u = (c.lt - t0) / 1.0
+        if 0 <= u <= 1:
+            pts.append((u, c_, 10))
+    for p in pts:
+        u, cc, r = p[0], p[1], p[2]
+        a = p[3] if len(p) > 3 else 1.0
+        x, y = p0[0] + dx * u, p0[1] + dy * u
+        g.glow(x, y, r * 3.2, cc, 0.55 * a)
+        g.circ(x, y, r * 0.62, fill=A(mix(cc, (255, 255, 255), 0.55), a))
+
+
+def leader(g, x0, y0, x1, y1, c_, k):
+    if k <= 0:
+        return
+    xe, ye = x0 + (x1 - x0) * eo(k), y0 + (y1 - y0) * eo(k)
+    g.line([(x0, y0), (xe, ye)], A(c_, 0.9), 2.5)
+    if k >= 1:
+        g.circ(x1, y1, 5, fill=A(c_, 1))
+
+
+def draw_event(c, g, D, ev):
+    ty = ev["type"]
+    t0 = tc(c, ev.get("cue"))
+    k = Pk(c, t0, 0.45) if ev.get("cue") is not None else 1.0
+    lt = c.lt
+    if ty == "callout":
+        if k <= 0:
+            return
+        n = D.nodes[ev["node"]]
+        c_ = col(ev["col"])
+        x, y = n["x"] + ev.get("dx", 0), n["y"] + ev.get("dy", 0)
+        f = F(INTER, 26, 650)
+        w_ = tw(ev["text"], f) + 32
+        bx = clamp(x, 60 + w_ / 2, W - 60 - w_ / 2)
+        ex, ey = box_edge(n, bx, y, pad=4)
+        sx = bx if abs(bx - n["x"]) < w_ / 2 else (bx - w_ / 2 if bx > n["x"] else bx + w_ / 2)
+        sy = y + (23 if y < n["y"] else -23) if abs(bx - n["x"]) < w_ / 2 else y
+        leader(g, sx, sy, ex, ey, c_, clamp(k * 1.6))
+        pill(c, g, bx, y, ev["text"], c_, k)
+    elif ty == "chip":
+        pill(c, g, ev["x"], ev["y"], ev["text"], col(ev["col"]), k, mono=ev.get("mono", False))
+    elif ty == "tip":
+        if k <= 0:
+            return
+        f = F(INTER, 26, 650)
+        w_ = tw(ev["text"], f) + 90
+        x0, y0 = W / 2 - w_ / 2, 806 + 20 * (1 - eo(k))
+        g.rr((x0, y0, x0 + w_, y0 + 50), 25, fill=A((20, 28, 58), 0.95 * k), outline=A(C["violet"], k), w=2)
+        g.glow(x0 + 32, y0 + 25, 30, C["amber"], 0.4 * k)
+        g.circ(x0 + 32, y0 + 21, 10, fill=A(C["amber"], k))
+        g.rr((x0 + 27, y0 + 30, x0 + 37, y0 + 38), 2, fill=A(C["amber"], k))
+        T(c, (x0 + 56, y0 + 25), ev["text"], f, A(C["white"], k), anchor="lm")
+    elif ty == "clock":
+        if k <= 0:
+            return
+        x, y = ev["x"], ev["y"]
+        if ev.get("until") is not None:
+            ta, tb = tc(c, ev.get("from", 0.0)), tc(c, ev["until"])
+            secs = int(ev["max"] * eio((lt - ta) / max(0.1, tb - ta)) ** 0.8) if lt > ta else 0
+            label = f"T + {secs // 60:02d}:{secs % 60:02d}"
+            cc = C["red"] if lt >= tb else C["cyan"]
+        else:
+            label, cc = ev["label"], C["violet"]
+        f = F(MONO, 30, 700)
+        w_ = tw(label, f) + 90
+        g.rr((x - w_ / 2, y - 30, x + w_ / 2, y + 30), 30, fill=A((16, 24, 50), 0.95 * k), outline=A(cc, k), w=2)
+        icon(g, "clock", x - w_ / 2 + 34, y, 34, cc, k)
+        T(c, (x - w_ / 2 + 62, y + 1), label, f, A(C["white"], k), anchor="lm")
+    elif ty == "meter":
+        n = D.nodes[ev["node"]]
+        ta = tc(c, ev["t0"]) if ev.get("t0") is not None else 0.0
+        tb = tc(c, ev["until"])
+        if lt < ta:
+            return
+        v = eio((lt - ta) / max(0.1, tb - ta)) if lt < tb else 1.0
+        if lt >= tb:
+            v = 1.0
+        x0, y0 = n["x"] - 80, n["y"] - BOX / 2 - 52
+        if D.failed(n["id"])[0] in ("melt", "overload"):
+            y0 -= 48
+        a = clamp((lt - ta) * 3)
+        g.rr((x0, y0, x0 + 160, y0 + 16), 8, fill=A((40, 50, 80), a))
+        cc = mix(C["green"], C["amber"], clamp(v * 2)) if v < 0.5 else mix(C["amber"], C["red"], clamp(v * 2 - 1))
+        g.rr((x0, y0, x0 + 160 * v, y0 + 16), 8, fill=A(cc, a))
+        f = F(MONO, 20, 700)
+        T(c, (x0, y0 - 16), ev["label"], f, A(MUTED, a), anchor="lm")
+        T(c, (x0 + 160, y0 - 16), f"{int(v * 100)}%", f, A(cc, a), anchor="rm")
+    elif ty == "check":
+        if k <= 0:
+            return
+        n = D.nodes[ev["node"]]
+        bx, by = n["x"] + BOX / 2 - 4, n["y"] - BOX / 2 + 4
+        g.circ(bx, by, 19 * eb(k), fill=A(C["green"], k))
+        check_mark(g, bx, by, 18, (10, 30, 20), k, 4)
+    elif ty == "xmark":
+        if k <= 0:
+            return
+        n = D.nodes[ev["node"]]
+        bx, by = n["x"] + BOX / 2 - 4, n["y"] - BOX / 2 + 4
+        g.circ(bx, by, 19 * eb(k), fill=A(C["red"], k))
+        x_mark(g, bx, by, 16, (255, 255, 255), k, 4)
+    elif ty == "waiting":
+        if k <= 0:
+            return
+        for nid in ev["nodes"]:
+            n = D.nodes[nid]
+            bx, by = n["x"] + BOX / 2 + 2, n["y"] - BOX / 2 + 2
+            g.circ(bx, by, 17, fill=A((16, 24, 50), k), outline=A(C["amber"], k), w=2)
+            a0 = (lt * 360) % 360
+            g.arc((bx - 10, by - 10, bx + 10, by + 10), a0, a0 + 250, A(C["amber"], k), 3)
+        if k > 0.5:
+            n = D.nodes[ev["nodes"][-1]]
+            pill(c, g, n["x"], n["y"] + BOX / 2 + 84, "waiting on the DB", C["amber"], clamp((k - 0.5) * 2), size=22)
+    elif ty == "ttl":
+        n = D.nodes[ev["node"]]
+        ta, tb = tc(c, ev["t0"]), tc(c, ev["cue"])
+        if lt < ta:
+            return
+        v = clamp((lt - ta) / max(0.1, tb - ta))
+        a = clamp((lt - ta) * 3)
+        bx, by = n["x"] - BOX / 2 - 6, n["y"] - BOX / 2 + 6
+        expired = lt >= tb
+        cc = C["red"] if expired else mix(C["green"], C["amber"], v)
+        g.circ(bx, by, 30, fill=A((16, 24, 50), a))
+        g.arc((bx - 26, by - 26, bx + 26, by + 26), -90, -90 + 360 * (1 - v), A(cc, a), 5)
+        secs = 0 if expired else int(round(ev["secs"] * (1 - v)))
+        T(c, (bx, by + 1), f"{secs}s", F(MONO, 19, 800), A(C["white"], a), anchor="mm")
+    elif ty == "math":
+        if k <= 0:
+            return
+        f = F(MONO, 30, 700)
+        txt = ev["text"]
+        nshow = int(len(txt) * clamp(k * 1.4))
+        w_ = tw(txt, f) + 60
+        x, y = ev["x"], ev["y"]
+        g.rr((x - w_ / 2, y - 32, x + w_ / 2, y + 32), 16, fill=A((14, 20, 44), 0.95 * clamp(k * 3)), outline=A(C["amber"], clamp(k * 3)), w=2)
+        g.rr((x - w_ / 2, y - 32, x - w_ / 2 + 8, y + 32), 4, fill=A(C["amber"], clamp(k * 3)))
+        T(c, (x - w_ / 2 + 30, y + 1), txt[:nshow], f, A(C["amber"], 1), anchor="lm", rec=False)
+        c.rec.append(((x - w_ / 2, y - 32, x + w_ / 2, y + 32), "math", "text", 0))
+    elif ty == "stamp":
+        if k <= 0:
+            return
+        s = 1 + 0.6 * (1 - eo(k))
+        a = clamp(k * 2.5)
+        spr = stamp_sprite(ev["text"])
+        sw, sh = int(spr.size[0] * s), int(spr.size[1] * s)
+        def fn(d, spr=spr, sw=sw, sh=sh, a=a):
+            im = spr.resize((sw, sh), Image.BILINEAR) if s != 1 else spr.copy()
+            if a < 1:
+                im.putalpha(im.getchannel("A").point(lambda v: int(v * a)))
+            c.img1.alpha_composite(im, (int(ev["x"] - sw / 2), int(ev["y"] - sh / 2)))
+        c.txt.append(fn)
+        c.rec.append(((ev["x"] - spr.size[0] / 2, ev["y"] - spr.size[1] / 2, ev["x"] + spr.size[0] / 2, ev["y"] + spr.size[1] / 2), "stamp", "text", 0))
+    elif ty == "lockbadge":
+        if k <= 0:
+            return
+        e = D.s["edges"][ev["edge"]]
+        p0, p1 = edge_geom(D, e, ev["edge"])
+        mx, my = (p0[0] + p1[0]) / 2, (p0[1] + p1[1]) / 2 + 44
+        b = pill(c, g, mx + 20, my, ev["text"], C["green"], k, size=24)
+        if b:
+            icon(g, "lock", b[0] + 4, my, 30, C["green"], k)
+    elif ty == "counter":
+        n = D.nodes[ev["node"]]
+        val, kk = 0, 0.0
+        for cue, v in ev["steps"]:
+            t_ = tc(c, cue)
+            if lt >= t_:
+                val, kk = v, Pk(c, t_, 0.35)
+        if val == 0:
+            return
+        cc = C["red"] if val >= 2 else C["green"]
+        pill(c, g, n["x"], n["y"] + ev.get("dy", -200), f"{ev['prefix']}{val}", cc, 1.0 if val == 1 and kk >= 1 else max(kk, 0.6), size=30, mono=True)
+    elif ty == "spof":
+        for i, nid in enumerate(ev["nodes"]):
+            kk = Pk(c, t0 + i * 0.18, 0.4)
+            if kk <= 0:
+                continue
+            n = D.nodes[nid]
+            pill(c, g, n["x"], n["y"] + BOX / 2 + 112, "SPOF", C["red"], kk, size=22, solid=True)
+    elif ty == "zones":
+        if k <= 0:
+            return
+        for (x0, y0, x1, y1, lab) in ev["boxes"]:
+            dash_rect(g, x0, y0, x1, y1, A(C["gray"], 0.55 * k), lt)
+            T(c, (x0 + 18, y0 + 20), lab, F(INTER, 22, 650), A(MUTED, k), anchor="lm")
+    elif ty == "signals":
+        if k <= 0:
+            return
+        T(c, (ev["x"], ev["y"] - 20), "4 golden signals", F(INTER, 22, 650), A(MUTED, k), anchor="mm")
+        for i, it in enumerate(ev["items"]):
+            kk = Pk(c, tc(c, it) if it != "latency" else t0, 0.4)
+            x = ev["x"] + (-88 if i % 2 == 0 else 88)
+            y = ev["y"] + 30 + (i // 2) * 52
+            pill(c, g, x, y, it, C["green"], kk, size=22)
+    elif ty == "gantt":
+        x0, x1, y = ev["x0"], ev["x1"], ev["y"]
+        ka = Pk(c, tc(c, ev["bars"][0][3]), 0.4)
+        if ka <= 0:
+            return
+        g.line([(x0, y - 22), (x0, y + 4 * 50 - 6)], A(MUTED, 0.6 * ka), 2)
+        cum = 0.0
+        sc_ = (x1 - x0) / ev["total"]
+        for i, (lab, d, cc, cue) in enumerate(ev["bars"]):
+            kk = Pk(c, tc(c, cue), 0.5)
+            yy = y + i * 50
+            if kk > 0:
+                bx0 = x0 + cum * sc_
+                g.rr((bx0, yy - 16, bx0 + max(8, d * sc_ * eo(kk)), yy + 16), 8, fill=A(col(cc), 0.9))
+                T(c, (x0 - 16, yy), lab, F(INTER, 22, 600), A(C["white"], kk), anchor="rm")
+                if kk > 0.6:
+                    T(c, (bx0 + d * sc_ + 12, yy), f"{int(d * 1000):,} ms", F(MONO, 20, 700), A(MUTED, kk), anchor="lm")
+            cum += d
+        ks = Pk(c, tc(c, ev["sum_cue"]), 0.5)
+        if ks > 0:
+            xe = x0 + ev["total"] * sc_
+            g.line([(xe, y - 30), (xe, y + 3 * 50 + 22)], A(C["red"], ks), 3)
+            pill(c, g, xe - 30, y + 4 * 50 + 6, ev["sum"], C["red"], ks, size=24)
+    elif ty == "steps":
+        if k <= 0:
+            return
+        f = F(INTER, 24, 600)
+        x0, y0 = ev["x"], ev["y"]
+        wmax = max(tw(l_, f) for l_ in ev["lines"]) + 50
+        hh = 52 + 42 * len(ev["lines"])
+        g.rr((x0, y0, x0 + wmax, y0 + hh), 18, fill=A((16, 24, 50), 0.95 * k), outline=A(col(ev["col"]), k), w=2)
+        T(c, (x0 + 24, y0 + 26), "cache-aside", F(MONO, 22, 700), A(col(ev["col"]), k), anchor="lm")
+        for i, l_ in enumerate(ev["lines"]):
+            kk = Pk(c, tc(c, ev["cues"][i]), 0.4)
+            if kk > 0:
+                T(c, (x0 + 24 + 12 * (1 - eo(kk)), y0 + 70 + i * 42), l_, f, A(C["white"], kk), anchor="lm")
+
+
+def dash_rect(g, x0, y0, x1, y1, fill, t):
+    per = 26
+    for (a, b) in (((x0, y0), (x1, y0)), ((x1, y0), (x1, y1)), ((x1, y1), (x0, y1)), ((x0, y1), (x0, y0))):
+        L = math.hypot(b[0] - a[0], b[1] - a[1])
+        ux, uy = (b[0] - a[0]) / L, (b[1] - a[1]) / L
+        s = -((t * 20) % per)
+        while s < L:
+            s0, s1 = max(0, s), min(L, s + 15)
+            if s1 > s0:
+                g.line([(a[0] + ux * s0, a[1] + uy * s0), (a[0] + ux * s1, a[1] + uy * s1)], fill, 2)
+            s += per
+
+
+@lru_cache(maxsize=16)
+def stamp_sprite(text):
+    f = F(JK, 54, 800)
+    w_ = int(tw(text, f) + 60)
+    h_ = 96
+    im = Image.new("RGBA", (w_ + 40, h_ + 40), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle([20, 20, 20 + w_, 20 + h_], 14, fill=(248, 81, 73, 235), outline=(255, 255, 255, 255), width=4)
+    d.text((20 + w_ / 2, 20 + h_ / 2 + 2), text, font=f, fill=(255, 255, 255, 255), anchor="mm")
+    return im.rotate(-6, resample=Image.BICUBIC, expand=True)
+
+
+# ------------------------------------------------------------------ headers
+def header(c, g, s):
+    tag = s.get("tag")
+    state = s.get("state")
+    tcol = C["red"] if state == "bad" else C["green"] if state == "good" else col(s.get("tagcol", "cyan"))
+    k = Pk(c, 0.0 if c.idx else -1, 0.35)
+    if tag:
+        f = F(INTER, 22, 700)
+        w_ = tw(tag, f) + 64
+        x0, y0 = 110, 40
+        g.rr((x0, y0, x0 + w_ * eo(k), y0 + 40), 20, fill=A(mix(tcol, (10, 15, 34), 0.75), k), outline=A(tcol, k), w=2)
+        if state == "bad":
+            x_mark(g, x0 + 22, y0 + 20, 13, tcol, k, 3.5)
+        elif state == "good":
+            check_mark(g, x0 + 22, y0 + 20, 16, tcol, k, 3.5)
+        else:
+            g.circ(x0 + 22, y0 + 20, 6, fill=A(tcol, k))
+        if k > 0.4:
+            T(c, (x0 + 42, y0 + 21), tag, f, A(C["white"], k), anchor="lm")
+    grad = s.get("grad") or ("fire" if state == "bad" else "fresh" if state == "good" else "brand")
+    GT(c, 108, 92, s["head"], 66, grad, Pk(c, 0.08 if c.idx else -1, 0.55))
+
+
+# ------------------------------------------------------------------ scene kinds
+def scene_diagram(c, g, s):
+    D = Diagram(c, s)
+    header(c, g, s)
+    evs = s.get("events", [])
+    for ev in evs:
+        if ev["type"] == "zones":
+            draw_event(c, g, D, ev)
+    for i, e in enumerate(s.get("edges", [])):
+        draw_edge(c, g, D, e, i, 0)
+    for n in D.nodes.values():
+        draw_node(c, g, n, D)
+    for i, e in enumerate(s.get("edges", [])):
+        draw_edge(c, g, D, e, i, 1)
+    for ev in evs:
+        if ev["type"] != "zones":
+            draw_event(c, g, D, ev)
+
+
+def section_card(c, g, x0, y0, x1, y1, c_, k, n=None, title=None, icn=None, hot=0.0):
+    if k <= 0:
+        return
+    s = eb(k)
+    cx, cy = (x0 + x1) / 2, (y0 + y1) / 2 + 30 * (1 - eo(k))
+    w_, h_ = (x1 - x0) * s, (y1 - y0) * s
+    b = (cx - w_ / 2, cy - h_ / 2, cx + w_ / 2, cy + h_ / 2)
+    if hot > 0:
+        g.glow(cx, cy, max(w_, h_) * 0.7, C["red"], 0.45 * hot * (0.75 + 0.25 * math.sin(c.lt * 8)))
+    g.glow(cx, cy, max(w_, h_) * 0.55, c_, 0.16 * k)
+    g.rr(b, 22, fill=A(CARD, 0.97 * clamp(k * 2)), outline=A(c_ if not hot else mix(c_, C["red"], hot), clamp(k * 2)), w=2 + hot * 2)
+    g.rr((b[0], b[1], b[2], b[1] + 56 * s), 22, fill=A(c_, 0.95 * clamp(k * 2)))
+    g.d.rectangle([b[0] * SS, (b[1] + 30 * s) * SS, b[2] * SS, (b[1] + 56 * s) * SS], fill=A(c_, 0.95 * clamp(k * 2)))
+    if icn:
+        icon(g, icn, cx, b[1] + 56 * s + (h_ - 56 * s) * 0.42, 74 * s, c_, clamp(k * 2))
+    if k > 0.5:
+        a = clamp((k - 0.5) * 2)
+        if n is not None:
+            T(c, (cx, b[1] + 29), f"{WORD[0]} {n:02d}", F(INTER, 22, 800), A((10, 14, 30), a), anchor="mm")
+        if title:
+            f = F(INTER, 26, 650)
+            lines = wrap(title, f, (x1 - x0) - 30)
+            for j, ln in enumerate(lines[:2]):
+                T(c, (cx, y1 - 52 + j * 32 - 16 * (len(lines) - 1)), ln, f, A(C["white"], a), anchor="mm")
+
+
+def scene_title(c, g, s):
+    k0 = Pk(c, 0.0, 0.4)
+    pill(c, g, W / 2, 130, s["kicker"], C["cyan"], k0, size=24)
+    GT(c, W / 2, 175, s["head"], 112, "brand", Pk(c, 0.15, 0.6), anchor="m")
+    ks = Pk(c, 0.5, 0.5)
+    if ks > 0:
+        T(c, (W / 2, 340), s["sub"], F(INTER, 34, 500), A(MUTED, ks), anchor="mm")
+    items = s["items"]
+    ts = c.seq([{} for _ in items], 0.08, 0.6)
+    hot = s.get("hot")
+    th = tc(c, hot["cue"]) if hot else None
+    for i, it in enumerate(items):
+        x = 110 + i * 346
+        hk = Pk(c, th, 0.4) if (hot and it["n"] == hot["n"]) else 0.0
+        section_card(c, g, x, 430, x + 316, 720, col(it["col"]), Pk(c, ts[i], 0.5), it["n"], it["t"], it["icon"], hot=hk)
+    if hot and c.lt >= th:
+        x = 110 + (hot["n"] - 1) * 346 + 158
+        pill(c, g, x, 775, hot["text"], C["red"], Pk(c, th, 0.4), size=24, solid=True)
+
+
+def scene_card(c, g, s):
+    c_ = col(s["col"])
+    k = Pk(c, 0.0, 0.55)
+    s_ = eb(k)
+    cx, cy = 430 - 120 * (1 - eo(k)), 450
+    hw = 190 * s_
+    g.glow(cx, cy, 330, c_, 0.35 * k)
+    g.rr((cx - hw, cy - hw, cx + hw, cy + hw), 60 * s_, fill=A(mix(c_, (10, 15, 34), 0.25), k), outline=A(mix(c_, (255, 255, 255), 0.4), k), w=3)
+    g.rr((cx - hw + 10, cy - hw + 10, cx + hw - 10, cy - hw * 0.15), 50 * s_, fill=A((255, 255, 255), 0.10 * k))
+    icon(g, s["icon"], cx + hw * 0.55, cy + hw * 0.55, 70 * s_, (255, 255, 255), 0.55 * k)
+    if k > 0.3:
+        T(c, (cx, cy - 8), f"{s['n']:02d}", F(JK, 210, 800), A((255, 255, 255), clamp((k - 0.3) * 2)), anchor="mm", stroke=0)
+    kk = Pk(c, 0.15, 0.4)
+    pill(c, g, 740, 300, f"{WORD[0]} {s['n']} OF 5", c_, kk, size=24, anchor="l")
+    f = F(JK, 84, 800)
+    lines = wrap(s["head"], f, 1060)
+    for j, ln in enumerate(lines[:2]):
+        GT(c, 738, 350 + j * 100, ln, 84, "violet" if s["n"] % 2 == 0 else "brand", Pk(c, 0.25 + 0.12 * j, 0.5))
+    ks = Pk(c, 0.55, 0.5)
+    if ks > 0:
+        T(c, (742, 360 + 100 * len(lines[:2]) + 30), s["sub"], F(INTER, 34, 500), A(MUTED, ks), anchor="lm")
+    for i in range(5):
+        x = 742 + i * 64
+        on = i + 1 == s["n"]
+        g.rr((x, 680, x + 48, 690), 5, fill=A(c_ if on else (60, 72, 110), 1 if on else 0.8))
+
+
+def scene_panels(c, g, s):
+    header(c, g, {"tag": s.get("tag"), "tagcol": "amber", "head": s["head"], "grad": "violet"})
+    for side, (x0, x1) in (("left", (110, 930)), ("right", (990, 1810))):
+        p = s[side]
+        c_ = col(p["col"])
+        t0 = tc(c, p.get("cue"), 0.3) if side == "right" else c.at(0.05)
+        k = Pk(c, t0, 0.5)
+        if k <= 0:
+            continue
+        y0, y1 = 220 + 30 * (1 - eo(k)), 720 + 30 * (1 - eo(k))
+        g.glow((x0 + x1) / 2, (y0 + y1) / 2, 380, c_, 0.10 * k)
+        g.rr((x0, y0, x1, y1), 26, fill=A(CARD, 0.96 * k), outline=A(c_, k), w=2)
+        g.rr((x0, y0, x1, y0 + 84), 26, fill=A(c_, 0.9 * k))
+        g.d.rectangle([x0 * SS, (y0 + 50) * SS, x1 * SS, (y0 + 84) * SS], fill=A(c_, 0.9 * k))
+        icon(g, p["icon"], x0 + 52, y0 + 42, 44, (255, 255, 255), k)
+        T(c, (x0 + 92, y0 + 43), p["title"], F(JK, 38, 800), A((255, 255, 255), k), anchor="lm")
+        for i, ln in enumerate(p["lines"]):
+            kk = Pk(c, t0 + 0.5 + i * 0.55, 0.4)
+            if kk <= 0:
+                continue
+            yy = y0 + 150 + i * 96
+            g.circ(x0 + 54, yy, 19, fill=A(mix(c_, (10, 15, 34), 0.6), kk), outline=A(c_, kk), w=2)
+            if side == "left":
+                g.circ(x0 + 54, yy, 7, fill=A(c_, kk))
+            else:
+                check_mark(g, x0 + 54, yy, 18, c_, kk, 3.5)
+            T(c, (x0 + 92 + 10 * (1 - eo(kk)), yy), ln, F(INTER, 37, 600), A(C["white"], kk), anchor="lm")
+    ft = s.get("foot")
+    if ft:
+        pill(c, g, W / 2, 790, ft["text"], C["red"], Pk(c, tc(c, ft["cue"]), 0.4), size=28, solid=True)
+
+
+def scene_recap(c, g, s):
+    k = Pk(c, 0.0, 0.4)
+    GT(c, W / 2, 40, s["head"], 76, "brand", Pk(c, 0.05, 0.55), anchor="m")
+    pos = [(110, 175), (680, 175), (1250, 175), (395, 500), (965, 500)]
+    ts = c.seq(s["items"], 0.12, 0.85)
+    for i, it in enumerate(s["items"]):
+        x0, y0 = pos[i]
+        x1, y1 = x0 + 560, y0 + 290
+        c_ = col(it["col"])
+        kk = Pk(c, ts[i], 0.5)
+        if kk <= 0:
+            g.rr((x0, y0, x1, y1), 24, fill=A(CARD, 0.35), outline=A((50, 62, 100), 0.6), w=2)
+            continue
+        dy = 24 * (1 - eo(kk))
+        y0 += dy; y1 += dy
+        g.glow((x0 + x1) / 2, (y0 + y1) / 2, 300, c_, 0.10 * kk)
+        g.rr((x0, y0, x1, y1), 24, fill=A(CARD, 0.97 * kk), outline=A(c_, kk), w=2)
+        g.rr((x0 + 22, y0 + 22, x0 + 112, y0 + 112), 22, fill=A(mix(c_, (10, 15, 34), 0.7), kk), outline=A(c_, kk), w=2)
+        icon(g, it["icon"], x0 + 67, y0 + 67, 52, c_, kk)
+        T(c, (x0 + 136, y0 + 50), f"{it['n']:02d}", F(JK, 40, 800), A(c_, kk), anchor="lm")
+        f = F(INTER, 25, 500)
+        T(c, (x0 + 200, y0 + 52), it["bad"], f, A((248, 140, 130), kk), anchor="lm")
+        wb_ = tw(it["bad"], f)
+        g.line([(x0 + 200, y0 + 54), (x0 + 200 + wb_ * eo(clamp(kk * 1.5 - 0.3)), y0 + 54)], A(C["red"], kk), 2.5)
+        g.circ(x0 + 50, y0 + 190, 20, fill=A(C["green"], kk))
+        check_mark(g, x0 + 50, y0 + 190, 20, (10, 30, 20), kk, 4)
+        f2 = F(JK, 34, 800)
+        lines = wrap(it["fix"], f2, 440)
+        for j, ln in enumerate(lines[:2]):
+            T(c, (x0 + 88, y0 + 190 + (j - (len(lines[:2]) - 1) / 2) * 44), ln, f2, A(C["white"], kk), anchor="lm")
+
+
+def scene_end(c, g, s):
+    GT(c, 110, 210, s["head"], 96, "brand", Pk(c, 0.0, 0.6))
+    ks = Pk(c, 0.15, 0.5)
+    if ks > 0:
+        T(c, (114, 365), s["sub"], F(INTER, 40, 600), A(MUTED, ks), anchor="lm")
+    cols = s.get("cols", ["amber", "pink", "violet", "red", "teal"])
+    for i in range(5):
+        k = Pk(c, c.at(0.08) + 0.12 * i, 0.4)
+        if k <= 0:
+            continue
+        x, y = 170 + i * 150, 500 + 8 * math.sin(c.lt * 3 + i)
+        c_ = col(cols[i])
+        g.glow(x, y, 80, c_, 0.25 * k)
+        g.circ(x, y, 52 * eb(k), fill=A(mix(c_, (10, 15, 34), 0.55), k), outline=A(c_, k), w=3)
+        T(c, (x, y + 2), str(i + 1), F(JK, 56, 800), A((255, 255, 255), k), anchor="mm")
+    kf = Pk(c, tc(c, s.get("next_cue", "next video"), 0.5), 0.6)
+    if kf > 0:
+        x0, y0, x1, y1 = 1150, 230, 1830, 612
+        dash_rect(g, x0, y0, x1, y1, A(C["cyan"], 0.9 * kf), c.lt)
+        g.rr((x0 + 8, y0 + 8, x1 - 8, y1 - 8), 16, fill=A((16, 24, 50), 0.7 * kf))
+        T(c, (x0 + 340, y0 - 34), "WATCH NEXT", F(JK, 40, 800), A(C["cyan"], kf), anchor="mm")
+        T(c, ((x0 + x1) / 2, (y0 + y1) / 2), s["next"], F(INTER, 28, 600), A(MUTED, kf), anchor="mm")
+        ax = 1000 + 16 * math.sin(c.lt * 5)
+        g.line([(ax, 421), (ax + 110, 421)], A(C["cyan"], kf), 8)
+        g.poly([(ax + 135, 421), (ax + 100, 398), (ax + 100, 444)], fill=A(C["cyan"], kf))
+
+
+SCENES = {"diagram": scene_diagram, "title": scene_title, "card": scene_card, "panels": scene_panels,
+          "recap": scene_recap, "end": scene_end}
+
+
+# ------------------------------------------------------------------ overlays (1x)
+def captions(c, d, chunks):
+    t = c.lt - c.v0
+    cur, kin = None, 0
+    for k, ch in enumerate(chunks):
+        st = ch[0]["s"] - 0.06
+        en = chunks[k + 1][0]["s"] - 0.06 if k + 1 < len(chunks) else ch[-1]["e"] + 0.45
+        if st <= t < en:
+            cur, kin = ch, clamp((t - st) / 0.14)
+            break
+    if cur is None:
+        return
+    words = [w["w"].strip(",;:.!?\"") for w in cur]
+    hi = 0
+    for i, w in enumerate(cur):
+        if w["s"] <= t + 0.02:
+            hi = i
+    f = F(JK, 60, 800)
+    size = 60
+    tot = sum(tw(w_.upper(), f) for w_ in words) + 26 * (len(words) - 1)
+    while tot > 1640 and size > 40:
+        size -= 4
+        f = F(JK, size, 800)
+        tot = sum(tw(w_.upper(), f) for w_ in words) + 26 * (len(words) - 1)
+    x = W / 2 - tot / 2
+    y = 968 + 10 * (1 - eo(kin))
+    for i, w_ in enumerate(words):
+        ww = tw(w_.upper(), f)
+        if i == hi:
+            kk = clamp((t - cur[i]["s"]) / 0.12)
+            pad = 14 + 4 * (1 - kk)
+            spr = pill_grad(int(ww + 2 * pad), int(size * 1.32))
+            c.img1.alpha_composite(spr, (int(x - pad), int(y - size * 0.66)))
+            d.text((x, y), w_.upper(), font=f, fill=(255, 255, 255, 255), anchor="lm")
+        else:
+            d.text((x, y), w_.upper(), font=f, fill=(255, 255, 255, int(255 * 0.92 * eo(kin))), anchor="lm",
+                   stroke_width=3, stroke_fill=(6, 10, 24, 200))
+        c.rec.append(((x, y - size * 0.6, x + ww, y + size * 0.6), w_, "caption", 0))
+        x += ww + 26
+
+
+@lru_cache(maxsize=256)
+def pill_grad(w_, h_):
+    w_ = max(8, w_ - w_ % 4)
+    stops = GRADS["brand"]
+    xs = np.linspace(0, 1, w_)[:, None]
+    a, b, cc = (np.array(s_, float) for s_ in stops)
+    rgb = np.where(xs < 0.5, a + (b - a) * (xs / 0.5), b + (cc - b) * ((xs - 0.5) / 0.5))
+    arr = np.broadcast_to(rgb[None, :, :], (h_, w_, 3)).astype(np.uint8)
+    im = Image.fromarray(np.ascontiguousarray(arr), "RGB").convert("RGBA")
+    m = Image.new("L", (w_, h_), 0)
+    ImageDraw.Draw(m).rounded_rectangle([0, 0, w_ - 1, h_ - 1], h_ // 2, fill=235)
+    im.putalpha(m)
+    return im
+
+
+def overlays(c, d):
+    k = clamp(c.t / c.total)
+    spr = pill_grad(max(8, int(W * k)), 6) if k > 0.005 else None
+    if spr:
+        c.img1.alpha_composite(spr, (0, 0))
+    d.text((1840, 56), "@bytecodemedia", font=F(INTER, 26, 650), fill=(148, 163, 196, 230), anchor="rm")
+    if c.idx > 0 and c.lt < 0.4:
+        kx = eio(c.lt / 0.4)
+        x = -300 + (W + 600) * kx
+        band = sweep_sprite()
+        c.img1.alpha_composite(band, (int(x - band.size[0] / 2), 0))
+
+
+@lru_cache(maxsize=1)
+def sweep_sprite():
+    w_ = 360
+    xs = np.linspace(-1, 1, w_)
+    a = np.exp(-xs ** 2 / 0.18) * 70
+    arr = np.zeros((H, w_, 4), np.uint8)
+    arr[..., 0], arr[..., 1], arr[..., 2] = 120, 200, 255
+    arr[..., 3] = np.broadcast_to(a[None, :], (H, w_)).astype(np.uint8)
+    return Image.fromarray(arr, "RGBA")
+
+
+def install(B):
+    G = B.G
+    for st in ("neutral", "bad", "good"):   # build once in the parent; forked workers share it (no per-worker peak)
+        background(st)
+
+    def render_frame(t):
+        tl, script, L, pal, Fn = G["tl"], G["script"], G["L"], G["pal"], G["fonts"]
+        if "ig_chunks" not in G:
+            G["ig_chunks"] = [R.caption_chunks(w, 4) for w in G["words"]]
+        i = B.scene_at(t, tl)
+        sc = tl["scenes"][i]
+        lt = t - sc["start"]
+        s = dict(script["scenes"][i])
+        spec = s["ig"]
+        big = background(spec.get("state", "neutral")).copy()
+        c = R.Ctx(big, L, pal, Fn, s, i, lt, sc, G["words"][i], tl["total"], t)
+        c.txt = []
+        g = G2(big)
+        SCENES[spec["kind"]](c, g, spec)
+        img = big.reduce(SS).convert("RGBA")
+        c.img1 = img
+        d = ImageDraw.Draw(img, "RGBA")
+        for fn in c.txt:
+            fn(d)
+        overlays(c, d)
+        captions(c, d, G["ig_chunks"][i])
+        out = img.convert("RGB")
+        c.txt = None          # break closure -> ctx reference cycle (else ~35 MB/frame waits for gen-2 GC)
+        c.img1 = None
+        c.d = None
+        c.img = out
+        G["_n"] = G.get("_n", 0) + 1
+        if G["_n"] % 20 == 0:
+            gc.collect()
+        return out, c
+
+    B.render_frame = render_frame
+
+
+import pr as _pr  # noqa: E402  PR-review card scenes (ai-agent-bugs)
+SCENES.update(_pr.SCENES)

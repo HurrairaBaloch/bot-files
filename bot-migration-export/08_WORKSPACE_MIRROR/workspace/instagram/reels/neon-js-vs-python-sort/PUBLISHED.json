@@ -1,0 +1,14 @@
+{
+  "platform": "facebook",
+  "slot": "fb_10:30",
+  "date": "2026-10-23",
+  "url": "https://www.facebook.com/reel/1144360498543343",
+  "published_at": "2026-10-23 10:30:01 PKT",
+  "topic": "JavaScript vs Python: [1, 10, 2].sort()",
+  "cover": "custom out/cover.png",
+  "caption_verified": true,
+  "instagram_shared": false,
+  "ai_label": "not available in composer",
+  "sha256": "00786186150527d1ee03d75ff61634118e049cc7ec45848875278a4ece57a89c",
+  "note": "out/reel.mp4 was missing at publish time; re-muxed from work/video.mp4 + work/mix.wav with build.sh final step, sha256 identical to approved build"
+}

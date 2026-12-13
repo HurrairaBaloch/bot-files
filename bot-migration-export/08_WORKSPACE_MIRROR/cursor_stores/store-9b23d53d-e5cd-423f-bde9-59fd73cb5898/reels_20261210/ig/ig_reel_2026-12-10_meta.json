@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-10",
+  "platform": "instagram",
+  "account": "@bytecodemedia",
+  "language": "en",
+  "topic": "how-tap-to-pay-works",
+  "title": "How Tap to Pay Works",
+  "category": "HOW IT WORKS",
+  "theme": "orange",
+  "accent": "#FF7A1A",
+  "theme_note": "orange: not lime (Dec 9), magenta (Dec 8) or cyan (Dec 7); differs from Dec 6 mint and Dec 5 purple (last orange Dec 4)",
+  "topic_check": "Everyday tech (Dec 9 new rule 1). No contactless/tap-to-pay/NFC entry in out/PUBLISHED_*.json, out/ig_reel_* metas, /workspace/instagram/calendar-v2-progress.json, /workspace/research/TOPIC_BANK.md or 05_scripts. Not in done list (HTTPS, DNS, ZIP, short links, QR, password hashing, GPS, JPEG, packet routing, cookies, WiFi, DB index, load balancer, CDN, JWT, GC/Dec 6, browser caching, hash map, 2FA/TOTP).",
+  "frame0_scenario_line": "You just paid for coffee with one tap",
+  "hook": "Your phone pays from 4 centimeters and never shows the shop your card number. How?",
+  "hook_number": "4 cm NFC range ('4 cm or less', Wikipedia: Near-field communication)",
+  "hook_timing": {
+    "voice_at_s": 0.0,
+    "payoff_number_spoken_s": 0.76,
+    "payoff_caption_s": 1.02,
+    "payoff_on_screen": "'PAYS FROM 4 cm / SHOP NEVER SEES your card number' card + moving phone/reader board from frame 0",
+    "hook_audio_end_s": 3.689,
+    "hook_hold_end_s": 3.889
+  },
+  "voice": {
+    "engine": "edge-tts 7.3.1 (venv)",
+    "voice": "en-US-AndrewNeural",
+    "rate": "+8%"
+  },
+  "acronyms_spoken": "TTS text 'N F C' in step 1 and recap (whisper hears 'NFC' in recap, 'an FC' in step 1 = letter-by-letter). '4 centimeters' spoken in full; on screen '4 cm'.",
+  "steps_on_screen": [
+    "01 · STEP 1 A tiny radio",
+    "02 · STEP 2 A stand-in number",
+    "THE CATCH Token copied? (rehook, unnumbered)",
+    "03 · STEP 3 A one-time code",
+    "04 · STEP 4 The bank says yes"
+  ],
+  "recap_spoken_steps": 4,
+  "analogy": "Two people whispering across a small table = phone and reader talking by weak short-range radio (NFC) (AnalogyCard, start of step 1)",
+  "devices": [
+    "StampSlam ('USELESS', step 3)",
+    "InterviewSayThis (recap, template)"
+  ],
+  "example_data": "Made-up illustration values: real card number 4000 1234 5678 9010, token 4895 3702 1146 8821, amount $4.50, counter #0042, reader random number 7F3A 91C2, one-time code (cryptogram) 9C4E 21A7 5B0D 3F68. Same values used on every board (step 2, twist, step 4 '4895…8821 → 4000…9010', code '9C4E…').",
+  "numbers_in_render": {
+    "nfc_range": "4 cm",
+    "approval_time": "1–2 seconds (spoken 'a second or two', generic)",
+    "steps": 4,
+    "duration_s": 100.93,
+    "frames": 3028
+  },
+  "closing_comment_question": "Guess how many times you tapped to pay this month? Comment your number (on screen: 'Guess how many taps this month?')",
+  "edge_case_question": "A thief stands close to you in a crowd with a reader. Can they charge your card?",
+  "nov27_upgrades_applied": [
+    "Surprise hook spoken from frame 0 (lead silence cut, hook pauses squeezed), payoff '4 centimeters' spoken at ~0.76 s (caption at 1.02 s), card + moving phone/reader board + PushIn on frame 0",
+    "Real-life analogy drawn early in step 1 (two people whispering across a small table)",
+    "SFX on every visual change (pop/whoosh/click/tick/buzz/chime), ducked music bed under voice (ReelShell)",
+    "Word-synced keyword captions, 2-3 word chunks, 0 lone chunks, first word pops with the second (capStart); '4 centimeters' and 'Four steps' are single tokens",
+    "Continuous Camera pan/zoom across one board (5 rows) for steps 1-4 incl. mid-video rehook",
+    "Persistent INTERVIEW PREP badge; 'Save this for your next interview' before recap (4-step strip in lower half)",
+    "Cliffhanger edge case (thief with a reader in a crowd) + comment CTA, final frame held 1.5 s with idle sweep",
+    "Dark orange theme with glowing accents; red text always on dark plates"
+  ],
+  "dec9_new_rules_applied": [
+    "Rule 1: everyday tech topic (tap to pay / contactless) with a real checkable number hook (4 cm NFC range)",
+    "Rule 3: frame 0 shows a real-life scenario line ('You just paid for coffee with one tap') instead of the grey single word",
+    "Rule 4: ends with a simple comment-bait question ('Guess how many times you tapped to pay this month?')",
+    "Length and template kept (101 s vs Dec 9 97.5 s; same ReelShell/Camera/InterviewSayThis structure)"
+  ],
+  "banner_check": {
+    "result": "PASS",
+    "fixed_pre_render": "hook pill 'SENDS A TOKEN' (gave the answer before step 2) -> 'ONE TAP · PAID'; step 4 header chip no longer says 'token + code' before 'sends' ('reader → bank' first); problem card-number box shows dim '••••' until 'card number' is spoken",
+    "rows": [
+      "hook       0.00-  3.89  PAYS FROM 4 cm / SHOP NEVER SEES your card number; board 'ONE TAP · PAID', reader PAID ✓ loop  | from frame 0; phone glides to reader every 2 s, PAID only while phone is at the reader",
+      "problem    3.89-  6.26  'phone near reader'  | phone slides in at 'hold'",
+      "problem    6.26-  8.79  'paid ✓' + reader screen PAID ✓  | 'Beep. Paid.' spoken",
+      "problem    8.79- 14.11  'stranger's reader' + STRANGER'S MACHINE, reader label NOT YOURS  | 'stranger' spoken",
+      "problem   10.37- 11.67  'what if it saw this?' + card box 'YOUR CARD NUMBER ••••' (dim, from 'hold') -> 'IF IT GOT YOUR REAL CARD NUMBER 4000 1234 5678 9010'  | 'If it got your real card number' spoken",
+      "problem   11.67- 13.07  COPY RISK (red, dark plate) + red COPY chip  | 'copied' spoken",
+      "problem   13.07- 14.11  SAFE? (amber plate)  | 'safe' spoken",
+      "question  14.11- 18.10  01-04 cards, 4 STEPS  | 4 STEPS at 'build'",
+      "step1     18.10- 33.06  'weak radio field' -> 'NFC field' -> 'within 4 cm' -> 'card: no battery' -> 'field powers the card'  | each switches on its spoken word; 4 cm ruler at '4 centimeters'; NO BATTERY -> POWERED at 'powers'",
+      "step2     33.06- 43.08  'phone wallet' -> 'token sent' -> 'shop sees token' -> 'real number at bank'  | token card lights at 'token'; SHOP at 'shop'; STAYS WITH THE BANK at 'bank'",
+      "step2     36.21- 43.08  ✗ NOT SENT (red plate) on real card number  | 'does not send' spoken",
+      "twist     44.51- 47.15  TOKEN COPIED (red) -> PAY WITH IT? (amber)  | copy flies to thief at 'copies'; reader line at 'pay'",
+      "step3     47.15- 58.43  'every tap' -> 'mixing' -> 'code made' -> 'one payment only'  | inputs pop at amount/counter/random; code at 'short code'",
+      "step3     58.43- 60.36  ✗ COPY REJECTED (red plate)  | 'A copied code' spoken",
+      "step3     59.17- 60.36  StampSlam USELESS (y 1110, right; header chip is in board top)  | 'useless' spoken",
+      "step4     60.36- 72.13  'reader → bank' -> 'token + code' (at 'sends') -> 'at card network' -> 'token → real card' -> 'bank checks code' -> 'approved' -> '1–2 seconds'  | dot moves reader->network at 'sends', swap row at 'swaps'",
+      "step4     68.50- 72.13  lower card WAITING… -> CHECKING… (at 'checks') + code ✓ valid -> APPROVED; ALL IN 1–2 SECONDS  | APPROVED at 'approved', seconds at 'second'",
+      "recap     74.25- 86.02  4 items + marks 1-4 + 'Four steps, that's tap to pay'  | marks at radio/token/one-time/bank",
+      "edge      86.02- 92.97  EDGE CASE card; thief+reader slide in; CHARGE IT? (red plate)  | thief at 'thief'; red tag at 'charge'",
+      "cta       92.97-100.93  Guess how many taps this month? + Save/Share/Follow  | comment box types at 'comment'",
+      "RESULT PASS"
+    ]
+  },
+  "sources": [
+    {
+      "claim": "NFC works over about 4 cm or less; passive NFC tags/cards are powered by the reader's field",
+      "url": "https://en.wikipedia.org/wiki/Near-field_communication"
+    },
+    {
+      "claim": "Payment token replaces the primary account number (PAN) so the real card number is not exposed",
+      "url": "https://www.emvco.com/emv-technologies/payment-tokenisation/"
+    },
+    {
+      "claim": "Card/phone generates an application cryptogram per transaction; issuer checks it and approves or declines",
+      "url": "https://en.wikipedia.org/wiki/EMV"
+    },
+    {
+      "claim": "Mobile contactless payments use tokenization",
+      "url": "https://en.wikipedia.org/wiki/Contactless_payment"
+    }
+  ],
+  "sources_checked": "all 4 URLs returned HTTP 200 without redirect on 2026-12-09 (dropped emvco.com/emv-technologies/contactless/ which 301-redirects)",
+  "named_company_claims": "none (generic 'phone wallet', 'card network', 'bank')",
+  "caption_word_count": 87,
+  "caption_word_count_excl_hashtags": 77,
+  "duration_s": 101.0,
+  "frames": 3028,
+  "fps": 30,
+  "resolution": "1080x1920",
+  "loudness": "I=-14.0 LUFS, TP=-1.9 dBTP (check_loudness PASS; finalize --tp=-2.0)",
+  "sha256": "3ba3bc66c7563ae4b56eacc12b69036e9991be474c09a739efb8ccbc608b73ec",
+  "script": "/workspace/video_project/ai-yotube/05_scripts/tap-to-pay.script.json",
+  "scenes_dir": "/workspace/video_project/ai-yotube/04_projects/remotion-studio/src/videos/tap-to-pay",
+  "shared_change": "ReelUpgrades.tsx KeywordCaptions: pop-in scale 1.28->1 changed to 0.86->1 so a popping word never overlaps its neighbour (Dec 9 nit); backup ReelUpgrades.tsx.bak_20261209_capscale"
+}

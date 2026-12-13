@@ -1,0 +1,15 @@
+How a VPN actually works: you turned on a VPN, and ads still know it's you. Here is why.
+A VPN wraps your traffic in an encrypted tunnel from your phone to the VPN server.
+Your Wi-Fi and internet provider see scrambled data going to one server, not the sites you visit.
+Websites see the VPN server's IP address, not your home IP address.
+But it can't hide your logins, your cookies or your browser fingerprint, and the VPN company can see where your traffic goes.
+So a VPN hides your address, not you.
+
+Watch next: What Happens When You Type a URL? Finally Makes Sense: https://youtu.be/EQ4_VQ7Ktyc
+
+Follow: Instagram https://www.instagram.com/bytecodemedia/ | Facebook https://www.facebook.com/profile.php?id=61594163806336
+Subscribe: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+#shorts #coding #programming #developer #softwareengineer #tech
+
+Do you use a VPN? Comment one word.

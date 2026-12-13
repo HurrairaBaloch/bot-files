@@ -1,0 +1,20 @@
+{
+ "frame0": [
+  "Which format streams rows?",
+  "GUESS",
+  "train.jsonl vs train.json",
+  "A One big JSON array",
+  "B JSONL / NDJSON"
+ ],
+ "frame0_broken_output": "Quiz format: unanswered A/B on frame 0 (curiosity gap). Answer B not marked until reveal ~13s. No icon tile. No struck/red-x hook.",
+ "payoff": {
+  "t": 0.4,
+  "text": "A/B quiz answers visible unanswered"
+ },
+ "all": [
+  "JSON array vs JSONL",
+  "one object per line",
+  "stream append skip",
+  "fine-tune datasets prefer JSONL"
+ ]
+}

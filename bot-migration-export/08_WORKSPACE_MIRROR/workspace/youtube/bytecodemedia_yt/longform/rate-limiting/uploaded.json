@@ -1,0 +1,36 @@
+{
+  "video_id": "MNZFiYtF2CQ",
+  "url": "https://youtu.be/MNZFiYtF2CQ",
+  "studio_url": "https://studio.youtube.com/video/MNZFiYtF2CQ/edit",
+  "sha256": "5a0fec265792bbd87587fd3c006e38213a8cbc41851616663f6863ab4e230004",
+  "title": "Rate Limiting Explained: The Bug That Lets 2x Requests In",
+  "scheduled": "2026-11-23T15:00:00+05:00",
+  "timezone": "GMT+0500",
+  "visibility": "Public",
+  "playlist": "System Design & Backend, Explained",
+  "category": "Education",
+  "made_for_kids": false,
+  "altered_content": "No",
+  "language": "English",
+  "captions": "English published",
+  "end_screen": {
+    "start": "4:21.20",
+    "note": "requested 4:21.7; Studio saved 4:21.20 (about 0.5s longer)",
+    "elements": [
+      "mZkSLPXnrAw",
+      "u7zfZq_42O0",
+      "subscribe"
+    ]
+  },
+  "thumbnail": "thumbnail.png",
+  "pinned_comment": "pending",
+  "uploaded_at": "2026-11-23T14:06:00+05:00",
+  "live_verified": {
+    "at": "2026-11-23T15:15:26+05:00",
+    "method": "oembed",
+    "http_status": 200,
+    "author": "ByteCode Media",
+    "title": "Rate Limiting Explained: The Bug That Lets 2x Requests In",
+    "public": true
+  }
+}

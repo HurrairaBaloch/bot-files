@@ -1,0 +1,32 @@
+{
+ "engine": "kokoro-onnx (Kokoro-82M v1.0)",
+ "voice": "af_heart",
+ "speed": 0.82,
+ "texts": [
+  "Your Python function remembers a list it should forget. Why does call two print one and two?",
+  "Think of one shared notepad at a shop. Every customer writes on the same page.",
+  "A default value is what Python uses when you pass nothing. Python makes that empty list only once.",
+  "Call one adds one. Call two adds two to the same list.",
+  "The fix: default to None, and make a new list inside.",
+  "Now each call gets a fresh page. Call one prints one. Call two prints just two.",
+  "Recap: a default list is made once and shared, so use None. Send this to a Python friend. One word: did you know? Now you know why it remembered."
+ ],
+ "files": [
+  "scene_00.wav",
+  "scene_01.wav",
+  "scene_02.wav",
+  "scene_03.wav",
+  "scene_04.wav",
+  "scene_05.wav",
+  "scene_06.wav"
+ ],
+ "durations": [
+  5.85,
+  5.08,
+  7.07,
+  3.68,
+  3.45,
+  5.77,
+  9.94
+ ]
+}

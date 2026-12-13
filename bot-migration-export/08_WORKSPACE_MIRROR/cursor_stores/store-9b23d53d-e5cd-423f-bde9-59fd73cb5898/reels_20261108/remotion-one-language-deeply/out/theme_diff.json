@@ -1,0 +1,41 @@
+{
+ "pass": true,
+ "me": {
+  "dir": "reels/remotion-one-language-deeply",
+  "id": "career-orchid",
+  "bg": "#F3D4FA",
+  "bg_sampled": "#F2D3F9",
+  "accent": "#7613AB",
+  "accent2": "#2549A8"
+ },
+ "compared": [
+  {
+   "when": "2026-11-05 ig_10:00",
+   "other": "reels/remotion-port-already-in-use",
+   "other_id": "terminal-green",
+   "bg_dE": 43.9,
+   "min_accent_dE": 51.4,
+   "same_day": false,
+   "issues": []
+  },
+  {
+   "when": "2026-11-05 fb_10:30",
+   "other": "reels/remotion-ai-engineer-path-2026",
+   "other_id": "career-moss",
+   "bg_dE": 87.2,
+   "min_accent_dE": 65.6,
+   "same_day": false,
+   "issues": []
+  },
+  {
+   "when": "2026-11-02 ig_10:00",
+   "other": "reels/remotion-uuid-vs-autoincrement",
+   "other_id": "network-teal",
+   "bg_dE": 79.2,
+   "min_accent_dE": 96.5,
+   "same_day": false,
+   "issues": []
+  }
+ ],
+ "info": "differs from 3 Reels (dE>=20.0)"
+}

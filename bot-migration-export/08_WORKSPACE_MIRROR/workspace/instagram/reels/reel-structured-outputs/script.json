@@ -1,0 +1,162 @@
+{
+  "title": "Structured outputs: stop parsing LLM replies with regex",
+  "topic": "Structured outputs: stop parsing LLM replies with regex",
+  "slot": "Thu 2026-10-08 12:00 PKT fb_12:00 (Facebook only)",
+  "techs": [
+    "python"
+  ],
+  "category": "ai",
+  "cover_title": "JSON, GUARANTEED",
+  "cover_kicker": "",
+  "caption": {
+    "line1": "Structured outputs for LLMs: stop parsing AI replies with regex",
+    "cta": "Share this with the dev still writing regex for AI replies.",
+    "hashtags": [
+      "#llm",
+      "#openai",
+      "#structuredoutputs",
+      "#pydantic",
+      "#aiengineering"
+    ]
+  },
+  "alt_text": "Structured outputs explained: a regex and json.loads fail on an LLM reply that starts with an extra word; JSON mode only promises valid JSON while structured outputs follow your JSON schema (OpenAI json_schema with strict true, Gemini application/json plus a schema, Claude output_config.format); a Pydantic model validates the reply into a typed object.",
+  "sources": [
+    "OpenAI docs, Structured model outputs: response_format {type: json_schema, json_schema: {strict: true, schema}} (Responses API: text.format); JSON mode = valid JSON but no schema adherence; Pydantic BaseModel accepted by the Python SDK (platform.openai.com/docs/guides/structured-outputs, fetched 2026-10-08)",
+    "Google Gemini API docs, Structured outputs: response_format with mime_type application/json + schema; 'always validate values in your application' (ai.google.dev/gemini-api/docs/structured-output, fetched 2026-10-08)",
+    "Anthropic Claude docs, Structured outputs: output_config.format {type: json_schema}; strict tool use strict: true; refusals and max_tokens can produce output that doesn't match the schema (docs.claude.com/en/docs/build-with-claude/structured-outputs, fetched 2026-10-08)",
+    "Demo executed locally with Python 3.13 + pydantic 2.13 (assets/demo.py; model replies simulated as strings, no API calls)"
+  ],
+  "scenes": [
+    {
+      "type": "title",
+      "heading": "Structured outputs, explained",
+      "headline": "JSON, GUARANTEED?",
+      "highlight": "GUARANTEED?",
+      "sub": "No more guessing the format",
+      "narration": "You parse your AI's replies with regex, and one extra sentence breaks production. What if the model had to fill your schema?"
+    },
+    {
+      "type": "code",
+      "heading": "A chatty reply, a broken parser",
+      "filename": "parse_reply.py",
+      "lang": "python",
+      "code": [
+        "reply = 'Sure! {\"name\": \"Ada\"}'",
+        "m = re.match(r'\\{.*\\}', reply)",
+        "print(\"regex:\", m)",
+        "try:",
+        "    json.loads(reply)",
+        "except ValueError as e:",
+        "    print(\"json:\", e.msg)"
+      ],
+      "output": [
+        "regex: None",
+        "json: Expecting value"
+      ],
+      "highlight_output": [
+        "None",
+        "Expecting value"
+      ],
+      "check": {
+        "setup": "assets/setup_regex.py"
+      },
+      "narration": "One friendly word before the JSON. Your regex finds nothing, and json loads crashes."
+    },
+    {
+      "type": "compare",
+      "heading": "JSON mode vs structured outputs",
+      "left": {
+        "title": "JSON mode",
+        "points": [
+          {
+            "text": "Valid JSON, any shape",
+            "cue": "valid"
+          },
+          {
+            "text": "Keys can go missing",
+            "cue": "missing"
+          }
+        ]
+      },
+      "right": {
+        "title": "Structured",
+        "points": [
+          {
+            "text": "Follows your JSON schema",
+            "cue": "follow"
+          },
+          {
+            "text": "Required keys always there",
+            "cue": "schema"
+          }
+        ]
+      },
+      "narration": "JSON mode promises valid JSON, but keys can go missing. Structured outputs follow your schema."
+    },
+    {
+      "type": "bullets",
+      "heading": "One setting per API",
+      "items": [
+        {
+          "text": "OpenAI: strict JSON schema",
+          "cue": "strict"
+        },
+        {
+          "text": "Gemini: JSON mime type + schema",
+          "cue": "gemini"
+        },
+        {
+          "text": "Claude: output config format",
+          "cue": "claude"
+        }
+      ],
+      "narration": "In OpenAI, set strict to true. Gemini wants a JSON mime type, and Claude uses output config format."
+    },
+    {
+      "type": "code",
+      "heading": "Your schema is a class",
+      "filename": "validate.py",
+      "lang": "python",
+      "code": [
+        "class User(BaseModel):",
+        "    name: str",
+        "    age: int",
+        "",
+        "reply = '{\"name\": \"Ada\", \"age\": 36}'",
+        "u = User.model_validate_json(reply)",
+        "print(u.name, u.age)"
+      ],
+      "output": [
+        "Ada 36"
+      ],
+      "highlight_output": [
+        "Ada 36"
+      ],
+      "check": {
+        "setup": "assets/setup_pydantic.py"
+      },
+      "narration": "A Pydantic class is your schema. It turns the reply into a typed object, or raises an error."
+    },
+    {
+      "type": "recap",
+      "heading": "Recap",
+      "items": [
+        {
+          "text": "Send a schema with the request",
+          "cue": "schema in"
+        },
+        {
+          "text": "Get valid JSON back",
+          "cue": "valid"
+        },
+        {
+          "text": "Still validate: refusals, limits",
+          "cue": "validate"
+        }
+      ],
+      "narration": "Share this with the dev still writing regex for AI replies. Schema in, valid JSON out, and you still validate it. Still tempted by that regex?"
+    }
+  ],
+  "search_phrase": "structured outputs",
+  "platform": "facebook"
+}

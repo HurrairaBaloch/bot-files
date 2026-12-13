@@ -1,0 +1,14 @@
+Your AI feature might be running on the wrong chip. Here is what each one actually does. ⚡
+
+CPU: a few powerful cores, a few dozen tasks at once, each as fast as possible.
+GPU: thousands of small tasks in parallel, great for graphics and AI training.
+TPU: Google's custom chip for machine learning and huge matrix math.
+NPU: AI right on your phone or laptop, at low power.
+
+Send this to a friend who still thinks a GPU is just for games.
+
+Which chip is doing the work in your phone right now? Comment one word.
+
+#tech #programming #ai #computerscience #developer
+
+Full deep dive on YouTube: https://youtu.be/58znTaYTDqE

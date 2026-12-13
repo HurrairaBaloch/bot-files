@@ -1,0 +1,43 @@
+1
+00:00:00,000 --> 00:00:02,800
+This cloud command failed over one word.
+
+2
+00:00:02,800 --> 00:00:08,340
+AWS calls a server EC2. Azure calls it a Virtual Machine.
+
+3
+00:00:08,340 --> 00:00:12,910
+Like two phone brands: different names, same calls and photos.
+
+4
+00:00:12,910 --> 00:00:17,590
+One: servers. EC2 versus Azure Virtual Machines.
+
+5
+00:00:17,590 --> 00:00:22,210
+Two: file storage. S3 versus Azure Blob Storage.
+
+6
+00:00:22,210 --> 00:00:26,400
+Quick vote: type 1 for AWS, or 2 for Azure.
+
+7
+00:00:26,400 --> 00:00:31,160
+Three: code without servers. Lambda versus Azure Functions.
+
+8
+00:00:31,160 --> 00:00:37,190
+AWS wins if local jobs want it. Azure wins at Microsoft shops.
+
+9
+00:00:37,190 --> 00:00:40,440
+Learn one first. The ideas carry over.
+
+10
+00:00:40,440 --> 00:00:44,930
+Servers, storage, serverless. Same ideas, different names.
+
+11
+00:00:44,930 --> 00:00:49,610
+So which first? Type 1 for AWS, or 2 for Azure.

@@ -1,0 +1,46 @@
+{
+ "duration_35_55": {
+  "pass": true,
+  "info": "55.0s"
+ },
+ "first_frame_check": {
+  "pass": true,
+  "info": "tech=['Java'] broken_output='Java is NOT dead' lit=43.9% (manifest+pixels; no OCR on box)"
+ },
+ "tech_spelling": {
+  "pass": true,
+  "info": "clean"
+ },
+ "empty_frame_check": {
+  "pass": true,
+  "info": "samples=110 min_lit=39.97% empty_at=[]"
+ },
+ "early_payoff_6s": {
+  "pass": true,
+  "info": "payoff 'Java is NOT dead' at 0s"
+ },
+ "spoken_hook_problem_first": {
+  "pass": true,
+  "info": "first spoken sentence='Java is dead?' words=3 title_only=False (title goes on the tile; speak the broken result first, <=10 words)"
+ },
+ "safe_zone_4x5_icons": {
+  "pass": true,
+  "info": "max_outside_px=0 fail_frames=[] overlay=/workspace/instagram/reels/remotion-is-java-dead/out/safe_zone_overlay.png"
+ },
+ "end_card_logo_subscribe": {
+  "pass": true,
+  "info": "props.dur=53.14 video=55.00s end_card_grab=/workspace/instagram/reels/remotion-is-java-dead/out/end_card.png (needs Remotion engine >=2026-10-30 safe build)"
+ },
+ "caption_box_in_safe": {
+  "pass": true,
+  "info": "top caption min y=302 (>=285), bottom caption box max y=1588 (<=1635) incl glow/scale, grab=/workspace/instagram/reels/remotion-is-java-dead/out/caption_box_grab.png"
+ },
+ "bottom_caption_no_unspoken_preview": {
+  "pass": true,
+  "info": "chunks=25 preview_fail=0 "
+ },
+ "top_caption_single_line_4_7_no_overlap": {
+  "pass": true,
+  "info": "9/9 captions pass; preserved opening conflict=None; scan=out/caption_scan.json"
+ }
+}

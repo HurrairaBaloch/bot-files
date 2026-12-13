@@ -1,0 +1,20 @@
+{
+ "slot": "2026-10-28 10:30 PKT fb_10:30 (Facebook only)",
+ "title": "5 ways developers actually use AI every day (and the check that keeps it safe)",
+ "hooks": "5 scored hook variants (score /100: problem-first, concrete output at 0s, <=10 words, curiosity, beginner-relatable for FB)\n1. [specific problem callout] \"AI wrote this regex. It accepts six digits.\" + frame0 AI chat /\\d{5}/ -> .test(\"123456\") true + 6 DIGITS PASSED \u2014 88  <- PICKED (8 words incl. both sentences; first sentence 4)\n2. [stakes] \"Your AI code passed. It was still wrong.\" \u2014 80\n3. [curiosity gap] \"5 ways devs use AI, and the one check.\" \u2014 74\n4. [negative contrast] \"Don't trust AI code. Test it.\" \u2014 70\n5. [title-only] \"How developers use AI every day.\" \u2014 52 (no broken output)\n",
+ "code": [
+  [
+   "sandbox/demo.mjs",
+   "code_demo.mjs"
+  ],
+  [
+   "sandbox/run_output.txt",
+   "code_run_output.txt"
+  ],
+  [
+   "sources.txt",
+   "sources.txt"
+  ]
+ ],
+ "notes": "Type: AI tools / beginner-relatable (bank rank 2). neon_motion v3; pink lead + cyan/green/yellow/violet/orange (prev FB 10-27 orange/blue), bcm_upbeat_loop_112bpm music (not used since 10-24). Opener = AI chat window (JavaScript regex): AI suggests /\\d{5}/ for a ZIP, real Node v20.19.2 /\\d{5}/.test('123456') -> true, 6 DIGITS PASSED shakes 1.5s, green CHECK IT: run a test at frame 0. Try-it node console (anchors ^ $ -> false); fast-intern analogy (bot vs YOU reviewer); growing numbered list of 5 chat-window tiles each with a green CHECK IT step (explain error/reproduce fix, write tests/make one fail, read new code/run real input, draft docs/run every command, regex & SQL/test edge cases); 'Type 1 if you use AI daily, 2 if not yet' vote 21.3-25.7s (~45-55%) + end + caption. No stats/numbers. 3-chip recap ASK AI / CHECK THE ANSWER / RUN IT, THEN SHIP. YT https://youtu.be/t_uXaF6orNk (oEmbed ByteCode Media 'How to Use AI as a Developer: 7 Senior Dev Rules', direct topic match)."
+}

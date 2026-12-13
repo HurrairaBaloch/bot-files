@@ -1,0 +1,13 @@
+How does Twitter make 4 million IDs a second per machine, without a database? ❄️
+
+Snowflake packs everything into 64 bits:
+• 41 bits of time ≈ 69 years
+• 10 bits of machine ID = 1,024 workers
+• 12 bits of sequence = 4,096 IDs per ms
+Time goes first, so IDs sort by when they were made. Clock jumps back? It refuses to make IDs until time catches up.
+
+Discord and Instagram use the same idea.
+
+Snowflake or UUID? Comment below 👇 and follow for more.
+
+#snowflake #systemdesign #distributedsystems #database #backend #softwareengineering #programming #coding #twitter #bytecodemedia

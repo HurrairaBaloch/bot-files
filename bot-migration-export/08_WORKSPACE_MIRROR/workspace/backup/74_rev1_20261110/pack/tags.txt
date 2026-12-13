@@ -1,0 +1,1 @@
+design patterns, design patterns explained, design patterns in plain english, singleton pattern, factory pattern, observer pattern, strategy pattern, adapter pattern, gang of four, software design, object oriented programming, oop, software engineering, programming, coding, developer, coding interview

@@ -1,0 +1,39 @@
+# Edge-TTS voice map — 1 narrator + 5 character slots (6 total speaking roles)
+# Swap short_name values anytime; keep slot keys stable per series.
+
+provider: edge-tts
+rate: "+0%"
+volume: "+0%"
+
+slots:
+  narrator:
+    label: Narrator
+    short_name: en-US-AndrewNeural
+    style: warm curious storyteller
+  hero:
+    label: Protagonist
+    short_name: en-US-BrianNeural
+    style: clear, slightly young
+  ally:
+    label: Ally / Friend
+    short_name: en-US-EmmaNeural
+    style: bright, supportive
+  rival:
+    label: Antagonist / Rival
+    short_name: en-US-ChristopherNeural
+    style: sharp, skeptical
+  elder:
+    label: Authority / Elder
+    short_name: en-GB-RyanNeural
+    style: calm, weighty
+  wildcard:
+    label: Wildcard / Twist
+    short_name: en-US-AriaNeural
+    style: unpredictable, playful or eerie
+
+# Optional music bed level under dialogue (0.0–1.0)
+mix:
+  narrator_gain: 1.0
+  character_gain: 0.95
+  music_gain: 0.22
+  limiter: 0.95

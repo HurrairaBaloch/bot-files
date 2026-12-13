@@ -1,0 +1,5 @@
+[{"formula":"negative_contrast","text":"You changed one HashMap key, and now get returns null. Why?"},
+ {"formula":"outcome_preview","text":"Watch your Java HashMap lose an entry it still holds. Why?"},
+ {"formula":"specific_problem","text":"Your HashMap still holds Ana, but get returns null. Why?"},
+ {"formula":"curiosity_gap","text":"Your map size says 1, but get finds nothing. Where did it go?"},
+ {"formula":"stakes_address","text":"Your cache key changed once, and your HashMap lost the entry. Why?"}]

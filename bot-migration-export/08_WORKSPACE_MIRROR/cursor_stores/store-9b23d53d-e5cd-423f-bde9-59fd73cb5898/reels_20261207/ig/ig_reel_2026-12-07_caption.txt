@@ -1,0 +1,7 @@
+Interviewer asked: how does your browser keep a file for 1 year? 🗂️
+
+Browser caching in 4 steps: the browser keeps copies of files on your device. Cache-Control says how long a copy stays fresh. A fresh copy is a cache hit: no request. A stale copy sends its ETag and gets 304 Not Modified if unchanged.
+
+Edge case: you fix a bug, but users keep the old file for a whole year. How would you fix it? Comment below 👇
+
+#bytecodemedia #browsercaching #webdevelopment #coding #programming #developer #softwareengineer #codinginterview #javascript #tech

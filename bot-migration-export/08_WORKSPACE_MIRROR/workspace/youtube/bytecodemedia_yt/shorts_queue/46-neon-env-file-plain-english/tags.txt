@@ -1,0 +1,1 @@
+env file, dotenv, node js env, process.env undefined, env file node js, node env file, environment variables, environment variables explained, api key, gitignore, node js tutorial, javascript, web development, programming, software engineer

@@ -1,0 +1,52 @@
+{
+  "channel": "MindStick Animated (@mindstickanimated) only",
+  "channel_id": "UCOMMY4iwu4Mteb-V9QttaJA",
+  "scheduled_for": null,
+  "video": "/workspace/stick-channel/short12/final/mindstick_short12_step_back_run_up.mp4",
+  "sha256": "29ee0c7b49cea0e9cea0ccc73f3a834e7370e27fb9870a92eb49039c11111bfa",
+  "title": "The Step Back Was the Run-Up #shorts",
+  "description": "He can't clear the wall. Three jumps, three falls, fingertips just short of the ledge. So he does what feels like quitting: he turns around and runs the other way.\nThen he turns back, sprints, and clears it in one leap. The step back was the run-up. Back up. Then run at it.\n\nMusic: Volatile Reaction by Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttp://creativecommons.org/licenses/by/4.0/\n\n#shorts #motivation #mindset #selfimprovement #stickman",
+  "tags": [
+    "step back to move forward",
+    "the step back was the run up",
+    "setbacks are setups",
+    "starting over",
+    "feeling behind",
+    "comeback",
+    "don't give up",
+    "run up",
+    "momentum",
+    "hit a wall",
+    "motivation",
+    "mindset",
+    "self improvement",
+    "stickman animation",
+    "stick figure animation",
+    "stick figure story",
+    "motivational shorts",
+    "animated motivation",
+    "never give up",
+    "MindStick Animated"
+  ],
+  "settings": {
+    "visibility": "Public",
+    "made_for_kids": false,
+    "category": "Education",
+    "license": "Standard YouTube License",
+    "language": "English"
+  },
+  "pinned_comment": "What wall are you stuck at right now? Sometimes stepping back isn't losing ground. It's your run-up.",
+  "music": {
+    "track": "Volatile Reaction",
+    "artist": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0 (attribution required, included in description)",
+    "source_file": "/workspace/stick-channel/music/KevinMacLeod_Volatile_Reaction.mp3",
+    "excerpt": "27.785s-53.785s"
+  },
+  "thumbnails": [
+    "final/thumb_1080x1920.jpg",
+    "final/thumb_1280x720.jpg"
+  ],
+  "thumbnail_note": "FINAL. Posted titles and thumbnails are never changed (standing rule, Waqas 2026-12-02), so get these right before upload. A custom thumbnail needs phone verification (not enabled). If it is still not enabled at upload, skip it and keep the default. The wording (WALL TOO HIGH? / STEP BACK. THEN RUN.) matches the on-screen hook and lesson, with WALL, BACK and RUN gold as in the video. The hero figure is pure white with no yellow (pixel check: 0 yellow px within 24px of the figure).",
+  "notes": "Candidate render. Music: Kevin MacLeod 'Volatile Reaction' (CC BY 4.0) excerpt + numpy SFX (scripts/build_short12_audio.py). No voiceover. Do not upload until Waqas confirms after tech expert QC/APPROVE of this exact sha256. No APPROVE.json or WAQAS_GO.json has been written."
+}

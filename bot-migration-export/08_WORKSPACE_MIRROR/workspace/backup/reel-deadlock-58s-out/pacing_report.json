@@ -1,0 +1,45 @@
+{
+  "video": "/workspace/instagram/reels/reel-deadlock/out/reel.mp4",
+  "duration_sec": 58.86,
+  "audio_checks_on": "/workspace/instagram/reels/reel-deadlock/audio/voice_v2.wav",
+  "checks": {
+    "speech_onset": {
+      "value": 0.031,
+      "limit": 0.2,
+      "pass": true
+    },
+    "frame0_content": {
+      "value": 26.42,
+      "limit": ">= 8 luma std",
+      "pass": true
+    },
+    "motion_first_1s": {
+      "value": 2.44,
+      "limit": ">= 1.2",
+      "pass": true
+    },
+    "max_static_gap": {
+      "value": 2.0,
+      "starts_at": 42.3,
+      "limit": 3.0,
+      "pass": true
+    },
+    "dead_air": {
+      "value": 0.61,
+      "at": 28.28,
+      "limit": 0.8,
+      "pass": true
+    },
+    "tail_silence": {
+      "value": 0.76,
+      "limit": 0.8,
+      "pass": true
+    },
+    "rec_limit": {
+      "value": 58.86,
+      "limit": "< 180",
+      "pass": true
+    }
+  },
+  "pass": true
+}

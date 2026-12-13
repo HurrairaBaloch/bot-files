@@ -1,0 +1,12 @@
+0:00 You click Buy: 8 systems wake up
+0:13 1. Client: the customer at the counter
+0:30 2. DNS: the internet's phone book
+0:50 3. CDN: copies close to your users
+1:14 4. Load balancer: the restaurant host
+1:41 5. API server: where your code runs
+2:09 6. Cache: hot data in memory
+2:31 7. Database: the source of truth
+2:58 8. Queue and workers: jobs in the background
+3:23 9. Object storage: files by key
+3:50 The whole backend map + verdict
+4:21 Watch next

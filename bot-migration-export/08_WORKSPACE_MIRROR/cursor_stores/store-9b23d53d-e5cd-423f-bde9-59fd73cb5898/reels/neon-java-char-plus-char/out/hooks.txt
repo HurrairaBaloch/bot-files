@@ -1,0 +1,6 @@
+5 scored hook variants (score /100: problem-first, concrete output at 0s, <=10 words, curiosity, interview value)
+1. [specific problem callout] "Java prints 195 when you add two letters." + frame0 terminal System.out.println('a' + 'b'); -> 195 — 90  <- PICKED (8 words)
+2. [curiosity gap] "'a' plus 'b' in Java is not ab." — 82 (output not named)
+3. [negative contrast] "In Java, letters can be numbers. Here's proof." — 75
+4. [interview stakes] "This Java interview question trips up beginners." — 66 (no concrete problem)
+5. [outcome preview] "Join two chars in Java the right way." — 55 (tutorial framing)

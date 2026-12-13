@@ -1,0 +1,34 @@
+{
+ "duration_35_55": {
+  "pass": true,
+  "info": "46.9s"
+ },
+ "first_frame_check": {
+  "pass": true,
+  "info": "tech=['JavaScript', 'AI', 'regex'] broken_output='AI chat window (JavaScript regex): AI suggests /\\\\d{5}/ for a 5-digit ZIP, then > /\\\\d{5}/.test(\"123456\") -> true (red, real Node v20.19.2 output) + red tile 6 DIGITS PASSED' lit=25.8% (manifest+pixels; no OCR on box)"
+ },
+ "tech_spelling": {
+  "pass": true,
+  "info": "clean"
+ },
+ "empty_frame_check": {
+  "pass": true,
+  "info": "samples=94 min_lit=7.41% empty_at=[]"
+ },
+ "early_payoff_6s": {
+  "pass": true,
+  "info": "payoff '6 DIGITS PASSED tile shakes red under the real Node result true; green CHECK IT: run a test visible from frame 0' at 1.5s"
+ },
+ "spoken_hook_problem_first": {
+  "pass": true,
+  "info": "first spoken sentence='AI wrote this regex.' words=4 title_only=False (title goes on the tile; speak the broken result first, <=10 words)"
+ },
+ "viral_ok": {
+  "pass": true,
+  "info": "viral_checks.check_caption: clean (5 pool hashtags, 1 CTA, caps/hype ok)"
+ },
+ "qa_pass": {
+  "pass": true,
+  "info": "-14.8 LUFS, TP -1.6 dBFS, freezes>=2s=0, black>=0.5s=0"
+ }
+}

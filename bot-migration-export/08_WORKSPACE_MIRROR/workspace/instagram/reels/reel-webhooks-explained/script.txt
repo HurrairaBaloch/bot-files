@@ -1,0 +1,8 @@
+Your API is waiting for news — but polling every second is wasteful.
+Webhooks explained simply.
+You'll learn what a webhook is, and how the data actually flows.
+What: a webhook is a callback URL your server gives another service. When an event happens, they push an HTTP POST to you — you don't keep asking.
+How: Stripe or GitHub fires an event, then POSTs JSON to your HTTPS endpoint. Your app handles it — update a database, send an email, whatever you need.
+Polling keeps asking. Webhooks push when something happens.
+Takeaway: webhooks equal push events. Polling equals keep asking. Prefer webhooks when the other side supports them.
+Follow Bytecodemedia for more API deep-dives.

@@ -1,0 +1,168 @@
+{
+  "title": "Kubernetes Pod vs Deployment vs Service",
+  "topic": "Kubernetes Pod vs Deployment vs Service",
+  "platform": "facebook",
+  "slot": "Tue 2026-10-06 15:00 PKT (FACEBOOK only)",
+  "techs": [
+    "kubernetes"
+  ],
+  "category": "devops",
+  "cover_title": "POD DIED. APP DIDN'T.",
+  "cover_kicker": "Pod vs Deployment vs Service",
+  "caption": {
+    "line1": "Kubernetes Pod vs Deployment vs Service explained: why your app survives when a pod dies",
+    "cta": "Share this with a DevOps friend and follow @bytecodemedia for daily dev tips.",
+    "question": "Which Kubernetes object confused you most at first?",
+    "hashtags": [
+      "#kubernetes",
+      "#k8s",
+      "#cloudnative",
+      "#containers",
+      "#devops"
+    ]
+  },
+  "alt_text": "Kubernetes Pod vs Deployment vs Service explained: a Pod is the smallest unit you deploy, one or more containers sharing one IP, and Pods are temporary, so a dead Pod is replaced by a new one with a new IP. A Deployment manages a ReplicaSet that keeps the number of replicas you asked for running and handles rolling updates. A Service gives the Pods one stable IP and DNS name, finds them by label and spreads traffic across them.",
+  "sources": [
+    "kubernetes.io/docs/concepts/workloads/pods/ (smallest deployable unit; one or more containers with shared network and storage; Pods are ephemeral)",
+    "kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/ (a Pod is not rescheduled to a new node; it is replaced by a new, near-identical Pod with a new UID)",
+    "kubernetes.io/docs/concepts/workloads/controllers/deployment/ (Deployment manages ReplicaSets, declarative updates, rolling updates)",
+    "kubernetes.io/docs/concepts/services-networking/service/ (stable virtual IP and DNS name; selects Pods by label; Pods' IPs change as they are replaced)"
+  ],
+  "scenes": [
+    {
+      "type": "title",
+      "heading": "Kubernetes basics",
+      "headline": "POD DIED. APP DIDN'T.",
+      "highlight": "APP DIDN'T.",
+      "sub": "Pod vs Deployment vs Service",
+      "narration": "Your pod just died. Kubernetes replaced it, with a new IP, and nothing broke."
+    },
+    {
+      "type": "layers",
+      "heading": "Three objects, three jobs",
+      "layers": [
+        {
+          "label": "Service",
+          "desc": "one stable address",
+          "icon": "network",
+          "cue": "service"
+        },
+        {
+          "label": "Deployment",
+          "desc": "the desired state",
+          "icon": "kubernetes",
+          "cue": "deployment"
+        },
+        {
+          "label": "ReplicaSet",
+          "desc": "keeps the count",
+          "icon": "loop",
+          "cue": "replicaset"
+        },
+        {
+          "label": "Pods",
+          "desc": "your running containers",
+          "icon": "container",
+          "cue": "pods"
+        }
+      ],
+      "narration": "Three objects work together. The Service is the front door. The Deployment manages a ReplicaSet, which keeps your Pods running."
+    },
+    {
+      "type": "bullets",
+      "heading": "The Pod",
+      "items": [
+        {
+          "text": "Smallest unit you deploy",
+          "cue": "smallest"
+        },
+        {
+          "text": "Containers sharing one IP",
+          "cue": "containers"
+        },
+        {
+          "text": "Temporary by design",
+          "cue": "temporary"
+        },
+        {
+          "text": "Dead Pods are replaced, not moved",
+          "cue": "replaced"
+        }
+      ],
+      "narration": "A Pod is the smallest thing you deploy: containers sharing one IP. Pods are temporary. A dead Pod gets replaced, never moved."
+    },
+    {
+      "type": "steps",
+      "heading": "The Deployment",
+      "steps": [
+        {
+          "label": "You ask for 3 replicas",
+          "desc": "replicas: 3",
+          "cue": "three"
+        },
+        {
+          "label": "ReplicaSet runs 3 Pods",
+          "desc": "the count is watched",
+          "cue": "running"
+        },
+        {
+          "label": "One Pod crashes",
+          "desc": "only 2 left",
+          "cue": "crashes"
+        },
+        {
+          "label": "A new Pod starts",
+          "desc": "back to 3",
+          "cue": "replacement"
+        }
+      ],
+      "narration": "A Deployment sets how many copies you want. Ask for three, and its ReplicaSet keeps three running. If one crashes, a replacement starts."
+    },
+    {
+      "type": "flow",
+      "heading": "The Service",
+      "nodes": [
+        {
+          "label": "Client request",
+          "icon": "user",
+          "cue": "gives"
+        },
+        {
+          "label": "Service: stable IP + DNS",
+          "icon": "network",
+          "cue": "stable"
+        },
+        {
+          "label": "Label selector app=web",
+          "icon": "gear",
+          "cue": "label"
+        },
+        {
+          "label": "Any ready Pod",
+          "icon": "container",
+          "cue": "spreads"
+        }
+      ],
+      "narration": "A Service gives your Pods one stable IP and DNS name, finds them by label, and spreads traffic across them."
+    },
+    {
+      "type": "recap",
+      "heading": "Recap",
+      "items": [
+        {
+          "text": "Pod = your running containers",
+          "cue": "pods"
+        },
+        {
+          "text": "Deployment = keeps copies alive",
+          "cue": "deployments"
+        },
+        {
+          "text": "Service = one stable address",
+          "cue": "services"
+        }
+      ],
+      "narration": "Recap. Pods run containers, Deployments keep them alive, Services give one stable address."
+    }
+  ]
+}

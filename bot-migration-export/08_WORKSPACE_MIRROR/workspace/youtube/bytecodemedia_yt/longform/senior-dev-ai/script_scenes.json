@@ -1,0 +1,1577 @@
+{
+ "title": "How Senior Developers Use AI in 2026: 7 Rules",
+ "topic": "How senior developers use AI",
+ "category": "ai",
+ "cover_title": "DON'T TRUST IT",
+ "cover_kicker": "7 senior dev rules",
+ "scenes": [
+  {
+   "type": "code",
+   "heading": "AI wrote this. Spot the bug?",
+   "filename": "ai_draft.py",
+   "code": [
+    "# AI draft: \"paginate the users list\"",
+    "def paginate(items, page, size=10):",
+    "    start = page * size",
+    "    return items[start:start + size]",
+    "",
+    "users = list(range(1, 26))  # ids 1..25",
+    "first = paginate(users, page=1)",
+    "print(\"page 1 starts at id:\", first[0])"
+   ],
+   "output": [
+    "page 1 starts at id: 11"
+   ],
+   "output_bad": true,
+   "output_cue": "silently",
+   "type_end": 0.25,
+   "check": {
+    "run": true
+   },
+   "mood": "suspicious",
+   "badge": "!",
+   "marks": [
+    {
+     "line": 2,
+     "cue": "skips",
+     "kind": "bad",
+     "tag": "BUG"
+    }
+   ],
+   "narration": "You use AI to write code, but senior developers follow seven rules most people break. This function came straight from an AI. It looks clean, it runs, and it silently skips your first ten users. By rule three, you'll catch bugs like this with one line.",
+   "wb": {
+    "kind": "snippet",
+    "title": "AI WROTE THIS. SPOT THE BUG?",
+    "instant_title": true,
+    "mood": "suspicious",
+    "code_t0": 0.2,
+    "code": [
+     "def paginate(items, page, size=10):",
+     "    start = page * size",
+     "    return items[start:start + size]"
+    ],
+    "marks": [
+     {
+      "line": 1,
+      "style": "circle",
+      "color": "red",
+      "cue": "skips",
+      "label": "BUG!",
+      "label_x": 830,
+      "label_y": 372
+     }
+    ],
+    "stickies": [
+     {
+      "lines": [
+       "page 1 starts",
+       "at id 11 ?!"
+      ],
+      "color": "red",
+      "cue": "silently",
+      "x": 980,
+      "y": 560,
+      "w": 520,
+      "h": 220,
+      "x_mark": true
+     }
+    ],
+    "notes": [
+     {
+      "text": "your first 10 users: gone",
+      "cue": "first ten",
+      "x": 150,
+      "y": 640,
+      "size": 54
+     }
+    ]
+   }
+  },
+  {
+   "type": "title",
+   "headline": "7 RULES. REAL CODE.",
+   "highlight": "REAL CODE.",
+   "sub": "How senior developers use AI in 2026",
+   "mood": "happy",
+   "narration": "So here are the seven rules senior developers use with AI in twenty twenty-six, each one with real code. No hype. Just the habits that make AI faster without making you sloppy.",
+   "wb": {
+    "kind": "bigtext",
+    "kicker": "how senior devs use AI in 2026",
+    "big": "7 RULES",
+    "big_cue": "seven",
+    "color": "blue",
+    "sub": "real code. no hype.",
+    "sub_cue": "No hype",
+    "mood": "happy"
+   }
+  },
+  {
+   "type": "rule",
+   "n": 1,
+   "title": "AI drafts. You own the review.",
+   "highlight": "REVIEW.",
+   "mascot": [
+    1450,
+    250,
+    2.2
+   ],
+   "mood": "suspicious",
+   "badge": "?",
+   "narration": "Rule one. AI writes the first draft, but you own the review.",
+   "wb": {
+    "kind": "rule",
+    "n": 1,
+    "title": "AI drafts. You review.",
+    "highlight": "REVIEW.",
+    "robot": [
+     1680,
+     470,
+     1.55
+    ],
+    "mood": "suspicious"
+   }
+  },
+  {
+   "type": "code",
+   "heading": "Review it like a pull request",
+   "filename": "pager.py",
+   "code": [
+    "def paginate(items, page, size=10):",
+    "    if page < 1:",
+    "        raise ValueError(\"page starts at 1\")",
+    "    start = (page - 1) * size",
+    "    return items[start:start + size]",
+    "",
+    "users = list(range(1, 26))",
+    "p1 = paginate(users, 1)",
+    "print(\"page 1:\", p1[0], \"to\", p1[-1])",
+    "print(\"page 3:\", paginate(users, 3))"
+   ],
+   "output": [
+    "page 1: 1 to 10",
+    "page 3: [21, 22, 23, 24, 25]"
+   ],
+   "output_cue": "Now",
+   "check": {
+    "run": true
+   },
+   "marks": [
+    {
+     "line": 1,
+     "cue": "guard",
+     "kind": "good",
+     "tag": "GUARD",
+     "span": 2
+    },
+    {
+     "line": 3,
+     "cue": "subtracts",
+     "kind": "good",
+     "tag": "FIX"
+    },
+    {
+     "line": 8,
+     "cue": "Now page",
+     "kind": "info",
+     "span": 2
+    }
+   ],
+   "narration": "Read AI code like a pull request from a confident new hire. The draft assumed pages start at zero, but your product starts at one. So the review adds a guard for page zero, and subtracts one before slicing. Now page one starts at id one, and the last page is short, like it should be. If you can't explain every line, you can't merge it.",
+   "wb": {
+    "kind": "snippet",
+    "title": "REVIEW IT LIKE A PULL REQUEST",
+    "mood": "neutral",
+    "code": [
+     "if page < 1:",
+     "    raise ValueError(\"page starts at 1\")",
+     "start = (page - 1) * size"
+    ],
+    "marks": [
+     {
+      "line": 0,
+      "style": "underline",
+      "color": "green",
+      "cue": "guard",
+      "span": 2
+     },
+     {
+      "line": 2,
+      "style": "circle",
+      "color": "green",
+      "cue": "subtracts",
+      "sub": "(page - 1)",
+      "label": "the fix",
+      "label_x": 760,
+      "label_y": 560
+     }
+    ],
+    "stickies": [
+     {
+      "lines": [
+       "page 1 -> ids 1 to 10",
+       "page 3 -> 21..25"
+      ],
+      "color": "green",
+      "cue": "Now page",
+      "x": 1000,
+      "y": 500,
+      "w": 620,
+      "h": 200,
+      "check_mark": true
+     }
+    ],
+    "notes": [
+     {
+      "text": "can't explain it? don't merge it.",
+      "cue": "explain",
+      "x": 150,
+      "y": 740,
+      "size": 56,
+      "underline": true
+     }
+    ]
+   }
+  },
+  {
+   "type": "bullets",
+   "heading": "Your 4-point review pass",
+   "mood": "neutral",
+   "items": [
+    {
+     "text": "Edge cases: zero, empty, huge",
+     "cue": "edge"
+    },
+    {
+     "text": "What happens on errors",
+     "cue": "errors"
+    },
+    {
+     "text": "Names that match your domain",
+     "cue": "names"
+    },
+    {
+     "text": "Security: never trust input",
+     "cue": "security"
+    }
+   ],
+   "narration": "A quick review pass checks four things. Edge cases, like page zero or an empty list. What happens on errors. Whether the names match your domain. And security, because AI will happily write code that trusts user input.",
+   "wb": {
+    "kind": "list",
+    "title": "YOUR 4-POINT REVIEW PASS",
+    "mood": "neutral",
+    "items": [
+     {
+      "text": "Edge cases: page 0, empty list",
+      "cue": "Edge"
+     },
+     {
+      "text": "What happens on errors",
+      "cue": "errors"
+     },
+     {
+      "text": "Names match your domain",
+      "cue": "names"
+     },
+     {
+      "text": "Security: never trust user input",
+      "cue": "security",
+      "hi": true
+     }
+    ]
+   }
+  },
+  {
+   "type": "rule",
+   "n": 2,
+   "title": "Context, not wishes.",
+   "highlight": "CONTEXT,",
+   "mascot": [
+    1450,
+    250,
+    2.2
+   ],
+   "mood": "happy",
+   "narration": "Rule two. Give AI context, not wishes.",
+   "wb": {
+    "kind": "rule",
+    "n": 2,
+    "title": "Context, not wishes.",
+    "highlight": "CONTEXT,",
+    "robot": [
+     1680,
+     470,
+     1.55
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "type": "prompts",
+   "heading": "Same task, two prompts",
+   "mood": "neutral",
+   "left": {
+    "file": "",
+    "lines": [
+     "make this endpoint faster"
+    ],
+    "cue": "junior",
+    "result": "Generic advice",
+    "result_cue": "confident"
+   },
+   "right": {
+    "file": "",
+    "cue": "senior",
+    "lines": [
+     "Stack: FastAPI + Postgres 16",
+     "Problem: GET /orders slow under load",
+     "Attached: handler + EXPLAIN ANALYZE",
+     "Rule: no schema changes",
+     "Output: 2 options + trade-offs",
+     "Note: no code yet, plan first"
+    ],
+    "cues": [
+     "FastAPI",
+     "slow",
+     "handler",
+     "constraint",
+     "two",
+     "no code"
+    ],
+    "result": "A plan you can check",
+    "result_cue": "plan"
+   },
+   "narration": "A junior types: make this endpoint faster. A senior gives the stack, FastAPI and Postgres sixteen. The symptom: the orders endpoint is slow under load. The evidence: the handler and the explain analyze output. One constraint: no schema changes. And the output: two options with trade-offs, and no code yet. One prompt gets confident, generic advice. The other gets a plan you can check.",
+   "wb": {
+    "kind": "versus",
+    "title": "SAME TASK, TWO PROMPTS",
+    "robot": false,
+    "left": {
+     "head": "JUNIOR",
+     "cue": "junior",
+     "quote": "make this endpoint faster",
+     "quote_cue": "make",
+     "result": "generic advice",
+     "result_cue": "generic",
+     "result_y": 700
+    },
+    "right": {
+     "head": "SENIOR",
+     "cue": "senior",
+     "size": 48,
+     "rowh": 92,
+     "items": [
+      {
+       "text": "Stack: FastAPI + Postgres 16",
+       "cue": "FastAPI"
+      },
+      {
+       "text": "Symptom: /orders slow under load",
+       "cue": "symptom"
+      },
+      {
+       "text": "Evidence: handler + EXPLAIN",
+       "cue": "evidence"
+      },
+      {
+       "text": "Rule: no schema changes",
+       "cue": "constraint"
+      },
+      {
+       "text": "Output: 2 options, no code yet",
+       "cue": "output"
+      }
+     ],
+     "result": "a plan you can check",
+     "result_cue": "plan",
+     "result_y": 760
+    }
+   }
+  },
+  {
+   "type": "layers",
+   "heading": "The 4-part senior prompt",
+   "mood": "happy",
+   "layers": [
+    {
+     "label": "Context",
+     "desc": "Stack, versions, the real files",
+     "icon": "code",
+     "cue": "context"
+    },
+    {
+     "label": "Constraints",
+     "desc": "What must not change",
+     "icon": "lock",
+     "cue": "constraints"
+    },
+    {
+     "label": "Output format",
+     "desc": "Options, a diff, or tests",
+     "icon": "file",
+     "cue": "output"
+    },
+    {
+     "label": "Done when",
+     "desc": "How you will check it",
+     "icon": "check",
+     "cue": "done"
+    }
+   ],
+   "narration": "That's the pattern. Context: the stack, the versions, and the real files. Constraints: what must not change. Output format: options, a diff, or tests. And done when: how you'll check the answer. Vague prompts get vague code.",
+   "wb": {
+    "kind": "list",
+    "title": "THE 4-PART SENIOR PROMPT",
+    "mood": "happy",
+    "items": [
+     {
+      "text": "CONTEXT: stack, versions, real files",
+      "cue": "Context",
+      "mark": "num"
+     },
+     {
+      "text": "CONSTRAINTS: what must not change",
+      "cue": "Constraints",
+      "mark": "num"
+     },
+     {
+      "text": "OUTPUT: options, a diff, or tests",
+      "cue": "Output",
+      "mark": "num"
+     },
+     {
+      "text": "DONE WHEN: how you'll check it",
+      "cue": "done",
+      "mark": "num",
+      "hi": true
+     }
+    ]
+   }
+  },
+  {
+   "type": "rule",
+   "n": 3,
+   "title": "Tests first. Code second.",
+   "highlight": "TESTS",
+   "mascot": [
+    1450,
+    250,
+    2.2
+   ],
+   "mood": "happy",
+   "badge": "✓",
+   "narration": "Rule three. Make AI write the tests first.",
+   "wb": {
+    "kind": "rule",
+    "n": 3,
+    "title": "Tests first. Code second.",
+    "highlight": "TESTS",
+    "robot": [
+     1680,
+     470,
+     1.55
+    ],
+    "mood": "happy"
+   }
+  },
+  {
+   "type": "code",
+   "heading": "Tests from the spec, not the code",
+   "filename": "test_paginate.py",
+   "code": [
+    "import pytest",
+    "from pager import paginate",
+    "",
+    "USERS = list(range(1, 26))",
+    "",
+    "def test_first_page_starts_at_one():",
+    "    assert paginate(USERS, 1)[0] == 1",
+    "",
+    "def test_last_page_is_partial():",
+    "    assert paginate(USERS, 3) == [21, 22, 23, 24, 25]",
+    "",
+    "def test_page_zero_is_rejected():",
+    "    with pytest.raises(ValueError):",
+    "        paginate(USERS, 0)"
+   ],
+   "illustrative": true,
+   "type_end": 0.28,
+   "marks": [
+    {
+     "line": 5,
+     "cue": "first page",
+     "kind": "info",
+     "tag": "PAGE 1",
+     "span": 2
+    },
+    {
+     "line": 8,
+     "cue": "last page",
+     "kind": "info",
+     "tag": "PARTIAL",
+     "span": 2
+    },
+    {
+     "line": 11,
+     "cue": "zero",
+     "kind": "info",
+     "tag": "PAGE 0",
+     "span": 3
+    }
+   ],
+   "narration": "Before any implementation, ask AI for tests from the spec, then read them. Three tests: the first page starts at id one, the last page holds only five users, and page zero raises a value error. Tests are short, so you can actually check them. That's where your judgment goes.",
+   "wb": {
+    "kind": "snippet",
+    "title": "TESTS FROM THE SPEC",
+    "mood": "neutral",
+    "size": 54,
+    "code": [
+     "assert paginate(USERS, 1)[0] == 1",
+     "assert paginate(USERS, 3) == [21, 22, 23, 24, 25]",
+     "with pytest.raises(ValueError): paginate(USERS, 0)"
+    ],
+    "marks": [
+     {
+      "line": 0,
+      "style": "highlight",
+      "cue": "first page"
+     },
+     {
+      "line": 1,
+      "style": "highlight",
+      "cue": "last page"
+     },
+     {
+      "line": 2,
+      "style": "highlight",
+      "cue": "zero"
+     }
+    ],
+    "notes": [
+     {
+      "text": "short = you can actually check them",
+      "cue": "short",
+      "x": 150,
+      "y": 640,
+      "size": 56,
+      "color": "green",
+      "underline": true
+     }
+    ]
+   }
+  },
+  {
+   "type": "terminal",
+   "heading": "Draft fails. Review passes.",
+   "title": "bash",
+   "lines": [
+    {
+     "cmd": "pytest -q   # AI draft",
+     "cue": "Run"
+    },
+    {
+     "out": "FAILED test_paginate.py::test_first_page_starts_at_one - assert 11 == 1",
+     "err": true
+    },
+    {
+     "out": "FAILED test_paginate.py::test_last_page_is_partial - assert [] == [21, 22, 23...",
+     "err": true
+    },
+    {
+     "out": "FAILED test_paginate.py::test_page_zero_is_rejected - Failed: DID NOT RAISE V...",
+     "err": true
+    },
+    {
+     "out": "3 failed in 0.02s",
+     "err": true
+    },
+    {
+     "cmd": "pytest -q   # reviewed version",
+     "cue": "reviewed"
+    },
+    {
+     "out": "...                                                     [100%]"
+    },
+    {
+     "out": "3 passed in 0.01s",
+     "ok": true
+    }
+   ],
+   "mood": "shock",
+   "narration": "Run them against the AI draft, and all three fail. Assert eleven equals one. That's the bug from the start of this video, caught in one line. Run them against the reviewed version, and all three pass.",
+   "wb": {
+    "kind": "snippet",
+    "title": "$ pytest -q",
+    "mood": "shock",
+    "code": [],
+    "robot": [
+     1730,
+     560,
+     1.0
+    ],
+    "stickies": [
+     {
+      "lines": [
+       "AI DRAFT",
+       "3 failed",
+       "assert 11 == 1"
+      ],
+      "color": "red",
+      "cue": "fail",
+      "x": 160,
+      "y": 280,
+      "w": 600,
+      "h": 330,
+      "x_mark": true,
+      "size": 60
+     },
+     {
+      "lines": [
+       "REVIEWED",
+       "3 passed"
+      ],
+      "color": "green",
+      "cue": "pass",
+      "x": 900,
+      "y": 300,
+      "w": 560,
+      "h": 300,
+      "check_mark": true,
+      "size": 64
+     }
+    ],
+    "notes": [
+     {
+      "text": "the bug from the start, caught in one line",
+      "cue": "caught",
+      "x": 150,
+      "y": 720,
+      "size": 50
+     }
+    ]
+   }
+  },
+  {
+   "type": "rule",
+   "n": 4,
+   "title": "No secrets. No prod data.",
+   "highlight": "SECRETS.",
+   "mascot": [
+    1450,
+    250,
+    2.2
+   ],
+   "mood": "shock",
+   "badge": "!",
+   "narration": "Rule four. Never paste secrets or production data into a prompt.",
+   "wb": {
+    "kind": "rule",
+    "n": 4,
+    "title": "No secrets. No prod data.",
+    "highlight": "SECRETS.",
+    "robot": [
+     1680,
+     470,
+     1.55
+    ],
+    "mood": "shock"
+   }
+  },
+  {
+   "type": "compare",
+   "heading": "What goes in the chat box",
+   "mood": "suspicious",
+   "left": {
+    "title": "Never paste",
+    "points": [
+     {
+      "text": "API keys and tokens",
+      "cue": "keys"
+     },
+     {
+      "text": ".env files",
+      "cue": "env"
+     },
+     {
+      "text": "Customer emails, PII",
+      "cue": "customer"
+     },
+     {
+      "text": "Production DB dumps",
+      "cue": "dump"
+     }
+    ]
+   },
+   "right": {
+    "title": "Paste instead",
+    "points": [
+     {
+      "text": "Redacted logs",
+      "cue": "redacted"
+     },
+     {
+      "text": "Fake sample rows",
+      "cue": "fake"
+     },
+     {
+      "text": "The schema, not data",
+      "cue": "schema"
+     },
+     {
+      "text": "Error + stack trace",
+      "cue": "stack"
+     }
+    ]
+   },
+   "narration": "Keys, tokens, and env files don't belong in a chat box. Neither do customer emails, or a dump of your production database. OWASP's top ten for LLM apps lists sensitive information disclosure as a core risk. Paste redacted logs, fake sample rows, the schema instead of the data, and the error with its stack trace.",
+   "wb": {
+    "kind": "versus",
+    "title": "WHAT GOES IN THE CHAT BOX",
+    "robot": false,
+    "left": {
+     "head": "NEVER PASTE",
+     "cue": "Keys",
+     "items": [
+      {
+       "text": "API keys and tokens",
+       "cue": "Keys"
+      },
+      {
+       "text": ".env files",
+       "cue": "env"
+      },
+      {
+       "text": "customer emails, PII",
+       "cue": "customer"
+      },
+      {
+       "text": "production DB dumps",
+       "cue": "dump"
+      }
+     ]
+    },
+    "right": {
+     "head": "PASTE INSTEAD",
+     "cue": "Paste",
+     "items": [
+      {
+       "text": "redacted logs",
+       "cue": "redacted"
+      },
+      {
+       "text": "fake sample rows",
+       "cue": "fake"
+      },
+      {
+       "text": "the schema, not the data",
+       "cue": "schema"
+      },
+      {
+       "text": "error + stack trace",
+       "cue": "stack"
+      }
+     ]
+    },
+    "footnote": {
+     "text": "OWASP Top 10 for LLM apps: sensitive information disclosure",
+     "cue": "OWASP",
+     "y": 760
+    }
+   }
+  },
+  {
+   "type": "code",
+   "heading": "Redact before you paste",
+   "filename": "redact.py",
+   "code": [
+    "import re",
+    "",
+    "KEY = r\"sk_live_\\w+\"",
+    "EMAIL = r\"[\\w.+-]+@[\\w-]+\\.\\w+\"",
+    "",
+    "def redact(text):",
+    "    text = re.sub(KEY, \"[API_KEY]\", text)",
+    "    return re.sub(EMAIL, \"[EMAIL]\", text)",
+    "",
+    "log = \"charge failed sk_live_9f2Kx ana@shop.io\"",
+    "print(redact(log))"
+   ],
+   "output": [
+    "charge failed [API_KEY] [EMAIL]"
+   ],
+   "highlight_output": [
+    "[API_KEY]"
+   ],
+   "output_cue": "still",
+   "check": {
+    "run": true
+   },
+   "marks": [
+    {
+     "line": 2,
+     "cue": "live",
+     "kind": "bad",
+     "tag": "KEYS"
+    },
+    {
+     "line": 3,
+     "cue": "email",
+     "kind": "bad",
+     "tag": "EMAILS"
+    },
+    {
+     "line": 9,
+     "cue": "leaves",
+     "kind": "info"
+    }
+   ],
+   "narration": "Better yet, automate it. A tiny redact function masks anything that looks like a live API key, then any email address, before the log leaves your machine. The AI still sees the error. It never sees the secret. And use the AI tool your company approved, because that's where the data policy lives.",
+   "wb": {
+    "kind": "snippet",
+    "title": "REDACT BEFORE YOU PASTE",
+    "mood": "suspicious",
+    "size": 52,
+    "code": [
+     "def redact(text):",
+     "    text = re.sub(r\"sk_live_\\w+\", \"[API_KEY]\", text)",
+     "    return re.sub(r\"\\S+@\\S+\", \"[EMAIL]\", text)"
+    ],
+    "marks": [
+     {
+      "line": 1,
+      "style": "circle",
+      "color": "red",
+      "cue": "live",
+      "sub": "sk_live_"
+     },
+     {
+      "line": 2,
+      "style": "circle",
+      "color": "red",
+      "cue": "email",
+      "sub": "@"
+     }
+    ],
+    "stickies": [
+     {
+      "lines": [
+       "before:",
+       "...sk_live_9f2Kx ana@shop.io"
+      ],
+      "color": "yellow",
+      "cue": "leaves",
+      "x": 150,
+      "y": 600,
+      "w": 640,
+      "h": 190,
+      "size": 40
+     },
+     {
+      "lines": [
+       "AI sees:",
+       "[API_KEY] [EMAIL]"
+      ],
+      "color": "green",
+      "cue": "still",
+      "x": 900,
+      "y": 600,
+      "w": 560,
+      "h": 190,
+      "check_mark": true,
+      "size": 44
+     }
+    ]
+   }
+  },
+  {
+   "type": "rule",
+   "n": 5,
+   "title": "Let it read code for you.",
+   "highlight": "READ",
+   "mascot": [
+    1450,
+    250,
+    2.2
+   ],
+   "mood": "wink",
+   "narration": "Rule five. Use AI to read unfamiliar code, not just to write it.",
+   "wb": {
+    "kind": "rule",
+    "n": 5,
+    "title": "Let it read code.",
+    "highlight": "READ",
+    "robot": [
+     1680,
+     470,
+     1.55
+    ],
+    "mood": "wink"
+   }
+  },
+  {
+   "type": "steps",
+   "heading": "The code-reading prompt",
+   "mood": "happy",
+   "steps": [
+    {
+     "label": "Explain it line by line",
+     "desc": "Plain English, no summary",
+     "cue": "explain"
+    },
+    {
+     "label": "List the side effects",
+     "desc": "Writes, network calls, global state",
+     "cue": "side"
+    },
+    {
+     "label": "Name inputs that break it",
+     "desc": "Edge cases first",
+     "cue": "inputs"
+    },
+    {
+     "label": "Prove it with one run",
+     "desc": "Trust output, not prose",
+     "cue": "prove"
+    }
+   ],
+   "narration": "When you inherit a legacy file, ask for three things. Explain it line by line. List the side effects, like writes, network calls, or global state. And name the inputs that break it. Then prove the claim yourself with one quick run.",
+   "wb": {
+    "kind": "list",
+    "title": "THE CODE-READING PROMPT",
+    "mood": "happy",
+    "items": [
+     {
+      "text": "Explain it line by line",
+      "cue": "Explain",
+      "mark": "num"
+     },
+     {
+      "text": "List the side effects",
+      "cue": "side",
+      "mark": "num"
+     },
+     {
+      "text": "Name inputs that break it",
+      "cue": "inputs",
+      "mark": "num"
+     },
+     {
+      "text": "Prove it with one run",
+      "cue": "prove",
+      "mark": "num",
+      "hi": true
+     }
+    ]
+   }
+  },
+  {
+   "type": "code",
+   "heading": "Legacy one-liner, explained",
+   "filename": "legacy_utils.py",
+   "code": [
+    "def bucket(xs):",
+    "    return {k: [x for x in xs if x[0] == k]",
+    "            for k in {x[0] for x in xs}}",
+    "",
+    "# AI: \"groups strings by first letter,",
+    "#      and crashes on an empty string\"",
+    "try:",
+    "    bucket([\"api\", \"app\", \"\"])",
+    "except IndexError as e:",
+    "    print(\"IndexError:\", e)"
+   ],
+   "output": [
+    "IndexError: string index out of range"
+   ],
+   "output_bad": true,
+   "output_cue": "index error",
+   "check": {
+    "run": true
+   },
+   "marks": [
+    {
+     "line": 1,
+     "cue": "first letter",
+     "kind": "info",
+     "tag": "x[0]",
+     "span": 2
+    },
+    {
+     "line": 7,
+     "cue": "Call",
+     "kind": "bad",
+     "span": 1
+    }
+   ],
+   "narration": "Here's a cryptic one-liner from an old utils file. The AI says it groups strings by their first letter, and that it crashes on an empty string. Don't take its word for it. Call it with an empty string, and you get an index error. Now you understand the code, and you found a real bug.",
+   "wb": {
+    "kind": "snippet",
+    "title": "A CRYPTIC LEGACY ONE-LINER",
+    "mood": "suspicious",
+    "size": 54,
+    "code": [
+     "def bucket(xs):",
+     "    return {k: [x for x in xs if x[0] == k]",
+     "            for k in {x[0] for x in xs}}"
+    ],
+    "marks": [
+     {
+      "line": 1,
+      "style": "circle",
+      "color": "red",
+      "cue": "first letter",
+      "sub": "x[0]"
+     }
+    ],
+    "bubble": {
+     "cue": "AI says",
+     "x0": 830,
+     "y0": 640,
+     "x1": 1480,
+     "y1": 790,
+     "tail_x": 1430,
+     "tail_to": [
+      1620,
+      700
+     ],
+     "lines": [
+      "groups by first letter,",
+      "crashes on '' "
+     ],
+     "size": 42
+    },
+    "stickies": [
+     {
+      "lines": [
+       "bucket(['api', ''])",
+       "IndexError!"
+      ],
+      "color": "red",
+      "cue": "index error",
+      "x": 150,
+      "y": 610,
+      "w": 600,
+      "h": 200,
+      "x_mark": true
+     }
+    ]
+   }
+  },
+  {
+   "type": "rule",
+   "n": 6,
+   "title": "Verify with tools, not vibes.",
+   "highlight": "VERIFY",
+   "mascot": [
+    1450,
+    250,
+    2.2
+   ],
+   "mood": "suspicious",
+   "badge": "?",
+   "narration": "Rule six. Verify with the compiler, the tests, and the docs.",
+   "wb": {
+    "kind": "rule",
+    "n": 6,
+    "title": "Verify with tools, not vibes.",
+    "highlight": "VERIFY",
+    "robot": [
+     1680,
+     470,
+     1.55
+    ],
+    "mood": "suspicious"
+   }
+  },
+  {
+   "type": "terminal",
+   "heading": "AI invented an argument",
+   "title": "bash",
+   "lines": [
+    {
+     "cmd": "cat fetch.py",
+     "cue": "Here"
+    },
+    {
+     "out": "import requests"
+    },
+    {
+     "out": "url = \"https://api.example.com/orders\""
+    },
+    {
+     "out": "r = requests.get(url, retries=3)",
+     "err": true
+    },
+    {
+     "cmd": "python fetch.py",
+     "cue": "Run"
+    },
+    {
+     "out": "Traceback (most recent call last):"
+    },
+    {
+     "out": "  ..."
+    },
+    {
+     "out": "TypeError: Session.request() got an unexpected keyword argument 'retries'",
+     "err": true
+    }
+   ],
+   "mood": "shock",
+   "narration": "AI often invents APIs that sound right. Here, it passes retries equals three to requests dot get. That argument doesn't exist. Run it, and Python tells you immediately: unexpected keyword argument, retries. One run beats a confident paragraph.",
+   "wb": {
+    "kind": "snippet",
+    "title": "AI INVENTED AN ARGUMENT",
+    "mood": "shock",
+    "size": 66,
+    "y": 320,
+    "code": [
+     "r = requests.get(url, retries=3)"
+    ],
+    "marks": [
+     {
+      "line": 0,
+      "style": "circle",
+      "color": "red",
+      "cue": "retries",
+      "sub": "retries=3",
+      "label": "doesn't exist!",
+      "label_x": 900,
+      "label_y": 470,
+      "arrow": false
+     }
+    ],
+    "stickies": [
+     {
+      "lines": [
+       "TypeError: unexpected",
+       "keyword argument 'retries'"
+      ],
+      "color": "red",
+      "cue": "unexpected",
+      "x": 150,
+      "y": 560,
+      "w": 700,
+      "h": 200,
+      "x_mark": true,
+      "size": 42
+     }
+    ],
+    "notes": [
+     {
+      "text": "one run beats a confident paragraph",
+      "cue": "beats",
+      "x": 150,
+      "y": 790,
+      "size": 46,
+      "color": "green"
+     }
+    ]
+   }
+  },
+  {
+   "type": "code",
+   "heading": "The real fix, from the docs",
+   "filename": "fetch.py",
+   "code": [
+    "import requests",
+    "from requests.adapters import HTTPAdapter",
+    "from urllib3.util import Retry",
+    "",
+    "s = requests.Session()",
+    "retry = Retry(total=3, backoff_factor=0.5,",
+    "              status_forcelist=[502, 503, 504])",
+    "s.mount(\"https://\", HTTPAdapter(max_retries=retry))",
+    "print(s.adapters[\"https://\"].max_retries.total)"
+   ],
+   "output": [
+    "3"
+   ],
+   "output_cue": "prints",
+   "check": {
+    "interp": "/usr/bin/python3"
+   },
+   "marks": [
+    {
+     "line": 2,
+     "cue": "urllib3",
+     "kind": "info",
+     "tag": "DOCS"
+    },
+    {
+     "line": 5,
+     "cue": "build",
+     "kind": "good",
+     "span": 2
+    },
+    {
+     "line": 7,
+     "cue": "mount",
+     "kind": "good",
+     "tag": "MOUNT"
+    }
+   ],
+   "narration": "The real fix is in the requests and urllib3 docs. Create a session, then build a Retry with a total of three, a back-off, and the status codes worth retrying. Mount it on an HTTP adapter. Now the session really retries, and the check prints three.",
+   "wb": {
+    "kind": "snippet",
+    "title": "THE REAL FIX (FROM THE DOCS)",
+    "mood": "happy",
+    "size": 50,
+    "code": [
+     "s = requests.Session()",
+     "retry = Retry(total=3, backoff_factor=0.5,",
+     "              status_forcelist=[502, 503, 504])",
+     "s.mount(\"https://\", HTTPAdapter(max_retries=retry))"
+    ],
+    "marks": [
+     {
+      "line": 1,
+      "style": "underline",
+      "color": "green",
+      "cue": "build",
+      "span": 2
+     },
+     {
+      "line": 3,
+      "style": "circle",
+      "color": "green",
+      "cue": "Mount",
+      "sub": "s.mount"
+     }
+    ],
+    "stickies": [
+     {
+      "lines": [
+       "max_retries.total",
+       "-> 3"
+      ],
+      "color": "green",
+      "cue": "prints",
+      "x": 1000,
+      "y": 610,
+      "w": 480,
+      "h": 190,
+      "check_mark": true
+     }
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "heading": "Before you trust an answer",
+   "mood": "neutral",
+   "nodes": [
+    {
+     "label": "AI answer",
+     "icon": "code",
+     "cue": "answer"
+    },
+    {
+     "label": "Type check",
+     "icon": "gear",
+     "cue": "type"
+    },
+    {
+     "label": "Tests",
+     "icon": "check",
+     "cue": "tests"
+    },
+    {
+     "label": "Docs",
+     "icon": "file",
+     "cue": "docs"
+    },
+    {
+     "label": "Registry",
+     "icon": "shield",
+     "cue": "package"
+    }
+   ],
+   "narration": "So every answer goes through the same gates: the type checker, your tests, and the official docs. Packages too. A USENIX Security twenty twenty-five study found nearly one in five package names suggested by code models didn't exist, and attackers can register those names. Check that a package is real before you install it.",
+   "wb": {
+    "kind": "flow",
+    "title": "BEFORE YOU TRUST AN ANSWER",
+    "robot": false,
+    "nodes": [
+     {
+      "label": "AI answer",
+      "glyph": "?",
+      "cue": "answer"
+     },
+     {
+      "label": "Type check",
+      "glyph": "T",
+      "cue": "type"
+     },
+     {
+      "label": "Your tests",
+      "glyph": "OK",
+      "cue": "tests"
+     },
+     {
+      "label": "Official docs",
+      "glyph": "DOC",
+      "cue": "docs"
+     },
+     {
+      "label": "Package is real?",
+      "glyph": "PKG",
+      "cue": "Packages"
+     }
+    ],
+    "circle_last": true,
+    "circle_cue": "Packages",
+    "notes": [
+     {
+      "text": "~1 in 5 suggested packages didn't exist",
+      "cue": "nearly",
+      "y": 650,
+      "size": 58
+     },
+     {
+      "text": "(USENIX Security 2025 study)",
+      "cue": "USENIX",
+      "y": 740,
+      "size": 40,
+      "marker": false,
+      "color": "ink"
+     }
+    ]
+   }
+  },
+  {
+   "type": "rule",
+   "n": 7,
+   "title": "Know when to skip AI.",
+   "highlight": "SKIP",
+   "mascot": [
+    1450,
+    250,
+    2.2
+   ],
+   "mood": "neutral",
+   "narration": "Rule seven. Know when not to use AI at all.",
+   "wb": {
+    "kind": "rule",
+    "n": 7,
+    "title": "Know when to skip AI.",
+    "highlight": "SKIP",
+    "robot": [
+     1680,
+     470,
+     1.55
+    ],
+    "mood": "neutral"
+   }
+  },
+  {
+   "type": "compare",
+   "heading": "Keep it vs hand it off",
+   "mood": "wink",
+   "left": {
+    "title": "Keep it yourself",
+    "points": [
+     {
+      "text": "Auth and crypto choices",
+      "cue": "authentication"
+     },
+     {
+      "text": "Incident root cause",
+      "cue": "root"
+     },
+     {
+      "text": "Code you can't verify",
+      "cue": "verify"
+     },
+     {
+      "text": "Basics you're learning",
+      "cue": "basics"
+     }
+    ]
+   },
+   "right": {
+    "title": "Great AI jobs",
+    "points": [
+     {
+      "text": "Boilerplate, test scaffolds",
+      "cue": "boilerplate"
+     },
+     {
+      "text": "Explaining legacy code",
+      "cue": "explaining"
+     },
+     {
+      "text": "Regex and SQL drafts",
+      "cue": "regex"
+     },
+     {
+      "text": "Docs and commit messages",
+      "cue": "docs"
+     }
+    ]
+   },
+   "narration": "Keep the high-stakes calls: authentication and crypto choices, the root cause of an incident, and any code you can't verify. And if you're still learning the basics, write them yourself first. Hand AI the boring parts: boilerplate, test scaffolds, explaining legacy code, regex and SQL drafts, docs and commit messages.",
+   "wb": {
+    "kind": "versus",
+    "title": "KEEP IT vs HAND IT OFF",
+    "robot": false,
+    "left": {
+     "head": "KEEP IT",
+     "cue": "Keep",
+     "items": [
+      {
+       "text": "auth and crypto choices",
+       "cue": "authentication"
+      },
+      {
+       "text": "incident root cause",
+       "cue": "root"
+      },
+      {
+       "text": "code you can't verify",
+       "cue": "verify"
+      },
+      {
+       "text": "basics you're learning",
+       "cue": "basics"
+      }
+     ]
+    },
+    "right": {
+     "head": "GIVE TO AI",
+     "cue": "Hand",
+     "items": [
+      {
+       "text": "boilerplate, test scaffolds",
+       "cue": "boilerplate"
+      },
+      {
+       "text": "explaining legacy code",
+       "cue": "explaining"
+      },
+      {
+       "text": "regex and SQL drafts",
+       "cue": "regex"
+      },
+      {
+       "text": "docs and commit messages",
+       "cue": "docs"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "type": "board",
+   "heading": "The 7 rules",
+   "mood": "happy",
+   "items": [
+    {
+     "text": "AI drafts, you review",
+     "cue": "drafts"
+    },
+    {
+     "text": "Context, not wishes",
+     "cue": "context"
+    },
+    {
+     "text": "Tests first",
+     "cue": "tests"
+    },
+    {
+     "text": "No secrets, no prod data",
+     "cue": "secrets"
+    },
+    {
+     "text": "Let it read code",
+     "cue": "read"
+    },
+    {
+     "text": "Verify with tools",
+     "cue": "verify"
+    },
+    {
+     "text": "Know when to skip it",
+     "cue": "skip"
+    }
+   ],
+   "narration": "So, the seven rules. AI drafts, you review. Context, not wishes. Tests first. No secrets, no production data. Let it read code. Verify with tools. And know when to skip it.",
+   "wb": {
+    "kind": "list",
+    "title": "THE 7 RULES",
+    "mood": "happy",
+    "robot": false,
+    "y": 260,
+    "items": [
+     {
+      "text": "AI drafts, you review",
+      "cue": "drafts",
+      "mark": "num"
+     },
+     {
+      "text": "Context, not wishes",
+      "cue": "Context",
+      "mark": "num"
+     },
+     {
+      "text": "Tests first",
+      "cue": "Tests",
+      "mark": "num"
+     },
+     {
+      "text": "No secrets, no prod data",
+      "cue": "secrets",
+      "mark": "num"
+     },
+     {
+      "text": "Let it read code",
+      "cue": "read",
+      "mark": "num"
+     },
+     {
+      "text": "Verify with tools",
+      "cue": "Verify",
+      "mark": "num"
+     },
+     {
+      "text": "Know when to skip it",
+      "cue": "skip",
+      "mark": "num",
+      "hi": true
+     }
+    ]
+   }
+  },
+  {
+   "type": "endcard",
+   "lines": [
+    "Which rule do you",
+    "break the most?"
+   ],
+   "sub": "Drop the number in the comments",
+   "mascot": [
+    880,
+    610,
+    1.15
+   ],
+   "mood": "happy",
+   "wave_arm": true,
+   "tail": 6.0,
+   "narration": "Which rule do you break the most? Tell me the number in the comments. And if you want to see AI used the right way on a real tool, the next video on screen walks through one, with real code.",
+   "wb": {
+    "kind": "end",
+    "lines": [
+     "Which rule do you",
+     "break the most?"
+    ],
+    "sub": "comment the number",
+    "robot": [
+     870,
+     610,
+     1.0
+    ],
+    "mood": "happy",
+    "wave": true
+   }
+  }
+ ]
+}

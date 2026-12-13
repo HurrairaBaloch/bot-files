@@ -1,0 +1,20 @@
+{
+ "slot": "2026-10-28 10:00 PKT ig_10:00 (Instagram only)",
+ "title": "Linux folders finally make sense: what /etc, /bin, /home and /var actually hold",
+ "hooks": "5 scored hook variants (score /100: problem-first, concrete output at 0s, <=10 words, curiosity, beginner-relatable)\n1. [specific problem callout] \"Linux has no settings folder. Settings live in /etc.\" + frame0 bash: cd: /settings: No such file or directory \u2014 88  <- PICKED (5-word first sentence)\n2. [curiosity gap] \"Why are Linux folders named bin and etc?\" \u2014 79\n3. [outcome preview] \"Read any Linux server in 45 seconds.\" \u2014 74\n4. [negative contrast] \"Stop guessing where Linux keeps things.\" \u2014 71\n5. [title-only] \"Linux folders explained.\" \u2014 50 (no broken output)\n",
+ "code": [
+  [
+   "sandbox/demo.sh",
+   "code_demo.sh"
+  ],
+  [
+   "sandbox/run_output.txt",
+   "code_run_output.txt"
+  ],
+  [
+   "sources.txt",
+   "sources.txt"
+  ]
+ ],
+ "notes": "Type: {Tech} in Plain English (bank rank 1). neon_motion v3; yellow lead + cyan/lime/pink/orange/violet city-map palette (prev IG 10-27 lime/green/violet/cyan), synth_pulse_118bpm music (prev IG marimba_bounce, prev FB quiz_pizzicato). Opener = LINUX topic tile + real bash error ($ cd /settings -> No such file or directory) + NO /settings FOLDER (shakes 1.5s) + 'settings live in /etc' at frame 0. Try-it terminal 'ls /' (real top-level names); city-map analogy (5 buildings); growing numbered diagram /bin -> /etc -> /home -> /var -> /tmp; fix terminal (cd /etc && pwd, ls -d /var/log) + SETTINGS /etc / ERRORS /var/log; 3-chip recap; one-word CTA. FHS 3.0 facts only, no distro-specific claims. YT https://youtu.be/EQ4_VQ7Ktyc (oEmbed ByteCode Media 'What Happens When You Type a URL? Finally Makes Sense'; no Linux long video exists, closest systems-fundamentals match)."
+}

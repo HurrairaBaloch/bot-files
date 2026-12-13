@@ -1,0 +1,25 @@
+{
+  "id": "garbage-collection",
+  "title": "How Garbage Collection Works",
+  "category": "HOW IT WORKS",
+  "short": "GC",
+  "theme": "mint",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "gap_s": 0.25,
+  "scenes": [
+    { "id": "hook", "text": "Interviewer asked: how does Java's *garbage collection* pause for under *1 millisecond*?" },
+    { "id": "problem", "text": "Every time your code makes an object, like a user or a list, it takes a little *memory*. Your app makes *millions* of them. If nobody cleans up, memory fills up, and the app *crashes*." },
+    { "id": "question", "text": "So who throws out the objects you stopped using? Let's build it." },
+    { "id": "step1", "text": "Step one. Think of a *restaurant*. A *waiter* clears a table only when nobody is sitting there. Garbage collection works the same way. Memory is the room, and objects are the tables. An object is *garbage* when your code can't *reach* it anymore." },
+    { "id": "step2", "text": "Step two. *Mark*. The collector starts from the *roots*. Roots are things your code is using right now, like local variables. It follows every *reference*, like an arrow, and marks each object it reaches as *alive*." },
+    { "id": "step3", "text": "Step three. *Sweep*. Any object that is *not marked* can never be used again. So the collector frees its memory. Even two objects that point at each other get freed, if nothing else reaches them." },
+    { "id": "twist", "text": "But wait. To mark safely, old collectors had to *stop* your whole app. That's called a *stop-the-world* pause. On big apps, it could take *seconds*." },
+    { "id": "step4", "text": "Step four. *Generations*. Most objects *die young*. So the collector checks the *young* area often, and the *old* area rarely. Modern Java collectors also do most of the work *while your app runs*. And that's how garbage collection pauses for under *1 millisecond*." },
+    { "id": "save", "text": "*Save* this for your next *interview*." },
+    { "id": "recap", "text": "So, objects your code can't *reach* are garbage. The collector *marks* everything it can reach from the *roots*, *sweeps* the rest, and checks *young* objects most often. Four steps, and that's garbage collection." },
+    { "id": "edge", "text": "Now the edge case. Your app keeps adding objects to a *list* and never removes them. The collector can't free them. *Comment* what this bug is called." },
+    { "id": "cta", "text": "Could you explain *garbage collection* in an interview? *Comment* below, and *follow* for more." }
+  ]
+}

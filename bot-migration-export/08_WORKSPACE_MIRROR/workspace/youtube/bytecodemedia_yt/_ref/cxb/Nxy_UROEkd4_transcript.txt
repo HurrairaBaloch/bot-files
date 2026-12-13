@@ -1,0 +1,94 @@
+[   0.0] If you've ever started learning to code,
+[   1.9] you've probablyotiation a long list of,
+[   5.0] variables, data types, functions, objects, arrays,
+[   9.7] compilers, interpreters, client side, server side.
+[  14.2] Each tutorial explains one of them.
+[  16.5] Very few show you how they connect.
+[  18.9] So instead of explaining them one by one,
+[  21.4] let's build one small app together.
+[  23.6] Each idea will show up at the moment we actually need it.
+[  26.9] Let's say we're building an ordering app for a coffee shop.
+[  30.0] A customer picks a latte, chooses two of them,
+[  32.6] and taps pay.
+[  34.0] But before we write any code,
+[  35.8] there's a more basic question.
+[  37.6] Why do programming languages exist at all?
+[  40.4] Your computer only understands one thing, machine code.
+[  44.4] Long patterns of ones and zeros
+[  46.3] that tell the processor exactly what to do.
+[  49.1] You could, in theory, write our coffee app in ones and zeros.
+[  53.1] But think about what that would mean.
+[  55.0] Thousands of lines of digits, no names, no words.
+[  59.0] And if one digit is wrong somewhere,
+[  61.0] it would be very hard to find.
+[  63.1] So programming languages were not made for the computer.
+[  66.4] They were made for us.
+[  68.2] A programming language lets you write instructions
+[  70.4] that a person can read,
+[  72.0] something like total equals price times quantity.
+[  75.4] Then a separate tool turns those instructions
+[  78.0] into machine code the computer can run.
+[  80.5] We'll come back to that tool later.
+[  82.4] For now, the important thing to remember is this.
+[  85.3] The language is for the human.
+[  87.2] The machine code is for the computer.
+[  89.4] Something has to translate between them.
+[  91.8] Every language also has its own rules
+[  93.8] for how you write things,
+[  95.4] which words it understands,
+[  96.9] where the parentheses go, how a line ends.
+[  99.8] Those rules are called syntax.
+[ 102.2] Syntax is just the grammar of that language.
+[ 105.0] Python has its syntax, Java has its syntax,
+[ 108.3] Java script has its syntax.
+[ 110.5] The ideas underneath are mostly the same.
+[ 113.1] The way you write them is different.
+[ 115.4] Now, let's start building.
+[ 117.4] The first thing our app has to deal with is data.
+[ 120.3] The drink name is latte.
+[ 122.1] The price is $4.50.
+[ 124.2] The quantity is two.
+[ 125.8] And is the order paid yet?
+[ 127.8] No.
+[ 128.8] These are not all the same kind of value,
+[ 131.1] and the computer cares about that difference.
+[ 133.7] These basic kinds of values are called primitive data types.
+[ 137.4] They're the simplest kinds of data every language gives you.
+[ 140.5] A string is text. Noticed is a string.
+[ 144.1] In most languages, text inside quotes is a string.
+[ 147.6] An integer is a whole number with no decimal point.
+[ 151.0] The quantity, two, is an integer.
+[ 153.6] A float is a number with a decimal point.
+[ 156.2] The price, $4.50, is a float.
+[ 158.6] And a boolean is either true or false, nothing else.
+[ 162.8] Is the order paid is a good example of a boolean.
+[ 166.0] An order can't be half paid.
+[ 168.2] Here is a common beginner mistake.
+[ 170.3] If you write the number two inside quotes,
+[ 173.0] it's not a number anymore.
+[ 174.4] It's text.
+[ 175.5] It just shows the character two.
+[ 177.8] Try to add it to another number,
+[ 179.2] and some languages give you an error.
+[ 181.4] Others give you a very strange result.
+[ 183.9] Prices have their own problem.
+[ 186.0] Floats can't store every decimal exactly.
+[ 189.0] In many languages, if you add 0.1 and 0.2,
+[ 193.1] you don't get exactly 0.3.
+[ 195.8] You get a number that is very slightly more.
+[ 198.7] That's fine for a temperature.
+[ 200.3] It's not fine for money.
+[ 202.3] So, real payment systems often store prices
+[ 204.8] as whole numbers of cents.
+[ 206.7] So, $4.50 is stored as $4.50.
+[ 210.9] The type you choose isn't just a label.
+[ 213.2] It changes how the computer treats the value.
+[ 215.9] Now we have some data, but where does it live?
+[ 219.1] Our app needs the price in more than one place.
+[ 221.9] On the menu, in the total, on the receipt,
+[ 225.1] we don't want to type the price again
+[ 226.5] in every one of those places.
+[ 228.4] So, we put it in a box with a name on it.
+[ 231.0] That box is called a variable.
+[ 233.4] We can call the box price and put $4.50 Cth.
+[ 237.2] Anywhere in our program, we just say price and

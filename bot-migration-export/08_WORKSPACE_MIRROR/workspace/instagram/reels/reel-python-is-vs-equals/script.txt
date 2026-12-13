@@ -1,0 +1,14 @@
+You compare two empty lists in Python.
+Double equals says True, is says False.
+Which one is quietly breaking your if statements?
+Double equals asks: do they hold the same value?
+Is asks: are they the very same object?
+Run it. Equal values, so double equals prints True.
+But each pair of brackets builds a new list, so is prints False.
+Point a second name at the same list, and now is prints True.
+Here is the bug. If x is empty brackets, written with is, is always False.
+Comparing contents? Use double equals.
+So when is is right? Checking for None. There is only one None object.
+So write: if x is None.
+Save this for your next Python interview.
+Double equals for values, is for None. Now try those two empty lists again:

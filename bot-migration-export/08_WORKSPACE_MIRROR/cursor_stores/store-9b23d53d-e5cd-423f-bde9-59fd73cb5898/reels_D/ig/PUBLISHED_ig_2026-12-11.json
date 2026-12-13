@@ -1,0 +1,16 @@
+{
+  "platform": "instagram",
+  "date": "2026-12-11",
+  "share_clicked_at": "10:30:17 PKT",
+  "sha256": "bbe66a55c3344922ea6b36aa062547d0afabe071ae1da46fea4334e96ffa7aba",
+  "topic": "How Bluetooth works (earbuds)",
+  "language": "en",
+  "url": null,
+  "cover_confirmed": true,
+  "fb_share_off": true,
+  "caption_verified_live": false,
+  "share_confirmation_seen": true,
+  "confirmation_text": "Your reel has been shared.",
+  "note": "Share clicked once at 10:30:17 PKT; confirmation 'Your reel has been shared.' seen; no reel link shown; tab navigated to about:blank. FB/Threads toggles not present. Pace slip: session B clicked Share by element locator without a new screenshot in its own step immediately before the click (screenshot ~4s earlier).",
+  "youtube_short_handoff": "none — no same-day Short per Waqas Nov 28"
+}

@@ -1,0 +1,11 @@
+What is an AI agent, really — not the hype.
+
+WHAT: An agent is an LLM + tools + a goal it works toward in a loop.
+
+HOW: Perceive the goal → Plan the next step → Act by calling a tool. The result comes back, the model decides again — loop until the goal is done.
+
+Takeaway: a chatbot answers once. An agent keeps using tools until the job is finished.
+
+Follow @bytecodemedia for Agentic Part 2.
+
+#aiagents #llm #backend #techtips #softwareengineer

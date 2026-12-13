@@ -1,0 +1,3 @@
+file '/workspace/instagram/reels/reel-horizontal-vs-vertical-scaling/audio/silence_lead.mp3'
+file '/workspace/instagram/reels/reel-horizontal-vs-vertical-scaling/audio/voice_norm.mp3'
+file '/workspace/instagram/reels/reel-horizontal-vs-vertical-scaling/audio/silence_tail.mp3'

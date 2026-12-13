@@ -1,0 +1,77 @@
+### what happens when you type a url
+    478,119 | ByteByteGo | What happens when you type a URL into your browser? | 320s
+    107,718 | IT-Made-Easy | What happens when you type a URL in browser | TOP NETWORKING & CCNA INTERVIEW QUESTION | EXPLAINED | 241s
+    150,070 | Hussein Nasser | What happens when you type google.com into your browser and press enter? (Detailed Analysis) | 2703s
+     66,429 | Scott Hanselman | What happens when you type a URL in the web browser and press Enter? Computer Stuff #18 | 1694s
+     68,772 | Arpit Bhayani | What happens when you type a URL into your browser? | 614s
+          2 | AlgoRung | What Happens When You Type a URL? Explained Step by Step | System Design #1 | 352s
+### 401 vs 403
+     26,312 | Jay Fairbrother | 401k vs 403b - What's the difference between a 401k and 403b? | 302s
+      1,681 | The 401(k)ouple | 401(k) vs 403(b) - The Crucial Difference | 342s
+      6,825 | A Wiser Retirement® | What's the difference between a 401k, 401a, and 403b? | 170s
+    565,186 | Humphrey Yang | FINANCIAL ADVISOR Explains: Retirement Plans for Beginners (401k, IRA, Roth 401k/IRA, 403b) 2024 | 936s
+        362 | Brett Swisher, CFP®  | 401(k) vs 403(b) vs 457(b) - What's the Difference? | 511s
+     25,757 | Rich Smith | WORST RETIREMENT PLAN | 403b Explained | 1211s
+### http status codes explained
+    160,077 | ByteByteGo | HTTP Status Codes Explained In 5 Minutes | 307s
+     16,588 | Codist  | Every HTTP Status Code Explained in 8 Minutes! | 511s
+    132,946 | Web Dev Simplified | Learn HTTP Status Codes In 10 Minutes | 622s
+      1,380 | Scratch | 18 Most Common HTTP Status Codes Explained in 5 Minutes | 283s
+      3,736 | Define Explaining | Every HTTP Error Codes Explained In 5 Minutes | 346s
+     17,198 | Abhishek.Veeramalla | HTTP Status Code Explained | 11 Popular HTTP Status Codes with explanation | Bad Gateway 502 - Demo | 2751s
+### async await foreach
+          4 | SkillRecall | Async Await Inside forEach Explained: Why It Fails and Two Fixes | 301s
+     74,266 | Dave Gray | forEach is BAD! for Async Await Code | Advanced Async/Await Javascript Tutorial | 1208s
+    506,415 | Raw Coding | C# Async/Await/Task Explained (Deep Dive) | 1462s
+      1,428 | Native Notify | forEach Javascript - STOP USING IT! for Async Await Code | forEach vs for...of | 330s
+          7 | Code Proof | Why await forEach Doesn't Wait — JavaScript Async Loops | 365s
+    117,158 | Nick Chapsas | Await Async Tasks Are Getting Awesome in .NET 9! | 564s
+### sql injection explained
+    303,505 | Hacksplaining | What Is SQL Injection? | 159s
+  2,097,750 | NetworkChuck | SQL Injections are scary!! (hacking tutorial for beginners) | 614s
+    146,687 | Christian Linares | SQL Injection - Simply Explained | 115s
+     17,421 | Cybr | What are SQL Injections? // Explained in 180 seconds | 248s
+    251,859 | Professor Messer | SQL Injection - CompTIA Security+ SY0-701 - 2.3 | 309s
+    114,003 | Simplilearn | SQL Injection Explained | SQL Injection Attack in Cyber Security | Cybersecurity | Simplilearn | 621s
+### jwt vs session authentication
+    690,298 | ByteByteGo | Session Vs JWT: The Differences You May Not Know! | 420s
+  1,455,678 | Fireship | Session vs Token Authentication in 100 Seconds | 138s
+        651 | Turtle Code | JWT vs Sessions – Which Authentication Should You Use? | 315s
+      9,938 | Nutshell | JWT vs Sessions 🔥 — Why You Should Choose One Over the Other 🎯 | 400s
+      2,755 | SystemBlueprint and Anton Putra | JWT vs. Session: Which is Better? (JWT Explained in 10 Minutes) | 573s
+    638,322 | SoftsWeb | API Authentication EXPLAINED! 🔐 OAuth vs JWT vs API Keys 🚀 | 582s
+### database indexing explained
+    189,394 | Laiture | Database Indexing for Dumb Developers | 959s
+    271,793 | Hello Interview | DB Indexing in System Design Interviews - B-tree, Geospatial, Inverted Index, and more! | 856s
+    320,528 | CockroachDB | SQL indexing best practices | How to make your database FASTER! | 248s
+     53,381 | Hussein Nasser | what is a database index? | 313s
+     39,454 | developedbyed | SQL Indexes Explained in 20 Minutes | 1171s
+     46,719 | Computer Science Lessons | Database Index Fundamentals | 260s
+### rate limiter system design
+    300,488 | Hello Interview | Design a Distributed Rate Limiter w/ a Ex-Meta Staff Engineer: System Design Breakdown | 3358s
+    343,433 | System Design Interview | System Design Interview - Rate Limiting (local and distributed) | 2076s
+     92,708 | ByteByteGo | Rate Limiter System Design: Token Bucket, Leaky Bucket, Scaling | 466s
+    325,747 | Tech Dummies - Narendra Lakshmana Gowda | Rate Limiting system design | TOKEN BUCKET, Leaky Bucket, Sliding Logs | 2155s
+    242,261 | Aced (formerly Exponent) | System Design Mock Interview: Design a Rate Limiter (with Meta Engineering Manager) | 1354s
+     86,429 | Jordan has no life | 7: Design a Rate Limiter | Systems Design Interview Questions With Ex-Google SWE | 1635s
+### how https works
+  1,297,152 | ByteByteGo | SSL, TLS, HTTPS Explained | 354s
+     43,697 | LearnThatStack | How HTTPS Works - It's Not Just Encryption | 981s
+    203,726 | thecuriousengineer | How HTTPS works | 139s
+  1,301,219 | kubucation | How does HTTPS work? What's a CA? What's a self-signed Certificate? | 662s
+    363,695 | Laiture | HTTPS, SSL, TLS & Certificate Authority Explained | 2609s
+     57,307 | Jeremy Cioara | How HTTPS Works (...and SSL/TLS too) | 1179s
+### load balancer vs api gateway
+    236,224 | ByteByteGo | Reverse Proxy vs API Gateway vs Load Balancer | 186s
+     51,547 | ByteMonk | API Gateway vs Load Balancer: What Every Developer Should Know! | 517s
+     31,738 | System Design School | API Gateway vs Load Balancer | System Design | 333s
+     46,534 | Software Developer Diaries | API Gateway vs Load Balancer vs Reverse Proxy: when to use what? | 546s
+        378 | Yashmerino | API Gateway vs Load Balancer vs Reverse Proxy | 143s
+     91,960 | Cloud With Raj | Application Load Balancer (ALB) Vs API Gateway // Pros Cons Comparison | 844s
+### oauth2 explained
+    885,922 | ByteByteGo | OAuth 2 Explained In Simple Terms | 272s
+  2,043,608 | OktaDev | OAuth 2.0 and OpenID Connect (in plain English) | 3737s
+     60,256 | Code and Stuff | Exploring OAuth 2.0: Must-Know Flows Explained | 742s
+    819,419 | OktaDev | An Illustrated Guide to OAuth and OpenID Connect | 996s
+  1,269,976 | InterSystems Learning Services | OAuth 2.0: An Overview | 394s
+    412,184 | ByteMonk | OAuth 2.0 explained with examples | 603s

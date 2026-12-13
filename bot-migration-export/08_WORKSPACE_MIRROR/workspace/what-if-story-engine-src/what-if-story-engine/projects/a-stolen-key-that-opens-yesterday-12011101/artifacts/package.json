@@ -1,0 +1,277 @@
+{
+  "project_id": "a-stolen-key-that-opens-yesterday-12011101",
+  "created_at": "2026-12-01T11:01:57.091280+00:00",
+  "channel_reference": "https://www.youtube.com/@RicksClips3000",
+  "visual_method": "flat_2d_characters_on_stylized_3d_backgrounds",
+  "story": {
+    "title": "The Key That Opens Yesterday",
+    "topic": "a stolen key that opens yesterday",
+    "genre": "thriller",
+    "mood": "tense, teal night vs golden yesterday",
+    "palette_hint": "night streets, warehouses, dim interiors \u2014 only when topic fits",
+    "arc": [
+      "hook",
+      "unease",
+      "threat",
+      "chase_or_trap",
+      "twist",
+      "landing"
+    ],
+    "duration_seconds": 30,
+    "clip_count": 3,
+    "aspect_ratio": "9:16",
+    "rule": "RULE: The stolen brass key opens any door into YESTERDAY. Turning it in a lock swings the door open onto the same place one day earlier, in daylight; every clock hand spins backwards when it is used. The doorway behind you closes for good once someone else follows you through.",
+    "summary": "Juno steals an antique brass key from a clockmaker's shop; it opens a door into yesterday, where the shop owner is waiting \u2014 and a stranger already holds a second key.",
+    "setting_seed": "A cramped antique clockmaker's shop rendered as a stylized 3D set: dark polished walnut floorboards, tall walnut shelves crowded with brass pocket watches, cuckoo clocks and a towering grandfather clock with a swinging brass pendulum, a glass-topped display case on a carved wooden counter, green-glass banker's lamps, and an arched wooden back door with an old iron keyhole. A big front window faces the street."
+  },
+  "cast": [
+    {
+      "slot": "narrator",
+      "name": "Narrator",
+      "role": "Narrator (VO only)",
+      "on_screen": false,
+      "design": "voice only"
+    },
+    {
+      "slot": "hero",
+      "name": "Juno",
+      "role": "Protagonist / young thief",
+      "on_screen": true,
+      "design": "flat white circular face with thick dark outline, flat black oval eyes, determined graphic eyebrows, spiky solid teal hair, solid mustard-yellow trench coat, solid black trousers, narrow torso, extremely thin black stick arms and legs, small flat rounded hands"
+    },
+    {
+      "slot": "ally",
+      "name": "Pip",
+      "role": "Ally / nervous lookout",
+      "on_screen": true,
+      "design": "flat white circular face with thick dark outline, flat black oval eyes, worried graphic eyebrows, puffy solid orange curly hair, solid lime-green hoodie, solid brown shorts, narrow torso, extremely thin black stick arms and legs, small flat rounded hands"
+    },
+    {
+      "slot": "rival",
+      "name": "Detective Crane",
+      "role": "Rival / pursuing detective",
+      "on_screen": true,
+      "design": "flat white circular face with thick dark outline, flat black oval eyes, angry slanted graphic eyebrows, solid black moustache, solid grey fedora hat, solid navy-blue long trench coat, narrow torso, extremely thin black stick arms and legs, small flat rounded hand holding a flat flashlight"
+    },
+    {
+      "slot": "elder",
+      "name": "Mr. Hollis",
+      "role": "Elder / old clockmaker",
+      "on_screen": true,
+      "design": "flat white circular face with thick dark outline, flat black oval eyes behind flat round black-rimmed spectacles, bushy solid white eyebrows, bald head with solid white side tufts, solid white shirt under a solid brown leather apron, narrow torso, extremely thin black stick arms and legs, small flat rounded hands"
+    },
+    {
+      "slot": "wildcard",
+      "name": "Vera",
+      "role": "Wildcard / mysterious stranger",
+      "on_screen": true,
+      "design": "flat white circular face with thick dark outline, flat black oval eyes, sly graphic eyebrows, small smirk, long straight solid silver hair, solid crimson-red long coat, solid black gloves, narrow torso, extremely thin black stick arms and legs, small flat rounded hands"
+    }
+  ],
+  "scenes": [
+    {
+      "clip_index": 1,
+      "timeline": "00:00\u201300:10",
+      "beat": "hook",
+      "visible_cast": [
+        "Juno",
+        "Pip",
+        "Detective Crane"
+      ],
+      "goal": "0\u20133s: Slow push-in through the dark shop toward the glass display case. Juno lifts the glass lid and pulls out an ornate glowing brass key; a faint golden glow comes off the key. Pip stands at the front window behind her, peeking out, knees knocking.",
+      "note": "Generated clip deviated: Crane enters and collars Pip at the back door before Juno turns the key; dialogue and clip 2 adapted."
+    },
+    {
+      "clip_index": 2,
+      "timeline": "00:10\u201300:20",
+      "beat": "twist_reveal",
+      "visible_cast": [
+        "Juno",
+        "Pip",
+        "Detective Crane",
+        "Mr. Hollis"
+      ],
+      "goal": "0\u20133s: Continue from the starting image. Juno turns the brass key; every clock on the shelves spins its hands rapidly backwards and the grandfather clock pendulum swings in reverse. The arched door swings open and warm golden daylight floods out over Juno and Pip."
+    },
+    {
+      "clip_index": 3,
+      "timeline": "00:20\u201300:30",
+      "beat": "twist_landing",
+      "visible_cast": [
+        "Juno",
+        "Pip",
+        "Mr. Hollis",
+        "Vera",
+        "Detective Crane"
+      ],
+      "goal": "0\u20133s: Continue from the starting image. Behind Juno and Pip, Detective Crane bursts through the open doorway out of the night side, flashlight raised, coat flapping. The instant he is through, the arched door slams shut and melts away into a flat walnut-panelled wall. Juno and Pip spin around in shock."
+    }
+  ],
+  "clip_prompts": [
+    {
+      "clip_index": 1,
+      "timeline": "00:00\u201300:10",
+      "prompt": "Create a 10-second vertical 9:16 animated story clip.\nClip 1 of 3. Timeline outside prompt: 00:00\u201300:10. Local timing inside: 0\u201310 seconds.\n\nMANDATORY VISUAL STYLE (Mark AI Guy / RicksClips-inspired hybrid):\nA hybrid scene combining FLAT 2D illustrated characters with a fully dimensional stylized 3D environment.\n\nEvery person must look like a flat hand-drawn animation cel composited into the scene:\n\u2014 Solid white circular face with a thick, consistent dark outline.\n\u2014 Flat black oval eyes, separate graphic eyebrows, simple drawn mouth.\n\u2014 Flat solid-color hair and clothing, with no gradients or modeled volume.\n\u2014 A small narrow torso and extremely thin black line arms and legs.\n\u2014 Simple rounded flat hands and minimal feet.\n\u2014 No visible character thickness, sculpted cheeks, rounded skull, cylindrical limbs, fabric volume, skin texture, or realistic anatomy.\n\u2014 No highlights, ambient shading, or realistic lighting across faces and clothing.\n\nCharacters may cast shadows onto the 3D ground, but their artwork remains flat and unshaded.\nAnimate them like expressive 2D puppets using joint rotations, small body bounces, head tilts, and replacement facial expressions.\n\nOnly scenery, architecture, vehicles, furniture, and props are shaded 3D objects with perspective, material textures, directional light, and contact shadows.\nKeep flat characters visually distinct from shaded 3D objects.\n\nSilent picture (no burned-in captions, logos, speech bubbles, or on-screen text). Sound is mixed later.\n\nCHARACTER STYLE LOCK (repeat): characters are STRICTLY flat 2D cels \u2014 solid white circular faces, thick dark outlines, flat black oval eyes, graphic eyebrows and mouths, solid-color hair and clothes, narrow torsos, extremely thin black stick limbs, flat hands. NO 3D thickness, face shading, cylindrical limbs, fabric volume, skin texture, gradients, anime faces or photoreal people.\nENVIRONMENT LOCK: the shop, furniture, clocks and props are stylized 3D with perspective, material textures (walnut, brass, glass), directional light and contact shadows.\n\nTOPIC / GENRE: a stolen key that opens yesterday / thriller\nTITLE: The Key That Opens Yesterday\nRULE: The stolen brass key opens any door into YESTERDAY. Turning it in a lock swings the door open onto the same place one day earlier, in daylight; every clock hand spins backwards when it is used. The doorway behind you closes for good once someone else follows you through.\nSETTING: A cramped antique clockmaker's shop rendered as a stylized 3D set: dark polished walnut floorboards, tall walnut shelves crowded with brass pocket watches, cuckoo clocks and a towering grandfather clock with a swinging brass pendulum, a glass-topped display case on a carved wooden counter, green-glass banker's lamps, and an arched wooden back door with an old iron keyhole. A big front window faces the street.\nNIGHT LIGHTING: deep teal-blue moonlight through the front window, warm amber pools from the green banker's lamps, long soft contact shadows, dust motes in the lamplight. Palette: teal, walnut brown, brass gold, amber.\n\nCAST VISIBLE IN THIS CLIP (flat 2D only):\n- Juno (hero): flat white circular face with thick dark outline, flat black oval eyes, determined graphic eyebrows, spiky solid teal hair, solid mustard-yellow trench coat, solid black trousers, narrow torso, extremely thin black stick arms and legs, small flat rounded hands\n- Pip (ally): flat white circular face with thick dark outline, flat black oval eyes, worried graphic eyebrows, puffy solid orange curly hair, solid lime-green hoodie, solid brown shorts, narrow torso, extremely thin black stick arms and legs, small flat rounded hands\n- Detective Crane (rival): flat white circular face with thick dark outline, flat black oval eyes, angry slanted graphic eyebrows, solid black moustache, solid grey fedora hat, solid navy-blue long trench coat, narrow torso, extremely thin black stick arms and legs, small flat rounded hand holding a flat flashlight\n\nTIMED BEATS:\n0\u20133s: Slow push-in through the dark shop toward the glass display case. Juno lifts the glass lid and pulls out an ornate glowing brass key; a faint golden glow comes off the key. Pip stands at the front window behind her, peeking out, knees knocking.\n3\u20136s: Cut to medium shot: a bright white flashlight beam sweeps across the front window and shop shelves. Outside the glass, the silhouette of Detective Crane in his fedora raises the flashlight. Pip spins around, eyes wide, waving both stick arms in panic.\n6\u20138.5s: Juno grabs Pip's hand and they hurry across the walnut floor to the arched wooden back door at the rear of the shop, their flat shadows stretching on the floorboards.\n8.5\u201310s: HOLD: medium-wide shot from behind the counter. Juno pushes the brass key into the iron keyhole of the arched back door, Pip pressed beside her looking back over his shoulder, the flashlight beam lighting both of them from the front window.\n\nFINAL FRAME: Medium-wide, eye level. Juno (left) at the arched wooden back door with the glowing brass key inserted in the keyhole, her hand on it. Pip (right) pressed against her shoulder looking back toward the front window. A white flashlight beam crosses the shop from the window. Teal moonlight, amber lamp pools, grandfather clock visible on the right wall.\n\nSilent picture. No captions, subtitles, logos, watermarks, speech bubbles, signs with writing, or any on-screen text."
+    },
+    {
+      "clip_index": 2,
+      "timeline": "00:10\u201300:20",
+      "prompt": "Use the attached final-frame image from the previous clip as the starting image. Match its composition exactly and continue the action before making the next cut.\nCONTINUITY: Keep every character's flat 2D design, clothes, hair and colors identical; keep the shop layout, props and lighting direction consistent.\n\nCreate a 10-second vertical 9:16 animated story clip.\nClip 2 of 3. Timeline outside prompt: 00:10\u201300:20. Local timing inside: 0\u201310 seconds.\n\nMANDATORY VISUAL STYLE (Mark AI Guy / RicksClips-inspired hybrid):\nA hybrid scene combining FLAT 2D illustrated characters with a fully dimensional stylized 3D environment.\n\nEvery person must look like a flat hand-drawn animation cel composited into the scene:\n\u2014 Solid white circular face with a thick, consistent dark outline.\n\u2014 Flat black oval eyes, separate graphic eyebrows, simple drawn mouth.\n\u2014 Flat solid-color hair and clothing, with no gradients or modeled volume.\n\u2014 A small narrow torso and extremely thin black line arms and legs.\n\u2014 Simple rounded flat hands and minimal feet.\n\u2014 No visible character thickness, sculpted cheeks, rounded skull, cylindrical limbs, fabric volume, skin texture, or realistic anatomy.\n\u2014 No highlights, ambient shading, or realistic lighting across faces and clothing.\n\nCharacters may cast shadows onto the 3D ground, but their artwork remains flat and unshaded.\nAnimate them like expressive 2D puppets using joint rotations, small body bounces, head tilts, and replacement facial expressions.\n\nOnly scenery, architecture, vehicles, furniture, and props are shaded 3D objects with perspective, material textures, directional light, and contact shadows.\nKeep flat characters visually distinct from shaded 3D objects.\n\nSilent picture (no burned-in captions, logos, speech bubbles, or on-screen text). Sound is mixed later.\n\nCHARACTER STYLE LOCK (repeat): characters are STRICTLY flat 2D cels \u2014 solid white circular faces, thick dark outlines, flat black oval eyes, graphic eyebrows and mouths, solid-color hair and clothes, narrow torsos, extremely thin black stick limbs, flat hands. NO 3D thickness, face shading, cylindrical limbs, fabric volume, skin texture, gradients, anime faces or photoreal people.\nENVIRONMENT LOCK: the shop, furniture, clocks and props are stylized 3D with perspective, material textures (walnut, brass, glass), directional light and contact shadows.\n\nTOPIC / GENRE: a stolen key that opens yesterday / thriller\nTITLE: The Key That Opens Yesterday\nRULE: The stolen brass key opens any door into YESTERDAY. Turning it in a lock swings the door open onto the same place one day earlier, in daylight; every clock hand spins backwards when it is used. The doorway behind you closes for good once someone else follows you through.\nSETTING: A cramped antique clockmaker's shop rendered as a stylized 3D set: dark polished walnut floorboards, tall walnut shelves crowded with brass pocket watches, cuckoo clocks and a towering grandfather clock with a swinging brass pendulum, a glass-topped display case on a carved wooden counter, green-glass banker's lamps, and an arched wooden back door with an old iron keyhole. A big front window faces the street.\nNIGHT LIGHTING: deep teal-blue moonlight through the front window, warm amber pools from the green banker's lamps, long soft contact shadows, dust motes in the lamplight. Palette: teal, walnut brown, brass gold, amber. YESTERDAY LIGHTING (through the door): the same shop in warm golden late-afternoon sunlight, honey-yellow light beams, crisp warm contact shadows. Palette: honey gold, walnut, brass, soft cream.\n\nCAST VISIBLE IN THIS CLIP (flat 2D only):\n- Juno (hero): flat white circular face with thick dark outline, flat black oval eyes, determined graphic eyebrows, spiky solid teal hair, solid mustard-yellow trench coat, solid black trousers, narrow torso, extremely thin black stick arms and legs, small flat rounded hands\n- Pip (ally): flat white circular face with thick dark outline, flat black oval eyes, worried graphic eyebrows, puffy solid orange curly hair, solid lime-green hoodie, solid brown shorts, narrow torso, extremely thin black stick arms and legs, small flat rounded hands\n- Detective Crane (rival): flat white circular face with thick dark outline, flat black oval eyes, angry slanted graphic eyebrows, solid black moustache, solid grey fedora hat, solid navy-blue long trench coat, narrow torso, extremely thin black stick arms and legs, small flat rounded hand holding a flat flashlight\n- Mr. Hollis (elder): flat white circular face with thick dark outline, flat black oval eyes behind flat round black-rimmed spectacles, bushy solid white eyebrows, bald head with solid white side tufts, solid white shirt under a solid brown leather apron, narrow torso, extremely thin black stick arms and legs, small flat rounded hands\n\nSTARTING STATE (from attached image): night shop. Detective Crane in grey fedora and navy trench coat grips Pip's shoulder at the arched wooden back door, shining his flashlight at the iron keyhole; Juno in her mustard-yellow trench coat is squeezed half-hidden behind Crane, the glowing ornate brass key in her flat hand; grandfather clock on the right.\n\nTIMED BEATS:\n0\u20133s: Continue from the starting image. Juno ducks under Crane's arm and jams the glowing brass key into the iron keyhole and turns it. Every clock on the shelves spins its hands rapidly backwards; the grandfather clock pendulum swings in reverse.\n3\u20136s: The arched door bursts open and a blast of warm golden daylight floods out. Crane staggers back, shielding his eyes with his arm, letting go of Pip. Juno grabs Pip's hand and they dive through the bright doorway.\n6\u20138.5s: Cut to the other side: Juno and Pip tumble into the SAME clock shop, but now in warm golden late-afternoon sunlight, calm and tidy. Behind them the open doorway still shows the dark teal night shop with Crane's silhouette. At a wooden workbench under the sunny window sits Mr. Hollis, the old clockmaker, a pocket watch in his flat hands; he slowly looks up at them over his spectacles, unsurprised.\n8.5\u201310s: HOLD: three-shot in the sunlit shop. Juno holds the glowing key up near her chest, Pip half hidden behind her, Mr. Hollis at his bench raising one bushy white eyebrow. On the counter behind them a glass display case still holds an identical brass key.\n\nFINAL FRAME: Sunlit clock shop. Juno (center-left) holding the brass key up, Pip behind her shoulder, Mr. Hollis (right) seated at his workbench looking at them over his spectacles. Display case with an identical brass key on the counter; behind Juno the open arched doorway shows the dark teal night shop.\n\nSilent picture. No captions, subtitles, logos, watermarks, speech bubbles, signs with writing, or any on-screen text."
+    },
+    {
+      "clip_index": 3,
+      "timeline": "00:20\u201300:30",
+      "prompt": "Use the attached final-frame image from the previous clip as the starting image. Match its composition exactly and continue the action before making the next cut.\nCONTINUITY: Keep every character's flat 2D design, clothes, hair and colors identical; keep the shop layout, props and lighting direction consistent.\n\nCreate a 10-second vertical 9:16 animated story clip.\nClip 3 of 3. Timeline outside prompt: 00:20\u201300:30. Local timing inside: 0\u201310 seconds.\n\nMANDATORY VISUAL STYLE (Mark AI Guy / RicksClips-inspired hybrid):\nA hybrid scene combining FLAT 2D illustrated characters with a fully dimensional stylized 3D environment.\n\nEvery person must look like a flat hand-drawn animation cel composited into the scene:\n\u2014 Solid white circular face with a thick, consistent dark outline.\n\u2014 Flat black oval eyes, separate graphic eyebrows, simple drawn mouth.\n\u2014 Flat solid-color hair and clothing, with no gradients or modeled volume.\n\u2014 A small narrow torso and extremely thin black line arms and legs.\n\u2014 Simple rounded flat hands and minimal feet.\n\u2014 No visible character thickness, sculpted cheeks, rounded skull, cylindrical limbs, fabric volume, skin texture, or realistic anatomy.\n\u2014 No highlights, ambient shading, or realistic lighting across faces and clothing.\n\nCharacters may cast shadows onto the 3D ground, but their artwork remains flat and unshaded.\nAnimate them like expressive 2D puppets using joint rotations, small body bounces, head tilts, and replacement facial expressions.\n\nOnly scenery, architecture, vehicles, furniture, and props are shaded 3D objects with perspective, material textures, directional light, and contact shadows.\nKeep flat characters visually distinct from shaded 3D objects.\n\nSilent picture (no burned-in captions, logos, speech bubbles, or on-screen text). Sound is mixed later.\n\nCHARACTER STYLE LOCK (repeat): characters are STRICTLY flat 2D cels \u2014 solid white circular faces, thick dark outlines, flat black oval eyes, graphic eyebrows and mouths, solid-color hair and clothes, narrow torsos, extremely thin black stick limbs, flat hands. NO 3D thickness, face shading, cylindrical limbs, fabric volume, skin texture, gradients, anime faces or photoreal people.\nENVIRONMENT LOCK: the shop, furniture, clocks and props are stylized 3D with perspective, material textures (walnut, brass, glass), directional light and contact shadows.\n\nTOPIC / GENRE: a stolen key that opens yesterday / thriller\nTITLE: The Key That Opens Yesterday\nRULE: The stolen brass key opens any door into YESTERDAY. Turning it in a lock swings the door open onto the same place one day earlier, in daylight; every clock hand spins backwards when it is used. The doorway behind you closes for good once someone else follows you through.\nSETTING: A cramped antique clockmaker's shop rendered as a stylized 3D set: dark polished walnut floorboards, tall walnut shelves crowded with brass pocket watches, cuckoo clocks and a towering grandfather clock with a swinging brass pendulum, a glass-topped display case on a carved wooden counter, green-glass banker's lamps, and an arched wooden back door with an old iron keyhole. A big front window faces the street.\nYESTERDAY LIGHTING (through the door): the same shop in warm golden late-afternoon sunlight, honey-yellow light beams, crisp warm contact shadows. Palette: honey gold, walnut, brass, soft cream.\n\nCAST VISIBLE IN THIS CLIP (flat 2D only):\n- Juno (hero): flat white circular face with thick dark outline, flat black oval eyes, determined graphic eyebrows, spiky solid teal hair, solid mustard-yellow trench coat, solid black trousers, narrow torso, extremely thin black stick arms and legs, small flat rounded hands\n- Pip (ally): flat white circular face with thick dark outline, flat black oval eyes, worried graphic eyebrows, puffy solid orange curly hair, solid lime-green hoodie, solid brown shorts, narrow torso, extremely thin black stick arms and legs, small flat rounded hands\n- Mr. Hollis (elder): flat white circular face with thick dark outline, flat black oval eyes behind flat round black-rimmed spectacles, bushy solid white eyebrows, bald head with solid white side tufts, solid white shirt under a solid brown leather apron, narrow torso, extremely thin black stick arms and legs, small flat rounded hands\n- Vera (wildcard): flat white circular face with thick dark outline, flat black oval eyes, sly graphic eyebrows, small smirk, long straight solid silver hair, solid crimson-red long coat, solid black gloves, narrow torso, extremely thin black stick arms and legs, small flat rounded hands\n- Detective Crane (rival): flat white circular face with thick dark outline, flat black oval eyes, angry slanted graphic eyebrows, solid black moustache, solid grey fedora hat, solid navy-blue long trench coat, narrow torso, extremely thin black stick arms and legs, small flat rounded hand holding a flat flashlight\n\nTIMED BEATS:\n0\u20133s: Continue from the starting image. Behind Juno and Pip, Detective Crane bursts through the open doorway out of the night side, flashlight raised, coat flapping. The instant he is through, the arched door slams shut and melts away into a flat walnut-panelled wall. Juno and Pip spin around in shock.\n3\u20136s: Cut to the grandfather clock: Vera steps out from behind it with a sly smirk, holding up a SECOND identical glowing brass key between two black-gloved fingers.\n6\u20138.5s: Quick reaction close-ups: Juno's eyes go wide; Crane freezes mid-step and lowers his flashlight; Mr. Hollis calmly sets down his pocket watch and folds his hands.\n8.5\u201310s: HOLD: wide high-angle shot of the sunlit shop: all five characters standing in a loose circle staring at each other, two glowing keys catching the sunlight, every clock on the wall ticking backwards, the wall where the door used to be now solid.\n\nFINAL FRAME: Wide high-angle shot. Juno and Pip center, Detective Crane left by the solid wall where the door vanished, Vera right beside the grandfather clock holding up her key, Mr. Hollis at his workbench in the back. Warm golden sunlight, clocks on the shelves.\n\nSilent picture. No captions, subtitles, logos, watermarks, speech bubbles, signs with writing, or any on-screen text."
+    }
+  ],
+  "dialogue": [
+    {
+      "clip_index": 1,
+      "timeline": "00:00\u201300:10",
+      "cues": [
+        {
+          "slot": "narrator",
+          "speaker": "Narrator",
+          "text": "Juno stole the one key in this shop that nobody would ever sell.",
+          "start_s": 0.2,
+          "file": "assets/audio/clip01_00_narrator.mp3"
+        },
+        {
+          "slot": "ally",
+          "speaker": "Pip",
+          "text": "Juno, someone's outside!",
+          "start_s": 3.7,
+          "file": "assets/audio/clip01_01_ally.mp3"
+        },
+        {
+          "slot": "rival",
+          "speaker": "Detective Crane",
+          "text": "Police, freeze!",
+          "start_s": 5.7,
+          "file": "assets/audio/clip01_02_rival.mp3"
+        },
+        {
+          "slot": "hero",
+          "speaker": "Juno",
+          "text": "Pip, the door! Now!",
+          "start_s": 7.6,
+          "file": "assets/audio/clip01_03_hero.mp3"
+        }
+      ],
+      "mix_file": "assets/audio/clip01_mix.wav"
+    },
+    {
+      "clip_index": 2,
+      "timeline": "00:10\u201300:20",
+      "cues": [
+        {
+          "slot": "narrator",
+          "speaker": "Narrator",
+          "text": "But the key didn't open the back room. It opened yesterday.",
+          "start_s": 0.2,
+          "file": "assets/audio/clip02_00_narrator.mp3"
+        },
+        {
+          "slot": "ally",
+          "speaker": "Pip",
+          "text": "Why is it daytime?",
+          "start_s": 3.6,
+          "file": "assets/audio/clip02_01_ally.mp3"
+        },
+        {
+          "slot": "elder",
+          "speaker": "Mr. Hollis",
+          "text": "Because you haven't stolen it yet.",
+          "start_s": 5.0,
+          "file": "assets/audio/clip02_02_elder.mp3"
+        },
+        {
+          "slot": "hero",
+          "speaker": "Juno",
+          "text": "Then who's chasing us?",
+          "start_s": 7.0,
+          "file": "assets/audio/clip02_03_hero.mp3"
+        }
+      ],
+      "mix_file": "assets/audio/clip02_mix.wav"
+    },
+    {
+      "clip_index": 3,
+      "timeline": "00:20\u201300:30",
+      "cues": [
+        {
+          "slot": "narrator",
+          "speaker": "Narrator",
+          "text": "Then the door behind them slammed shut.",
+          "start_s": 0.2,
+          "file": "assets/audio/clip03_00_narrator.mp3"
+        },
+        {
+          "slot": "wildcard",
+          "speaker": "Vera",
+          "text": "Looking for this? I took it tomorrow.",
+          "start_s": 2.4,
+          "file": "assets/audio/clip03_01_wildcard.mp3"
+        },
+        {
+          "slot": "rival",
+          "speaker": "Detective Crane",
+          "text": "Nobody move!",
+          "start_s": 5.6,
+          "file": "assets/audio/clip03_02_rival.mp3"
+        },
+        {
+          "slot": "narrator",
+          "speaker": "Narrator",
+          "text": "Whoever steals yesterday has to live it again.",
+          "start_s": 6.9,
+          "file": "assets/audio/clip03_03_narrator.mp3"
+        }
+      ],
+      "mix_file": "assets/audio/clip03_mix.wav"
+    }
+  ],
+  "voices": {
+    "provider": "edge-tts",
+    "rate": "+0%",
+    "volume": "+0%",
+    "slots": {
+      "narrator": {
+        "label": "Narrator",
+        "short_name": "en-US-AndrewNeural",
+        "style": "warm curious storyteller"
+      },
+      "hero": {
+        "label": "Protagonist",
+        "short_name": "en-US-BrianNeural",
+        "style": "clear, slightly young"
+      },
+      "ally": {
+        "label": "Ally / Friend",
+        "short_name": "en-US-EmmaNeural",
+        "style": "bright, supportive"
+      },
+      "rival": {
+        "label": "Antagonist / Rival",
+        "short_name": "en-US-ChristopherNeural",
+        "style": "sharp, skeptical"
+      },
+      "elder": {
+        "label": "Authority / Elder",
+        "short_name": "en-GB-RyanNeural",
+        "style": "calm, weighty"
+      },
+      "wildcard": {
+        "label": "Wildcard / Twist",
+        "short_name": "en-US-AriaNeural",
+        "style": "unpredictable, playful or eerie"
+      }
+    },
+    "mix": {
+      "narrator_gain": 1.0,
+      "character_gain": 0.95,
+      "music_gain": 0.22,
+      "limiter": 0.95
+    }
+  }
+}

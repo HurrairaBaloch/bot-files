@@ -1,0 +1,25 @@
+{
+  "id": "jwt-login",
+  "title": "How JWT Login Works",
+  "category": "HOW IT WORKS",
+  "short": "JWT",
+  "theme": "purple",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "gap_s": 0.25,
+  "scenes": [
+    { "id": "hook", "text": "Interviewer asked: how does a *256-bit* seal stop *fake logins*?" },
+    { "id": "problem", "text": "Say you log in to a website. Then you open *50 pages*. Should the server ask for your password *50 times*? No. Should it look you up in the *database* on every click? With *millions* of users, that gets slow." },
+    { "id": "question", "text": "So how does the server *trust* you on every click? Let's build it." },
+    { "id": "step1", "text": "Step one. Think of a *hotel*. The front desk checks your *ID* once. Then they give you a *key card*, and you show it at every door. Login works the same way. You send your *email* and *password*. The server checks them once and gives you a *token*, called a *JWT*." },
+    { "id": "step2", "text": "Step two. A JWT has *3 parts*, split by dots. The *header* says how it was signed. The *payload* says who you are, like your user ID. The *signature* is a seal, made with a *secret key* that only the server knows." },
+    { "id": "step3", "text": "Step three. On every click, your browser sends the token. The server makes the seal again with its secret key. If the two seals *match*, you're in. No database lookup. Change even *1 letter*, and the seals don't match. *Rejected*." },
+    { "id": "twist", "text": "But wait. The payload is *not* secret. It's only *Base64*, a format anyone can decode. So anyone can *read* it. Never put a *password* inside a JWT." },
+    { "id": "step4", "text": "Step four. Every token has an *expiry time*, like *15 minutes*. After that, the server says no. The app then uses a *refresh token* to get a new one, without asking for your password. And that's how a *256-bit* seal stops fake logins." },
+    { "id": "save", "text": "*Save* this for your next *interview*." },
+    { "id": "recap", "text": "So, the server checks your *password* once, gives you a *signed token* with *3 parts*, checks the *seal* on every click, and lets the token *expire*. Four steps, and that's JWT login." },
+    { "id": "edge", "text": "Now the edge case. You log out, but your token still works for *15 minutes*. *Comment* how you'd stop it." },
+    { "id": "cta", "text": "Could you explain *JWT login* in an interview? *Comment* below, and *follow* for more." }
+  ]
+}

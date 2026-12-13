@@ -1,0 +1,29 @@
+{
+ "engine": "kokoro-onnx (Kokoro-82M v1.0)",
+ "voice": "af_heart",
+ "speed": 0.82,
+ "texts": [
+  "You add one cache server, and suddenly most of your keys miss at once. Why does one server cause that?",
+  "The mistake: you pick a cache server with hash of key, mod N.",
+  "With four servers, a key lives on hash mod four. Add a fifth, and eighty percent of keys change server. They all miss, and every miss hits your database at once.",
+  "The fix: put servers and keys on a hash ring.",
+  "Each key walks clockwise to the next server on the ring. A new server only takes keys from its neighbor. In our test of one hundred thousand keys, fewer than one in five moved.",
+  "Cheat sheet: modulo remaps most keys, a ring moves a neighbor's share, virtual nodes keep it even. Save this for your next system design interview. On a ring, under one in five keys move. Add that server again."
+ ],
+ "files": [
+  "scene_00.wav",
+  "scene_01.wav",
+  "scene_02.wav",
+  "scene_03.wav",
+  "scene_04.wav",
+  "scene_05.wav"
+ ],
+ "durations": [
+  6.93,
+  3.92,
+  11.24,
+  2.92,
+  12.03,
+  15.52
+ ]
+}

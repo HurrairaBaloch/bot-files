@@ -1,0 +1,6238 @@
+{
+"texts": [
+"What happens when you type a URL and press enter? It's one of the most asked web interview questions, and most answers skip half the journey. Here's the full answer: nine stops, in order, in well under one second. By the end, you'll answer it like a senior engineer.",
+"First, the answer that fails interviews. The browser sends a request to the server, and the server sends back the page. That's not wrong. It's just way too thin. Interviewers want the steps in between, and why each one exists.",
+"Think of it like sending a letter to a friend whose address you don't know yet. First you look up the address. Then you call ahead to check they're home. Then you agree on a secret code, so nobody else can read it. Then you send the letter, they write back, and you open it. That's DNS, TCP, TLS, HTTP, and rendering.",
+"Stop one. The browser reads what you typed. Is it a web address, or a search? If it's an address, the browser splits it into parts: the scheme, like https, the host name, like example dot com, and the path, like slash login. It also checks whether it already has a saved copy of this page that it's allowed to reuse. If it does, it can skip the network completely.",
+"Stop two. The browser needs an IP address, because computers find each other by numbers, not names. Names are for humans. So it checks its caches first: the browser's own DNS cache, then the operating system's cache, which also reads the hosts file. A cache hit takes almost no time. A miss means we have to go and ask.",
+"Stop three, the DNS resolver. It's usually run by your internet provider, or a public one, like Cloudflare's one dot one dot one dot one. If it doesn't have the answer cached, it walks the tree. It asks a root server, which says: ask the dot com servers. The dot com servers say: ask example dot com's own name servers. And those finally return the IP address.",
+"The answer comes with a TTL, a time to live, so the resolver and your device can cache it for a while. That's why your next visit skips all of this. Think of it like asking for directions: the root knows which country, dot com knows the city, and the name server knows the exact house.",
+"Quick check. Pause and answer this. Which comes first, the TCP handshake or the TLS handshake? ... It's TCP. You need a connection before you can secure it.",
+"Stop four, the TCP handshake. Now the browser knows the IP, so it opens a connection to the server, on port four four three for https. It takes three messages. SYN: hey, can we talk? SYN ACK: yes, I hear you. ACK: great, let's go. That costs one full round trip before any page data moves. If the server is fifty milliseconds away, that's fifty milliseconds gone.",
+"Why bother? TCP promises that your data arrives complete and in order, and anything lost gets sent again. It's like a phone call where you both say hello before talking, instead of shouting a message and hoping someone heard.",
+"Stop five, the TLS handshake. This is the S in https. The browser says hello and lists the encryption it supports. The server replies with its choice and its certificate. That certificate proves the site really is example dot com, because it's signed by a certificate authority your device already trusts. Then both sides create the same secret keys, without ever sending those keys over the network.",
+"With TLS one point three, the modern version, this takes just one round trip. The older TLS one point two needed two. Think of it as checking someone's ID, then agreeing on a secret language only you two speak. Anyone listening on the coffee shop wifi just hears noise.",
+"Look at the timer. About a hundred and eighty milliseconds, and we still haven't asked for the page. That's why fast websites fight over every single round trip.",
+"Stop six, the HTTP request. Finally, the browser asks for the page. It sends a method, like GET, the path, slash login, and headers: the host name, the formats it accepts, and any cookies it has for this site. Cookies are how the server knows you're already logged in.",
+"Stop seven, the server side. Big sites don't run on one server. Your request often hits a CDN first: a server near you that might answer straight from its cache. If not, it reaches a load balancer, which picks one healthy server out of many. That app server runs the code, maybe reads a cache or a database, and builds the response.",
+"A load balancer is like the host at a busy restaurant. You don't pick your waiter. The host sends you to whoever's free, so no single waiter gets crushed. I go deeper on this in my system design video, linked at the end.",
+"Stop eight, the response. The server sends back a status code, headers, and the body. Two hundred means OK. Three oh one means the page moved, so the browser follows the new address. Four oh four means not found, and five hundred means the server broke. Headers like cache control tell the browser how long it can keep a copy.",
+"Stop nine, rendering. The browser reads the HTML and builds the DOM, a tree of every element on the page. It reads the CSS and builds the CSSOM, the styles. It combines them, works out where everything goes, which is called layout, and then paints the pixels on your screen.",
+"While it parses, the browser finds more things to fetch: CSS files, scripts, and images. It reuses the open connection for those, so it skips the handshakes. And a normal script tag, without async or defer, pauses parsing until it downloads and runs. That's a classic reason pages feel slow.",
+"Here's a bonus that impresses interviewers. With HTTP three, the browser uses QUIC, which runs over UDP, and does the connection and the encryption handshake together. One round trip instead of two. On a repeat visit, it can even send data right away.",
+"So, the interview moment. The wrong answer: the browser sends a request, and gets the page back. The right answer names every stop: URL and cache, DNS, TCP, TLS, the HTTP request, the server, the response, and rendering. Same question, completely different impression.",
+"Here it is in one breath. The browser parses the URL and checks its cache. DNS turns the name into an IP address. TCP opens a connection. TLS proves who the server is, and encrypts everything. The browser sends an HTTP request. A CDN or load balancer routes it to a server, which sends back a response. And the browser builds the DOM and paints the page.",
+"Three tips to nail it. One, say the steps in order. Two, give one reason for each step, like TCP for reliability, and TLS for trust. Three, finish with a bonus, like caching, CDNs, or HTTP three. That's what makes an answer sound senior.",
+"Now you know what really happens in that split second. Comment one word: which stop surprised you most? DNS, TLS, or render? Want the next level? Watch my system design video next, and subscribe for more interview answers like this."
+],
+"words": [
+[
+{
+"w": "What",
+"s": 0.0,
+"e": 0.16
+},
+{
+"w": "happens",
+"s": 0.16,
+"e": 0.5
+},
+{
+"w": "when",
+"s": 0.5,
+"e": 0.78
+},
+{
+"w": "you",
+"s": 0.78,
+"e": 0.92
+},
+{
+"w": "type",
+"s": 0.92,
+"e": 1.16
+},
+{
+"w": "a",
+"s": 1.16,
+"e": 1.36
+},
+{
+"w": "URL",
+"s": 1.36,
+"e": 1.84
+},
+{
+"w": "and",
+"s": 1.84,
+"e": 2.24
+},
+{
+"w": "press",
+"s": 2.24,
+"e": 2.48
+},
+{
+"w": "enter?",
+"s": 2.48,
+"e": 2.74
+},
+{
+"w": "It's",
+"s": 3.42,
+"e": 3.6
+},
+{
+"w": "one",
+"s": 3.6,
+"e": 3.72
+},
+{
+"w": "of",
+"s": 3.72,
+"e": 3.84
+},
+{
+"w": "the",
+"s": 3.84,
+"e": 3.92
+},
+{
+"w": "most",
+"s": 3.92,
+"e": 4.1
+},
+{
+"w": "asked",
+"s": 4.1,
+"e": 4.54
+},
+{
+"w": "web",
+"s": 4.54,
+"e": 4.8
+},
+{
+"w": "interview",
+"s": 4.8,
+"e": 5.12
+},
+{
+"w": "questions,",
+"s": 5.12,
+"e": 5.62
+},
+{
+"w": "and",
+"s": 5.62,
+"e": 6.14
+},
+{
+"w": "most",
+"s": 6.14,
+"e": 6.4
+},
+{
+"w": "answers",
+"s": 6.4,
+"e": 6.9
+},
+{
+"w": "skip",
+"s": 6.9,
+"e": 7.22
+},
+{
+"w": "half",
+"s": 7.22,
+"e": 7.46
+},
+{
+"w": "the",
+"s": 7.46,
+"e": 7.66
+},
+{
+"w": "journey.",
+"s": 7.66,
+"e": 7.96
+},
+{
+"w": "Here's",
+"s": 8.72,
+"e": 8.92
+},
+{
+"w": "the",
+"s": 8.92,
+"e": 9.06
+},
+{
+"w": "full",
+"s": 9.06,
+"e": 9.24
+},
+{
+"w": "answer:",
+"s": 9.24,
+"e": 9.68
+},
+{
+"w": "nine",
+"s": 10.34,
+"e": 10.52
+},
+{
+"w": "stops,",
+"s": 10.52,
+"e": 10.9
+},
+{
+"w": "in",
+"s": 10.9,
+"e": 11.26
+},
+{
+"w": "order,",
+"s": 11.26,
+"e": 11.52
+},
+{
+"w": "in",
+"s": 11.52,
+"e": 11.82
+},
+{
+"w": "well",
+"s": 11.82,
+"e": 12.12
+},
+{
+"w": "under",
+"s": 12.12,
+"e": 12.38
+},
+{
+"w": "one",
+"s": 12.38,
+"e": 12.6
+},
+{
+"w": "second.",
+"s": 12.6,
+"e": 12.96
+},
+{
+"w": "By",
+"s": 13.54,
+"e": 13.66
+},
+{
+"w": "the",
+"s": 13.66,
+"e": 13.8
+},
+{
+"w": "end,",
+"s": 13.8,
+"e": 14.14
+},
+{
+"w": "you'll",
+"s": 14.36,
+"e": 14.62
+},
+{
+"w": "answer",
+"s": 14.62,
+"e": 14.9
+},
+{
+"w": "it",
+"s": 14.9,
+"e": 15.12
+},
+{
+"w": "like",
+"s": 15.12,
+"e": 15.3
+},
+{
+"w": "a",
+"s": 15.3,
+"e": 15.46
+},
+{
+"w": "senior",
+"s": 15.46,
+"e": 15.76
+},
+{
+"w": "engineer.",
+"s": 15.76,
+"e": 16.18
+}
+],
+[
+{
+"w": "First,",
+"s": 0.0,
+"e": 0.34
+},
+{
+"w": "the",
+"s": 0.6,
+"e": 0.66
+},
+{
+"w": "answer",
+"s": 0.66,
+"e": 1.0
+},
+{
+"w": "that",
+"s": 1.0,
+"e": 1.22
+},
+{
+"w": "fails",
+"s": 1.22,
+"e": 1.58
+},
+{
+"w": "interviews.",
+"s": 1.58,
+"e": 2.1
+},
+{
+"w": "The",
+"s": 2.84,
+"e": 2.96
+},
+{
+"w": "browser",
+"s": 2.96,
+"e": 3.34
+},
+{
+"w": "sends",
+"s": 3.34,
+"e": 3.68
+},
+{
+"w": "a",
+"s": 3.68,
+"e": 3.82
+},
+{
+"w": "request",
+"s": 3.82,
+"e": 4.12
+},
+{
+"w": "to",
+"s": 4.12,
+"e": 4.36
+},
+{
+"w": "the",
+"s": 4.36,
+"e": 4.48
+},
+{
+"w": "server,",
+"s": 4.48,
+"e": 4.84
+},
+{
+"w": "and",
+"s": 5.08,
+"e": 5.26
+},
+{
+"w": "the",
+"s": 5.26,
+"e": 5.4
+},
+{
+"w": "server",
+"s": 5.4,
+"e": 5.66
+},
+{
+"w": "sends",
+"s": 5.66,
+"e": 6.0
+},
+{
+"w": "back",
+"s": 6.0,
+"e": 6.3
+},
+{
+"w": "the",
+"s": 6.3,
+"e": 6.5
+},
+{
+"w": "page.",
+"s": 6.5,
+"e": 6.82
+},
+{
+"w": "That's",
+"s": 7.44,
+"e": 7.72
+},
+{
+"w": "not",
+"s": 7.72,
+"e": 7.88
+},
+{
+"w": "wrong.",
+"s": 7.88,
+"e": 8.18
+},
+{
+"w": "It's",
+"s": 8.84,
+"e": 8.9
+},
+{
+"w": "just",
+"s": 8.9,
+"e": 9.08
+},
+{
+"w": "way",
+"s": 9.08,
+"e": 9.34
+},
+{
+"w": "too",
+"s": 9.34,
+"e": 9.62
+},
+{
+"w": "thin.",
+"s": 9.62,
+"e": 10.0
+},
+{
+"w": "Interviewers",
+"s": 10.7,
+"e": 11.12
+},
+{
+"w": "want",
+"s": 11.12,
+"e": 11.32
+},
+{
+"w": "the",
+"s": 11.32,
+"e": 11.48
+},
+{
+"w": "steps",
+"s": 11.48,
+"e": 11.72
+},
+{
+"w": "in",
+"s": 11.72,
+"e": 11.92
+},
+{
+"w": "between,",
+"s": 11.92,
+"e": 12.28
+},
+{
+"w": "and",
+"s": 12.28,
+"e": 12.68
+},
+{
+"w": "why",
+"s": 12.68,
+"e": 12.9
+},
+{
+"w": "each",
+"s": 12.9,
+"e": 13.14
+},
+{
+"w": "one",
+"s": 13.14,
+"e": 13.32
+},
+{
+"w": "exists.",
+"s": 13.32,
+"e": 13.62
+}
+],
+[
+{
+"w": "Think",
+"s": 0.0,
+"e": 0.14
+},
+{
+"w": "of",
+"s": 0.14,
+"e": 0.26
+},
+{
+"w": "it",
+"s": 0.26,
+"e": 0.36
+},
+{
+"w": "like",
+"s": 0.36,
+"e": 0.52
+},
+{
+"w": "sending",
+"s": 0.52,
+"e": 0.78
+},
+{
+"w": "a",
+"s": 0.78,
+"e": 1.02
+},
+{
+"w": "letter",
+"s": 1.02,
+"e": 1.18
+},
+{
+"w": "to",
+"s": 1.18,
+"e": 1.42
+},
+{
+"w": "a",
+"s": 1.42,
+"e": 1.58
+},
+{
+"w": "friend",
+"s": 1.58,
+"e": 1.8
+},
+{
+"w": "whose",
+"s": 1.8,
+"e": 2.06
+},
+{
+"w": "address",
+"s": 2.06,
+"e": 2.34
+},
+{
+"w": "you",
+"s": 2.34,
+"e": 2.56
+},
+{
+"w": "don't",
+"s": 2.56,
+"e": 2.7
+},
+{
+"w": "know",
+"s": 2.7,
+"e": 2.88
+},
+{
+"w": "yet.",
+"s": 2.88,
+"e": 3.12
+},
+{
+"w": "First",
+"s": 3.76,
+"e": 3.92
+},
+{
+"w": "you",
+"s": 3.92,
+"e": 4.1
+},
+{
+"w": "look",
+"s": 4.1,
+"e": 4.24
+},
+{
+"w": "up",
+"s": 4.24,
+"e": 4.38
+},
+{
+"w": "the",
+"s": 4.38,
+"e": 4.52
+},
+{
+"w": "address.",
+"s": 4.52,
+"e": 4.84
+},
+{
+"w": "Then",
+"s": 5.38,
+"e": 5.52
+},
+{
+"w": "you",
+"s": 5.52,
+"e": 5.66
+},
+{
+"w": "call",
+"s": 5.66,
+"e": 5.88
+},
+{
+"w": "ahead",
+"s": 5.88,
+"e": 6.12
+},
+{
+"w": "to",
+"s": 6.12,
+"e": 6.26
+},
+{
+"w": "check",
+"s": 6.26,
+"e": 6.48
+},
+{
+"w": "they're",
+"s": 6.48,
+"e": 6.7
+},
+{
+"w": "home.",
+"s": 6.7,
+"e": 7.04
+},
+{
+"w": "Then",
+"s": 7.48,
+"e": 7.64
+},
+{
+"w": "you",
+"s": 7.64,
+"e": 7.78
+},
+{
+"w": "agree",
+"s": 7.78,
+"e": 8.02
+},
+{
+"w": "on",
+"s": 8.02,
+"e": 8.16
+},
+{
+"w": "a",
+"s": 8.16,
+"e": 8.28
+},
+{
+"w": "secret",
+"s": 8.28,
+"e": 8.5
+},
+{
+"w": "code,",
+"s": 8.5,
+"e": 8.9
+},
+{
+"w": "so",
+"s": 8.9,
+"e": 9.2
+},
+{
+"w": "nobody",
+"s": 9.2,
+"e": 9.52
+},
+{
+"w": "else",
+"s": 9.52,
+"e": 9.82
+},
+{
+"w": "can",
+"s": 9.82,
+"e": 10.02
+},
+{
+"w": "read",
+"s": 10.02,
+"e": 10.2
+},
+{
+"w": "it.",
+"s": 10.2,
+"e": 10.48
+},
+{
+"w": "Then",
+"s": 10.92,
+"e": 11.12
+},
+{
+"w": "you",
+"s": 11.12,
+"e": 11.26
+},
+{
+"w": "send",
+"s": 11.26,
+"e": 11.44
+},
+{
+"w": "the",
+"s": 11.44,
+"e": 11.58
+},
+{
+"w": "letter,",
+"s": 11.58,
+"e": 11.84
+},
+{
+"w": "they",
+"s": 11.98,
+"e": 12.12
+},
+{
+"w": "write",
+"s": 12.12,
+"e": 12.32
+},
+{
+"w": "back,",
+"s": 12.32,
+"e": 12.62
+},
+{
+"w": "and",
+"s": 12.62,
+"e": 12.86
+},
+{
+"w": "you",
+"s": 12.86,
+"e": 13.0
+},
+{
+"w": "open",
+"s": 13.0,
+"e": 13.28
+},
+{
+"w": "it.",
+"s": 13.28,
+"e": 13.64
+},
+{
+"w": "That's",
+"s": 13.64,
+"e": 14.389
+},
+{
+"w": "DNS,",
+"s": 14.389,
+"e": 15.137
+},
+{
+"w": "TCP,",
+"s": 15.137,
+"e": 15.886
+},
+{
+"w": "TLS,",
+"s": 15.886,
+"e": 16.634
+},
+{
+"w": "HTTP,",
+"s": 16.634,
+"e": 17.383
+},
+{
+"w": "and",
+"s": 17.383,
+"e": 18.131
+},
+{
+"w": "rendering.",
+"s": 18.131,
+"e": 18.88
+}
+],
+[
+{
+"w": "Stop",
+"s": 0.0,
+"e": 0.0
+},
+{
+"w": "one.",
+"s": 0.0,
+"e": 0.0
+},
+{
+"w": "The",
+"s": 0.0,
+"e": 0.62
+},
+{
+"w": "browser",
+"s": 0.62,
+"e": 1.4
+},
+{
+"w": "reads",
+"s": 1.4,
+"e": 1.7
+},
+{
+"w": "what",
+"s": 1.7,
+"e": 1.94
+},
+{
+"w": "you",
+"s": 1.94,
+"e": 2.08
+},
+{
+"w": "typed.",
+"s": 2.08,
+"e": 2.44
+},
+{
+"w": "Is",
+"s": 3.02,
+"e": 3.1
+},
+{
+"w": "it",
+"s": 3.1,
+"e": 3.18
+},
+{
+"w": "a",
+"s": 3.18,
+"e": 3.28
+},
+{
+"w": "web",
+"s": 3.28,
+"e": 3.46
+},
+{
+"w": "address,",
+"s": 3.46,
+"e": 3.74
+},
+{
+"w": "or",
+"s": 3.74,
+"e": 4.08
+},
+{
+"w": "a",
+"s": 4.08,
+"e": 4.24
+},
+{
+"w": "search?",
+"s": 4.24,
+"e": 4.48
+},
+{
+"w": "If",
+"s": 5.16,
+"e": 5.3
+},
+{
+"w": "it's",
+"s": 5.3,
+"e": 5.46
+},
+{
+"w": "an",
+"s": 5.46,
+"e": 5.56
+},
+{
+"w": "address,",
+"s": 5.56,
+"e": 5.88
+},
+{
+"w": "the",
+"s": 6.12,
+"e": 6.16
+},
+{
+"w": "browser",
+"s": 6.16,
+"e": 6.52
+},
+{
+"w": "splits",
+"s": 6.52,
+"e": 6.88
+},
+{
+"w": "it",
+"s": 6.88,
+"e": 7.06
+},
+{
+"w": "into",
+"s": 7.06,
+"e": 7.22
+},
+{
+"w": "parts:",
+"s": 7.22,
+"e": 7.56
+},
+{
+"w": "the",
+"s": 8.1,
+"e": 8.2
+},
+{
+"w": "scheme,",
+"s": 8.2,
+"e": 8.6
+},
+{
+"w": "like",
+"s": 8.84,
+"e": 8.92
+},
+{
+"w": "https,",
+"s": 8.92,
+"e": 9.48
+},
+{
+"w": "the",
+"s": 10.2,
+"e": 10.24
+},
+{
+"w": "host",
+"s": 10.24,
+"e": 10.48
+},
+{
+"w": "name,",
+"s": 10.48,
+"e": 10.78
+},
+{
+"w": "like",
+"s": 11.08,
+"e": 11.16
+},
+{
+"w": "example",
+"s": 11.16,
+"e": 11.58
+},
+{
+"w": "dot",
+"s": 11.58,
+"e": 11.58
+},
+{
+"w": "com,",
+"s": 11.58,
+"e": 12.28
+},
+{
+"w": "and",
+"s": 12.6,
+"e": 12.68
+},
+{
+"w": "the",
+"s": 12.68,
+"e": 12.78
+},
+{
+"w": "path,",
+"s": 12.78,
+"e": 13.12
+},
+{
+"w": "like",
+"s": 13.38,
+"e": 13.52
+},
+{
+"w": "slash",
+"s": 13.52,
+"e": 13.82
+},
+{
+"w": "login.",
+"s": 13.82,
+"e": 14.24
+},
+{
+"w": "It",
+"s": 14.9,
+"e": 15.06
+},
+{
+"w": "also",
+"s": 15.06,
+"e": 15.32
+},
+{
+"w": "checks",
+"s": 15.32,
+"e": 15.64
+},
+{
+"w": "whether",
+"s": 15.64,
+"e": 15.88
+},
+{
+"w": "it",
+"s": 15.88,
+"e": 16.04
+},
+{
+"w": "already",
+"s": 16.04,
+"e": 16.3
+},
+{
+"w": "has",
+"s": 16.3,
+"e": 16.54
+},
+{
+"w": "a",
+"s": 16.54,
+"e": 16.72
+},
+{
+"w": "saved",
+"s": 16.72,
+"e": 17.02
+},
+{
+"w": "copy",
+"s": 17.02,
+"e": 17.42
+},
+{
+"w": "of",
+"s": 17.42,
+"e": 17.62
+},
+{
+"w": "this",
+"s": 17.62,
+"e": 17.78
+},
+{
+"w": "page",
+"s": 17.78,
+"e": 18.1
+},
+{
+"w": "that",
+"s": 18.1,
+"e": 18.32
+},
+{
+"w": "it's",
+"s": 18.44,
+"e": 18.5
+},
+{
+"w": "allowed",
+"s": 18.5,
+"e": 18.78
+},
+{
+"w": "to",
+"s": 18.78,
+"e": 19.0
+},
+{
+"w": "reuse.",
+"s": 19.0,
+"e": 19.32
+},
+{
+"w": "If",
+"s": 19.92,
+"e": 20.1
+},
+{
+"w": "it",
+"s": 20.1,
+"e": 20.2
+},
+{
+"w": "does,",
+"s": 20.2,
+"e": 20.46
+},
+{
+"w": "it",
+"s": 20.64,
+"e": 20.8
+},
+{
+"w": "can",
+"s": 20.96,
+"e": 20.96
+},
+{
+"w": "skip",
+"s": 20.96,
+"e": 21.2
+},
+{
+"w": "the",
+"s": 21.2,
+"e": 21.38
+},
+{
+"w": "network",
+"s": 21.38,
+"e": 21.72
+},
+{
+"w": "completely.",
+"s": 21.72,
+"e": 22.16
+}
+],
+[
+{
+"w": "Stop",
+"s": 0.0,
+"e": 0.26
+},
+{
+"w": "two.",
+"s": 0.26,
+"e": 0.56
+},
+{
+"w": "The",
+"s": 1.08,
+"e": 1.08
+},
+{
+"w": "browser",
+"s": 1.08,
+"e": 1.46
+},
+{
+"w": "needs",
+"s": 1.46,
+"e": 1.78
+},
+{
+"w": "an",
+"s": 1.78,
+"e": 1.96
+},
+{
+"w": "IP",
+"s": 1.96,
+"e": 2.4
+},
+{
+"w": "address,",
+"s": 2.4,
+"e": 2.72
+},
+{
+"w": "because",
+"s": 2.72,
+"e": 3.12
+},
+{
+"w": "computers",
+"s": 3.12,
+"e": 3.54
+},
+{
+"w": "find",
+"s": 3.54,
+"e": 3.92
+},
+{
+"w": "each",
+"s": 3.92,
+"e": 4.1
+},
+{
+"w": "other",
+"s": 4.1,
+"e": 4.22
+},
+{
+"w": "by",
+"s": 4.22,
+"e": 4.44
+},
+{
+"w": "numbers,",
+"s": 4.44,
+"e": 4.88
+},
+{
+"w": "not",
+"s": 5.2,
+"e": 5.36
+},
+{
+"w": "names.",
+"s": 5.36,
+"e": 5.82
+},
+{
+"w": "Names",
+"s": 6.46,
+"e": 6.66
+},
+{
+"w": "are",
+"s": 6.66,
+"e": 6.9
+},
+{
+"w": "for",
+"s": 6.9,
+"e": 7.08
+},
+{
+"w": "humans.",
+"s": 7.08,
+"e": 7.46
+},
+{
+"w": "So",
+"s": 7.8,
+"e": 8.04
+},
+{
+"w": "it",
+"s": 8.04,
+"e": 8.16
+},
+{
+"w": "checks",
+"s": 8.16,
+"e": 8.38
+},
+{
+"w": "its",
+"s": 8.38,
+"e": 8.6
+},
+{
+"w": "caches",
+"s": 8.6,
+"e": 8.88
+},
+{
+"w": "first:",
+"s": 8.88,
+"e": 9.3
+},
+{
+"w": "the",
+"s": 9.94,
+"e": 10.02
+},
+{
+"w": "browser's",
+"s": 10.02,
+"e": 10.6
+},
+{
+"w": "own",
+"s": 10.6,
+"e": 10.78
+},
+{
+"w": "DNS",
+"s": 10.78,
+"e": 11.28
+},
+{
+"w": "cache,",
+"s": 11.28,
+"e": 11.7
+},
+{
+"w": "then",
+"s": 12.02,
+"e": 12.1
+},
+{
+"w": "the",
+"s": 12.1,
+"e": 12.24
+},
+{
+"w": "operating",
+"s": 12.24,
+"e": 12.6
+},
+{
+"w": "system's",
+"s": 12.6,
+"e": 13.16
+},
+{
+"w": "cache,",
+"s": 13.16,
+"e": 13.5
+},
+{
+"w": "which",
+"s": 13.74,
+"e": 13.9
+},
+{
+"w": "also",
+"s": 13.9,
+"e": 14.28
+},
+{
+"w": "reads",
+"s": 14.28,
+"e": 14.62
+},
+{
+"w": "the",
+"s": 14.62,
+"e": 14.82
+},
+{
+"w": "hosts",
+"s": 14.82,
+"e": 15.2
+},
+{
+"w": "file.",
+"s": 15.2,
+"e": 15.44
+},
+{
+"w": "A",
+"s": 16.18,
+"e": 16.3
+},
+{
+"w": "cache",
+"s": 16.3,
+"e": 16.58
+},
+{
+"w": "hit",
+"s": 16.58,
+"e": 16.8
+},
+{
+"w": "takes",
+"s": 16.8,
+"e": 17.06
+},
+{
+"w": "almost",
+"s": 17.06,
+"e": 17.4
+},
+{
+"w": "no",
+"s": 17.4,
+"e": 17.68
+},
+{
+"w": "time.",
+"s": 17.68,
+"e": 18.06
+},
+{
+"w": "A",
+"s": 18.68,
+"e": 18.7
+},
+{
+"w": "miss",
+"s": 18.7,
+"e": 18.9
+},
+{
+"w": "means",
+"s": 18.9,
+"e": 19.18
+},
+{
+"w": "we",
+"s": 19.18,
+"e": 19.38
+},
+{
+"w": "have",
+"s": 19.38,
+"e": 19.56
+},
+{
+"w": "to",
+"s": 19.56,
+"e": 19.7
+},
+{
+"w": "go",
+"s": 19.7,
+"e": 19.86
+},
+{
+"w": "and",
+"s": 19.86,
+"e": 20.06
+},
+{
+"w": "ask.",
+"s": 20.06,
+"e": 20.38
+}
+],
+[
+{
+"w": "Stop",
+"s": 0.0,
+"e": 0.28
+},
+{
+"w": "three,",
+"s": 0.28,
+"e": 0.6
+},
+{
+"w": "the",
+"s": 0.84,
+"e": 0.88
+},
+{
+"w": "DNS",
+"s": 0.88,
+"e": 1.32
+},
+{
+"w": "resolver.",
+"s": 1.32,
+"e": 1.92
+},
+{
+"w": "It's",
+"s": 2.48,
+"e": 2.68
+},
+{
+"w": "usually",
+"s": 2.68,
+"e": 2.96
+},
+{
+"w": "run",
+"s": 2.96,
+"e": 3.28
+},
+{
+"w": "by",
+"s": 3.28,
+"e": 3.52
+},
+{
+"w": "your",
+"s": 3.52,
+"e": 3.7
+},
+{
+"w": "internet",
+"s": 3.7,
+"e": 3.98
+},
+{
+"w": "provider,",
+"s": 3.98,
+"e": 4.48
+},
+{
+"w": "or",
+"s": 4.7,
+"e": 4.82
+},
+{
+"w": "a",
+"s": 4.82,
+"e": 4.98
+},
+{
+"w": "public",
+"s": 4.98,
+"e": 5.22
+},
+{
+"w": "one,",
+"s": 5.22,
+"e": 5.52
+},
+{
+"w": "like",
+"s": 5.7,
+"e": 5.84
+},
+{
+"w": "Cloudflare's",
+"s": 5.84,
+"e": 6.56
+},
+{
+"w": "one",
+"s": 6.56,
+"e": 6.76
+},
+{
+"w": "dot",
+"s": 6.76,
+"e": 7.0
+},
+{
+"w": "one",
+"s": 7.0,
+"e": 7.26
+},
+{
+"w": "dot",
+"s": 7.26,
+"e": 7.52
+},
+{
+"w": "one",
+"s": 7.52,
+"e": 7.82
+},
+{
+"w": "dot",
+"s": 7.82,
+"e": 8.04
+},
+{
+"w": "one.",
+"s": 8.04,
+"e": 8.32
+},
+{
+"w": "If",
+"s": 8.8,
+"e": 9.08
+},
+{
+"w": "it",
+"s": 9.08,
+"e": 9.18
+},
+{
+"w": "doesn't",
+"s": 9.18,
+"e": 9.4
+},
+{
+"w": "have",
+"s": 9.4,
+"e": 9.56
+},
+{
+"w": "the",
+"s": 9.56,
+"e": 9.7
+},
+{
+"w": "answer",
+"s": 9.7,
+"e": 10.0
+},
+{
+"w": "cached,",
+"s": 10.0,
+"e": 10.38
+},
+{
+"w": "it",
+"s": 10.6,
+"e": 10.72
+},
+{
+"w": "walks",
+"s": 10.72,
+"e": 10.9
+},
+{
+"w": "the",
+"s": 10.9,
+"e": 11.14
+},
+{
+"w": "tree.",
+"s": 11.14,
+"e": 11.36
+},
+{
+"w": "It",
+"s": 12.0,
+"e": 12.12
+},
+{
+"w": "asks",
+"s": 12.12,
+"e": 12.38
+},
+{
+"w": "a",
+"s": 12.38,
+"e": 12.58
+},
+{
+"w": "root",
+"s": 12.58,
+"e": 12.74
+},
+{
+"w": "server,",
+"s": 12.74,
+"e": 13.12
+},
+{
+"w": "which",
+"s": 13.28,
+"e": 13.36
+},
+{
+"w": "says:",
+"s": 13.36,
+"e": 13.72
+},
+{
+"w": "ask",
+"s": 14.24,
+"e": 14.44
+},
+{
+"w": "the",
+"s": 14.44,
+"e": 14.64
+},
+{
+"w": "dot",
+"s": 14.64,
+"e": 14.88
+},
+{
+"w": "com",
+"s": 14.88,
+"e": 15.12
+},
+{
+"w": "servers.",
+"s": 15.12,
+"e": 15.54
+},
+{
+"w": "The",
+"s": 16.22,
+"e": 16.38
+},
+{
+"w": "dot",
+"s": 16.38,
+"e": 16.6
+},
+{
+"w": "com",
+"s": 16.6,
+"e": 16.9
+},
+{
+"w": "servers",
+"s": 16.9,
+"e": 17.3
+},
+{
+"w": "say:",
+"s": 17.3,
+"e": 17.64
+},
+{
+"w": "ask",
+"s": 18.1,
+"e": 18.24
+},
+{
+"w": "example",
+"s": 18.24,
+"e": 18.62
+},
+{
+"w": "dot",
+"s": 18.62,
+"e": 19.02
+},
+{
+"w": "com's",
+"s": 19.02,
+"e": 19.5
+},
+{
+"w": "own",
+"s": 19.5,
+"e": 19.68
+},
+{
+"w": "name",
+"s": 19.68,
+"e": 19.92
+},
+{
+"w": "servers.",
+"s": 19.92,
+"e": 20.32
+},
+{
+"w": "And",
+"s": 20.84,
+"e": 21.04
+},
+{
+"w": "those",
+"s": 21.04,
+"e": 21.26
+},
+{
+"w": "finally",
+"s": 21.26,
+"e": 21.78
+},
+{
+"w": "return",
+"s": 21.78,
+"e": 22.2
+},
+{
+"w": "the",
+"s": 22.2,
+"e": 22.38
+},
+{
+"w": "IP",
+"s": 22.38,
+"e": 22.7
+},
+{
+"w": "address.",
+"s": 22.7,
+"e": 23.06
+}
+],
+[
+{
+"w": "The",
+"s": 0.0,
+"e": 0.12
+},
+{
+"w": "answer",
+"s": 0.12,
+"e": 0.42
+},
+{
+"w": "comes",
+"s": 0.42,
+"e": 0.8
+},
+{
+"w": "with",
+"s": 0.8,
+"e": 1.04
+},
+{
+"w": "a",
+"s": 1.04,
+"e": 1.18
+},
+{
+"w": "TTL,",
+"s": 1.18,
+"e": 1.56
+},
+{
+"w": "a",
+"s": 2.14,
+"e": 2.26
+},
+{
+"w": "time",
+"s": 2.26,
+"e": 2.48
+},
+{
+"w": "to",
+"s": 2.48,
+"e": 2.7
+},
+{
+"w": "live,",
+"s": 2.7,
+"e": 2.98
+},
+{
+"w": "so",
+"s": 3.3,
+"e": 3.52
+},
+{
+"w": "the",
+"s": 3.52,
+"e": 3.64
+},
+{
+"w": "resolver",
+"s": 3.64,
+"e": 4.12
+},
+{
+"w": "and",
+"s": 4.12,
+"e": 4.4
+},
+{
+"w": "your",
+"s": 4.4,
+"e": 4.56
+},
+{
+"w": "device",
+"s": 4.56,
+"e": 4.96
+},
+{
+"w": "can",
+"s": 4.96,
+"e": 5.22
+},
+{
+"w": "cache",
+"s": 5.22,
+"e": 5.54
+},
+{
+"w": "it",
+"s": 5.54,
+"e": 5.74
+},
+{
+"w": "for",
+"s": 5.74,
+"e": 5.92
+},
+{
+"w": "a",
+"s": 5.92,
+"e": 6.04
+},
+{
+"w": "while.",
+"s": 6.04,
+"e": 6.3
+},
+{
+"w": "That's",
+"s": 7.06,
+"e": 7.34
+},
+{
+"w": "why",
+"s": 7.34,
+"e": 7.54
+},
+{
+"w": "your",
+"s": 7.54,
+"e": 7.7
+},
+{
+"w": "next",
+"s": 7.7,
+"e": 7.98
+},
+{
+"w": "visit",
+"s": 7.98,
+"e": 8.26
+},
+{
+"w": "skips",
+"s": 8.26,
+"e": 8.66
+},
+{
+"w": "all",
+"s": 8.66,
+"e": 8.88
+},
+{
+"w": "of",
+"s": 8.88,
+"e": 9.02
+},
+{
+"w": "this.",
+"s": 9.02,
+"e": 9.26
+},
+{
+"w": "Think",
+"s": 9.9,
+"e": 10.0
+},
+{
+"w": "of",
+"s": 10.0,
+"e": 10.12
+},
+{
+"w": "it",
+"s": 10.12,
+"e": 10.24
+},
+{
+"w": "like",
+"s": 10.24,
+"e": 10.42
+},
+{
+"w": "asking",
+"s": 10.42,
+"e": 10.82
+},
+{
+"w": "for",
+"s": 10.82,
+"e": 11.04
+},
+{
+"w": "directions:",
+"s": 11.04,
+"e": 11.5
+},
+{
+"w": "the",
+"s": 12.14,
+"e": 12.22
+},
+{
+"w": "root",
+"s": 12.22,
+"e": 12.46
+},
+{
+"w": "knows",
+"s": 12.46,
+"e": 12.76
+},
+{
+"w": "which",
+"s": 12.76,
+"e": 13.06
+},
+{
+"w": "country,",
+"s": 13.06,
+"e": 13.56
+},
+{
+"w": "dot",
+"s": 13.56,
+"e": 13.56
+},
+{
+"w": "com",
+"s": 13.56,
+"e": 14.3
+},
+{
+"w": "knows",
+"s": 14.3,
+"e": 14.6
+},
+{
+"w": "the",
+"s": 14.6,
+"e": 14.84
+},
+{
+"w": "city,",
+"s": 14.84,
+"e": 15.12
+},
+{
+"w": "and",
+"s": 15.12,
+"e": 15.64
+},
+{
+"w": "the",
+"s": 15.64,
+"e": 15.76
+},
+{
+"w": "name",
+"s": 15.76,
+"e": 15.94
+},
+{
+"w": "server",
+"s": 15.94,
+"e": 16.32
+},
+{
+"w": "knows",
+"s": 16.32,
+"e": 16.62
+},
+{
+"w": "the",
+"s": 16.62,
+"e": 16.86
+},
+{
+"w": "exact",
+"s": 16.86,
+"e": 17.18
+},
+{
+"w": "house.",
+"s": 17.18,
+"e": 17.52
+}
+],
+[
+{
+"w": "Quick",
+"s": 0.0,
+"e": 0.18
+},
+{
+"w": "check.",
+"s": 0.18,
+"e": 0.52
+},
+{
+"w": "Pause",
+"s": 0.86,
+"e": 1.0
+},
+{
+"w": "and",
+"s": 1.0,
+"e": 1.32
+},
+{
+"w": "answer",
+"s": 1.32,
+"e": 1.6
+},
+{
+"w": "this.",
+"s": 1.6,
+"e": 1.94
+},
+{
+"w": "Which",
+"s": 2.42,
+"e": 2.54
+},
+{
+"w": "comes",
+"s": 2.54,
+"e": 2.78
+},
+{
+"w": "first,",
+"s": 2.78,
+"e": 3.22
+},
+{
+"w": "the",
+"s": 3.56,
+"e": 3.6
+},
+{
+"w": "TCP",
+"s": 3.6,
+"e": 4.04
+},
+{
+"w": "handshake",
+"s": 4.04,
+"e": 4.66
+},
+{
+"w": "or",
+"s": 4.96,
+"e": 5.04
+},
+{
+"w": "the",
+"s": 5.04,
+"e": 5.1
+},
+{
+"w": "TLS",
+"s": 5.1,
+"e": 5.12
+},
+{
+"w": "handshake?",
+"s": 5.12,
+"e": 6.24
+},
+{
+"w": "...",
+"s": 6.24,
+"e": 6.86
+},
+{
+"w": "It's",
+"s": 6.86,
+"e": 7.22
+},
+{
+"w": "TCP.",
+"s": 7.22,
+"e": 7.66
+},
+{
+"w": "You",
+"s": 8.38,
+"e": 8.48
+},
+{
+"w": "need",
+"s": 8.48,
+"e": 8.6
+},
+{
+"w": "a",
+"s": 8.6,
+"e": 8.72
+},
+{
+"w": "connection",
+"s": 8.72,
+"e": 9.04
+},
+{
+"w": "before",
+"s": 9.04,
+"e": 9.42
+},
+{
+"w": "you",
+"s": 9.42,
+"e": 9.62
+},
+{
+"w": "can",
+"s": 9.62,
+"e": 9.78
+},
+{
+"w": "secure",
+"s": 9.78,
+"e": 10.12
+},
+{
+"w": "it.",
+"s": 10.12,
+"e": 10.36
+}
+],
+[
+{
+"w": "Stop",
+"s": 0.0,
+"e": 0.24
+},
+{
+"w": "four,",
+"s": 0.24,
+"e": 0.54
+},
+{
+"w": "the",
+"s": 0.54,
+"e": 0.78
+},
+{
+"w": "TCP",
+"s": 0.78,
+"e": 1.2
+},
+{
+"w": "handshake.",
+"s": 1.2,
+"e": 1.82
+},
+{
+"w": "Now",
+"s": 2.52,
+"e": 2.64
+},
+{
+"w": "the",
+"s": 2.64,
+"e": 2.8
+},
+{
+"w": "browser",
+"s": 2.8,
+"e": 3.1
+},
+{
+"w": "knows",
+"s": 3.1,
+"e": 3.36
+},
+{
+"w": "the",
+"s": 3.92,
+"e": 3.92
+},
+{
+"w": "IP,",
+"s": 3.92,
+"e": 3.92
+},
+{
+"w": "so",
+"s": 4.26,
+"e": 4.32
+},
+{
+"w": "it",
+"s": 4.32,
+"e": 4.44
+},
+{
+"w": "opens",
+"s": 4.44,
+"e": 4.74
+},
+{
+"w": "a",
+"s": 4.74,
+"e": 4.9
+},
+{
+"w": "connection",
+"s": 4.9,
+"e": 5.18
+},
+{
+"w": "to",
+"s": 5.18,
+"e": 5.46
+},
+{
+"w": "the",
+"s": 5.46,
+"e": 5.58
+},
+{
+"w": "server,",
+"s": 5.58,
+"e": 5.88
+},
+{
+"w": "on",
+"s": 5.88,
+"e": 6.18
+},
+{
+"w": "port",
+"s": 6.18,
+"e": 6.42
+},
+{
+"w": "four",
+"s": 6.42,
+"e": 6.58
+},
+{
+"w": "four",
+"s": 6.58,
+"e": 6.74
+},
+{
+"w": "three",
+"s": 6.74,
+"e": 6.94
+},
+{
+"w": "for",
+"s": 6.94,
+"e": 7.48
+},
+{
+"w": "https.",
+"s": 7.48,
+"e": 7.98
+},
+{
+"w": "It",
+"s": 9.06,
+"e": 9.18
+},
+{
+"w": "takes",
+"s": 9.18,
+"e": 9.38
+},
+{
+"w": "three",
+"s": 9.38,
+"e": 9.66
+},
+{
+"w": "messages.",
+"s": 9.66,
+"e": 10.14
+},
+{
+"w": "SYN:",
+"s": 11.08,
+"e": 11.12
+},
+{
+"w": "hey,",
+"s": 11.48,
+"e": 11.72
+},
+{
+"w": "can",
+"s": 11.92,
+"e": 11.96
+},
+{
+"w": "we",
+"s": 11.96,
+"e": 12.1
+},
+{
+"w": "talk?",
+"s": 12.1,
+"e": 12.36
+},
+{
+"w": "SYN",
+"s": 12.92,
+"e": 13.04
+},
+{
+"w": "ACK:",
+"s": 13.04,
+"e": 13.4
+},
+{
+"w": "yes,",
+"s": 13.56,
+"e": 13.7
+},
+{
+"w": "I",
+"s": 13.84,
+"e": 13.96
+},
+{
+"w": "hear",
+"s": 13.96,
+"e": 14.14
+},
+{
+"w": "you.",
+"s": 14.14,
+"e": 14.42
+},
+{
+"w": "ACK:",
+"s": 14.94,
+"e": 15.18
+},
+{
+"w": "great,",
+"s": 15.36,
+"e": 15.56
+},
+{
+"w": "let's",
+"s": 15.72,
+"e": 16.02
+},
+{
+"w": "go.",
+"s": 16.02,
+"e": 16.22
+},
+{
+"w": "That",
+"s": 16.72,
+"e": 16.94
+},
+{
+"w": "costs",
+"s": 16.94,
+"e": 17.2
+},
+{
+"w": "one",
+"s": 17.2,
+"e": 17.48
+},
+{
+"w": "full",
+"s": 17.48,
+"e": 17.76
+},
+{
+"w": "round",
+"s": 17.76,
+"e": 17.98
+},
+{
+"w": "trip",
+"s": 17.98,
+"e": 18.2
+},
+{
+"w": "before",
+"s": 18.2,
+"e": 18.5
+},
+{
+"w": "any",
+"s": 18.5,
+"e": 18.7
+},
+{
+"w": "page",
+"s": 18.7,
+"e": 18.98
+},
+{
+"w": "data",
+"s": 18.98,
+"e": 19.24
+},
+{
+"w": "moves.",
+"s": 19.24,
+"e": 19.6
+},
+{
+"w": "If",
+"s": 19.6,
+"e": 20.24
+},
+{
+"w": "the",
+"s": 20.24,
+"e": 20.4
+},
+{
+"w": "server",
+"s": 20.4,
+"e": 20.62
+},
+{
+"w": "is",
+"s": 20.62,
+"e": 20.9
+},
+{
+"w": "fifty",
+"s": 20.9,
+"e": 21.22
+},
+{
+"w": "milliseconds",
+"s": 21.22,
+"e": 21.62
+},
+{
+"w": "away,",
+"s": 21.62,
+"e": 22.06
+},
+{
+"w": "that's",
+"s": 22.38,
+"e": 22.52
+},
+{
+"w": "fifty",
+"s": 22.52,
+"e": 22.8
+},
+{
+"w": "milliseconds",
+"s": 22.8,
+"e": 23.2
+},
+{
+"w": "gone.",
+"s": 23.2,
+"e": 23.62
+}
+],
+[
+{
+"w": "Why",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "bother?",
+"s": 0.22,
+"e": 0.58
+},
+{
+"w": "TCP",
+"s": 1.12,
+"e": 1.4
+},
+{
+"w": "promises",
+"s": 1.4,
+"e": 2.0
+},
+{
+"w": "that",
+"s": 2.0,
+"e": 2.38
+},
+{
+"w": "your",
+"s": 2.38,
+"e": 2.54
+},
+{
+"w": "data",
+"s": 2.54,
+"e": 2.84
+},
+{
+"w": "arrives",
+"s": 2.84,
+"e": 3.36
+},
+{
+"w": "complete",
+"s": 3.36,
+"e": 3.78
+},
+{
+"w": "and",
+"s": 3.78,
+"e": 4.08
+},
+{
+"w": "in",
+"s": 4.08,
+"e": 4.18
+},
+{
+"w": "order,",
+"s": 4.18,
+"e": 4.46
+},
+{
+"w": "and",
+"s": 4.9,
+"e": 5.04
+},
+{
+"w": "anything",
+"s": 5.04,
+"e": 5.4
+},
+{
+"w": "lost",
+"s": 5.4,
+"e": 5.88
+},
+{
+"w": "gets",
+"s": 5.88,
+"e": 6.12
+},
+{
+"w": "sent",
+"s": 6.12,
+"e": 6.42
+},
+{
+"w": "again.",
+"s": 6.42,
+"e": 6.7
+},
+{
+"w": "It's",
+"s": 7.4,
+"e": 7.58
+},
+{
+"w": "like",
+"s": 7.58,
+"e": 7.7
+},
+{
+"w": "a",
+"s": 7.7,
+"e": 7.82
+},
+{
+"w": "phone",
+"s": 7.82,
+"e": 8.04
+},
+{
+"w": "call",
+"s": 8.04,
+"e": 8.32
+},
+{
+"w": "where",
+"s": 8.32,
+"e": 8.58
+},
+{
+"w": "you",
+"s": 8.58,
+"e": 8.74
+},
+{
+"w": "both",
+"s": 8.74,
+"e": 8.94
+},
+{
+"w": "say",
+"s": 8.94,
+"e": 9.26
+},
+{
+"w": "hello",
+"s": 9.26,
+"e": 9.6
+},
+{
+"w": "before",
+"s": 9.6,
+"e": 9.98
+},
+{
+"w": "talking,",
+"s": 9.98,
+"e": 10.5
+},
+{
+"w": "instead",
+"s": 10.94,
+"e": 11.26
+},
+{
+"w": "of",
+"s": 11.26,
+"e": 11.42
+},
+{
+"w": "shouting",
+"s": 11.42,
+"e": 11.7
+},
+{
+"w": "a",
+"s": 11.7,
+"e": 11.88
+},
+{
+"w": "message",
+"s": 11.88,
+"e": 12.2
+},
+{
+"w": "and",
+"s": 12.2,
+"e": 12.74
+},
+{
+"w": "hoping",
+"s": 12.74,
+"e": 13.04
+},
+{
+"w": "someone",
+"s": 13.04,
+"e": 13.4
+},
+{
+"w": "heard.",
+"s": 13.4,
+"e": 13.64
+}
+],
+[
+{
+"w": "Stop",
+"s": 0.0,
+"e": 0.24
+},
+{
+"w": "five,",
+"s": 0.24,
+"e": 0.64
+},
+{
+"w": "the",
+"s": 0.88,
+"e": 0.92
+},
+{
+"w": "TLS",
+"s": 0.92,
+"e": 1.38
+},
+{
+"w": "handshake.",
+"s": 1.38,
+"e": 1.9
+},
+{
+"w": "This",
+"s": 2.5,
+"e": 2.66
+},
+{
+"w": "is",
+"s": 2.66,
+"e": 2.82
+},
+{
+"w": "the",
+"s": 2.82,
+"e": 2.96
+},
+{
+"w": "S",
+"s": 2.96,
+"e": 3.24
+},
+{
+"w": "in",
+"s": 3.42,
+"e": 3.48
+},
+{
+"w": "https.",
+"s": 3.48,
+"e": 4.08
+},
+{
+"w": "The",
+"s": 4.96,
+"e": 5.12
+},
+{
+"w": "browser",
+"s": 5.12,
+"e": 5.42
+},
+{
+"w": "says",
+"s": 5.42,
+"e": 5.72
+},
+{
+"w": "hello",
+"s": 5.72,
+"e": 6.08
+},
+{
+"w": "and",
+"s": 6.08,
+"e": 6.5
+},
+{
+"w": "lists",
+"s": 6.5,
+"e": 6.7
+},
+{
+"w": "the",
+"s": 6.7,
+"e": 6.92
+},
+{
+"w": "encryption",
+"s": 6.92,
+"e": 7.28
+},
+{
+"w": "it",
+"s": 7.28,
+"e": 7.56
+},
+{
+"w": "supports.",
+"s": 7.56,
+"e": 7.94
+},
+{
+"w": "The",
+"s": 8.66,
+"e": 8.82
+},
+{
+"w": "server",
+"s": 8.82,
+"e": 9.08
+},
+{
+"w": "replies",
+"s": 9.08,
+"e": 9.58
+},
+{
+"w": "with",
+"s": 9.58,
+"e": 9.82
+},
+{
+"w": "its",
+"s": 9.82,
+"e": 9.98
+},
+{
+"w": "choice",
+"s": 9.98,
+"e": 10.32
+},
+{
+"w": "and",
+"s": 10.32,
+"e": 10.7
+},
+{
+"w": "its",
+"s": 10.7,
+"e": 10.82
+},
+{
+"w": "certificate.",
+"s": 10.82,
+"e": 10.88
+},
+{
+"w": "That",
+"s": 11.82,
+"e": 12.18
+},
+{
+"w": "certificate",
+"s": 12.18,
+"e": 12.68
+},
+{
+"w": "proves",
+"s": 12.68,
+"e": 13.08
+},
+{
+"w": "the",
+"s": 13.08,
+"e": 13.36
+},
+{
+"w": "site",
+"s": 13.36,
+"e": 13.58
+},
+{
+"w": "really",
+"s": 13.58,
+"e": 14.0
+},
+{
+"w": "is",
+"s": 14.0,
+"e": 14.24
+},
+{
+"w": "example",
+"s": 14.24,
+"e": 14.62
+},
+{
+"w": "dot",
+"s": 14.62,
+"e": 14.62
+},
+{
+"w": "com,",
+"s": 14.62,
+"e": 15.36
+},
+{
+"w": "because",
+"s": 15.82,
+"e": 16.04
+},
+{
+"w": "it's",
+"s": 16.04,
+"e": 16.3
+},
+{
+"w": "signed",
+"s": 16.3,
+"e": 16.58
+},
+{
+"w": "by",
+"s": 16.58,
+"e": 16.8
+},
+{
+"w": "a",
+"s": 16.8,
+"e": 16.94
+},
+{
+"w": "certificate",
+"s": 16.94,
+"e": 17.3
+},
+{
+"w": "authority",
+"s": 17.3,
+"e": 17.84
+},
+{
+"w": "your",
+"s": 17.84,
+"e": 18.12
+},
+{
+"w": "device",
+"s": 18.12,
+"e": 18.58
+},
+{
+"w": "already",
+"s": 18.58,
+"e": 18.98
+},
+{
+"w": "trusts.",
+"s": 18.98,
+"e": 19.38
+},
+{
+"w": "Then",
+"s": 20.1,
+"e": 20.28
+},
+{
+"w": "both",
+"s": 20.28,
+"e": 20.5
+},
+{
+"w": "sides",
+"s": 20.5,
+"e": 20.92
+},
+{
+"w": "create",
+"s": 20.92,
+"e": 21.32
+},
+{
+"w": "the",
+"s": 21.32,
+"e": 21.56
+},
+{
+"w": "same",
+"s": 21.56,
+"e": 21.8
+},
+{
+"w": "secret",
+"s": 21.8,
+"e": 22.2
+},
+{
+"w": "keys,",
+"s": 22.2,
+"e": 22.66
+},
+{
+"w": "without",
+"s": 22.66,
+"e": 23.24
+},
+{
+"w": "ever",
+"s": 23.24,
+"e": 23.52
+},
+{
+"w": "sending",
+"s": 23.52,
+"e": 23.78
+},
+{
+"w": "those",
+"s": 23.78,
+"e": 24.12
+},
+{
+"w": "keys",
+"s": 24.12,
+"e": 24.42
+},
+{
+"w": "over",
+"s": 24.42,
+"e": 24.7
+},
+{
+"w": "the",
+"s": 24.7,
+"e": 24.82
+},
+{
+"w": "network.",
+"s": 24.82,
+"e": 25.1
+}
+],
+[
+{
+"w": "With",
+"s": 0.0,
+"e": 0.18
+},
+{
+"w": "TLS",
+"s": 0.18,
+"e": 0.56
+},
+{
+"w": "one",
+"s": 0.56,
+"e": 0.787
+},
+{
+"w": "point",
+"s": 0.787,
+"e": 1.166
+},
+{
+"w": "three,",
+"s": 1.166,
+"e": 1.62
+},
+{
+"w": "the",
+"s": 2.0,
+"e": 2.14
+},
+{
+"w": "modern",
+"s": 2.14,
+"e": 2.38
+},
+{
+"w": "version,",
+"s": 2.38,
+"e": 2.84
+},
+{
+"w": "this",
+"s": 3.12,
+"e": 3.3
+},
+{
+"w": "takes",
+"s": 3.3,
+"e": 3.52
+},
+{
+"w": "just",
+"s": 3.52,
+"e": 3.9
+},
+{
+"w": "one",
+"s": 3.9,
+"e": 4.2
+},
+{
+"w": "round",
+"s": 4.2,
+"e": 4.46
+},
+{
+"w": "trip.",
+"s": 4.46,
+"e": 4.78
+},
+{
+"w": "The",
+"s": 5.38,
+"e": 5.46
+},
+{
+"w": "older",
+"s": 5.46,
+"e": 5.78
+},
+{
+"w": "TLS",
+"s": 5.78,
+"e": 6.119
+},
+{
+"w": "one",
+"s": 6.119,
+"e": 6.457
+},
+{
+"w": "point",
+"s": 6.457,
+"e": 7.021
+},
+{
+"w": "two",
+"s": 7.021,
+"e": 7.36
+},
+{
+"w": "needed",
+"s": 7.36,
+"e": 7.58
+},
+{
+"w": "two.",
+"s": 7.58,
+"e": 7.98
+},
+{
+"w": "Think",
+"s": 8.6,
+"e": 8.78
+},
+{
+"w": "of",
+"s": 8.78,
+"e": 8.9
+},
+{
+"w": "it",
+"s": 8.9,
+"e": 9.02
+},
+{
+"w": "as",
+"s": 9.02,
+"e": 9.22
+},
+{
+"w": "checking",
+"s": 9.22,
+"e": 9.54
+},
+{
+"w": "someone's",
+"s": 9.54,
+"e": 10.12
+},
+{
+"w": "ID,",
+"s": 10.12,
+"e": 10.38
+},
+{
+"w": "then",
+"s": 10.86,
+"e": 11.0
+},
+{
+"w": "agreeing",
+"s": 11.0,
+"e": 11.28
+},
+{
+"w": "on",
+"s": 11.28,
+"e": 11.58
+},
+{
+"w": "a",
+"s": 11.58,
+"e": 11.74
+},
+{
+"w": "secret",
+"s": 11.74,
+"e": 12.02
+},
+{
+"w": "language",
+"s": 12.02,
+"e": 12.56
+},
+{
+"w": "only",
+"s": 12.56,
+"e": 12.98
+},
+{
+"w": "you",
+"s": 12.98,
+"e": 13.22
+},
+{
+"w": "two",
+"s": 13.22,
+"e": 13.48
+},
+{
+"w": "speak.",
+"s": 13.48,
+"e": 13.78
+},
+{
+"w": "Anyone",
+"s": 13.78,
+"e": 14.74
+},
+{
+"w": "listening",
+"s": 14.74,
+"e": 15.22
+},
+{
+"w": "on",
+"s": 15.22,
+"e": 15.48
+},
+{
+"w": "the",
+"s": 15.48,
+"e": 15.6
+},
+{
+"w": "coffee",
+"s": 15.6,
+"e": 15.86
+},
+{
+"w": "shop",
+"s": 15.86,
+"e": 16.22
+},
+{
+"w": "wifi",
+"s": 16.22,
+"e": 16.76
+},
+{
+"w": "just",
+"s": 16.76,
+"e": 17.24
+},
+{
+"w": "hears",
+"s": 17.24,
+"e": 17.56
+},
+{
+"w": "noise.",
+"s": 17.56,
+"e": 17.88
+}
+],
+[
+{
+"w": "Look",
+"s": 0.0,
+"e": 0.16
+},
+{
+"w": "at",
+"s": 0.16,
+"e": 0.3
+},
+{
+"w": "the",
+"s": 0.3,
+"e": 0.4
+},
+{
+"w": "timer.",
+"s": 0.4,
+"e": 0.74
+},
+{
+"w": "About",
+"s": 1.36,
+"e": 1.56
+},
+{
+"w": "a",
+"s": 1.56,
+"e": 1.604
+},
+{
+"w": "hundred",
+"s": 1.604,
+"e": 1.908
+},
+{
+"w": "and",
+"s": 1.908,
+"e": 2.039
+},
+{
+"w": "eighty",
+"s": 2.039,
+"e": 2.3
+},
+{
+"w": "milliseconds,",
+"s": 2.3,
+"e": 2.82
+},
+{
+"w": "and",
+"s": 3.38,
+"e": 3.52
+},
+{
+"w": "we",
+"s": 3.52,
+"e": 3.64
+},
+{
+"w": "still",
+"s": 3.64,
+"e": 3.86
+},
+{
+"w": "haven't",
+"s": 3.86,
+"e": 4.22
+},
+{
+"w": "asked",
+"s": 4.22,
+"e": 4.5
+},
+{
+"w": "for",
+"s": 4.5,
+"e": 4.7
+},
+{
+"w": "the",
+"s": 4.7,
+"e": 4.8
+},
+{
+"w": "page.",
+"s": 4.8,
+"e": 5.12
+},
+{
+"w": "That's",
+"s": 5.8,
+"e": 6.08
+},
+{
+"w": "why",
+"s": 6.08,
+"e": 6.24
+},
+{
+"w": "fast",
+"s": 6.24,
+"e": 6.64
+},
+{
+"w": "websites",
+"s": 6.64,
+"e": 7.1
+},
+{
+"w": "fight",
+"s": 7.1,
+"e": 7.52
+},
+{
+"w": "over",
+"s": 7.52,
+"e": 7.78
+},
+{
+"w": "every",
+"s": 7.78,
+"e": 8.16
+},
+{
+"w": "single",
+"s": 8.16,
+"e": 8.56
+},
+{
+"w": "round",
+"s": 8.56,
+"e": 8.84
+},
+{
+"w": "trip.",
+"s": 8.84,
+"e": 9.14
+}
+],
+[
+{
+"w": "Stop",
+"s": 0.0,
+"e": 0.26
+},
+{
+"w": "six,",
+"s": 0.26,
+"e": 0.58
+},
+{
+"w": "the",
+"s": 0.84,
+"e": 0.86
+},
+{
+"w": "HTTP",
+"s": 0.86,
+"e": 1.48
+},
+{
+"w": "request.",
+"s": 1.48,
+"e": 2.1
+},
+{
+"w": "Finally,",
+"s": 2.94,
+"e": 3.2
+},
+{
+"w": "the",
+"s": 3.42,
+"e": 3.52
+},
+{
+"w": "browser",
+"s": 3.52,
+"e": 3.88
+},
+{
+"w": "asks",
+"s": 3.88,
+"e": 4.3
+},
+{
+"w": "for",
+"s": 4.3,
+"e": 4.54
+},
+{
+"w": "the",
+"s": 4.54,
+"e": 4.64
+},
+{
+"w": "page.",
+"s": 4.64,
+"e": 4.96
+},
+{
+"w": "It",
+"s": 5.58,
+"e": 5.72
+},
+{
+"w": "sends",
+"s": 5.72,
+"e": 5.9
+},
+{
+"w": "a",
+"s": 5.9,
+"e": 6.02
+},
+{
+"w": "method,",
+"s": 6.02,
+"e": 6.34
+},
+{
+"w": "like",
+"s": 6.34,
+"e": 6.72
+},
+{
+"w": "GET,",
+"s": 6.72,
+"e": 7.04
+},
+{
+"w": "the",
+"s": 7.28,
+"e": 7.42
+},
+{
+"w": "path,",
+"s": 7.42,
+"e": 7.78
+},
+{
+"w": "slash",
+"s": 8.3,
+"e": 8.38
+},
+{
+"w": "login,",
+"s": 8.38,
+"e": 8.86
+},
+{
+"w": "and",
+"s": 8.86,
+"e": 9.08
+},
+{
+"w": "headers:",
+"s": 9.08,
+"e": 9.4
+},
+{
+"w": "the",
+"s": 10.0,
+"e": 10.06
+},
+{
+"w": "host",
+"s": 10.06,
+"e": 10.3
+},
+{
+"w": "name,",
+"s": 10.3,
+"e": 10.56
+},
+{
+"w": "the",
+"s": 10.78,
+"e": 10.84
+},
+{
+"w": "formats",
+"s": 10.84,
+"e": 11.16
+},
+{
+"w": "it",
+"s": 11.16,
+"e": 11.38
+},
+{
+"w": "accepts,",
+"s": 11.38,
+"e": 11.7
+},
+{
+"w": "and",
+"s": 11.7,
+"e": 12.16
+},
+{
+"w": "any",
+"s": 12.16,
+"e": 12.36
+},
+{
+"w": "cookies",
+"s": 12.36,
+"e": 12.68
+},
+{
+"w": "it",
+"s": 12.68,
+"e": 12.88
+},
+{
+"w": "has",
+"s": 12.88,
+"e": 13.06
+},
+{
+"w": "for",
+"s": 13.06,
+"e": 13.28
+},
+{
+"w": "this",
+"s": 13.28,
+"e": 13.42
+},
+{
+"w": "site.",
+"s": 13.42,
+"e": 13.72
+},
+{
+"w": "Cookies",
+"s": 14.68,
+"e": 14.68
+},
+{
+"w": "are",
+"s": 14.68,
+"e": 14.92
+},
+{
+"w": "how",
+"s": 14.92,
+"e": 15.08
+},
+{
+"w": "the",
+"s": 15.08,
+"e": 15.2
+},
+{
+"w": "server",
+"s": 15.2,
+"e": 15.5
+},
+{
+"w": "knows",
+"s": 15.5,
+"e": 15.76
+},
+{
+"w": "you're",
+"s": 15.76,
+"e": 16.08
+},
+{
+"w": "already",
+"s": 16.08,
+"e": 16.36
+},
+{
+"w": "logged",
+"s": 16.36,
+"e": 16.7
+},
+{
+"w": "in.",
+"s": 16.7,
+"e": 16.96
+}
+],
+[
+{
+"w": "Stop",
+"s": 0.0,
+"e": 0.26
+},
+{
+"w": "seven,",
+"s": 0.26,
+"e": 0.66
+},
+{
+"w": "the",
+"s": 0.84,
+"e": 0.88
+},
+{
+"w": "server",
+"s": 0.88,
+"e": 1.12
+},
+{
+"w": "side.",
+"s": 1.12,
+"e": 1.58
+},
+{
+"w": "Big",
+"s": 2.18,
+"e": 2.3
+},
+{
+"w": "sites",
+"s": 2.3,
+"e": 2.6
+},
+{
+"w": "don't",
+"s": 2.6,
+"e": 2.88
+},
+{
+"w": "run",
+"s": 2.88,
+"e": 3.06
+},
+{
+"w": "on",
+"s": 3.06,
+"e": 3.22
+},
+{
+"w": "one",
+"s": 3.22,
+"e": 3.42
+},
+{
+"w": "server.",
+"s": 3.42,
+"e": 3.84
+},
+{
+"w": "Your",
+"s": 4.34,
+"e": 4.48
+},
+{
+"w": "request",
+"s": 4.48,
+"e": 4.88
+},
+{
+"w": "often",
+"s": 4.88,
+"e": 5.28
+},
+{
+"w": "hits",
+"s": 5.28,
+"e": 5.56
+},
+{
+"w": "a",
+"s": 5.56,
+"e": 5.76
+},
+{
+"w": "CDN",
+"s": 5.76,
+"e": 6.26
+},
+{
+"w": "first:",
+"s": 6.26,
+"e": 6.6
+},
+{
+"w": "a",
+"s": 7.8,
+"e": 7.8
+},
+{
+"w": "server",
+"s": 7.8,
+"e": 7.8
+},
+{
+"w": "near",
+"s": 7.8,
+"e": 7.8
+},
+{
+"w": "you",
+"s": 7.8,
+"e": 8.06
+},
+{
+"w": "that",
+"s": 8.06,
+"e": 8.24
+},
+{
+"w": "might",
+"s": 8.24,
+"e": 8.44
+},
+{
+"w": "answer",
+"s": 8.44,
+"e": 8.84
+},
+{
+"w": "straight",
+"s": 8.84,
+"e": 9.24
+},
+{
+"w": "from",
+"s": 9.24,
+"e": 9.46
+},
+{
+"w": "its",
+"s": 9.46,
+"e": 9.64
+},
+{
+"w": "cache.",
+"s": 9.64,
+"e": 10.0
+},
+{
+"w": "If",
+"s": 10.64,
+"e": 10.82
+},
+{
+"w": "not,",
+"s": 10.82,
+"e": 11.1
+},
+{
+"w": "it",
+"s": 11.38,
+"e": 11.48
+},
+{
+"w": "reaches",
+"s": 11.48,
+"e": 11.76
+},
+{
+"w": "a",
+"s": 11.76,
+"e": 12.0
+},
+{
+"w": "load",
+"s": 12.0,
+"e": 12.24
+},
+{
+"w": "balancer,",
+"s": 12.24,
+"e": 12.76
+},
+{
+"w": "which",
+"s": 13.16,
+"e": 13.3
+},
+{
+"w": "picks",
+"s": 13.3,
+"e": 13.6
+},
+{
+"w": "one",
+"s": 13.6,
+"e": 13.88
+},
+{
+"w": "healthy",
+"s": 13.88,
+"e": 14.24
+},
+{
+"w": "server",
+"s": 14.24,
+"e": 14.6
+},
+{
+"w": "out",
+"s": 14.6,
+"e": 14.8
+},
+{
+"w": "of",
+"s": 14.8,
+"e": 14.94
+},
+{
+"w": "many.",
+"s": 14.94,
+"e": 15.1
+},
+{
+"w": "That",
+"s": 15.84,
+"e": 16.02
+},
+{
+"w": "app",
+"s": 16.02,
+"e": 16.28
+},
+{
+"w": "server",
+"s": 16.28,
+"e": 16.56
+},
+{
+"w": "runs",
+"s": 16.56,
+"e": 16.9
+},
+{
+"w": "the",
+"s": 16.9,
+"e": 17.14
+},
+{
+"w": "code,",
+"s": 17.14,
+"e": 17.48
+},
+{
+"w": "maybe",
+"s": 17.74,
+"e": 18.02
+},
+{
+"w": "reads",
+"s": 18.02,
+"e": 18.34
+},
+{
+"w": "a",
+"s": 18.34,
+"e": 18.52
+},
+{
+"w": "cache",
+"s": 18.62,
+"e": 18.86
+},
+{
+"w": "or",
+"s": 18.86,
+"e": 19.16
+},
+{
+"w": "a",
+"s": 19.16,
+"e": 19.28
+},
+{
+"w": "database,",
+"s": 19.28,
+"e": 19.72
+},
+{
+"w": "and",
+"s": 20.06,
+"e": 20.2
+},
+{
+"w": "builds",
+"s": 20.2,
+"e": 20.48
+},
+{
+"w": "the",
+"s": 20.48,
+"e": 20.72
+},
+{
+"w": "response.",
+"s": 20.72,
+"e": 21.08
+}
+],
+[
+{
+"w": "A",
+"s": 0.0,
+"e": 0.14
+},
+{
+"w": "load",
+"s": 0.14,
+"e": 0.36
+},
+{
+"w": "balancer",
+"s": 0.36,
+"e": 0.82
+},
+{
+"w": "is",
+"s": 0.82,
+"e": 1.14
+},
+{
+"w": "like",
+"s": 1.14,
+"e": 1.28
+},
+{
+"w": "the",
+"s": 1.28,
+"e": 1.44
+},
+{
+"w": "host",
+"s": 1.44,
+"e": 1.74
+},
+{
+"w": "at",
+"s": 1.74,
+"e": 1.96
+},
+{
+"w": "a",
+"s": 1.96,
+"e": 2.06
+},
+{
+"w": "busy",
+"s": 2.06,
+"e": 2.26
+},
+{
+"w": "restaurant.",
+"s": 2.26,
+"e": 3.219
+},
+{
+"w": "You",
+"s": 3.219,
+"e": 3.48
+},
+{
+"w": "don't",
+"s": 3.48,
+"e": 3.66
+},
+{
+"w": "pick",
+"s": 3.66,
+"e": 3.8
+},
+{
+"w": "your",
+"s": 3.8,
+"e": 3.98
+},
+{
+"w": "waiter.",
+"s": 3.98,
+"e": 4.2
+},
+{
+"w": "The",
+"s": 4.78,
+"e": 4.94
+},
+{
+"w": "host",
+"s": 4.94,
+"e": 5.22
+},
+{
+"w": "sends",
+"s": 5.22,
+"e": 5.5
+},
+{
+"w": "you",
+"s": 5.5,
+"e": 5.66
+},
+{
+"w": "to",
+"s": 5.66,
+"e": 5.8
+},
+{
+"w": "whoever's",
+"s": 5.8,
+"e": 6.26
+},
+{
+"w": "free,",
+"s": 6.26,
+"e": 6.58
+},
+{
+"w": "so",
+"s": 6.58,
+"e": 7.04
+},
+{
+"w": "no",
+"s": 7.04,
+"e": 7.28
+},
+{
+"w": "single",
+"s": 7.28,
+"e": 7.7
+},
+{
+"w": "waiter",
+"s": 7.7,
+"e": 8.02
+},
+{
+"w": "gets",
+"s": 8.02,
+"e": 8.32
+},
+{
+"w": "crushed.",
+"s": 8.32,
+"e": 8.68
+},
+{
+"w": "I",
+"s": 9.42,
+"e": 9.52
+},
+{
+"w": "go",
+"s": 9.52,
+"e": 9.7
+},
+{
+"w": "deeper",
+"s": 9.7,
+"e": 9.96
+},
+{
+"w": "on",
+"s": 9.96,
+"e": 10.22
+},
+{
+"w": "this",
+"s": 10.22,
+"e": 10.4
+},
+{
+"w": "in",
+"s": 10.4,
+"e": 10.6
+},
+{
+"w": "my",
+"s": 10.6,
+"e": 10.76
+},
+{
+"w": "system",
+"s": 10.76,
+"e": 11.1
+},
+{
+"w": "design",
+"s": 11.1,
+"e": 11.44
+},
+{
+"w": "video,",
+"s": 11.44,
+"e": 11.9
+},
+{
+"w": "linked",
+"s": 12.26,
+"e": 12.42
+},
+{
+"w": "at",
+"s": 12.42,
+"e": 12.64
+},
+{
+"w": "the",
+"s": 12.64,
+"e": 12.74
+},
+{
+"w": "end.",
+"s": 12.74,
+"e": 13.0
+}
+],
+[
+{
+"w": "Stop",
+"s": 0.0,
+"e": 0.28
+},
+{
+"w": "eight,",
+"s": 0.28,
+"e": 0.58
+},
+{
+"w": "the",
+"s": 0.78,
+"e": 0.84
+},
+{
+"w": "response.",
+"s": 0.84,
+"e": 1.24
+},
+{
+"w": "The",
+"s": 1.98,
+"e": 2.1
+},
+{
+"w": "server",
+"s": 2.1,
+"e": 2.38
+},
+{
+"w": "sends",
+"s": 2.38,
+"e": 2.7
+},
+{
+"w": "back",
+"s": 2.7,
+"e": 3.02
+},
+{
+"w": "a",
+"s": 3.02,
+"e": 3.18
+},
+{
+"w": "status",
+"s": 3.18,
+"e": 3.5
+},
+{
+"w": "code,",
+"s": 3.5,
+"e": 3.96
+},
+{
+"w": "headers,",
+"s": 4.34,
+"e": 4.5
+},
+{
+"w": "and",
+"s": 4.86,
+"e": 4.96
+},
+{
+"w": "the",
+"s": 4.96,
+"e": 5.08
+},
+{
+"w": "body.",
+"s": 5.08,
+"e": 5.38
+},
+{
+"w": "Two",
+"s": 6.02,
+"e": 6.092
+},
+{
+"w": "hundred",
+"s": 6.092,
+"e": 6.26
+},
+{
+"w": "means",
+"s": 6.26,
+"e": 6.7
+},
+{
+"w": "OK.",
+"s": 6.7,
+"e": 7.032
+},
+{
+"w": "Three",
+"s": 7.032,
+"e": 7.586
+},
+{
+"w": "oh",
+"s": 7.586,
+"e": 7.808
+},
+{
+"w": "one",
+"s": 7.808,
+"e": 8.14
+},
+{
+"w": "means",
+"s": 8.14,
+"e": 8.64
+},
+{
+"w": "the",
+"s": 8.64,
+"e": 8.84
+},
+{
+"w": "page",
+"s": 8.84,
+"e": 9.1
+},
+{
+"w": "moved,",
+"s": 9.1,
+"e": 9.54
+},
+{
+"w": "so",
+"s": 9.82,
+"e": 10.02
+},
+{
+"w": "the",
+"s": 10.02,
+"e": 10.14
+},
+{
+"w": "browser",
+"s": 10.14,
+"e": 10.5
+},
+{
+"w": "follows",
+"s": 10.5,
+"e": 10.92
+},
+{
+"w": "the",
+"s": 10.92,
+"e": 11.16
+},
+{
+"w": "new",
+"s": 11.16,
+"e": 11.3
+},
+{
+"w": "address.",
+"s": 11.3,
+"e": 11.66
+},
+{
+"w": "Four",
+"s": 12.48,
+"e": 12.592
+},
+{
+"w": "oh",
+"s": 12.592,
+"e": 12.648
+},
+{
+"w": "four",
+"s": 12.648,
+"e": 12.76
+},
+{
+"w": "means",
+"s": 12.76,
+"e": 13.3
+},
+{
+"w": "not",
+"s": 13.3,
+"e": 13.6
+},
+{
+"w": "found,",
+"s": 13.6,
+"e": 13.98
+},
+{
+"w": "and",
+"s": 14.32,
+"e": 14.52
+},
+{
+"w": "five",
+"s": 14.52,
+"e": 14.665
+},
+{
+"w": "hundred",
+"s": 14.665,
+"e": 14.92
+},
+{
+"w": "means",
+"s": 14.92,
+"e": 15.4
+},
+{
+"w": "the",
+"s": 15.4,
+"e": 15.64
+},
+{
+"w": "server",
+"s": 15.64,
+"e": 15.9
+},
+{
+"w": "broke.",
+"s": 15.9,
+"e": 16.22
+},
+{
+"w": "Headers",
+"s": 16.94,
+"e": 17.14
+},
+{
+"w": "like",
+"s": 17.14,
+"e": 17.34
+},
+{
+"w": "cache",
+"s": 17.34,
+"e": 17.66
+},
+{
+"w": "control",
+"s": 17.66,
+"e": 18.06
+},
+{
+"w": "tell",
+"s": 18.06,
+"e": 18.4
+},
+{
+"w": "the",
+"s": 18.4,
+"e": 18.56
+},
+{
+"w": "browser",
+"s": 18.56,
+"e": 18.92
+},
+{
+"w": "how",
+"s": 18.92,
+"e": 19.24
+},
+{
+"w": "long",
+"s": 19.24,
+"e": 19.5
+},
+{
+"w": "it",
+"s": 19.5,
+"e": 19.64
+},
+{
+"w": "can",
+"s": 19.64,
+"e": 19.78
+},
+{
+"w": "keep",
+"s": 19.78,
+"e": 19.94
+},
+{
+"w": "a",
+"s": 19.94,
+"e": 20.06
+},
+{
+"w": "copy.",
+"s": 20.06,
+"e": 20.3
+}
+],
+[
+{
+"w": "Stop",
+"s": 0.0,
+"e": 0.26
+},
+{
+"w": "nine,",
+"s": 0.26,
+"e": 0.72
+},
+{
+"w": "rendering.",
+"s": 1.02,
+"e": 1.5
+},
+{
+"w": "The",
+"s": 2.04,
+"e": 2.16
+},
+{
+"w": "browser",
+"s": 2.16,
+"e": 2.52
+},
+{
+"w": "reads",
+"s": 2.52,
+"e": 2.96
+},
+{
+"w": "the",
+"s": 2.96,
+"e": 3.16
+},
+{
+"w": "HTML",
+"s": 3.16,
+"e": 3.72
+},
+{
+"w": "and",
+"s": 3.72,
+"e": 4.16
+},
+{
+"w": "builds",
+"s": 4.16,
+"e": 4.4
+},
+{
+"w": "the",
+"s": 4.4,
+"e": 4.64
+},
+{
+"w": "DOM,",
+"s": 4.64,
+"e": 4.94
+},
+{
+"w": "a",
+"s": 5.48,
+"e": 5.64
+},
+{
+"w": "tree",
+"s": 5.64,
+"e": 5.88
+},
+{
+"w": "of",
+"s": 5.88,
+"e": 6.08
+},
+{
+"w": "every",
+"s": 6.08,
+"e": 6.38
+},
+{
+"w": "element",
+"s": 6.38,
+"e": 6.68
+},
+{
+"w": "on",
+"s": 6.68,
+"e": 6.98
+},
+{
+"w": "the",
+"s": 6.98,
+"e": 7.1
+},
+{
+"w": "page.",
+"s": 7.1,
+"e": 7.44
+},
+{
+"w": "It",
+"s": 8.04,
+"e": 8.16
+},
+{
+"w": "reads",
+"s": 8.16,
+"e": 8.44
+},
+{
+"w": "the",
+"s": 8.44,
+"e": 8.62
+},
+{
+"w": "CSS",
+"s": 8.62,
+"e": 9.0
+},
+{
+"w": "and",
+"s": 9.0,
+"e": 9.44
+},
+{
+"w": "builds",
+"s": 9.44,
+"e": 9.68
+},
+{
+"w": "the",
+"s": 9.68,
+"e": 9.92
+},
+{
+"w": "CSSOM,",
+"s": 9.92,
+"e": 10.72
+},
+{
+"w": "the",
+"s": 11.0,
+"e": 11.1
+},
+{
+"w": "styles.",
+"s": 11.1,
+"e": 11.38
+},
+{
+"w": "It",
+"s": 12.16,
+"e": 12.36
+},
+{
+"w": "combines",
+"s": 12.36,
+"e": 12.72
+},
+{
+"w": "them,",
+"s": 12.72,
+"e": 13.16
+},
+{
+"w": "works",
+"s": 13.32,
+"e": 13.6
+},
+{
+"w": "out",
+"s": 13.6,
+"e": 13.86
+},
+{
+"w": "where",
+"s": 13.86,
+"e": 14.08
+},
+{
+"w": "everything",
+"s": 14.08,
+"e": 14.48
+},
+{
+"w": "goes,",
+"s": 14.48,
+"e": 14.9
+},
+{
+"w": "which",
+"s": 15.24,
+"e": 15.38
+},
+{
+"w": "is",
+"s": 15.38,
+"e": 15.56
+},
+{
+"w": "called",
+"s": 15.56,
+"e": 15.84
+},
+{
+"w": "layout,",
+"s": 15.84,
+"e": 16.1
+},
+{
+"w": "and",
+"s": 16.58,
+"e": 16.74
+},
+{
+"w": "then",
+"s": 16.74,
+"e": 16.88
+},
+{
+"w": "paints",
+"s": 16.88,
+"e": 17.2
+},
+{
+"w": "the",
+"s": 17.2,
+"e": 17.44
+},
+{
+"w": "pixels",
+"s": 17.44,
+"e": 17.72
+},
+{
+"w": "on",
+"s": 17.72,
+"e": 17.98
+},
+{
+"w": "your",
+"s": 17.98,
+"e": 18.1
+},
+{
+"w": "screen.",
+"s": 18.1,
+"e": 18.36
+}
+],
+[
+{
+"w": "While",
+"s": 0.0,
+"e": 0.16
+},
+{
+"w": "it",
+"s": 0.16,
+"e": 0.3
+},
+{
+"w": "parses,",
+"s": 0.3,
+"e": 0.74
+},
+{
+"w": "the",
+"s": 0.74,
+"e": 0.96
+},
+{
+"w": "browser",
+"s": 0.96,
+"e": 1.22
+},
+{
+"w": "finds",
+"s": 1.22,
+"e": 1.64
+},
+{
+"w": "more",
+"s": 1.64,
+"e": 1.9
+},
+{
+"w": "things",
+"s": 1.9,
+"e": 2.14
+},
+{
+"w": "to",
+"s": 2.14,
+"e": 2.38
+},
+{
+"w": "fetch:",
+"s": 2.38,
+"e": 2.68
+},
+{
+"w": "CSS",
+"s": 3.42,
+"e": 3.66
+},
+{
+"w": "files,",
+"s": 3.66,
+"e": 4.22
+},
+{
+"w": "scripts,",
+"s": 4.66,
+"e": 4.88
+},
+{
+"w": "and",
+"s": 5.16,
+"e": 5.24
+},
+{
+"w": "images.",
+"s": 5.24,
+"e": 5.62
+},
+{
+"w": "It",
+"s": 6.34,
+"e": 6.44
+},
+{
+"w": "reuses",
+"s": 6.44,
+"e": 6.9
+},
+{
+"w": "the",
+"s": 6.9,
+"e": 7.12
+},
+{
+"w": "open",
+"s": 7.12,
+"e": 7.48
+},
+{
+"w": "connection",
+"s": 7.48,
+"e": 7.88
+},
+{
+"w": "for",
+"s": 7.88,
+"e": 8.22
+},
+{
+"w": "those,",
+"s": 8.22,
+"e": 8.6
+},
+{
+"w": "so",
+"s": 8.78,
+"e": 9.0
+},
+{
+"w": "it",
+"s": 9.0,
+"e": 9.12
+},
+{
+"w": "skips",
+"s": 9.12,
+"e": 9.38
+},
+{
+"w": "the",
+"s": 9.38,
+"e": 9.56
+},
+{
+"w": "handshakes.",
+"s": 9.56,
+"e": 10.14
+},
+{
+"w": "And",
+"s": 10.68,
+"e": 10.86
+},
+{
+"w": "a",
+"s": 10.86,
+"e": 10.98
+},
+{
+"w": "normal",
+"s": 10.98,
+"e": 11.32
+},
+{
+"w": "script",
+"s": 11.32,
+"e": 11.62
+},
+{
+"w": "tag,",
+"s": 11.62,
+"e": 12.02
+},
+{
+"w": "without",
+"s": 12.02,
+"e": 12.48
+},
+{
+"w": "async",
+"s": 12.48,
+"e": 12.9
+},
+{
+"w": "or",
+"s": 12.9,
+"e": 13.1
+},
+{
+"w": "defer,",
+"s": 13.1,
+"e": 13.48
+},
+{
+"w": "pauses",
+"s": 13.48,
+"e": 14.22
+},
+{
+"w": "parsing",
+"s": 14.22,
+"e": 14.7
+},
+{
+"w": "until",
+"s": 14.7,
+"e": 15.06
+},
+{
+"w": "it",
+"s": 15.06,
+"e": 15.2
+},
+{
+"w": "downloads",
+"s": 15.2,
+"e": 15.66
+},
+{
+"w": "and",
+"s": 15.66,
+"e": 15.96
+},
+{
+"w": "runs.",
+"s": 15.96,
+"e": 16.26
+},
+{
+"w": "That's",
+"s": 16.96,
+"e": 17.2
+},
+{
+"w": "a",
+"s": 17.2,
+"e": 17.28
+},
+{
+"w": "classic",
+"s": 17.28,
+"e": 17.56
+},
+{
+"w": "reason",
+"s": 17.56,
+"e": 17.88
+},
+{
+"w": "pages",
+"s": 17.88,
+"e": 18.3
+},
+{
+"w": "feel",
+"s": 18.3,
+"e": 18.66
+},
+{
+"w": "slow.",
+"s": 18.66,
+"e": 19.0
+}
+],
+[
+{
+"w": "Here's",
+"s": 0.0,
+"e": 0.3
+},
+{
+"w": "a",
+"s": 0.3,
+"e": 0.42
+},
+{
+"w": "bonus",
+"s": 0.42,
+"e": 0.66
+},
+{
+"w": "that",
+"s": 0.66,
+"e": 0.92
+},
+{
+"w": "impresses",
+"s": 0.92,
+"e": 1.52
+},
+{
+"w": "interviewers.",
+"s": 1.52,
+"e": 2.22
+},
+{
+"w": "With",
+"s": 2.7,
+"e": 2.82
+},
+{
+"w": "HTTP",
+"s": 2.82,
+"e": 3.356
+},
+{
+"w": "three,",
+"s": 3.356,
+"e": 4.16
+},
+{
+"w": "the",
+"s": 4.48,
+"e": 4.6
+},
+{
+"w": "browser",
+"s": 4.6,
+"e": 4.9
+},
+{
+"w": "uses",
+"s": 4.9,
+"e": 5.4
+},
+{
+"w": "QUIC,",
+"s": 5.4,
+"e": 5.76
+},
+{
+"w": "which",
+"s": 6.08,
+"e": 6.26
+},
+{
+"w": "runs",
+"s": 6.26,
+"e": 6.56
+},
+{
+"w": "over",
+"s": 6.56,
+"e": 6.9
+},
+{
+"w": "UDP,",
+"s": 6.9,
+"e": 7.32
+},
+{
+"w": "and",
+"s": 7.32,
+"e": 8.14
+},
+{
+"w": "does",
+"s": 8.14,
+"e": 8.3
+},
+{
+"w": "the",
+"s": 8.3,
+"e": 8.48
+},
+{
+"w": "connection",
+"s": 8.48,
+"e": 8.84
+},
+{
+"w": "and",
+"s": 8.84,
+"e": 9.2
+},
+{
+"w": "the",
+"s": 9.2,
+"e": 9.32
+},
+{
+"w": "encryption",
+"s": 9.32,
+"e": 9.68
+},
+{
+"w": "handshake",
+"s": 9.68,
+"e": 10.3
+},
+{
+"w": "together.",
+"s": 10.3,
+"e": 10.74
+},
+{
+"w": "One",
+"s": 11.46,
+"e": 11.74
+},
+{
+"w": "round",
+"s": 11.74,
+"e": 11.98
+},
+{
+"w": "trip",
+"s": 11.98,
+"e": 12.28
+},
+{
+"w": "instead",
+"s": 12.28,
+"e": 12.66
+},
+{
+"w": "of",
+"s": 12.66,
+"e": 12.84
+},
+{
+"w": "two.",
+"s": 12.84,
+"e": 13.1
+},
+{
+"w": "On",
+"s": 13.64,
+"e": 13.78
+},
+{
+"w": "a",
+"s": 13.78,
+"e": 13.88
+},
+{
+"w": "repeat",
+"s": 13.88,
+"e": 14.16
+},
+{
+"w": "visit,",
+"s": 14.16,
+"e": 14.52
+},
+{
+"w": "it",
+"s": 14.78,
+"e": 14.92
+},
+{
+"w": "can",
+"s": 14.92,
+"e": 15.04
+},
+{
+"w": "even",
+"s": 15.04,
+"e": 15.26
+},
+{
+"w": "send",
+"s": 15.26,
+"e": 15.58
+},
+{
+"w": "data",
+"s": 15.58,
+"e": 15.9
+},
+{
+"w": "right",
+"s": 15.9,
+"e": 16.22
+},
+{
+"w": "away.",
+"s": 16.22,
+"e": 16.52
+}
+],
+[
+{
+"w": "So,",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "the",
+"s": 0.22,
+"e": 0.4
+},
+{
+"w": "interview",
+"s": 0.4,
+"e": 0.76
+},
+{
+"w": "moment.",
+"s": 0.76,
+"e": 1.16
+},
+{
+"w": "The",
+"s": 1.66,
+"e": 1.82
+},
+{
+"w": "wrong",
+"s": 1.82,
+"e": 2.06
+},
+{
+"w": "answer:",
+"s": 2.06,
+"e": 2.48
+},
+{
+"w": "the",
+"s": 2.92,
+"e": 3.08
+},
+{
+"w": "browser",
+"s": 3.08,
+"e": 3.42
+},
+{
+"w": "sends",
+"s": 3.42,
+"e": 3.72
+},
+{
+"w": "a",
+"s": 3.72,
+"e": 3.86
+},
+{
+"w": "request,",
+"s": 3.86,
+"e": 4.24
+},
+{
+"w": "and",
+"s": 4.24,
+"e": 4.6
+},
+{
+"w": "gets",
+"s": 4.6,
+"e": 4.78
+},
+{
+"w": "the",
+"s": 4.78,
+"e": 5.0
+},
+{
+"w": "page",
+"s": 5.0,
+"e": 5.2
+},
+{
+"w": "back.",
+"s": 5.2,
+"e": 5.58
+},
+{
+"w": "The",
+"s": 6.1,
+"e": 6.26
+},
+{
+"w": "right",
+"s": 6.26,
+"e": 6.48
+},
+{
+"w": "answer",
+"s": 6.48,
+"e": 6.84
+},
+{
+"w": "names",
+"s": 6.84,
+"e": 7.18
+},
+{
+"w": "every",
+"s": 7.18,
+"e": 7.5
+},
+{
+"w": "stop:",
+"s": 7.5,
+"e": 7.96
+},
+{
+"w": "URL",
+"s": 8.54,
+"e": 8.74
+},
+{
+"w": "and",
+"s": 8.74,
+"e": 9.22
+},
+{
+"w": "cache,",
+"s": 9.22,
+"e": 9.6
+},
+{
+"w": "DNS,",
+"s": 9.8,
+"e": 10.16
+},
+{
+"w": "TCP,",
+"s": 10.7,
+"e": 11.06
+},
+{
+"w": "TLS,",
+"s": 11.68,
+"e": 11.96
+},
+{
+"w": "the",
+"s": 12.46,
+"e": 12.5
+},
+{
+"w": "HTTP",
+"s": 12.5,
+"e": 13.02
+},
+{
+"w": "request,",
+"s": 13.02,
+"e": 13.6
+},
+{
+"w": "the",
+"s": 13.96,
+"e": 14.04
+},
+{
+"w": "server,",
+"s": 14.04,
+"e": 14.36
+},
+{
+"w": "the",
+"s": 14.62,
+"e": 14.66
+},
+{
+"w": "response,",
+"s": 14.66,
+"e": 15.12
+},
+{
+"w": "and",
+"s": 15.34,
+"e": 15.4
+},
+{
+"w": "rendering.",
+"s": 15.4,
+"e": 15.8
+},
+{
+"w": "Same",
+"s": 16.78,
+"e": 16.84
+},
+{
+"w": "question,",
+"s": 16.84,
+"e": 17.26
+},
+{
+"w": "completely",
+"s": 17.74,
+"e": 17.88
+},
+{
+"w": "different",
+"s": 17.88,
+"e": 18.36
+},
+{
+"w": "impression.",
+"s": 18.36,
+"e": 18.7
+}
+],
+[
+{
+"w": "Here",
+"s": 0.0,
+"e": 0.18
+},
+{
+"w": "it",
+"s": 0.18,
+"e": 0.32
+},
+{
+"w": "is",
+"s": 0.32,
+"e": 0.46
+},
+{
+"w": "in",
+"s": 0.46,
+"e": 0.64
+},
+{
+"w": "one",
+"s": 0.64,
+"e": 0.84
+},
+{
+"w": "breath.",
+"s": 0.84,
+"e": 1.18
+},
+{
+"w": "The",
+"s": 1.68,
+"e": 1.76
+},
+{
+"w": "browser",
+"s": 1.76,
+"e": 2.12
+},
+{
+"w": "parses",
+"s": 2.12,
+"e": 2.64
+},
+{
+"w": "the",
+"s": 2.64,
+"e": 2.8
+},
+{
+"w": "URL",
+"s": 2.8,
+"e": 3.12
+},
+{
+"w": "and",
+"s": 3.12,
+"e": 3.58
+},
+{
+"w": "checks",
+"s": 3.58,
+"e": 3.8
+},
+{
+"w": "its",
+"s": 3.8,
+"e": 4.04
+},
+{
+"w": "cache.",
+"s": 4.04,
+"e": 4.42
+},
+{
+"w": "DNS",
+"s": 5.34,
+"e": 5.34
+},
+{
+"w": "turns",
+"s": 5.34,
+"e": 5.68
+},
+{
+"w": "the",
+"s": 5.68,
+"e": 5.9
+},
+{
+"w": "name",
+"s": 5.9,
+"e": 6.06
+},
+{
+"w": "into",
+"s": 6.06,
+"e": 6.28
+},
+{
+"w": "an",
+"s": 6.28,
+"e": 6.42
+},
+{
+"w": "IP",
+"s": 6.42,
+"e": 6.8
+},
+{
+"w": "address.",
+"s": 6.8,
+"e": 7.22
+},
+{
+"w": "TCP",
+"s": 7.98,
+"e": 8.54
+},
+{
+"w": "opens",
+"s": 8.54,
+"e": 8.56
+},
+{
+"w": "a",
+"s": 8.56,
+"e": 8.72
+},
+{
+"w": "connection.",
+"s": 8.72,
+"e": 9.1
+},
+{
+"w": "TLS",
+"s": 10.04,
+"e": 10.04
+},
+{
+"w": "proves",
+"s": 10.04,
+"e": 10.56
+},
+{
+"w": "who",
+"s": 10.56,
+"e": 10.8
+},
+{
+"w": "the",
+"s": 10.8,
+"e": 10.92
+},
+{
+"w": "server",
+"s": 10.92,
+"e": 11.16
+},
+{
+"w": "is,",
+"s": 11.16,
+"e": 11.6
+},
+{
+"w": "and",
+"s": 11.6,
+"e": 11.9
+},
+{
+"w": "encrypts",
+"s": 11.9,
+"e": 12.42
+},
+{
+"w": "everything.",
+"s": 12.42,
+"e": 12.8
+},
+{
+"w": "The",
+"s": 13.48,
+"e": 13.62
+},
+{
+"w": "browser",
+"s": 13.62,
+"e": 13.98
+},
+{
+"w": "sends",
+"s": 13.98,
+"e": 14.3
+},
+{
+"w": "an",
+"s": 14.3,
+"e": 14.52
+},
+{
+"w": "HTTP",
+"s": 14.52,
+"e": 15.16
+},
+{
+"w": "request.",
+"s": 15.16,
+"e": 15.78
+},
+{
+"w": "A",
+"s": 16.48,
+"e": 16.54
+},
+{
+"w": "CDN",
+"s": 16.54,
+"e": 17.24
+},
+{
+"w": "or",
+"s": 17.24,
+"e": 17.5
+},
+{
+"w": "load",
+"s": 17.5,
+"e": 17.76
+},
+{
+"w": "balancer",
+"s": 17.76,
+"e": 18.3
+},
+{
+"w": "routes",
+"s": 18.3,
+"e": 18.62
+},
+{
+"w": "it",
+"s": 18.62,
+"e": 18.82
+},
+{
+"w": "to",
+"s": 18.82,
+"e": 18.96
+},
+{
+"w": "a",
+"s": 18.96,
+"e": 19.08
+},
+{
+"w": "server,",
+"s": 19.08,
+"e": 19.44
+},
+{
+"w": "which",
+"s": 19.64,
+"e": 19.9
+},
+{
+"w": "sends",
+"s": 19.9,
+"e": 20.18
+},
+{
+"w": "back",
+"s": 20.18,
+"e": 20.52
+},
+{
+"w": "a",
+"s": 20.52,
+"e": 20.66
+},
+{
+"w": "response.",
+"s": 20.66,
+"e": 21.04
+},
+{
+"w": "And",
+"s": 21.72,
+"e": 21.88
+},
+{
+"w": "the",
+"s": 21.88,
+"e": 22.0
+},
+{
+"w": "browser",
+"s": 22.0,
+"e": 22.38
+},
+{
+"w": "builds",
+"s": 22.38,
+"e": 22.74
+},
+{
+"w": "the",
+"s": 22.74,
+"e": 22.96
+},
+{
+"w": "DOM",
+"s": 22.96,
+"e": 23.26
+},
+{
+"w": "and",
+"s": 23.26,
+"e": 23.8
+},
+{
+"w": "paints",
+"s": 23.8,
+"e": 24.06
+},
+{
+"w": "the",
+"s": 24.06,
+"e": 24.26
+},
+{
+"w": "page.",
+"s": 24.26,
+"e": 24.52
+}
+],
+[
+{
+"w": "Three",
+"s": 0.0,
+"e": 0.2
+},
+{
+"w": "tips",
+"s": 0.2,
+"e": 0.46
+},
+{
+"w": "to",
+"s": 0.46,
+"e": 0.64
+},
+{
+"w": "nail",
+"s": 0.64,
+"e": 0.8
+},
+{
+"w": "it.",
+"s": 0.8,
+"e": 1.08
+},
+{
+"w": "One,",
+"s": 1.66,
+"e": 1.72
+},
+{
+"w": "say",
+"s": 2.04,
+"e": 2.06
+},
+{
+"w": "the",
+"s": 2.06,
+"e": 2.2
+},
+{
+"w": "steps",
+"s": 2.2,
+"e": 2.46
+},
+{
+"w": "in",
+"s": 2.46,
+"e": 2.68
+},
+{
+"w": "order.",
+"s": 2.68,
+"e": 2.98
+},
+{
+"w": "Two,",
+"s": 3.52,
+"e": 3.9
+},
+{
+"w": "give",
+"s": 4.2,
+"e": 4.3
+},
+{
+"w": "one",
+"s": 4.3,
+"e": 4.56
+},
+{
+"w": "reason",
+"s": 4.56,
+"e": 4.86
+},
+{
+"w": "for",
+"s": 4.86,
+"e": 5.14
+},
+{
+"w": "each",
+"s": 5.14,
+"e": 5.32
+},
+{
+"w": "step,",
+"s": 5.32,
+"e": 5.68
+},
+{
+"w": "like",
+"s": 5.98,
+"e": 6.08
+},
+{
+"w": "TCP",
+"s": 6.08,
+"e": 6.6
+},
+{
+"w": "for",
+"s": 6.6,
+"e": 7.06
+},
+{
+"w": "reliability,",
+"s": 7.06,
+"e": 7.58
+},
+{
+"w": "and",
+"s": 7.58,
+"e": 8.14
+},
+{
+"w": "TLS",
+"s": 8.14,
+"e": 8.56
+},
+{
+"w": "for",
+"s": 8.56,
+"e": 8.92
+},
+{
+"w": "trust.",
+"s": 8.92,
+"e": 9.24
+},
+{
+"w": "Three,",
+"s": 9.92,
+"e": 10.26
+},
+{
+"w": "finish",
+"s": 10.58,
+"e": 10.74
+},
+{
+"w": "with",
+"s": 10.74,
+"e": 10.94
+},
+{
+"w": "a",
+"s": 10.94,
+"e": 11.06
+},
+{
+"w": "bonus,",
+"s": 11.06,
+"e": 11.34
+},
+{
+"w": "like",
+"s": 11.34,
+"e": 11.72
+},
+{
+"w": "caching,",
+"s": 11.72,
+"e": 12.22
+},
+{
+"w": "CDNs,",
+"s": 12.46,
+"e": 13.2
+},
+{
+"w": "or",
+"s": 13.38,
+"e": 13.46
+},
+{
+"w": "HTTP",
+"s": 13.46,
+"e": 14.04
+},
+{
+"w": "three.",
+"s": 14.04,
+"e": 14.58
+},
+{
+"w": "That's",
+"s": 15.18,
+"e": 15.52
+},
+{
+"w": "what",
+"s": 15.52,
+"e": 15.6
+},
+{
+"w": "makes",
+"s": 15.6,
+"e": 15.78
+},
+{
+"w": "an",
+"s": 15.78,
+"e": 15.94
+},
+{
+"w": "answer",
+"s": 15.94,
+"e": 16.22
+},
+{
+"w": "sound",
+"s": 16.22,
+"e": 16.56
+},
+{
+"w": "senior.",
+"s": 16.56,
+"e": 16.82
+}
+],
+[
+{
+"w": "Now",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "you",
+"s": 0.22,
+"e": 0.38
+},
+{
+"w": "know",
+"s": 0.38,
+"e": 0.56
+},
+{
+"w": "what",
+"s": 0.56,
+"e": 0.76
+},
+{
+"w": "really",
+"s": 0.76,
+"e": 1.06
+},
+{
+"w": "happens",
+"s": 1.06,
+"e": 1.44
+},
+{
+"w": "in",
+"s": 1.44,
+"e": 1.68
+},
+{
+"w": "that",
+"s": 1.68,
+"e": 1.84
+},
+{
+"w": "split",
+"s": 1.84,
+"e": 2.12
+},
+{
+"w": "second.",
+"s": 2.12,
+"e": 2.56
+},
+{
+"w": "Comment",
+"s": 3.28,
+"e": 3.56
+},
+{
+"w": "one",
+"s": 3.56,
+"e": 3.84
+},
+{
+"w": "word:",
+"s": 3.84,
+"e": 4.12
+},
+{
+"w": "which",
+"s": 4.62,
+"e": 4.76
+},
+{
+"w": "stop",
+"s": 4.76,
+"e": 5.08
+},
+{
+"w": "surprised",
+"s": 5.08,
+"e": 5.6
+},
+{
+"w": "you",
+"s": 5.6,
+"e": 5.8
+},
+{
+"w": "most?",
+"s": 5.8,
+"e": 6.16
+},
+{
+"w": "DNS,",
+"s": 6.7,
+"e": 7.06
+},
+{
+"w": "TLS,",
+"s": 7.44,
+"e": 7.7
+},
+{
+"w": "or",
+"s": 8.16,
+"e": 8.22
+},
+{
+"w": "render?",
+"s": 8.22,
+"e": 8.5
+},
+{
+"w": "Want",
+"s": 9.02,
+"e": 9.28
+},
+{
+"w": "the",
+"s": 9.28,
+"e": 9.42
+},
+{
+"w": "next",
+"s": 9.42,
+"e": 9.64
+},
+{
+"w": "level?",
+"s": 9.64,
+"e": 9.96
+},
+{
+"w": "Watch",
+"s": 10.58,
+"e": 10.74
+},
+{
+"w": "my",
+"s": 10.74,
+"e": 11.02
+},
+{
+"w": "system",
+"s": 11.02,
+"e": 11.34
+},
+{
+"w": "design",
+"s": 11.34,
+"e": 11.68
+},
+{
+"w": "video",
+"s": 11.68,
+"e": 11.98
+},
+{
+"w": "next,",
+"s": 11.98,
+"e": 12.42
+},
+{
+"w": "and",
+"s": 12.42,
+"e": 12.8
+},
+{
+"w": "subscribe",
+"s": 12.8,
+"e": 13.26
+},
+{
+"w": "for",
+"s": 13.26,
+"e": 13.56
+},
+{
+"w": "more",
+"s": 13.56,
+"e": 13.74
+},
+{
+"w": "interview",
+"s": 13.74,
+"e": 14.08
+},
+{
+"w": "answers",
+"s": 14.08,
+"e": 14.44
+},
+{
+"w": "like",
+"s": 14.44,
+"e": 14.76
+},
+{
+"w": "this.",
+"s": 14.76,
+"e": 15.04
+}
+]
+]
+}

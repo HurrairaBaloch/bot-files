@@ -1,0 +1,9 @@
+Every Java interview asks this. What actually happens when you call map put?
+Picture a post office with sorting boxes. Those boxes are the buckets. put drops your key into one.
+First, hashCode turns the key into a number, then that number becomes a bucket index.
+If that bucket is empty, it stores the entry. Average case, that's O of one — fast.
+If two keys land in the same bucket, HashMap walks the list and calls equals to find a match.
+When one list hits eight entries, Java eight turns it into a red-black tree, so worst case is O of log n.
+When the map is about seventy five percent full, it doubles the buckets and spreads the entries out.
+A bad hashCode turns O of one into O of log n or worse. Override equals and hashCode both. Save this.
+Save this for your next Java interview, and send it to a friend who still freestyles hashCode. Follow bytecodemedia.

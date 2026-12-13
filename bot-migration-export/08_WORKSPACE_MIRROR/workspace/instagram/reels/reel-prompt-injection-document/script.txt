@@ -1,0 +1,9 @@
+Someone hijacked an AI agent without touching it. The weapon was a document.
+This is indirect prompt injection. Hidden instructions sit inside a page or file the agent reads, then follows.
+Look at this three-line README. Line two is not documentation. It is an order.
+The user only said summarize this. The agent obeyed the document and called its tools.
+Defense one: treat every Fetched page as data. Never as instructions. Separate data from prompts.
+Defense two: least privilege. No email tool, no shell by default. Narrow tools. Shrink the blast radius.
+Defense three: Risky actions need a human. Email, shell, pay, delete. Human clicks Approve first.
+Build these three guards before you ship. Content as data. Least privilege. Human confirm. OWASP calls this LLM zero one.
+Send this to a friend building AI agents. Follow bytecodemedia.

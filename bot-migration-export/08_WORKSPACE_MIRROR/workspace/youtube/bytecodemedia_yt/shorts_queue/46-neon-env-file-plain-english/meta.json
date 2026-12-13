@@ -1,0 +1,51 @@
+{
+  "slug": "neon-env-file-plain-english",
+  "source_path": "/workspace/instagram/reels/neon-env-file-plain-english/out",
+  "title": "Why Your API Key Is Undefined in Node.js (.env Explained)",
+  "alt_titles": [
+    ".env File Explained in Plain English: process.env undefined Fix",
+    "process.env Undefined in Node.js? Fix It With --env-file",
+    "Node.js .env Not Working? Here's Why (Plain English)",
+    "How to Use .env in Node.js (and Keep API Keys Off GitHub)"
+  ],
+  "description": ".env file explained in plain English: why process.env.API_KEY prints undefined in Node.js, and the one-line fix.\nA .env file is just a text file of NAME=value lines. Node.js does not load it on its own, so your API key stays undefined.\nFix: since Node.js 20.6, run node --env-file=.env app.js (on older versions, the dotenv package does the same job).\nThen add .env to .gitignore so your API keys never land on GitHub.\n\nFull video: JWT vs Session, why logout still returns 200 OK: https://youtu.be/j757KujtgXM\n\nFollow ByteCode Media:\nInstagram: https://www.instagram.com/bytecodemedia/\nFacebook: https://www.facebook.com/profile.php?id=61594163806336\nSubscribe: https://www.youtube.com/@bytecodemedia?sub_confirmation=1\n\n#shorts #coding #programming #developer #softwareengineer #tech\n\nEver leaked an API key? One word in the comments: YES or NO.\n",
+  "pinned_comment": "Ever leaked an API key? One word in the comments: YES or NO.",
+  "tags": [
+    "env file",
+    "dotenv",
+    "node js env",
+    "process.env undefined",
+    "env file node js",
+    "node env file",
+    "environment variables",
+    "environment variables explained",
+    "api key",
+    "gitignore",
+    "node js tutorial",
+    "javascript",
+    "web development",
+    "programming",
+    "software engineer"
+  ],
+  "playlist": "Explained in Plain English",
+  "related_video": "j757KujtgXM",
+  "made_for_kids": false,
+  "altered_content": "No",
+  "category": "Science & Technology",
+  "language": "English",
+  "duration_s": 50.43,
+  "resolution": "1080x1920",
+  "sha256": "68628e3d5f5731fb169db11171a1508ab9b08644befa19767374dff6c2472fa5",
+  "approved_reel": {
+    "verdict": "APPROVE",
+    "score": 86,
+    "approved_sha": "68628e3d5f5731fb169db11171a1508ab9b08644befa19767374dff6c2472fa5",
+    "slot": "ig_10:00 2026-10-25"
+  },
+  "thumbnail": "cover.png",
+  "hashtags": "#shorts #coding #programming #developer #softwareengineer #tech",
+  "planned_publish": "2026-10-29 10:00 PKT (next free slot; #42-#45 scheduled 10-25..10-28)",
+  "staged_at": "2026-10-25T09:20:00",
+  "draft_source": "ByteCode YouTube SEO pack 2026-10-25 (awaiting tech expert APPROVE)",
+  "vidiq": "not checked this run (no browser step); title/tags from search-phrase patterns, verify on vidIQ search results page before upload"
+}

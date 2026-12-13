@@ -1,0 +1,55 @@
+REVIEW PACK reels/remotion-fastest-growing-tech-jobs (fb #30) for 2026-11-03, remotion motion toolkit 1080x1920 60fps
+mp4: /workspace/instagram/reels/remotion-fastest-growing-tech-jobs/out/reel.mp4
+sha256: b02341f63c39483519b64422c98f280fb1ea5b9f05413f03a5c3d45ddfec326f
+duration: 48.5s (incl. end card with logo + SUBSCRIBE + bell)  LUFS: -14.05 LUFS, TP -1.39 (target -14), music bed bcm_upbeat_loop_112bpm
+voice: Kokoro af_heart speed 0.85   font: Inter   camera: static   theme: security-navy (career-amber failed theme_diff: accent dE 12.2 vs laptop, bg dE 12.2 vs senior-code-rules; security-navy is the only theme passing vs prev 3 and differing from IG ai-purple, dE 22.9)
+hook template: B = STAMP (ask "1 Developer or 2 Security?", "Tech jobs are shrinking" struck with MYTH stamp -> "Projected to grow" pill, note "BLS projections, 2025–35")
+motions: GROWBARS (self-drawing growth bars: All jobs 3% baseline, then Developer 10% / Security 21% / Data scientists 35%; label "Projected growth, 2025–35 (BLS)"), glowing COUNTERS +10% / +21% / +35% (each with "projected 2025–35" and a skill line). Patterns: strike-stamp, rail (1 Software developer / 2 Security analyst / Which grows faster?), table (Type 1 / 2 / DS).
+hard gates: ALL PASS {"duration_35_55": {"pass": true, "info": "48.5s"}, "first_frame_check": {"pass": true, "info": "tech=['developer'] broken_output=\"'Tech jobs are shrinking' myth struck out with MYTH stamp at frame 0, swapped to 'Projected to grow'; BLS projections, 2025-35\" lit=6.9% (manifest+pixels; no OCR on box)"}, "tech_spelling": {"pass": true, "info": "clean"}, "empty_frame_check": {"pass": true, "info": "samples=97 min_lit=4.01% empty_at=[]"}, "early_payoff_6s": {"pass": true, "info": "payoff 'Projected to grow' at 2.4s"}, "spoken_hook_problem_first": {"pass": true, "info": "first spoken sentence='Think tech jobs are shrinking?' words=5 title_only=False (title goes on the tile; speak the broken result first, <=10 words)"}, "safe_zone_4x5_icons": {"pass": true, "info": "max_outside_px=0 fail_frames=[] overlay=/workspace/instagram/reels/remotion-fastest-growing-tech-jobs/out/safe_zone_overlay.png"}, "end_card_logo_subscribe": {"pass": true, "info": "props.dur=46.61 video=48.50s end_card_grab=/workspace/instagram/reels/remotion-fastest-growing-tech-jobs/out/end_card.png (needs Remotion engine >=2026-10-30 safe build)"}, "caption_box_in_safe": {"pass": true, "info": "top caption min y=337 (>=285), bottom caption box max y=1596 (<=1635) incl glow/scale, grab=/workspace/instagram/reels/remotion-fastest-growing-tech-jobs/out/caption_box_grab.png"}}
+soft gates: ALL PASS {"soft_top_caption_4_7_words": {"pass": true, "info": "top captions word counts=[5, 6, 4, 4, 4, 4, 6]"}, "soft_no_camera_pan": {"pass": true, "info": "staticCam=True camera moves=0"}, "soft_arrow_flow_max_1": {"pass": true, "info": "arrows=0 flows(clustered by >3s gap)=0"}, "soft_patterns_2_4": {"pass": true, "info": "pattern kinds=['rail', 'strike', 'table'] + arrow_flow=False"}, "soft_theme_differs_prev3": {"pass": true, "info": "theme=security-navy differs from 3 Reels (dE>=20.0)"}, "soft_motions_2_3": {"pass": true, "info": "toolkit motions=['counter', 'growbars']"}, "soft_motion_set_differs_prev": {"pass": true, "info": "motions=['counter', 'growbars'] differ from ['reels/remotion-uuid-vs-autoincrement']"}, "soft_dynamic_top_caption": {"pass": true, "info": "topCaptions=7 word_timings=92"}, "soft_max_hold_3s": {"pass": true, "info": "longest static stretch=2.75s from 2.75s"}}
+safe-zone grab: /workspace/instagram/reels/remotion-fastest-growing-tech-jobs/out/safe_zone_overlay.png
+end card grab: /workspace/instagram/reels/remotion-fastest-growing-tech-jobs/out/end_card.png
+caption-box grab: /workspace/instagram/reels/remotion-fastest-growing-tech-jobs/out/caption_box_grab.png
+contact sheet: /workspace/instagram/reels/remotion-fastest-growing-tech-jobs/out/contact_sheet.png   cover: /workspace/instagram/reels/remotion-fastest-growing-tech-jobs/out/cover.png
+YouTube link: https://youtu.be/t_uXaF6orNk (oEmbed 200 checked 2026-11-02 PKT, author ByteCode Media)
+top captions: 0 Tech jobs *shrinking*? Not quite | @Quick pick. Type 1 or Type 2: *faster?* | @Software developers: Software developers: *+10%* projected | @Information security Security analysts: *+21%* projected | @And data Data scientists: *+35%* projected | @The average All jobs average: *3%* | @So Type Type 2 wins. *1 or 2?*
+script: Think tech jobs are shrinking? The US Bureau of Labor Statistics says no. Quick pick. Type 1, software developer, or Type 2, security analyst. Which grows faster? Software developers: projected to grow 10 percent from 2025 to 2035. The skill: building and testing software. Information security analysts: 21 percent. Their skill: protecting networks from attacks. And data scientists: 35 percent. Their key skill: turning data into decisions. The average for all jobs is just 3 percent. So Type 2 beats Type 1, and data science leads. Are you Type 1 or 2?
+SOURCES (BLS Occupational Outlook Handbook, fetched live 2026-11-02 ~18:15 PKT):
+- Software developers: +10% projected 2025–35. https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm
+- Information security analysts: +21% projected 2025–35. https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm
+- Data scientists: +35% projected 2025–35. https://www.bls.gov/ooh/math/data-scientists.htm
+- All occupations average: 3% (same BLS pages, "average for all occupations").
+- NOTE: the brief said 2024–34, but BLS pages now show 2025–35 projections; the Reel uses the live 2025–35 figures and says "projected" and "2025–35" on screen.
+
+CAPTION:
+Think tech jobs are shrinking? The US Bureau of Labor Statistics projects growth 📈
+
+Projected growth, 2025–35 (BLS Occupational Outlook Handbook):
+• Software developers: +10% (skill: building and testing software)
+• Information security analysts: +21% (skill: protecting networks)
+• Data scientists: +35% (skill: turning data into decisions)
+• All occupations average: +3%
+
+📤 Send this to a friend picking a tech career.
+💬 One word: Type 1 or 2?
+
+#techcareers #coding #cybersecurity #datascience #tech
+
+Full deep dive on YouTube: https://youtu.be/t_uXaF6orNk
+
+APPROVE.json: not written (tech expert only). Not published.
+
+REVISION 2 (tech expert REVISE ~75, 2026-11-02 PKT):
+- BLS re-fetched live 2026-11-02 PKT; exact source sentences:
+  * "Overall employment of software developers, quality assurance analysts, and testers is projected to grow 10 percent from 2025 to 2035, much faster than the average for all occupations." (chart: Software developers 10%) https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm
+  * "Employment of information security analysts is projected to grow 21 percent from 2025 to 2035, much faster than the average for all occupations." https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm
+  * "Employment of data scientists is projected to grow 35 percent from 2025 to 2035, much faster than the average for all occupations." https://www.bls.gov/ooh/math/data-scientists.htm
+  * All occupations: "The projected percent change in employment from 2025 to 2035. The average growth rate for all occupations is 3 percent." and chart "Total, all occupations: 3%" (same pages).
+- 0:38-0:40 growbars: the bar labels now show only the exact source value (10/21/35/3%, no count-up, so no 28%). Bar heights are proportional to the same values. Labels: Developers / Security analysts / Data scientists / All jobs. Every on-screen value (counters, bar labels, bar lengths, progress bars, table, top captions, caption) = 10 / 21 / 35 / 3.
+- 0:41-0:46 table: rows appear with the voice (Type 2 at "2", Type 1 at "Type 1", DS at "data science"), then row highlights move with the voice: Type 2 (0:41.1), DS (0:42.7), Type 1 ("Type 1?", 0:44.5), Type 2 ("2?", 0:45.1). Longest still stretch in the whole Reel is now 2.75s.
+- MYTH stamp: 70px gap added under the question line; no overlap.
+- 0:13-0:36 counters: full-width 884px cards, number up to 340px, 72px label. Each card has a full-width progress bar (value/35) with an "all jobs: 3%" marker. The roll lands on the spoken number. The "projected 2025-35" line fades in whole, and the skill appears as a pill word-by-word with the voice.
+- Hold gate miss: checks.py soft_max_hold_3s counted a step as "static" only if the mean abs frame diff < 0.15. The table's faint key-column fade (mean 0.47, max 29 grey levels, ~0% pixels visibly changed) at 0:44.25-0:44.75 reset the counter, splitting a 3.75s hold (0:42.75-0:46.5) into two short runs. Fix: a step counts as change only if >=0.5% of content pixels change by >24 grey levels. Re-run on the old FB render: WARN 3.75s from 42.50s (caught). Backup checks.py.bak_20261102_hold.
+
+REVISION 3 (tech expert rev2 note, 2026-11-02 PKT):
+- Counter cards no longer sit blank: on all three cards (Developers @12.46s, Security @23.24s, Data scientists @30.37s) the count-up now starts 0.15s after the card enters (number fades in over 0-0.25s). The roll is longer (2.39 / 2.18 / 1.45s), so it still lands as the voice says the number, at the same times as before: 15.0s / 25.57s / 31.97s. Frame grabs at card entry + 0.3s show +6%, +14%, +29% already rolling with the bar filling; grabs at the landing times show +10%, +21%, +35%. Longest still stretch: 2.75s.

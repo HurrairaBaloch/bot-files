@@ -1,0 +1,13 @@
+How does an API stop one user from taking the whole server down? 🪣
+
+A token bucket holds tokens that refill at a steady rate:
+• Each request spends one token
+• A full bucket lets you burst, then you wait
+• An empty bucket returns HTTP 429, and the server stays up
+Give each user their own bucket. One shared limit means a noisy client drains it for everyone.
+
+Amazon API Gateway, Envoy and Google's Guava library all use this.
+
+Where would you put the limit? Comment below 👇 and follow for more.
+
+#tokenbucket #ratelimiting #systemdesign #softwareengineering #backend #programming #api #coding #developer #bytecodemedia

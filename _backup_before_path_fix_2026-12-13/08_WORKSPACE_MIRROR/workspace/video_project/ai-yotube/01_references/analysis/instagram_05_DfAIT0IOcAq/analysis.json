@@ -1,0 +1,28 @@
+{
+  "file": "01_references\\instagram\\05_DfAIT0IOcAq.mp4",
+  "duration_s": 148.12,
+  "width": 1080,
+  "height": 1920,
+  "fps": 60.0,
+  "video_codec": "vp9",
+  "audio_codec": "aac",
+  "size_mb": 13.03,
+  "meta": {
+    "title": "Video by _devoops",
+    "description": "The 7 levels of APIs, explained with one food delivery app 🍕\n\nEvery new problem unlocks the next level. Save this:\n\n1️⃣ REST (OpenAPI, Postman): everything on the server has its own address. Your app asks (GET /menu), the server answers, then forgets you\n2️⃣ GraphQL (GraphQL, Apollo): a home screen needs 4 things = 4 REST trips, each bringing back more than you show. GraphQL = one trip, only the fields you ask for\n3️⃣ Webhooks (Stripe, GitHub): stop asking \"paid yet?\" every second (that's polling). The payment company calls your server when it's done. Like a doorbell\n4️⃣ SSE, server-sent events: a phone has no address for webhooks, so it opens one line and holds it open. The server pushes every update down it. It's how AI chatbots stream their answers\n5️⃣ WebSockets (Discord, Figma): SSE flows one way. A WebSocket keeps one line open both ways: chat, multiplayer, live collaboration\n6️⃣ gRPC (Google, Netflix): between your own services, tiny binary messages and one shared contract (.proto) instead of text. Fast, and nothing gets misread\n7️⃣ The boss: real apps mix all six. One pizza order: GraphQL home screen → REST menu → webhook payment → gRPC kitchen → SSE tracking → WebSocket rider chat\n\nStart at level one. Climb only when something breaks.\n\nWhich level is your app on? 👇\n\n#api #systemdesign #backend #restapi #graphql",
+    "uploader": "Devoops",
+    "channel": "_devoops",
+    "view_count": null,
+    "like_count": 2929,
+    "tags": null,
+    "webpage_url": "https://www.instagram.com/reel/DfAIT0IOcAq/"
+  },
+  "transcript": {
+    "language": "en",
+    "words": 398,
+    "segments": 62
+  },
+  "scene_count": 0,
+  "avg_shot_len_s": 148.12,
+  "scenes": []
+}

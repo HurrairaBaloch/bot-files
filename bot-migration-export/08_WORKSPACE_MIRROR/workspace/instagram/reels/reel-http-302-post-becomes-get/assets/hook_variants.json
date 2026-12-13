@@ -1,0 +1,5 @@
+[{"formula":"negative_contrast","text":"You sent a POST, but your new endpoint received a GET. Why?"},
+ {"formula":"outcome_preview","text":"Your POST hits a 302 redirect and quietly becomes a GET. Why?"},
+ {"formula":"specific_problem","text":"Your form POST hit a 302 and arrived as an empty GET. Why?"},
+ {"formula":"curiosity_gap","text":"Your POST hit a 302, and its body vanished. Where did it go?"},
+ {"formula":"stakes_address","text":"Your checkout POST hit a 302, and the order data vanished. Why?"}]

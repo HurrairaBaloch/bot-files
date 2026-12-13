@@ -1,0 +1,42 @@
+{
+  "slug": "sql-null-not-in",
+  "source_path": "/workspace/instagram/reels/_fb_backfill/sql-null-not-in",
+  "aliases": [
+    "reel-sql-null-notin-trap"
+  ],
+  "title": "SQL NULL Trap: Why NOT IN Returns Zero Rows #shorts",
+  "description": "SQL NULL + NOT IN returns zero rows.\nSend this to a SQL friend.\nFollow @bytecodemedia for daily backend & AI explainers\n#shorts #programming #sql #database #codingchallenge",
+  "tags": [
+    "sql null",
+    "sql not in",
+    "not in null",
+    "sql gotcha",
+    "sql",
+    "database",
+    "coding challenge",
+    "backend development",
+    "programming",
+    "programming shorts",
+    "bytecode media"
+  ],
+  "playlist": "ByteCode Shorts: Coding Tips & Gotchas",
+  "category": "Science & Technology",
+  "made_for_kids": false,
+  "language": "English",
+  "duration_s": 45.01,
+  "resolution": "720x1280",
+  "aspect_ratio": "9:16",
+  "has_audio": true,
+  "sha256": "029e73bdca7d077bdd79235b1b4c835483f12dab1bfecd8484122064b8487990",
+  "thumbnail": "cover.png",
+  "problems": [],
+  "blocked": false,
+  "warnings": [
+    "no PUBLISHED.json in source: Facebook-only backfill Reel (posted 2026-09-27, 142 FB views at staging); queued explicitly by user",
+    "source is the Business Suite 'Download HD' copy at 720x1280 (not 1080x1920); fine for Shorts",
+    "no cover.png in source: cover.png is the 2.5s hook frame upscaled to 1080x1920 (custom Shorts thumbnails can't be set until channel phone verification / from desktop Studio anyway)",
+    "description/title drafted from the FB caption only (caption's own follow line replaced by the standard one); content checked against a frame contact sheet"
+  ],
+  "draft_source": "hand-written",
+  "staged_at": "2026-10-04T14:17:20"
+}

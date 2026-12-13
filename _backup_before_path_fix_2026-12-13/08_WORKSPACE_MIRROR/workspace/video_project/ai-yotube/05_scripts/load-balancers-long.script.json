@@ -1,0 +1,31 @@
+{
+  "id": "load-balancers-long",
+  "title": "Load Balancers Explained",
+  "category": "SYSTEM DESIGN",
+  "short": "LOAD BALANCERS",
+  "theme": "cyan",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "gap_s": 0.3,
+  "scenes": [
+    {"id": "hook", "text": "Your app runs on *one server*. Launch day comes, traffic *triples*, and that one box *falls over*. Your whole site is *down*. The fix every big site uses is a *load balancer*. Let's see how it works, how it picks a server, and the mistakes that still take sites down."},
+    {"id": "what", "text": "A load balancer is *one front door*. Clients only ever see *one address*. Behind it sits a *pool* of identical servers, and the balancer forwards each request to one of them. Traffic grows? *Add* a server. One server *dies*? The others keep serving."},
+    {"id": "rr", "text": "The simplest way to choose is *round robin*. Server one, two, three, then back to one. It's the *default* in NGINX. Write an upstream block with three servers and nothing else, and round robin is what you get."},
+    {"id": "weighted", "text": "But not every machine is equal, so you add *weights*. In the NGINX docs, server one gets *weight three*. Out of every *five* requests, *three* go to it, and *one* to each of the others."},
+    {"id": "flaw", "text": "Round robin has a blind spot. It counts *requests*, not *work*. One request is a quick page. The next is a *ten second* report export. Round robin keeps feeding the server that's already *stuck*.", "speak": "Round robin has a blind spot. It counts requests, not work. One request is a quick page. The next is a ten second report export. Round robin keeps feeding the server that's already stuck."},
+    {"id": "least", "text": "So use *least connections*. The balancer tracks how many requests each server is *still working on*, and sends the next one to the server with the *fewest*. Slow requests stop piling up in one place."},
+    {"id": "herd", "text": "At big scale, you run *many* balancers, and each one has a slightly *stale* view. They all spot the same *emptiest* server, and they all rush it at once. NGINX calls this *herd behavior*."},
+    {"id": "two", "text": "The fix sounds lazy. Pick *two* servers at *random*, and send the request to the *less busy* one. That's the *power of two choices*. NGINX ships it as *random two*."},
+    {"id": "proof", "text": "Michael *Mitzenmacher* proved why it works. Going from one random choice to *two* gives an *exponential* improvement in waiting time. Going to *three* is only a *constant factor* better."},
+    {"id": "passive", "text": "None of this helps if you send traffic to a *dead* server. That's what *health checks* are for. *Passive* checks watch real traffic. In NGINX, by default, *one* failed attempt marks a server unavailable for *ten seconds*."},
+    {"id": "active", "text": "*Active* checks probe each server on a timer. HAProxy's defaults check every *two seconds*, mark a server *dead* after *three* failures in a row, and bring it back after *two* successes. So a dead server leaves the pool in about *six seconds*."},
+    {"id": "l4", "text": "Next question: what does the balancer actually *see*? A *layer four* balancer works with *IP addresses* and *ports*. It forwards connections without reading them. AWS's *Network Load Balancer* works here, and handles *millions* of requests per second."},
+    {"id": "l7", "text": "A *layer seven* balancer reads the *HTTP request* itself. So it can route by *path*: slash *API* goes to one group of servers, slash *images* to another. That's AWS's *Application Load Balancer*."},
+    {"id": "sticky", "text": "Now the classic bug. A user logs in on server *one*, and their session lives in that server's *memory*. The next request lands on server *two*, and they're *logged out*."},
+    {"id": "stickyfix", "text": "One fix is *sticky sessions*. NGINX's *IP hash* sends each client to the same server. But if that server dies, those sessions die with it. The better fix: keep servers *stateless*, and put sessions in a *shared store* like *Redis*."},
+    {"id": "drain", "text": "Deploying? Don't just kill a server. *Drain* it. Stop sending it *new* requests, and let the *in-flight* ones finish. On AWS, that deregistration delay defaults to *300 seconds*.", "speak": "Deploying? Don't just kill a server. Drain it. Stop sending it new requests, and let the in-flight ones finish. On AWS, that deregistration delay defaults to 300 seconds."},
+    {"id": "spof", "text": "Last trap: the balancer itself is now a *single point of failure*. So you run *two*. With *VRRP*, for example through *keepalived*, they share one *virtual IP*. If the active one dies, the *backup* takes over that address."},
+    {"id": "interview", "text": "So in an interview, say this. A load balancer gives clients *one address* and spreads requests across a *pool*. *Round robin* for equal work, *least connections* for uneven work, *two random choices* at scale. *Health checks* drop dead servers. Keep servers *stateless*, and run the balancer as a *pair*."},
+    {"id": "cta", "text": "Which algorithm does your app use right now? Tell me in the *comments*, and *subscribe* for more system design, explained."}
+  ]
+}

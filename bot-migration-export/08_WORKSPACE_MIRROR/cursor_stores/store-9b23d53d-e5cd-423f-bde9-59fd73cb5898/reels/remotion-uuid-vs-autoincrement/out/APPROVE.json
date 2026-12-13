@@ -1,0 +1,10 @@
+{
+ "decision": "APPROVE",
+ "verdict": "APPROVE",
+ "score": 90,
+ "sha256": "3514602b3c1d2a7ce16b1b04397628107dfa2f9f477478a9de8d1753855b6f1d",
+ "slot": "ig_10:00 2026-11-02",
+ "reviewer": "tech expert",
+ "date": "2026-11-01",
+ "notes": "Revision verified: fixes in, captions measured y332-1596 inside the 285-1635 safe box, end card OK, concept-literal motions, distinct look."
+}

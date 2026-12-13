@@ -1,0 +1,38 @@
+{
+ "duration_35_55": {
+  "pass": true,
+  "info": "48.6s"
+ },
+ "first_frame_check": {
+  "pass": true,
+  "info": "tech=['RAM', 'SSD', 'CPU'] broken_output=\"'Pricier = faster' myth struck out with MYTH stamp, swapped to 'Check 3 specs'; RAM \u00b7 SSD \u00b7 CPU\" lit=4.2% (manifest+pixels; no OCR on box)"
+ },
+ "tech_spelling": {
+  "pass": true,
+  "info": "clean"
+ },
+ "empty_frame_check": {
+  "pass": true,
+  "info": "samples=97 min_lit=3.96% empty_at=[]"
+ },
+ "early_payoff_6s": {
+  "pass": true,
+  "info": "payoff 'Check 3 specs' at 3.0s"
+ },
+ "spoken_hook_problem_first": {
+  "pass": true,
+  "info": "first spoken sentence='Your new coding laptop freezes.' words=5 title_only=False (title goes on the tile; speak the broken result first, <=10 words)"
+ },
+ "safe_zone_4x5_icons": {
+  "pass": true,
+  "info": "max_outside_px=0 fail_frames=[] overlay=/workspace/instagram/reels/remotion-laptop-specs-coding/out/safe_zone_overlay.png"
+ },
+ "end_card_logo_subscribe": {
+  "pass": true,
+  "info": "props.dur=46.74 video=48.60s end_card_grab=/workspace/instagram/reels/remotion-laptop-specs-coding/out/end_card.png (needs Remotion engine >=2026-10-30 safe build)"
+ },
+ "caption_box_in_safe": {
+  "pass": true,
+  "info": "top caption min y=336 (>=285), bottom caption box max y=1596 (<=1635) incl glow/scale, grab=/workspace/instagram/reels/remotion-laptop-specs-coding/out/caption_box_grab.png"
+ }
+}

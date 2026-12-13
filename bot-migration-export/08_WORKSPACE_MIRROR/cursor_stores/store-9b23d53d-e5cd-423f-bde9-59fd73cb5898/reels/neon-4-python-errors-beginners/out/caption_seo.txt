@@ -1,0 +1,17 @@
+Which Python error hit you first: Type, Index, Name or Value?
+
+4 errors every beginner meets, and what each one means:
+1. TypeError: 'Age: ' + 25 mixes text and a number. Fix: str(25)
+2. IndexError: [1, 2, 3] has indexes 0, 1, 2, so nums[3] is out of range
+3. NameError: a typo like totl. Python 3.10+ even suggests the fix: NameError: name 'totl' is not defined. Did you mean: 'total'?
+4. ValueError: int('abc') gets the right type but a value that isn't a number. Wrap it in try / except ValueError
+
+Tip: read the last line of the traceback first. It names the error.
+
+Send this to a friend who just started Python.
+
+Comment one word: Type, Index, Name or Value 👇
+
+#coding #programming #developer #softwareengineer #tech
+
+Full deep dive on YouTube: https://youtu.be/NS1a8GLcyao

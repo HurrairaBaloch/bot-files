@@ -1,0 +1,52 @@
+{
+  "channel": "MindStick Animated (@mindstickanimated) only",
+  "channel_id": "UCOMMY4iwu4Mteb-V9QttaJA",
+  "scheduled_for": null,
+  "video": "/workspace/stick-channel/short11/final/mindstick_short11_sharpen_the_axe.mp4",
+  "sha256": "33c5aeb96bb9cc9abd00804e3003eb702bfb667740cb6130a789f48470991d46",
+  "title": "Sharpen the Axe First #shorts",
+  "description": "All effort, no progress. He chops and chops, but the blade just bounces off. Three swings, barely a dent. He thinks he's too weak. Then he looks at the axe: it's dull.\nHe stops, sharpens it, and one swing brings the tree down. He was never weak. His axe was dull. Rest. Sharpen. Swing again.\n\nMusic: Darkest Child by Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttp://creativecommons.org/licenses/by/4.0/\n\n#shorts #motivation #mindset #selfimprovement #stickman",
+  "tags": [
+    "sharpen the axe",
+    "sharpen your axe",
+    "all effort no progress",
+    "work smarter not harder",
+    "rest is productive",
+    "burnout",
+    "feeling stuck",
+    "you're not weak",
+    "sharpen the saw",
+    "stop and sharpen",
+    "motivation",
+    "mindset",
+    "self improvement",
+    "stickman animation",
+    "stick figure animation",
+    "stick figure story",
+    "motivational shorts",
+    "animated motivation",
+    "never give up",
+    "MindStick Animated"
+  ],
+  "settings": {
+    "visibility": "Public",
+    "made_for_kids": false,
+    "category": "Education",
+    "license": "Standard YouTube License",
+    "language": "English"
+  },
+  "pinned_comment": "What's your 'dull axe' right now: sleep, skills, or burnout? Sometimes the fastest way forward is to stop and sharpen.",
+  "music": {
+    "track": "Darkest Child",
+    "artist": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0 (attribution required, included in description)",
+    "source_file": "/workspace/stick-channel/music/KevinMacLeod_Darkest_Child.mp3",
+    "excerpt": "54.168s-80.168s"
+  },
+  "thumbnails": [
+    "final/thumb_1080x1920.jpg",
+    "final/thumb_1280x720.jpg"
+  ],
+  "thumbnail_note": "FINAL. Posted titles and thumbnails are never changed (standing rule, Waqas 2026-12-02), so get these right before upload. A custom thumbnail needs phone verification (not enabled). If it is still not enabled at upload, skip it and keep the default. Wording matches the on-screen hook (ALL EFFORT. NO PROGRESS.) and the lesson (SHARPEN THE AXE.), with PROGRESS, SHARPEN and AXE gold as in the video. The hero figure is pure white with no yellow.",
+  "notes": "Candidate render. Music: Kevin MacLeod 'Darkest Child' (CC BY 4.0) excerpt + numpy SFX (scripts/build_short11_audio.py). No voiceover. Do not upload until Waqas confirms after tech expert QC/APPROVE of this exact sha256. No APPROVE.json or WAQAS_GO.json has been written."
+}

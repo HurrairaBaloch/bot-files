@@ -1,0 +1,72 @@
+1
+00:00:00,150 --> 00:00:01,710
+AI fine-tune files.
+
+2
+00:00:02,210 --> 00:00:03,950
+Which format streams one record at
+
+3
+00:00:03,950 --> 00:00:04,410
+a time?
+
+4
+00:00:04,850 --> 00:00:05,690
+Pick A or B.
+
+5
+00:00:06,280 --> 00:00:08,520
+A giant JSON array looks neat.
+
+6
+00:00:09,060 --> 00:00:10,200
+But you must load the whole
+
+7
+00:00:10,200 --> 00:00:11,980
+file before you read one row.
+
+8
+00:00:12,580 --> 00:00:15,600
+JSONL, also called NDJSON,
+
+9
+00:00:16,140 --> 00:00:18,180
+puts one JSON object on each
+
+10
+00:00:18,180 --> 00:00:18,520
+line.
+
+11
+00:00:19,100 --> 00:00:20,860
+You can stream it, append to
+
+12
+00:00:20,860 --> 00:00:22,520
+it, and skip a bad line
+
+13
+00:00:22,520 --> 00:00:23,640
+without breaking the rest.
+
+14
+00:00:24,270 --> 00:00:26,530
+That is why fine-tune datasets prefer
+
+15
+00:00:26,530 --> 00:00:28,050
+JSONL.
+
+16
+00:00:28,050 --> 00:00:30,170
+Array or JSONL for your next
+
+17
+00:00:30,170 --> 00:00:30,510
+dump?
+
+18
+00:00:31,070 --> 00:00:31,270
+Comment.
+

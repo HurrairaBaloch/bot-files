@@ -1,0 +1,1 @@
+linux file system, linux folders explained, linux directory structure, linux for beginners, what is /etc in linux, /usr/bin vs /bin, /var/log, /proc filesystem, linux filesystem hierarchy standard, ubuntu server, nginx error log, linux tutorial, devops basics, bytecode media

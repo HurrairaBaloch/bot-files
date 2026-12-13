@@ -1,0 +1,21 @@
+The developer skills that actually get you hired faster: is your project live, or localhost-only?
+100 applications and 0 replies? First check that anyone can open your work. localhost means this machine, so on a recruiter's laptop curl http://localhost:3000 just says: Failed to connect. Nothing loads.
+Think of hiring as a chef trial: they taste the dish, not your recipe list.
+The 6 skills to show, in order:
+1. Git: small, clean commits with clear messages
+2. SQL: write a JOIN from memory
+3. One cloud, not three: AWS, Azure or Google Cloud, learned properly
+4. Debugging: read the error, find the exact line, prove the fix
+5. Testing: a test that fails before your fix and passes after
+6. Shipping: a deployed project with a live link
+The fix: deploy once, check the link, put it on the first line of your resume.
+Verdict: one live project beats a hundred more applications.
+
+Watch next: AWS vs Azure: Which Cloud Should You Learn First?: https://youtube.com/shorts/UbE_WJOCx2Y
+
+Follow: Instagram https://www.instagram.com/bytecodemedia/ | Facebook https://www.facebook.com/profile.php?id=61594163806336
+Subscribe: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+#shorts #coding #programming #developer #softwareengineer #tech
+
+Which skill are you missing? Comment one word.

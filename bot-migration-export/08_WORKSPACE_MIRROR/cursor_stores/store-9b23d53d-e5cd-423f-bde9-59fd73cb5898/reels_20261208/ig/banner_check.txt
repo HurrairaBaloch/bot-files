@@ -1,0 +1,19 @@
+scene    label                                                                    start     end  board/narration
+hook     NO SEARCH chip + cat->HASH->6 loop, '1 million / 1 step' card             0.00    3.39  from frame 0; dot flies to bucket 6 every 1.5 s
+problem  'storing names' -> 'list ready'                                           3.39    7.14  list rows pop in; 'list' spoken
+problem  'checking 1 by 1' + counter N checks                                      7.14   11.58  counter starts at 1 when 'check' spoken, 1,000,000 at 'million checks'
+problem  WAY TOO SLOW (dark plate)                                                10.50   11.58  counter already 1,000,000
+question 01-04 cards, 4 STEPS                                                     11.58   15.43  4 STEPS at 'build'
+step1    'numbered lockers' -> 'N buckets' -> '16 buckets'                        15.43   25.52  N = lit cells; 16 at '16 buckets'
+step2    'hashing key' -> 'number ready' -> 'cat -> bucket 6'                     25.52   37.82  98262 shown at '98262'; bucket 6 lit + cat at 'bucket 6'
+step2    '98262 % 16 =' row, '6' + remainder chip                                 32.62   37.82  row at 'Divide', 6 at 'remainder'
+step3    get(cat) -> 'same number: 98262' -> 'jump to bucket 6' -> 'no searching'   37.82   48.39  dot jumps at 'jumps'; FOUND: meow when dot lands
+step3    StampSlam 1 STEP (bottom-right of board, off header chip)                46.58   48.39  '1 step' spoken
+twist    'adding a key' -> 'two keys, one bucket?' -> SAME BUCKET: 6 (red)        48.39   55.14  ape hashed '96790 % 16 = 6' before red state
+twist    IS CAT LOST?                                                             54.07   55.14  'lost' spoken
+step4    'collision' -> 'short list' -> 'checks 2 keys, not 1 million'            55.14   69.36  cat+ape chain visible before 'only'
+step4    '16 buckets' -> 'N of 16 filled' -> '12 of 16 = 75% full'                55.14   66.47  fill counts lit cells; 12 lit at '75% full'
+step4    '32 buckets' -> 'lists stay short'                                       66.47   69.36  grid redraws 8x4 at '32 buckets'; 12 keys spread
+recap    marks 1-4 + 'Four steps'                                                 71.48   85.53  marks at buckets/hash/jumps/collisions
+edge     IF ALL KEYS -> BUCKET 6 (red chain), HOW FAST NOW?                       85.53   91.78  chain grows at 'hash'; red tag at 'fast'
+RESULT PASS

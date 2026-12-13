@@ -1,0 +1,45 @@
+Load balancers explained: how one address spreads traffic across many servers, how the balancer picks which server gets your request, and the mistakes that still take sites down.
+
+You'll learn round robin and weights, why least connections beats round robin when requests aren't equal, the "power of two choices" trick that big systems use, passive vs active health checks (with the real NGINX and HAProxy defaults), layer 4 vs layer 7 load balancing, why sticky sessions log users out, how to drain a server on deploy, and how to stop the load balancer itself from being a single point of failure. It ends with a short answer you can give in a system design interview.
+
+Chapters
+0:00 One server, one outage
+0:16 What a load balancer does
+0:31 Round robin and weights
+0:54 Least connections
+1:17 Power of two choices
+1:48 Health checks: passive vs active
+2:14 Layer 4 vs Layer 7
+2:41 Sticky sessions vs stateless servers
+3:05 Draining servers on deploy
+3:16 The balancer as a single point of failure
+3:29 The interview answer
+
+Numbers used in this video (all from the sources below)
+- NGINX: round robin is the default; weight=3 on one of three servers sends it 3 of every 5 requests; passive checks default to max_fails=1 and fail_timeout=10s.
+- HAProxy: active checks default to inter 2s, fall 3, rise 2 (so a dead server is pulled after about 6 s).
+- Power of two choices: going from 1 random choice to 2 gives an exponential improvement in expected waiting time; 3 is only a constant factor better (Mitzenmacher, 2001).
+- AWS: Network Load Balancer works at layer 4 and handles millions of requests per second; Application Load Balancer works at layer 7 and can route by URL path; the deregistration delay defaults to 300 seconds.
+
+Sources
+NGINX, Using nginx as HTTP load balancer: https://nginx.org/en/docs/http/load_balancing.html
+NGINX, ngx_http_upstream_module (max_fails, fail_timeout, random two): https://nginx.org/en/docs/http/ngx_http_upstream_module.html
+NGINX/F5, NGINX and the "Power of Two Choices" load-balancing algorithm: https://www.f5.com/company/blog/nginx/nginx-power-of-two-choices-load-balancing-algorithm
+M. Mitzenmacher, The Power of Two Choices in Randomized Load Balancing (IEEE TPDS, 2001): https://www.eecs.harvard.edu/~michaelm/postscripts/tpds2001.pdf
+HAProxy 2.8 configuration manual (inter, fall, rise): https://docs.haproxy.org/2.8/configuration.html
+AWS, What is a Network Load Balancer?: https://docs.aws.amazon.com/elasticloadbalancing/latest/network/introduction.html
+AWS, What is an Application Load Balancer?: https://docs.aws.amazon.com/elasticloadbalancing/latest/application/introduction.html
+AWS, ALB listener rule conditions (path-pattern): https://docs.aws.amazon.com/elasticloadbalancing/latest/application/rule-condition-types.html
+AWS, Target group attributes (deregistration delay): https://docs.aws.amazon.com/elasticloadbalancing/latest/application/edit-target-group-attributes.html
+RFC 5798, Virtual Router Redundancy Protocol (VRRP) v3: https://datatracker.ietf.org/doc/html/rfc5798
+Keepalived (VRRP + load balancing for Linux): https://www.keepalived.org/
+
+Watch next:
+JWT vs Session: Why Logout Still Returns 200 OK: https://www.youtube.com/watch?v=j757KujtgXM
+Database Indexing Explained (228 ms to 0.08 ms): https://www.youtube.com/watch?v=sdnCkl7NwlM
+
+Subscribe for more system design, explained: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+Which load balancing algorithm does your app use right now? Tell me in the comments.
+
+#systemdesign #loadbalancer #backend #programming #softwareengineering

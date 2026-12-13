@@ -1,0 +1,26 @@
+[
+ {
+  "id": "hook",
+  "text": "Kafka, explained in plain English. One slow email service, and your whole checkout fails."
+ },
+ {
+  "id": "tryit",
+  "text": "Checkout calls email, stock and billing directly. If one is down, the order breaks."
+ },
+ {
+  "id": "analogy",
+  "text": "Think of a group chat. You post once and move on. Everyone reads it when they're ready, and the message stays."
+ },
+ {
+  "id": "diagram",
+  "text": "Step one, a producer writes an event, like order placed, to a topic. Step two, Kafka stores it in order, split into partitions. Step three, each consumer group reads at its own pace and remembers where it stopped."
+ },
+ {
+  "id": "fix",
+  "text": "Now checkout just publishes the event and moves on. If email is down, it catches up later. Kafka keeps events for seven days by default."
+ },
+ {
+  "id": "recap",
+  "text": "Remember: producers write, topics store, and consumers read when they're ready."
+ }
+]

@@ -1,0 +1,13 @@
+{
+  "platform": "facebook",
+  "slot": "fb_10:30",
+  "date": "2026-10-17",
+  "url": "https://www.facebook.com/reel/2230868790977627",
+  "published_at": "2026-10-17 10:30 PKT",
+  "composer": "facebook.com Create reel",
+  "cover": "custom out/cover.png",
+  "caption_verified": "composer read-back exact (426 chars)",
+  "sha256": "a21d2c35300e3134fa9c64e527687699b257eb123b6a3239ceee15b6374925b0",
+  "ig_share": false,
+  "approve": {"verdict": "APPROVE", "score": 86}
+}

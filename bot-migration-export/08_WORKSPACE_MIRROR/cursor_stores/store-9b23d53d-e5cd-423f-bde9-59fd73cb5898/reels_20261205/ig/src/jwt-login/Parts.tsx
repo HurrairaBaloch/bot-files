@@ -1,0 +1,75 @@
+import React from "react";
+import { alpha, brand } from "../../brand";
+import { lerp } from "../../lib";
+
+const c = brand.color;
+
+/* Facts (sources in ig_reel_2026-12-05_meta.json):
+   - A JWT (JSON Web Token, RFC 7519) is three Base64url parts joined by dots: header.payload.signature (JWS compact form, RFC 7515).
+   - HS256 = HMAC with SHA-256 (RFC 7518 sec 3.2): the signature is a 256-bit value made with a secret key.
+   - The payload is only Base64url-encoded, not encrypted: anyone holding the token can decode and read it (RFC 7519 / jwt.io intro).
+   - The server verifies by recomputing the signature with its key; any change to header or payload gives a different signature.
+   - "exp" claim = expiry time (RFC 7519 sec 4.1.4). Refresh tokens get a new access token without the password (RFC 6749 sec 1.5).
+   - 50 pages, 15 minutes, user_42 and the seal hex strings are made-up example values. */
+
+export const Svg: React.FC<{ d: string; col: string; size?: number; sw?: number; fill?: string; style?: React.CSSProperties }> = ({ d, col, size = 64, sw = 1.8, fill = "none", style }) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" fill={fill} stroke={col} strokeWidth={sw} strokeLinecap="round" strokeLinejoin="round" style={style}><path d={d} /></svg>
+);
+export const I = {
+  server: "M4 4h16v6H4zM4 14h16v6H4zM8 7h.01M8 17h.01",
+  user: "M8 7a4 4 0 1 0 8 0 4 4 0 1 0-8 0M4 21v-1a6 6 0 0 1 12 0v1",
+  globe: "M3 12a9 9 0 1 0 18 0 9 9 0 1 0-18 0M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18",
+  lb: "M12 3v5M12 8l-7 6M12 8l7 6M12 8v6M3 14h4v4H3zM10 14h4v4h-4zM17 14h4v4h-4z",
+  heart: "M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z",
+  pulse: "M2 12h5l2-5 4 10 2-5h7",
+  check: "M5 12l5 5L20 7",
+  x: "M6 6l12 12M18 6L6 18",
+  cart: "M3 4h2l2.4 11h11l2-8H6.2M9 20a1 1 0 1 0 0 .1M18 20a1 1 0 1 0 0 .1",
+  lock: "M6 11h12v10H6zM8 11V7a4 4 0 0 1 8 0v4",
+  arrowDown: "M12 4v15M6 13l6 6 6-6",
+  file: "M6 2h8l4 4v16H6zM14 2v4h4",
+  image: "M4 5h16v14H4zM4 15l5-5 5 5 2-2 4 4M15 9h.01",
+  clock: "M3 12a9 9 0 1 0 18 0 9 9 0 1 0-18 0M12 7v5l3 2",
+  trash: "M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3",
+  pin: "M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12zM9.5 9a2.5 2.5 0 1 0 5 0 2.5 2.5 0 1 0-5 0",
+  bolt: "M13 2L4 14h7l-1 8 9-12h-7z",
+  key: "M14.5 9.5a4 4 0 1 0 .01 0M12 12l-8 8M7 17l2 2M5 19l2 2",
+  mail: "M3 6h18v12H3zM3 6l9 7 9-7",
+  eye: "M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12zM9 12a3 3 0 1 0 6 0 3 3 0 1 0-6 0",
+  db: "M4 6c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3zM4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3",
+  shield: "M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z",
+  seal: "M12 2l2.4 2.1 3.1-.4.9 3 2.7 1.6-1 3 1 3-2.7 1.6-.9 3-3.1-.4L12 22l-2.4-2.1-3.1.4-.9-3L2.9 15.7l1-3-1-3 2.7-1.6.9-3 3.1.4zM8.5 12l2.5 2.5 4.5-5",
+  browser: "M3 4h18v16H3zM3 9h18M6 6.5h.01M9 6.5h.01",
+  refresh: "M20 11a8 8 0 0 0-14.6-4.4L3 9M3 4v5h5M4 13a8 8 0 0 0 14.6 4.4L21 15M21 20v-5h-5",
+  logout: "M9 21H5V3h4M16 17l5-5-5-5M21 12H9",
+  bank: "M3 10l9-6 9 6M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18",
+};
+
+/** Dark plate so red / amber type always has contrast. */
+export const plate = (col: string): React.CSSProperties => ({ background: alpha("#000000", 0.78), border: `2px solid ${col}`, borderRadius: 14, padding: "8px 18px" });
+
+export const Chip: React.FC<{ text: string; col?: string; p: number; solid?: boolean; size?: number }> = ({ text, col = c.accent, p, solid, size = 26 }) => (
+  <span
+    style={{
+      fontFamily: brand.font.mono, fontWeight: 700, fontSize: size, letterSpacing: 1, whiteSpace: "nowrap",
+      color: solid ? c.bg : col, background: solid ? col : alpha(col, 0.12),
+      border: `2px solid ${col}`, borderRadius: 12, padding: "8px 14px", opacity: Math.min(1, p),
+      transform: `scale(${lerp(0.8, 1, Math.min(1, p))})`, display: "inline-block",
+    }}
+  >
+    {text}
+  </span>
+);
+export const RedTag: React.FC<{ text: string; p: number; size?: number; col?: string }> = ({ text, p, size = 24, col = c.red }) => (
+  <span style={{ opacity: Math.min(1, p), transform: `scale(${lerp(0.85, 1, Math.min(1, p))})`, display: "inline-block", ...plate(col), padding: "6px 12px", fontFamily: brand.font.mono, fontWeight: 700, fontSize: size, color: col, whiteSpace: "nowrap" }}>{text}</span>
+);
+
+export const Node: React.FC<{ d: string; label: string; col?: string; size?: number; glow?: number; sub?: string; dim?: number }> = ({ d, label, col = c.accent, size = 150, glow = 0, sub, dim = 1 }) => (
+  <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 10, width: size + 40, opacity: dim }}>
+    <div style={{ width: size, height: size, borderRadius: size / 2, background: brand.t.code, border: `3px solid ${col}`, display: "flex", alignItems: "center", justifyContent: "center", boxShadow: `0 0 ${12 + 26 * glow}px ${alpha(col, 0.25 + 0.4 * glow)}` }}>
+      <Svg d={d} col={col} size={size * 0.56} />
+    </div>
+    <span style={{ fontFamily: brand.font.mono, fontWeight: 700, fontSize: 24, letterSpacing: 3, color: c.text, whiteSpace: "nowrap" }}>{label}</span>
+    {sub ? <span style={{ fontFamily: brand.font.mono, fontWeight: 700, fontSize: 19, letterSpacing: 1, color: c.muted, whiteSpace: "nowrap" }}>{sub}</span> : null}
+  </div>
+);

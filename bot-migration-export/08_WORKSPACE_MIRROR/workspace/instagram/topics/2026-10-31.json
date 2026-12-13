@@ -1,0 +1,33 @@
+{
+ "date": "2026-10-31",
+ "status": "APPROVED",
+ "proposed_at": "2026-10-30 18:01 PKT",
+ "proposed_to": "tech expert",
+ "slots": {
+  "ig_10:00": {
+   "type": "Every X / must-know (tour topic per 10-29 48h signal)",
+   "bank_rank": 6,
+   "title": "The 6 CS concepts every developer actually uses (in one map)",
+   "line": "One growing map of Big-O, recursion, hash tables, trees and graphs, stack vs heap memory, and concurrency, each with one plain everyday line and a tiny visual; ends on the full map as the loop frame. No code gotchas.",
+   "approved": true,
+   "dup_check": "clear (checked 212 past Reel/Short dirs + rotation-log; no CS-concepts overview; HashMap internals and GIL Reels were single-topic gotchas, different angle)",
+   "build_notes": "Smooth pilot style exactly (same Inter font + motion), own topic theme; everything inside safe box x 40-940, y 285-1635; end on animated ByteCode logo + SUBSCRIBE button + bell, no spoken ask; pack includes out/safe_zone_overlay.png + out/end_card.png. 6-concept map in 2 columns or split map, text >=0.8x. Not arrow flow everywhere."
+  },
+  "fb_10:30": {
+   "type": "Big VS / Every X, beginner-relatable",
+   "bank_rank": 23,
+   "title": "CPU vs GPU vs TPU vs NPU: which chip does what",
+   "line": "CPU = a few smart cores for everything, GPU = thousands of simple cores for graphics and AI training, TPU = Google's custom AI chip, NPU = the AI chip in your phone; caption asks 'Which one is in your pocket: 1 or 2?'. Facts only from vendor docs.",
+   "approved": true,
+   "dup_check": "clear (checked 212 past Reel/Short dirs + rotation-log; no CPU/GPU/TPU/NPU or hardware Reel or Short)",
+   "build_notes": "Smooth pilot style exactly (same Inter font + motion), own topic theme; everything inside safe box x 40-940, y 285-1635; end on animated ByteCode logo + SUBSCRIBE button + bell, no spoken ask; pack includes out/safe_zone_overlay.png + out/end_card.png. NO arrow flow: side-by-side comparison / grid of chip cards (few big cores vs grid of many small), rounded cards, colour-filled icons. Chip facts from vendor docs only (Intel/AMD, NVIDIA, Google Cloud TPU, Qualcomm/Apple/Intel NPU); list sources in review sheet."
+  }
+ },
+ "skipped": {
+  "5": "Underrated salary skills: close variant of the 10-29 'skills that get you hired faster' Reel (SQL, cloud overlap)",
+  "8": "Senior dev laws: held a few days since FB ran junior vs mid vs senior on 10-30",
+  "10": "Unix vs Linux: shares Linux core tech with the 10-28 Linux folders Reel, and Linux folders re-posts on FB Oct 31 14:00"
+ },
+ "approved_by": "tech expert",
+ "approved_at": "2026-10-30 18:05 PKT"
+}

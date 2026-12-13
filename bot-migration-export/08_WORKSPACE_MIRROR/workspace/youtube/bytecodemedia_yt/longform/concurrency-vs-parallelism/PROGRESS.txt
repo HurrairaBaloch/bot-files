@@ -1,0 +1,6 @@
+02:10 round2 render+final done; verifying
+02:15 TP now -2.1 OK; still sparse at 31,65,103,115,247,259,273 (pix_th .15). Editing Scenes.tsx: bigger/brighter visuals in promise, serial, map, switch, race, which, interview; then re-render affected chunks
+02:25 scene edits done (Scenes.tsx; backup /tmp/Scenes.round2.bak). Next: stills check, re-render chunks 0,1,3,4,7,8 (+finalize tp -2.4)
+02:32 round 3: re-rendering chunks for edited scenes, then finalize --tp=-2.4. If interrupted: run  cd /workspace/video_project/ai-yotube && 05_scripts/_cvp_render_chunks.sh  (skips done chunks) then finalize_video.py cvp_raw.mov final.mp4 --tp=-2.4
+02:50 round 3 render+final done; verifying
+02:56 DONE round 3: sha 7be5392b058f05f7cb073494abe22bef5dcfbe2772e8e35d613f88290edeb450, TP -2.1, blackdetect clean at d=1 (0.10 and 0.15); qc_pack.md updated. Waiting for tech expert APPROVE. Not uploaded.

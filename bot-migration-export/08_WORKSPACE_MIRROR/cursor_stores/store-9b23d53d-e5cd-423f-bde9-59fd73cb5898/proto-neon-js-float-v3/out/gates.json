@@ -1,0 +1,22 @@
+{
+ "duration_35_55": {
+  "pass": true,
+  "info": "49.3s"
+ },
+ "first_frame_check": {
+  "pass": true,
+  "info": "tech=['JavaScript', 'JS'] broken_output='JAVASCRIPT: NOT 0.3 (=== 0.3 -> false at 1.5s)' lit=8.4% (manifest+pixels; no OCR on box)"
+ },
+ "tech_spelling": {
+  "pass": true,
+  "info": "clean"
+ },
+ "empty_frame_check": {
+  "pass": true,
+  "info": "samples=99 min_lit=2.63% empty_at=[]"
+ },
+ "early_payoff_6s": {
+  "pass": true,
+  "info": "payoff '=== 0.3 turns red, 'false'' at 1.7s"
+ }
+}

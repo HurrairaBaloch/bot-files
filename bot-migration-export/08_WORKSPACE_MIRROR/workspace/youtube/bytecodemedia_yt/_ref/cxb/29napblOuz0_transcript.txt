@@ -1,0 +1,56 @@
+[   0.0] Your database keeps growing, and eventually you hit a point where putting more and more data into the same database starts creating a real problem.
+[   7.7] Queries have more data to search through, indexes get larger, storage keeps increasing, and eventually the database itself can become a bottleneck.
+[  16.1] At that point, you'll usually hear two solutions come up.
+[  19.2] Partitioning and sharding both involve splitting your data into smaller pieces so they can sound like the same thing.
+[  25.8] They're not.
+[  26.8] Partitioning splits data within a database, while sharding spreads data across multiple databases.
+[  33.0] That sounds like a small distinction, but it changes how your application works, how queries are handled, and how far your system can scale.
+[  40.8] So let's break down the difference and understand when you actually need each one.
+[  44.6] Let's start with partitioning.
+[  46.3] Database partitioning means splitting one large table into smaller pieces called partitions, while those partitions are still managed by the same database system.
+[  55.4] From your application's point of view, you're still working with one logical table.
+[  59.7] The database handles the partitioning underneath and decides which partition contains a particular row.
+[  65.1] Imagine you have an orders table with hundreds of millions of records.
+[  69.0] Instead of keeping all of those records together, you could partition the table by date.
+[  73.4] Orders from January could go into one partition, February into another, and so on.
+[  78.4] The table still represents all of your orders, but the data is physically divided into two sections.
+[  84.2] This can help with query performance.
+[  86.3] Suppose your application only needs orders from the last seven days.
+[  89.9] The database can use the partition information to avoid scanning older partitions that have nothing to do with the query.
+[  96.5] This is commonly called partition pruning, and it can significantly reduce the amount of data the database needs to read.
+[ 103.0] Partitioning can also make large tables easier to manage.
+[ 106.2] For example, if you have years of historical data, you may be able to archive or remove an old partition
+[ 112.3] without having to process the entire table.
+[ 114.8] So partitioning is mainly about dividing a large data set inside one database system.
+[ 119.8] Sharding takes that idea further.
+[ 122.1] Instead of splitting a table inside one database,
+[ 125.0] sharding distributes the data across multiple database instances.
+[ 129.0] Now you don't have one database holding everything.
+[ 132.1] You might have one database containing one group of customers
+[ 135.4] and another database containing a different group.
+[ 137.8] The records could be distributed based on customer ID, tenant ID, region, or some other key.
+[ 144.4] Each database only contains part of the overall data set, and that's the key difference.
+[ 149.8] Partitioning divides data inside a database.
+[ 153.0] Sharding distributes data across multiple databases.
+[ 156.4] This matters when a single database instance itself has become the bottleneck.
+[ 161.0] Maybe you've already optimized your queries, added indexes, introduced caching,
+[ 166.2] and increased the resources of the database.
+[ 168.8] But you're still reaching limits around storage, CPU, memory, or overall workload.
+[ 175.8] Sharding allows you to spread that workload across multiple database servers
+[ 179.9] instead of trying to make one server handle everything.
+[ 183.3] But sharding introduces much more complexity.
+[ 186.2] With partitioning, the database engine generally understands the partitions
+[ 190.4] and handles the routing for you.
+[ 192.3] With sharding, your system needs to know which shard contains the data you're looking for.
+[ 197.4] That means you need something called a sharding key.
+[ 200.6] For example, you might decide that customer ID determines which shard a record belongs to.
+[ 206.6] When a request comes in, your application or routing layer can use that customer ID
+[ 211.4] to determine which database should receive the request.
+[ 214.2] And choosing that key is extremely important.
+[ 216.7] A poor sharding key can create what's called a hot shard.
+[ 220.1] Imagine you've distributed your data across five database servers,
+[ 223.6] but most of your traffic happens to target customers stored on the same shard.
+[ 227.8] Now, one database is doing most of the work,
+[ 230.9] while the others are sitting relatively idle.
+[ 233.4] You've distributed the data, but you haven't really distributed the workload.
+[ 237.4] That's why a good sharding strategy needs to-

@@ -1,0 +1,16 @@
+Your search went from instant to 41 seconds. One of these 6 ideas explains why. 🧠
+
+Big-O: how work grows as data grows.
+Recursion: a function that calls itself on a smaller piece.
+Hash table: find any item by its key in one step.
+Trees & graphs: how connections are stored.
+Stack vs heap: short-lived vs long-lived memory.
+Concurrency: many tasks at once, and how they collide.
+
+Save this, and send it to a friend who is learning to code.
+
+Which one still confuses you? Comment one word.
+
+#coding #programming #developer #computerscience #softwareengineer
+
+Full deep dive on YouTube: https://youtu.be/0YzZpwNnViw

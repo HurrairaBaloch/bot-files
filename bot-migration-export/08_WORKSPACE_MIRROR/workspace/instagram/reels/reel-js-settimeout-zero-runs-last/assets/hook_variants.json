@@ -1,0 +1,7 @@
+[
+ {"formula": "negative_contrast", "text": "You think setTimeout with zero delay runs first. It actually runs last. Why does JavaScript make it wait?"},
+ {"formula": "outcome_preview", "text": "Watch your setTimeout zero print after everything else. Then see the queue that decides the order."},
+ {"formula": "specific_problem", "text": "Your setTimeout zero runs after a promise and two logs. Why does a zero delay still come last?"},
+ {"formula": "curiosity_gap", "text": "You set a timer for zero milliseconds, yet it prints last. What is JavaScript doing first?"},
+ {"formula": "stakes_address", "text": "Your interviewer asks what prints first with setTimeout zero. Most people say the timer. Do you know?"}
+]

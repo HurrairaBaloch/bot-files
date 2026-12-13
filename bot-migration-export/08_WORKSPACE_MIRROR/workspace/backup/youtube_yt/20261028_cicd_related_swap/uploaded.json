@@ -1,0 +1,155 @@
+[
+  {
+    "n": 33,
+    "slug": "reel-js-settimeout-zero-runs-last",
+    "sha256": null,
+    "video_id": "Di_J4XgtZRY"
+  },
+  {
+    "n": 34,
+    "slug": "reel-sql-left-join-where-inner",
+    "sha256": null,
+    "video_id": "RztyIESxQ-c"
+  },
+  {
+    "n": 35,
+    "slug": "reel-put-vs-patch",
+    "sha256": null,
+    "video_id": "7s7Uts8MyVI",
+    "note": "folder missing after rollback"
+  },
+  {
+    "n": 37,
+    "slug": "reel-sql-count-star-vs-column",
+    "sha256": null,
+    "video_id": "byYhKrsHvPE"
+  },
+  {
+    "n": 39,
+    "slug": "reel-java-integer-cache-128",
+    "sha256": "ea0549571ec8ec9aab70d31745dfc8a677b93998ecd56857d714c9eba0627861",
+    "video_id": "mHZWsJJr9XU"
+  },
+  {
+    "n": 40,
+    "slug": "neon-python-round-2-5-bankers",
+    "sha256": "d852ce922a65b79eea7e31fc3eb11ca6fed22f0a6315ce4566398f17023fbdbc",
+    "video_id": "BA7OF6SRzf0"
+  },
+  {
+    "n": 41,
+    "slug": "neon-kafka-plain-english",
+    "sha256": "788b8976f2a6feb91611e50c92504140fc1299a9acdf6c18122bc37f5001e1e2",
+    "video_id": "v-48F9y8j3w",
+    "note": "scheduled 2026-10-24 10:00 PKT"
+  },
+  {
+    "n": 42,
+    "slug": "neon-every-api-style-explained",
+    "sha256_prefix": "41a2e2d2",
+    "video_id": "fKL5nPvFl1c",
+    "note": "scheduled 2026-10-25 10:00 PKT"
+  },
+  {
+    "n": 43,
+    "slug": "neon-js-vs-python-sort",
+    "sha256_prefix": "00786186",
+    "video_id": "5jl9tOtbHZU",
+    "note": "scheduled 2026-10-26 11:00 PKT (moved 2026-10-25 from 10:00 slot)"
+  },
+  {
+    "n": 44,
+    "slug": "neon-nginx-plain-english",
+    "sha256_prefix": "40f46b62",
+    "video_id": "bG45lhLqm9g",
+    "note": "scheduled 2026-10-26 15:00 PKT (moved 2026-10-25 from 10:00 slot)"
+  },
+  {
+    "n": 45,
+    "slug": "neon-monolith-vs-microservices",
+    "sha256_prefix": "2db76eba",
+    "video_id": "2Co6W-z2N4k",
+    "note": "scheduled 2026-10-27 11:00 PKT (moved 2026-10-25 from 10:00 slot)"
+  },
+  {
+    "n": 46,
+    "id": "t7I9EbzEmlM",
+    "title": "Why Your API Key Is Undefined in Node.js (.env Explained)",
+    "sha256": "68628e3d5f5731fb169db11171a1508ab9b08644befa19767374dff6c2472fa5",
+    "scheduled": "2026-10-27 15:00 PKT",
+    "related": "j757KujtgXM",
+    "folder": "46-neon-env-file-plain-english"
+  },
+  {
+    "n": 47,
+    "id": "NlDQ3zAqyzw",
+    "title": "Git vs GitHub: Why Your First git push Fails",
+    "sha256": "8fb2e562bab47addaaa7426797f29edc193b84842b07e946bb86c6566fa49936",
+    "scheduled": "2026-10-28 11:00 PKT",
+    "related": "t_uXaF6orNk (by title)",
+    "folder": "47-neon-git-vs-github"
+  },
+  {
+    "n": 48,
+    "id": "omaFUKhlDiw",
+    "title": "Why Java Prints 195 for 'a' + 'b' (char vs String)",
+    "sha256": "71052a261798a6fda1649d16d4969951b50bb948e676f915d0d9a852b29098b2",
+    "related": "NS1a8GLcyao",
+    "playlist": "Interview Questions",
+    "folder": "48-neon-java-char-plus-char",
+    "status": "pulled",
+    "pulled": "pulled 2026-10-27, private, unscheduled (gotchas paused, Waqas via tech expert)",
+    "visibility": "Private (unscheduled)",
+    "original_scheduled": "2026-10-28 15:00 PKT",
+    "slot_freed": "2026-10-28 15:00 PKT"
+  },
+  {
+    "n": 49,
+    "id": "6SpsvdJ1JR4",
+    "title": "Tabs vs Spaces: Why One Tab Crashes Python",
+    "sha256": "fafac8a67b9ec59b6a4095eabdae55dd20cab81edec38703631ca522c29d151f",
+    "related": "BA7OF6SRzf0",
+    "folder": "49-neon-tabs-vs-spaces",
+    "status": "pulled",
+    "pulled": "pulled 2026-10-27, private, unscheduled (gotchas paused, Waqas via tech expert)",
+    "visibility": "Private (unscheduled)",
+    "original_scheduled": "2026-10-29 11:00 PKT",
+    "slot_freed": "2026-10-29 11:00 PKT"
+  },
+  {
+    "n": 50,
+    "id": "UbE_WJOCx2Y",
+    "title": "AWS vs Azure: Which Cloud Should You Learn First?",
+    "sha256": "a0c04315cc0423b2066ec818e26e2752a0dbd6dd0f7cdd3ec6a877517d889280",
+    "related": "tog0huZnOUw",
+    "folder": "50-neon-aws-vs-azure",
+    "status": "scheduled",
+    "scheduled": "2026-10-28 15:00 PKT",
+    "playlist": "System Design & Backend, Explained",
+    "altered": "No",
+    "made_for_kids": false,
+    "thumbnail": "cover.png",
+    "tags": 15,
+    "uploaded_at": "2026-10-27 11:00 PKT",
+    "pinned_comment": "pending (post after public)"
+  },
+  {
+    "n": 51,
+    "id": "0eNm_CZ2od0",
+    "title": "CI/CD Explained: How Code Ships Without Pressing Deploy",
+    "sha256": "c7c7986b16fa8d7e7628fbc6fc3ce427335f663613bf93be11d5724790836345",
+    "related": "NlDQ3zAqyzw",
+    "related_swap": "done 2026-10-28 11:35 PKT (Git vs GitHub public, saved in Studio)",
+    "folder": "51-neon-cicd-plain-english",
+    "status": "scheduled",
+    "scheduled": "2026-10-29 11:00 PKT",
+    "playlist": "System Design & Backend, Explained",
+    "altered": "No",
+    "made_for_kids": false,
+    "thumbnail": "cover.png",
+    "tags": 15,
+    "uploaded_at": "2026-10-27 11:00 PKT",
+    "pinned_comment": "pending (post after public)",
+    "related_prev": "NS1a8GLcyao"
+  }
+]

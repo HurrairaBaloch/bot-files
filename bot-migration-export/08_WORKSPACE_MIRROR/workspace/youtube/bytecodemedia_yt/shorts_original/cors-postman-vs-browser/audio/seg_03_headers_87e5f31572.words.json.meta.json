@@ -1,0 +1,64 @@
+{
+ "words": [
+  [
+   0.0,
+   0.24,
+   "Step"
+  ],
+  [
+   0.24,
+   0.56,
+   "three."
+  ],
+  [
+   0.9,
+   0.96,
+   "The"
+  ],
+  [
+   0.96,
+   1.24,
+   "server"
+  ],
+  [
+   1.24,
+   1.74,
+   "replies:"
+  ],
+  [
+   2.66,
+   2.66,
+   "allowed"
+  ],
+  [
+   2.66,
+   3.12,
+   "origin,"
+  ],
+  [
+   3.46,
+   3.58,
+   "allowed"
+  ],
+  [
+   3.58,
+   4.0,
+   "methods,"
+  ],
+  [
+   4.24,
+   4.42,
+   "allowed"
+  ],
+  [
+   4.42,
+   4.74,
+   "headers."
+  ]
+ ],
+ "heard": "Step 3. The server replies, allowed origin, allowed methods, allowed headers.",
+ "dur": 5.034666666666666,
+ "voice": "af_heart",
+ "speed": 1.0,
+ "match": 0.9090909090909091
+}

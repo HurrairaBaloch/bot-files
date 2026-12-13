@@ -1,0 +1,22 @@
+REVIEW PACK reels/remotion-junior-mid-senior (fb_10:30 2026-10-30) style=remotion_smooth 1080x1920 60fps
+sha256: 5ebee25b78a8c7907a317577aef2d9973897432b2c5ce5bf2ec7265edc060e51
+duration: 39.2s  LUFS: -14.08 (TP <= -1.39 dBTP)
+voice: Kokoro af_heart speed 0.85
+review sheet: reels/remotion-junior-mid-senior/out/review_sheet.jpg   cover: reels/remotion-junior-mid-senior/out/cover.png
+gates: ALL PASS  {"duration_35_55": true, "first_frame_check": true, "tech_spelling": true, "empty_frame_check": true, "early_payoff_6s": true, "spoken_hook_problem_first": true}
+script: Three years of coding, and still called junior? The title isn't about years. It's about scope. A junior finishes a task someone else planned. A mid-level dev owns a whole feature, start to finish. A senior owns the problem, and decides what not to build. In code review, a junior asks what's wrong. A mid explains why it's wrong. A senior fixes the pattern, so it stops happening. And seniors say no to work that doesn't matter. So the jump isn't more code. It's more ownership. Own one thing end to end, and the title follows. Three years or not.
+
+CAPTION:
+3 years of coding and still called junior? It's not about years. It's about scope.
+
+Junior: finishes the task someone planned.
+Mid: owns the whole feature, start to finish.
+Senior: owns the problem, fixes the pattern, and says no to work that doesn't matter.
+
+Send this to a friend who is stuck on the same title.
+
+Which one are you right now: 1 junior, 2 mid or 3 senior? Comment one number.
+
+#coding #programming #developer #softwareengineer #tech
+
+Full deep dive on YouTube: https://youtu.be/t_uXaF6orNk

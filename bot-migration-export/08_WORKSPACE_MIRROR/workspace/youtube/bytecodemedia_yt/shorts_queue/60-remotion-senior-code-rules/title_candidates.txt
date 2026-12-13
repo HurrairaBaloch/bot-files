@@ -1,0 +1,4 @@
+90 | 5 Coding Rules Senior Developers Never Break (DRY, KISS, YAGNI) | Top-N + senior developer curiosity, evergreen search terms DRY/KISS/YAGNI in parentheses, matches the 5 on-screen rules
+86 | Your Code Works, But Nobody Can Change It. Why? | curiosity from the spoken hook, no search keyword
+83 | Clean Code Explained: 5 Rules in 45 Seconds | Explained format, broad clean code keyword, weaker curiosity
+78 | DRY vs KISS vs YAGNI: Coding Principles Explained | keyword list, implies a comparison the video does not make

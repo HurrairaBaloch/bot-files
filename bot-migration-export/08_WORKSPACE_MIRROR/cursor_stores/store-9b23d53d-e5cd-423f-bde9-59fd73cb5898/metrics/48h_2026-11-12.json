@@ -1,0 +1,12 @@
+{
+  "review_date": "2026-11-14",
+  "reels": [
+    {"platform":"facebook","date":"2026-11-12","topic":"bloom-filter","url":"https://www.facebook.com/reel/1398366582093503/","sha256":"aa11c9c5dd99a83b1a0f8faab05da34039ace9d7b52be1b1690850fbbc255840",
+     "views":68,"reach":null,"views_3s":15,"hold_3s_pct":22.1,"avg_watch_s":3,"total_watch_time_raw":222738,"likes":0,"comments":0,"shares":0,
+     "median_views_other10":73.5,"x_median":0.93,"crosspost_candidate":false},
+    {"platform":"instagram","date":"2026-11-12","topic":"token-bucket","url":"https://www.instagram.com/bytecodemedia/reel/DfoW0S7BIqR/","sha256":"20cc40176dd6582afadd2efd509a08699a72eeec033c8bdbfda042c9ca510a5a",
+     "views":235,"median_views_other10":134,"x_median":1.75,"crosspost_candidate":true,"note":"IG grid only; no watch-time metrics available"}
+  ],
+  "crosspost_status_change": "none (no cross-posts in last 1-3 days)",
+  "notes": "FB reach no longer reported by Meta since Oct 31 2026. Medians include very fresh Reels (Nov 13-14), so they skew low."
+}

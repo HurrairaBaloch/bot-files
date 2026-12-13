@@ -1,0 +1,15 @@
+How does a 140 GB AI model get nearly 4x smaller? 🧠
+
+Quantization stores each weight in fewer bits:
+• 16-bit: 70B weights × 2 bytes = 140 GB
+• 8-bit: 70 GB. 4-bit: about 40 GB
+• Each group of 32-128 weights gets its own scale
+One huge outlier can round small weights to zero, so per-group scales matter.
+
+llama.cpp runs GGUF files like Q4_K_M; GPTQ and AWQ squeeze GPU models to 4-bit.
+
+Which model do you run locally? Comment below 👇
+
+Subscribe for more programming Shorts: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+#Shorts #quantization #llm #aiengineering #machinelearning #localllm #llamacpp #programming

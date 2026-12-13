@@ -1,0 +1,10 @@
+s1/f00700.png
+s1/f00800.png
+s1/f00950.png
+s1/f01050.png
+s1/f01200.png
+s1/f01350.png
+s1/f01400.png
+s1/f01500.png
+s1/f01650.png
+s1/f01780.png

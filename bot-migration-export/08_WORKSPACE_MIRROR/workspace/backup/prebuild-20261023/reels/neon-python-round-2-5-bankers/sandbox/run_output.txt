@@ -1,0 +1,8 @@
+>>> round(2.5)
+2
+round(3.5) = 4 | round(4.5) = 4
+ties to even: [0, 2, 2, 4] sum = 8
+always half up: [1, 2, 3, 4] sum = 10
+3
+Python 3.13.5
+sum of raw values 0.5+1.5+2.5+3.5 = 8.0

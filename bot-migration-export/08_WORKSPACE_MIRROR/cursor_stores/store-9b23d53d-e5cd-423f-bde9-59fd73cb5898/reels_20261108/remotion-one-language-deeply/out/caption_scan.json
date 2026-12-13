@@ -1,0 +1,1863 @@
+{
+  "gate": "top_caption_single_line_4_7_no_overlap",
+  "method": "Actual Chromium DOM Range.getClientRects after Inter fonts loaded; all full-text spans measured, including currently unrevealed words; 3 time samples per caption; intersects measured card/titlebar/progress/pill DOM bboxes.",
+  "props_sha256": "8a8d8e1b1ca7d25431ce0b4e8e2c4daa2e0098e3f7db9a6954326a4e9e33f79a",
+  "pass": true,
+  "revised_non_opening_pass": true,
+  "opening_title_rule": "Only the first hook title starting at frame 0 may have up to 2 lines. All later top captions must have exactly 1 line. All require 4–7 words, safe width and zero intersections.",
+  "captions": [
+    {
+      "index": 0,
+      "at": 0,
+      "text": "One language wins. Python or Java?",
+      "word_count": 6,
+      "line_count": 2,
+      "bbox": {
+        "x": 52,
+        "y": 287,
+        "w": 713.53125,
+        "h": 183.390625
+      },
+      "font": "900 80px / 86.4px Inter",
+      "intersections": [],
+      "samples": [
+        {
+          "caption": "One language wins. Python or Java?",
+          "index": 0,
+          "time": 0,
+          "words": 6,
+          "line_count": 2,
+          "line_tops": [
+            287,
+            373.390625
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 287,
+            "w": 713.53125,
+            "h": 183.390625
+          },
+          "obstacles": [
+            {
+              "name": "quiz-question",
+              "x": 54,
+              "y": 516,
+              "w": 872,
+              "h": 61.546875
+            },
+            {
+              "name": "answer-0",
+              "x": 76,
+              "y": 612.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "answer-1",
+              "x": 76,
+              "y": 810.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "quiz-note",
+              "x": 54,
+              "y": 1009.546875,
+              "w": 872,
+              "h": 49
+            },
+            {
+              "name": "quiz-step",
+              "x": 54,
+              "y": 1093.546875,
+              "w": 872,
+              "h": 102
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 80px / 86.4px Inter",
+          "available_width": 876
+        },
+        {
+          "caption": "One language wins. Python or Java?",
+          "index": 0,
+          "time": 1.6,
+          "words": 6,
+          "line_count": 2,
+          "line_tops": [
+            287,
+            373.390625
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 287,
+            "w": 713.53125,
+            "h": 183.390625
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1443,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "quiz-question",
+              "x": 54,
+              "y": 516,
+              "w": 872,
+              "h": 61.546875
+            },
+            {
+              "name": "answer-0",
+              "x": 52,
+              "y": 612.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "answer-1",
+              "x": 52,
+              "y": 810.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "quiz-note",
+              "x": 54,
+              "y": 1009.546875,
+              "w": 872,
+              "h": 49
+            },
+            {
+              "name": "quiz-step",
+              "x": 54,
+              "y": 1093.546875,
+              "w": 872,
+              "h": 102
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 80px / 86.4px Inter",
+          "available_width": 876
+        },
+        {
+          "caption": "One language wins. Python or Java?",
+          "index": 0,
+          "time": 3.55,
+          "words": 6,
+          "line_count": 2,
+          "line_tops": [
+            287,
+            373.390625
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 287,
+            "w": 713.53125,
+            "h": 183.390625
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1443,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "quiz-question",
+              "x": 54,
+              "y": 516,
+              "w": 872,
+              "h": 61.546875
+            },
+            {
+              "name": "answer-0",
+              "x": 52,
+              "y": 612.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "answer-1",
+              "x": 52,
+              "y": 810.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "quiz-note",
+              "x": 54,
+              "y": 1009.546875,
+              "w": 872,
+              "h": 49
+            },
+            {
+              "name": "quiz-step",
+              "x": 54,
+              "y": 1093.546875,
+              "w": 872,
+              "h": 102
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 80px / 86.4px Inter",
+          "available_width": 876
+        }
+      ],
+      "width_in_safe": true,
+      "complete_phrase_reviewed": true,
+      "opening_hook": true,
+      "allowed_max_lines": 2,
+      "pass": true,
+      "preserved_opening": true
+    },
+    {
+      "index": 1,
+      "at": 3.59,
+      "text": "One language beats five shallow starts",
+      "word_count": 6,
+      "line_count": 1,
+      "bbox": {
+        "x": 52,
+        "y": 289,
+        "w": 825.890625,
+        "h": 59
+      },
+      "font": "900 48px / 51.84px Inter",
+      "intersections": [],
+      "samples": [
+        {
+          "caption": "One language beats five shallow starts",
+          "index": 1,
+          "time": 3.6,
+          "words": 6,
+          "line_count": 1,
+          "line_tops": [
+            289
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 289,
+            "w": 825.890625,
+            "h": 59
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1443,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "quiz-question",
+              "x": 54,
+              "y": 516,
+              "w": 872,
+              "h": 61.546875
+            },
+            {
+              "name": "answer-0",
+              "x": 74.74198913574219,
+              "y": 612.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "answer-1",
+              "x": 76,
+              "y": 810.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "quiz-note",
+              "x": 54,
+              "y": 1009.546875,
+              "w": 872,
+              "h": 49
+            },
+            {
+              "name": "quiz-step",
+              "x": 54,
+              "y": 1093.546875,
+              "w": 872,
+              "h": 102
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 48px / 51.84px Inter",
+          "available_width": 876
+        },
+        {
+          "caption": "One language beats five shallow starts",
+          "index": 1,
+          "time": 5.183333333333334,
+          "words": 6,
+          "line_count": 1,
+          "line_tops": [
+            289
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 289,
+            "w": 825.890625,
+            "h": 59
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1443,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "quiz-question",
+              "x": 54,
+              "y": 516,
+              "w": 872,
+              "h": 61.546875
+            },
+            {
+              "name": "answer-0",
+              "x": 52,
+              "y": 612.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "answer-1",
+              "x": 52,
+              "y": 810.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "quiz-note",
+              "x": 54,
+              "y": 1009.546875,
+              "w": 872,
+              "h": 49
+            },
+            {
+              "name": "quiz-step",
+              "x": 54,
+              "y": 1093.546875,
+              "w": 872,
+              "h": 102
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 48px / 51.84px Inter",
+          "available_width": 876
+        },
+        {
+          "caption": "One language beats five shallow starts",
+          "index": 1,
+          "time": 8.3,
+          "words": 6,
+          "line_count": 1,
+          "line_tops": [
+            289
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 289,
+            "w": 825.890625,
+            "h": 59
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1443,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "quiz-question",
+              "x": 54,
+              "y": 516,
+              "w": 872,
+              "h": 61.546875
+            },
+            {
+              "name": "answer-0",
+              "x": 52,
+              "y": 612.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "answer-1",
+              "x": 52,
+              "y": 810.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "quiz-note",
+              "x": 54,
+              "y": 1009.546875,
+              "w": 872,
+              "h": 49
+            },
+            {
+              "name": "quiz-step",
+              "x": 54,
+              "y": 1093.546875,
+              "w": 872,
+              "h": 102
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 48px / 51.84px Inter",
+          "available_width": 876
+        }
+      ],
+      "width_in_safe": true,
+      "complete_phrase_reviewed": true,
+      "opening_hook": false,
+      "allowed_max_lines": 1,
+      "pass": true,
+      "preserved_opening": false
+    },
+    {
+      "index": 2,
+      "at": 8.34,
+      "text": "Who can finish an app?",
+      "word_count": 5,
+      "line_count": 1,
+      "bbox": {
+        "x": 52,
+        "y": 289,
+        "w": 673.375,
+        "h": 77
+      },
+      "font": "900 64px / 69.12px Inter",
+      "intersections": [],
+      "samples": [
+        {
+          "caption": "Who can finish an app?",
+          "index": 2,
+          "time": 8.35,
+          "words": 5,
+          "line_count": 1,
+          "line_tops": [
+            289
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 289,
+            "w": 673.375,
+            "h": 77
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1443,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "quiz-question",
+              "x": 54,
+              "y": 516,
+              "w": 872,
+              "h": 61.546875
+            },
+            {
+              "name": "answer-0",
+              "x": 73.86226654052734,
+              "y": 612.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "answer-1",
+              "x": 76,
+              "y": 810.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "quiz-note",
+              "x": 54,
+              "y": 1009.546875,
+              "w": 872,
+              "h": 49
+            },
+            {
+              "name": "quiz-step",
+              "x": 54,
+              "y": 1093.546875,
+              "w": 872,
+              "h": 102
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 64px / 69.12px Inter",
+          "available_width": 876
+        },
+        {
+          "caption": "Who can finish an app?",
+          "index": 2,
+          "time": 9.933333333333334,
+          "words": 5,
+          "line_count": 1,
+          "line_tops": [
+            289
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 289,
+            "w": 673.375,
+            "h": 77
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1443,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "quiz-question",
+              "x": 54,
+              "y": 516,
+              "w": 872,
+              "h": 61.546875
+            },
+            {
+              "name": "answer-0",
+              "x": 52,
+              "y": 612.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "answer-1",
+              "x": 52,
+              "y": 810.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "quiz-note",
+              "x": 54,
+              "y": 1009.546875,
+              "w": 872,
+              "h": 49
+            },
+            {
+              "name": "quiz-step",
+              "x": 54,
+              "y": 1093.546875,
+              "w": 872,
+              "h": 102
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 64px / 69.12px Inter",
+          "available_width": 876
+        },
+        {
+          "caption": "Who can finish an app?",
+          "index": 2,
+          "time": 15.716666666666667,
+          "words": 5,
+          "line_count": 1,
+          "line_tops": [
+            289
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 289,
+            "w": 673.375,
+            "h": 77
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1443,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "quiz-question",
+              "x": 54,
+              "y": 516,
+              "w": 872,
+              "h": 61.546875
+            },
+            {
+              "name": "answer-0",
+              "x": 52,
+              "y": 612.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "answer-1",
+              "x": 52,
+              "y": 810.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "quiz-note",
+              "x": 54,
+              "y": 1009.546875,
+              "w": 872,
+              "h": 49
+            },
+            {
+              "name": "quiz-step",
+              "x": 54,
+              "y": 1093.546875,
+              "w": 872,
+              "h": 102
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 64px / 69.12px Inter",
+          "available_width": 876
+        }
+      ],
+      "width_in_safe": true,
+      "complete_phrase_reviewed": true,
+      "opening_hook": false,
+      "allowed_max_lines": 1,
+      "pass": true,
+      "preserved_opening": false
+    },
+    {
+      "index": 3,
+      "at": 15.77,
+      "text": "Depth means debugging and testing",
+      "word_count": 5,
+      "line_count": 1,
+      "bbox": {
+        "x": 52,
+        "y": 290,
+        "w": 827.515625,
+        "h": 61
+      },
+      "font": "900 51px / 55.08px Inter",
+      "intersections": [],
+      "samples": [
+        {
+          "caption": "Depth means debugging and testing",
+          "index": 3,
+          "time": 15.783333333333333,
+          "words": 5,
+          "line_count": 1,
+          "line_tops": [
+            290
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 290,
+            "w": 827.515625,
+            "h": 61
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1443,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "quiz-question",
+              "x": 54,
+              "y": 516,
+              "w": 872,
+              "h": 61.546875
+            },
+            {
+              "name": "answer-0",
+              "x": 73.80419921875,
+              "y": 612.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "answer-1",
+              "x": 76,
+              "y": 810.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "quiz-note",
+              "x": 54,
+              "y": 1009.546875,
+              "w": 872,
+              "h": 49
+            },
+            {
+              "name": "quiz-step",
+              "x": 54,
+              "y": 1093.546875,
+              "w": 872,
+              "h": 102
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 51px / 55.08px Inter",
+          "available_width": 876
+        },
+        {
+          "caption": "Depth means debugging and testing",
+          "index": 3,
+          "time": 17.366666666666667,
+          "words": 5,
+          "line_count": 1,
+          "line_tops": [
+            290
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 290,
+            "w": 827.515625,
+            "h": 61
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1443,
+              "w": 880,
+              "h": 160
+            },
+            {
+              "name": "quiz-question",
+              "x": 54,
+              "y": 516,
+              "w": 872,
+              "h": 61.546875
+            },
+            {
+              "name": "answer-0",
+              "x": 52,
+              "y": 612.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "answer-1",
+              "x": 52,
+              "y": 810.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "quiz-note",
+              "x": 54,
+              "y": 1009.546875,
+              "w": 872,
+              "h": 49
+            },
+            {
+              "name": "quiz-step",
+              "x": 54,
+              "y": 1093.546875,
+              "w": 872,
+              "h": 102
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 51px / 55.08px Inter",
+          "available_width": 876
+        },
+        {
+          "caption": "Depth means debugging and testing",
+          "index": 3,
+          "time": 24.1,
+          "words": 5,
+          "line_count": 1,
+          "line_tops": [
+            290
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 290,
+            "w": 827.515625,
+            "h": 61
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1443,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "quiz-question",
+              "x": 54,
+              "y": 516,
+              "w": 872,
+              "h": 61.546875
+            },
+            {
+              "name": "answer-0",
+              "x": 52,
+              "y": 612.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "answer-1",
+              "x": 52,
+              "y": 810.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "quiz-note",
+              "x": 54,
+              "y": 1009.546875,
+              "w": 872,
+              "h": 49
+            },
+            {
+              "name": "quiz-step",
+              "x": 54,
+              "y": 1093.546875,
+              "w": 872,
+              "h": 102
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 51px / 55.08px Inter",
+          "available_width": 876
+        }
+      ],
+      "width_in_safe": true,
+      "complete_phrase_reviewed": true,
+      "opening_hook": false,
+      "allowed_max_lines": 1,
+      "pass": true,
+      "preserved_opening": false
+    },
+    {
+      "index": 4,
+      "at": 24.14,
+      "text": "It is like cooking",
+      "word_count": 4,
+      "line_count": 1,
+      "bbox": {
+        "x": 52,
+        "y": 289,
+        "w": 457.1875,
+        "h": 77
+      },
+      "font": "900 64px / 69.12px Inter",
+      "intersections": [],
+      "samples": [
+        {
+          "caption": "It is like cooking",
+          "index": 4,
+          "time": 24.15,
+          "words": 4,
+          "line_count": 1,
+          "line_tops": [
+            289
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 289,
+            "w": 457.1875,
+            "h": 77
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1443,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "quiz-question",
+              "x": 54,
+              "y": 516,
+              "w": 872,
+              "h": 61.546875
+            },
+            {
+              "name": "answer-0",
+              "x": 74.56475067138672,
+              "y": 612.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "answer-1",
+              "x": 76,
+              "y": 810.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "quiz-note",
+              "x": 54,
+              "y": 1009.546875,
+              "w": 872,
+              "h": 49
+            },
+            {
+              "name": "quiz-step",
+              "x": 54,
+              "y": 1093.546875,
+              "w": 872,
+              "h": 102
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 64px / 69.12px Inter",
+          "available_width": 876
+        },
+        {
+          "caption": "It is like cooking",
+          "index": 4,
+          "time": 25.733333333333334,
+          "words": 4,
+          "line_count": 1,
+          "line_tops": [
+            289
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 289,
+            "w": 457.1875,
+            "h": 77
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1443,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "quiz-question",
+              "x": 54,
+              "y": 516,
+              "w": 872,
+              "h": 61.546875
+            },
+            {
+              "name": "answer-0",
+              "x": 52,
+              "y": 612.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "answer-1",
+              "x": 52,
+              "y": 810.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "quiz-note",
+              "x": 54,
+              "y": 1009.546875,
+              "w": 872,
+              "h": 49
+            },
+            {
+              "name": "quiz-step",
+              "x": 54,
+              "y": 1093.546875,
+              "w": 872,
+              "h": 102
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 64px / 69.12px Inter",
+          "available_width": 876
+        },
+        {
+          "caption": "It is like cooking",
+          "index": 4,
+          "time": 29.9,
+          "words": 4,
+          "line_count": 1,
+          "line_tops": [
+            289
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 289,
+            "w": 457.1875,
+            "h": 77
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1443,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "quiz-question",
+              "x": 54,
+              "y": 516,
+              "w": 872,
+              "h": 61.546875
+            },
+            {
+              "name": "answer-0",
+              "x": 52,
+              "y": 612.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "answer-1",
+              "x": 52,
+              "y": 810.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "quiz-note",
+              "x": 54,
+              "y": 1009.546875,
+              "w": 872,
+              "h": 49
+            },
+            {
+              "name": "quiz-step",
+              "x": 54,
+              "y": 1093.546875,
+              "w": 872,
+              "h": 102
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 64px / 69.12px Inter",
+          "available_width": 876
+        }
+      ],
+      "width_in_safe": true,
+      "complete_phrase_reviewed": true,
+      "opening_hook": false,
+      "allowed_max_lines": 1,
+      "pass": true,
+      "preserved_opening": false
+    },
+    {
+      "index": 5,
+      "at": 29.95,
+      "text": "Choose one language for your goal",
+      "word_count": 6,
+      "line_count": 1,
+      "bbox": {
+        "x": 52,
+        "y": 289,
+        "w": 836.109375,
+        "h": 65
+      },
+      "font": "900 54px / 58.32px Inter",
+      "intersections": [],
+      "samples": [
+        {
+          "caption": "Choose one language for your goal",
+          "index": 5,
+          "time": 29.95,
+          "words": 6,
+          "line_count": 1,
+          "line_tops": [
+            289
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 289,
+            "w": 836.109375,
+            "h": 65
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1443,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "quiz-question",
+              "x": 54,
+              "y": 516,
+              "w": 872,
+              "h": 61.546875
+            },
+            {
+              "name": "answer-0",
+              "x": 52,
+              "y": 612.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "answer-1",
+              "x": 52,
+              "y": 810.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "quiz-note",
+              "x": 54,
+              "y": 1009.546875,
+              "w": 872,
+              "h": 49
+            },
+            {
+              "name": "quiz-step",
+              "x": 54,
+              "y": 1093.546875,
+              "w": 872,
+              "h": 102
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 54px / 58.32px Inter",
+          "available_width": 876
+        },
+        {
+          "caption": "Choose one language for your goal",
+          "index": 5,
+          "time": 31.55,
+          "words": 6,
+          "line_count": 1,
+          "line_tops": [
+            289
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 289,
+            "w": 836.109375,
+            "h": 65
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1443,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "quiz-question",
+              "x": 54,
+              "y": 516,
+              "w": 872,
+              "h": 61.546875
+            },
+            {
+              "name": "answer-0",
+              "x": 52,
+              "y": 612.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "answer-1",
+              "x": 52,
+              "y": 810.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "quiz-note",
+              "x": 54,
+              "y": 1009.546875,
+              "w": 872,
+              "h": 49
+            },
+            {
+              "name": "quiz-step",
+              "x": 54,
+              "y": 1093.546875,
+              "w": 872,
+              "h": 102
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 54px / 58.32px Inter",
+          "available_width": 876
+        },
+        {
+          "caption": "Choose one language for your goal",
+          "index": 5,
+          "time": 36.85,
+          "words": 6,
+          "line_count": 1,
+          "line_tops": [
+            289
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 289,
+            "w": 836.109375,
+            "h": 65
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1443,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "quiz-question",
+              "x": 54,
+              "y": 516,
+              "w": 872,
+              "h": 61.546875
+            },
+            {
+              "name": "answer-0",
+              "x": 52,
+              "y": 612.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "answer-1",
+              "x": 52,
+              "y": 810.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "quiz-note",
+              "x": 54,
+              "y": 1009.546875,
+              "w": 872,
+              "h": 49
+            },
+            {
+              "name": "quiz-step",
+              "x": 54,
+              "y": 1093.546875,
+              "w": 872,
+              "h": 102
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 54px / 58.32px Inter",
+          "available_width": 876
+        }
+      ],
+      "width_in_safe": true,
+      "complete_phrase_reviewed": true,
+      "opening_hook": false,
+      "allowed_max_lines": 1,
+      "pass": true,
+      "preserved_opening": false
+    },
+    {
+      "index": 6,
+      "at": 36.9,
+      "text": "Loops and debugging skills transfer",
+      "word_count": 5,
+      "line_count": 1,
+      "bbox": {
+        "x": 52,
+        "y": 289,
+        "w": 830.09375,
+        "h": 63
+      },
+      "font": "900 52px / 56.16px Inter",
+      "intersections": [],
+      "samples": [
+        {
+          "caption": "Loops and debugging skills transfer",
+          "index": 6,
+          "time": 36.9,
+          "words": 5,
+          "line_count": 1,
+          "line_tops": [
+            289
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 289,
+            "w": 830.09375,
+            "h": 63
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1443,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "quiz-question",
+              "x": 54,
+              "y": 516,
+              "w": 872,
+              "h": 61.546875
+            },
+            {
+              "name": "answer-0",
+              "x": 75.09835815429688,
+              "y": 612.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "answer-1",
+              "x": 76,
+              "y": 810.546875,
+              "w": 876,
+              "h": 227.8125
+            },
+            {
+              "name": "quiz-note",
+              "x": 54,
+              "y": 1063.359375,
+              "w": 872,
+              "h": 49
+            },
+            {
+              "name": "quiz-step",
+              "x": 54,
+              "y": 1147.359375,
+              "w": 872,
+              "h": 102
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 52px / 56.16px Inter",
+          "available_width": 876
+        },
+        {
+          "caption": "Loops and debugging skills transfer",
+          "index": 6,
+          "time": 38.5,
+          "words": 5,
+          "line_count": 1,
+          "line_tops": [
+            289
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 289,
+            "w": 830.09375,
+            "h": 63
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1443,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "quiz-question",
+              "x": 54,
+              "y": 516,
+              "w": 872,
+              "h": 61.546875
+            },
+            {
+              "name": "answer-0",
+              "x": 52,
+              "y": 612.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "answer-1",
+              "x": 52,
+              "y": 810.546875,
+              "w": 876,
+              "h": 227.8125
+            },
+            {
+              "name": "quiz-note",
+              "x": 54,
+              "y": 1063.359375,
+              "w": 872,
+              "h": 49
+            },
+            {
+              "name": "quiz-step",
+              "x": 54,
+              "y": 1147.359375,
+              "w": 872,
+              "h": 102
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 52px / 56.16px Inter",
+          "available_width": 876
+        },
+        {
+          "caption": "Loops and debugging skills transfer",
+          "index": 6,
+          "time": 43.2,
+          "words": 5,
+          "line_count": 1,
+          "line_tops": [
+            289
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 289,
+            "w": 830.09375,
+            "h": 63
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1443,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "quiz-question",
+              "x": 54,
+              "y": 516,
+              "w": 872,
+              "h": 61.546875
+            },
+            {
+              "name": "answer-0",
+              "x": 52,
+              "y": 612.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "answer-1",
+              "x": 52,
+              "y": 810.546875,
+              "w": 876,
+              "h": 227.8125
+            },
+            {
+              "name": "quiz-note",
+              "x": 54,
+              "y": 1063.359375,
+              "w": 872,
+              "h": 49
+            },
+            {
+              "name": "quiz-step",
+              "x": 54,
+              "y": 1147.359375,
+              "w": 872,
+              "h": 102
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 52px / 56.16px Inter",
+          "available_width": 876
+        }
+      ],
+      "width_in_safe": true,
+      "complete_phrase_reviewed": true,
+      "opening_hook": false,
+      "allowed_max_lines": 1,
+      "pass": true,
+      "preserved_opening": false
+    },
+    {
+      "index": 7,
+      "at": 43.24,
+      "text": "Breadth comes later. One language wins",
+      "word_count": 6,
+      "line_count": 1,
+      "bbox": {
+        "x": 52,
+        "y": 289,
+        "w": 830.90625,
+        "h": 57
+      },
+      "font": "900 47px / 50.76px Inter",
+      "intersections": [],
+      "samples": [
+        {
+          "caption": "Breadth comes later. One language wins",
+          "index": 7,
+          "time": 43.25,
+          "words": 6,
+          "line_count": 1,
+          "line_tops": [
+            289
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 289,
+            "w": 830.90625,
+            "h": 57
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1443,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "quiz-question",
+              "x": 54,
+              "y": 516,
+              "w": 872,
+              "h": 61.546875
+            },
+            {
+              "name": "answer-0",
+              "x": 74.21220397949219,
+              "y": 612.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "answer-1",
+              "x": 76,
+              "y": 810.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "quiz-note",
+              "x": 54,
+              "y": 1009.546875,
+              "w": 872,
+              "h": 49
+            },
+            {
+              "name": "quiz-step",
+              "x": 54,
+              "y": 1093.546875,
+              "w": 872,
+              "h": 102
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 47px / 50.76px Inter",
+          "available_width": 876
+        },
+        {
+          "caption": "Breadth comes later. One language wins",
+          "index": 7,
+          "time": 44.833333333333336,
+          "words": 6,
+          "line_count": 1,
+          "line_tops": [
+            289
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 289,
+            "w": 830.90625,
+            "h": 57
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1443,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "quiz-question",
+              "x": 54,
+              "y": 516,
+              "w": 872,
+              "h": 61.546875
+            },
+            {
+              "name": "answer-0",
+              "x": 52,
+              "y": 612.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "answer-1",
+              "x": 52,
+              "y": 810.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "quiz-note",
+              "x": 54,
+              "y": 1009.546875,
+              "w": 872,
+              "h": 49
+            },
+            {
+              "name": "quiz-step",
+              "x": 54,
+              "y": 1093.546875,
+              "w": 872,
+              "h": 102
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 47px / 50.76px Inter",
+          "available_width": 876
+        },
+        {
+          "caption": "Breadth comes later. One language wins",
+          "index": 7,
+          "time": 50,
+          "words": 6,
+          "line_count": 1,
+          "line_tops": [
+            289
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 289,
+            "w": 830.90625,
+            "h": 57
+          },
+          "obstacles": [
+            {
+              "name": "quiz-question",
+              "x": 54,
+              "y": 516,
+              "w": 872,
+              "h": 61.546875
+            },
+            {
+              "name": "answer-0",
+              "x": 52,
+              "y": 612.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "answer-1",
+              "x": 52,
+              "y": 810.546875,
+              "w": 876,
+              "h": 174
+            },
+            {
+              "name": "quiz-note",
+              "x": 54,
+              "y": 1009.546875,
+              "w": 872,
+              "h": 49
+            },
+            {
+              "name": "quiz-step",
+              "x": 54,
+              "y": 1093.546875,
+              "w": 872,
+              "h": 102
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 47px / 50.76px Inter",
+          "available_width": 876
+        }
+      ],
+      "width_in_safe": true,
+      "complete_phrase_reviewed": true,
+      "opening_hook": false,
+      "allowed_max_lines": 1,
+      "pass": true,
+      "preserved_opening": false
+    }
+  ]
+}

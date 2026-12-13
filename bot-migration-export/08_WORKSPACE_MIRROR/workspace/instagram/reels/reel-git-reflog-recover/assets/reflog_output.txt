@@ -1,0 +1,3 @@
+82be0b6 HEAD@{0}: reset: moving to HEAD~1
+fe9cbe9 HEAD@{1}: commit: feat: a full day of work
+82be0b6 HEAD@{2}: commit (initial): start

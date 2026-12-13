@@ -1,0 +1,42 @@
+{
+ "duration_35_55": {
+  "pass": true,
+  "info": "49.5s"
+ },
+ "first_frame_check": {
+  "pass": true,
+  "info": "tech=['URL', 'URI'] broken_output=\"'URL and URI are rivals' struck out at frame 0, swapped to 'Every URL is a URI'; note RFC 3986\" lit=98.3% (manifest+pixels; no OCR on box)"
+ },
+ "tech_spelling": {
+  "pass": true,
+  "info": "clean"
+ },
+ "empty_frame_check": {
+  "pass": true,
+  "info": "samples=99 min_lit=93.08% empty_at=[]"
+ },
+ "early_payoff_6s": {
+  "pass": true,
+  "info": "payoff 'Every URL is a URI' at 2.8s"
+ },
+ "spoken_hook_problem_first": {
+  "pass": true,
+  "info": "first spoken sentence='URL or URI?' words=3 title_only=False (title goes on the tile; speak the broken result first, <=10 words)"
+ },
+ "safe_zone_4x5_icons": {
+  "pass": true,
+  "info": "max_outside_px=0 fail_frames=[] overlay=/workspace/instagram/reels/remotion-url-vs-uri-vs-urn/out/safe_zone_overlay.png"
+ },
+ "end_card_logo_subscribe": {
+  "pass": true,
+  "info": "props.dur=47.68 video=49.50s end_card_grab=/workspace/instagram/reels/remotion-url-vs-uri-vs-urn/out/end_card.png (needs Remotion engine >=2026-10-30 safe build)"
+ },
+ "caption_box_in_safe": {
+  "pass": true,
+  "info": "top caption min y=336 (>=285), bottom caption box max y=1585 (<=1635) incl glow/scale, grab=/workspace/instagram/reels/remotion-url-vs-uri-vs-urn/out/caption_box_grab.png"
+ },
+ "bottom_caption_no_unspoken_preview": {
+  "pass": true,
+  "info": "chunks=27 preview_fail=0 "
+ }
+}

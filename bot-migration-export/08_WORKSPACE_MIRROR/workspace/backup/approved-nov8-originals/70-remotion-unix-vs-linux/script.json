@@ -1,0 +1,32 @@
+[
+ {
+  "id": "hook",
+  "text": "Linux is just free Unix, right? Wrong."
+ },
+ {
+  "id": "unix",
+  "text": "Unix started at Bell Labs in 1969. It became a whole family of systems.",
+  "tts": "Unix started at Bell Labs in nineteen sixty-nine. It became a whole family of systems."
+ },
+ {
+  "id": "linux",
+  "text": "Linux is a kernel Linus Torvalds started in 1991. It shares ideas with Unix, not the code.",
+  "tts": "Linux is a kernel Linus Torvalds started in nineteen ninety-one. It shares ideas with Unix, not the code."
+ },
+ {
+  "id": "mark",
+  "text": "UNIX in all caps is a trademark. Only Open Group certified systems may use it."
+ },
+ {
+  "id": "linuxmark",
+  "text": "Most Linux distros are Unix-like, but not certified UNIX."
+ },
+ {
+  "id": "android",
+  "text": "Android runs the Linux kernel. macOS is Darwin based, not Linux."
+ },
+ {
+  "id": "verdict",
+  "text": "Same command feel, different lineage. Got it? Yes or no?"
+ }
+]

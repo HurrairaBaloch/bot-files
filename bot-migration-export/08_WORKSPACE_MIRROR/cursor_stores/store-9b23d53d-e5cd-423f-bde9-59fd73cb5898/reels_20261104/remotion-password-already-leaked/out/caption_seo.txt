@@ -1,0 +1,16 @@
+Think nobody still uses "password"? Have I Been Pwned has seen it in data breaches over 52 million times 🔑
+
+The safe way to check yours:
+• Your device hashes it with SHA-1
+• It sends only the first 5 characters of the hash
+• The site returns every leaked hash with that start, and your device compares the rest locally
+(This is how Have I Been Pwned's Pwned Passwords check works. Never type a password into a random site.)
+
+If it matches: change it everywhere, use a password manager, turn on two-factor.
+
+📤 Send this to a friend who reuses one password everywhere.
+💬 One word: checked? Yes or no?
+
+#cybersecurity #passwordsecurity #infosec #tech #coding
+
+Full deep dive on YouTube: https://youtu.be/j757KujtgXM

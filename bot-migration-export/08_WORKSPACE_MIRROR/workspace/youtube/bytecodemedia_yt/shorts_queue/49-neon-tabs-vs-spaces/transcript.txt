@@ -1,0 +1,11 @@
+One tab crashed this Python script.
+Line three starts with a tab. Every other line uses four spaces.
+On screen they look the same. Python sees different characters.
+Think of stairs: a tab is one big step, spaces are small steps.
+One: Python's style guide, PEP 8, prefers spaces. Four per level.
+Quick vote: type 1 for tabs, or 2 for spaces.
+Two: Go's formatter, gofmt, indents with tabs.
+Three: Python 3 refuses to mix them in one block. That's the TabError.
+Fix: convert indentation to spaces in your editor, then run it again.
+Never mix them. Python likes spaces. Go likes tabs.
+So, team tabs or team spaces? Type 1 or 2 in the comments.

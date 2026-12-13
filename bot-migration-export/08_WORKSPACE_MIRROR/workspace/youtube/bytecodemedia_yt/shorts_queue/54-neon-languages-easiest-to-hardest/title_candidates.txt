@@ -1,0 +1,4 @@
+90 | Programming Languages Ranked: Which to Learn First? | search keyword first (programming languages ranked), broad curiosity question, matches the on-screen hook PICKED THE WRONG FIRST LANGUAGE? and the verdict
+86 | 8 Programming Languages Ranked From Easiest to Hardest | keyword + number, matches the 8 languages, EASY to HARD tile; less curiosity
+82 | Picked the Wrong First Language? Easiest to Hardest | spoken/on-screen hook as title, keyword later
+74 | Why C Crashes With No Line Number (and Python Does Not) | concrete hook, too narrow (gotcha-style)

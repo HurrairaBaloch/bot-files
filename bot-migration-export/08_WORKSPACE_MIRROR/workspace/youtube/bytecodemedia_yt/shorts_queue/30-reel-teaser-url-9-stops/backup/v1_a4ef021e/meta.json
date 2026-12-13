@@ -1,0 +1,62 @@
+{
+  "slug": "reel-teaser-url-9-stops",
+  "source_path": "/workspace/instagram/reels/reel-teaser-url-9-stops/out",
+  "title": "What Happens When You Type a URL? 9 Stops",
+  "alt_titles": [
+    "What Happens When You Type a URL in Browser?",
+    "What Happens When You Type a URL? Most Answers Miss 4"
+  ],
+  "spoken_keyword_check": "First 5s spoken: 'You type a URL and press enter. Can you name what happens next?' \u2014 keyword URL at ~0.16\u20130.58s; on-screen hook '9 stops, under 1 sec' differs from spoken (playbook 10.5).",
+  "description": "What happens when you type a URL in a browser? Most interview answers name about five stops \u2014 this Short shows why that is too thin, and points to the full 9-stop breakdown.\n\nDNS lookup, TCP handshake, TLS (the S in https), the HTTP request, then the browser draws the page. The other four stops interviewers want are in the full video (Related video).\n\nFollow ByteCode Media:\nInstagram: https://www.instagram.com/bytecodemedia/\nFacebook: https://www.facebook.com/profile.php?id=61594163806336\n\n#shorts #coding #programming #developer #softwareengineer #tech\n\nOne word: DNS, TCP, TLS or render?\n",
+  "pinned_comment": "One word: DNS, TCP, TLS or render?",
+  "series_number": null,
+  "tags": [
+    "what happens when you type a url",
+    "what happens when you type a url in browser",
+    "what happens when you type a url interview",
+    "how dns works",
+    "tcp handshake",
+    "tls handshake",
+    "http request",
+    "web interview questions",
+    "backend interview questions",
+    "system design interview",
+    "how browsers work",
+    "coding interview",
+    "programming shorts",
+    "bytecode media"
+  ],
+  "playlist": "Coding Interview Prep",
+  "related_video": "EQ4_VQ7Ktyc",
+  "related_video_note": "Long URL 9-stop video (https://youtu.be/EQ4_VQ7Ktyc). Prefer over LOCKED system-design default 0YzZpwNnViw because this Short is explicitly a teaser for that long video.",
+  "made_for_kids": false,
+  "category": "Science & Technology",
+  "language": "English",
+  "duration_s": 53.0,
+  "resolution": "1080x1920",
+  "aspect_ratio": "9:16",
+  "has_audio": true,
+  "sha256": "a4ef021e9417bfcaaae14d82002bb0207275e2a60b39aad39e35cb7f9f0a5a2c",
+  "sha256_pre_loudnorm": "f12bebbe36b65afcd9a1031a5af27c046b41624f5842abe574654367fdc4d92d",
+  "thumbnail": "cover.png",
+  "problems": [],
+  "blocked": false,
+  "warnings": [
+    "TOPIC similarity vs 05-reel-what-happens-when-you-type-a-url (title Jaccard 0.25) \u2014 document in REVIEW_PACK",
+    "YAS hook WEAK (48) advisory",
+    "length >45s (low priority)",
+    "C4: same quiz/versus template as #29"
+  ],
+  "draft_source": "review-pack polish 2026-10-16",
+  "staged_at": "2026-10-16T11:03:12",
+  "hashtags": "#shorts #coding #programming #developer #softwareengineer #tech",
+  "length_priority": "low (>45s; target 20-35s early-winner band; inside 35-55 clarity rule)",
+  "status": "HOLD",
+  "planned_publish": "2026-10-16 15:00 PKT",
+  "loudnorm_applied": true,
+  "loudness": {
+    "I_LUFS": -14.9,
+    "TP_dBFS": -1.4,
+    "LRA": 2.7
+  }
+}

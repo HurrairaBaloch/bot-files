@@ -1,0 +1,13 @@
+How do two servers compare a million files without sending them? 🌳
+
+A Merkle tree turns your data into one root hash:
+• Hash every block, then hash pairs up to one root
+• Change one byte and every hash above it changes
+• Different root? Walk down only the branches that disagree
+A million blocks is just 20 levels deep.
+
+Git names files by hash, Bitcoin puts a Merkle root in every block, and Cassandra repairs replicas with them.
+
+Where would you use one? Comment below 👇 and follow for more.
+
+#merkletree #hashing #distributedsystems #systemdesign #softwareengineering #backend #git #programming #coding #bytecodemedia

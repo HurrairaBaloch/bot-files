@@ -1,0 +1,62 @@
+{
+  "id": "geohash",
+  "title": "How Geohash Works",
+  "category": "SYSTEM DESIGN",
+  "short": "GEOHASH",
+  "theme": "cyan",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "gap_s": 0.25,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "A *geohash* pins any spot on Earth with just *12 letters*."
+    },
+    {
+      "id": "problem",
+      "text": "A delivery app asks one question all day. Which riders are *near* me? Checking every rider, one by one, is way too *slow*."
+    },
+    {
+      "id": "halve",
+      "text": "So play a guessing game. Is the spot in the *east* half of the world, or the *west*? That's one *bit*. *North* or *south*? Another bit."
+    },
+    {
+      "id": "zoom",
+      "text": "Keep cutting the box in *half*. After *60* cuts, the box is about *4 centimeters* wide. Smaller than a *matchbox*."
+    },
+    {
+      "id": "letters",
+      "text": "Then every *5 bits* become one letter or digit. So *60* bits become just *12* letters."
+    },
+    {
+      "id": "prefix",
+      "text": "Now the *clever* part. Places that are close share the same *start*. Same first *6* letters? Same box, about a *kilometer* wide."
+    },
+    {
+      "id": "search",
+      "text": "So 'who is near me' becomes a simple *prefix* search. Databases already do that *fast*."
+    },
+    {
+      "id": "twist",
+      "text": "But here's the *catch*. At *Greenwich*, two people *14 meters* apart get codes starting with *g* and *u*. Nothing in common.",
+      "speak": "But here's the catch. At Greenwich, two people 14 meters apart get codes starting with G and U. Nothing in common."
+    },
+    {
+      "id": "fix",
+      "text": "So apps don't search just your box. They also check the *8 boxes* around it."
+    },
+    {
+      "id": "real",
+      "text": "*Redis* does exactly this. Its *GEO* commands store a *52-bit* geohash, and search *9* boxes: yours, plus the 8 around it.",
+      "speak": "Redis does exactly this. Its GEO commands store a 52-bit geohash, and search 9 boxes: yours, plus the 8 around it."
+    },
+    {
+      "id": "recap",
+      "text": "Cut the world in *half*. Again and again. Turn bits into *letters*. Search by *prefix*."
+    },
+    {
+      "id": "cta",
+      "text": "Where would you use it? *Comment* below, and *follow* for more."
+    }
+  ]
+}

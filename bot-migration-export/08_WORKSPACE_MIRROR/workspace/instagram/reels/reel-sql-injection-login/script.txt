@@ -1,0 +1,5 @@
+This one quote mark logs you in as admin.
+Here is the login. Your password gets pasted straight into the SQL string.
+So the query reads: password equals empty, or one equals one. That's always true, so you get the admin row.
+The fix: placeholders. The database treats your input as data, never as code. Same attack, now denied.
+So never build SQL with strings. Send this to whoever wrote your login.

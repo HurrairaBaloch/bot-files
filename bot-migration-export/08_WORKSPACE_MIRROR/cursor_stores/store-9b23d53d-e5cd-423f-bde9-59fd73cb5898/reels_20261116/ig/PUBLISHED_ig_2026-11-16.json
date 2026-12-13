@@ -1,0 +1,15 @@
+{
+  "platform": "instagram",
+  "slot": "ig_10:00",
+  "date": "2026-11-16",
+  "video": "/workspace/video_project/out/ig_reel_2026-11-16.mp4",
+  "sha256": "18b5e14d72ed66016733c1c51a3cc8d8c97670dba1ff40bb80b7240006c58d97",
+  "topic": "tail-latency-hedged-requests",
+  "url": "https://www.instagram.com/bytecodemedia/reel/DfyjkVBACa4/",
+  "cover": "/workspace/video_project/out/ig_reel_2026-11-16_cover.png",
+  "caption_verified": true,
+  "fb_share": false,
+  "crop": "9:16",
+  "published_at": "2026-11-16 10:00 PKT",
+  "store": "/cursor/stores/store-9b23d53d-e5cd-423f-bde9-59fd73cb5898/reels_20261116/ig/"
+}

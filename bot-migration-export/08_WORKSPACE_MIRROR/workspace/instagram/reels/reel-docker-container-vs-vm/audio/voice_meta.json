@@ -1,0 +1,29 @@
+{
+ "engine": "kokoro-onnx (Kokoro-82M v1.0)",
+ "voice": "af_heart",
+ "speed": 0.82,
+ "texts": [
+  "A virtual machine boots a whole operating system to run your app. A Docker container doesn't.",
+  "A VM runs on a hypervisor, and every VM carries its own guest operating system with its own kernel.",
+  "Containers skip the guest OS. They share the host's Linux kernel, and Linux namespaces and cgroups keep them isolated.",
+  "So VMs are heavier, but give stronger isolation. Containers are lightweight and start fast, but they all trust one shared kernel.",
+  "On a Mac, Docker Desktop runs containers in a small Linux VM. Windows usually uses WSL two. Only Linux runs them natively.",
+  "Recap. A VM runs its own OS, while a container shares the host kernel, so it starts faster."
+ ],
+ "files": [
+  "scene_00.wav",
+  "scene_01.wav",
+  "scene_02.wav",
+  "scene_03.wav",
+  "scene_04.wav",
+  "scene_05.wav"
+ ],
+ "durations": [
+  6.52,
+  8.2,
+  8.53,
+  9.6,
+  10.9,
+  7.03
+ ]
+}

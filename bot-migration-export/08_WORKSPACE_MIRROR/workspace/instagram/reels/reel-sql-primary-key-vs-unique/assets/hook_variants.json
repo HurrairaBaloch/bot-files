@@ -1,0 +1,5 @@
+[{"formula":"negative_contrast","text":"You made email unique, yet your table holds two empty emails. Why?"},
+ {"formula":"outcome_preview","text":"Watch your unique email column accept two nulls with no error. Why?"},
+ {"formula":"specific_problem","text":"Your unique email column just stored two nulls. Why didn't it fail?"},
+ {"formula":"curiosity_gap","text":"Your unique column has two blank emails. What does a primary key do differently?"},
+ {"formula":"stakes_address","text":"Your signup table has two users with no email, despite unique. Why?"}]

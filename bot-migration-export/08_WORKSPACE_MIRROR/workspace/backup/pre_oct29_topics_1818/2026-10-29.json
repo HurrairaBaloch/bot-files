@@ -1,0 +1,24 @@
+{
+ "date": "2026-10-29",
+ "status": "PROPOSED",
+ "proposed_at": "2026-10-28 18:17 PKT",
+ "proposed_to": "tech expert",
+ "slots": {
+  "ig_10:00": {
+   "type": "Top-N / ranking",
+   "bank_rank": 3,
+   "title": "Every programming language ranked from easiest to hardest",
+   "line": "Tier-list climb (bottom easy, top hard) on objective reasons only: setup cost, typing, manual memory (C/C++), borrow checker (Rust); Python/JS at the easy end; no popularity claims unless cited (TIOBE / SO Survey 2025).",
+   "approved": false,
+   "dup_check": "clear (checked 201 past posts; no language-ranking or difficulty Reel or Short)"
+  },
+  "fb_10:30": {
+   "type": "Career / skills, beginner-relatable",
+   "bank_rank": 4,
+   "title": "The skills that actually get developers hired faster",
+   "line": "Git, SQL, one cloud, debugging, testing, shipping a real deployed project as numbered tiles in a growing diagram; no hiring-stat claims unless cited (SO Survey 2025 / BLS); 'Type 1 if you have a deployed project, 2 if not yet'.",
+   "approved": false,
+   "dup_check": "clear (checked 201 past posts; no career/hiring-skills Reel or Short)"
+  }
+ }
+}

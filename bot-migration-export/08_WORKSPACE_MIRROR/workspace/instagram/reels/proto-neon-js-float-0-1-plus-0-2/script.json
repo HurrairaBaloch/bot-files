@@ -1,0 +1,8 @@
+[
+ {"id":"hook","text":"Zero point one plus zero point two. In JavaScript, it is not zero point three. Let's see why."},
+ {"id":"terminal","text":"Type it into the console, and you get zero point three, with a long tail of zeros, and a four at the end."},
+ {"id":"analogy","text":"Think about one third in decimal. Zero point three three three, forever. You can never write it exactly."},
+ {"id":"binary","text":"Computers store numbers in binary. And in binary, zero point one repeats forever too. So it gets rounded, and two tiny errors add up."},
+ {"id":"fix","text":"The fix? Never compare decimals directly. Check that the difference is smaller than Number dot EPSILON. For money, use whole cents."},
+ {"id":"recap","text":"Remember: floats are approximations, point one is never exact, and always compare with a tolerance."}
+]

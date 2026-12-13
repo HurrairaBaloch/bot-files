@@ -1,0 +1,23 @@
+{
+  "id": "write-ahead-log",
+  "title": "How a Write-Ahead Log Works",
+  "category": "DATABASES",
+  "short": "WRITE-AHEAD LOG",
+  "theme": "purple",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "gap_s": 0.25,
+  "scenes": [
+    { "id": "hook", "text": "The power dies *mid-write*. Why is your data still *there*?" },
+    { "id": "answer", "text": "Because of the *write-ahead log*. The database writes every change to a *log* first." },
+    { "id": "why", "text": "Updating tables means *random* writes all over the disk. Adding to the end of a log is one fast *sequential* write." },
+    { "id": "append", "text": "Step one: *append* the change to the log. Step two: *flush* it to disk with *fsync*.", "speak": "Step one: append the change to the log. Step two: flush it to disk with eff sync." },
+    { "id": "commit", "text": "Only then does it say *committed*. The real table pages get updated *later*, in the background." },
+    { "id": "crash", "text": "Now the power *cuts*. Some pages on disk are *stale*, others are half written." },
+    { "id": "replay", "text": "On restart, the database *replays* the log from the last checkpoint. Every committed change comes *back*." },
+    { "id": "twist", "text": "But here's the *twist*. The log would grow *forever*. So a *checkpoint* writes the pages to disk, and old log files get *recycled*." },
+    { "id": "real", "text": "*Postgres* calls it the *WAL*. *SQLite* has a *WAL mode*. *MySQL's InnoDB* uses a *redo log*.", "speak": "Postgres calls it the W A L. SQLite has a W A L mode. My S Q L's InnoDB uses a redo log." },
+    { "id": "recap", "text": "*Log* it first. *Flush* it. Say *committed*. *Replay* after a crash." },
+    { "id": "cta", "text": "Which database do you use? *Comment* below, and *follow* for more." }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+ "themeId": "systems-slate",
+ "date": "2026-11-08",
+ "staticCam": true,
+ "fitEnd": false,
+ "cam": [
+  [
+   0,
+   450,
+   500,
+   1
+  ]
+ ],
+ "hook": {
+  "big": [
+   ""
+  ],
+  "win": {
+   "title": "",
+   "lines": []
+  },
+  "out": -5,
+  "back": 9999,
+  "shake": 9999
+ },
+ "titles": [
+  [
+   0,
+   "",
+   ""
+  ]
+ ],
+ "arrows": [],
+ "nodes": [],
+ "topCaptions": [
+  [
+   0,
+   "*Linux* is just free Unix?"
+  ],
+  [
+   "@Unix started",
+   "*Unix* began back in 1969"
+  ],
+  [
+   "@Linux is a",
+   "*Linux* is a 1991 kernel"
+  ],
+  [
+   "@UNIX in",
+   "*UNIX* needs a real certificate"
+  ],
+  [
+   "@Most Linux",
+   "Unix-like, but *not* certified UNIX"
+  ],
+  [
+   "@Android runs",
+   "Android runs the *Linux* kernel"
+  ],
+  [
+   "@Same command",
+   "Same feel, *different* OS lineage"
+  ]
+ ],
+ "blocks": [
+  {
+   "type": "bignum",
+   "at": -0.5,
+   "value": 1991,
+   "from": 1991,
+   "unit": "YEAR LINUX SHIPS",
+   "countDur": 0.2,
+   "top": 515,
+   "height": 950,
+   "plain": true
+  },
+  {
+   "type": "rail",
+   "at": "@Wrong+0.2",
+   "items": [
+    {
+     "title": "Bell Labs, 1969",
+     "sub": "Unix begins",
+     "icon": "Landmark"
+    },
+    {
+     "title": "A whole family",
+     "sub": "many Unix systems",
+     "icon": "Network"
+    },
+    {
+     "title": "Shared ideas",
+     "sub": "not shared code",
+     "icon": "Lightbulb"
+    }
+   ],
+   "step": 1.5,
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "table",
+   "at": "@UNIX in",
+   "cols": [
+    "Name",
+    "What it is"
+   ],
+   "rows": [
+    [
+     "Unix",
+     "Family + trademark"
+    ],
+    [
+     "UNIX\u2122",
+     "Open Group certified"
+    ],
+    [
+     "Linux",
+     "1991 kernel, Unix-like"
+    ],
+    [
+     "macOS",
+     "Darwin, Unix-family"
+    ]
+   ],
+   "key": 0,
+   "keyAt": 0.8,
+   "hlRows": [
+    [
+     2,
+     2.4
+    ]
+   ],
+   "rowAt": [
+    0.5,
+    1.2,
+    2.0,
+    3.2
+   ],
+   "top": 560,
+   "height": 900
+  },
+  {
+   "type": "code",
+   "at": "@Android runs",
+   "title": "uname -s",
+   "bad": [
+    "# guess the OS from the UI"
+   ],
+   "good": [
+    "uname -s",
+    "# Linux  \u2192 Linux kernel",
+    "# Darwin \u2192 macOS / Darwin"
+   ],
+   "key": 0,
+   "hlAt": 0.5,
+   "swapAt": 2.4,
+   "badOut": "> wrong guess",
+   "goodOut": "> Linux",
+   "top": 560,
+   "height": 900
+  }
+ ],
+ "motions": [
+  {
+   "type": "tree",
+   "at": "@Linux is a",
+   "levels": [
+    [
+     "Unix ideas"
+    ],
+    [
+     "UNIX\u2122",
+     "like Unix"
+    ],
+    [
+     "macOS",
+     "Linux"
+    ]
+   ],
+   "step": 0.7,
+   "top": 560,
+   "height": 900
+  },
+  {
+   "type": "springwords",
+   "at": "@It shares",
+   "words": [
+    "Shares ideas",
+    "not the code"
+   ],
+   "accent": [
+    1
+   ],
+   "step": 0.55,
+   "sub": "Linux is Unix-like",
+   "top": 515,
+   "height": 900
+  },
+  {
+   "type": "springwords",
+   "at": "@Most Linux",
+   "words": [
+    "Unix-like",
+    "not",
+    "UNIX\u2122"
+   ],
+   "accent": [
+    2
+   ],
+   "step": 0.7,
+   "sub": "no Open Group stamp",
+   "top": 515,
+   "height": 900
+  },
+  {
+   "type": "springwords",
+   "at": "@Same command",
+   "words": [
+    "Same feel",
+    "different",
+    "lineage"
+   ],
+   "accent": [
+    2
+   ],
+   "step": 0.85,
+   "sub": "not the same OS",
+   "top": 515,
+   "height": 900
+  }
+ ]
+}

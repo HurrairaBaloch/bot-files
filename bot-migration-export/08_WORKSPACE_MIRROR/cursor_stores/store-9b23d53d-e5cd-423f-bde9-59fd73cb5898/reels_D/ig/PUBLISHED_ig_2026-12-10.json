@@ -1,0 +1,15 @@
+{
+  "platform": "instagram",
+  "date": "2026-12-10",
+  "share_clicked_at": "10:30:10 PKT",
+  "sha256": "3ba3bc66c7563ae4b56eacc12b69036e9991be474c09a739efb8ccbc608b73ec",
+  "topic": "How tap to pay works (NFC, tokens)",
+  "language": "en",
+  "url": null,
+  "cover_confirmed": true,
+  "fb_share_off": true,
+  "caption_verified_live": false,
+  "share_confirmation_seen": false,
+  "note": "Share clicked once; dialog stuck on 'Sharing' spinner, configure_to_clips returned 200; tab navigated to about:blank. Live status unverified.",
+  "youtube_short_handoff": "none — no same-day Short per Waqas Nov 28"
+}

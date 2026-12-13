@@ -1,0 +1,99 @@
+[   0.0] If you want to become a better developer, learning another programming language isn't always the answer.
+[   4.4] At some point, the biggest improvement comes from learning how to make your code easier to understand,
+[   9.1] easier to change, and harder to break.
+[  11.5] And that's something you start noticing when you work with experienced engineers.
+[  14.9] They don't necessarily write more complicated code.
+[  17.5] In many cases, they do the opposite.
+[  19.7] So let's look at seven coding habits that can make a real difference in the way you write software.
+[  24.4] Number one, keep the main path easy to follow.
+[  26.9] Imagine a function that needs to check whether a user exists,
+[  30.1] whether the user is active, and whether they have permission to perform an action.
+[  33.8] It's very easy to keep nesting conditions inside each other.
+[  36.6] In the first approach, every condition is nested inside the previous one.
+[  40.2] The code works, but the actual operation is buried three levels deep.
+[  44.0] Now look at a clearer approach.
+[  45.7] Here we check each condition upfront and return immediately when something is wrong.
+[  49.7] Now the main operation is easy to see.
+[  51.8] The idea isn't to completely avoid nested code.
+[  54.6] It's to keep the important path of the function easy to follow.
+[  57.5] Number two, name things by meaning.
+[  59.8] Here's another simple habit.
+[  61.1] Avoid names like data, result, or item when the actual business meaning is more specific.
+[  66.3] In the first example, we're working with something simply called data.
+[  69.6] What exactly is data?
+[  70.9] You have to look somewhere else to understand what it represents.
+[  73.8] Now look at the clearer version.
+[  75.3] Here the name tells us that we're dealing with a pending order,
+[  78.0] and the function name tells us that we're processing in order.
+[  80.7] You immediately know what you're dealing with.
+[  82.7] Good names reduce the amount of detective work required to understand a code base.
+[  86.6] You don't need extremely long names for everything.
+[  89.2] Just make important concepts obvious.
+[  91.2] Number three, keep external systems behind a boundary.
+[  94.4] Your application will often communicate with external services,
+[  98.0] such as payment providers, email services, or other APIs.
+[ 102.6] The problem is that you don't control those systems.
+[ 105.4] Imagine an external service gives your application some customer information.
+[ 109.8] In the first approach, our program directly depends on the external services fieldgradation?????-.
+[ 115.0] If that service changes those fieldnames, external change through our application.
+[ 121.2] Now look at a clearer approach.
+[ 123.5] Here we're using names that make sense to our own application.
+[ 126.2] In the first approach, we can handle that conversion in one place instead of spreading
+[ 132.9] that change.
+[ 134.9] The idea is simple.
+[ 136.4] Keep external complexity at the boundary instead of spreading.
+[ 139.5] Throughout your application.
+[ 141.0] Number four, make invalid states harder to represent.
+[ 144.2] Here's a common problem with application models.
+[ 146.5] You make almost everything optional.
+[ 148.0] Now every part of the application has to keep asking, does this exist?
+[ 151.8] Is it valid?
+[ 152.7] Can I perform this operation?
+[ 154.3] Instead, try to represent the state more accurately.
+[ 157.0] For example, if we're working with a paid order, we can define the type so that the order ID,
+[ 161.8] payment ID, and paid status are expected to exist.
+[ 165.6] Now the type itself tells us something important.
+[ 168.0] This represents a paid order, and these values are expected to exist.
+[ 171.8] That means other parts of the application have fewer things to guess about.
+[ 175.2] You won't eliminate every possible error, but you can make incorrect states much harder
+[ 179.2] to create in the first place.
+[ 181.1] Number five, separate decisions from actions.
+[ 183.8] Consider a feature that can only be used by verified adult users.
+[ 187.1] You could put the decision in all the actions in one place.
+[ 190.0] In the first approach, the business rule is mixed together with database and email operations.
+[ 195.3] That makes the decision harder to test on its own.
+[ 197.7] Now look at a clearer approach.
+[ 199.6] Here the decision is separated from the actions it triggers.
+[ 202.4] Now you can test whether a user is eligible without necessarily calling the database or
+[ 206.5] sending an email.
+[ 207.7] This pattern is useful for permissions, pricing, validation, retries, notifications, and many
+[ 213.8] other business rules.
+[ 215.3] The key idea is, make important decisions easy to test without triggering the side effects
+[ 220.3] they control.
+[ 221.4] Number six, make errors useful.
+[ 223.6] An error like, something went wrong, doesn't tell anyone much.
+[ 227.1] A developer or another application has very little information to work with.
+[ 231.2] Now look at a clearer approach.
+[ 233.2] Instead of relying only on a human readable message, the application also provides a predictable
+[ 237.4] error code.
+[ 238.5] Now the application has something it can understand and handle consistently.
+[ 242.6] The exact format can vary between projects.
+[ 245.1] The important idea is simple.
+[ 246.9] Text is for humans.
+[ 248.3] Codes are for systems.
+[ 249.6] And when you log errors include useful context that helps developers investigate the problem.
+[ 254.5] This is the first time we shenan
+[ 284.5] refactors the payment service. Another updates the checkout interface. Each
+[ 288.4] change has a clear purpose that makes the code easier to review, test, debug, and
+[ 293.2] roll back. Because software isn't difficult only because of the first
+[ 296.4] version you write, it becomes difficult when the next 50 changes become harder
+[ 300.1] than they need to be. And if you look at all seven habits, there's one idea
+[ 303.6] underneath them. Make the next change easier. Number one, keep the important
+[ 307.6] logic visible. Number two, use names that communicate intent. Number three, keep
+[ 312.6] external dependencies contained. Number four, make invalid states harder to create.
+[ 317.4] Number five, separate decisions from side effects. Number six, make failures
+[ 322.1] understandable. And number seven, keep changes focused. You don't become a better
+[ 326.6] engineer just by writing more code. You become better by writing code that
+[ 330.0] other people can understand, change, and trust. And that's the difference between
+[ 333.8] code that simply works and code that can actually survive in a real software
+[ 337.8] system.

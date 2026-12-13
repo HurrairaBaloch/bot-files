@@ -1,0 +1,15 @@
+CPU vs GPU vs TPU vs NPU: your fan is at 100% and your AI feature is running on the wrong chip. Here is what each one does.
+CPU: a few powerful cores, a few dozen tasks at once, each as fast as possible.
+GPU: thousands of small tasks in parallel, great for graphics and training AI.
+TPU: Google's custom chip for machine learning and huge matrix math.
+NPU: AI right on your phone or laptop, at low power, so your battery lasts.
+General work, CPU. Thousands at once, GPU. Google scale training, TPU. AI on your device, NPU.
+
+Watch next: CPU vs GPU vs TPU vs NPU: Finally Know What Each Chip Does: https://youtu.be/58znTaYTDqE
+
+Follow: Instagram https://www.instagram.com/bytecodemedia/ | Facebook https://www.facebook.com/profile.php?id=61594163806336
+Subscribe: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+#shorts #coding #programming #developer #softwareengineer #tech
+
+Which chip is doing the work in your phone right now? Comment one word.

@@ -1,0 +1,43 @@
+1
+00:00:00,000 --> 00:00:04,337
+Java prints 195 when you add two letters.
+
+2
+00:00:04,337 --> 00:00:08,397
+Run it: 'a' plus 'b' gives 195, not ab.
+
+3
+00:00:08,397 --> 00:00:12,628
+Single quotes make a char, and a char is secretly a number.
+
+4
+00:00:12,628 --> 00:00:16,539
+Think of a cinema. Every letter has its own seat number.
+
+5
+00:00:16,539 --> 00:00:20,855
+Small a is seat 97. Small b is seat 98.
+
+6
+00:00:20,855 --> 00:00:24,638
+One: plus between two chars does maths, not text.
+
+7
+00:00:24,638 --> 00:00:29,765
+Two: Java turns both into ints. 97 plus 98.
+
+8
+00:00:29,765 --> 00:00:35,616
+Three: it reads left to right, so a string after them gives 195c.
+
+9
+00:00:35,616 --> 00:00:40,572
+Fix: start with a string. Empty quotes, then 'a', then 'b', prints ab.
+
+10
+00:00:40,572 --> 00:00:45,165
+Single quotes are chars. Chars are numbers. Start with a string.
+
+11
+00:00:45,165 --> 00:00:50,633
+Save this for your Java interview. What does 'x' plus 'y' print? Comment the number.

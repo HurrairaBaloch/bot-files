@@ -1,0 +1,3 @@
+Filesystem Hierarchy Standard 3.0 (Linux Foundation, https://refspecs.linuxfoundation.org/FHS_3.0/fhs/index.html): /bin essential user command binaries (ch. 3.4, e.g. ls, cp, mv listed as required commands); /etc host-specific system configuration, static files (3.7); /home user home directories (3.8); /tmp temporary files, programs must not assume files are preserved between invocations (3.18); /var variable data, /var/log log files and directories (ch. 5, 5.10).
+No distro-specific claims (no /usr merge, no syslog file names, no package-manager paths).
+Local check: GNU bash 5.2.37 `cd /settings` -> "bash: cd: /settings: No such file or directory"; ls / lists bin etc home tmp var; /bin contains ls, cp, mv; /etc/hostname and /etc/passwd exist (sandbox/run_output.txt).

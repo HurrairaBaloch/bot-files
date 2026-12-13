@@ -1,0 +1,20 @@
+{
+ "reviewed_at": "2026-10-25 11:50 PKT",
+ "source": "FB: Meta Business Suite Insights > Content table only (Last 28 days; table times shown ~12h behind PKT). IG: Reels grid view counts only. No Reel played.",
+ "watch_time_unit": "table value inferred as ms (consistent with avg play column)",
+ "fb_median_views_oct15_20": 208,
+ "fb_median_3s_hold_oct15_20": 0.1043,
+ "ig_median_grid_views_recent8": 117,
+ "reels": [
+  {"platform":"facebook","slot":"fb_10:30","date":"2026-10-23","slug":"neon-js-vs-python-sort","url":"https://www.facebook.com/reel/1144360498543343","views":48,"reach":44,"viewers":45,"views_3s":8,"hold_3s":0.167,"watch_time_ms":148341,"avg_watch_s":3.09,"avg_play_time_table_s":3,"views_15s":null,"views_1min":null,"completion":null,"reactions":0,"comments":0,"shares":0,"saves":0,"follows":0,"vs_median_views":0.23,"note":"Flat since ~25h (48 then, 48 now). 15s/1-min views not offered in the table."},
+  {"platform":"instagram","slot":"ig_10:00","date":"2026-10-23","slug":"neon-python-round-2-5-bankers","url":"https://www.instagram.com/bytecodemedia/reel/De0wccqh0P3/","views":137,"completion":null,"sends":null,"saves":null,"avg_watch_s":null,"skip_rate":null,"vs_median_views":1.17,"note":"Grid count only; flat at 137 since ~26h; best of the last 10 IG Reels"}
+ ],
+ "context": {
+  "fb_2026-10-24_monolith_vs_microservices_~25h":{"views":82,"reach":81,"3s":12,"hold_3s":0.146,"watch_time_ms":185303,"avg_watch_s":2.26,"interactions":0},
+  "fb_2026-10-22_every_api_style_~73h":{"views":67,"3s":17,"hold_3s":0.254,"avg_watch_s":4.18,"interactions":0},
+  "fb_2026-10-20_429_~5d":{"views":100,"3s":17,"reactions":1},
+  "ig_grid":{"De56AgTBkxt .env Oct25 ~2h":129,"De3VNd_hwIr NGINX Oct24":130,"De0wccqh0P3 round(2.5) Oct23":137,"DeyLotEuYAf Kafka":90,"Devm1FGB1sa Java Integer cache":130,"DetCCRPs5Xg":114,"DeqdSJRP_G8":117,"Den4cRrBSnd":117,"DelTrscPnnm":111,"DeisacmJuJ5":78}
+ },
+ "diagnosis": "Same split as yesterday. IG is healthy: round(2.5) 137 (1.17x median), and NGINX 130 and .env 129 (in ~2h) are at or above median. FB is the problem: the four neon FB Reels sit at 100, 67, 48 and 82 views vs the 208 FB median, every one with zero reactions/comments/shares/saves, and views freeze after ~24h. The hook is not the cause (3s hold 15-25% vs 10% median); people leave at 2-4s and nobody interacts, so FB stops distributing. A code gotcha (JS vs Python sort) did worst on FB, so FB Reels need a lower-effort reason to comment.",
+ "fix": "MASTER override 2026-10-25 48h: FB 10:30 (and 14:00) Reels replace the one-word comment question with a binary pick shown on screen at ~50% runtime and at the end, and as the caption question: 'Type 1 or 2' tied to two labelled options from the video (e.g. '1 = monolith, 2 = microservices'). Prefer X-vs-Y / which-would-you-pick topics for FB. Yesterday's fixes (scene <=6s, change every 2s, filled lower half, mid-video question) first apply to the Oct 25 FB Reel, so judge them at the Oct 27 review before any style change. Backup MASTER_REEL_INSTRUCTIONS.md.bak_20261025_48h."
+}

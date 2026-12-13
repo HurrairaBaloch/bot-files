@@ -1,0 +1,37 @@
+[  0.00–  3.16] Claude, I don't want attackers abusing my API credits
+[  3.16–  5.20] and costing me thousands of dollars.
+[  5.20–  8.96] So please, keep secret keys out of front-end code.
+[  8.96– 11.32] Revoke and replace leaked keys.
+[ 11.32– 13.48] Add bot checks to public forms.
+[ 13.48– 16.00] Limit fake signups and trial abuse.
+[ 16.00– 18.16] Set daily quotas per user.
+[ 18.16– 20.64] Cap input tokens and chat history.
+[ 20.64– 22.92] Separate test and prod keys.
+[ 22.92– 25.40] Verify paid access on the server.
+[ 25.40– 27.68] Protect checkout from card testing.
+[ 27.68– 29.96] Rate limit per user and IP.
+[ 30.00– 32.48] Limit verification emails and texts.
+[ 32.48– 35.24] Lock models and token limits server side.
+[ 35.24– 36.88] Cap output tokens.
+[ 36.88– 39.52] Limit paid third-party API calls.
+[ 39.52– 41.60] Limit simultaneous requests.
+[ 41.60– 43.96] Prevent duplicate billable requests.
+[ 43.96– 46.40] Reserve quota before the paid call.
+[ 46.40– 49.16] Cap retries and skip permanent errors.
+[ 49.16– 51.64] Limit upload size and processing time.
+[ 51.64– 54.08] Block zip bombs and giant images.
+[ 54.08– 56.88] Use signed, expiring file URLs.
+[ 56.88– 58.96] Block public rights to storage.
+[ 58.96– 61.00] Delete expired temp files.
+[ 61.00– 62.88] Set log retention limits.
+[ 62.88– 65.04] Prevent recursive function triggers.
+[ 65.04– 66.64] Set job timeouts.
+[ 66.64– 69.04] Stop scheduled jobs from overlapping.
+[ 69.04– 71.52] Limit batch sizes and query results.
+[ 71.52– 74.28] Cap autoscaling and serverless concurrency.
+[ 74.28– 76.80] Track spending by user and service.
+[ 76.80– 78.48] Detect spending spikes.
+[ 78.48– 80.40] Alert before hitting the budget.
+[ 80.40– 83.04] Stop paid requests when the budget runs out.
+[ 83.04– 85.00] Add a spending kill switch.
+[ 85.00– 88.04] Test that parallel requests can't bypass limits.

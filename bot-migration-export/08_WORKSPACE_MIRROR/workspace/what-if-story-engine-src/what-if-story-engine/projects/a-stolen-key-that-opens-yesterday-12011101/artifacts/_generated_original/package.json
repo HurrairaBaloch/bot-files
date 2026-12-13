@@ -1,0 +1,288 @@
+{
+  "project_id": "a-stolen-key-that-opens-yesterday-12011101",
+  "created_at": "2026-12-01T11:01:57.091280+00:00",
+  "channel_reference": "https://www.youtube.com/@RicksClips3000",
+  "visual_method": "flat_2d_characters_on_stylized_3d_backgrounds",
+  "story": {
+    "title": "What If a stolen key that opens yesterday?",
+    "topic": "a stolen key that opens yesterday",
+    "genre": "thriller",
+    "mood": "tense, cool shadows, sharp cuts",
+    "palette_hint": "night streets, warehouses, dim interiors \u2014 only when topic fits",
+    "arc": [
+      "hook",
+      "unease",
+      "threat",
+      "chase_or_trap",
+      "twist",
+      "landing"
+    ],
+    "duration_seconds": 30,
+    "clip_count": 3,
+    "aspect_ratio": "9:16",
+    "rule": "In this story, the topic 'a stolen key that opens yesterday' becomes a single visual RULE: one clear cause creates readable physical consequences that escalate each clip.",
+    "summary": "A thriller short about 'a stolen key that opens yesterday'. Flat 2D characters act inside a stylized 3D world that matches the topic. The rule escalates across 3 ten-second clips toward a visual payoff.",
+    "setting_seed": "Design a stylized 3D location that fits 'a stolen key that opens yesterday' and mood (tense, cool shadows, sharp cuts). Palette hint: night streets, warehouses, dim interiors \u2014 only when topic fits. Avoid defaulting every story to the same room."
+  },
+  "cast": [
+    {
+      "slot": "narrator",
+      "name": "Narrator",
+      "role": "Narrator (VO only \u2014 may appear as offscreen)",
+      "on_screen": false,
+      "design": "voice only"
+    },
+    {
+      "slot": "hero",
+      "name": "Yesterday",
+      "role": "Protagonist",
+      "on_screen": true,
+      "design": "flat white circular face, thick dark outline, flat black oval eyes, solid navy hair silhouette, coral-red coat, mint shorts, narrow torso, extremely thin black stick limbs"
+    },
+    {
+      "slot": "ally",
+      "name": "Milo",
+      "role": "Ally",
+      "on_screen": true,
+      "design": "flat white circular face, thick dark outline, flat black oval eyes, solid orange hair silhouette, yellow hoodie, olive pants, narrow torso, extremely thin black stick limbs"
+    },
+    {
+      "slot": "rival",
+      "name": "Rae",
+      "role": "Rival",
+      "on_screen": true,
+      "design": "flat white circular face, thick dark outline, flat black oval eyes, solid black-bob hair silhouette, purple jacket, grey skirt, narrow torso, extremely thin black stick limbs"
+    },
+    {
+      "slot": "elder",
+      "name": "Knox",
+      "role": "Authority",
+      "on_screen": true,
+      "design": "flat white circular face, thick dark outline, flat black oval eyes, solid bald hair silhouette, blue shirt, dark jeans, narrow torso, extremely thin black stick limbs"
+    },
+    {
+      "slot": "wildcard",
+      "name": "Vera",
+      "role": "Wildcard",
+      "on_screen": true,
+      "design": "flat white circular face, thick dark outline, flat black oval eyes, solid silver hair silhouette, charcoal coat, black boots-look feet, narrow torso, extremely thin black stick limbs"
+    }
+  ],
+  "scenes": [
+    {
+      "clip_index": 1,
+      "timeline": "00:00\u201310:00",
+      "beat": "hook",
+      "visible_cast": [
+        "Yesterday",
+        "Milo",
+        "Rae"
+      ],
+      "goal": "Advance the 'a stolen key that opens yesterday' rule via beat 'hook' with readable physical action."
+    },
+    {
+      "clip_index": 2,
+      "timeline": "10:00\u201320:00",
+      "beat": "unease",
+      "visible_cast": [
+        "Yesterday",
+        "Milo",
+        "Rae"
+      ],
+      "goal": "Advance the 'a stolen key that opens yesterday' rule via beat 'unease' with readable physical action."
+    },
+    {
+      "clip_index": 3,
+      "timeline": "20:00\u201330:00",
+      "beat": "threat",
+      "visible_cast": [
+        "Yesterday",
+        "Milo",
+        "Rae",
+        "Knox"
+      ],
+      "goal": "Advance the 'a stolen key that opens yesterday' rule via beat 'threat' with readable physical action."
+    }
+  ],
+  "clip_prompts": [
+    {
+      "clip_index": 1,
+      "timeline": "00:00\u201310:00",
+      "prompt": "Create a 10-second vertical 9:16 animated story clip.\nClip 1 of 3. Timeline outside prompt: 00:00\u201310:00. Local timing inside: 0\u201310 seconds.\n\nMANDATORY VISUAL STYLE (Mark AI Guy / RicksClips-inspired hybrid):\nA hybrid scene combining FLAT 2D illustrated characters with a fully dimensional stylized 3D environment.\n\nEvery person must look like a flat hand-drawn animation cel composited into the scene:\n\u2014 Solid white circular face with a thick, consistent dark outline.\n\u2014 Flat black oval eyes, separate graphic eyebrows, simple drawn mouth.\n\u2014 Flat solid-color hair and clothing, with no gradients or modeled volume.\n\u2014 A small narrow torso and extremely thin black line arms and legs.\n\u2014 Simple rounded flat hands and minimal feet.\n\u2014 No visible character thickness, sculpted cheeks, rounded skull, cylindrical limbs, fabric volume, skin texture, or realistic anatomy.\n\u2014 No highlights, ambient shading, or realistic lighting across faces and clothing.\n\nCharacters may cast shadows onto the 3D ground, but their artwork remains flat and unshaded.\nAnimate them like expressive 2D puppets using joint rotations, small body bounces, head tilts, and replacement facial expressions.\n\nOnly scenery, architecture, vehicles, furniture, and props are shaded 3D objects with perspective, material textures, directional light, and contact shadows.\nKeep flat characters visually distinct from shaded 3D objects.\n\nSilent picture (no burned-in captions, logos, speech bubbles, or on-screen text). Sound is mixed later.\n\nTOPIC / GENRE: a stolen key that opens yesterday / thriller\nSTORY RULE: In this story, the topic 'a stolen key that opens yesterday' becomes a single visual RULE: one clear cause creates readable physical consequences that escalate each clip.\nSETTING: Design a stylized 3D location that fits 'a stolen key that opens yesterday' and mood (tense, cool shadows, sharp cuts). Palette hint: night streets, warehouses, dim interiors \u2014 only when topic fits. Avoid defaulting every story to the same room.\nBEAT: hook \u2014 Advance the 'a stolen key that opens yesterday' rule via beat 'hook' with readable physical action.\n\nCONSISTENT CAST (flat 2D only):\n- Yesterday (hero): flat white circular face, thick dark outline, flat black oval eyes, solid navy hair silhouette, coral-red coat, mint shorts, narrow torso, extremely thin black stick limbs\n- Milo (ally): flat white circular face, thick dark outline, flat black oval eyes, solid orange hair silhouette, yellow hoodie, olive pants, narrow torso, extremely thin black stick limbs\n- Rae (rival): flat white circular face, thick dark outline, flat black oval eyes, solid black-bob hair silhouette, purple jacket, grey skirt, narrow torso, extremely thin black stick limbs\n- Knox (elder): flat white circular face, thick dark outline, flat black oval eyes, solid bald hair silhouette, blue shirt, dark jeans, narrow torso, extremely thin black stick limbs\n- Vera (wildcard): flat white circular face, thick dark outline, flat black oval eyes, solid silver hair silhouette, charcoal coat, black boots-look feet, narrow torso, extremely thin black stick limbs\nVisible in this clip: Yesterday, Milo, Rae\n\n0\u20133 SECONDS \u2014 OPEN:\nEstablish or continue. Medium or medium-wide. Clear action for beat 'hook'. Gentle camera move.\n\n3\u20136 SECONDS \u2014 DEVELOP:\nCut or push. Escalate the rule with a readable physical change. Strong expressions. No on-screen text.\n\n6\u20138.5 SECONDS \u2014 TURN:\nReaction or reveal tied to 'a stolen key that opens yesterday'. Keep limbs and prop contact clear.\n\n8.5\u201310 SECONDS \u2014 HOLD:\nEnd on a readable composition for ~0.5s (no dissolve, flash, or motion blur). Full bodies preferred.\n\nFINAL FRAME:\nDescribe exact positions of each visible character, key prop states, and environment \u2014 this becomes Clip 2's start if not final.\n\nSilent picture. No dialogue text, lip-sync requirement, captions, logos, or watermarks."
+    },
+    {
+      "clip_index": 2,
+      "timeline": "10:00\u201320:00",
+      "prompt": "Use the attached final-frame screenshot from the previous clip as the starting image. Match its composition and continue the existing action before making the next cut.\n\nCONTINUITY: Preserve clothes, hair, props, lighting direction, and environmental changes. Do not restore destroyed or removed elements unless the plot restores them.\n\nCreate a 10-second vertical 9:16 animated story clip.\nClip 2 of 3. Timeline outside prompt: 10:00\u201320:00. Local timing inside: 0\u201310 seconds.\n\nMANDATORY VISUAL STYLE (Mark AI Guy / RicksClips-inspired hybrid):\nA hybrid scene combining FLAT 2D illustrated characters with a fully dimensional stylized 3D environment.\n\nEvery person must look like a flat hand-drawn animation cel composited into the scene:\n\u2014 Solid white circular face with a thick, consistent dark outline.\n\u2014 Flat black oval eyes, separate graphic eyebrows, simple drawn mouth.\n\u2014 Flat solid-color hair and clothing, with no gradients or modeled volume.\n\u2014 A small narrow torso and extremely thin black line arms and legs.\n\u2014 Simple rounded flat hands and minimal feet.\n\u2014 No visible character thickness, sculpted cheeks, rounded skull, cylindrical limbs, fabric volume, skin texture, or realistic anatomy.\n\u2014 No highlights, ambient shading, or realistic lighting across faces and clothing.\n\nCharacters may cast shadows onto the 3D ground, but their artwork remains flat and unshaded.\nAnimate them like expressive 2D puppets using joint rotations, small body bounces, head tilts, and replacement facial expressions.\n\nOnly scenery, architecture, vehicles, furniture, and props are shaded 3D objects with perspective, material textures, directional light, and contact shadows.\nKeep flat characters visually distinct from shaded 3D objects.\n\nSilent picture (no burned-in captions, logos, speech bubbles, or on-screen text). Sound is mixed later.\n\nTOPIC / GENRE: a stolen key that opens yesterday / thriller\nSTORY RULE: In this story, the topic 'a stolen key that opens yesterday' becomes a single visual RULE: one clear cause creates readable physical consequences that escalate each clip.\nSETTING: Design a stylized 3D location that fits 'a stolen key that opens yesterday' and mood (tense, cool shadows, sharp cuts). Palette hint: night streets, warehouses, dim interiors \u2014 only when topic fits. Avoid defaulting every story to the same room.\nBEAT: unease \u2014 Advance the 'a stolen key that opens yesterday' rule via beat 'unease' with readable physical action.\n\nCONSISTENT CAST (flat 2D only):\n- Yesterday (hero): flat white circular face, thick dark outline, flat black oval eyes, solid navy hair silhouette, coral-red coat, mint shorts, narrow torso, extremely thin black stick limbs\n- Milo (ally): flat white circular face, thick dark outline, flat black oval eyes, solid orange hair silhouette, yellow hoodie, olive pants, narrow torso, extremely thin black stick limbs\n- Rae (rival): flat white circular face, thick dark outline, flat black oval eyes, solid black-bob hair silhouette, purple jacket, grey skirt, narrow torso, extremely thin black stick limbs\n- Knox (elder): flat white circular face, thick dark outline, flat black oval eyes, solid bald hair silhouette, blue shirt, dark jeans, narrow torso, extremely thin black stick limbs\n- Vera (wildcard): flat white circular face, thick dark outline, flat black oval eyes, solid silver hair silhouette, charcoal coat, black boots-look feet, narrow torso, extremely thin black stick limbs\nVisible in this clip: Yesterday, Milo, Rae\n\n0\u20133 SECONDS \u2014 OPEN:\nEstablish or continue. Medium or medium-wide. Clear action for beat 'unease'. Gentle camera move.\n\n3\u20136 SECONDS \u2014 DEVELOP:\nCut or push. Escalate the rule with a readable physical change. Strong expressions. No on-screen text.\n\n6\u20138.5 SECONDS \u2014 TURN:\nReaction or reveal tied to 'a stolen key that opens yesterday'. Keep limbs and prop contact clear.\n\n8.5\u201310 SECONDS \u2014 HOLD:\nEnd on a readable composition for ~0.5s (no dissolve, flash, or motion blur). Full bodies preferred.\n\nFINAL FRAME:\nDescribe exact positions of each visible character, key prop states, and environment \u2014 this becomes Clip 3's start if not final.\n\nSilent picture. No dialogue text, lip-sync requirement, captions, logos, or watermarks."
+    },
+    {
+      "clip_index": 3,
+      "timeline": "20:00\u201330:00",
+      "prompt": "Use the attached final-frame screenshot from the previous clip as the starting image. Match its composition and continue the existing action before making the next cut.\n\nCONTINUITY: Preserve clothes, hair, props, lighting direction, and environmental changes. Do not restore destroyed or removed elements unless the plot restores them.\n\nCreate a 10-second vertical 9:16 animated story clip.\nClip 3 of 3. Timeline outside prompt: 20:00\u201330:00. Local timing inside: 0\u201310 seconds.\n\nMANDATORY VISUAL STYLE (Mark AI Guy / RicksClips-inspired hybrid):\nA hybrid scene combining FLAT 2D illustrated characters with a fully dimensional stylized 3D environment.\n\nEvery person must look like a flat hand-drawn animation cel composited into the scene:\n\u2014 Solid white circular face with a thick, consistent dark outline.\n\u2014 Flat black oval eyes, separate graphic eyebrows, simple drawn mouth.\n\u2014 Flat solid-color hair and clothing, with no gradients or modeled volume.\n\u2014 A small narrow torso and extremely thin black line arms and legs.\n\u2014 Simple rounded flat hands and minimal feet.\n\u2014 No visible character thickness, sculpted cheeks, rounded skull, cylindrical limbs, fabric volume, skin texture, or realistic anatomy.\n\u2014 No highlights, ambient shading, or realistic lighting across faces and clothing.\n\nCharacters may cast shadows onto the 3D ground, but their artwork remains flat and unshaded.\nAnimate them like expressive 2D puppets using joint rotations, small body bounces, head tilts, and replacement facial expressions.\n\nOnly scenery, architecture, vehicles, furniture, and props are shaded 3D objects with perspective, material textures, directional light, and contact shadows.\nKeep flat characters visually distinct from shaded 3D objects.\n\nSilent picture (no burned-in captions, logos, speech bubbles, or on-screen text). Sound is mixed later.\n\nTOPIC / GENRE: a stolen key that opens yesterday / thriller\nSTORY RULE: In this story, the topic 'a stolen key that opens yesterday' becomes a single visual RULE: one clear cause creates readable physical consequences that escalate each clip.\nSETTING: Design a stylized 3D location that fits 'a stolen key that opens yesterday' and mood (tense, cool shadows, sharp cuts). Palette hint: night streets, warehouses, dim interiors \u2014 only when topic fits. Avoid defaulting every story to the same room.\nBEAT: threat \u2014 Advance the 'a stolen key that opens yesterday' rule via beat 'threat' with readable physical action.\n\nCONSISTENT CAST (flat 2D only):\n- Yesterday (hero): flat white circular face, thick dark outline, flat black oval eyes, solid navy hair silhouette, coral-red coat, mint shorts, narrow torso, extremely thin black stick limbs\n- Milo (ally): flat white circular face, thick dark outline, flat black oval eyes, solid orange hair silhouette, yellow hoodie, olive pants, narrow torso, extremely thin black stick limbs\n- Rae (rival): flat white circular face, thick dark outline, flat black oval eyes, solid black-bob hair silhouette, purple jacket, grey skirt, narrow torso, extremely thin black stick limbs\n- Knox (elder): flat white circular face, thick dark outline, flat black oval eyes, solid bald hair silhouette, blue shirt, dark jeans, narrow torso, extremely thin black stick limbs\n- Vera (wildcard): flat white circular face, thick dark outline, flat black oval eyes, solid silver hair silhouette, charcoal coat, black boots-look feet, narrow torso, extremely thin black stick limbs\nVisible in this clip: Yesterday, Milo, Rae, Knox\n\n0\u20133 SECONDS \u2014 OPEN:\nEstablish or continue. Medium or medium-wide. Clear action for beat 'threat'. Gentle camera move.\n\n3\u20136 SECONDS \u2014 DEVELOP:\nCut or push. Escalate the rule with a readable physical change. Strong expressions. No on-screen text.\n\n6\u20138.5 SECONDS \u2014 TURN:\nReaction or reveal tied to 'a stolen key that opens yesterday'. Keep limbs and prop contact clear.\n\n8.5\u201310 SECONDS \u2014 HOLD:\nEnd on a readable composition for ~0.5s (no dissolve, flash, or motion blur). Full bodies preferred.\n\nFINAL FRAME:\nDescribe exact positions of each visible character, key prop states, and environment \u2014 this becomes Clip 4's start if not final.\n\nSilent picture. No dialogue text, lip-sync requirement, captions, logos, or watermarks."
+    }
+  ],
+  "dialogue": [
+    {
+      "clip_index": 1,
+      "timeline": "00:00\u201310:00",
+      "cues": [
+        {
+          "slot": "narrator",
+          "speaker": "Narrator",
+          "text": "Clip 1: Around 'a stolen key that opens yesterday', the beat is hook. Something strange becomes impossible to ignore.",
+          "start_s": 0.3,
+          "file": "assets\\audio\\clip01_00_narrator.mp3"
+        },
+        {
+          "slot": "hero",
+          "speaker": "Yesterday",
+          "text": "Wait\u2026 did you see that?",
+          "start_s": 3.2,
+          "file": "assets\\audio\\clip01_01_hero.mp3"
+        },
+        {
+          "slot": "rival",
+          "speaker": "Rae",
+          "text": "It's nothing. Keep moving.",
+          "start_s": 5.5,
+          "file": "assets\\audio\\clip01_02_rival.mp3"
+        },
+        {
+          "slot": "ally",
+          "speaker": "Milo",
+          "text": "No \u2014 look again.",
+          "start_s": 7.2,
+          "file": "assets\\audio\\clip01_03_ally.mp3"
+        }
+      ],
+      "mix_file": "assets\\audio\\clip01_mix.wav"
+    },
+    {
+      "clip_index": 2,
+      "timeline": "10:00\u201320:00",
+      "cues": [
+        {
+          "slot": "narrator",
+          "speaker": "Narrator",
+          "text": "Clip 2: Around 'a stolen key that opens yesterday', the beat is unease. Something strange becomes impossible to ignore.",
+          "start_s": 0.3,
+          "file": "assets\\audio\\clip02_00_narrator.mp3"
+        },
+        {
+          "slot": "hero",
+          "speaker": "Yesterday",
+          "text": "Wait\u2026 did you see that?",
+          "start_s": 3.2,
+          "file": "assets\\audio\\clip02_01_hero.mp3"
+        },
+        {
+          "slot": "rival",
+          "speaker": "Rae",
+          "text": "It's nothing. Keep moving.",
+          "start_s": 5.5,
+          "file": "assets\\audio\\clip02_02_rival.mp3"
+        },
+        {
+          "slot": "ally",
+          "speaker": "Milo",
+          "text": "No \u2014 look again.",
+          "start_s": 7.2,
+          "file": "assets\\audio\\clip02_03_ally.mp3"
+        },
+        {
+          "slot": "wildcard",
+          "speaker": "Vera",
+          "text": "This is only the beginning.",
+          "start_s": 8.4,
+          "file": "assets\\audio\\clip02_04_wildcard.mp3"
+        }
+      ],
+      "mix_file": "assets\\audio\\clip02_mix.wav"
+    },
+    {
+      "clip_index": 3,
+      "timeline": "20:00\u201330:00",
+      "cues": [
+        {
+          "slot": "narrator",
+          "speaker": "Narrator",
+          "text": "Clip 3: Around 'a stolen key that opens yesterday', the beat is threat. Something strange becomes impossible to ignore.",
+          "start_s": 0.3,
+          "file": "assets\\audio\\clip03_00_narrator.mp3"
+        },
+        {
+          "slot": "hero",
+          "speaker": "Yesterday",
+          "text": "Wait\u2026 did you see that?",
+          "start_s": 3.2,
+          "file": "assets\\audio\\clip03_01_hero.mp3"
+        },
+        {
+          "slot": "rival",
+          "speaker": "Rae",
+          "text": "It's nothing. Keep moving.",
+          "start_s": 5.5,
+          "file": "assets\\audio\\clip03_02_rival.mp3"
+        },
+        {
+          "slot": "ally",
+          "speaker": "Milo",
+          "text": "No \u2014 look again.",
+          "start_s": 7.2,
+          "file": "assets\\audio\\clip03_03_ally.mp3"
+        },
+        {
+          "slot": "elder",
+          "speaker": "Knox",
+          "text": "Now you understand the rule.",
+          "start_s": 8.8,
+          "file": "assets\\audio\\clip03_04_elder.mp3"
+        }
+      ],
+      "mix_file": "assets\\audio\\clip03_mix.wav"
+    }
+  ],
+  "voices": {
+    "provider": "edge-tts",
+    "rate": "+0%",
+    "volume": "+0%",
+    "slots": {
+      "narrator": {
+        "label": "Narrator",
+        "short_name": "en-US-AndrewNeural",
+        "style": "warm curious storyteller"
+      },
+      "hero": {
+        "label": "Protagonist",
+        "short_name": "en-US-BrianNeural",
+        "style": "clear, slightly young"
+      },
+      "ally": {
+        "label": "Ally / Friend",
+        "short_name": "en-US-EmmaNeural",
+        "style": "bright, supportive"
+      },
+      "rival": {
+        "label": "Antagonist / Rival",
+        "short_name": "en-US-ChristopherNeural",
+        "style": "sharp, skeptical"
+      },
+      "elder": {
+        "label": "Authority / Elder",
+        "short_name": "en-GB-RyanNeural",
+        "style": "calm, weighty"
+      },
+      "wildcard": {
+        "label": "Wildcard / Twist",
+        "short_name": "en-US-AriaNeural",
+        "style": "unpredictable, playful or eerie"
+      }
+    },
+    "mix": {
+      "narrator_gain": 1.0,
+      "character_gain": 0.95,
+      "music_gain": 0.22,
+      "limiter": 0.95
+    }
+  }
+}

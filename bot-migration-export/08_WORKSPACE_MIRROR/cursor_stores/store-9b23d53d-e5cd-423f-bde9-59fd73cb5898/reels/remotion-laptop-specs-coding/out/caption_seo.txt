@@ -1,0 +1,14 @@
+Buying a laptop for coding? Check these 3 specs before anything else 💻
+
+RAM: official IDE requirement pages list 8 GB as a minimum and 16 GB for heavier work like phone emulators.
+Storage: they recommend a solid state drive (SSD) — one tool alone wants 32 GB free.
+CPU: a 64-bit chip, quad-core or better.
+
+Easy pick → Type 1: 8 GB for web & Python basics. Type 2: 16 GB for apps & emulators.
+
+📤 Send this to a friend who's buying their first coding laptop.
+💬 One word: Type 1 or 2?
+
+▶️ CPU vs GPU vs TPU vs NPU explained on YouTube: https://youtu.be/58znTaYTDqE
+
+#coding #programming #laptop #developer #tech

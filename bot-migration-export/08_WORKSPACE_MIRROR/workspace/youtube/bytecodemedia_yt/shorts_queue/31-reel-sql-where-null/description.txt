@@ -1,0 +1,13 @@
+SQL interview question #7: why does WHERE email = NULL return 0 rows, while WHERE email IS NULL finds the missing values?
+NULL means unknown, so = NULL is never true (the result is UNKNOWN) and every row gets filtered out. Use IS NULL or IS NOT NULL to check for missing values.
+Code from the video (sqlite3, 4 users, 2 with no email): = NULL returns 0 rows, IS NULL returns 2.
+
+Speed up slow SQL queries with an index: https://youtu.be/sdnCkl7NwlM
+
+Follow ByteCode Media:
+Instagram: https://www.instagram.com/bytecodemedia/
+Facebook: https://www.facebook.com/profile.php?id=61594163806336
+
+#shorts #coding #programming #developer #softwareengineer #tech
+
+One word in the comments: equals or is?

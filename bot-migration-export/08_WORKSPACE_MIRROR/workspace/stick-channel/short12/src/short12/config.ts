@@ -1,0 +1,9 @@
+export const HOOK = "HE CAN'T CLEAR THE WALL.";
+export const HOOK_A = "HE CAN'T";
+export const HOOK_B = "CLEAR THE WALL.";
+export const HOOK_GOLD = ["WALL"];
+export const SUBTITLE = "ONE WALL. NO WAY OVER.";
+export const SUB_GOLD: string[] = ["WALL"];
+export const CTA_A = "SEND THIS TO SOMEONE";
+export const CTA_B = "STARTING OVER.";
+export const GOLD = "#F5B700";

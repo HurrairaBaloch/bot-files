@@ -1,0 +1,25 @@
+{
+  "theme": {
+    "kind": "dark",
+    "bg": "#66300A",
+    "bgBase": "#66300A",
+    "bgGrid": "transparent",
+    "card": "#3B2118",
+    "ink": "#FFF5EB",
+    "sub": "#F5C8AA",
+    "accent": "#FFD18A",
+    "accent2": "#FDC6B9",
+    "line": "#A06636",
+    "bad": "#F43F5E",
+    "shadow": "0 10px 30px rgba(0,0,0,0.50), 0 2px 6px rgba(0,0,0,0.30)",
+    "id": "java-rust"
+  },
+  "cover": {
+    "topic": "Java",
+    "icon": "Coffee",
+    "iconColor": "#FB923C",
+    "h1": "Java is NOT dead",
+    "h2": "Check the evidence",
+    "small": "ByteCode Media"
+  }
+}

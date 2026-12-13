@@ -1,0 +1,371 @@
+{
+ "theme": {
+  "bg": "#F3F6F4",
+  "bgGrid": "rgba(30,70,50,0.08)",
+  "card": "#FFFFFF",
+  "ink": "#0F1F1A",
+  "sub": "#4B5F58",
+  "accent": "#059669",
+  "accent2": "#4338CA",
+  "line": "#9DB0A8",
+  "bad": "#DC2626",
+  "shadow": "0 10px 30px rgba(15,31,26,0.10), 0 2px 6px rgba(15,31,26,0.06)"
+ },
+ "hook": {
+  "big": [
+   "8 seconds to load.",
+   "Which layer?"
+  ],
+  "win": {
+   "title": "DevTools \u00b7 Network",
+   "lines": [
+    [
+     "ink",
+     "GET /checkout"
+    ],
+    [
+     "bad",
+     "HTTP 504 Gateway Timeout"
+    ],
+    [
+     "bad",
+     "time: 8.02 s"
+    ],
+    [
+     "ink",
+     "waterfall: \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588"
+    ]
+   ]
+  },
+  "out": "@Here is-0.25",
+  "back": "@Start at the top-0.1",
+  "shake": 1.5,
+  "icon": "Timer"
+ },
+ "titles": [
+  [
+   0,
+   "",
+   ""
+  ],
+  [
+   "@Here is",
+   "The whole ",
+   "backend"
+  ],
+  [
+   "@DNS turns",
+   "Names \u2192 ",
+   "DNS"
+  ],
+  [
+   "@A load",
+   "Share the ",
+   "load"
+  ],
+  [
+   "@The app",
+   "Your code: ",
+   "app server"
+  ],
+  [
+   "@checks the cache",
+   "Fast path: ",
+   "cache"
+  ],
+  [
+   "@The database keeps",
+   "Source of truth: ",
+   "DB"
+  ],
+  [
+   "@Slow jobs",
+   "Later: ",
+   "queue"
+  ],
+  [
+   "@Big files",
+   "Big files: ",
+   "storage"
+  ],
+  [
+   "@So when",
+   "Slow page? ",
+   "Walk the map"
+  ]
+ ],
+ "cam": [
+  [
+   0,
+   540,
+   480,
+   1.1
+  ],
+  [
+   "@Here is",
+   540,
+   380,
+   1.05
+  ],
+  [
+   "@DNS turns",
+   540,
+   475,
+   1.1
+  ],
+  [
+   "@A load",
+   540,
+   745,
+   1.1
+  ],
+  [
+   "@The app",
+   540,
+   1015,
+   1.1
+  ],
+  [
+   "@checks the cache",
+   540,
+   1285,
+   1.1
+  ],
+  [
+   "@The database keeps",
+   540,
+   1555,
+   1.1
+  ],
+  [
+   "@Slow jobs",
+   540,
+   1825,
+   1.1
+  ],
+  [
+   "@Big files",
+   540,
+   2095,
+   1.1
+  ],
+  [
+   "@So when",
+   540,
+   1525,
+   0.66
+  ],
+  [
+   "@Start at the top",
+   540,
+   1525,
+   0.66
+  ]
+ ],
+ "nodes": [
+  {
+   "label": "Client",
+   "sub": "your browser or app",
+   "icon": "MonitorSmartphone",
+   "c": "#4338CA",
+   "x": 300,
+   "y": 480,
+   "at": "@Here is",
+   "on": "@Here is",
+   "off": "@First,",
+   "w": 420,
+   "h": 180
+  },
+  {
+   "label": "DNS",
+   "sub": "name \u2192 address",
+   "icon": "Globe",
+   "c": "#D97706",
+   "x": 780,
+   "y": 750,
+   "at": "@DNS turns",
+   "on": "@DNS turns",
+   "off": "@A load",
+   "w": 420,
+   "h": 180
+  },
+  {
+   "label": "Load balancer",
+   "sub": "spreads the traffic",
+   "icon": "Split",
+   "c": "#D97706",
+   "x": 300,
+   "y": 1020,
+   "at": "@A load",
+   "on": "@A load",
+   "off": "@The app",
+   "w": 420,
+   "h": 180
+  },
+  {
+   "label": "App server",
+   "sub": "runs your code",
+   "icon": "Server",
+   "c": "#0284C7",
+   "x": 780,
+   "y": 1290,
+   "at": "@The app",
+   "on": "@The app",
+   "off": "@Before it",
+   "w": 420,
+   "h": 180
+  },
+  {
+   "label": "Cache",
+   "sub": "fast memory shelf",
+   "icon": "Zap",
+   "c": "#0284C7",
+   "x": 300,
+   "y": 1560,
+   "at": "@checks the cache",
+   "on": "@checks the cache",
+   "off": "@The database keeps",
+   "w": 420,
+   "h": 180
+  },
+  {
+   "label": "Database",
+   "sub": "keeps data for good",
+   "icon": "Database",
+   "c": "#059669",
+   "x": 780,
+   "y": 1830,
+   "at": "@The database keeps",
+   "on": "@The database keeps",
+   "off": "@Slow jobs",
+   "w": 420,
+   "h": 180
+  },
+  {
+   "label": "Queue",
+   "sub": "slow jobs run later",
+   "icon": "ListOrdered",
+   "c": "#059669",
+   "x": 300,
+   "y": 2100,
+   "at": "@Slow jobs",
+   "on": "@a queue",
+   "off": "@Big files",
+   "w": 420,
+   "h": 180
+  },
+  {
+   "label": "File storage",
+   "sub": "images \u00b7 behind a CDN",
+   "icon": "HardDrive",
+   "c": "#059669",
+   "x": 780,
+   "y": 2370,
+   "at": "@Big files",
+   "on": "@file storage",
+   "off": "@So when",
+   "w": 420,
+   "h": 180
+  }
+ ],
+ "arrows": [
+  {
+   "d": "M300 570 C 300 640, 780 590, 780 660",
+   "len": 560,
+   "c": "#4338CA",
+   "at": "@DNS turns+0.0",
+   "label": "site.com?",
+   "lx": 540,
+   "ly": 615
+  },
+  {
+   "d": "M780 840 C 780 910, 300 860, 300 930",
+   "len": 560,
+   "c": "#64748B",
+   "at": "@A load+0.0",
+   "label": "IP address",
+   "lx": 540,
+   "ly": 885
+  },
+  {
+   "d": "M300 1110 C 300 1180, 780 1130, 780 1200",
+   "len": 560,
+   "c": "#64748B",
+   "at": "@The app+0.0",
+   "label": "pick a server",
+   "lx": 540,
+   "ly": 1155
+  },
+  {
+   "d": "M780 1380 C 780 1450, 300 1400, 300 1470",
+   "len": 560,
+   "c": "#64748B",
+   "at": "@checks the cache+0.0",
+   "label": "got it cached?",
+   "lx": 540,
+   "ly": 1425
+  },
+  {
+   "d": "M300 1650 C 300 1720, 780 1670, 780 1740",
+   "len": 560,
+   "c": "#64748B",
+   "at": "@The database keeps+0.0",
+   "label": "cache miss",
+   "lx": 540,
+   "ly": 1695
+  },
+  {
+   "d": "M780 1920 C 780 1990, 300 1940, 300 2010",
+   "len": 560,
+   "c": "#64748B",
+   "at": "@Slow jobs+0.0",
+   "label": "email later",
+   "lx": 540,
+   "ly": 1965
+  },
+  {
+   "d": "M300 2190 C 300 2260, 780 2210, 780 2280",
+   "len": 560,
+   "c": "#64748B",
+   "at": "@Big files+0.0",
+   "label": "image upload",
+   "lx": 540,
+   "ly": 2235
+  }
+ ],
+ "nums": [
+  [
+   100,
+   400
+  ],
+  [
+   580,
+   670
+  ],
+  [
+   100,
+   940
+  ],
+  [
+   580,
+   1210
+  ],
+  [
+   100,
+   1480
+  ],
+  [
+   580,
+   1750
+  ],
+  [
+   100,
+   2020
+  ],
+  [
+   580,
+   2290
+  ]
+ ],
+ "numsAt": "@Walk the map"
+}

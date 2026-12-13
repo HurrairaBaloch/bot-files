@@ -1,0 +1,10 @@
+[  0.00–  6.56] Claude, I don't want hackers getting into my VibeCoded app, so please set up proper authentication,
+[  6.56– 14.96] hide API keys, secure my database, enforce HTTPS, hash passwords, validate my form's server side,
+[ 14.96– 21.28] protect against XSS, log and monitor suspicious activity, lock down my admin routes, use
+[ 21.28– 26.56] parameterized queries, check my environment variables, add rate limiting, restrict my
+[ 26.56– 32.88] core's settings, add security headers, secure my session cookies, add CSRF protection, make
+[ 32.88– 39.28] password reset links expire, restrict file upload types and sizes, verify prices and payments,
+[ 39.28– 45.12] disable production debug mode, update vulnerable dependencies, remove unused packages,
+[ 45.12– 51.04] check for exposed files, scan my Git history for leaked secrets, revoke and replace compromised
+[ 51.84– 56.24] keys, run a thorough security review. And finally, test the protections and give me a
+[ 56.24– 62.16] report of findings and fixes. Comment Vibe and I'll send you the complete pre-launched security toolkit.

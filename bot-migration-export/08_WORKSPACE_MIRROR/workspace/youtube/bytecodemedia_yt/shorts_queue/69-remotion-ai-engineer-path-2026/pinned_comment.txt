@@ -1,0 +1,1 @@
+No maths PhD needed. The path: 1 Python, 2 model APIs, 3 LLM basics, 4 RAG, 5 evals, 6 deploy. Which step are you on? Comment the number. How senior devs use AI day to day: https://youtu.be/t_uXaF6orNk

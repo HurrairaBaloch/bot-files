@@ -1,0 +1,15 @@
+Why can one expired cache key take down your database? 💥
+
+A cache stampede is when every request misses the cache at once:
+• 10,000 requests a second read one hot key
+• The key expires, and rebuilding it takes 200 ms
+• So 2,000 requests hit the database with the same query
+The fixes: lock the rebuild, add random time to the expiry (jitter), and refresh the key early.
+
+In 2010, a loop like this took Facebook down for about 2.5 hours.
+
+Has a stampede ever hit you? Comment below 👇
+
+Subscribe for more: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+#Shorts #coding #programming #developer #softwareengineer #tech

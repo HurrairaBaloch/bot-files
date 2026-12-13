@@ -1,0 +1,14 @@
+Why does JavaScript sort [1, 10, 2] as [1, 10, 2] while Python gives [1, 2, 10]?
+
+JavaScript's default sort() turns every item into text and compares it character by character. "10" starts with "1", so it lands before "2". That's also why [5, 25, 100].sort() returns [100, 25, 5].
+
+Python's sorted() compares the real numbers.
+
+Fix in JavaScript: pass a compare function.
+[1, 10, 2].sort((a, b) => a - b)  // [1, 2, 10]
+
+Did this ever break your code? Answer YES or NO 👇
+
+#coding #programming #developer #softwareengineer #javascript
+
+Full deep dive on YouTube: https://youtu.be/t_uXaF6orNk

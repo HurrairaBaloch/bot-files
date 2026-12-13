@@ -1,0 +1,46 @@
+{
+  "slug": "async-await-foreach",
+  "source_path": "/workspace/instagram/reels/_fb_backfill/async-await-foreach",
+  "aliases": [
+    "reel-js-foreach-await-trap"
+  ],
+  "title": "JavaScript async/await in forEach Doesn't Wait: 2 Fixes #shorts",
+  "description": "forEach await not working? In JavaScript, forEach never awaits the Promise your async callback returns, so \"done\" logs before any item finishes.\nFix 1: for...of with await, one item at a time. Fix 2: await Promise.all with map, in parallel. Pick the order you need.\nMDN, Array.prototype.forEach(): https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach\nShare this with a friend who still awaits inside forEach.\n#shorts #javascript #asyncawait #nodejs",
+  "tags": [
+    "async await foreach",
+    "foreach await",
+    "foreach async",
+    "javascript async await",
+    "async await for loop",
+    "for of await",
+    "promise.all",
+    "promise all map",
+    "foreach not waiting",
+    "async/await",
+    "asynchronous javascript",
+    "javascript",
+    "nodejs",
+    "js",
+    "forech await"
+  ],
+  "playlist": "ByteCode Shorts: Coding Tips & Gotchas",
+  "category": "Science & Technology",
+  "made_for_kids": false,
+  "language": "English",
+  "duration_s": 38.01,
+  "resolution": "720x1280",
+  "aspect_ratio": "9:16",
+  "has_audio": true,
+  "sha256": "41c826bd98bcc1a5f7d5ae085ece0ef918b95b20e92283edd5ac64640a6758ee",
+  "thumbnail": "cover.png",
+  "problems": [],
+  "blocked": false,
+  "warnings": [
+    "no PUBLISHED.json in source: Facebook-only backfill Reel (posted 2026-09-27, 106 FB views at staging); queued explicitly by user",
+    "source is the Business Suite 'Download HD' copy at 720x1280 (not 1080x1920); fine for Shorts",
+    "no cover.png in source: cover.png is the 2.5s hook frame upscaled to 1080x1920 (custom Shorts thumbnails can't be set until channel phone verification / from desktop Studio anyway)",
+    "description/title drafted from the FB caption only (caption's own follow line replaced by the standard one); content checked against a frame contact sheet"
+  ],
+  "draft_source": "hand-written",
+  "staged_at": "2026-10-04T14:17:21"
+}

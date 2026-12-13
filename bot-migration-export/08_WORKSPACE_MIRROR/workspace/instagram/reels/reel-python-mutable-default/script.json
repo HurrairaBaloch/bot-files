@@ -1,0 +1,386 @@
+{
+ "title": "Python mutable default argument: why the second call prints [1, 2]",
+ "topic": "Python mutable default argument (beginner interview question #5)",
+ "style": "infographic",
+ "platform": "instagram",
+ "slot": "2026-10-15 ig_10:00",
+ "palette": "languages",
+ "hook_spoken": "Your Python function remembers a list it should forget. Why does call two print one and two?",
+ "hook_options": [
+  "Your Python function remembers a list it should forget. Why does call two print one and two?",
+  "You call the same Python function twice, and the second answer has old data in it. Why?",
+  "Your interviewer shows a three-line Python function and asks what the second call prints. Do you know?",
+  "You give a Python function an empty list as a default, and it stops being empty. What happened?",
+  "Your Python code passes every test once, then breaks on the second call. What is hiding in the defaults?"
+ ],
+ "onscreen_hook": "INTERVIEW QUESTION #5 Call 2 shows old data",
+ "search_phrase": "python mutable default argument",
+ "cover_title": "IT REMEMBERS",
+ "cover_kicker": "",
+ "cover": {
+  "nodes": [
+   {
+    "icon": "code",
+    "col": "cyan"
+   },
+   {
+    "icon": "doc",
+    "col": "amber",
+    "fail": "overload"
+   }
+  ],
+  "fix_icon": "doc"
+ },
+ "caption": {
+  "line1": "python mutable default argument: why the second call prints [1, 2] (Interview Question 5)",
+  "cta": "Send this to a friend who is learning Python.",
+  "hashtags": [
+   "#coding",
+   "#programming",
+   "#learntocode",
+   "#100daysofcode",
+   "#softwareengineer"
+  ]
+ },
+ "alt_text": "Beginner explainer on a dark amber background. A Python function add(x, items=[]) is like a shop counter with one shared notepad: the default list is made once, when the function is defined, so call one prints [1] and call two prints [1, 2]. The fix in green: use items=None and create a new list inside the function, so call two prints [2].",
+ "loop_line": "Now you know why it remembered.",
+ "sources": [
+  "Python docs, Function definitions: default parameter values are evaluated once, when the function definition is executed, so a mutable default such as a list is shared between calls; use None and create the list in the body. https://docs.python.org/3/reference/compound_stmts.html#function-definitions",
+  "Python tutorial 4.9.1 Default Argument Values (the f(a, L=[]) example). https://docs.python.org/3/tutorial/controlflow.html#default-argument-values",
+  "Both code cards are run by the builder with CPython and their output asserted: [1] / [1, 2] and [1] / [2]."
+ ],
+ "scenes": [
+  {
+   "narration": "Your Python function remembers a list it should forget. Why does call two print one and two?",
+   "ig": {
+    "kind": "diagram",
+    "state": "bad",
+    "tag": "INTERVIEW QUESTION #5",
+    "head": "Call 2 shows old data",
+    "nodes": [
+     {
+      "id": "c1",
+      "icon": "code",
+      "x": 220,
+      "y": 620,
+      "label": "add(1)",
+      "sub": "call 1",
+      "col": "cyan",
+      "lab": "below"
+     },
+     {
+      "id": "c2",
+      "icon": "code",
+      "x": 860,
+      "y": 620,
+      "label": "add(2)",
+      "sub": "call 2",
+      "col": "cyan",
+      "lab": "below"
+     },
+     {
+      "id": "l",
+      "icon": "doc",
+      "x": 540,
+      "y": 980,
+      "label": "[1, 2]",
+      "sub": "?!",
+      "col": "amber",
+      "lab": "right"
+     }
+    ],
+    "edges": [
+     {
+      "a": "c1",
+      "b": "l",
+      "flow": 2,
+      "col": "cyan"
+     },
+     {
+      "a": "c2",
+      "b": "l",
+      "flow": 2,
+      "col": "cyan"
+     }
+    ],
+    "events": [
+     {
+      "type": "callout",
+      "node": "l",
+      "text": "old data stays",
+      "col": "red",
+      "cue": "remembers",
+      "dx": -260,
+      "dy": 180
+     },
+     {
+      "type": "fail",
+      "node": "l",
+      "style": "overload",
+      "cue": "call two"
+     },
+     {
+      "type": "stamp",
+      "x": 300,
+      "y": 1180,
+      "text": "[1, 2] ?!",
+      "cue": "one and two"
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Think of one shared notepad at a shop. Every customer writes on the same page.",
+   "ig": {
+    "kind": "card",
+    "n": 1,
+    "of": 3,
+    "kicker": "THINK OF IT LIKE THIS",
+    "head": "One shared notepad",
+    "sub": "every customer writes on it",
+    "icon": "doc",
+    "col": "amber",
+    "grad": "brand"
+   }
+  },
+  {
+   "narration": "A default value is what Python uses when you pass nothing. Python makes that empty list only once.",
+   "ig": {
+    "kind": "diagram",
+    "state": "bad",
+    "tag": "01 \u00b7 WHAT GOES WRONG",
+    "head": "The list is made once",
+    "nodes": [
+     {
+      "id": "f",
+      "icon": "code",
+      "x": 540,
+      "y": 600,
+      "label": "def add(x, items=[])",
+      "col": "cyan",
+      "lab": "below"
+     },
+     {
+      "id": "l",
+      "icon": "doc",
+      "x": 540,
+      "y": 960,
+      "label": "items = []",
+      "sub": "made one time",
+      "col": "amber",
+      "lab": "below",
+      "cue": "empty list"
+     }
+    ],
+    "edges": [
+     {
+      "a": "f",
+      "b": "l",
+      "flow": 1,
+      "col": "cyan",
+      "cue": "default value"
+     }
+    ],
+    "events": [
+     {
+      "type": "callout",
+      "node": "f",
+      "text": "used when you pass nothing",
+      "col": "cyan",
+      "cue": "pass nothing",
+      "dx": 0,
+      "dy": -170
+     },
+     {
+      "type": "chip",
+      "x": 540,
+      "y": 1220,
+      "text": "made ONCE, not every call",
+      "col": "red",
+      "cue": "only once"
+     },
+     {
+      "type": "callout",
+      "node": "l",
+      "text": "Python makes it here",
+      "col": "amber",
+      "cue": "python makes",
+      "dx": -250,
+      "dy": -130
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Call one adds one. Call two adds two to the same list.",
+   "ig": {
+    "kind": "diagram",
+    "state": "bad",
+    "tag": "02 \u00b7 STEP BY STEP",
+    "head": "Both calls share one list",
+    "nodes": [
+     {
+      "id": "c1",
+      "icon": "code",
+      "x": 250,
+      "y": 560,
+      "label": "add(1)",
+      "col": "cyan",
+      "lab": "right"
+     },
+     {
+      "id": "c2",
+      "icon": "code",
+      "x": 700,
+      "y": 560,
+      "label": "add(2)",
+      "col": "cyan",
+      "lab": "right",
+      "cue": "call two"
+     }
+    ],
+    "edges": [],
+    "events": [
+     {
+      "type": "code",
+      "y": 760,
+      "title": "trap.py",
+      "lines": [
+       "def add(x, items=[]):",
+       "    items.append(x)",
+       "    return items",
+       "print(add(1))",
+       "print(add(2))"
+      ],
+      "output": [
+       "[1]",
+       "[1, 2]"
+      ],
+      "cue": "call one",
+      "out_cue": "adds two",
+      "check": {
+       "lang": "python"
+      }
+     },
+     {
+      "type": "stamp",
+      "x": 540,
+      "y": 1230,
+      "text": "SAME LIST",
+      "cue": "same list"
+     }
+    ]
+   }
+  },
+  {
+   "narration": "The fix: default to None, and make a new list inside.",
+   "ig": {
+    "kind": "card",
+    "n": 2,
+    "of": 3,
+    "kicker": "THE FIX",
+    "head": "Default to None",
+    "sub": "new list inside, every call",
+    "icon": "shield",
+    "col": "green",
+    "grad": "fresh"
+   }
+  },
+  {
+   "narration": "Now each call gets a fresh page. Call one prints one. Call two prints just two.",
+   "ig": {
+    "kind": "diagram",
+    "state": "good",
+    "tag": "02 \u00b7 THE FIX",
+    "head": "A fresh list every call",
+    "nodes": [
+     {
+      "id": "c1",
+      "icon": "code",
+      "x": 250,
+      "y": 560,
+      "label": "add(1)",
+      "col": "cyan",
+      "lab": "right"
+     },
+     {
+      "id": "c2",
+      "icon": "code",
+      "x": 700,
+      "y": 560,
+      "label": "add(2)",
+      "col": "cyan",
+      "lab": "right",
+      "cue": "call two"
+     }
+    ],
+    "edges": [],
+    "events": [
+     {
+      "type": "code",
+      "y": 760,
+      "title": "fixed.py",
+      "lines": [
+       "def add(x, items=None):",
+       "    if items is None: items = []",
+       "    items.append(x)",
+       "    return items",
+       "print(add(1))",
+       "print(add(2))"
+      ],
+      "output": [
+       "[1]",
+       "[2]"
+      ],
+      "cue": "each call",
+      "out_cue": "just two",
+      "check": {
+       "lang": "python"
+      }
+     },
+     {
+      "type": "check",
+      "node": "c1",
+      "cue": "prints one"
+     },
+     {
+      "type": "check",
+      "node": "c2",
+      "cue": "just two"
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Recap: a default list is made once and shared, so use None. Send this to a Python friend. One word: did you know? Now you know why it remembered.",
+   "ig": {
+    "kind": "recap",
+    "head": "Interview Question #5",
+    "sub": "say this in the interview",
+    "items": [
+     {
+      "n": 1,
+      "bad": "items=[] in the def",
+      "fix": "Made once, shared by every call",
+      "icon": "doc",
+      "col": "amber",
+      "cue": "made once"
+     },
+     {
+      "n": 2,
+      "bad": "Reuse the old list",
+      "fix": "items=None, new list inside",
+      "icon": "shield",
+      "col": "green",
+      "cue": "use none"
+     }
+    ],
+    "foot": {
+     "text": "One word: did you know?",
+     "col": "cyan",
+     "cue": "python friend"
+    }
+   }
+  }
+ ]
+}

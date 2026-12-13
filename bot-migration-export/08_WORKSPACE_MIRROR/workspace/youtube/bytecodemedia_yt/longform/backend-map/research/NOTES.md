@@ -1,0 +1,5 @@
+# Research (2026-10-29, metadata only; no video played)
+- Model: Cloud X Berry "I Bet Nobody Has Ever Explained the Backend Ecosystem Like This Before" (mZ27vUoOEB0) ~447k views (from /workspace/research/cloudxberry/longs_by_views_2026-10-26.csv). Their other backend hits: 8 API Laws (310k), 10 Backend Design Pattern Laws (86k).
+- Competitors (yt-dlp ytsearch metadata, competitors.txt): SuperSimpleDev "Backend web development - a complete overview" 2.99M views 13:00; Code ON "How the Backend works? Server, Application, Database, and API" 225k 2:41; Tamara Jost "Frontend, API, Backend and Database explained" 147k 5:26; ByteByteGo OSI model 663k (format reference).
+- Gap: none of them draws one map with all 9 boxes + an analogy per box in under 5 min.
+- Autocomplete (autocomplete.txt): backend explained -> backend concepts explained, backend architecture explained, website backend explained, frontend and backend explained for beginners; backend roadmap -> backend roadmap 2026, for beginners, with python, nodejs.

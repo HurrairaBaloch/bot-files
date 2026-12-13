@@ -1,0 +1,22 @@
+Python 3.13.5
+--- cat -A total.py (^I = tab)
+def total(items):$
+    s = 0$
+^Ifor x in items:$
+        s += x$
+    return s$
+$
+print(total([1, 2, 3]))$
+--- python3 total.py
+  File "/workspace/instagram/reels/neon-tabs-vs-spaces/sandbox/total.py", line 3
+    	for x in items:
+    ^
+TabError: inconsistent use of tabs and spaces in indentation
+--- editor "Convert Indentation to Spaces" (simulated with expand -t 4) then run again
+    for x in items:$
+6
+--- gofmt main.go (written with 4 spaces)
+go version go1.27.3 linux/amd64
+func main() {$
+^Ifmt.Println("hi")$
+}$

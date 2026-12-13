@@ -1,0 +1,7 @@
+Offset pagination looks fine — until page fifty duplicates half your feed.
+Pagination done right — cursor versus offset.
+You'll learn why offset breaks under inserts, and when cursor pagination wins.
+Offset: page equals three, limit twenty — that's OFFSET forty. Simple… until rows insert mid-scroll and you skip or duplicate items. Deep pages get slow too.
+Cursor: an opaque after cursor pointing at the last seen id. Stable under inserts — perfect for feeds and infinite scroll.
+Prefer cursor for feeds and large lists. Offset is fine for small, stable admin UIs.
+Follow Bytecodemedia for more API deep-dives.

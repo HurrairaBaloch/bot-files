@@ -1,0 +1,6 @@
+Kill, or kill minus nine? Only one lets your app clean up.
+Option A: plain kill. Option B: kill minus nine.
+Answer: A. Sig term can be caught, so your handler runs and prints cleanup done. Sig kill can't be caught at all.
+So the rule. Send kill first, wait a few seconds, and only then use kill minus nine.
+Docker does the same. Docker stop sends sig term, then sig kill after ten seconds.
+Kill asks, kill minus nine forces. Send this to your dev.

@@ -1,0 +1,19 @@
+{
+ "reviewed_at": "2026-10-24 11:50 PKT",
+ "source": "FB: Meta Business Suite Insights > Content table only (Last 28 days). IG: Reels grid view counts only. No Reel played.",
+ "watch_time_unit": "table value inferred as ms",
+ "fb_median_views_oct15_20": 208,
+ "fb_median_3s_hold_oct15_20": 0.1043,
+ "ig_median_grid_views_recent8": 117,
+ "reels": [
+  {"platform":"facebook","slot":"fb_10:30","date":"2026-10-22","slug":"neon-every-api-style-explained","url":"https://www.facebook.com/reel/1422504499386988","views":66,"reach":56,"viewers":56,"views_3s":17,"hold_3s":0.258,"watch_time_ms":279021,"avg_watch_s":4.23,"avg_play_time_table_s":5,"views_15s":null,"views_1min":null,"completion":null,"reactions":0,"comments":0,"shares":0,"saves":0,"follows":0,"vs_median_views":0.32,"note":"Flat since ~25h (66 then, 66 now)"},
+  {"platform":"instagram","slot":"ig_10:00","date":"2026-10-22","slug":"neon-kafka-plain-english","url":"https://www.instagram.com/bytecodemedia/reel/DeyLotEuYAf/","views":89,"completion":null,"sends":null,"saves":null,"avg_watch_s":null,"skip_rate":null,"vs_median_views":0.76,"note":"Grid count only; flat at 89 since ~26h"}
+ ],
+ "context": {
+  "fb_2026-10-23_js_vs_python_sort_~25h":{"views":48,"reach":44,"3s":8,"hold_3s":0.167,"watch_time_ms":148341,"avg_watch_s":3.09,"interactions":0},
+  "fb_2026-10-24_monolith_vs_microservices_~1h20":{"views":0,"note":"table not caught up"},
+  "ig_grid":{"De3VNd_hwIr NGINX Oct24 ~1h50":126,"De0wccqh0P3 round(2.5) Oct23 ~26h":137,"DeyLotEuYAf Kafka":89,"Devm1FGB1sa":130,"DetCCRPs5Xg":114,"DeqdSJRP_G8":117,"Den4cRrBSnd":117,"DelTrscPnnm":111}
+ },
+ "diagnosis": "FB distribution is the problem, not the hook: the three neon FB Reels sit at 100, 66 and 48 views vs 208 median, with 3s hold up (17-26% vs 10%) and avg watch 3-4s vs ~2s, but zero reactions/comments/shares/saves on all of them, so FB stops pushing after the first ~50 viewers. Avg watch of 3-4s on 35-55s videos means people leave before the analogy; long static scenes (~16s, tech expert nit) and a sparse lower half give no reason to stay. IG is steady (NGINX 126 in <2h, round(2.5) 137); Kafka 89 is the one weak IG Reel, a niche backend tool with no beginner pain in the hook.",
+ "fix": "MASTER override 2026-10-24 48h: (1) no scene longer than 6s and a visible on-screen change at least every 2s in 0-10s; lower half of frame must carry a chip, code line or icon in every scene (no empty lower half). (2) FB 10:30 Reels: put the one-word comment question on screen at ~50% runtime as well as at the end, and pick topics with a beginner-relatable pain (career/skills 2026, Top-N, X vs Y for first job). (3) '{Tech} in Plain English' topics must hook on a symptom a beginner has seen (e.g. 'site down', 'connection refused'), not on what the tool is. Backup MASTER_REEL_INSTRUCTIONS.md.bak_20261024_48h."
+}

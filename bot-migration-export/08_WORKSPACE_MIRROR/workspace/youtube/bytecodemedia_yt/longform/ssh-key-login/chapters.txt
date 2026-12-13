@@ -1,0 +1,8 @@
+0:00 Password myth struck: what SSH really sends
+0:55 Key pair created: ssh-keygen -t ed25519
+1:38 authorized_keys: teach the server your key
+2:13 Challenge and signed reply
+2:51 Session keys: the key exchange before login
+3:35 What SSH does not hide
+4:15 ssh-agent, passphrase and agent forwarding
+4:50 Recap table

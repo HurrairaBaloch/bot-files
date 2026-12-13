@@ -1,0 +1,7 @@
+Your AI feature is running on the wrong chip.
+Your devices have up to four kinds of chip. Here is what each one does.
+The CPU has a few powerful cores. It runs a few dozen tasks at once, each one as fast as possible.
+The GPU runs thousands of small tasks in parallel. That's why it's great for graphics and training AI.
+A TPU is Google's custom chip for machine learning, built for huge matrix math.
+An NPU is built for AI right on your phone or laptop, at low power, so your battery lasts.
+So: general work, CPU. Thousands at once, GPU. Google scale training, TPU. AI on your device, NPU. Pick the right chip.

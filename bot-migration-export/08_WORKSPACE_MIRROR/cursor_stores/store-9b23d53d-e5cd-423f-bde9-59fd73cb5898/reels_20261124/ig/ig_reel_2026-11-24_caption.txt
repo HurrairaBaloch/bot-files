@@ -1,0 +1,11 @@
+How do just 7 characters find the right page, out of 3.5 trillion? 🔗
+
+A short link in 3 steps:
+• Save: the long link gets a database row and an ID number
+• Encode: the ID is written in base 62 (a–z, A–Z, 0–9), so 1,000,000 becomes 4c92
+• Redirect: the server finds the code and sends you to the long link
+Why 7 is enough: 62 to the power 7 = 3.5 trillion codes.
+
+Could you explain URL shorteners in an interview? Comment below 👇 and follow for more.
+
+#systemdesign #urlshortener #interviewprep #softwareengineering #webdevelopment #programming #coding #computerscience #developer #bytecodemedia

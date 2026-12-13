@@ -1,0 +1,1492 @@
+{
+  "id": "zip-compression",
+  "title": "How ZIP Works",
+  "category": "ALGORITHMS",
+  "short": "ZIP",
+  "theme": "purple",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 2227,
+  "voiceDuration": 72.618,
+  "scenes": [
+    {
+      "id": "hook",
+      "firstWord": 0.35,
+      "lastWord": 3.03,
+      "start": 0.0,
+      "end": 3.23,
+      "startFrame": 0,
+      "endFrame": 97
+    },
+    {
+      "id": "problem",
+      "firstWord": 3.648,
+      "lastWord": 9.728,
+      "start": 3.23,
+      "end": 10.366,
+      "startFrame": 97,
+      "endFrame": 311
+    },
+    {
+      "id": "question",
+      "firstWord": 10.546,
+      "lastWord": 14.766,
+      "start": 10.366,
+      "end": 15.248,
+      "startFrame": 311,
+      "endFrame": 457
+    },
+    {
+      "id": "window",
+      "firstWord": 15.428,
+      "lastWord": 20.848,
+      "start": 15.248,
+      "end": 21.378,
+      "startFrame": 457,
+      "endFrame": 641
+    },
+    {
+      "id": "pointer",
+      "firstWord": 21.558,
+      "lastWord": 33.238,
+      "start": 21.378,
+      "end": 33.772,
+      "startFrame": 641,
+      "endFrame": 1013
+    },
+    {
+      "id": "huffman",
+      "firstWord": 33.952,
+      "lastWord": 41.372,
+      "start": 33.772,
+      "end": 41.87,
+      "startFrame": 1013,
+      "endFrame": 1256
+    },
+    {
+      "id": "twist",
+      "firstWord": 42.05,
+      "lastWord": 54.37,
+      "start": 41.87,
+      "end": 54.984,
+      "startFrame": 1256,
+      "endFrame": 1650
+    },
+    {
+      "id": "real",
+      "firstWord": 55.164,
+      "lastWord": 60.004,
+      "start": 54.984,
+      "end": 60.586,
+      "startFrame": 1650,
+      "endFrame": 1818
+    },
+    {
+      "id": "recap",
+      "firstWord": 60.766,
+      "lastWord": 67.506,
+      "start": 60.586,
+      "end": 68.084,
+      "startFrame": 1818,
+      "endFrame": 2043
+    },
+    {
+      "id": "cta",
+      "firstWord": 68.264,
+      "lastWord": 71.904,
+      "start": 68.084,
+      "end": 74.218,
+      "startFrame": 2043,
+      "endFrame": 2227
+    }
+  ],
+  "words": [
+    {
+      "text": "ZIP",
+      "key": true,
+      "scene": "hook",
+      "start": 0.35,
+      "end": 0.71
+    },
+    {
+      "text": "can",
+      "key": false,
+      "scene": "hook",
+      "start": 0.71,
+      "end": 0.83
+    },
+    {
+      "text": "squeeze",
+      "key": false,
+      "scene": "hook",
+      "start": 0.83,
+      "end": 1.09
+    },
+    {
+      "text": "1",
+      "key": true,
+      "scene": "hook",
+      "start": 1.09,
+      "end": 1.41
+    },
+    {
+      "text": "GB",
+      "key": true,
+      "scene": "hook",
+      "start": 1.41,
+      "end": 1.87
+    },
+    {
+      "text": "into",
+      "key": false,
+      "scene": "hook",
+      "start": 1.87,
+      "end": 2.09
+    },
+    {
+      "text": "just",
+      "key": false,
+      "scene": "hook",
+      "start": 2.09,
+      "end": 2.29
+    },
+    {
+      "text": "1",
+      "key": true,
+      "scene": "hook",
+      "start": 2.29,
+      "end": 2.53
+    },
+    {
+      "text": "MB.",
+      "key": true,
+      "scene": "hook",
+      "start": 2.53,
+      "end": 3.03
+    },
+    {
+      "text": "Files",
+      "key": false,
+      "scene": "problem",
+      "start": 3.648,
+      "end": 4.048
+    },
+    {
+      "text": "are",
+      "key": false,
+      "scene": "problem",
+      "start": 4.048,
+      "end": 4.168
+    },
+    {
+      "text": "full",
+      "key": false,
+      "scene": "problem",
+      "start": 4.168,
+      "end": 4.408
+    },
+    {
+      "text": "of",
+      "key": false,
+      "scene": "problem",
+      "start": 4.408,
+      "end": 4.528
+    },
+    {
+      "text": "repeats.",
+      "key": true,
+      "scene": "problem",
+      "start": 4.528,
+      "end": 4.848
+    },
+    {
+      "text": "Same",
+      "key": false,
+      "scene": "problem",
+      "start": 5.448,
+      "end": 5.668
+    },
+    {
+      "text": "words,",
+      "key": false,
+      "scene": "problem",
+      "start": 5.668,
+      "end": 5.948
+    },
+    {
+      "text": "same",
+      "key": false,
+      "scene": "problem",
+      "start": 6.348,
+      "end": 6.548
+    },
+    {
+      "text": "spaces,",
+      "key": false,
+      "scene": "problem",
+      "start": 6.548,
+      "end": 6.968
+    },
+    {
+      "text": "again",
+      "key": false,
+      "scene": "problem",
+      "start": 7.268,
+      "end": 7.548
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "problem",
+      "start": 7.548,
+      "end": 7.888
+    },
+    {
+      "text": "again.",
+      "key": false,
+      "scene": "problem",
+      "start": 7.888,
+      "end": 8.148
+    },
+    {
+      "text": "Every",
+      "key": false,
+      "scene": "problem",
+      "start": 8.568,
+      "end": 8.788
+    },
+    {
+      "text": "copy",
+      "key": false,
+      "scene": "problem",
+      "start": 8.788,
+      "end": 9.068
+    },
+    {
+      "text": "wastes",
+      "key": true,
+      "scene": "problem",
+      "start": 9.068,
+      "end": 9.488
+    },
+    {
+      "text": "space.",
+      "key": false,
+      "scene": "problem",
+      "start": 9.488,
+      "end": 9.728
+    },
+    {
+      "text": "So",
+      "key": false,
+      "scene": "question",
+      "start": 10.546,
+      "end": 10.806
+    },
+    {
+      "text": "how",
+      "key": false,
+      "scene": "question",
+      "start": 10.806,
+      "end": 10.966
+    },
+    {
+      "text": "do",
+      "key": false,
+      "scene": "question",
+      "start": 10.966,
+      "end": 11.066
+    },
+    {
+      "text": "you",
+      "key": false,
+      "scene": "question",
+      "start": 11.066,
+      "end": 11.146
+    },
+    {
+      "text": "make",
+      "key": false,
+      "scene": "question",
+      "start": 11.146,
+      "end": 11.306
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "question",
+      "start": 11.306,
+      "end": 11.386
+    },
+    {
+      "text": "file",
+      "key": false,
+      "scene": "question",
+      "start": 11.386,
+      "end": 11.626
+    },
+    {
+      "text": "smaller,",
+      "key": true,
+      "scene": "question",
+      "start": 11.626,
+      "end": 12.086
+    },
+    {
+      "text": "without",
+      "key": false,
+      "scene": "question",
+      "start": 12.086,
+      "end": 12.586
+    },
+    {
+      "text": "losing",
+      "key": false,
+      "scene": "question",
+      "start": 12.586,
+      "end": 12.946
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "question",
+      "start": 12.946,
+      "end": 13.086
+    },
+    {
+      "text": "single",
+      "key": true,
+      "scene": "question",
+      "start": 13.086,
+      "end": 13.266
+    },
+    {
+      "text": "letter?",
+      "key": false,
+      "scene": "question",
+      "start": 13.266,
+      "end": 13.526
+    },
+    {
+      "text": "Let's",
+      "key": false,
+      "scene": "question",
+      "start": 13.946,
+      "end": 14.186
+    },
+    {
+      "text": "zip",
+      "key": false,
+      "scene": "question",
+      "start": 14.186,
+      "end": 14.326
+    },
+    {
+      "text": "one",
+      "key": false,
+      "scene": "question",
+      "start": 14.326,
+      "end": 14.566
+    },
+    {
+      "text": "line.",
+      "key": false,
+      "scene": "question",
+      "start": 14.566,
+      "end": 14.766
+    },
+    {
+      "text": "Step",
+      "key": false,
+      "scene": "window",
+      "start": 15.428,
+      "end": 15.688
+    },
+    {
+      "text": "one.",
+      "key": false,
+      "scene": "window",
+      "start": 15.688,
+      "end": 16.328
+    },
+    {
+      "text": "ZIP",
+      "key": false,
+      "scene": "window",
+      "start": 16.328,
+      "end": 16.708
+    },
+    {
+      "text": "reads",
+      "key": false,
+      "scene": "window",
+      "start": 16.708,
+      "end": 16.948
+    },
+    {
+      "text": "your",
+      "key": false,
+      "scene": "window",
+      "start": 16.948,
+      "end": 17.088
+    },
+    {
+      "text": "file",
+      "key": false,
+      "scene": "window",
+      "start": 17.088,
+      "end": 17.428
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "window",
+      "start": 17.428,
+      "end": 17.848
+    },
+    {
+      "text": "remembers",
+      "key": true,
+      "scene": "window",
+      "start": 17.848,
+      "end": 18.148
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "window",
+      "start": 18.148,
+      "end": 18.388
+    },
+    {
+      "text": "last",
+      "key": false,
+      "scene": "window",
+      "start": 18.388,
+      "end": 18.688
+    },
+    {
+      "text": "32",
+      "key": true,
+      "scene": "window",
+      "start": 18.688,
+      "end": 19.208
+    },
+    {
+      "text": "KB.",
+      "key": true,
+      "scene": "window",
+      "start": 19.208,
+      "end": 19.808
+    },
+    {
+      "text": "A",
+      "key": false,
+      "scene": "window",
+      "start": 20.268,
+      "end": 20.388
+    },
+    {
+      "text": "short",
+      "key": false,
+      "scene": "window",
+      "start": 20.388,
+      "end": 20.568
+    },
+    {
+      "text": "memory.",
+      "key": true,
+      "scene": "window",
+      "start": 20.568,
+      "end": 20.848
+    },
+    {
+      "text": "Step",
+      "key": false,
+      "scene": "pointer",
+      "start": 21.558,
+      "end": 21.858
+    },
+    {
+      "text": "two,",
+      "key": false,
+      "scene": "pointer",
+      "start": 21.858,
+      "end": 22.198
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "pointer",
+      "start": 22.458,
+      "end": 22.558
+    },
+    {
+      "text": "clever",
+      "key": false,
+      "scene": "pointer",
+      "start": 22.558,
+      "end": 22.738
+    },
+    {
+      "text": "trick.",
+      "key": true,
+      "scene": "pointer",
+      "start": 22.738,
+      "end": 23.038
+    },
+    {
+      "text": "In",
+      "key": false,
+      "scene": "pointer",
+      "start": 23.518,
+      "end": 23.588
+    },
+    {
+      "text": "to",
+      "key": true,
+      "scene": "pointer",
+      "start": 23.588,
+      "end": 23.658
+    },
+    {
+      "text": "be",
+      "key": true,
+      "scene": "pointer",
+      "start": 23.658,
+      "end": 23.918
+    },
+    {
+      "text": "or",
+      "key": true,
+      "scene": "pointer",
+      "start": 23.918,
+      "end": 24.278
+    },
+    {
+      "text": "not",
+      "key": true,
+      "scene": "pointer",
+      "start": 24.278,
+      "end": 24.518
+    },
+    {
+      "text": "to",
+      "key": true,
+      "scene": "pointer",
+      "start": 24.518,
+      "end": 24.718
+    },
+    {
+      "text": "be,",
+      "key": true,
+      "scene": "pointer",
+      "start": 24.718,
+      "end": 24.918
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "pointer",
+      "start": 25.258,
+      "end": 25.378
+    },
+    {
+      "text": "second",
+      "key": false,
+      "scene": "pointer",
+      "start": 25.378,
+      "end": 25.658
+    },
+    {
+      "text": "to",
+      "key": true,
+      "scene": "pointer",
+      "start": 25.658,
+      "end": 25.858
+    },
+    {
+      "text": "be",
+      "key": true,
+      "scene": "pointer",
+      "start": 25.858,
+      "end": 26.158
+    },
+    {
+      "text": "is",
+      "key": false,
+      "scene": "pointer",
+      "start": 26.158,
+      "end": 26.438
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "pointer",
+      "start": 26.438,
+      "end": 26.538
+    },
+    {
+      "text": "repeat.",
+      "key": false,
+      "scene": "pointer",
+      "start": 26.538,
+      "end": 26.838
+    },
+    {
+      "text": "So",
+      "key": false,
+      "scene": "pointer",
+      "start": 27.358,
+      "end": 27.518
+    },
+    {
+      "text": "ZIP",
+      "key": false,
+      "scene": "pointer",
+      "start": 27.518,
+      "end": 27.718
+    },
+    {
+      "text": "doesn't",
+      "key": false,
+      "scene": "pointer",
+      "start": 27.718,
+      "end": 28.118
+    },
+    {
+      "text": "write",
+      "key": false,
+      "scene": "pointer",
+      "start": 28.118,
+      "end": 28.258
+    },
+    {
+      "text": "it",
+      "key": false,
+      "scene": "pointer",
+      "start": 28.258,
+      "end": 28.358
+    },
+    {
+      "text": "again.",
+      "key": false,
+      "scene": "pointer",
+      "start": 28.358,
+      "end": 28.598
+    },
+    {
+      "text": "It",
+      "key": false,
+      "scene": "pointer",
+      "start": 29.018,
+      "end": 29.138
+    },
+    {
+      "text": "writes",
+      "key": false,
+      "scene": "pointer",
+      "start": 29.138,
+      "end": 29.358
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "pointer",
+      "start": 29.358,
+      "end": 29.538
+    },
+    {
+      "text": "tiny",
+      "key": false,
+      "scene": "pointer",
+      "start": 29.538,
+      "end": 29.738
+    },
+    {
+      "text": "note:",
+      "key": false,
+      "scene": "pointer",
+      "start": 29.738,
+      "end": 30.038
+    },
+    {
+      "text": "go",
+      "key": false,
+      "scene": "pointer",
+      "start": 30.418,
+      "end": 30.578
+    },
+    {
+      "text": "back",
+      "key": true,
+      "scene": "pointer",
+      "start": 30.578,
+      "end": 30.798
+    },
+    {
+      "text": "13,",
+      "key": true,
+      "scene": "pointer",
+      "start": 30.798,
+      "end": 31.278
+    },
+    {
+      "text": "copy",
+      "key": false,
+      "scene": "pointer",
+      "start": 31.638,
+      "end": 31.878
+    },
+    {
+      "text": "5.",
+      "key": true,
+      "scene": "pointer",
+      "start": 31.878,
+      "end": 32.238
+    },
+    {
+      "text": "That's",
+      "key": false,
+      "scene": "pointer",
+      "start": 32.698,
+      "end": 32.938
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "pointer",
+      "start": 32.938,
+      "end": 32.978
+    },
+    {
+      "text": "pointer.",
+      "key": true,
+      "scene": "pointer",
+      "start": 32.978,
+      "end": 33.238
+    },
+    {
+      "text": "Step",
+      "key": false,
+      "scene": "huffman",
+      "start": 33.952,
+      "end": 34.232
+    },
+    {
+      "text": "three.",
+      "key": false,
+      "scene": "huffman",
+      "start": 34.232,
+      "end": 34.872
+    },
+    {
+      "text": "Common",
+      "key": false,
+      "scene": "huffman",
+      "start": 34.872,
+      "end": 35.252
+    },
+    {
+      "text": "letters",
+      "key": false,
+      "scene": "huffman",
+      "start": 35.252,
+      "end": 35.492
+    },
+    {
+      "text": "get",
+      "key": false,
+      "scene": "huffman",
+      "start": 35.492,
+      "end": 35.792
+    },
+    {
+      "text": "short",
+      "key": true,
+      "scene": "huffman",
+      "start": 35.792,
+      "end": 36.072
+    },
+    {
+      "text": "codes,",
+      "key": false,
+      "scene": "huffman",
+      "start": 36.072,
+      "end": 36.452
+    },
+    {
+      "text": "rare",
+      "key": false,
+      "scene": "huffman",
+      "start": 36.832,
+      "end": 37.012
+    },
+    {
+      "text": "ones",
+      "key": false,
+      "scene": "huffman",
+      "start": 37.012,
+      "end": 37.272
+    },
+    {
+      "text": "get",
+      "key": false,
+      "scene": "huffman",
+      "start": 37.272,
+      "end": 37.452
+    },
+    {
+      "text": "longer",
+      "key": true,
+      "scene": "huffman",
+      "start": 37.452,
+      "end": 37.712
+    },
+    {
+      "text": "codes.",
+      "key": false,
+      "scene": "huffman",
+      "start": 37.712,
+      "end": 38.092
+    },
+    {
+      "text": "Like",
+      "key": false,
+      "scene": "huffman",
+      "start": 38.592,
+      "end": 38.752
+    },
+    {
+      "text": "Morse",
+      "key": true,
+      "scene": "huffman",
+      "start": 38.752,
+      "end": 39.032
+    },
+    {
+      "text": "code:",
+      "key": true,
+      "scene": "huffman",
+      "start": 39.032,
+      "end": 39.252
+    },
+    {
+      "text": "E",
+      "key": false,
+      "scene": "huffman",
+      "start": 39.692,
+      "end": 39.772
+    },
+    {
+      "text": "is",
+      "key": false,
+      "scene": "huffman",
+      "start": 39.772,
+      "end": 39.872
+    },
+    {
+      "text": "one",
+      "key": false,
+      "scene": "huffman",
+      "start": 39.872,
+      "end": 40.022
+    },
+    {
+      "text": "dot.",
+      "key": false,
+      "scene": "huffman",
+      "start": 40.022,
+      "end": 40.172
+    },
+    {
+      "text": "That's",
+      "key": false,
+      "scene": "huffman",
+      "start": 40.672,
+      "end": 40.912
+    },
+    {
+      "text": "Huffman",
+      "key": true,
+      "scene": "huffman",
+      "start": 40.912,
+      "end": 41.152
+    },
+    {
+      "text": "coding.",
+      "key": false,
+      "scene": "huffman",
+      "start": 41.152,
+      "end": 41.372
+    },
+    {
+      "text": "But",
+      "key": false,
+      "scene": "twist",
+      "start": 42.05,
+      "end": 42.29
+    },
+    {
+      "text": "wait.",
+      "key": false,
+      "scene": "twist",
+      "start": 42.29,
+      "end": 42.47
+    },
+    {
+      "text": "How",
+      "key": false,
+      "scene": "twist",
+      "start": 42.95,
+      "end": 43.09
+    },
+    {
+      "text": "did",
+      "key": false,
+      "scene": "twist",
+      "start": 43.09,
+      "end": 43.17
+    },
+    {
+      "text": "1",
+      "key": true,
+      "scene": "twist",
+      "start": 43.17,
+      "end": 43.37
+    },
+    {
+      "text": "GB",
+      "key": true,
+      "scene": "twist",
+      "start": 43.37,
+      "end": 43.81
+    },
+    {
+      "text": "become",
+      "key": false,
+      "scene": "twist",
+      "start": 43.81,
+      "end": 44.13
+    },
+    {
+      "text": "1",
+      "key": true,
+      "scene": "twist",
+      "start": 44.13,
+      "end": 44.37
+    },
+    {
+      "text": "MB?",
+      "key": true,
+      "scene": "twist",
+      "start": 44.37,
+      "end": 44.85
+    },
+    {
+      "text": "That",
+      "key": false,
+      "scene": "twist",
+      "start": 45.29,
+      "end": 45.43
+    },
+    {
+      "text": "file",
+      "key": false,
+      "scene": "twist",
+      "start": 45.43,
+      "end": 45.63
+    },
+    {
+      "text": "was",
+      "key": false,
+      "scene": "twist",
+      "start": 45.63,
+      "end": 45.81
+    },
+    {
+      "text": "one",
+      "key": false,
+      "scene": "twist",
+      "start": 45.81,
+      "end": 46.05
+    },
+    {
+      "text": "letter,",
+      "key": false,
+      "scene": "twist",
+      "start": 46.05,
+      "end": 46.27
+    },
+    {
+      "text": "repeated.",
+      "key": true,
+      "scene": "twist",
+      "start": 46.57,
+      "end": 46.87
+    },
+    {
+      "text": "So",
+      "key": false,
+      "scene": "twist",
+      "start": 47.41,
+      "end": 47.59
+    },
+    {
+      "text": "ZIP",
+      "key": false,
+      "scene": "twist",
+      "start": 47.59,
+      "end": 47.93
+    },
+    {
+      "text": "writes",
+      "key": false,
+      "scene": "twist",
+      "start": 47.93,
+      "end": 48.15
+    },
+    {
+      "text": "one",
+      "key": false,
+      "scene": "twist",
+      "start": 48.15,
+      "end": 48.49
+    },
+    {
+      "text": "pointer,",
+      "key": false,
+      "scene": "twist",
+      "start": 48.49,
+      "end": 48.89
+    },
+    {
+      "text": "over",
+      "key": false,
+      "scene": "twist",
+      "start": 49.23,
+      "end": 49.47
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "twist",
+      "start": 49.47,
+      "end": 49.63
+    },
+    {
+      "text": "over:",
+      "key": false,
+      "scene": "twist",
+      "start": 49.63,
+      "end": 49.83
+    },
+    {
+      "text": "go",
+      "key": false,
+      "scene": "twist",
+      "start": 50.29,
+      "end": 50.41
+    },
+    {
+      "text": "back",
+      "key": false,
+      "scene": "twist",
+      "start": 50.41,
+      "end": 50.69
+    },
+    {
+      "text": "1,",
+      "key": false,
+      "scene": "twist",
+      "start": 50.69,
+      "end": 50.99
+    },
+    {
+      "text": "copy",
+      "key": false,
+      "scene": "twist",
+      "start": 51.33,
+      "end": 51.59
+    },
+    {
+      "text": "258.",
+      "key": true,
+      "scene": "twist",
+      "start": 51.59,
+      "end": 52.57
+    },
+    {
+      "text": "And",
+      "key": false,
+      "scene": "twist",
+      "start": 52.93,
+      "end": 53.17
+    },
+    {
+      "text": "each",
+      "key": false,
+      "scene": "twist",
+      "start": 53.17,
+      "end": 53.31
+    },
+    {
+      "text": "pointer",
+      "key": false,
+      "scene": "twist",
+      "start": 53.31,
+      "end": 53.57
+    },
+    {
+      "text": "is",
+      "key": false,
+      "scene": "twist",
+      "start": 53.57,
+      "end": 53.77
+    },
+    {
+      "text": "just",
+      "key": false,
+      "scene": "twist",
+      "start": 53.77,
+      "end": 53.95
+    },
+    {
+      "text": "2",
+      "key": true,
+      "scene": "twist",
+      "start": 53.95,
+      "end": 54.17
+    },
+    {
+      "text": "bits.",
+      "key": true,
+      "scene": "twist",
+      "start": 54.17,
+      "end": 54.37
+    },
+    {
+      "text": "Real",
+      "key": false,
+      "scene": "real",
+      "start": 55.164,
+      "end": 55.404
+    },
+    {
+      "text": "files",
+      "key": false,
+      "scene": "real",
+      "start": 55.404,
+      "end": 55.644
+    },
+    {
+      "text": "shrink",
+      "key": false,
+      "scene": "real",
+      "start": 55.644,
+      "end": 55.944
+    },
+    {
+      "text": "less.",
+      "key": false,
+      "scene": "real",
+      "start": 55.944,
+      "end": 56.264
+    },
+    {
+      "text": "Text",
+      "key": true,
+      "scene": "real",
+      "start": 56.744,
+      "end": 56.944
+    },
+    {
+      "text": "drops",
+      "key": false,
+      "scene": "real",
+      "start": 56.944,
+      "end": 57.264
+    },
+    {
+      "text": "to",
+      "key": false,
+      "scene": "real",
+      "start": 57.264,
+      "end": 57.524
+    },
+    {
+      "text": "about",
+      "key": false,
+      "scene": "real",
+      "start": 57.524,
+      "end": 57.664
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "real",
+      "start": 57.664,
+      "end": 57.804
+    },
+    {
+      "text": "third.",
+      "key": true,
+      "scene": "real",
+      "start": 57.804,
+      "end": 57.984
+    },
+    {
+      "text": "Photos",
+      "key": true,
+      "scene": "real",
+      "start": 58.444,
+      "end": 58.904
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "real",
+      "start": 58.904,
+      "end": 59.004
+    },
+    {
+      "text": "videos",
+      "key": true,
+      "scene": "real",
+      "start": 59.004,
+      "end": 59.264
+    },
+    {
+      "text": "barely",
+      "key": false,
+      "scene": "real",
+      "start": 59.264,
+      "end": 59.664
+    },
+    {
+      "text": "shrink.",
+      "key": false,
+      "scene": "real",
+      "start": 59.664,
+      "end": 60.004
+    },
+    {
+      "text": "So,",
+      "key": false,
+      "scene": "recap",
+      "start": 60.766,
+      "end": 61.066
+    },
+    {
+      "text": "remember",
+      "key": true,
+      "scene": "recap",
+      "start": 61.386,
+      "end": 61.606
+    },
+    {
+      "text": "what",
+      "key": false,
+      "scene": "recap",
+      "start": 61.606,
+      "end": 61.846
+    },
+    {
+      "text": "you",
+      "key": false,
+      "scene": "recap",
+      "start": 61.846,
+      "end": 61.966
+    },
+    {
+      "text": "read.",
+      "key": false,
+      "scene": "recap",
+      "start": 61.966,
+      "end": 62.186
+    },
+    {
+      "text": "Swap",
+      "key": false,
+      "scene": "recap",
+      "start": 62.586,
+      "end": 62.926
+    },
+    {
+      "text": "repeats",
+      "key": false,
+      "scene": "recap",
+      "start": 62.926,
+      "end": 63.166
+    },
+    {
+      "text": "for",
+      "key": false,
+      "scene": "recap",
+      "start": 63.166,
+      "end": 63.346
+    },
+    {
+      "text": "pointers.",
+      "key": true,
+      "scene": "recap",
+      "start": 63.346,
+      "end": 63.646
+    },
+    {
+      "text": "Give",
+      "key": false,
+      "scene": "recap",
+      "start": 64.146,
+      "end": 64.386
+    },
+    {
+      "text": "common",
+      "key": false,
+      "scene": "recap",
+      "start": 64.386,
+      "end": 64.686
+    },
+    {
+      "text": "letters",
+      "key": false,
+      "scene": "recap",
+      "start": 64.686,
+      "end": 64.946
+    },
+    {
+      "text": "short",
+      "key": true,
+      "scene": "recap",
+      "start": 64.946,
+      "end": 65.266
+    },
+    {
+      "text": "codes.",
+      "key": false,
+      "scene": "recap",
+      "start": 65.266,
+      "end": 65.566
+    },
+    {
+      "text": "Smaller",
+      "key": false,
+      "scene": "recap",
+      "start": 66.086,
+      "end": 66.466
+    },
+    {
+      "text": "file,",
+      "key": false,
+      "scene": "recap",
+      "start": 66.466,
+      "end": 66.706
+    },
+    {
+      "text": "nothing",
+      "key": true,
+      "scene": "recap",
+      "start": 66.986,
+      "end": 67.166
+    },
+    {
+      "text": "lost.",
+      "key": false,
+      "scene": "recap",
+      "start": 67.166,
+      "end": 67.506
+    },
+    {
+      "text": "Could",
+      "key": false,
+      "scene": "cta",
+      "start": 68.264,
+      "end": 68.484
+    },
+    {
+      "text": "you",
+      "key": false,
+      "scene": "cta",
+      "start": 68.484,
+      "end": 68.624
+    },
+    {
+      "text": "explain",
+      "key": false,
+      "scene": "cta",
+      "start": 68.624,
+      "end": 68.944
+    },
+    {
+      "text": "ZIP",
+      "key": true,
+      "scene": "cta",
+      "start": 68.944,
+      "end": 69.284
+    },
+    {
+      "text": "in",
+      "key": false,
+      "scene": "cta",
+      "start": 69.284,
+      "end": 69.424
+    },
+    {
+      "text": "an",
+      "key": false,
+      "scene": "cta",
+      "start": 69.424,
+      "end": 69.504
+    },
+    {
+      "text": "interview?",
+      "key": false,
+      "scene": "cta",
+      "start": 69.504,
+      "end": 69.764
+    },
+    {
+      "text": "Comment",
+      "key": true,
+      "scene": "cta",
+      "start": 70.164,
+      "end": 70.424
+    },
+    {
+      "text": "below,",
+      "key": false,
+      "scene": "cta",
+      "start": 70.424,
+      "end": 70.824
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "cta",
+      "start": 71.184,
+      "end": 71.284
+    },
+    {
+      "text": "follow",
+      "key": true,
+      "scene": "cta",
+      "start": 71.284,
+      "end": 71.524
+    },
+    {
+      "text": "for",
+      "key": false,
+      "scene": "cta",
+      "start": 71.524,
+      "end": 71.724
+    },
+    {
+      "text": "more.",
+      "key": false,
+      "scene": "cta",
+      "start": 71.724,
+      "end": 71.904
+    }
+  ]
+}

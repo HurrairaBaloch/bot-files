@@ -1,0 +1,8 @@
+Embeddings explained — here's what they actually are.
+Part 2 was chunking. Part 3: embeddings — turning text into numbers the model can compare.
+You'll learn how embedding vectors let RAG find similar meaning, not just matching words.
+An embedding model turns each chunk into a list of numbers — a vector.
+Similar meaning lands nearby in that space — login bug near auth error.
+At query time, embed the question and retrieve the closest chunks.
+Embeddings turn meaning into geometry — that's how RAG retrieval works.
+Follow Bytecodemedia for more backend and AI deep-dives.

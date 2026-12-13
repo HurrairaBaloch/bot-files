@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-22",
+  "slot": "ig_10:00",
+  "language": "en",
+  "voice": "en-US-AndrewNeural +8%",
+  "topic": "how-dns-works",
+  "title": "How DNS works: 400 million names, only 13 root servers (cache, resolver, root, .com, authoritative; anycast; TTL)",
+  "category": "NETWORKING",
+  "theme": "lime",
+  "accent": "#C6FF3D",
+  "previous_reel": {"date": "2026-11-21", "topic": "how-https-works", "theme": "cyan", "accent": "#5EE7FF"},
+  "devices": ["StampSlam"],
+  "kit_used": ["Headline", "CtaScene"],
+  "duration_s": 71.6,
+  "frames": 2147,
+  "word_count_script": 181,
+  "loudness": {"integrated_lufs": -14.0, "true_peak_dbtp": -1.9, "finalize": "finalize_video.py --tp=-2.0"},
+  "facts": {
+    "registered_domains": "411.6M at end of Q3 2026 (Verisign DNIB, Oct 2026) -> said '400 million'",
+    "root_servers": "13 root server identities A-M, 12 operators; 2,046 operational instances per root-servers.org (2026-11-20) -> said 'over 2,000 copies'",
+    "google_ip_shown": "142.250.190.78 (one of google.com's A records; varies by location)",
+    "ttl_example": "300 s (google.com A record TTL)"
+  },
+  "sha256": "94425fcb5eee3985c39c7a0a2077074a5fbafd03b720c3ace68c5fa5b99b8f9b",
+  "youtube_short_repost": true,
+  "composition": "DnsLookup",
+  "cover_composition": "DnsLookupCover",
+  "script": "/workspace/video_project/ai-yotube/05_scripts/dns-lookup.script.json",
+  "built_at": "2026-11-21 19:12 PKT",
+  "status": "awaiting tech expert review"
+}

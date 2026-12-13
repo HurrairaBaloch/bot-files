@@ -1,0 +1,35 @@
+1
+00:00:00,000 --> 00:00:02,960
+Your left join returns 1 row instead of 3.
+
+2
+00:00:03,660 --> 00:00:08,540
+Why did the where clause delete your users? Run it, and only Ana comes back.
+
+3
+00:00:09,220 --> 00:00:15,640
+Think of a class roster matched to homework. Keep only done rows, and kids with no homework vanish.
+
+4
+00:00:16,450 --> 00:00:22,110
+The left join keeps everyone first. Users with no matching paid order get nulls.
+
+5
+00:00:22,690 --> 00:00:29,250
+Then where checks each row. Null equals paid is never true, so those rows drop, like an inner join.
+
+6
+00:00:30,020 --> 00:00:36,940
+The fix: move the filter into the on clause. Now all 3 users stay, with nulls where nothing matched.
+
+7
+00:00:37,800 --> 00:00:42,800
+Filter in where, and unmatched rows disappear. Filter in on, and they stay.
+
+8
+00:00:43,540 --> 00:00:50,020
+Tag the teammate whose report is missing customers. Which clause gets the filter: where, or on?
+
+9
+00:00:50,720 --> 00:00:52,720
+Still filtering your left join in where?

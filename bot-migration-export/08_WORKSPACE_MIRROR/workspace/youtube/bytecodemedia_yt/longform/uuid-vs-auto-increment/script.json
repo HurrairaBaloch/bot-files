@@ -1,0 +1,54 @@
+[
+ {
+  "id": "hook",
+  "n": "Your orders table needs an id. Auto-increment? One, two, three? Safe, right? Wrong. Those numbers leak your sales, and they clash the day two databases merge."
+ },
+ {
+  "id": "agenda",
+  "n": "By the end you'll know three things. One: why counting ids leak and clash. Two: why random UUIDs slow your index. Three: which id to pick today."
+ },
+ {
+  "id": "leak",
+  "n": "Meet ShopLane, a small online store, and its orders table. Every new order takes the next number. On Monday a customer places order 1040. On the next Monday they order again and get order 1900. Subtract, and anyone can tell you sold about 860 orders that week. Your competitor can do this math too. Worse, the order link ends in 1040, so a curious user tries 1041, then 1042. If one endpoint forgets an access check, that is someone else's order."
+ },
+ {
+  "id": "merge",
+  "n": "Now ShopLane buys a rival store. Both databases started counting at one, so both have an order 500. Merge the tables, and the primary keys collide. Shards have the same problem. Two servers counting on their own will hand out the same number, unless something coordinates them. RFC 9562 calls that kind of coordination a burden."
+ },
+ {
+  "id": "guid",
+  "n": "So we want an id that nobody has to coordinate. That is a UUID, a 128-bit value, usually written as 36 characters of hex and dashes. And GUID? It is the same thing. RFC 9562, the current UUID standard, says UUIDs are also known as GUIDs. GUID is simply the name you see in Microsoft tools."
+ },
+ {
+  "id": "v4",
+  "n": "The classic pick is UUID version 4. It has 122 random bits. Every server makes its own ids, collisions are so unlikely that you can ignore them, and an id tells nobody how many orders came before it. Switch the orders table to a version 4 default, and the leak and the merge clash are both gone."
+ },
+ {
+  "id": "split",
+  "n": "But there is a catch. Your primary key lives in a B-tree index, kept in sorted order. Random ids land on random pages. A full page has to split in two, and the very next insert hits some other page far away. RFC 9562 itself says version 4 has poor database index locality, and the effect on B-trees can be dramatic. Your database keeps pulling cold pages into memory instead of writing to one hot page at the end."
+ },
+ {
+  "id": "v7",
+  "n": "The fix is UUID version 7, defined in the same RFC. The first 48 bits are a Unix timestamp in milliseconds. The remaining bits are mostly random. So new ids sort in time order, and every insert lands near the end of the index, just like auto-increment did. No coordination, and no counter to subtract. The RFC says this locality difference can be one order of magnitude or more. Postgres 18 even ships a built-in uuidv7 function."
+ },
+ {
+  "id": "trade",
+  "n": "One honest trade-off. A version 7 id reveals when the row was created. For orders that is usually fine. But the RFC is clear: never treat any UUID as a secret or an access token. Always check permissions. And if a link must never reveal time, show the public a separate random id, and keep version 7 as the internal key. If this is clearing up your ids, hit like and subscribe."
+ },
+ {
+  "id": "size",
+  "n": "There is one more cost to know. In Postgres, a bigint takes 8 bytes, and a uuid takes 16. Every index on that key, and every foreign key that points at it, carries those extra bytes. So store it in the native uuid type, never as a 36 character string. In MySQL, convert it to 16 binary bytes with UUID_TO_BIN."
+ },
+ {
+  "id": "ulid",
+  "n": "What about ULID? Same idea, from a community spec. 48 bits of millisecond time, plus 80 random bits, 128 bits in total, written as 26 characters in Crockford base 32, so it even sorts as plain text. CUID2 goes the other way. It hashes everything, so the id reveals nothing, not even the time, and it is not meant to sort. Use it for public ids, not for index speed."
+ },
+ {
+  "id": "recap",
+  "n": "Quick recap. Auto-increment is fast and ordered, but it leaks your count and clashes on merge. Version 4 fixes both, but it scatters your index. Version 7 keeps the order and drops the leak. ULID is the same idea as text. CUID2 hides everything, but it will not sort. For ShopLane's orders table, the answer is UUID version 7."
+ },
+ {
+  "id": "outro",
+  "n": "So next time you create a table, don't count and don't scatter. Pick a time-ordered id. If you want the next deep dive, subscribe, so you never miss one."
+ }
+]

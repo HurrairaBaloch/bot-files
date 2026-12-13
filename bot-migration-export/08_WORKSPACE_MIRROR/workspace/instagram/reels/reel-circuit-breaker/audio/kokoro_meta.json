@@ -1,0 +1,752 @@
+{
+"engine": "kokoro-onnx (Kokoro-82M v1.0)",
+"voice": "af_heart",
+"speed": 0.82,
+"texts": [
+"Your interviewer asks: one slow dependency freezes every caller.",
+"How do you stop the cascade?",
+"That's the classic circuit breaker interview question.",
+"The common wrong answer: just keep retrying the slow service.",
+"Each call holds a thread, waiting on a timeout.",
+"The caller runs out of threads, and its own callers fail too.",
+"The right answer: wrap the call in a circuit breaker.",
+"In the closed state, calls flow through and the breaker counts failures.",
+"Too many failures, and it trips open. Calls fail fast with a fallback.",
+"After a cool-down, it goes half-open and lets one trial call through.",
+"If the trial fails, it opens again. If it works, it closes.",
+"Recap: retries pile up. A breaker fails fast, then probes.",
+"Comment how you would answer it.",
+"Timeout, trip, wait, probe, recover. How would you answer?"
+],
+"files": [
+"kseg_00_hook.wav",
+"kseg_01_q.wav",
+"kseg_02_kw.wav",
+"kseg_03_wrong.wav",
+"kseg_04_pile.wav",
+"kseg_05_cascade.wav",
+"kseg_06_right.wav",
+"kseg_07_closed.wav",
+"kseg_08_open.wav",
+"kseg_09_half.wav",
+"kseg_10_recover.wav",
+"kseg_11_recap.wav",
+"kseg_12_cta.wav",
+"kseg_13_loop.wav"
+],
+"words": [
+[
+{
+"w": "Your",
+"s": 0.0,
+"e": 0.18
+},
+{
+"w": "interviewer",
+"s": 0.18,
+"e": 0.56
+},
+{
+"w": "asks:",
+"s": 0.56,
+"e": 1.14
+},
+{
+"w": "one",
+"s": 1.14,
+"e": 1.98
+},
+{
+"w": "slow",
+"s": 1.98,
+"e": 2.4
+},
+{
+"w": "dependency",
+"s": 2.4,
+"e": 3.06
+},
+{
+"w": "freezes",
+"s": 3.06,
+"e": 3.62
+},
+{
+"w": "every",
+"s": 3.62,
+"e": 4.06
+},
+{
+"w": "caller.",
+"s": 4.06,
+"e": 4.42
+}
+],
+[
+{
+"w": "How",
+"s": 0.0,
+"e": 0.18
+},
+{
+"w": "do",
+"s": 0.18,
+"e": 0.3
+},
+{
+"w": "you",
+"s": 0.3,
+"e": 0.42
+},
+{
+"w": "stop",
+"s": 0.42,
+"e": 0.68
+},
+{
+"w": "the",
+"s": 0.68,
+"e": 0.86
+},
+{
+"w": "cascade?",
+"s": 0.86,
+"e": 1.26
+}
+],
+[
+{
+"w": "That's",
+"s": 0.0,
+"e": 0.38
+},
+{
+"w": "the",
+"s": 0.38,
+"e": 0.52
+},
+{
+"w": "classic",
+"s": 0.52,
+"e": 0.94
+},
+{
+"w": "circuit",
+"s": 0.94,
+"e": 1.28
+},
+{
+"w": "breaker",
+"s": 1.28,
+"e": 1.72
+},
+{
+"w": "interview",
+"s": 1.72,
+"e": 2.1
+},
+{
+"w": "question.",
+"s": 2.1,
+"e": 2.64
+}
+],
+[
+{
+"w": "The",
+"s": 0.0,
+"e": 0.16
+},
+{
+"w": "common",
+"s": 0.16,
+"e": 0.48
+},
+{
+"w": "wrong",
+"s": 0.48,
+"e": 0.74
+},
+{
+"w": "answer:",
+"s": 0.74,
+"e": 1.24
+},
+{
+"w": "just",
+"s": 1.8,
+"e": 1.98
+},
+{
+"w": "keep",
+"s": 1.98,
+"e": 2.28
+},
+{
+"w": "retrying",
+"s": 2.28,
+"e": 2.82
+},
+{
+"w": "the",
+"s": 2.82,
+"e": 3.04
+},
+{
+"w": "slow",
+"s": 3.04,
+"e": 3.28
+},
+{
+"w": "service.",
+"s": 3.28,
+"e": 3.72
+}
+],
+[
+{
+"w": "Each",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "call",
+"s": 0.22,
+"e": 0.52
+},
+{
+"w": "holds",
+"s": 0.52,
+"e": 0.84
+},
+{
+"w": "a",
+"s": 0.84,
+"e": 1.0
+},
+{
+"w": "thread,",
+"s": 1.0,
+"e": 1.34
+},
+{
+"w": "waiting",
+"s": 1.72,
+"e": 2.04
+},
+{
+"w": "on",
+"s": 2.04,
+"e": 2.26
+},
+{
+"w": "a",
+"s": 2.26,
+"e": 2.34
+},
+{
+"w": "timeout.",
+"s": 2.34,
+"e": 2.64
+}
+],
+[
+{
+"w": "The",
+"s": 0.0,
+"e": 0.16
+},
+{
+"w": "caller",
+"s": 0.16,
+"e": 0.52
+},
+{
+"w": "runs",
+"s": 0.52,
+"e": 0.86
+},
+{
+"w": "out",
+"s": 0.86,
+"e": 1.06
+},
+{
+"w": "of",
+"s": 1.06,
+"e": 1.16
+},
+{
+"w": "threads,",
+"s": 1.16,
+"e": 1.48
+},
+{
+"w": "and",
+"s": 2.02,
+"e": 2.08
+},
+{
+"w": "its",
+"s": 2.08,
+"e": 2.2
+},
+{
+"w": "own",
+"s": 2.2,
+"e": 2.44
+},
+{
+"w": "callers",
+"s": 2.44,
+"e": 2.84
+},
+{
+"w": "fail",
+"s": 2.84,
+"e": 3.1
+},
+{
+"w": "too.",
+"s": 3.1,
+"e": 3.48
+}
+],
+[
+{
+"w": "The",
+"s": 0.0,
+"e": 0.14
+},
+{
+"w": "right",
+"s": 0.14,
+"e": 0.36
+},
+{
+"w": "answer:",
+"s": 0.36,
+"e": 0.84
+},
+{
+"w": "wrap",
+"s": 1.44,
+"e": 1.56
+},
+{
+"w": "the",
+"s": 1.56,
+"e": 1.76
+},
+{
+"w": "call",
+"s": 1.76,
+"e": 2.0
+},
+{
+"w": "in",
+"s": 2.0,
+"e": 2.18
+},
+{
+"w": "a",
+"s": 2.18,
+"e": 2.32
+},
+{
+"w": "circuit",
+"s": 2.32,
+"e": 2.54
+},
+{
+"w": "breaker.",
+"s": 2.54,
+"e": 2.92
+}
+],
+[
+{
+"w": "In",
+"s": 0.0,
+"e": 0.14
+},
+{
+"w": "the",
+"s": 0.14,
+"e": 0.26
+},
+{
+"w": "closed",
+"s": 0.26,
+"e": 0.5
+},
+{
+"w": "state,",
+"s": 0.5,
+"e": 1.0
+},
+{
+"w": "calls",
+"s": 1.5,
+"e": 1.64
+},
+{
+"w": "flow",
+"s": 1.64,
+"e": 1.9
+},
+{
+"w": "through",
+"s": 1.9,
+"e": 2.26
+},
+{
+"w": "and",
+"s": 2.26,
+"e": 2.58
+},
+{
+"w": "the",
+"s": 2.58,
+"e": 2.7
+},
+{
+"w": "breaker",
+"s": 2.7,
+"e": 3.0
+},
+{
+"w": "counts",
+"s": 3.0,
+"e": 3.44
+},
+{
+"w": "failures.",
+"s": 3.44,
+"e": 3.8
+}
+],
+[
+{
+"w": "Too",
+"s": 0.0,
+"e": 0.16
+},
+{
+"w": "many",
+"s": 0.16,
+"e": 0.36
+},
+{
+"w": "failures,",
+"s": 0.36,
+"e": 0.9
+},
+{
+"w": "and",
+"s": 0.9,
+"e": 1.32
+},
+{
+"w": "it",
+"s": 1.32,
+"e": 1.42
+},
+{
+"w": "trips",
+"s": 1.42,
+"e": 1.64
+},
+{
+"w": "open.",
+"s": 1.64,
+"e": 2.08
+},
+{
+"w": "Calls",
+"s": 2.08,
+"e": 3.0
+},
+{
+"w": "fail",
+"s": 3.0,
+"e": 3.34
+},
+{
+"w": "fast",
+"s": 3.34,
+"e": 3.8
+},
+{
+"w": "with",
+"s": 3.8,
+"e": 4.02
+},
+{
+"w": "a",
+"s": 4.02,
+"e": 4.14
+},
+{
+"w": "fallback.",
+"s": 4.14,
+"e": 4.7
+}
+],
+[
+{
+"w": "After",
+"s": 0.0,
+"e": 0.34
+},
+{
+"w": "a",
+"s": 0.34,
+"e": 0.5
+},
+{
+"w": "cool-down,",
+"s": 0.5,
+"e": 1.04
+},
+{
+"w": "it",
+"s": 1.46,
+"e": 1.58
+},
+{
+"w": "goes",
+"s": 1.58,
+"e": 1.76
+},
+{
+"w": "half-open",
+"s": 1.76,
+"e": 2.48
+},
+{
+"w": "and",
+"s": 2.48,
+"e": 2.94
+},
+{
+"w": "lets",
+"s": 2.94,
+"e": 3.12
+},
+{
+"w": "one",
+"s": 3.12,
+"e": 3.42
+},
+{
+"w": "trial",
+"s": 3.42,
+"e": 3.8
+},
+{
+"w": "call",
+"s": 3.8,
+"e": 4.08
+},
+{
+"w": "through.",
+"s": 4.08,
+"e": 4.42
+}
+],
+[
+{
+"w": "If",
+"s": 0.0,
+"e": 0.16
+},
+{
+"w": "the",
+"s": 0.16,
+"e": 0.3
+},
+{
+"w": "trial",
+"s": 0.3,
+"e": 0.64
+},
+{
+"w": "fails,",
+"s": 0.64,
+"e": 1.04
+},
+{
+"w": "it",
+"s": 1.3,
+"e": 1.38
+},
+{
+"w": "opens",
+"s": 1.38,
+"e": 1.68
+},
+{
+"w": "again.",
+"s": 1.68,
+"e": 2.06
+},
+{
+"w": "If",
+"s": 2.68,
+"e": 2.78
+},
+{
+"w": "it",
+"s": 2.78,
+"e": 2.9
+},
+{
+"w": "works,",
+"s": 2.9,
+"e": 3.12
+},
+{
+"w": "it",
+"s": 3.24,
+"e": 3.34
+},
+{
+"w": "closes.",
+"s": 3.34,
+"e": 3.64
+}
+],
+[
+{
+"w": "Recap:",
+"s": 0.0,
+"e": 0.58
+},
+{
+"w": "retries",
+"s": 0.58,
+"e": 1.14
+},
+{
+"w": "pile",
+"s": 1.14,
+"e": 1.44
+},
+{
+"w": "up.",
+"s": 1.44,
+"e": 1.84
+},
+{
+"w": "A",
+"s": 2.3,
+"e": 2.36
+},
+{
+"w": "breaker",
+"s": 2.36,
+"e": 2.68
+},
+{
+"w": "fails",
+"s": 2.68,
+"e": 3.1
+},
+{
+"w": "fast,",
+"s": 3.1,
+"e": 3.46
+},
+{
+"w": "then",
+"s": 3.46,
+"e": 3.82
+},
+{
+"w": "probes.",
+"s": 3.82,
+"e": 4.16
+}
+],
+[
+{
+"w": "Comment",
+"s": 0.0,
+"e": 0.42
+},
+{
+"w": "how",
+"s": 0.42,
+"e": 0.84
+},
+{
+"w": "you",
+"s": 0.84,
+"e": 1.02
+},
+{
+"w": "would",
+"s": 1.02,
+"e": 1.12
+},
+{
+"w": "answer",
+"s": 1.12,
+"e": 1.46
+},
+{
+"w": "it.",
+"s": 1.46,
+"e": 1.76
+}
+],
+[
+{
+"w": "Timeout,",
+"s": 0.0,
+"e": 0.54
+},
+{
+"w": "trip,",
+"s": 0.54,
+"e": 0.82
+},
+{
+"w": "wait,",
+"s": 1.06,
+"e": 1.3
+},
+{
+"w": "probe,",
+"s": 1.4,
+"e": 1.7
+},
+{
+"w": "recover.",
+"s": 1.86,
+"e": 2.18
+},
+{
+"w": "How",
+"s": 2.84,
+"e": 2.94
+},
+{
+"w": "would",
+"s": 2.94,
+"e": 3.1
+},
+{
+"w": "you",
+"s": 3.1,
+"e": 3.2
+},
+{
+"w": "answer?",
+"s": 3.2,
+"e": 3.48
+}
+]
+]
+}

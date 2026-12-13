@@ -1,0 +1,7 @@
+MAIN (title.py 98 w/ cover "HTTP PUT VS PATCH"; 100 without): Put vs Patch REST API: 1 Field Wipe Bug
+ALT1 (80): Put vs Patch: 1 Field Wipe Deleted the User Name
+ALT2 (80): Put Request Wiped the Name? Use Patch for 1 Field
+ALT3 (66): PUT vs PATCH: Why One Field Wipe Deleted a Name
+ALT4 (48): PUT vs PATCH REST API: One Field Wipe Bug
+ALT5 (48): HTTP PUT vs PATCH: Updating One Field Wipes the Rest
+Picked MAIN: opens on autocomplete "put vs patch rest api", carries figure 1, 39 chars (subject survives mobile ~40), ≤2 ALL-CAPS.

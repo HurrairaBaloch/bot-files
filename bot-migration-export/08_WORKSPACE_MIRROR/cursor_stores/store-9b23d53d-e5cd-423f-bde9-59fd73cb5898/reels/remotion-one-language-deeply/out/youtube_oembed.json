@@ -1,0 +1,15 @@
+{
+  "title": "Vibe Coding Bugs: 5 Mistakes AI Agents Ship to Prod",
+  "author_name": "ByteCode Media",
+  "author_url": "https://www.youtube.com/@bytecodemedia",
+  "type": "video",
+  "height": 113,
+  "width": 200,
+  "version": "1.0",
+  "provider_name": "YouTube",
+  "provider_url": "https://www.youtube.com/",
+  "thumbnail_height": 360,
+  "thumbnail_width": 480,
+  "thumbnail_url": "https://i.ytimg.com/vi/NS1a8GLcyao/hqdefault.jpg",
+  "html": "<iframe width=\"200\" height=\"113\" src=\"https://www.youtube.com/embed/NS1a8GLcyao?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen title=\"Vibe Coding Bugs: 5 Mistakes AI Agents Ship to Prod\"></iframe>"
+}

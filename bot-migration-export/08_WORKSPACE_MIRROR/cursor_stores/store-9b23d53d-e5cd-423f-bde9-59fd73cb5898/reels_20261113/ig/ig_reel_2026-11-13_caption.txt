@@ -1,0 +1,13 @@
+Your cache is full. Which item gets kicked out? 🧠
+
+An LRU cache evicts the least recently used item:
+• A hash map finds any item in O(1)
+• A doubly linked list keeps the order, newest at the front
+• Every read moves an item to the front, and a full cache drops the back
+One big table scan can push all your hot data out. MySQL's InnoDB inserts new pages at the midpoint of its list so a scan can't flush the hot ones.
+
+Redis has an allkeys-lru eviction policy, and Python ships functools.lru_cache (default maxsize=128).
+
+What would you cache first? Comment below 👇 and follow for more.
+
+#lrucache #caching #datastructures #systemdesign #softwareengineering #backend #programming #coding #developer #bytecodemedia

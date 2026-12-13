@@ -1,0 +1,11 @@
+0:00 Why 1, 2, 3 is the wrong default
+0:23 Auto-increment ids leak your order count
+0:55 Merges and shards: duplicate keys
+1:18 UUID vs GUID: the same thing
+1:42 UUID vs INT: UUID v4, random ids
+2:04 Why random UUIDs split B-tree pages
+2:35 UUID v4 vs v7: time-ordered ids
+3:09 v7 trade-off: it reveals creation time
+3:35 Storage: bigint vs uuid vs text
+3:58 ULID and CUID2
+4:22 Recap: which id to pick

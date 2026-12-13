@@ -1,0 +1,77 @@
+{
+  "file": "01_references\\instagram\\01_DfjBOFeoqG2.mp4",
+  "duration_s": 34.11,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "video_codec": "vp9",
+  "audio_codec": "aac",
+  "size_mb": 6.15,
+  "meta": {
+    "title": "Video by adilet.fndr",
+    "description": "Fable 5.2 just dropped, and for the next 3 days every video model on Higgsfield MCP is free and unlimited for new users.\n\nCommercials, cinematic scenes, UGC ads, anime, hypermotion, all made right inside Claude. Connect Higgsfield MCP once (Settings, Connectors, add a custom connector, paste the link) and just tell Claude what video you want.\n\nComment FABLE and I’ll send you the setup link 👇\n\n@higgsfield.ai #HiggsfieldCreator #Claude #AIvideo #Fable52",
+    "uploader": "Adilet",
+    "channel": "adilet.fndr",
+    "view_count": null,
+    "like_count": 5819,
+    "tags": null,
+    "webpage_url": "https://www.instagram.com/reel/DfjBOFeoqG2/"
+  },
+  "transcript": {
+    "language": "en",
+    "words": 107,
+    "segments": 6
+  },
+  "scene_count": 12,
+  "avg_shot_len_s": 2.84,
+  "scenes": [
+    [
+      0.0,
+      2.47
+    ],
+    [
+      2.47,
+      5.13
+    ],
+    [
+      5.13,
+      9.1
+    ],
+    [
+      9.1,
+      12.33
+    ],
+    [
+      12.33,
+      14.13
+    ],
+    [
+      14.13,
+      15.43
+    ],
+    [
+      15.43,
+      16.53
+    ],
+    [
+      16.53,
+      18.0
+    ],
+    [
+      18.0,
+      20.13
+    ],
+    [
+      20.13,
+      22.03
+    ],
+    [
+      22.03,
+      30.8
+    ],
+    [
+      30.8,
+      34.1
+    ]
+  ]
+}

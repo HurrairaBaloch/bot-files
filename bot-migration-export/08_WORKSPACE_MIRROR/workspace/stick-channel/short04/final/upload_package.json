@@ -1,0 +1,45 @@
+{
+  "channel": "MindStick Animated (@mindstickanimated) only",
+  "channel_id": "UCOMMY4iwu4Mteb-V9QttaJA",
+  "scheduled_for": "2026-11-30T12:00:00+05:00",
+  "video": "/workspace/stick-channel/short04/final/mindstick_short04_closer_than_it_looks.mp4",
+  "sha256": "ffba5bc3b7083a1a500200c9594c816789cc429cb0e95878b3949ebe1b8dab3c",
+  "title": "The Top Is Closer Than It Looks #shorts",
+  "description": "It looks too far. A stick figure climbs a long staircase toward a dead-end wall. Sixteen steps later the top still is not in sight. Tired, they almost quit. Then they look again: a gold-lit door is only three steps around the corner.\nThe top is closer than it looks. Take the next step.\n\n#shorts #keepgoing #motivation #mindset #dontquit",
+  "tags": [
+    "the top is closer than it looks",
+    "you're closer than you think",
+    "keep climbing",
+    "don't quit",
+    "keep going",
+    "motivation",
+    "mindset",
+    "self improvement",
+    "never give up",
+    "almost there",
+    "stickman animation",
+    "stick figure animation",
+    "stick figure story",
+    "motivational shorts",
+    "animated motivation",
+    "take the next step",
+    "don't stop now",
+    "perseverance",
+    "it looks too far",
+    "MindStick Animated"
+  ],
+  "settings": {
+    "visibility": "Public",
+    "made_for_kids": false,
+    "category": "Education",
+    "license": "Standard YouTube License",
+    "language": "English"
+  },
+  "pinned_comment": "The top is closer than it looks. Take the next step.",
+  "thumbnails": [
+    "final/thumb_1080x1920.jpg",
+    "final/thumb_1280x720.jpg"
+  ],
+  "thumbnail_note": "Custom thumbnail needs phone verification (not enabled); skip at upload. Wording matches the on-screen hook (IT LOOKS TOO FAR. / KEEP CLIMBING.).",
+  "notes": "Candidate render. Fresh numpy score in scripts/build_short04_audio.py (D minor, 100 BPM, not a reuse of #01–#03 stems). Do not upload until Waqas confirms after tech expert QC/APPROVE of this exact sha256."
+}

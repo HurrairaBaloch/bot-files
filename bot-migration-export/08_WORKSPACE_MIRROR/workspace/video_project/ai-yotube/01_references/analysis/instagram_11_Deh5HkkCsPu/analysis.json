@@ -1,0 +1,45 @@
+{
+  "file": "01_references\\instagram\\11_Deh5HkkCsPu.mp4",
+  "duration_s": 39.02,
+  "width": 1080,
+  "height": 1920,
+  "fps": 60.0,
+  "video_codec": "vp9",
+  "audio_codec": "aac",
+  "size_mb": 5.2,
+  "meta": {
+    "title": "Video by medbouhezza",
+    "description": null,
+    "uploader": "Mohamed L.BOUHEZZA | Software Engineering",
+    "channel": "medbouhezza",
+    "view_count": null,
+    "like_count": 7362,
+    "tags": null,
+    "webpage_url": "https://www.instagram.com/reel/Deh5HkkCsPu/"
+  },
+  "transcript": {
+    "language": "en",
+    "words": 122,
+    "segments": 20
+  },
+  "scene_count": 4,
+  "avg_shot_len_s": 9.76,
+  "scenes": [
+    [
+      0.0,
+      4.62
+    ],
+    [
+      4.62,
+      5.78
+    ],
+    [
+      5.78,
+      28.9
+    ],
+    [
+      28.9,
+      39.0
+    ]
+  ]
+}

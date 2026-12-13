@@ -1,0 +1,5 @@
+[{"formula":"negative_contrast","text":"Your API calls look fine, yet three out of four fail. Why?"},
+ {"formula":"outcome_preview","text":"Watch your app get 429 three times in a row. Why?"},
+ {"formula":"specific_problem","text":"Your app retried a 429 instantly and failed again. Why?"},
+ {"formula":"curiosity_gap","text":"Your four API calls got one 200 and three 429s. What happened?"},
+ {"formula":"stakes_address","text":"Your retry loop keeps hitting 429 Too Many Requests. Why?"}]

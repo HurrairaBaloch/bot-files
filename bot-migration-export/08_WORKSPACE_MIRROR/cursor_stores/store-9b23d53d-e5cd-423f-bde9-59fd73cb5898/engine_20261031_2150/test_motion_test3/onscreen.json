@@ -1,0 +1,2 @@
+{"frame0":["Why is this SQL so slow?","Buy a bigger server"],"frame0_broken_output":"'Buy a bigger server' card struck out, swapped to 'Add an index'; SQL query: 5.0 s","payoff":{"t":3.5,"text":"Add an index"},
+"all":["Why is this SQL so slow?","It reads every single row","An index is a tree","One line adds the index","Then put a cache in front","Five seconds to 2 ms","Index it, then cache it","CREATE INDEX idx_email","HIT","MISS","2 ms"]}

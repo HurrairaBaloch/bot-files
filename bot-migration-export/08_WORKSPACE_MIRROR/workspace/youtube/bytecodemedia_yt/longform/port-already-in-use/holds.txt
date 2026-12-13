@@ -1,0 +1,7 @@
+hold_scan: /workspace/youtube/bytecodemedia_yt/longform/port-already-in-use/video.mp4
+method: ffmpeg crop=1920:900:0:150 (y150-1050, caption excluded), scale 240x112 gray, 60fps; frame counts as changed when >0.3% of pixels differ by >12/255 from the span's first frame
+frames 20100, duration 335.00s
+static spans > 2.0s:
+  5:07.60 - 5:10.18  2.58s
+count >2s: 1; count >3s: 0
+MAX content hold: 2.58s at 5:07.60

@@ -1,0 +1,25 @@
+{
+ "frame0": [
+  "Instant \u2192 41 s.",
+  "Why?",
+  "API \u00b7 GET /search",
+  "users: 1,000 0.04 s",
+  "users: 1,000,000 41.2 s",
+  "for u in users: for v in users: # O(n\u00b2)"
+ ],
+ "frame0_broken_output": "API GET /search panel: 1,000 users 0.04 s vs 1,000,000 users 41.2 s (red), nested loop O(n^2) in red; red hourglass; shakes at 1.4s",
+ "payoff": {
+  "t": 1.4,
+  "text": "41.2 s red row + nested O(n\u00b2) loop visible from frame 0 under 'Instant \u2192 41 s. Why?'"
+ },
+ "all": [
+  "6 ideas, one map",
+  "Big-O",
+  "Recursion",
+  "Hash table",
+  "Trees & graphs",
+  "Stack vs heap",
+  "Concurrency",
+  "Learn all six"
+ ]
+}

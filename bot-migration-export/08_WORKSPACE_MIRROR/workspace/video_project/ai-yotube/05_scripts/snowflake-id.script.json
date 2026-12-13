@@ -1,0 +1,53 @@
+{
+  "id": "snowflake-id",
+  "title": "Snowflake IDs",
+  "category": "SYSTEM DESIGN",
+  "short": "SNOWFLAKE IDS",
+  "theme": "lime",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "gap_s": 0.25,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "*Snowflake* makes *4 million* IDs a second. No *database*."
+    },
+    {
+      "id": "problem",
+      "text": "Every tweet needs a *unique* ID. One *auto-increment* counter means every server waits on *one* database. If it dies, *nobody* can post."
+    },
+    {
+      "id": "uuid",
+      "text": "Random *UUIDs* skip the counter. But they're *128* bits, and random keys scatter inserts all over your *index*."
+    },
+    {
+      "id": "bits",
+      "text": "Snowflake fits in *64* bits. *41* bits of *time*, *10* bits of *machine* ID, and *12* bits of *sequence*."
+    },
+    {
+      "id": "math",
+      "text": "That's about *69 years* of milliseconds, *1,024* machines, and *4,096* IDs per millisecond on each."
+    },
+    {
+      "id": "sorted",
+      "text": "Time comes first, so newer IDs are *bigger*. You can read a tweet's *timestamp* straight from its ID."
+    },
+    {
+      "id": "twist",
+      "text": "But here's the *catch*. If a server's *clock* jumps backwards, it could repeat an ID. So Snowflake *refuses* to make IDs until time catches up."
+    },
+    {
+      "id": "real",
+      "text": "*Discord* uses Snowflakes for every *message*. *Instagram* built its own inside *Postgres*: 41 bits of time, 13 for the *shard*, 10 for the sequence.",
+      "speak": "Discord uses Snowflakes for every message. Instagram built its own inside Postgres: 41 bits of time, 13 for the shard, 10 for the sequence."
+    },
+    {
+      "id": "recap",
+      "text": "*Time* first. Then the *machine*. Then a *sequence*. All in *64* bits."
+    },
+    {
+      "id": "cta",
+      "text": "Snowflake or UUID? *Comment* below, and *follow* for more."
+    }
+  ]
+}

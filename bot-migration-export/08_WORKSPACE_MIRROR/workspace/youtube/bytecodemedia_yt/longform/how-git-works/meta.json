@@ -1,0 +1,40 @@
+{
+ "topic": "How Git works (commits as snapshots, SHA-1 40-character hashes and the SHA-256 transition, HEAD, branches as pointers / 41-byte loose ref, merge vs rebase, never rebase shared history, fetch vs pull, push rejected when remote is ahead, 4-step interview answer)",
+ "slug": "how-git-works",
+ "title": "Git Explained: A Branch Can Be a 41-Byte File",
+ "playlist": "Coding Interview Prep",
+ "category": "Education",
+ "language": "English",
+ "made_for_kids": false,
+ "altered_content": "No",
+ "publish_request": "Waqas via tech expert 2026-11-25 23:51 PKT: build 'How Git works' 3-4 min long video for review. Hold lifted for this one video only. Do not upload until APPROVE for the exact sha.",
+ "end_screen": {
+  "start": "3:17.0 (last 20 s)",
+  "elements": [
+   "mZkSLPXnrAw",
+   "MNZFiYtF2CQ",
+   "subscribe"
+  ]
+ },
+ "pipeline": {
+  "project": "/workspace/video_project/ai-yotube",
+  "script_json": "05_scripts/how-git-works-long.script.json",
+  "composition": "HowGitWorksLong",
+  "entry": "04_projects/remotion-studio/src/videos/how-git-works-long/entry.ts",
+  "voice": "edge-tts en-US-AndrewNeural +8%",
+  "style": "bright whiteboard doodle (cool mint paper + teal accent), same system as Rate Limiting with a different theme"
+ },
+ "video": {
+  "file": "how-git-works.mp4",
+  "sha256": "53a7c78b602a832acd8f58f778ba9393c337160ec15c37e0fd7e609f6a069539",
+  "duration_s": 217.0,
+  "duration": "3:37.0",
+  "frames": 6509,
+  "resolution": "1920x1080",
+  "fps": 30,
+  "loudness": "-14.0 LUFS integrated, true peak -1.4 dBFS",
+  "codec": "H.264 yuv420p + AAC 48 kHz"
+ },
+ "thumbnail": "thumbnail.png (1280x720; shocked developer photo (AI-generated) + text HOW GIT WORKS / 41 BYTES / BRANCH?!)",
+ "status": "Built 2026-11-26 PKT for tech expert review. Not uploaded."
+}

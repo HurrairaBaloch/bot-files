@@ -1,0 +1,11 @@
+{
+  "video": "/workspace/stick-channel/short09/final/mindstick_short09_just_light_the_next_step.mp4",
+  "sha256": "8b74c2d57a35d90159141aaafe8cd88407a465159ab819c5b38f137027ae1fa6",
+  "title": "Just Light the Next Step #shorts",
+  "score": 87,
+  "decision": "approve",
+  "reviewer": "tech expert",
+  "reviewed_at": "2026-12-06T18:50:00+05:00",
+  "window": "2026-12-07 12:00 PKT sharp, only after Waqas's go-ahead",
+  "notes": "Lean QC: sha match, -14.0 LUFS, -3.8 dBTP, frame tile reviewed. Bigger figure and strong fog layers are fixed; lantern payoff reads clearly. Future: the rock is hard to see in fog before stumbles 1-2. Any rebuild voids this approval."
+}

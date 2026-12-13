@@ -1,0 +1,9 @@
+[hook] 0.00-4.76s  Your cache key changed once, and your HashMap lost the entry. Why?
+[demo] 4.76-8.64s  Run it: get prints null, yet size still says 1.
+[analogy] 8.64-17.11s  Like a library shelving books by first letter. Rename Apple to Zebra, then search under Z. It's still under A.
+[how1] 17.11-23.25s  Put uses the key's hash code to pick a bucket. A list's hash comes from its contents.
+[how2] 23.25-30.70s  Adding b changes the hash. Get searches with the new hash, misses the old entry, and returns null.
+[fix] 30.70-39.19s  The fix: never change a key after put. Use immutable keys, like String or List of. Now get finds Ana.
+[summary] 39.19-44.98s  Mutable key: the hash moves and the entry hides. Immutable key: get works.
+[cta] 44.98-51.77s  Send this to the Java dev who edits map keys. Which key is safe: a list, or a String?
+[loop] 51.77-54.27s  Still editing keys after put?

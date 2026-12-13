@@ -1,0 +1,44 @@
+{
+ "rule": "Safe zone (user, 2026-09-26, top heading was cut off): all text inside SAFE_TOP/SAFE_BOTTOM/SAFE_SIDE",
+ "limits": {
+  "SAFE_TOP": 400,
+  "SAFE_BOTTOM": 380,
+  "bottom_y": 1540,
+  "SAFE_SIDE": 70,
+  "SAFE_RIGHT_LOWER": 140,
+  "right_lower_x": 940,
+  "SAFE_HEAD_TOP": 420,
+  "SAFE_HEAD_BOTTOM": 1500,
+  "SAFE_PAD": 20
+ },
+ "frames_checked": 1766,
+ "text_boxes_checked": 12120,
+ "extremes_on_screen": {
+  "top": 470.0,
+  "bottom": 1510.0,
+  "left": 90.0,
+  "right": 920.0,
+  "right_lower": 910.0,
+  "head_top": null,
+  "head_bottom": null
+ },
+ "violations": [],
+ "result": "PASS",
+ "cover": {
+  "result": "PASS",
+  "violations": [],
+  "title_width_frac": 0.807,
+  "rule": "text inside 4:5 crop (y 345..1575, x 70..1010), title >= 50% of the width",
+  "text_top": 832,
+  "text_bottom": 1521,
+  "crop_4x5": [
+   285,
+   1635
+  ],
+  "crop_3x4": [
+   240,
+   1680
+  ],
+  "margin": 60
+ }
+}

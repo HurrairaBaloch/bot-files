@@ -1,0 +1,54 @@
+{
+ "date": "2026-11-04",
+ "status": "APPROVED",
+ "proposed_at": "2026-11-03 18:14 PKT",
+ "proposed_to": "tech expert",
+ "slots": {
+  "ig_10:00": {
+   "type": "Big VS (concrete X vs Y with verdict on cover)",
+   "bank_rank": 15,
+   "title": "URL vs URI vs URN: which word is actually right?",
+   "line": "Running scenario: a dev writes 'the API URI' in docs and a reviewer says 'that's a URL'. Who is right? Per RFC 3986 every URL is a URI, but not every URI is a URL: a URL says where to find something (https://...), a URN only names it (urn:isbn:0451450523). Cover verdict: 'Every URL is a URI.' Facts only from RFC 3986 / RFC 8141, no numbers.",
+   "dup_check": "clear (checked 350 past Reel/Short items + rotation-log + PUBLISHED + shorts_queue/shorts_original); 0 hits for URI/URN. Flag: 'What happens when you type a URL' (Reel 2026-10-03, Short #05, teaser #30) and FB 'click a link' (10-30) are about the network trip (DNS/server); this is naming, no network flow.",
+   "approved": true,
+   "status": "APPROVED",
+   "theme_pref": "web-coral (tinted coral, web cat; bg dE 81.7 vs FB slot's network-teal, 94.9 vs prev IG ai-purple; else cloud-sky). Not network-teal/ai-purple/career-amber.",
+   "approved_by": "tech expert",
+   "approved_at": "2026-11-03 18:20 PKT",
+   "theme": "web-coral",
+   "cover": "Every URL is a URI.",
+   "accuracy_notes": "RFC 3986: a URI can be a locator, a name, or both; URN = URI that names without saying where to fetch (urn:isbn:0451450523). Do NOT claim URNs are widely used on the web today. One line: modern specs (WHATWG) just say 'URL' for web addresses -> in docs, 'URL' is fine for anything you can fetch."
+  },
+  "fb_10:30": {
+   "type": "new",
+   "bank_rank": 35,
+   "title": "Is your password already leaked?",
+   "line": "NEW Reel (SWAP from UUID cross-post by tech expert): check if your password is in a known breach, how k-anonymity checks work without sending the password, what to do. Any stat needs a named source.",
+   "approved": true,
+   "status": "APPROVED",
+   "approved_by": "tech expert",
+   "approved_at": "2026-11-03 18:20 PKT",
+   "theme_pref": "clear deltaE vs web-coral; not security-navy (Nov 3 FB) or prev 3 themes",
+   "swap_reason": "Cross-posts are an extra and never replace the daily new Reel (both feed YouTube 15:00); FB cross-posts paused (Oct 31 Linux re-post 0.46x < 0.5x health stop, 2/2 window)."
+  }
+ },
+ "crosspost_considered": {
+  "used": "none (tech expert SWAP 2026-11-03: FB cross-posts paused; UUID stays top FB candidate, re-propose as EXTRA post at a separate time, earliest 2026-11-08)",
+  "not_used": {
+   "remotion-pilot-click-a-link (FB 10-30, 3.38x) -> IG": "qualifies on views but 8.2% 3s hold / 1.5s avg watch (reach came from distribution), 30s clip below 35-55s gate, pre-presentation-rules opener; and IG slot rule favours X-vs-Y. Available as SWAP for IG.",
+   "neon-tabs-vs-spaces (FB 10-26, 2.0x) -> IG": "old neon style, 0 comments; weaker than a new X-vs-Y build. Available as SWAP.",
+   "reel-sql-left-join-where-inner (FB 10-18, 2.04x)": "code gotcha (paused) and pre-Remotion style",
+   "neon-linux-folders-plain-english (IG 10-28)": "already on FB (10-31)"
+  }
+ },
+ "skipped": {
+  "5": "close variant of 10-29 hired-faster Reel",
+  "10": "Unix vs Linux: Linux core tech repeats 10-28 IG Linux folders + 10-31 FB re-post",
+  "13": "10 terminal tools: Top-N listicle; 11-03 IG rule ranks concrete X-vs-Y first",
+  "14": "AI engineer roadmap: Nov 3 IG was AI (Hugging Face); avoid same category",
+  "backup_ig": "#21 JSON vs JSONL vs NDJSON: which file format for logs and datasets (verdict: one record per line -> JSONL); dup 0 hits for jsonl/ndjson",
+  "backup_fb": "#35 Is your password already leaked? (security) or #31 one language deeply vs five; or cross-post swaps above"
+ },
+ "approved_by": "tech expert",
+ "approved_at": "2026-11-03 18:20 PKT"
+}

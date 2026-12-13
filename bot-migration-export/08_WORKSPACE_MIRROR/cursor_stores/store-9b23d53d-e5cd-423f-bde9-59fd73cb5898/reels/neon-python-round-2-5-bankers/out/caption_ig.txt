@@ -1,0 +1,14 @@
+Python's round(2.5) gives you 2, not 3 😅
+
+Okay, this one surprised me too. It's not a bug: when a number sits exactly halfway, Python rounds to the nearest EVEN number (banker's rounding). So round(2.5) = 2, but round(3.5) = 4. Over lots of numbers the ups and downs cancel out, so your totals don't drift.
+
+Need classic half-up rounding? Use decimal:
+Decimal('2.5').quantize(Decimal('1'), rounding=ROUND_HALF_UP)  # 3
+
+Send this to the friend who rounds prices in Python 👀
+
+Did you know this one before today? Comment YES or NO 👇
+
+#coding #programming #developer #softwareengineer #python
+
+Full deep dive on YouTube: https://youtu.be/NS1a8GLcyao

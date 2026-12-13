@@ -1,0 +1,1247 @@
+{
+  "id": "speculative-decoding",
+  "title": "How Speculative Decoding Works",
+  "category": "AI ENGINEERING",
+  "short": "SPEC DECODING",
+  "theme": "purple",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 1869,
+  "voiceDuration": 60.69,
+  "scenes": [
+    {
+      "id": "hook",
+      "firstWord": 0.35,
+      "lastWord": 3.77,
+      "start": 0.0,
+      "end": 4.332,
+      "startFrame": 0,
+      "endFrame": 130
+    },
+    {
+      "id": "slow",
+      "firstWord": 4.512,
+      "lastWord": 11.872,
+      "start": 4.332,
+      "end": 12.43,
+      "startFrame": 130,
+      "endFrame": 373
+    },
+    {
+      "id": "draft",
+      "firstWord": 12.61,
+      "lastWord": 17.67,
+      "start": 12.43,
+      "end": 18.152,
+      "startFrame": 373,
+      "endFrame": 545
+    },
+    {
+      "id": "verify",
+      "firstWord": 18.332,
+      "lastWord": 23.212,
+      "start": 18.152,
+      "end": 23.706,
+      "startFrame": 545,
+      "endFrame": 711
+    },
+    {
+      "id": "accept",
+      "firstWord": 23.886,
+      "lastWord": 30.006,
+      "start": 23.706,
+      "end": 30.58,
+      "startFrame": 711,
+      "endFrame": 917
+    },
+    {
+      "id": "twist",
+      "firstWord": 30.76,
+      "lastWord": 36.3,
+      "start": 30.58,
+      "end": 36.95,
+      "startFrame": 917,
+      "endFrame": 1108
+    },
+    {
+      "id": "speed",
+      "firstWord": 37.13,
+      "lastWord": 43.27,
+      "start": 36.95,
+      "end": 43.824,
+      "startFrame": 1108,
+      "endFrame": 1315
+    },
+    {
+      "id": "real",
+      "firstWord": 44.004,
+      "lastWord": 51.044,
+      "start": 43.824,
+      "end": 51.466,
+      "startFrame": 1315,
+      "endFrame": 1544
+    },
+    {
+      "id": "recap",
+      "firstWord": 51.646,
+      "lastWord": 56.306,
+      "start": 51.466,
+      "end": 56.852,
+      "startFrame": 1544,
+      "endFrame": 1706
+    },
+    {
+      "id": "cta",
+      "firstWord": 57.032,
+      "lastWord": 59.972,
+      "start": 56.852,
+      "end": 62.29,
+      "startFrame": 1706,
+      "endFrame": 1869
+    }
+  ],
+  "words": [
+    {
+      "text": "Speculative",
+      "key": true,
+      "scene": "hook",
+      "start": 0.35,
+      "end": 1.01
+    },
+    {
+      "text": "decoding",
+      "key": true,
+      "scene": "hook",
+      "start": 1.01,
+      "end": 1.53
+    },
+    {
+      "text": "can",
+      "key": false,
+      "scene": "hook",
+      "start": 1.53,
+      "end": 1.75
+    },
+    {
+      "text": "make",
+      "key": false,
+      "scene": "hook",
+      "start": 1.75,
+      "end": 1.97
+    },
+    {
+      "text": "LLMs",
+      "key": false,
+      "scene": "hook",
+      "start": 1.97,
+      "end": 2.67
+    },
+    {
+      "text": "3x",
+      "key": true,
+      "scene": "hook",
+      "start": 2.67,
+      "end": 3.35
+    },
+    {
+      "text": "faster.",
+      "key": false,
+      "scene": "hook",
+      "start": 3.35,
+      "end": 3.77
+    },
+    {
+      "text": "A",
+      "key": false,
+      "scene": "slow",
+      "start": 4.512,
+      "end": 4.712
+    },
+    {
+      "text": "big",
+      "key": false,
+      "scene": "slow",
+      "start": 4.712,
+      "end": 4.912
+    },
+    {
+      "text": "model",
+      "key": false,
+      "scene": "slow",
+      "start": 4.912,
+      "end": 5.192
+    },
+    {
+      "text": "writes",
+      "key": false,
+      "scene": "slow",
+      "start": 5.192,
+      "end": 5.472
+    },
+    {
+      "text": "one",
+      "key": true,
+      "scene": "slow",
+      "start": 5.472,
+      "end": 5.752
+    },
+    {
+      "text": "token",
+      "key": true,
+      "scene": "slow",
+      "start": 5.752,
+      "end": 6.032
+    },
+    {
+      "text": "at",
+      "key": false,
+      "scene": "slow",
+      "start": 6.032,
+      "end": 6.172
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "slow",
+      "start": 6.172,
+      "end": 6.232
+    },
+    {
+      "text": "time.",
+      "key": false,
+      "scene": "slow",
+      "start": 6.232,
+      "end": 6.512
+    },
+    {
+      "text": "Every",
+      "key": false,
+      "scene": "slow",
+      "start": 6.912,
+      "end": 7.152
+    },
+    {
+      "text": "token",
+      "key": false,
+      "scene": "slow",
+      "start": 7.152,
+      "end": 7.452
+    },
+    {
+      "text": "is",
+      "key": false,
+      "scene": "slow",
+      "start": 7.452,
+      "end": 7.712
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "slow",
+      "start": 7.712,
+      "end": 7.812
+    },
+    {
+      "text": "full",
+      "key": false,
+      "scene": "slow",
+      "start": 7.812,
+      "end": 8.072
+    },
+    {
+      "text": "pass",
+      "key": false,
+      "scene": "slow",
+      "start": 8.072,
+      "end": 8.452
+    },
+    {
+      "text": "through",
+      "key": false,
+      "scene": "slow",
+      "start": 8.452,
+      "end": 8.692
+    },
+    {
+      "text": "all",
+      "key": true,
+      "scene": "slow",
+      "start": 8.692,
+      "end": 9.012
+    },
+    {
+      "text": "its",
+      "key": false,
+      "scene": "slow",
+      "start": 9.012,
+      "end": 9.192
+    },
+    {
+      "text": "weights,",
+      "key": false,
+      "scene": "slow",
+      "start": 9.192,
+      "end": 9.472
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "slow",
+      "start": 9.912,
+      "end": 10.032
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "slow",
+      "start": 10.032,
+      "end": 10.132
+    },
+    {
+      "text": "GPU",
+      "key": false,
+      "scene": "slow",
+      "start": 10.132,
+      "end": 10.552
+    },
+    {
+      "text": "mostly",
+      "key": false,
+      "scene": "slow",
+      "start": 10.552,
+      "end": 11.132
+    },
+    {
+      "text": "waits",
+      "key": false,
+      "scene": "slow",
+      "start": 11.132,
+      "end": 11.472
+    },
+    {
+      "text": "on",
+      "key": false,
+      "scene": "slow",
+      "start": 11.472,
+      "end": 11.632
+    },
+    {
+      "text": "memory.",
+      "key": true,
+      "scene": "slow",
+      "start": 11.632,
+      "end": 11.872
+    },
+    {
+      "text": "So",
+      "key": false,
+      "scene": "draft",
+      "start": 12.61,
+      "end": 12.85
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "draft",
+      "start": 12.85,
+      "end": 12.99
+    },
+    {
+      "text": "tiny",
+      "key": false,
+      "scene": "draft",
+      "start": 12.99,
+      "end": 13.23
+    },
+    {
+      "text": "draft",
+      "key": true,
+      "scene": "draft",
+      "start": 13.23,
+      "end": 13.53
+    },
+    {
+      "text": "model",
+      "key": false,
+      "scene": "draft",
+      "start": 13.53,
+      "end": 13.91
+    },
+    {
+      "text": "guesses",
+      "key": false,
+      "scene": "draft",
+      "start": 13.91,
+      "end": 14.27
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "draft",
+      "start": 14.27,
+      "end": 14.51
+    },
+    {
+      "text": "next",
+      "key": false,
+      "scene": "draft",
+      "start": 14.51,
+      "end": 14.77
+    },
+    {
+      "text": "five",
+      "key": true,
+      "scene": "draft",
+      "start": 14.77,
+      "end": 15.09
+    },
+    {
+      "text": "tokens",
+      "key": false,
+      "scene": "draft",
+      "start": 15.09,
+      "end": 15.43
+    },
+    {
+      "text": "first.",
+      "key": false,
+      "scene": "draft",
+      "start": 15.43,
+      "end": 15.75
+    },
+    {
+      "text": "It's",
+      "key": false,
+      "scene": "draft",
+      "start": 16.29,
+      "end": 16.51
+    },
+    {
+      "text": "fast,",
+      "key": false,
+      "scene": "draft",
+      "start": 16.51,
+      "end": 16.81
+    },
+    {
+      "text": "because",
+      "key": false,
+      "scene": "draft",
+      "start": 16.81,
+      "end": 17.19
+    },
+    {
+      "text": "it's",
+      "key": false,
+      "scene": "draft",
+      "start": 17.19,
+      "end": 17.43
+    },
+    {
+      "text": "small.",
+      "key": false,
+      "scene": "draft",
+      "start": 17.43,
+      "end": 17.67
+    },
+    {
+      "text": "Then",
+      "key": false,
+      "scene": "verify",
+      "start": 18.332,
+      "end": 18.552
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "verify",
+      "start": 18.552,
+      "end": 18.672
+    },
+    {
+      "text": "big",
+      "key": false,
+      "scene": "verify",
+      "start": 18.672,
+      "end": 18.872
+    },
+    {
+      "text": "model",
+      "key": false,
+      "scene": "verify",
+      "start": 18.872,
+      "end": 19.152
+    },
+    {
+      "text": "checks",
+      "key": false,
+      "scene": "verify",
+      "start": 19.152,
+      "end": 19.512
+    },
+    {
+      "text": "all",
+      "key": false,
+      "scene": "verify",
+      "start": 19.512,
+      "end": 19.872
+    },
+    {
+      "text": "five",
+      "key": false,
+      "scene": "verify",
+      "start": 19.872,
+      "end": 20.272
+    },
+    {
+      "text": "in",
+      "key": false,
+      "scene": "verify",
+      "start": 20.272,
+      "end": 20.452
+    },
+    {
+      "text": "one",
+      "key": true,
+      "scene": "verify",
+      "start": 20.452,
+      "end": 20.652
+    },
+    {
+      "text": "pass,",
+      "key": false,
+      "scene": "verify",
+      "start": 20.652,
+      "end": 20.992
+    },
+    {
+      "text": "in",
+      "key": false,
+      "scene": "verify",
+      "start": 21.412,
+      "end": 21.532
+    },
+    {
+      "text": "about",
+      "key": false,
+      "scene": "verify",
+      "start": 21.532,
+      "end": 21.672
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "verify",
+      "start": 21.672,
+      "end": 21.812
+    },
+    {
+      "text": "time",
+      "key": false,
+      "scene": "verify",
+      "start": 21.812,
+      "end": 22.052
+    },
+    {
+      "text": "it",
+      "key": false,
+      "scene": "verify",
+      "start": 22.052,
+      "end": 22.152
+    },
+    {
+      "text": "takes",
+      "key": false,
+      "scene": "verify",
+      "start": 22.152,
+      "end": 22.412
+    },
+    {
+      "text": "to",
+      "key": false,
+      "scene": "verify",
+      "start": 22.412,
+      "end": 22.572
+    },
+    {
+      "text": "write",
+      "key": false,
+      "scene": "verify",
+      "start": 22.572,
+      "end": 22.752
+    },
+    {
+      "text": "one",
+      "key": true,
+      "scene": "verify",
+      "start": 22.752,
+      "end": 22.952
+    },
+    {
+      "text": "token.",
+      "key": false,
+      "scene": "verify",
+      "start": 22.952,
+      "end": 23.212
+    },
+    {
+      "text": "Guesses",
+      "key": false,
+      "scene": "accept",
+      "start": 23.886,
+      "end": 24.186
+    },
+    {
+      "text": "match?",
+      "key": false,
+      "scene": "accept",
+      "start": 24.186,
+      "end": 24.486
+    },
+    {
+      "text": "Keep",
+      "key": true,
+      "scene": "accept",
+      "start": 25.006,
+      "end": 25.186
+    },
+    {
+      "text": "them.",
+      "key": false,
+      "scene": "accept",
+      "start": 25.186,
+      "end": 25.366
+    },
+    {
+      "text": "At",
+      "key": false,
+      "scene": "accept",
+      "start": 25.726,
+      "end": 25.886
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "accept",
+      "start": 25.886,
+      "end": 25.986
+    },
+    {
+      "text": "first",
+      "key": false,
+      "scene": "accept",
+      "start": 25.986,
+      "end": 26.206
+    },
+    {
+      "text": "wrong",
+      "key": false,
+      "scene": "accept",
+      "start": 26.206,
+      "end": 26.486
+    },
+    {
+      "text": "guess,",
+      "key": false,
+      "scene": "accept",
+      "start": 26.486,
+      "end": 26.806
+    },
+    {
+      "text": "it",
+      "key": false,
+      "scene": "accept",
+      "start": 27.146,
+      "end": 27.246
+    },
+    {
+      "text": "throws",
+      "key": true,
+      "scene": "accept",
+      "start": 27.246,
+      "end": 27.526
+    },
+    {
+      "text": "away",
+      "key": true,
+      "scene": "accept",
+      "start": 27.526,
+      "end": 27.766
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "accept",
+      "start": 27.766,
+      "end": 27.886
+    },
+    {
+      "text": "rest",
+      "key": false,
+      "scene": "accept",
+      "start": 27.886,
+      "end": 28.226
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "accept",
+      "start": 28.226,
+      "end": 28.686
+    },
+    {
+      "text": "writes",
+      "key": false,
+      "scene": "accept",
+      "start": 28.686,
+      "end": 28.926
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "accept",
+      "start": 28.926,
+      "end": 29.106
+    },
+    {
+      "text": "right",
+      "key": false,
+      "scene": "accept",
+      "start": 29.106,
+      "end": 29.326
+    },
+    {
+      "text": "token",
+      "key": false,
+      "scene": "accept",
+      "start": 29.326,
+      "end": 29.626
+    },
+    {
+      "text": "itself.",
+      "key": false,
+      "scene": "accept",
+      "start": 29.626,
+      "end": 30.006
+    },
+    {
+      "text": "But",
+      "key": false,
+      "scene": "twist",
+      "start": 30.76,
+      "end": 30.98
+    },
+    {
+      "text": "here's",
+      "key": false,
+      "scene": "twist",
+      "start": 30.98,
+      "end": 31.2
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "twist",
+      "start": 31.2,
+      "end": 31.3
+    },
+    {
+      "text": "twist.",
+      "key": true,
+      "scene": "twist",
+      "start": 31.3,
+      "end": 31.52
+    },
+    {
+      "text": "The",
+      "key": false,
+      "scene": "twist",
+      "start": 32.06,
+      "end": 32.18
+    },
+    {
+      "text": "output",
+      "key": false,
+      "scene": "twist",
+      "start": 32.18,
+      "end": 32.44
+    },
+    {
+      "text": "is",
+      "key": false,
+      "scene": "twist",
+      "start": 32.44,
+      "end": 32.74
+    },
+    {
+      "text": "exactly",
+      "key": true,
+      "scene": "twist",
+      "start": 32.74,
+      "end": 33.16
+    },
+    {
+      "text": "what",
+      "key": false,
+      "scene": "twist",
+      "start": 33.16,
+      "end": 33.38
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "twist",
+      "start": 33.38,
+      "end": 33.5
+    },
+    {
+      "text": "big",
+      "key": false,
+      "scene": "twist",
+      "start": 33.5,
+      "end": 33.68
+    },
+    {
+      "text": "model",
+      "key": false,
+      "scene": "twist",
+      "start": 33.68,
+      "end": 33.96
+    },
+    {
+      "text": "would",
+      "key": false,
+      "scene": "twist",
+      "start": 33.96,
+      "end": 34.12
+    },
+    {
+      "text": "write",
+      "key": false,
+      "scene": "twist",
+      "start": 34.12,
+      "end": 34.28
+    },
+    {
+      "text": "alone.",
+      "key": false,
+      "scene": "twist",
+      "start": 34.28,
+      "end": 34.54
+    },
+    {
+      "text": "Same",
+      "key": false,
+      "scene": "twist",
+      "start": 35.0,
+      "end": 35.2
+    },
+    {
+      "text": "quality,",
+      "key": false,
+      "scene": "twist",
+      "start": 35.2,
+      "end": 35.6
+    },
+    {
+      "text": "just",
+      "key": false,
+      "scene": "twist",
+      "start": 35.84,
+      "end": 35.96
+    },
+    {
+      "text": "faster.",
+      "key": true,
+      "scene": "twist",
+      "start": 35.96,
+      "end": 36.3
+    },
+    {
+      "text": "Predictable",
+      "key": false,
+      "scene": "speed",
+      "start": 37.13,
+      "end": 37.67
+    },
+    {
+      "text": "text",
+      "key": false,
+      "scene": "speed",
+      "start": 37.67,
+      "end": 37.95
+    },
+    {
+      "text": "like",
+      "key": false,
+      "scene": "speed",
+      "start": 37.95,
+      "end": 38.19
+    },
+    {
+      "text": "code",
+      "key": false,
+      "scene": "speed",
+      "start": 38.19,
+      "end": 38.49
+    },
+    {
+      "text": "gets",
+      "key": false,
+      "scene": "speed",
+      "start": 38.49,
+      "end": 38.77
+    },
+    {
+      "text": "more",
+      "key": true,
+      "scene": "speed",
+      "start": 38.77,
+      "end": 39.01
+    },
+    {
+      "text": "guesses",
+      "key": false,
+      "scene": "speed",
+      "start": 39.01,
+      "end": 39.29
+    },
+    {
+      "text": "accepted.",
+      "key": false,
+      "scene": "speed",
+      "start": 39.29,
+      "end": 39.81
+    },
+    {
+      "text": "Google's",
+      "key": false,
+      "scene": "speed",
+      "start": 40.17,
+      "end": 40.63
+    },
+    {
+      "text": "original",
+      "key": false,
+      "scene": "speed",
+      "start": 40.63,
+      "end": 40.91
+    },
+    {
+      "text": "paper",
+      "key": false,
+      "scene": "speed",
+      "start": 40.91,
+      "end": 41.25
+    },
+    {
+      "text": "measured",
+      "key": false,
+      "scene": "speed",
+      "start": 41.25,
+      "end": 41.67
+    },
+    {
+      "text": "2",
+      "key": true,
+      "scene": "speed",
+      "start": 41.67,
+      "end": 41.99
+    },
+    {
+      "text": "to",
+      "key": true,
+      "scene": "speed",
+      "start": 41.99,
+      "end": 42.21
+    },
+    {
+      "text": "3x",
+      "key": true,
+      "scene": "speed",
+      "start": 42.21,
+      "end": 42.77
+    },
+    {
+      "text": "speedups.",
+      "key": false,
+      "scene": "speed",
+      "start": 42.77,
+      "end": 43.27
+    },
+    {
+      "text": "llama.cpp",
+      "key": true,
+      "scene": "real",
+      "start": 44.004,
+      "end": 45.064
+    },
+    {
+      "text": "takes",
+      "key": false,
+      "scene": "real",
+      "start": 45.064,
+      "end": 45.504
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "real",
+      "start": 45.504,
+      "end": 45.704
+    },
+    {
+      "text": "draft",
+      "key": true,
+      "scene": "real",
+      "start": 45.704,
+      "end": 45.984
+    },
+    {
+      "text": "model",
+      "key": true,
+      "scene": "real",
+      "start": 45.984,
+      "end": 46.284
+    },
+    {
+      "text": "flag.",
+      "key": false,
+      "scene": "real",
+      "start": 46.284,
+      "end": 46.644
+    },
+    {
+      "text": "vLLM",
+      "key": true,
+      "scene": "real",
+      "start": 47.384,
+      "end": 48.064
+    },
+    {
+      "text": "supports",
+      "key": false,
+      "scene": "real",
+      "start": 48.064,
+      "end": 48.324
+    },
+    {
+      "text": "it.",
+      "key": false,
+      "scene": "real",
+      "start": 48.324,
+      "end": 48.644
+    },
+    {
+      "text": "Google",
+      "key": true,
+      "scene": "real",
+      "start": 49.004,
+      "end": 49.204
+    },
+    {
+      "text": "uses",
+      "key": false,
+      "scene": "real",
+      "start": 49.204,
+      "end": 49.564
+    },
+    {
+      "text": "it",
+      "key": false,
+      "scene": "real",
+      "start": 49.564,
+      "end": 49.744
+    },
+    {
+      "text": "in",
+      "key": false,
+      "scene": "real",
+      "start": 49.744,
+      "end": 49.984
+    },
+    {
+      "text": "AI",
+      "key": true,
+      "scene": "real",
+      "start": 49.984,
+      "end": 50.324
+    },
+    {
+      "text": "Overviews.",
+      "key": true,
+      "scene": "real",
+      "start": 50.324,
+      "end": 51.044
+    },
+    {
+      "text": "Draft",
+      "key": true,
+      "scene": "recap",
+      "start": 51.646,
+      "end": 52.026
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "recap",
+      "start": 52.026,
+      "end": 52.146
+    },
+    {
+      "text": "few",
+      "key": false,
+      "scene": "recap",
+      "start": 52.146,
+      "end": 52.266
+    },
+    {
+      "text": "tokens.",
+      "key": false,
+      "scene": "recap",
+      "start": 52.266,
+      "end": 52.606
+    },
+    {
+      "text": "Verify",
+      "key": true,
+      "scene": "recap",
+      "start": 53.066,
+      "end": 53.546
+    },
+    {
+      "text": "in",
+      "key": false,
+      "scene": "recap",
+      "start": 53.546,
+      "end": 53.726
+    },
+    {
+      "text": "one",
+      "key": false,
+      "scene": "recap",
+      "start": 53.726,
+      "end": 53.866
+    },
+    {
+      "text": "pass.",
+      "key": false,
+      "scene": "recap",
+      "start": 53.866,
+      "end": 54.186
+    },
+    {
+      "text": "Keep",
+      "key": true,
+      "scene": "recap",
+      "start": 54.686,
+      "end": 54.906
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "recap",
+      "start": 54.906,
+      "end": 55.046
+    },
+    {
+      "text": "matches.",
+      "key": false,
+      "scene": "recap",
+      "start": 55.046,
+      "end": 55.306
+    },
+    {
+      "text": "Same",
+      "key": true,
+      "scene": "recap",
+      "start": 55.866,
+      "end": 56.066
+    },
+    {
+      "text": "output.",
+      "key": false,
+      "scene": "recap",
+      "start": 56.066,
+      "end": 56.306
+    },
+    {
+      "text": "Would",
+      "key": false,
+      "scene": "cta",
+      "start": 57.032,
+      "end": 57.252
+    },
+    {
+      "text": "you",
+      "key": false,
+      "scene": "cta",
+      "start": 57.252,
+      "end": 57.352
+    },
+    {
+      "text": "try",
+      "key": false,
+      "scene": "cta",
+      "start": 57.352,
+      "end": 57.532
+    },
+    {
+      "text": "it",
+      "key": false,
+      "scene": "cta",
+      "start": 57.532,
+      "end": 57.592
+    },
+    {
+      "text": "locally?",
+      "key": false,
+      "scene": "cta",
+      "start": 57.592,
+      "end": 57.852
+    },
+    {
+      "text": "Comment",
+      "key": true,
+      "scene": "cta",
+      "start": 58.212,
+      "end": 58.512
+    },
+    {
+      "text": "below,",
+      "key": false,
+      "scene": "cta",
+      "start": 58.512,
+      "end": 58.912
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "cta",
+      "start": 58.912,
+      "end": 59.352
+    },
+    {
+      "text": "follow",
+      "key": true,
+      "scene": "cta",
+      "start": 59.352,
+      "end": 59.592
+    },
+    {
+      "text": "for",
+      "key": false,
+      "scene": "cta",
+      "start": 59.592,
+      "end": 59.812
+    },
+    {
+      "text": "more.",
+      "key": false,
+      "scene": "cta",
+      "start": 59.812,
+      "end": 59.972
+    }
+  ]
+}

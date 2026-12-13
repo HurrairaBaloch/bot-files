@@ -1,0 +1,39 @@
+{
+ "frame0": [
+  "Does a VPN hide you?",
+  "Anonymous"
+ ],
+ "frame0_broken_output": "'Anonymous' card (red eye-off icon) struck out in red at ~1s -> 'Hidden IP'; 'Ads still know it's you'",
+ "payoff": {
+  "t": 1.6,
+  "text": "Anonymous struck out -> Hidden IP"
+ },
+ "all": [
+  "Does a VPN hide you?",
+  "What a VPN really does",
+  "An encrypted tunnel to one server",
+  "Who sees what now?",
+  "What do websites see?",
+  "What a VPN can't hide",
+  "Hides your IP, not you",
+  "Anonymous",
+  "Hidden IP",
+  "Ads still know it's you",
+  "Your traffic",
+  "Encryption",
+  "VPN tunnel",
+  "Wi-Fi / ISP",
+  "Scrambled data",
+  "Sites you visit",
+  "Hidden",
+  "Websites",
+  "VPN server IP",
+  "Your home IP",
+  "Your logins",
+  "Cookies",
+  "Fingerprint",
+  "VPN company",
+  "Hides you",
+  "Hides your IP"
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "pass": true,
+ "me": {
+  "dir": "../scratch/motion_test",
+  "id": "code-graphite",
+  "bg": "#16181D",
+  "bg_sampled": "#16161E",
+  "accent": "#FACC15",
+  "accent2": "#4ADE80"
+ },
+ "compared": [
+  {
+   "when": "2026-11-01 ig_10:00",
+   "other": "reels/remotion-senior-code-rules",
+   "other_id": null,
+   "bg_dE": 89.8,
+   "min_accent_dE": 48.1,
+   "same_day": false,
+   "issues": []
+  },
+  {
+   "when": "2026-11-01 fb_10:30",
+   "other": "reels/remotion-vpn-how-it-works",
+   "other_id": null,
+   "bg_dE": 87.6,
+   "min_accent_dE": 51.0,
+   "same_day": false,
+   "issues": []
+  },
+  {
+   "when": "2026-10-31 ig_10:00",
+   "other": "reels/remotion-cs-concepts-map",
+   "other_id": null,
+   "bg_dE": 88.1,
+   "min_accent_dE": 61.5,
+   "same_day": false,
+   "issues": []
+  }
+ ],
+ "info": "differs from 3 Reels (dE>=20.0)"
+}

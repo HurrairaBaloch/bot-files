@@ -1,0 +1,2039 @@
+{
+  "meta": {
+    "created": "2026-09-24",
+    "account": "@bytecodemedia",
+    "instagram_hashtag_limit": 5,
+    "instagram_hashtag_limit_sources": [
+      "Instagram Creators / platform announcement Dec 2025 (gradual rollout to 5 hashtags per reel or post)",
+      "Social Media Today: https://www.socialmediatoday.com/news/instagram-implements-new-limits-on-hashtag-use/808309/",
+      "Later guide (updated Apr 2026): https://later.com/blog/ultimate-guide-to-using-instagram-hashtags/",
+      "Outfeed AI (checked Sep 20\u201321 2026): https://outfeed.ai/blog/instagram-hashtag-limit/",
+      "The Verge: https://www.theverge.com/news/847739/instagram-hashtag-spam-limit"
+    ],
+    "seo_drivers": [
+      "Caption keywords (front-load primary phrase in line 1)",
+      "On-screen text / OCR",
+      "Spoken audio transcription",
+      "Alt text (accessibility + classification)",
+      "Watch time, completion, saves, shares (primary reach)",
+      "Hashtags as topic-classification signals (max 5), not reach lottery"
+    ],
+    "seo_sources": [
+      "Later Instagram SEO: https://later.com/blog/instagram-seo/",
+      "Virlo Instagram SEO guide",
+      "AAMAX Reels keyword guide"
+    ],
+    "facebook_practice": {
+      "hashtag_count": "2\u20135 relevant (no hard Meta count like IG; avoid stuffing)",
+      "focus": "Keyword-clear captions + light relevant hashtags; Meta spam rules flag excessive/unrelated hashtags",
+      "sources": [
+        "Sprout Social hashtags on Facebook 2026: https://sproutsocial.com/insights/hashtags-on-facebook/",
+        "Dohoo Facebook Reels best practices 2026"
+      ],
+      "cross_post_note": "Same 5 IG tags are fine on FB; do not expand to long blocks."
+    },
+    "avoided_tags": {
+      "generic_reach_bait": [
+        "#viral",
+        "#fyp",
+        "#foryou",
+        "#foryoupage",
+        "#explore",
+        "#explorepage",
+        "#reels",
+        "#reelsinstagram",
+        "#trending"
+      ],
+      "engagement_bait": [
+        "#follow4follow",
+        "#like4like",
+        "#followforfollow",
+        "#likeforlike",
+        "#spam"
+      ],
+      "finding": "Mosseri/Instagram Dec 2025 discouraged generic tags like #reels/#explore; Scaledelight & Later 2026: niche/specific tags outperform #viral/#fyp for education niches. Keep them OUT of recommended sets."
+    },
+    "volume_source_primary": "HashtagsForLikes tech tracker updated Aug 2026 \u2014 https://hashtagsforlikes.co/tech \u2014 only those volumes are asserted; others marked unknown",
+    "refresh_cadence": "weekly",
+    "slot_mix": "1 broad + 1\u20132 mid + 2\u20133 niche/exact-topic (exactly 5 total)",
+    "extra_topics_note": "Includes Docker series + JWT/Redis extras for already-posted reels outside Day 1\u201313 calendar."
+  },
+  "categories": {
+    "broad_viral_tech": {
+      "broad": [
+        {
+          "tag": "#tech",
+          "volume": "145M",
+          "source": "HashtagsForLikes Aug 2026"
+        },
+        {
+          "tag": "#technology",
+          "volume": "112M",
+          "source": "HashtagsForLikes Aug 2026"
+        },
+        {
+          "tag": "#programming",
+          "volume": "55M",
+          "source": "HashtagsForLikes Aug 2026"
+        },
+        {
+          "tag": "#coding",
+          "volume": "48M",
+          "source": "HashtagsForLikes Aug 2026"
+        }
+      ],
+      "mid": [
+        {
+          "tag": "#softwareengineering",
+          "volume": "14M",
+          "source": "HashtagsForLikes Aug 2026"
+        },
+        {
+          "tag": "#developer",
+          "volume": "38M",
+          "source": "HashtagsForLikes Aug 2026"
+        },
+        {
+          "tag": "#devlife",
+          "volume": "19M",
+          "source": "HashtagsForLikes Aug 2026"
+        },
+        {
+          "tag": "#techtok",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#learnontiktok",
+          "volume": "unknown",
+          "source": null
+        }
+      ],
+      "niche": [
+        {
+          "tag": "#techeducation",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#codingreels",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#bytecodemedia",
+          "volume": "unknown",
+          "source": "branded"
+        }
+      ],
+      "notes": "Do NOT use #viral #fyp #explore #reels as primary discovery tags \u2014 Instagram (Mosseri/Creators Dec 2025) discouraged generic tags; niche-relevant tags classify better (Later Apr 2026, Scaledelight 2026)."
+    },
+    "coding_general": {
+      "broad": [
+        {
+          "tag": "#coding",
+          "volume": "48M",
+          "source": "HashtagsForLikes Aug 2026"
+        },
+        {
+          "tag": "#programming",
+          "volume": "55M",
+          "source": "HashtagsForLikes Aug 2026"
+        }
+      ],
+      "mid": [
+        {
+          "tag": "#softwareengineering",
+          "volume": "14M",
+          "source": "HashtagsForLikes Aug 2026"
+        },
+        {
+          "tag": "#webdev",
+          "volume": "22M",
+          "source": "HashtagsForLikes Aug 2026"
+        },
+        {
+          "tag": "#developer",
+          "volume": "38M",
+          "source": "HashtagsForLikes Aug 2026"
+        },
+        {
+          "tag": "#learncoding",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#100daysofcode",
+          "volume": "unknown",
+          "source": null
+        }
+      ],
+      "niche": [
+        {
+          "tag": "#codetips",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#programmingtips",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#softwaredeveloper",
+          "volume": "unknown",
+          "source": null
+        }
+      ]
+    },
+    "backend": {
+      "broad": [
+        {
+          "tag": "#softwareengineering",
+          "volume": "14M",
+          "source": "HashtagsForLikes Aug 2026"
+        },
+        {
+          "tag": "#programming",
+          "volume": "55M",
+          "source": "HashtagsForLikes Aug 2026"
+        }
+      ],
+      "mid": [
+        {
+          "tag": "#backend",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#backenddeveloper",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#webdev",
+          "volume": "22M",
+          "source": "HashtagsForLikes Aug 2026"
+        }
+      ],
+      "niche": [
+        {
+          "tag": "#backendengineering",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#apidesign",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#microservices",
+          "volume": "unknown",
+          "source": null
+        }
+      ]
+    },
+    "system_design": {
+      "broad": [
+        {
+          "tag": "#softwareengineering",
+          "volume": "14M",
+          "source": "HashtagsForLikes Aug 2026"
+        },
+        {
+          "tag": "#coding",
+          "volume": "48M",
+          "source": "HashtagsForLikes Aug 2026"
+        }
+      ],
+      "mid": [
+        {
+          "tag": "#systemdesign",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#distributedsystems",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#backend",
+          "volume": "unknown",
+          "source": null
+        }
+      ],
+      "niche": [
+        {
+          "tag": "#systemdesigninterview",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#scalability",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#highavailability",
+          "volume": "unknown",
+          "source": null
+        }
+      ]
+    },
+    "databases": {
+      "broad": [
+        {
+          "tag": "#softwareengineering",
+          "volume": "14M",
+          "source": "HashtagsForLikes Aug 2026"
+        },
+        {
+          "tag": "#programming",
+          "volume": "55M",
+          "source": "HashtagsForLikes Aug 2026"
+        }
+      ],
+      "mid": [
+        {
+          "tag": "#database",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#sql",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#backend",
+          "volume": "unknown",
+          "source": null
+        }
+      ],
+      "niche": [
+        {
+          "tag": "#databasedesign",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#sqltips",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#nosql",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#postgres",
+          "volume": "unknown",
+          "source": null
+        }
+      ]
+    },
+    "apis": {
+      "broad": [
+        {
+          "tag": "#softwareengineering",
+          "volume": "14M",
+          "source": "HashtagsForLikes Aug 2026"
+        },
+        {
+          "tag": "#webdev",
+          "volume": "22M",
+          "source": "HashtagsForLikes Aug 2026"
+        }
+      ],
+      "mid": [
+        {
+          "tag": "#api",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#restapi",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#backenddeveloper",
+          "volume": "unknown",
+          "source": null
+        }
+      ],
+      "niche": [
+        {
+          "tag": "#apidesign",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#graphql",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#webhooks",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#oauth",
+          "volume": "unknown",
+          "source": null
+        }
+      ]
+    },
+    "devops_docker": {
+      "broad": [
+        {
+          "tag": "#softwareengineering",
+          "volume": "14M",
+          "source": "HashtagsForLikes Aug 2026"
+        },
+        {
+          "tag": "#devops",
+          "volume": "unknown",
+          "source": null
+        }
+      ],
+      "mid": [
+        {
+          "tag": "#docker",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#kubernetes",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#cicd",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#linux",
+          "volume": "12M",
+          "source": "HashtagsForLikes Aug 2026"
+        }
+      ],
+      "niche": [
+        {
+          "tag": "#containership",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#dockertips",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#devopsengineer",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#kubernetestips",
+          "volume": "unknown",
+          "source": null
+        }
+      ]
+    },
+    "ai_general": {
+      "broad": [
+        {
+          "tag": "#ai",
+          "volume": "65M",
+          "source": "HashtagsForLikes Aug 2026"
+        },
+        {
+          "tag": "#artificialintelligence",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#technology",
+          "volume": "112M",
+          "source": "HashtagsForLikes Aug 2026"
+        }
+      ],
+      "mid": [
+        {
+          "tag": "#machinelearning",
+          "volume": "28M",
+          "source": "HashtagsForLikes Aug 2026"
+        },
+        {
+          "tag": "#openai",
+          "volume": "9.4M",
+          "source": "HashtagsForLikes Aug 2026"
+        },
+        {
+          "tag": "#aitools",
+          "volume": "unknown",
+          "source": null
+        }
+      ],
+      "niche": [
+        {
+          "tag": "#aieducation",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#generativeai",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#mlops",
+          "volume": "unknown",
+          "source": null
+        }
+      ]
+    },
+    "llm": {
+      "broad": [
+        {
+          "tag": "#ai",
+          "volume": "65M",
+          "source": "HashtagsForLikes Aug 2026"
+        },
+        {
+          "tag": "#machinelearning",
+          "volume": "28M",
+          "source": "HashtagsForLikes Aug 2026"
+        }
+      ],
+      "mid": [
+        {
+          "tag": "#llm",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#largelanguagemodels",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#openai",
+          "volume": "9.4M",
+          "source": "HashtagsForLikes Aug 2026"
+        },
+        {
+          "tag": "#generativeai",
+          "volume": "unknown",
+          "source": null
+        }
+      ],
+      "niche": [
+        {
+          "tag": "#promptengineering",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#tokeneconomics",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#contextwindow",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#llmtips",
+          "volume": "unknown",
+          "source": null
+        }
+      ]
+    },
+    "rag": {
+      "broad": [
+        {
+          "tag": "#ai",
+          "volume": "65M",
+          "source": "HashtagsForLikes Aug 2026"
+        },
+        {
+          "tag": "#machinelearning",
+          "volume": "28M",
+          "source": "HashtagsForLikes Aug 2026"
+        }
+      ],
+      "mid": [
+        {
+          "tag": "#llm",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#rag",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#generativeai",
+          "volume": "unknown",
+          "source": null
+        }
+      ],
+      "niche": [
+        {
+          "tag": "#retrievalaugmentedgeneration",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#vectordatabase",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#embeddings",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#ragpipeline",
+          "volume": "unknown",
+          "source": null
+        }
+      ]
+    },
+    "ai_agents": {
+      "broad": [
+        {
+          "tag": "#ai",
+          "volume": "65M",
+          "source": "HashtagsForLikes Aug 2026"
+        },
+        {
+          "tag": "#machinelearning",
+          "volume": "28M",
+          "source": "HashtagsForLikes Aug 2026"
+        }
+      ],
+      "mid": [
+        {
+          "tag": "#aiagents",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#llm",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#generativeai",
+          "volume": "unknown",
+          "source": null
+        }
+      ],
+      "niche": [
+        {
+          "tag": "#agenticAI",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#mcp",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#toolcalling",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#multiagent",
+          "volume": "unknown",
+          "source": null
+        }
+      ]
+    },
+    "interview_prep": {
+      "broad": [
+        {
+          "tag": "#softwareengineering",
+          "volume": "14M",
+          "source": "HashtagsForLikes Aug 2026"
+        },
+        {
+          "tag": "#coding",
+          "volume": "48M",
+          "source": "HashtagsForLikes Aug 2026"
+        }
+      ],
+      "mid": [
+        {
+          "tag": "#systemdesign",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#codinginterview",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#techinterview",
+          "volume": "unknown",
+          "source": null
+        }
+      ],
+      "niche": [
+        {
+          "tag": "#systemdesigninterview",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#faanginterview",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#interviewprep",
+          "volume": "unknown",
+          "source": null
+        }
+      ]
+    },
+    "career": {
+      "broad": [
+        {
+          "tag": "#softwareengineering",
+          "volume": "14M",
+          "source": "HashtagsForLikes Aug 2026"
+        },
+        {
+          "tag": "#developer",
+          "volume": "38M",
+          "source": "HashtagsForLikes Aug 2026"
+        }
+      ],
+      "mid": [
+        {
+          "tag": "#techcareer",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#learnprogramming",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#devlife",
+          "volume": "19M",
+          "source": "HashtagsForLikes Aug 2026"
+        }
+      ],
+      "niche": [
+        {
+          "tag": "#softwareengineerlife",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#careeradvice",
+          "volume": "unknown",
+          "source": null
+        }
+      ]
+    },
+    "languages_java": {
+      "broad": [
+        {
+          "tag": "#programming",
+          "volume": "55M",
+          "source": "HashtagsForLikes Aug 2026"
+        },
+        {
+          "tag": "#coding",
+          "volume": "48M",
+          "source": "HashtagsForLikes Aug 2026"
+        }
+      ],
+      "mid": [
+        {
+          "tag": "#java",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#javadeveloper",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#softwareengineering",
+          "volume": "14M",
+          "source": "HashtagsForLikes Aug 2026"
+        }
+      ],
+      "niche": [
+        {
+          "tag": "#javatips",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#springboot",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#jvm",
+          "volume": "unknown",
+          "source": null
+        }
+      ]
+    },
+    "languages_python": {
+      "broad": [
+        {
+          "tag": "#python",
+          "volume": "24M",
+          "source": "HashtagsForLikes Aug 2026"
+        },
+        {
+          "tag": "#programming",
+          "volume": "55M",
+          "source": "HashtagsForLikes Aug 2026"
+        }
+      ],
+      "mid": [
+        {
+          "tag": "#pythonprogramming",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#pythontips",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#coding",
+          "volume": "48M",
+          "source": "HashtagsForLikes Aug 2026"
+        }
+      ],
+      "niche": [
+        {
+          "tag": "#pythondeveloper",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#learnpython",
+          "volume": "unknown",
+          "source": null
+        }
+      ]
+    },
+    "languages_nodejs": {
+      "broad": [
+        {
+          "tag": "#javascript",
+          "volume": "18M",
+          "source": "HashtagsForLikes Aug 2026"
+        },
+        {
+          "tag": "#webdev",
+          "volume": "22M",
+          "source": "HashtagsForLikes Aug 2026"
+        }
+      ],
+      "mid": [
+        {
+          "tag": "#nodejs",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#nodejstips",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#backend",
+          "volume": "unknown",
+          "source": null
+        }
+      ],
+      "niche": [
+        {
+          "tag": "#javascripttips",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#asynchronousjavascript",
+          "volume": "unknown",
+          "source": null
+        }
+      ]
+    },
+    "languages_php": {
+      "broad": [
+        {
+          "tag": "#programming",
+          "volume": "55M",
+          "source": "HashtagsForLikes Aug 2026"
+        },
+        {
+          "tag": "#webdev",
+          "volume": "22M",
+          "source": "HashtagsForLikes Aug 2026"
+        }
+      ],
+      "mid": [
+        {
+          "tag": "#php",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#phpdeveloper",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#backend",
+          "volume": "unknown",
+          "source": null
+        }
+      ],
+      "niche": [
+        {
+          "tag": "#phptips",
+          "volume": "unknown",
+          "source": null
+        },
+        {
+          "tag": "#laravel",
+          "volume": "unknown",
+          "source": null
+        }
+      ]
+    }
+  },
+  "topics": {
+    "Load balancing algorithms explained": {
+      "category": "system_design",
+      "line1": "Load balancing algorithms explained simply",
+      "keywords_line": "Keywords: load balancing, round robin, least connections, system design, backend",
+      "hashtags": [
+        "#softwareengineering",
+        "#loadbalancing",
+        "#systemdesign",
+        "#distributedsystems",
+        "#backend"
+      ],
+      "hashtag_count": 5
+    },
+    "RAG series Part 1 \u2014 What RAG actually is": {
+      "category": "rag",
+      "line1": "What is RAG? Retrieval-Augmented Generation explained",
+      "keywords_line": "Keywords: RAG, retrieval augmented generation, LLM, embeddings, AI",
+      "hashtags": [
+        "#ai",
+        "#rag",
+        "#retrievalaugmentedgeneration",
+        "#llm",
+        "#generativeai"
+      ],
+      "hashtag_count": 5
+    },
+    "Rate limiting series Part 1 \u2014 Why rate limiting exists": {
+      "category": "apis",
+      "line1": "Why rate limiting exists in APIs",
+      "keywords_line": "Keywords: rate limiting, API design, throttling, backend, system design",
+      "hashtags": [
+        "#softwareengineering",
+        "#ratelimiting",
+        "#apidesign",
+        "#api",
+        "#restapi"
+      ],
+      "hashtag_count": 5
+    },
+    "REST vs GraphQL \u2014 real tradeoffs": {
+      "category": "apis",
+      "line1": "REST vs GraphQL \u2014 real tradeoffs for APIs",
+      "keywords_line": "Keywords: REST vs GraphQL, API design, GraphQL, REST API, backend",
+      "hashtags": [
+        "#softwareengineering",
+        "#restapi",
+        "#graphql",
+        "#api",
+        "#backenddeveloper"
+      ],
+      "hashtag_count": 5
+    },
+    "What is an LLM & how it works (foundation before tokens)": {
+      "category": "llm",
+      "line1": "What is an LLM and how it works",
+      "keywords_line": "Keywords: LLM, large language model, AI, transformers, generative AI",
+      "hashtags": [
+        "#ai",
+        "#llm",
+        "#largelanguagemodels",
+        "#openai",
+        "#generativeai"
+      ],
+      "hashtag_count": 5
+    },
+    "Agentic series Part 1 \u2014 What is an AI agent, really": {
+      "category": "ai_agents",
+      "line1": "What is an AI agent, really?",
+      "keywords_line": "Keywords: AI agent, agentic AI, LLM tools, autonomous agents, AI",
+      "hashtags": [
+        "#ai",
+        "#aiagents",
+        "#agenticAI",
+        "#llm",
+        "#generativeai"
+      ],
+      "hashtag_count": 5
+    },
+    "Caching strategies (cache-aside, write-through, write-back)": {
+      "category": "system_design",
+      "line1": "Caching strategies explained: cache-aside, write-through, write-back",
+      "keywords_line": "Keywords: caching strategies, cache-aside, write-through, Redis, system design",
+      "hashtags": [
+        "#softwareengineering",
+        "#caching",
+        "#systemdesign",
+        "#distributedsystems",
+        "#backend"
+      ],
+      "hashtag_count": 5
+    },
+    "RAG series Part 2 \u2014 Chunking strategies": {
+      "category": "rag",
+      "line1": "RAG chunking strategies explained",
+      "keywords_line": "Keywords: RAG chunking, chunk size, embeddings, retrieval, vector search",
+      "hashtags": [
+        "#ai",
+        "#rag",
+        "#ragpipeline",
+        "#llm",
+        "#generativeai"
+      ],
+      "hashtag_count": 5
+    },
+    "Rate limiting series Part 2 \u2014 Token bucket algorithm": {
+      "category": "apis",
+      "line1": "Token bucket rate limiting algorithm explained",
+      "keywords_line": "Keywords: token bucket, rate limiting, API throttling, algorithms, backend",
+      "hashtags": [
+        "#softwareengineering",
+        "#ratelimiting",
+        "#tokenbucket",
+        "#api",
+        "#restapi"
+      ],
+      "hashtag_count": 5
+    },
+    "API versioning strategies": {
+      "category": "apis",
+      "line1": "API versioning strategies explained",
+      "keywords_line": "Keywords: API versioning, REST API, backward compatibility, API design",
+      "hashtags": [
+        "#softwareengineering",
+        "#apidesign",
+        "#restapi",
+        "#api",
+        "#backenddeveloper"
+      ],
+      "hashtag_count": 5
+    },
+    "Context window explained": {
+      "category": "llm",
+      "line1": "LLM context window explained simply",
+      "keywords_line": "Keywords: context window, LLM tokens, prompt length, large language models",
+      "hashtags": [
+        "#ai",
+        "#contextwindow",
+        "#llm",
+        "#largelanguagemodels",
+        "#openai"
+      ],
+      "hashtag_count": 5
+    },
+    "Agentic series Part 2 \u2014 How MCP works": {
+      "category": "ai_agents",
+      "line1": "How MCP works for AI agents",
+      "keywords_line": "Keywords: MCP, Model Context Protocol, AI agents, tool calling, LLM",
+      "hashtags": [
+        "#ai",
+        "#mcp",
+        "#aiagents",
+        "#llm",
+        "#generativeai"
+      ],
+      "hashtag_count": 5
+    },
+    "Database indexing \u2014 why queries get slow": {
+      "category": "databases",
+      "line1": "Database indexing \u2014 why your queries get slow",
+      "keywords_line": "Keywords: database indexing, SQL indexes, query performance, B-tree, databases",
+      "hashtags": [
+        "#softwareengineering",
+        "#database",
+        "#sql",
+        "#backend",
+        "#databasedesign"
+      ],
+      "hashtag_count": 5
+    },
+    "RAG series Part 3 \u2014 Embeddings explained": {
+      "category": "rag",
+      "line1": "Embeddings explained for RAG and AI search",
+      "keywords_line": "Keywords: embeddings, vector embeddings, RAG, semantic search, machine learning",
+      "hashtags": [
+        "#ai",
+        "#embeddings",
+        "#rag",
+        "#llm",
+        "#generativeai"
+      ],
+      "hashtag_count": 5
+    },
+    "Rate limiting series Part 3 \u2014 Sliding vs fixed window": {
+      "category": "apis",
+      "line1": "Sliding window vs fixed window rate limiting",
+      "keywords_line": "Keywords: sliding window, fixed window, rate limiting, API design",
+      "hashtags": [
+        "#softwareengineering",
+        "#ratelimiting",
+        "#apidesign",
+        "#api",
+        "#restapi"
+      ],
+      "hashtag_count": 5
+    },
+    "Pagination done right (cursor vs offset)": {
+      "category": "apis",
+      "line1": "Pagination done right: cursor vs offset",
+      "keywords_line": "Keywords: API pagination, cursor pagination, offset pagination, REST API",
+      "hashtags": [
+        "#softwareengineering",
+        "#apidesign",
+        "#restapi",
+        "#api",
+        "#backenddeveloper"
+      ],
+      "hashtag_count": 5
+    },
+    "Token costs compared across providers": {
+      "category": "llm",
+      "line1": "LLM token costs compared across providers",
+      "keywords_line": "Keywords: token costs, LLM pricing, OpenAI pricing, prompt tokens, AI cost",
+      "hashtags": [
+        "#ai",
+        "#llm",
+        "#tokeneconomics",
+        "#largelanguagemodels",
+        "#openai"
+      ],
+      "hashtag_count": 5
+    },
+    "Agentic series Part 3 \u2014 Building a simple agent with tool-calling": {
+      "category": "ai_agents",
+      "line1": "Building a simple AI agent with tool calling",
+      "keywords_line": "Keywords: tool calling, function calling, AI agents, LLM tools, agentic AI",
+      "hashtags": [
+        "#ai",
+        "#toolcalling",
+        "#aiagents",
+        "#llm",
+        "#generativeai"
+      ],
+      "hashtag_count": 5
+    },
+    "Horizontal vs vertical scaling": {
+      "category": "system_design",
+      "line1": "Horizontal vs vertical scaling explained",
+      "keywords_line": "Keywords: horizontal scaling, vertical scaling, scalability, system design",
+      "hashtags": [
+        "#softwareengineering",
+        "#scalability",
+        "#systemdesign",
+        "#distributedsystems",
+        "#backend"
+      ],
+      "hashtag_count": 5
+    },
+    "RAG series Part 4 \u2014 Vector databases": {
+      "category": "rag",
+      "line1": "Vector databases explained for RAG",
+      "keywords_line": "Keywords: vector database, Pinecone, Weaviate, RAG, embeddings, similarity search",
+      "hashtags": [
+        "#ai",
+        "#vectordatabase",
+        "#rag",
+        "#llm",
+        "#generativeai"
+      ],
+      "hashtag_count": 5
+    },
+    "Rate limiting series Part 4 \u2014 Distributed rate limiting (series ends)": {
+      "category": "apis",
+      "line1": "Distributed rate limiting explained",
+      "keywords_line": "Keywords: distributed rate limiting, Redis rate limit, API gateway, system design",
+      "hashtags": [
+        "#softwareengineering",
+        "#ratelimiting",
+        "#distributedsystems",
+        "#api",
+        "#restapi"
+      ],
+      "hashtag_count": 5
+    },
+    "Webhooks explained simply": {
+      "category": "apis",
+      "line1": "Webhooks explained simply",
+      "keywords_line": "Keywords: webhooks, event-driven APIs, HTTP callbacks, API design",
+      "hashtags": [
+        "#softwareengineering",
+        "#webhooks",
+        "#apidesign",
+        "#api",
+        "#restapi"
+      ],
+      "hashtag_count": 5
+    },
+    "Why your LLM API bill is high": {
+      "category": "llm",
+      "line1": "Why your LLM API bill is high",
+      "keywords_line": "Keywords: LLM API cost, token usage, prompt caching, AI billing, OpenAI",
+      "hashtags": [
+        "#ai",
+        "#llm",
+        "#tokeneconomics",
+        "#largelanguagemodels",
+        "#openai"
+      ],
+      "hashtag_count": 5
+    },
+    "Agentic series Part 4 \u2014 Multi-agent systems (series ends)": {
+      "category": "ai_agents",
+      "line1": "Multi-agent AI systems explained",
+      "keywords_line": "Keywords: multi-agent systems, AI agents, agent orchestration, LLM agents",
+      "hashtags": [
+        "#ai",
+        "#multiagent",
+        "#aiagents",
+        "#llm",
+        "#generativeai"
+      ],
+      "hashtag_count": 5
+    },
+    "Message queues (Kafka/RabbitMQ) \u2014 why you need one": {
+      "category": "system_design",
+      "line1": "Message queues explained: why you need Kafka or RabbitMQ",
+      "keywords_line": "Keywords: message queues, Kafka, RabbitMQ, async processing, system design",
+      "hashtags": [
+        "#softwareengineering",
+        "#messagequeue",
+        "#kafka",
+        "#systemdesign",
+        "#distributedsystems"
+      ],
+      "hashtag_count": 5
+    },
+    "RAG series Part 5 \u2014 Why your RAG app is hallucinating (series ends)": {
+      "category": "rag",
+      "line1": "Why your RAG app is hallucinating",
+      "keywords_line": "Keywords: RAG hallucination, retrieval quality, chunking, LLM groundedness",
+      "hashtags": [
+        "#ai",
+        "#rag",
+        "#ragpipeline",
+        "#llm",
+        "#generativeai"
+      ],
+      "hashtag_count": 5
+    },
+    "API authentication: keys vs OAuth vs JWT (API set ends)": {
+      "category": "apis",
+      "line1": "API authentication: API keys vs OAuth vs JWT",
+      "keywords_line": "Keywords: API authentication, OAuth, JWT, API keys, security",
+      "hashtags": [
+        "#softwareengineering",
+        "#oauth",
+        "#jwt",
+        "#api",
+        "#restapi"
+      ],
+      "hashtag_count": 5
+    },
+    "Prompt caching \u2014 how it saves money (tokens set ends)": {
+      "category": "llm",
+      "line1": "Prompt caching \u2014 how it saves LLM money",
+      "keywords_line": "Keywords: prompt caching, LLM cost, token savings, Anthropic caching, OpenAI",
+      "hashtags": [
+        "#ai",
+        "#promptengineering",
+        "#llm",
+        "#largelanguagemodels",
+        "#openai"
+      ],
+      "hashtag_count": 5
+    },
+    "Common agent failure modes (agentic set ends)": {
+      "category": "ai_agents",
+      "line1": "Common AI agent failure modes",
+      "keywords_line": "Keywords: AI agent failures, tool calling errors, agent loops, reliability",
+      "hashtags": [
+        "#ai",
+        "#aiagents",
+        "#agenticAI",
+        "#llm",
+        "#generativeai"
+      ],
+      "hashtag_count": 5
+    },
+    "CAP theorem in plain terms": {
+      "category": "system_design",
+      "line1": "CAP theorem explained in plain terms",
+      "keywords_line": "Keywords: CAP theorem, consistency, availability, partition tolerance, distributed systems",
+      "hashtags": [
+        "#softwareengineering",
+        "#captheorem",
+        "#distributedsystems",
+        "#systemdesign",
+        "#backend"
+      ],
+      "hashtag_count": 5
+    },
+    "Idempotency in APIs \u2014 why it matters": {
+      "category": "apis",
+      "line1": "Idempotency in APIs \u2014 why it matters",
+      "keywords_line": "Keywords: idempotency, idempotent API, retries, API design, backend",
+      "hashtags": [
+        "#softwareengineering",
+        "#idempotency",
+        "#apidesign",
+        "#api",
+        "#restapi"
+      ],
+      "hashtag_count": 5
+    },
+    "Few-shot vs zero-shot prompting": {
+      "category": "llm",
+      "line1": "Few-shot vs zero-shot prompting explained",
+      "keywords_line": "Keywords: few-shot prompting, zero-shot prompting, prompt engineering, LLM",
+      "hashtags": [
+        "#ai",
+        "#promptengineering",
+        "#llm",
+        "#largelanguagemodels",
+        "#openai"
+      ],
+      "hashtag_count": 5
+    },
+    "Streaming responses \u2014 why and how": {
+      "category": "llm",
+      "line1": "Streaming LLM responses \u2014 why and how",
+      "keywords_line": "Keywords: streaming responses, SSE, LLM streaming, token streaming, APIs",
+      "hashtags": [
+        "#ai",
+        "#llm",
+        "#apidesign",
+        "#largelanguagemodels",
+        "#openai"
+      ],
+      "hashtag_count": 5
+    },
+    "Java garbage collection explained simply": {
+      "category": "languages_java",
+      "line1": "Java garbage collection explained simply",
+      "keywords_line": "Keywords: Java GC, garbage collection, JVM memory, Java performance",
+      "hashtags": [
+        "#programming",
+        "#java",
+        "#jvm",
+        "#javadeveloper",
+        "#softwareengineering"
+      ],
+      "hashtag_count": 5
+    },
+    "Python GIL explained (and why it matters)": {
+      "category": "languages_python",
+      "line1": "Python GIL explained (and why it matters)",
+      "keywords_line": "Keywords: Python GIL, global interpreter lock, concurrency, multithreading Python",
+      "hashtags": [
+        "#python",
+        "#pythontips",
+        "#pythonprogramming",
+        "#coding",
+        "#pythondeveloper"
+      ],
+      "hashtag_count": 5
+    },
+    "Why PHP still powers a huge chunk of the web": {
+      "category": "languages_php",
+      "line1": "Why PHP still powers a huge chunk of the web",
+      "keywords_line": "Keywords: PHP, WordPress, Laravel, web development, backend",
+      "hashtags": [
+        "#programming",
+        "#php",
+        "#webdev",
+        "#phpdeveloper",
+        "#backend"
+      ],
+      "hashtag_count": 5
+    },
+    "Node.js event loop explained": {
+      "category": "languages_nodejs",
+      "line1": "Node.js event loop explained",
+      "keywords_line": "Keywords: Node.js event loop, non-blocking I/O, JavaScript async, backend",
+      "hashtags": [
+        "#javascript",
+        "#nodejs",
+        "#nodejstips",
+        "#backend",
+        "#javascripttips"
+      ],
+      "hashtag_count": 5
+    },
+    "SQL vs NoSQL \u2014 real decision framework": {
+      "category": "databases",
+      "line1": "SQL vs NoSQL \u2014 a real decision framework",
+      "keywords_line": "Keywords: SQL vs NoSQL, database choice, Postgres, MongoDB, data modeling",
+      "hashtags": [
+        "#softwareengineering",
+        "#sql",
+        "#nosql",
+        "#database",
+        "#backend"
+      ],
+      "hashtag_count": 5
+    },
+    "Docker vs virtual machines \u2014 the real difference": {
+      "category": "devops_docker",
+      "line1": "Docker vs virtual machines \u2014 the real difference",
+      "keywords_line": "Keywords: Docker vs VM, containers, virtualization, DevOps",
+      "hashtags": [
+        "#softwareengineering",
+        "#docker",
+        "#containers",
+        "#kubernetes",
+        "#cicd"
+      ],
+      "hashtag_count": 5
+    },
+    "Why your app feels slow (common bottlenecks)": {
+      "category": "system_design",
+      "line1": "Why your app feels slow \u2014 common bottlenecks",
+      "keywords_line": "Keywords: app performance, latency, bottlenecks, profiling, backend",
+      "hashtags": [
+        "#softwareengineering",
+        "#performance",
+        "#systemdesign",
+        "#distributedsystems",
+        "#backend"
+      ],
+      "hashtag_count": 5
+    },
+    "Breaking down a newly released AI model": {
+      "category": "ai_general",
+      "line1": "Breaking down a newly released AI model",
+      "keywords_line": "Keywords: new AI model, LLM release, model comparison, generative AI",
+      "hashtags": [
+        "#ai",
+        "#generativeai",
+        "#machinelearning",
+        "#openai",
+        "#aitools"
+      ],
+      "hashtag_count": 5
+    },
+    "Connection pooling explained": {
+      "category": "databases",
+      "line1": "Database connection pooling explained",
+      "keywords_line": "Keywords: connection pooling, database connections, Postgres pool, backend performance",
+      "hashtags": [
+        "#softwareengineering",
+        "#database",
+        "#backend",
+        "#sql",
+        "#databasedesign"
+      ],
+      "hashtag_count": 5
+    },
+    "Chain-of-thought prompting explained": {
+      "category": "llm",
+      "line1": "Chain-of-thought prompting explained",
+      "keywords_line": "Keywords: chain of thought, CoT prompting, prompt engineering, LLM reasoning",
+      "hashtags": [
+        "#ai",
+        "#promptengineering",
+        "#llm",
+        "#largelanguagemodels",
+        "#openai"
+      ],
+      "hashtag_count": 5
+    },
+    "Function calling / tool use explained": {
+      "category": "ai_agents",
+      "line1": "Function calling and tool use explained for LLMs",
+      "keywords_line": "Keywords: function calling, tool use, LLM tools, OpenAI functions, agents",
+      "hashtags": [
+        "#ai",
+        "#toolcalling",
+        "#llm",
+        "#aiagents",
+        "#generativeai"
+      ],
+      "hashtag_count": 5
+    },
+    "Java concurrency: threads vs virtual threads": {
+      "category": "languages_java",
+      "line1": "Java concurrency: threads vs virtual threads",
+      "keywords_line": "Keywords: Java virtual threads, Project Loom, concurrency, multithreading",
+      "hashtags": [
+        "#programming",
+        "#java",
+        "#javatips",
+        "#javadeveloper",
+        "#softwareengineering"
+      ],
+      "hashtag_count": 5
+    },
+    "Async/await in Python \u2014 when to actually use it": {
+      "category": "languages_python",
+      "line1": "Async/await in Python \u2014 when to actually use it",
+      "keywords_line": "Keywords: Python asyncio, async await, concurrency, I/O bound Python",
+      "hashtags": [
+        "#python",
+        "#pythontips",
+        "#pythonprogramming",
+        "#coding",
+        "#pythondeveloper"
+      ],
+      "hashtag_count": 5
+    },
+    "PHP performance tips most devs skip": {
+      "category": "languages_php",
+      "line1": "PHP performance tips most developers skip",
+      "keywords_line": "Keywords: PHP performance, OPcache, PHP 8, backend optimization",
+      "hashtags": [
+        "#programming",
+        "#php",
+        "#phptips",
+        "#phpdeveloper",
+        "#backend"
+      ],
+      "hashtag_count": 5
+    },
+    "Promises vs async/await \u2014 clearing the confusion": {
+      "category": "languages_nodejs",
+      "line1": "Promises vs async/await \u2014 clearing the confusion",
+      "keywords_line": "Keywords: promises vs async await, JavaScript async, Node.js, ES6",
+      "hashtags": [
+        "#javascript",
+        "#javascripttips",
+        "#nodejs",
+        "#nodejstips",
+        "#backend"
+      ],
+      "hashtag_count": 5
+    },
+    "N+1 query problem explained": {
+      "category": "databases",
+      "line1": "The N+1 query problem explained",
+      "keywords_line": "Keywords: N+1 query, ORM performance, SQL joins, database optimization",
+      "hashtags": [
+        "#softwareengineering",
+        "#sql",
+        "#database",
+        "#backend",
+        "#databasedesign"
+      ],
+      "hashtag_count": 5
+    },
+    "CI/CD pipeline explained in 60 seconds": {
+      "category": "devops_docker",
+      "line1": "CI/CD pipeline explained in 60 seconds",
+      "keywords_line": "Keywords: CI/CD, continuous integration, continuous delivery, DevOps pipeline",
+      "hashtags": [
+        "#softwareengineering",
+        "#cicd",
+        "#devops",
+        "#docker",
+        "#kubernetes"
+      ],
+      "hashtag_count": 5
+    },
+    "Database query optimization \u2014 one practical tip": {
+      "category": "databases",
+      "line1": "Database query optimization \u2014 one practical tip",
+      "keywords_line": "Keywords: query optimization, SQL performance, EXPLAIN, indexes",
+      "hashtags": [
+        "#softwareengineering",
+        "#sql",
+        "#sqltips",
+        "#database",
+        "#backend"
+      ],
+      "hashtag_count": 5
+    },
+    "New dev tool spotlight \u2014 what it solves": {
+      "category": "coding_general",
+      "line1": "New developer tool spotlight \u2014 what it solves",
+      "keywords_line": "Keywords: developer tools, productivity, coding tools, software engineering",
+      "hashtags": [
+        "#coding",
+        "#devtools",
+        "#codetips",
+        "#softwareengineering",
+        "#webdev"
+      ],
+      "hashtag_count": 5
+    },
+    "Database sharding basics": {
+      "category": "databases",
+      "line1": "Database sharding basics explained",
+      "keywords_line": "Keywords: database sharding, horizontal partitioning, scalability, distributed databases",
+      "hashtags": [
+        "#softwareengineering",
+        "#database",
+        "#scalability",
+        "#sql",
+        "#backend"
+      ],
+      "hashtag_count": 5
+    },
+    "System prompts vs user prompts \u2014 the difference": {
+      "category": "llm",
+      "line1": "System prompts vs user prompts \u2014 the difference",
+      "keywords_line": "Keywords: system prompt, user prompt, prompt engineering, LLM instructions",
+      "hashtags": [
+        "#ai",
+        "#promptengineering",
+        "#llm",
+        "#largelanguagemodels",
+        "#openai"
+      ],
+      "hashtag_count": 5
+    },
+    "Handling LLM rate limits gracefully in your app": {
+      "category": "llm",
+      "line1": "Handling LLM rate limits gracefully in your app",
+      "keywords_line": "Keywords: LLM rate limits, API retries, backoff, OpenAI rate limit, production AI",
+      "hashtags": [
+        "#ai",
+        "#llm",
+        "#ratelimiting",
+        "#largelanguagemodels",
+        "#openai"
+      ],
+      "hashtag_count": 5
+    },
+    "Common Java memory leak causes": {
+      "category": "languages_java",
+      "line1": "Common Java memory leak causes",
+      "keywords_line": "Keywords: Java memory leak, heap dump, JVM, OutOfMemoryError",
+      "hashtags": [
+        "#programming",
+        "#java",
+        "#jvm",
+        "#javadeveloper",
+        "#softwareengineering"
+      ],
+      "hashtag_count": 5
+    },
+    "Python decorators explained simply": {
+      "category": "languages_python",
+      "line1": "Python decorators explained simply",
+      "keywords_line": "Keywords: Python decorators, wrappers, Python tips, metaprogramming",
+      "hashtags": [
+        "#python",
+        "#pythontips",
+        "#pythonprogramming",
+        "#coding",
+        "#pythondeveloper"
+      ],
+      "hashtag_count": 5
+    },
+    "Modern PHP (8.x) features devs don't know about": {
+      "category": "languages_php",
+      "line1": "Modern PHP 8.x features developers don't know about",
+      "keywords_line": "Keywords: PHP 8, PHP features, typed properties, match expression, JIT",
+      "hashtags": [
+        "#programming",
+        "#php",
+        "#phptips",
+        "#phpdeveloper",
+        "#backend"
+      ],
+      "hashtag_count": 5
+    },
+    "Common memory leaks in Node apps": {
+      "category": "languages_nodejs",
+      "line1": "Common memory leaks in Node.js apps",
+      "keywords_line": "Keywords: Node.js memory leak, heap snapshot, JavaScript memory, V8",
+      "hashtags": [
+        "#javascript",
+        "#nodejs",
+        "#nodejstips",
+        "#backend",
+        "#javascripttips"
+      ],
+      "hashtag_count": 5
+    },
+    "Database transactions and ACID simply explained": {
+      "category": "databases",
+      "line1": "Database transactions and ACID simply explained",
+      "keywords_line": "Keywords: ACID, database transactions, isolation levels, consistency",
+      "hashtags": [
+        "#softwareengineering",
+        "#database",
+        "#sql",
+        "#backend",
+        "#databasedesign"
+      ],
+      "hashtag_count": 5
+    },
+    "Why containers restart (common causes)": {
+      "category": "devops_docker",
+      "line1": "Why containers restart \u2014 common causes",
+      "keywords_line": "Keywords: Docker restart, container crash, OOMKilled, Kubernetes pods",
+      "hashtags": [
+        "#softwareengineering",
+        "#docker",
+        "#containers",
+        "#kubernetes",
+        "#cicd"
+      ],
+      "hashtag_count": 5
+    },
+    "Memory vs CPU bottlenecks \u2014 how to tell which": {
+      "category": "system_design",
+      "line1": "Memory vs CPU bottlenecks \u2014 how to tell which",
+      "keywords_line": "Keywords: CPU bottleneck, memory bottleneck, profiling, performance tuning",
+      "hashtags": [
+        "#softwareengineering",
+        "#performance",
+        "#systemdesign",
+        "#distributedsystems",
+        "#backend"
+      ],
+      "hashtag_count": 5
+    },
+    "AI coding assistant comparison": {
+      "category": "ai_general",
+      "line1": "AI coding assistant comparison",
+      "keywords_line": "Keywords: AI coding assistants, Copilot, Cursor, Codeium, developer tools",
+      "hashtags": [
+        "#ai",
+        "#aitools",
+        "#coding",
+        "#machinelearning",
+        "#openai"
+      ],
+      "hashtag_count": 5
+    },
+    "Circuit breaker pattern": {
+      "category": "system_design",
+      "line1": "Circuit breaker pattern explained",
+      "keywords_line": "Keywords: circuit breaker, resilience, microservices, fault tolerance",
+      "hashtags": [
+        "#softwareengineering",
+        "#microservices",
+        "#systemdesign",
+        "#distributedsystems",
+        "#backend"
+      ],
+      "hashtag_count": 5
+    },
+    "Structured output from LLMs (JSON mode)": {
+      "category": "llm",
+      "line1": "Structured output from LLMs (JSON mode)",
+      "keywords_line": "Keywords: JSON mode, structured output, LLM schema, function calling",
+      "hashtags": [
+        "#ai",
+        "#llm",
+        "#promptengineering",
+        "#largelanguagemodels",
+        "#openai"
+      ],
+      "hashtag_count": 5
+    },
+    "Fallback strategies when an LLM API fails": {
+      "category": "llm",
+      "line1": "Fallback strategies when an LLM API fails",
+      "keywords_line": "Keywords: LLM fallback, API resilience, retries, multi-provider AI",
+      "hashtags": [
+        "#ai",
+        "#llm",
+        "#apidesign",
+        "#largelanguagemodels",
+        "#openai"
+      ],
+      "hashtag_count": 5
+    },
+    "Spring Boot: what dependency injection actually does": {
+      "category": "languages_java",
+      "line1": "Spring Boot: what dependency injection actually does",
+      "keywords_line": "Keywords: Spring Boot, dependency injection, IoC, Java backend",
+      "hashtags": [
+        "#programming",
+        "#springboot",
+        "#java",
+        "#javadeveloper",
+        "#softwareengineering"
+      ],
+      "hashtag_count": 5
+    },
+    "Common Python performance mistakes": {
+      "category": "languages_python",
+      "line1": "Common Python performance mistakes",
+      "keywords_line": "Keywords: Python performance, slow Python, profiling, optimization",
+      "hashtags": [
+        "#python",
+        "#pythontips",
+        "#pythonprogramming",
+        "#coding",
+        "#pythondeveloper"
+      ],
+      "hashtag_count": 5
+    },
+    "Why your Node API is slow (common culprits)": {
+      "category": "languages_nodejs",
+      "line1": "Why your Node.js API is slow \u2014 common culprits",
+      "keywords_line": "Keywords: Node.js performance, slow API, async blocking, Express",
+      "hashtags": [
+        "#javascript",
+        "#nodejs",
+        "#backend",
+        "#nodejstips",
+        "#javascripttips"
+      ],
+      "hashtag_count": 5
+    },
+    "Read replicas \u2014 how they actually help": {
+      "category": "databases",
+      "line1": "Read replicas \u2014 how they actually help",
+      "keywords_line": "Keywords: read replicas, database scaling, replication, Postgres",
+      "hashtags": [
+        "#softwareengineering",
+        "#database",
+        "#scalability",
+        "#sql",
+        "#backend"
+      ],
+      "hashtag_count": 5
+    },
+    "Basic Kubernetes concepts without the jargon": {
+      "category": "devops_docker",
+      "line1": "Basic Kubernetes concepts without the jargon",
+      "keywords_line": "Keywords: Kubernetes basics, pods, deployments, containers, DevOps",
+      "hashtags": [
+        "#softwareengineering",
+        "#kubernetes",
+        "#devops",
+        "#docker",
+        "#cicd"
+      ],
+      "hashtag_count": 5
+    },
+    "Fine-tuning vs RAG vs prompting \u2014 when to use which": {
+      "category": "rag",
+      "line1": "Fine-tuning vs RAG vs prompting \u2014 when to use which",
+      "keywords_line": "Keywords: fine-tuning vs RAG, prompt engineering, LLM customization, AI",
+      "hashtags": [
+        "#ai",
+        "#rag",
+        "#finetuning",
+        "#llm",
+        "#generativeai"
+      ],
+      "hashtag_count": 5
+    },
+    "Java Streams API \u2014 practical examples": {
+      "category": "languages_java",
+      "line1": "Java Streams API \u2014 practical examples",
+      "keywords_line": "Keywords: Java Streams, functional Java, map filter reduce, Java 8",
+      "hashtags": [
+        "#programming",
+        "#java",
+        "#javatips",
+        "#javadeveloper",
+        "#softwareengineering"
+      ],
+      "hashtag_count": 5
+    },
+    "JWT access vs refresh tokens explained": {
+      "category": "apis",
+      "line1": "JWT access vs refresh tokens explained",
+      "keywords_line": "Keywords: JWT, access token, refresh token, API authentication, Bearer token",
+      "hashtags": [
+        "#softwareengineering",
+        "#jwt",
+        "#authentication",
+        "#api",
+        "#restapi"
+      ],
+      "hashtag_count": 5
+    },
+    "Redis caching explained": {
+      "category": "system_design",
+      "line1": "Redis caching explained for backend apps",
+      "keywords_line": "Keywords: Redis, caching, cache-aside, backend performance, system design",
+      "hashtags": [
+        "#softwareengineering",
+        "#redis",
+        "#caching",
+        "#systemdesign",
+        "#distributedsystems"
+      ],
+      "hashtag_count": 5
+    },
+    "What is Docker explained": {
+      "category": "devops_docker",
+      "line1": "What is Docker explained simply",
+      "keywords_line": "Keywords: Docker, containers, images, DevOps, containerization",
+      "hashtags": [
+        "#softwareengineering",
+        "#docker",
+        "#containers",
+        "#dockertips",
+        "#kubernetes"
+      ],
+      "hashtag_count": 5
+    },
+    "Dockerfile explained": {
+      "category": "devops_docker",
+      "line1": "Dockerfile explained \u2014 how images get built",
+      "keywords_line": "Keywords: Dockerfile, Docker image, FROM RUN COPY, containers, DevOps",
+      "hashtags": [
+        "#softwareengineering",
+        "#docker",
+        "#dockerfile",
+        "#dockertips",
+        "#kubernetes"
+      ],
+      "hashtag_count": 5
+    },
+    "Docker images vs containers": {
+      "category": "devops_docker",
+      "line1": "Docker images vs containers \u2014 the real difference",
+      "keywords_line": "Keywords: Docker image, container, immutable image, DevOps",
+      "hashtags": [
+        "#softwareengineering",
+        "#docker",
+        "#containers",
+        "#kubernetes",
+        "#cicd"
+      ],
+      "hashtag_count": 5
+    },
+    "Docker volumes explained": {
+      "category": "devops_docker",
+      "line1": "Docker volumes explained \u2014 keep data when containers die",
+      "keywords_line": "Keywords: Docker volumes, persistent storage, containers, DevOps",
+      "hashtags": [
+        "#softwareengineering",
+        "#docker",
+        "#dockervolumes",
+        "#kubernetes",
+        "#cicd"
+      ],
+      "hashtag_count": 5
+    },
+    "Docker networks explained": {
+      "category": "devops_docker",
+      "line1": "Docker networks explained \u2014 how containers talk",
+      "keywords_line": "Keywords: Docker networks, container networking, bridge network, DevOps",
+      "hashtags": [
+        "#softwareengineering",
+        "#docker",
+        "#dockernetworks",
+        "#kubernetes",
+        "#cicd"
+      ],
+      "hashtag_count": 5
+    },
+    "Docker Compose explained": {
+      "category": "devops_docker",
+      "line1": "Docker Compose explained \u2014 multi-service apps simply",
+      "keywords_line": "Keywords: Docker Compose, multi-container, docker-compose.yml, DevOps",
+      "hashtags": [
+        "#softwareengineering",
+        "#docker",
+        "#dockercompose",
+        "#kubernetes",
+        "#cicd"
+      ],
+      "hashtag_count": 5
+    },
+    "MCP vs tools for AI agents": {
+      "category": "ai_agents",
+      "line1": "MCP vs tools for AI agents \u2014 what's the difference",
+      "keywords_line": "Keywords: MCP, Model Context Protocol, AI tools, AI agents, tool calling",
+      "hashtags": [
+        "#ai",
+        "#mcp",
+        "#aiagents",
+        "#llm",
+        "#generativeai"
+      ],
+      "hashtag_count": 5
+    },
+    "Jev vs LLM \u2014 decision model vs language model": {
+      "category": "ai_general",
+      "line1": "Jev vs LLM explained \u2014 TypeSafe AI's new decision model",
+      "keywords_line": "Keywords: Jev vs LLM, Jev AI, TypeSafe AI, AI decision model, large language model, AI automation",
+      "hashtags": [
+        "#ai",
+        "#llm",
+        "#aiautomation",
+        "#jevai",
+        "#typesafeai"
+      ],
+      "hashtag_count": 5,
+      "sources": [
+        "https://typesafe.ai/blog/introducing-system-one-models-and-jev",
+        "https://www.businesswire.com/news/home/20260915525333/en/"
+      ],
+      "added": "2026-09-25"
+    },
+    "Claude Opus 5.5 vs GPT-6 Sol": {
+      "category": "ai_general",
+      "line1": "Claude Opus 5.5 vs GPT-6 Sol",
+      "keywords_line": "Keywords: Claude Opus 5.5, GPT-6 Sol, GPT-6 Luna, Anthropic, OpenAI pricing",
+      "hashtags": [
+        "#ai",
+        "#openai",
+        "#claude",
+        "#machinelearning",
+        "#aitools"
+      ],
+      "hashtag_count": 5,
+      "sources": [
+        "https://www.anthropic.com/claude-opus-5-5",
+        "https://techcrunch.com/2026/09/22/openai-launches-gpt-6-sol-and-luna"
+      ],
+      "added": "2026-09-26"
+    }
+  }
+}

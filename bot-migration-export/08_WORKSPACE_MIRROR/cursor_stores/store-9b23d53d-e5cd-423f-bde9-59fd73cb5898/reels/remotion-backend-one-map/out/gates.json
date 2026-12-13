@@ -1,0 +1,26 @@
+{
+ "duration_35_55": {
+  "pass": true,
+  "info": "44.7s"
+ },
+ "first_frame_check": {
+  "pass": true,
+  "info": "tech=['HTTP'] broken_output='DevTools Network panel: GET /checkout -> HTTP 504 Gateway Timeout, time 8.02 s (red), red timer icon; shakes at 1.5s' lit=99.0% (manifest+pixels; no OCR on box)"
+ },
+ "tech_spelling": {
+  "pass": true,
+  "info": "clean"
+ },
+ "empty_frame_check": {
+  "pass": true,
+  "info": "samples=89 min_lit=98.95% empty_at=[]"
+ },
+ "early_payoff_6s": {
+  "pass": true,
+  "info": "payoff '504 / 8.02 s panel shakes red under '8 seconds to load. Which layer?' visible from frame 0' at 1.5s"
+ },
+ "spoken_hook_problem_first": {
+  "pass": true,
+  "info": "first spoken sentence='Your page takes eight seconds to load.' words=7 title_only=False (title goes on the tile; speak the broken result first, <=10 words)"
+ }
+}

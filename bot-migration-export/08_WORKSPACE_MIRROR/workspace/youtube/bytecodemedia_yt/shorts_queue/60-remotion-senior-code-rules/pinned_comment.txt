@@ -1,0 +1,1 @@
+Your code works, but nobody can change it. Which rule do you break most: DRY, KISS, YAGNI, one job per function, or fail fast? Comment one word.

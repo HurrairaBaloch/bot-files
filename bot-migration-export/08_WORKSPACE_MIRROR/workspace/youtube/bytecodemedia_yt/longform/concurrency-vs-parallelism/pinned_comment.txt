@@ -1,0 +1,2 @@
+Quick check: a web server spends most of its time waiting for the database. Does it need more concurrency or more parallelism? Comment your answer 👇
+Next: how Git really works → https://youtu.be/bJT1dtonuAY

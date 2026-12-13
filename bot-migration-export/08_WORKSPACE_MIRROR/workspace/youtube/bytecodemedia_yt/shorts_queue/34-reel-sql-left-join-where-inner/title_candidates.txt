@@ -1,0 +1,3 @@
+Left Join vs Inner Join: 1 WHERE Line Deleted 2 Users
+LEFT JOIN Returns 1 Row, Not 3? Move the Filter to ON
+SQL Left Join Returns 1 Row, Not 3? Move the Filter to ON

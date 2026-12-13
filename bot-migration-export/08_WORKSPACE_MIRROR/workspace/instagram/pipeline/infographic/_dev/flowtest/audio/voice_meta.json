@@ -1,0 +1,29 @@
+{
+ "engine": "kokoro-onnx (Kokoro-82M v1.0)",
+ "voice": "af_heart",
+ "speed": 0.82,
+ "texts": [
+  "Your users log in, refresh once, and get logged out, but only after you added a second server. Why?",
+  "Here's the mistake: each server keeps sessions in its own memory.",
+  "You log in on server one, so only server one stores your session. The load balancer sends your next request to server two. Server two has never seen you, so it answers four oh one.",
+  "The fix: move sessions out of the servers.",
+  "Put sessions in a shared store like Redis, so any server can read them. Sticky sessions also work, until that one server restarts and its users are logged out.",
+  "Cheat sheet: shared session store, test with two servers, and survive restarts. Send this to your backend team. Logged out again? Check where the session lives."
+ ],
+ "files": [
+  "scene_00.wav",
+  "scene_01.wav",
+  "scene_02.wav",
+  "scene_03.wav",
+  "scene_04.wav",
+  "scene_05.wav"
+ ],
+ "durations": [
+  7.33,
+  3.95,
+  13.52,
+  2.55,
+  11.4,
+  11.22
+ ]
+}

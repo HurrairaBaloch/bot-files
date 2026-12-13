@@ -1,0 +1,26 @@
+{
+  "id": "packet-routing",
+  "title": "How Packet Routing Works",
+  "category": "HOW IT WORKS",
+  "short": "ROUTING",
+  "theme": "purple",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "gap_s": 0.25,
+  "scenes": [
+    { "id": "hook", "text": "Interviewer asked: how do *2,000 packets* travel with *no map*?" },
+    { "id": "problem", "text": "You send one *3 MB* photo. But networks carry about *1,500 bytes* at a time. So your photo is cut into about *2,000* small pieces, called *packets*.",
+      "speak": "You send one 3 megabyte photo. But networks carry about 1,500 bytes at a time. So your photo is cut into about 2,000 small pieces, called packets." },
+    { "id": "question", "text": "And no machine on the way knows the *whole road*. So how does every packet still arrive? Let's build it." },
+    { "id": "step1", "text": "Step one. Think of *mailing a letter*. You write the address on the envelope. Packets do exactly that. Each one gets a label with the *IP address* it's going to, and where it came from. An IP address is a *home address* for a device." },
+    { "id": "step2", "text": "Step two. The packet reaches a *router*, a box that passes packets along. The router checks its *table*, and sends the packet one step closer. That step is called a *hop*. No router knows the whole road, only the *next hop*." },
+    { "id": "step3", "text": "Step three. Hop by hop, router to router, across the world. Packets from one photo can take *different roads*. If a road breaks, routers update their tables and go *around* it." },
+    { "id": "twist", "text": "But wait. Different roads means packets arrive *out of order*. Some even get *lost*. Your photo would be *scrambled*." },
+    { "id": "step4", "text": "Step four. Each packet carries a *number* that shows its place. Your friend's phone puts them back *in order*, and lost ones are *sent again*. That job is done by *TCP*. And that's how *2,000 packets* become *one photo* again." },
+    { "id": "save", "text": "*Save* this for your next *interview*." },
+    { "id": "recap", "text": "So, *label* each packet, *hop* router to router, take *any road*, and *number* them to rebuild. Four steps, 2,000 packets, one photo." },
+    { "id": "edge", "text": "Now the edge case. What if a packet gets stuck in a *loop* forever? *Comment* how you'd fix it." },
+    { "id": "cta", "text": "Could you explain *packet routing* in an interview? *Comment* below, and *follow* for more." }
+  ]
+}

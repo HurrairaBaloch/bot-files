@@ -1,0 +1,16 @@
+{
+  "video": "/workspace/video_project/out/ig_reel_2026-12-09.mp4",
+  "sha256": "7f2eeef3cdbc378a272a913d600954694184c1a35f659b8c22e70e4a8f817c40",
+  "topic": "How 2FA codes work (TOTP)",
+  "score": 86,
+  "decision": "approve",
+  "reviewer": "tech expert",
+  "reviewed_at": "2026-12-08T18:15:00+05:00",
+  "platforms": [
+    "instagram"
+  ],
+  "window": "2026-12-09 10:30 PKT sharp (start prep ~10:00)",
+  "youtube_short_repost": "do not hand to ByteCode YouTube; Instagram only",
+  "facebook": "do not post",
+  "notes": "Post as-is. Any rebuild voids this approval. Lean QC: sha match, -14.0 LUFS, -1.5 dBTP (at limit), no black/freeze; tile reviewed: clear lime theme, hook, 4 steps, recap, CTA. Nits: 'every30' word overlap at start, aim TP -1.8 next time."
+}

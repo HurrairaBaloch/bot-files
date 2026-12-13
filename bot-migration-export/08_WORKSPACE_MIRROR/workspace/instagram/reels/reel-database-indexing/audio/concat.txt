@@ -1,0 +1,3 @@
+file '/workspace/instagram/reels/reel-database-indexing/audio/silence_lead.mp3'
+file '/workspace/instagram/reels/reel-database-indexing/audio/voice_norm.mp3'
+file '/workspace/instagram/reels/reel-database-indexing/audio/silence_tail.mp3'

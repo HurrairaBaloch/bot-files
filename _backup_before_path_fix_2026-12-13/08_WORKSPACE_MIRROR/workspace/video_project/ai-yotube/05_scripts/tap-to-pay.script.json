@@ -1,0 +1,63 @@
+{
+  "id": "tap-to-pay",
+  "title": "How Tap to Pay Works",
+  "category": "HOW IT WORKS",
+  "short": "tap to pay",
+  "theme": "orange",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "gap_s": 0.25,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Your phone pays from *4 centimeters* and never shows the shop your *card number*. How?"
+    },
+    {
+      "id": "problem",
+      "text": "You hold your phone near the reader. *Beep*. Paid. But that reader belongs to a *stranger*. If it got your real *card number*, it could be *copied*. So why is it *safe*?"
+    },
+    {
+      "id": "question",
+      "text": "So how does one tap pay without giving your card away? Let's build it."
+    },
+    {
+      "id": "step1",
+      "text": "Step one. A tiny *radio*. Think of two people who can only *whisper* across a small table. The reader makes a weak radio field called *NFC*. Your phone or card answers only within about *4 centimeters*. A card has no battery. The field *powers* it.",
+      "speak": "Step one. A tiny radio. Think of two people who can only whisper across a small table. The reader makes a weak radio field called N F C. Your phone or card answers only within about 4 centimeters. A card has no battery. The field powers it."
+    },
+    {
+      "id": "step2",
+      "text": "Step two. A *stand-in number*. Your phone wallet does not send your real card number. It sends a *token*. The shop only sees the token. Your real number stays with the *bank*."
+    },
+    {
+      "id": "twist",
+      "text": "But wait. What if someone *copies* that token? Can they pay with it?"
+    },
+    {
+      "id": "step3",
+      "text": "Step three. A *one-time code*. On every tap, a secret key inside your phone or card mixes the *amount*, a *counter*, and a *random number* into a short code. It works for *one payment* only. A copied code is *useless*."
+    },
+    {
+      "id": "step4",
+      "text": "Step four. The *bank* says yes. The reader sends the token and the code to the *card network*. It swaps the token back to your real card. Your bank checks the code and says *approved*. All in a *second* or two."
+    },
+    {
+      "id": "save",
+      "text": "*Save* this for your next *interview*."
+    },
+    {
+      "id": "recap",
+      "text": "So, a tiny *radio* called NFC that works within 4 centimeters. A *token* instead of your card number. A *one-time code* for every tap. And your *bank* says yes. Four steps, and that's tap to pay.",
+      "speak": "So, a tiny radio called N F C that works within 4 centimeters. A token instead of your card number. A one-time code for every tap. And your bank says yes. Four steps, and that's tap to pay."
+    },
+    {
+      "id": "edge",
+      "text": "Now the edge case. A thief stands *close* to you in a crowd with a reader. Can they *charge* your card? *Comment* your answer."
+    },
+    {
+      "id": "cta",
+      "text": "Guess how many times you *tapped to pay* this month? *Comment* your number, and *follow* for more."
+    }
+  ]
+}

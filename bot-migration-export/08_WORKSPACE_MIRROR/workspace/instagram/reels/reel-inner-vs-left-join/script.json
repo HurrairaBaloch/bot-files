@@ -1,0 +1,188 @@
+{
+  "title": "INNER JOIN vs LEFT JOIN: where did my rows go?",
+  "topic": "INNER JOIN vs LEFT JOIN",
+  "platform": "instagram",
+  "slot": "Mon 2026-10-05 11:00 PKT (INSTAGRAM only)",
+  "techs": [
+    "postgresql",
+    "sqlite"
+  ],
+  "category": "databases",
+  "cover_title": "3 CUSTOMERS VANISHED",
+  "cover_kicker": "INNER JOIN vs LEFT JOIN",
+  "caption": {
+    "line1": "INNER JOIN vs LEFT JOIN explained: why three customers vanished from my SQL query",
+    "cta": "Save this before your next SQL interview and follow @bytecodemedia for daily dev tips.",
+    "question": "Have you ever lost rows to a WHERE filter after a LEFT JOIN?",
+    "hashtags": [
+      "#sql",
+      "#sqljoins",
+      "#database",
+      "#dataanalytics",
+      "#postgresql"
+    ]
+  },
+  "alt_text": "INNER JOIN vs LEFT JOIN explained with a real SQLite demo: 6 customers, 3 with orders. INNER JOIN returns only the 3 matching customers; LEFT JOIN keeps all 6 and fills missing orders with NULL; WHERE o.id IS NULL finds the 3 customers with no orders; a right-table filter in WHERE turns the LEFT JOIN into an INNER JOIN (2 rows), while the same filter in ON keeps all 6.",
+  "sources": [
+    "PostgreSQL docs: Tutorial 2.6 Joins Between Tables (postgresql.org/docs/current/tutorial-join.html)",
+    "PostgreSQL docs: 7.2.1.1 Joined Tables (qualified joins, ON vs WHERE for outer joins)",
+    "Demo executed with sqlite3 3.50.4 (demo_setup.sql + demo/shop.db); counts asserted by the builder and demo/verify.sh"
+  ],
+  "scenes": [
+    {
+      "type": "title",
+      "heading": "Where did my rows go?",
+      "headline": "3 CUSTOMERS VANISHED",
+      "highlight": "VANISHED",
+      "sub": "INNER JOIN vs LEFT JOIN",
+      "narration": "I joined two tables, and three customers vanished. Here's exactly where they went."
+    },
+    {
+      "type": "code",
+      "heading": "INNER JOIN drops rows",
+      "filename": "inner.sql",
+      "lang": "sql",
+      "code": [
+        "SELECT COUNT(*) FROM customers;",
+        "SELECT COUNT(*)",
+        "FROM customers c",
+        "JOIN orders o",
+        "  ON o.customer_id = c.id;"
+      ],
+      "output": [
+        "6",
+        "3"
+      ],
+      "highlight_output": [
+        "3"
+      ],
+      "check": {
+        "setup": "demo_setup.sql"
+      },
+      "narration": "Six customers in the table. An inner join returns only three, because it keeps just the rows that match on both sides."
+    },
+    {
+      "type": "table",
+      "heading": "LEFT JOIN keeps everyone",
+      "filename": "left.sql",
+      "code": [
+        "SELECT c.name, o.id",
+        "FROM customers c",
+        "LEFT JOIN orders o",
+        "  ON o.customer_id = c.id;"
+      ],
+      "columns": [
+        "name",
+        "order id"
+      ],
+      "rows": [
+        [
+          "Ali",
+          "1"
+        ],
+        [
+          "Sara",
+          "2"
+        ],
+        [
+          "Omar",
+          "3"
+        ],
+        [
+          "Zoya",
+          "NULL"
+        ],
+        [
+          "Bilal",
+          "NULL"
+        ],
+        [
+          "Hina",
+          "NULL"
+        ]
+      ],
+      "highlight_row": 3,
+      "narration": "A left join keeps every row from the left table. When a customer has no order, the order columns are simply null."
+    },
+    {
+      "type": "code",
+      "heading": "Customers with no orders",
+      "filename": "no_orders.sql",
+      "lang": "sql",
+      "code": [
+        "SELECT c.name",
+        "FROM customers c",
+        "LEFT JOIN orders o",
+        "  ON o.customer_id = c.id",
+        "WHERE o.id IS NULL;"
+      ],
+      "output": [
+        "Zoya",
+        "Bilal",
+        "Hina"
+      ],
+      "highlight_output": [
+        "Zoya",
+        "Bilal",
+        "Hina"
+      ],
+      "check": {
+        "setup": "demo_setup.sql"
+      },
+      "narration": "Want the customers with no orders? Left join, then keep the rows where the order id is null. There are our three missing customers."
+    },
+    {
+      "type": "terminal",
+      "heading": "The WHERE trap",
+      "title": "bash",
+      "lines": [
+        {
+          "cmd": "tail -1 filter_where.sql"
+        },
+        {
+          "out": "WHERE o.status = 'paid';"
+        },
+        {
+          "cmd": "sqlite3 shop.db < filter_where.sql"
+        },
+        {
+          "out": "customers: 2",
+          "err": true
+        },
+        {
+          "cmd": "tail -1 filter_on.sql"
+        },
+        {
+          "out": " AND o.status = 'paid';"
+        },
+        {
+          "cmd": "sqlite3 shop.db < filter_on.sql"
+        },
+        {
+          "out": "customers: 6",
+          "ok": true
+        }
+      ],
+      "narration": "Now the trap. Filter the right table in the where clause, and the null rows fail, so you get two. Move that filter into the on clause, and all six stay."
+    },
+    {
+      "type": "recap",
+      "heading": "Recap",
+      "items": [
+        {
+          "text": "INNER keeps only matches",
+          "cue": "inner"
+        },
+        {
+          "text": "LEFT keeps all, NULL if missing",
+          "cue": "left"
+        },
+        {
+          "text": "Right-table filters go in ON",
+          "cue": "filters"
+        }
+      ],
+      "narration": "Recap. Inner keeps only matches, left keeps every row with nulls, and right table filters go in the on clause."
+    }
+  ]
+}

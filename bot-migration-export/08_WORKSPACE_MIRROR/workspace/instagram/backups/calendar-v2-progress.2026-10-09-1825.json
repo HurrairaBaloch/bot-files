@@ -1,0 +1,1640 @@
+{
+ "current_day": 4,
+ "last_completed_slot": 0,
+ "start_date": "2026-09-26",
+ "timezone": "Asia/Karachi",
+ "slots": {},
+ "slots_per_day": {
+  "from_2026-10-03": 2,
+  "history": {
+   "1": 3,
+   "default": 4
+  },
+  "from_2026-10-04": 4
+ },
+ "slot_times": {
+  "from_2026-10-03": {
+   "1": "11:00",
+   "2": "21:30"
+  },
+  "history": {
+   "1": {
+    "1": "11:00",
+    "2": "18:00",
+    "3": "21:30"
+   },
+   "default": {
+    "1": "11:00",
+    "2": "15:00",
+    "3": "18:00",
+    "4": "21:30"
+   }
+  },
+  "from_2026-10-04": {
+   "ig_11:00": "11:00",
+   "ig_21:30": "21:30",
+   "fb_11:00": "11:00",
+   "fb_21:30": "21:30"
+  }
+ },
+ "slot_platforms": {
+  "ig_11:00": {
+   "platform": "instagram",
+   "time": "11:00"
+  },
+  "ig_21:30": {
+   "platform": "instagram",
+   "time": "21:30"
+  },
+  "fb_11:00": {
+   "platform": "facebook",
+   "time": "11:00"
+  },
+  "fb_21:30": {
+   "platform": "facebook",
+   "time": "21:30"
+  },
+  "ig_10:00": {
+   "platform": "instagram",
+   "time": "10:00",
+   "current": true
+  },
+  "fb_12:00": {
+   "platform": "facebook",
+   "time": "12:00",
+   "current": true
+  }
+ },
+ "schedule_note": "2026-10-04 16:33 PKT user: 4 Reels/day with DIFFERENT videos per platform: Instagram 2 unique Reels at 11:00 + 21:30 PKT, Facebook 2 OTHER unique Reels at 11:00 + 21:30 PKT. NEVER the same video on both platforms. Topics = BYTECODEMEDIA_CALENDAR_V2.md 'WEEK PLAN 2026-10-04 -> 2026-10-11 (4 slots/day)' (row by DATE + PKT TIME + PLATFORM). v5 builder (pipeline/build_reel_v5.py, Kokoro af_heart). Each platform: custom out/cover.png + out/caption_seo.txt (keyword line, CTA with @bytecodemedia, one question, blank line, exactly 5 topic hashtags). Each out/PUBLISHED.json records 'platform' ('instagram'|'facebook') and that platform's URL only.",
+ "history": {
+  "2026-09-26": {
+   "1": {
+    "time": "11:00",
+    "topic": "JS event loop trap — Guess the output",
+    "reel_folder": "reels/reel-js-event-loop-guess-output",
+    "ig": "https://www.instagram.com/reel/DdvP_bhPewG/",
+    "fb": "https://www.facebook.com/reel/1452385973438670",
+    "caption_verified": true,
+    "cover_ig": "video-frame (web composer had no custom-cover upload)",
+    "cover_fb": "out/cover.png",
+    "published_at": "2026-09-26T10:14:00+05:00"
+   },
+   "2": {
+    "time": "18:00",
+    "topic": "Claude Opus 5.5 vs GPT-6 Sol (+ Luna)",
+    "reel_folder": "reels/reel-opus-55-vs-gpt6-sol",
+    "fb": "https://www.facebook.com/reel/916391971282465",
+    "ig": null,
+    "caption_verified": true,
+    "cover_fb": "out/cover.png",
+    "platform": "FB only",
+    "published_at": "2026-09-26T18:06:00+05:00",
+    "note": "Published ~18:06 PKT (late by ~3 min due to FB upload/processing). Never Instagram."
+   },
+   "3": {
+    "time": "21:30",
+    "topic": "NestJS race condition — charged twice (check-then-act)",
+    "reel_folder": "reels/reel-nestjs-race-charged-twice",
+    "fb": "https://www.facebook.com/reel/1789575485573734",
+    "ig": null,
+    "caption_verified": true,
+    "cover_fb": "out/cover.png",
+    "platform": "FB only",
+    "published_at": "2026-09-26T21:30:18+05:00",
+    "note": "Published on time 21:30:18 PKT. Never Instagram. Hook: Two requests. Eight milliseconds apart. The customer got charged twice. → CHARGED TWICE"
+   }
+  },
+  "2026-09-27": {
+   "1": {
+    "time": "11:00",
+    "topic": "Java HashMap internals — Asked in every Java interview",
+    "reel_folder": "reels/reel-java-hashmap-internals",
+    "ig": "https://www.instagram.com/bytecodemedia/reel/Ddx6oCmR-TC/",
+    "fb": "https://www.facebook.com/reel/1332043142184406",
+    "caption_verified": true,
+    "cover_ig": "out/cover.png",
+    "cover_fb": "out/cover.png",
+    "platform": "IG + FB",
+    "published_at": "2026-09-27T11:00:53+05:00",
+    "note": "IG ~11:00:53 PKT; FB ~11:03:33 PKT (33s past 11:03 cutoff). MBS dual unavailable (IG not connected); published IG web then FB web. Custom cover.png on both. Caption+5 tags verified both."
+   },
+   "2": {
+    "time": "15:00",
+    "topic": "JS async/await inside forEach doesn't wait",
+    "reel_folder": "reels/reel-js-foreach-await-trap",
+    "fb": "https://www.facebook.com/reel/1629027245415177",
+    "ig": null,
+    "caption_verified": true,
+    "cover_fb": "out/cover.png",
+    "platform": "FB only",
+    "published_at": "2026-09-27T15:00:01+05:00",
+    "note": "Published on time 15:00:01 PKT. Never Instagram. Hook: This loop says it's done before a single await has finished. → forEach IGNORES await. Custom cover out/cover.png confirmed. Caption verified live (keyword line + CTA + 5 tags + @bytecodemedia). fonts=inter_tight_code theme=deep_rose. PACING/SYNC/SAFE ZONE PASS."
+   },
+   "3": {
+    "time": "18:00",
+    "topic": "Prompt injection: AI agent hijacked by a document",
+    "reel_folder": "reels/reel-prompt-injection-document",
+    "ig": null,
+    "fb": "https://www.facebook.com/reel/4381434438787306",
+    "caption_verified": true,
+    "cover_fb": "out/cover.png",
+    "published_at": "unknown (routine run interrupted before logging; found live 20:05 PKT with 10 views)"
+   },
+   "4": {
+    "time": "21:30",
+    "topic": "SQL NULL trap — NOT IN returns zero rows",
+    "reel_folder": "reels/reel-sql-null-notin-trap",
+    "fb": "https://www.facebook.com/reel/1624958632639251",
+    "ig": null,
+    "caption_verified": true,
+    "cover_fb": "out/cover.png",
+    "platform": "FB only",
+    "published_at": "2026-09-27T21:30:24+05:00",
+    "note": "Published on time 21:30:24 PKT. Never Instagram. Hook: This SQL query returned zero rows. The table has a thousand. → 0 ROWS?!. Theme slate_amber / inter_code. PACING/SYNC/SAFE ZONE PASS. Caption+5 tags verified live. Custom cover.png confirmed on Page grid."
+   }
+  },
+  "2026-09-28": {
+   "1": {
+    "time": "11:00",
+    "topic": "git reflog: recover commits after git reset --hard",
+    "reel_folder": "reels/reel-git-reflog-recover",
+    "ig": "https://www.instagram.com/reel/Dd0fbmJRPpE/",
+    "fb": "https://www.facebook.com/reel/1070106165927703/",
+    "caption_verified": true,
+    "cover_ig": "out/cover.png",
+    "cover_fb": "out/cover.png",
+    "platform": "IG + FB",
+    "published_at": "2026-09-28T11:00:10+05:00",
+    "note": "IG Share 11:00:10 PKT (~live 11:00:46); FB Share 11:01:36 PKT via Meta Business Suite. MBS dual unavailable (IG Profile disconnected). Custom cover.png on both. Caption+5 tags verified both. Hook: You ran git reset hard and lost a day of work. It's not gone. → NOT GONE: git reflog. theme=plum_lilac fonts=inter_tight_code. PACING/SYNC/SAFE ZONE PASS."
+   },
+   "2": {
+    "time": "15:00",
+    "topic": "Python mutable default argument trap (Guess the output)",
+    "reel_folder": "reels/reel-python-mutable-default",
+    "ig": null,
+    "fb": "https://www.facebook.com/reel/1670744261082697/",
+    "caption_verified": true,
+    "cover_ig": null,
+    "cover_fb": "out/cover.png",
+    "platform": "FB only",
+    "published_at": "2026-09-28T15:01:00+05:00",
+    "note": "FB Share via Meta Business Suite Schedule 15:00 PKT Asia/Karachi; live Published Mon Sep 28, 3:01pm (on-time within 15:00–15:03). Never Instagram. Custom cover.png (Python logo + Python Mutable Default Trap) uploaded in MBS thumbnail. Caption+5 tags verified live after See more. Hook: This Python function remembers things it should forget. Guess what the second call prints. → GUESS THE OUTPUT. theme=obsidian_lime fonts=inter_code. PACING/SYNC/SAFE ZONE PASS."
+   },
+   "3": {
+    "time": "18:00",
+    "topic": "Hindsight: open-source agent memory that learns (vectorize-io/hindsight)",
+    "reel_folder": "reels/reel-hindsight-agent-memory",
+    "fb": "https://www.facebook.com/reel/1762810971692349/",
+    "ig": null,
+    "platform": "FB only",
+    "caption_verified": true,
+    "cover_ig": null,
+    "cover_fb": "out/cover.png",
+    "published_at": "2026-09-28T18:00:00+05:00",
+    "note": "HOT-TOPIC GATE passed: github.com/trending daily #3 (+4,520★ today), 39,531★ MIT — no swap. FB via Meta Business Suite Schedule 18:00 PKT Asia/Karachi; live Published Mon Sep 28, 6:00pm (on-time). Caption+5 tags verified live after See more. Custom cover.png upload in composer failed (filechooser); thumbnail may be video-frame fallback — cover asset at out/cover.png. Hook: Your AI agent forgets everything after every chat. This trending open-source repo fixes that. → AGENTS THAT REMEMBER. theme=graphite_orange fonts=outfit_ai. Never Instagram."
+   },
+   "4": {
+    "time": "21:30",
+    "topic": "TypeScript any vs unknown",
+    "reel_folder": "reels/reel-typescript-any-vs-unknown",
+    "fb": "https://www.facebook.com/reel/1583459803262366/",
+    "ig": null,
+    "platform": "FB only",
+    "caption_verified": true,
+    "cover_ig": null,
+    "cover_fb": "out/cover.png",
+    "published_at": "2026-09-28T21:31:00+05:00",
+    "note": "HOT-TOPIC GATE passed: TS 7.0 strict default (Microsoft announce) + perennial any vs unknown; no swap. FB via Meta Business Suite Schedule 21:31 PKT Asia/Karachi (21:30 blocked by Meta 20-minute schedule minimum at ~21:10). Live Published Mon Sep 28, 9:31pm (within 21:30–21:33 window). Custom cover.png confirmed in composer preview before Schedule (TS logo + TypeScript any vs unknown). Caption+5 tags verified live after See more. Hook: Writing any in TypeScript is like turning TypeScript off. → any = TS OFF. theme=midnight_cyan fonts=archivo_narrow_warning. Never Instagram."
+   }
+  },
+  "2026-09-29": {
+   "1": {
+    "time": "11:00",
+    "topic": "React stale closure: counter stuck at 1",
+    "reel_folder": "reels/reel-react-stale-closure-counter",
+    "ig": "https://www.instagram.com/reel/Dd3EONVBqNn/",
+    "fb": "https://www.facebook.com/reel/1401327058840954",
+    "caption_verified": true,
+    "verify_pending": false,
+    "cover_ig": "out/cover.png",
+    "cover_fb": "out/cover.png",
+    "platform": "IG + FB",
+    "published_at": "2026-09-29T11:00:06+05:00",
+    "note": "IG Share 11:00:06 PKT via IG web; FB ~11:03 PKT via Meta Business Suite (processing). Custom cover.png on both. Caption+5 tags+#@bytecodemedia verified both. Hook: This React counter should go up every second. It gets stuck at one. → STUCK AT 1. theme=ink_emerald fonts=inter_tight_code. PACING/SYNC/SAFE ZONE PASS. MBS dual unavailable path: IG web then FB MBS."
+   }
+  },
+  "2026-10-02": {
+   "1": {
+    "time": "ASAP",
+    "topic": "401 vs 403: Unauthorized vs Forbidden",
+    "reel_folder": "reels/reel-401-vs-403",
+    "fb": "https://www.facebook.com/reel/1174037968485731",
+    "ig": null,
+    "caption_verified": true,
+    "cover_fb": "out/cover.png",
+    "platform": "FB only",
+    "published_at": "2026-10-02T16:08:00+05:00",
+    "note": "ASAP FB-only slot; published by user ~16:08 PKT (recorded during 20:00 duplicate check)."
+   },
+   "2": {
+    "time": "20:00",
+    "topic": "SQL injection login — how ' OR '1'='1 logs you in as admin",
+    "reel_folder": "reels/reel-sql-injection-login",
+    "fb": "https://www.facebook.com/reel/1779759363268331",
+    "ig": null,
+    "caption_verified": true,
+    "cover_fb": "out/cover.png",
+    "platform": "FB only",
+    "published_at": "2026-10-02T20:00:46+05:00",
+    "note": "One-off 20:00 FB-only slot. Published via facebook.com Page Create reel (MBS reels_composer URL unavailable). Custom cover.png confirmed in Edit thumbnail preview (Remove button after upload) before Post; live grid thumb MSE≈0.93 vs cover.png. Caption+5 tags verified live. format=ide voice=en-US-AndrewNeural music=synth_pulse_118bpm sfx=digital cover=ide_dark font=inter_code. Never Instagram."
+   }
+  },
+  "2026-10-03": {
+   "1": {
+    "time": "11:00",
+    "topic": "What happens when you type a URL",
+    "reel_folder": "reels/reel-what-happens-when-you-type-a-url",
+    "ig": "https://www.instagram.com/bytecodemedia/reel/DeBXZQkhHft/",
+    "fb": "https://www.facebook.com/reel/1138794382404186",
+    "caption_verified": true,
+    "cover_fb": "out/cover.png",
+    "platform": "IG + FB (latest override 17:23 PKT)",
+    "published_at": "2026-10-03T11:00:00+05:00",
+    "note": "Recorded from out/PUBLISHED.json during 21:30 wrap-up; 11:00 routine had failed status but Reel was live."
+   },
+   "2": {
+    "time": "21:30",
+    "topic": "TCP vs UDP: why video calls use UDP",
+    "reel_folder": "reels/reel-tcp-vs-udp-video-calls",
+    "fb": "https://www.facebook.com/reel/1086558074261511",
+    "ig": null,
+    "caption_verified": true,
+    "cover_fb": "out/cover.png",
+    "platform": "FB only",
+    "published_at": "2026-10-03T21:30:06+05:00",
+    "hook": "Your video call drops frames on purpose. → DROPS FRAMES ON PURPOSE",
+    "format": "versus",
+    "voice": "en-US-AndrewNeural",
+    "music": "electro_drive_124bpm",
+    "sfx": "punchy",
+    "cover": "versus_orangeblue",
+    "font": "archivo_battle",
+    "note": "Calendar WEEK PLAN 2026-10-03 21:30. On-time FB-only via facebook.com Page Create reel. Custom cover confirmed in composer + live grid. Caption+5 tags+#networking #tcp #udp #computernetworking #webdev + @bytecodemedia verified live. Never Instagram."
+   }
+  },
+  "2026-10-06": {
+   "fb_12:00": {
+    "time": "12:00",
+    "topic": "Kubernetes Pod vs Deployment vs Service",
+    "reel_folder": "reels/reel-k8s-pod-deployment-service",
+    "fb": "https://www.facebook.com/reel/1403793721961385",
+    "ig": null,
+    "caption_verified": true,
+    "cover_fb": "out/cover.png",
+    "platform": "FB only",
+    "published_at": "2026-10-06T12:00:07+05:00"
+   }
+  },
+  "2026-10-07": {
+   "fb_12:00": {
+    "time": "12:00",
+    "topic": "Python is vs ==: value vs identity",
+    "reel_folder": "reels/reel-python-is-vs-equals",
+    "fb": "https://www.facebook.com/reel/967226939762545",
+    "ig": null,
+    "caption_verified": true,
+    "cover_fb": "out/cover.png",
+    "platform": "FB only",
+    "published_at": "2026-10-07T12:00:05+05:00"
+   }
+  }
+ },
+ "last_date": "2026-10-02",
+ "last_topic": "SQL injection login — how ' OR '1'='1 logs you in as admin",
+ "fb": "https://www.facebook.com/reel/1779759363268331",
+ "theme": "ide_dark",
+ "ig": null,
+ "schedule_override": {
+  "set_at": "2026-10-02 16:02 PKT (user)",
+  "today_2026-10-02": "2026-10-02 only: slots are ASAP + 20:00 PKT, both FACEBOOK ONLY; the 21:30 routine run today must SKIP (do not build or publish). Normal 11:00 + 21:30 FB-only resumes 2026-10-03.",
+  "from_2026-10-03": "2 Reels/day, FACEBOOK ONLY (never Instagram, incl. 11:00) at 11:00 and 21:30 PKT until the user says otherwise. 15:00/18:00 slots PAUSED.",
+  "builder": "pipeline/build_reel_v4.py mandatory; build_reel_v2.py legacy/forbidden. Format, voice, music, SFX set and cover style must differ from the previous Reel (enforced by pipeline/v4/rotation.py; logged in rotation-log.md / v4-rotation.json).",
+  "topic_mix": "alternate broad, well-known interview/fundamental topics with strong hooks; occasional advanced one. First frame + first spoken line built for 3-second retention.",
+  "voice": "Voice is FIXED: en-US-AndrewNeural for every Reel, never rotate (user 2026-10-02).",
+  "hashtags": "Exactly 5 hashtags, ALL topic-matched; no generic #coding/#programming/#tech (user 2026-10-02). Use the calendar row's tags in ReelSpec.hashtags; seo_tags.py refuses generic fillers.",
+  "latest": "2026-10-04 16:33 user: 4/day — IG 11:00 + IG 21:30 + FB 11:00 + FB 21:30, all unique; never cross-post the same video",
+  "from_2026-10-04_21:30": "2026-10-04 16:33 PKT user: 4 Reels/day with DIFFERENT videos per platform: Instagram 2 unique Reels at 11:00 + 21:30 PKT, Facebook 2 OTHER unique Reels at 11:00 + 21:30 PKT. NEVER the same video on both platforms. Topics = BYTECODEMEDIA_CALENDAR_V2.md 'WEEK PLAN 2026-10-04 -> 2026-10-11 (4 slots/day)' (row by DATE + PKT TIME + PLATFORM). v5 builder (pipeline/build_reel_v5.py, Kokoro af_heart). Each platform: custom out/cover.png + out/caption_seo.txt (keyword line, CTA with @bytecodemedia, one question, blank line, exactly 5 topic hashtags). Each out/PUBLISHED.json records 'platform' ('instagram'|'facebook') and that platform's URL only."
+ },
+ "today_2026-10-02": {
+  "reel_A": {
+   "slot": "ASAP (FB only)",
+   "folder": "reels/reel-401-vs-403",
+   "status": "PREBUILT_READY (QA PASS) - awaiting publish by main agent",
+   "format": "versus",
+   "voice": "en-US-ChristopherNeural",
+   "music": "quiz_pizzicato_96bpm",
+   "cover_style": "versus_redteal",
+   "hashtags": "#api #webdev #restapi #http #backend (user-edited; published by user ~16:08 PKT)"
+  },
+  "reel_B": {
+   "slot": "20:00 PKT (FB only)",
+   "folder": "reels/reel-sql-injection-login",
+   "status": "PUBLISHED",
+   "format": "ide",
+   "voice": "en-US-AndrewNeural",
+   "music": "synth_pulse_118bpm",
+   "sfx": "digital",
+   "cover_style": "ide_dark",
+   "fb": "https://www.facebook.com/reel/1779759363268331",
+   "caption_verified": true,
+   "cover_fb": "out/cover.png",
+   "published_at": "2026-10-02T20:00:46+05:00",
+   "platform": "FB only"
+  }
+ },
+ "week_plan": {
+  "section": "BYTECODEMEDIA_CALENDAR_V2.md#WEEK PLAN 2026-10-04 -> 2026-10-11 (4 slots/day)",
+  "start": "2026-10-04 21:30",
+  "end": "2026-10-11 21:30",
+  "completed": [],
+  "queue": {
+   "instagram": [
+    {
+     "date": "2026-10-04",
+     "time": "21:30",
+     "topic": "Process vs thread (why one Chrome tab crash doesn't kill the others)",
+     "stack": "OS / Python",
+     "mix": "B",
+     "reel_folder": "reels/reel-process-vs-thread",
+     "status": "PREBUILT_READY (QA pass)",
+     "qa": {
+      "qa_pass": true,
+      "duration_s": 57.22
+     }
+    },
+    {
+     "date": "2026-10-05",
+     "time": "11:00",
+     "topic": "INNER JOIN vs LEFT JOIN (where did my rows go?)",
+     "stack": "SQL",
+     "mix": "B",
+     "reel_folder": "reels/reel-inner-vs-left-join",
+     "status": "PREBUILT_READY (QA pass) - NOT published",
+     "qa": {
+      "qa_pass": true,
+      "duration_s": 54.99
+     }
+    },
+    {
+     "date": "2026-10-05",
+     "time": "21:30",
+     "topic": "LLM temperature: why the same prompt gives different answers",
+     "stack": "AI",
+     "mix": "B",
+     "reel_folder": "reels/reel-llm-temperature",
+     "status": "PREBUILT_READY (QA pass) - NOT published",
+     "qa": {
+      "qa_pass": true,
+      "duration_s": 52.48
+     },
+     "planned_post": "2026-10-06 10:00 PKT (IG only)"
+    },
+    {
+     "date": "2026-10-06",
+     "time": "11:00",
+     "topic": "Hashing vs encryption (passwords)",
+     "stack": "Security",
+     "mix": "B"
+    },
+    {
+     "date": "2026-10-06",
+     "time": "21:30",
+     "topic": "Go `defer` order: guess the output",
+     "stack": "Go",
+     "mix": "B"
+    },
+    {
+     "date": "2026-10-07",
+     "time": "11:00",
+     "topic": "Git merge vs rebase (and the one branch you never rebase)",
+     "stack": "Git",
+     "mix": "B"
+    },
+    {
+     "date": "2026-10-07",
+     "time": "21:30",
+     "topic": "Why `useEffect` runs twice in development",
+     "stack": "React",
+     "mix": "B"
+    },
+    {
+     "date": "2026-10-08",
+     "time": "11:00",
+     "topic": "Interface vs abstract class (asked in every Java interview)",
+     "stack": "Java",
+     "mix": "B"
+    },
+    {
+     "date": "2026-10-08",
+     "time": "21:30",
+     "topic": "Reasoning / thinking tokens: what 'thinking' costs you",
+     "stack": "AI",
+     "mix": "A"
+    },
+    {
+     "date": "2026-10-09",
+     "time": "11:00",
+     "topic": "Python GIL: why threads don't speed up CPU work",
+     "stack": "Python",
+     "mix": "B"
+    },
+    {
+     "date": "2026-10-09",
+     "time": "21:30",
+     "topic": "Circuit breaker pattern (stop cascading failures)",
+     "stack": "System design",
+     "mix": "A"
+    },
+    {
+     "date": "2026-10-10",
+     "time": "11:00",
+     "topic": "`var` vs `let` in a loop: 3, 3, 3",
+     "stack": "JavaScript",
+     "mix": "B"
+    },
+    {
+     "date": "2026-10-10",
+     "time": "21:30",
+     "topic": "Optimistic vs pessimistic locking (lost update)",
+     "stack": "SQL / databases",
+     "mix": "A"
+    },
+    {
+     "date": "2026-10-11",
+     "time": "11:00",
+     "topic": "`git reset` vs `git revert` (undo a pushed commit)",
+     "stack": "Git",
+     "mix": "B"
+    },
+    {
+     "date": "2026-10-11",
+     "time": "21:30",
+     "topic": "LLM evals: unit tests for your prompts",
+     "stack": "AI",
+     "mix": "A"
+    }
+   ],
+   "facebook": [
+    {
+     "date": "2026-10-04",
+     "time": "21:30",
+     "topic": "Docker container vs virtual machine",
+     "stack": "Docker",
+     "mix": "B",
+     "reel_folder": "reels/reel-docker-container-vs-vm",
+     "status": "PREBUILT_READY (QA pass)",
+     "qa": {
+      "qa_pass": true,
+      "duration_s": 56.48
+     }
+    },
+    {
+     "date": "2026-10-05",
+     "time": "11:00",
+     "topic": "JavaScript `==` vs `===` (`[] == false` is true)",
+     "stack": "JavaScript",
+     "mix": "B",
+     "reel_folder": "reels/reel-js-loose-vs-strict-equality",
+     "status": "PREBUILT_READY (QA pass) - NOT published",
+     "qa": {
+      "qa_pass": true,
+      "duration_s": 56.24
+     }
+    },
+    {
+     "date": "2026-10-05",
+     "time": "21:30",
+     "topic": "Kubernetes Pod vs Deployment vs Service",
+     "stack": "Kubernetes",
+     "mix": "B",
+     "reel_folder": "reels/reel-k8s-pod-deployment-service",
+     "status": "PREBUILT_READY (QA pass) - NOT published",
+     "qa": {
+      "qa_pass": true,
+      "duration_s": 55.55
+     },
+     "planned_post": "2026-10-06 12:00 PKT (FB only)"
+    },
+    {
+     "date": "2026-10-06",
+     "time": "11:00",
+     "topic": "Python `is` vs `==`",
+     "stack": "Python",
+     "mix": "B"
+    },
+    {
+     "date": "2026-10-06",
+     "time": "21:30",
+     "topic": "Structured outputs: stop parsing LLM replies with regex",
+     "stack": "AI",
+     "mix": "A"
+    },
+    {
+     "date": "2026-10-07",
+     "time": "11:00",
+     "topic": "`kill` vs `kill -9` (SIGTERM vs SIGKILL)",
+     "stack": "Linux",
+     "mix": "B"
+    },
+    {
+     "date": "2026-10-07",
+     "time": "21:30",
+     "topic": "AI-hallucinated packages (slopsquatting)",
+     "stack": "AI + security",
+     "mix": "A"
+    },
+    {
+     "date": "2026-10-08",
+     "time": "11:00",
+     "topic": "CORS error explained (works in Postman, fails in the browser)",
+     "stack": "APIs / web",
+     "mix": "B"
+    },
+    {
+     "date": "2026-10-08",
+     "time": "21:30",
+     "topic": "Consistent hashing: add one server without a cache meltdown",
+     "stack": "System design",
+     "mix": "A"
+    },
+    {
+     "date": "2026-10-09",
+     "time": "11:00",
+     "topic": "TypeScript `type` vs `interface`",
+     "stack": "TypeScript",
+     "mix": "B"
+    },
+    {
+     "date": "2026-10-09",
+     "time": "21:30",
+     "topic": "Fine-tuning vs RAG vs prompting: which one first",
+     "stack": "AI",
+     "mix": "B"
+    },
+    {
+     "date": "2026-10-10",
+     "time": "11:00",
+     "topic": "Rust ownership: who frees the memory?",
+     "stack": "Rust",
+     "mix": "B"
+    },
+    {
+     "date": "2026-10-10",
+     "time": "21:30",
+     "topic": "KV cache: why the AI pauses, then types fast",
+     "stack": "AI",
+     "mix": "A"
+    },
+    {
+     "date": "2026-10-11",
+     "time": "11:00",
+     "topic": "try/catch misses async errors (missing `await`)",
+     "stack": "Node.js",
+     "mix": "B"
+    },
+    {
+     "date": "2026-10-11",
+     "time": "21:30",
+     "topic": "Deadlock: two threads, two locks, forever",
+     "stack": "Concurrency",
+     "mix": "A"
+    }
+   ]
+  }
+ },
+ "published": [
+  {
+   "topic": "What happens when you type a URL",
+   "date": "2026-10-03",
+   "slot": "11:00",
+   "ig": "https://www.instagram.com/bytecodemedia/reel/DeBXZQkhHft/",
+   "fb": "https://www.facebook.com/reel/1138794382404186",
+   "logged": "2026-10-03T12:20:09.422801"
+  },
+  {
+   "topic": "SQL vs NoSQL: how to choose",
+   "date": "2026-10-04",
+   "slot": "11:00",
+   "ig": "https://www.instagram.com/bytecodemedia/reel/DeD933SycrI/",
+   "fb": "https://www.facebook.com/reel/958897307289017",
+   "cover": "out/cover.png",
+   "format": "meme",
+   "voice": "en-US-AndrewNeural",
+   "logged": "2026-10-04T11:08:51.786729",
+   "caption_verified": true
+  },
+  {
+   "topic": "N+1 query problem",
+   "date": "2026-10-04",
+   "slot": "ad-hoc 13:10 (user asked post now)",
+   "ig": "https://www.instagram.com/bytecodemedia/reel/DeEK_Z6vpQT/",
+   "fb": "https://www.facebook.com/reel/1720629922341298",
+   "pipeline": "v5",
+   "logged": "2026-10-04T13:14:25.607421",
+   "caption_verified": true
+  }
+ ],
+ "last_date_completed": "2026-10-03",
+ "next_slot": {
+  "date": "2026-10-05",
+  "time": "11:00",
+  "note": "see next_slot_by_platform (IG and FB are separate Reels)"
+ },
+ "note_2026_10_04": "N+1 query (planned Sun 21:30) was posted early at ~13:12 on user request. Tonight's 21:30 slot uses the next unused WEEK PLAN topic: Process vs thread (moved up from Mon 21:30) with the v5 builder.",
+ "slot_platforms_history_2026-10-03": {
+  "11:00": [
+   "instagram",
+   "facebook"
+  ],
+  "21:30": [
+   "instagram",
+   "facebook"
+  ]
+ },
+ "next_slot_by_platform": {
+  "instagram": {
+   "key": "ig_10:00",
+   "date": "2026-10-09",
+   "time": "10:00",
+   "topic": "Git merge vs rebase (and the one branch you never rebase)",
+   "style": "whiteboard",
+   "reel_folder": "reels/reel-git-merge-vs-rebase",
+   "status": "published 2026-10-09 10:02 PKT https://www.instagram.com/bytecodemedia/reel/DeQtjKXh3sl/"
+  },
+  "facebook": {
+   "key": "fb_12:00",
+   "date": "2026-10-08",
+   "time": "12:00",
+   "topic": "Structured outputs: stop parsing LLM replies with regex",
+   "style": "robot",
+   "reel_folder": "reels/reel-structured-outputs",
+   "status": "published 2026-10-08 12:00:02 PKT https://www.facebook.com/reel/1659817529179223"
+  }
+ },
+ "published_record_rule": "out/PUBLISHED.json = {platform: 'instagram'|'facebook', url: <that platform's URL only>, topic, date, slot_key, published_at, caption_verified, cover}",
+ "note_2026_10_04_1633": "User switched to 4/day, different Reels per platform. Tonight: ig_21:30 = Process vs thread (reels/reel-process-vs-thread), fb_21:30 = Docker container vs virtual machine (reels/reel-docker-container-vs-vm; 'Docker image vs container' was skipped because it was already posted on IG 2026-09-19). After each publish advance that platform's next_slot_by_platform to its next queue item.",
+ "prebuilt": {
+  "2026-10-05_11:00": {
+   "ig_11:00": "reels/reel-inner-vs-left-join",
+   "fb_11:00": "reels/reel-js-loose-vs-strict-equality",
+   "status": "prebuilt, not published"
+  },
+  "2026-10-06": {
+   "ig_10:00": "reels/reel-llm-temperature",
+   "fb_12:00": "reels/reel-k8s-pod-deployment-service",
+   "status": "prebuilt, not published"
+  },
+  "2026-10-07": {
+   "ig_10:00": "reels/reel-hashing-vs-encryption",
+   "fb_12:00": "reels/reel-python-is-vs-equals",
+   "styles": {
+    "ig_10:00": "quiz",
+    "fb_12:00": "whiteboard"
+   },
+   "status": "prebuilt (qa_pass true, viral_ok true), not published",
+   "built_at": "2026-10-07 08:29 PKT",
+   "ig_10:00_published": "https://www.instagram.com/bytecodemedia/reel/DeLjuXJBt5G/"
+  },
+  "2026-10-09": {
+   "ig_10:00": "reels/reel-git-merge-vs-rebase",
+   "fb_12:00": "reels/reel-kill-vs-kill-9",
+   "styles": {
+    "ig_10:00": "whiteboard",
+    "fb_12:00": "whiteboard"
+   },
+   "status": "ig published; fb prebuilt not published",
+   "built_at": "2026-10-09 08:36 PKT",
+   "ig_10:00_published": "https://www.instagram.com/bytecodemedia/reel/DeQtjKXh3sl/",
+   "ig_published_at": "2026-10-09 10:02 PKT"
+  }
+ },
+ "note_2026_10_06": "Schedule since 2026-10-06 (user 2026-10-05; FB time changed 2026-10-06 11:34 PKT): IG 10:00 + DIFFERENT FB 12:00 PKT daily (FB was 15:00 until 2026-10-06 11:34; slot key now fb_12:00). Queues advance in order; IG took LLM temperature (old Mon 21:30 row, unposted because the 21:30 slot was dropped), FB took K8s Pod/Deployment/Service (same reason) for 2026-10-06 12:00.",
+ "published_log_2026-10-06": {
+  "ig_10:00": "https://www.instagram.com/bytecodemedia/reel/DeI-8AttlS7/"
+ },
+ "schedule_current": {
+  "set_at": "2026-10-06 11:34 PKT (user)",
+  "rule": "1 Instagram Reel at 10:00 PKT (slot ig_10:00) + 1 DIFFERENT Facebook Reel at 12:00 PKT (slot fb_12:00) per day. Never the same video on both. On-time window HH:MM..HH:MM+3. 11:00/15:00/21:30 slots are history.",
+  "slot_keys": [
+   "ig_10:00",
+   "fb_12:00"
+  ]
+ },
+ "style_rotation": {
+  "set_at": "2026-10-06 11:27 PKT (user rule) + 11:34 PKT (FB 12:00)",
+  "rule": "Every Reel uses ONE of 3 styles: whiteboard | quiz | robot. HARD: never the same style twice in a row on the same platform. SOFT (met in this plan): the daily IG 10:00 + FB 12:00 pair use different styles. Voice for ALL styles: Kokoro af_heart, speed 0.82 (never AndrewNeural / any male voice). Fit: quiz = X vs Y, whiteboard = steps / how it works, robot = concept explainers. If a slot's topic is swapped or skipped, re-check both constraints before building.",
+  "styles": {
+   "whiteboard": {
+    "reference": "reels/reel-what-happens-when-you-type-a-url",
+    "builder": "build_reel_v4.py",
+    "cmd": "/workspace/.venv-ig/bin/python reels/<slug>/build.py --style whiteboard --platform instagram|facebook",
+    "template": "pipeline/templates/style_whiteboard_example/build.py"
+   },
+   "quiz": {
+    "reference": "reels/reel-401-vs-403",
+    "builder": "build_reel_v4.py",
+    "cmd": "/workspace/.venv-ig/bin/python reels/<slug>/build.py --style quiz --platform instagram|facebook",
+    "template": "pipeline/templates/style_quiz_example/build.py"
+   },
+   "robot": {
+    "reference": "reels/reel-k8s-pod-deployment-service (v5 mascot)",
+    "builder": "build_reel_v5.py",
+    "cmd": "/workspace/.venv-ig/bin/python pipeline/build_reel_v5.py --style robot --platform instagram|facebook --topic \"<topic>\" --script reels/<slug>/script.json --out reels/<slug>",
+    "template": "reels/reel-n-plus-1-query-v5/script.json"
+   }
+  },
+  "howto": "pipeline/STYLES.md",
+  "previous": {
+   "instagram": {
+    "date": "2026-10-09",
+    "slot": "ig_10:00",
+    "style": "whiteboard",
+    "folder": "reels/reel-git-merge-vs-rebase"
+   },
+   "facebook": {
+    "date": "2026-10-09",
+    "slot": "fb_12:00",
+    "style": "whiteboard",
+    "folder": "reels/reel-kill-vs-kill-9"
+   }
+  },
+  "schedule": {
+   "2026-10-07": {
+    "ig_10:00": {
+     "topic": "Hashing vs encryption (passwords)",
+     "stack": "Security",
+     "style": "quiz",
+     "reason": "X vs Y / guess-the-answer topic -> bold split-screen quiz",
+     "hook_spoken": "You store passwords for your app. Hash them or encrypt them? Pick wrong, and one breach can expose every user's password.",
+     "hook_onscreen": "ONE-WAY OR REVERSIBLE?",
+     "fit": 3,
+     "hook_before_viral_2026-10-06": "Hash or encrypt your passwords? Only one is safe. -> HASH OR ENCRYPT?",
+     "hook_options": [
+      "You store passwords for your app. Hash them or encrypt them? Pick wrong, and one breach can expose every user's password.",
+      "Your database leaks tonight. Did you hash the passwords or encrypt them? Only one keeps your users safe.",
+      "You can decrypt an encrypted password, but you can't un-hash one. So which should your login use?",
+      "If a site can email you your old password, it made one mistake. Which one?",
+      "Your team encrypts passwords with a key on the same server. What happens when that server is breached?"
+     ],
+     "cover_text": "LOCK OR SHRED?",
+     "search_phrase": "hashing vs encryption",
+     "caption_line1": "Hashing vs encryption for passwords: which one your login should use",
+     "caption_cta": "Save this for your next security review.",
+     "hashtags": [
+      "#cybersecurity",
+      "#encryption",
+      "#hashing",
+      "#passwordsecurity",
+      "#infosec"
+     ],
+     "loop_line": "Hash with Argon2id, never encrypt. Now ask your team the same question:",
+     "fact_flags": "OWASP Password Storage Cheat Sheet: Argon2id first, bcrypt/scrypt acceptable; encryption = reversible with a key.",
+     "hook_chosen": 1,
+     "cover_visual": "red/green split + the 2 tech logos; cover text only (no kicker)",
+     "viral_rules": "2026-10-06 viral playbook (LATEST OVERRIDE); checked by pipeline/viral_checks.py --plan"
+    },
+    "fb_12:00": {
+     "topic": "Python `is` vs `==`",
+     "stack": "Python",
+     "style": "whiteboard",
+     "reason": "steps / how-it-works topic -> whiteboard (2nd-best fit; quiz would clash with the rotation)",
+     "hook_spoken": "You compare two empty lists in Python. Double equals says True, is says False. Which one is quietly breaking your if statements?",
+     "hook_onscreen": "SAME VALUE. DIFFERENT OBJECT.",
+     "fit": 2,
+     "hook_before_viral_2026-10-06": "In Python, an empty list is not an empty list. -> [] is [] -> False",
+     "hook_options": [
+      "You compare two empty lists in Python. Double equals says True, is says False. Which one is quietly breaking your if statements?",
+      "You check if x is an empty list using is, and Python always says False. Why?",
+      "Your linter flags is with a literal, and you ignore it. What bug is it warning you about?",
+      "You write if result is None correctly, then use is for lists too. Which comparison did you actually mean?",
+      "Your interviewer asks: in Python, what is the difference between is and double equals? Can you answer in one line?"
+     ],
+     "cover_text": "EQUAL ≠ IDENTICAL",
+     "search_phrase": "Python is vs ==",
+     "caption_line1": "Python is vs == explained: value vs identity, and when to use each",
+     "caption_cta": "Save this for your next Python interview.",
+     "hashtags": [
+      "#python",
+      "#pythontips",
+      "#pythonprogramming",
+      "#learnpython",
+      "#pythondeveloper"
+     ],
+     "loop_line": "Double equals for values, is for None. Now try those two empty lists again:",
+     "fact_flags": "Run the demo ([] == [] True, [] is [] False, x is None). No small-int caching examples.",
+     "hook_chosen": 1,
+     "cover_visual": "grid paper, one bold marker doodle (circle/underline) + the cover text only (no kicker)",
+     "viral_rules": "2026-10-06 viral playbook (LATEST OVERRIDE); checked by pipeline/viral_checks.py --plan"
+    }
+   },
+   "2026-10-08": {
+    "ig_10:00": {
+     "topic": "Go `defer` order: guess the output",
+     "stack": "Go",
+     "style": "whiteboard",
+     "reason": "steps / how-it-works topic -> whiteboard (2nd-best fit; quiz would clash with the rotation)",
+     "hook_spoken": "You stack three defers in one Go function. Which prints first? Guess wrong, and your cleanup runs in an order you didn't plan.",
+     "hook_onscreen": "1-2-3 OR 3-2-1?",
+     "fit": 2,
+     "hook_before_viral_2026-10-06": "Interview question: three defers. What order do they print? -> 3 DEFERS. WHAT ORDER?",
+     "hook_options": [
+      "You stack three defers in one Go function. Which prints first? Guess wrong, and your cleanup runs in an order you didn't plan.",
+      "Your Go function opens a file and locks a mutex, then defers both. Which one runs first?",
+      "You write defer in a loop three times. Can you predict the output before Go prints it?",
+      "Interview question for you: three defers, one function. What order do they print, and why?",
+      "You defer a print with a variable, then change the variable. Which value does Go print?"
+     ],
+     "cover_text": "WHO RUNS FIRST?",
+     "search_phrase": "Go defer order",
+     "caption_line1": "Go defer order explained: guess the output of three deferred prints",
+     "caption_cta": "Comment the order you guessed before the answer.",
+     "hashtags": [
+      "#golang",
+      "#go",
+      "#gopher",
+      "#golangdeveloper",
+      "#backend"
+     ],
+     "loop_line": "Last in, first out. Now picture those three defers again:",
+     "fact_flags": "go run the demo (LIFO 3,2,1; args evaluated at defer time).",
+     "hook_chosen": 1,
+     "cover_visual": "grid paper, one bold marker doodle (circle/underline) + the cover text only (no kicker)",
+     "viral_rules": "2026-10-06 viral playbook (LATEST OVERRIDE); checked by pipeline/viral_checks.py --plan",
+     "reel_folder": "reels/reel-go-defer-order",
+     "status": "PREBUILT_READY (qa_pass true) - NOT published",
+     "duration_s": 56.81,
+     "qa_pass": true,
+     "viral_ok": true,
+     "voice": "kokoro af_heart 0.82",
+     "code_checks": "PASS: /usr/bin/go run assets/main.go -> x is now 2 | x = 1 | 3 | 2 | 1",
+     "prebuilt_at": "2026-10-08 08:22 PKT"
+    },
+    "fb_12:00": {
+     "topic": "Structured outputs: stop parsing LLM replies with regex",
+     "stack": "AI",
+     "style": "robot",
+     "reason": "concept explainer -> v5 robot mascot",
+     "hook_spoken": "You parse your AI's replies with regex, and one extra sentence breaks production. What if the model had to fill your schema?",
+     "hook_onscreen": "JSON, GUARANTEED?",
+     "fit": 3,
+     "hook_before_viral_2026-10-06": "Stop parsing AI replies with regex. -> STOP USING REGEX",
+     "hook_options": [
+      "You parse your AI's replies with regex, and one extra sentence breaks production. What if the model had to fill your schema?",
+      "Your AI returns almost-valid JSON, and your parser crashes at two in the morning. How do you guarantee the format?",
+      "You ask the model for JSON nicely, and sometimes it wraps the answer in a friendly sentence. How do you stop that?",
+      "You wrote a page of regex to read one AI reply. Which setting makes it unnecessary?",
+      "Your app trusts whatever text the model sends back. What happens when a field goes missing?"
+     ],
+     "cover_text": "JSON, GUARANTEED",
+     "search_phrase": "structured outputs",
+     "caption_line1": "Structured outputs for LLMs: stop parsing AI replies with regex",
+     "caption_cta": "Share this with the dev still writing regex for AI replies.",
+     "hashtags": [
+      "#llm",
+      "#openai",
+      "#structuredoutputs",
+      "#pydantic",
+      "#aiengineering"
+     ],
+     "loop_line": "Schema in, valid JSON out, and you still validate it. Still tempted by that regex?",
+     "fact_flags": "⚠ verify current API names (OpenAI json_schema strict, Gemini responseSchema, Anthropic) on build day.",
+     "hook_chosen": 1,
+     "cover_visual": "v5 robot mascot on the cover (the robot plays the face role); cover text only (cover_kicker empty)",
+     "viral_rules": "2026-10-06 viral playbook (LATEST OVERRIDE); checked by pipeline/viral_checks.py --plan",
+     "reel_folder": "reels/reel-structured-outputs",
+     "status": "PREBUILT_READY (qa_pass true) - NOT published",
+     "duration_s": 55.84,
+     "prebuilt_at": "2026-10-08 08:22 PKT",
+     "viral_ok": true,
+     "facts_verified": "OpenAI response_format json_schema strict:true; Gemini response_format mime_type application/json + schema; Claude output_config.format json_schema (official docs, 2026-10-08)"
+    }
+   },
+   "2026-10-09": {
+    "ig_10:00": {
+     "topic": "Git merge vs rebase (and the one branch you never rebase)",
+     "stack": "Git",
+     "style": "whiteboard",
+     "reason": "USER OVERRIDE 2026-10-09 00:31 PKT (Waqas): both 2026-10-09 Reels in doodle = WHITEBOARD style. Overrides the rotation rule for this day (IG 10-08 was also whiteboard). Steps / how-it-works framing: what rebase does to commit hashes, step by step.",
+     "hook_spoken": "You rebase a shared branch and force-push, and your teammate's next pull shows your commits twice. What did you break?",
+     "hook_onscreen": "SAME CHANGE. NEW HASH.",
+     "fit": 3,
+     "hook_before_viral_2026-10-06": "Interview question: merge or rebase? And the one branch you never rebase. -> MERGE OR REBASE?",
+     "hook_options": [
+      "You rebase a shared branch and force-push, and your teammate's next pull shows your commits twice. What did you break?",
+      "Your teammate pulls after your force-push, and Git stops with 'divergent branches'. What did your rebase change?",
+      "You force-push after a rebase, and your teammate's commits vanish from the branch. What went wrong?",
+      "Interview question for you: your teammate already pulled this branch. Do you still rebase it?",
+      "Your pull request has a pile of messy merge commits. Do you merge or rebase before the review?"
+     ],
+     "cover_text": "DUPLICATE COMMITS?",
+     "search_phrase": "Git merge vs rebase",
+     "caption_line1": "Git merge vs rebase explained, plus the one branch you should never rebase",
+     "caption_cta": "Send this to the teammate who force-pushes.",
+     "hashtags": [
+      "#git",
+      "#gitrebase",
+      "#gitmerge",
+      "#versioncontrol",
+      "#github"
+     ],
+     "loop_line": "Rebase only your own commits, merge shared branches. So, before you force-push a shared branch again:",
+     "fact_flags": "Pro Git 3.6 'The Perils of Rebasing'. Verified on the box 2026-10-09 00:40 PKT (git 2.47.3, temp repo): after a rebase + force-push of a shared branch, the teammate's plain `git pull` stops with 'fatal: Need to specify how to reconcile divergent branches'; `git pull --no-rebase` merges and the log shows 'feat 1' twice (old + new hash). Note: `git pull --rebase` usually drops the duplicate, so say 'a merge pull'. Re-run the demo in a temp repo on build day.",
+     "hook_chosen": 1,
+     "cover_visual": "grid paper, one bold marker doodle (circle/underline) + the cover text only (no kicker)",
+     "viral_rules": "2026-10-06 viral playbook (LATEST OVERRIDE); checked by pipeline/viral_checks.py --plan",
+     "style_before_override_2026-10-09": "quiz",
+     "hook_before_override_2026-10-09": "You rebase a branch your teammates already pulled, and their history breaks. Merge or rebase: which one should you use?"
+    },
+    "fb_12:00": {
+     "topic": "`kill` vs `kill -9` (SIGTERM vs SIGKILL)",
+     "stack": "Linux",
+     "style": "whiteboard",
+     "reason": "USER OVERRIDE 2026-10-09 00:31 PKT (Waqas): both 2026-10-09 Reels in doodle = WHITEBOARD style. Overrides the rotation rule for this day (IG 10-08 was also whiteboard). Already planned as whiteboard (steps / how-it-works). Hook kept: it already opens on a concrete mistake (reaching for kill -9).",
+     "hook_spoken": "You reach for kill minus nine, and your app never gets a chance to clean up. What should you send first?",
+     "hook_onscreen": "ASK, OR FORCE?",
+     "fit": 2,
+     "hook_before_viral_2026-10-06": "Stop using kill minus nine. -> STOP USING kill -9",
+     "hook_options": [
+      "You reach for kill minus nine, and your app never gets a chance to clean up. What should you send first?",
+      "Your process hangs. Do you send kill or kill minus nine? Only one lets it save its work.",
+      "You force-killed your server and the half-written file stayed broken. Which signal should you have sent?",
+      "Your docker stop takes ten seconds every time. What is it waiting for before it kills your app?",
+      "You type kill minus nine out of habit. Here is what your app loses each time you do it."
+     ],
+     "cover_text": "ASK BEFORE FORCING",
+     "search_phrase": "kill vs kill -9",
+     "caption_line1": "kill vs kill -9 in Linux: SIGTERM vs SIGKILL explained",
+     "caption_cta": "Save this for your next on-call shift.",
+     "hashtags": [
+      "#linux",
+      "#linuxcommands",
+      "#bash",
+      "#sysadmin",
+      "#devops"
+     ],
+     "loop_line": "Because next time, you'll reach for kill minus nine again.",
+     "fact_flags": "man 7 signal; docker stop = SIGTERM then SIGKILL after 10 s. Template pipeline/templates/style_quiz_example has this hook in the QUIZ look and reels/_style_tests/quiz-kill-9 is a quiz sample - build WHITEBOARD (user override 2026-10-09 00:31 PKT: doodle).",
+     "hook_chosen": 1,
+     "cover_visual": "grid paper, one bold marker doodle (circle/underline) + the cover text only (no kicker)",
+     "viral_rules": "2026-10-06 viral playbook (LATEST OVERRIDE); checked by pipeline/viral_checks.py --plan",
+     "style_before_override_2026-10-09": "whiteboard"
+    }
+   },
+   "2026-10-10": {
+    "ig_10:00": {
+     "topic": "Why `useEffect` runs twice in development",
+     "stack": "React",
+     "style": "whiteboard",
+     "reason": "steps / how-it-works topic -> whiteboard",
+     "hook_spoken": "Your useEffect runs twice in development, so you delete StrictMode and hide a real bug. Why does React do this?",
+     "hook_onscreen": "MOUNT, UNMOUNT, MOUNT?",
+     "fit": 3,
+     "hook_before_viral_2026-10-06": "Your useEffect runs twice. It's not a bug. -> RUNS TWICE?!",
+     "hook_options": [
+      "Your useEffect runs twice in development, so you delete StrictMode and hide a real bug. Why does React do this?",
+      "You see your API call fire twice in React, and you blame your code. Is it actually broken?",
+      "Your useEffect logs twice, but only on localhost. What is React checking for?",
+      "You add an empty dependency array, and the effect still runs twice. What did you forget?",
+      "Your chat app connects two times in dev and once in production. Which one is telling the truth?"
+     ],
+     "cover_text": "NOT A BUG",
+     "search_phrase": "useEffect runs twice",
+     "caption_line1": "Why useEffect runs twice in React development (StrictMode explained)",
+     "caption_cta": "Save this for the next time your effect fires twice.",
+     "hashtags": [
+      "#reactjs",
+      "#react",
+      "#useeffect",
+      "#reacthooks",
+      "#frontend"
+     ],
+     "loop_line": "Write the cleanup, keep StrictMode. And the next time your effect fires twice:",
+     "fact_flags": "react.dev 'Synchronizing with Effects' (dev-only remount; production runs once).",
+     "hook_chosen": 1,
+     "cover_visual": "grid paper, one bold marker doodle (circle/underline) + the cover text only (no kicker)",
+     "viral_rules": "2026-10-06 viral playbook (LATEST OVERRIDE); checked by pipeline/viral_checks.py --plan"
+    },
+    "fb_12:00": {
+     "topic": "AI-hallucinated packages (slopsquatting)",
+     "stack": "AI + security",
+     "style": "robot",
+     "reason": "concept explainer -> v5 robot mascot",
+     "hook_spoken": "Your AI assistant suggests a package that doesn't exist, and an attacker may have already registered that name. Would you notice?",
+     "hook_onscreen": "INVENTED. THEN WEAPONIZED.",
+     "fit": 3,
+     "hook_before_viral_2026-10-06": "Your AI invented a package. A hacker published it. -> THE PACKAGE WAS FAKE",
+     "hook_options": [
+      "Your AI assistant suggests a package that doesn't exist, and an attacker may have already registered that name. Would you notice?",
+      "You paste the install command your AI suggested. What if that package was published by an attacker last week?",
+      "Your coding assistant invents a package name. Someone else registers it first. Who do you think that is?",
+      "You trust your AI's package suggestions without checking them. Here is how attackers take advantage of that.",
+      "You run npm install on a name your AI made up. What lands on your machine?"
+     ],
+     "cover_text": "INSTALL A TRAP?",
+     "search_phrase": "slopsquatting",
+     "caption_line1": "Slopsquatting explained: when AI coding tools suggest packages that don't exist",
+     "caption_cta": "Share this with a dev who trusts every AI suggestion.",
+     "hashtags": [
+      "#cybersecurity",
+      "#supplychainsecurity",
+      "#npm",
+      "#pypi",
+      "#aicoding"
+     ],
+     "loop_line": "Check the name, the age and the downloads first. Because next time, the package your AI suggests might not exist.",
+     "fact_flags": "⚠ only quote a hallucination rate after re-checking Spracklen et al. (USENIX Security 2025) on build day.",
+     "hook_chosen": 1,
+     "cover_visual": "v5 robot mascot on the cover (the robot plays the face role); cover text only (cover_kicker empty)",
+     "viral_rules": "2026-10-06 viral playbook (LATEST OVERRIDE); checked by pipeline/viral_checks.py --plan"
+    }
+   },
+   "2026-10-11": {
+    "ig_10:00": {
+     "topic": "Interface vs abstract class (asked in every Java interview)",
+     "stack": "Java",
+     "style": "quiz",
+     "reason": "X vs Y / guess-the-answer topic -> bold split-screen quiz",
+     "hook_spoken": "You pick an abstract class in a Java interview, and the follow-up question sinks you. Interface or abstract class: what's your answer?",
+     "hook_onscreen": "CONTRACT OR BASE CODE?",
+     "fit": 3,
+     "hook_before_viral_2026-10-06": "Asked in every Java interview: interface or abstract class? -> INTERFACE OR ABSTRACT?",
+     "hook_options": [
+      "You pick an abstract class in a Java interview, and the follow-up question sinks you. Interface or abstract class: what's your answer?",
+      "Your Java class can extend only one parent but implement many interfaces. So which one should your design start with?",
+      "You put shared code in an interface, and your teammate asks why. Interface or abstract class?",
+      "Interview question for you: when would you choose an abstract class over an interface in Java?",
+      "You add a field to your Java interface, and it silently becomes a constant. Did you expect that?"
+     ],
+     "cover_text": "CONTRACT VS BASE",
+     "search_phrase": "interface vs abstract class",
+     "caption_line1": "Interface vs abstract class in Java: the interview question with one clear rule",
+     "caption_cta": "Save this for your next Java interview.",
+     "hashtags": [
+      "#java",
+      "#javaprogramming",
+      "#oop",
+      "#javadeveloper",
+      "#codinginterview"
+     ],
+     "loop_line": "Contract: interface. Shared code: abstract class. Now, when the interviewer asks you again:",
+     "fact_flags": "JLS ch. 8/9; javac/java demo if a JDK is on the box.",
+     "hook_chosen": 1,
+     "cover_visual": "red/green split + the 2 tech logos; cover text only (no kicker)",
+     "viral_rules": "2026-10-06 viral playbook (LATEST OVERRIDE); checked by pipeline/viral_checks.py --plan"
+    },
+    "fb_12:00": {
+     "topic": "CORS error explained (works in Postman, fails in the browser)",
+     "stack": "APIs / web",
+     "style": "whiteboard",
+     "reason": "steps / how-it-works topic -> whiteboard",
+     "hook_spoken": "Your API works in Postman but fails in Chrome, so you start debugging the wrong thing. Who is actually blocking the request?",
+     "hook_onscreen": "THE BROWSER SAID NO",
+     "fit": 3,
+     "hook_before_viral_2026-10-06": "Interview question: it works in Postman, but Chrome blocks it. Why? -> POSTMAN OK. CHROME BLOCKED.",
+     "hook_options": [
+      "Your API works in Postman but fails in Chrome, so you start debugging the wrong thing. Who is actually blocking the request?",
+      "Your interviewer asks why an API works in Postman but fails in Chrome. What do you answer?",
+      "You spent an hour changing your API code, and the CORS error is still there. What did you miss?",
+      "You can fix almost any CORS error once you know these four steps. Which one is failing?",
+      "You think the server blocked your request. It never even saw the real one. So who did?"
+     ],
+     "cover_text": "BROWSER SAYS NO",
+     "search_phrase": "CORS error explained",
+     "caption_line1": "CORS error explained: why your API works in Postman but not in Chrome",
+     "caption_cta": "Save this for the next time a request gets blocked.",
+     "hashtags": [
+      "#cors",
+      "#api",
+      "#webdevelopment",
+      "#frontend",
+      "#backend"
+     ],
+     "loop_line": "Because next time, your API will work in Postman and fail in Chrome again.",
+     "fact_flags": "MDN CORS. pipeline/templates/style_whiteboard_example already has this hook/caption/cover (plan-checked).",
+     "hook_chosen": 1,
+     "cover_visual": "grid paper, one bold marker doodle (circle/underline) + the cover text only (no kicker)",
+     "viral_rules": "2026-10-06 viral playbook (LATEST OVERRIDE); checked by pipeline/viral_checks.py --plan"
+    }
+   },
+   "2026-10-12": {
+    "ig_10:00": {
+     "topic": "Reasoning / thinking tokens: what 'thinking' costs you",
+     "stack": "AI",
+     "style": "whiteboard",
+     "reason": "steps / how-it-works topic -> whiteboard (2nd-best fit; robot would clash with the rotation)",
+     "hook_spoken": "You turn on thinking mode, and your AI bill climbs while the answer looks the same. What are you paying for?",
+     "hook_onscreen": "HIDDEN TOKENS, REAL INVOICE",
+     "fit": 2,
+     "hook_before_viral_2026-10-06": "You pay for every thought your AI has. -> YOU PAY FOR THINKING",
+     "hook_options": [
+      "You turn on thinking mode, and your AI bill climbs while the answer looks the same. What are you paying for?",
+      "Your AI takes ages to answer a simple question. Where did that time, and money, go?",
+      "You set reasoning effort to high for every request. Do your simple tasks really need it?",
+      "Your API bill shows output tokens you never saw in the reply. Where did they come from?",
+      "You pay for words your AI never shows you. How many is it writing behind the scenes?"
+     ],
+     "cover_text": "THE HIDDEN INVOICE",
+     "search_phrase": "reasoning tokens",
+     "caption_line1": "Reasoning tokens explained: what LLM thinking mode really costs you",
+     "caption_cta": "Share this with whoever pays your team's AI bill.",
+     "hashtags": [
+      "#llm",
+      "#reasoningmodels",
+      "#aiengineering",
+      "#openai",
+      "#generativeai"
+     ],
+     "loop_line": "Low effort for simple tasks, high for hard ones. Now look at that bill again:",
+     "fact_flags": "⚠ verify current knob names/prices (OpenAI reasoning effort, Anthropic thinking budget, Gemini thinking level).",
+     "hook_chosen": 1,
+     "cover_visual": "grid paper, one bold marker doodle (circle/underline) + the cover text only (no kicker)",
+     "viral_rules": "2026-10-06 viral playbook (LATEST OVERRIDE); checked by pipeline/viral_checks.py --plan"
+    },
+    "fb_12:00": {
+     "topic": "Consistent hashing: add one server without a cache meltdown",
+     "stack": "System design",
+     "style": "robot",
+     "reason": "concept explainer -> v5 robot mascot",
+     "hook_spoken": "You add one cache server, and suddenly most of your keys miss at once. Why does one server cause that?",
+     "hook_onscreen": "4 → 5 NODES = 80% REMAPPED",
+     "fit": 3,
+     "hook_before_viral_2026-10-06": "Add one server and 80% of your cache misses. -> +1 SERVER = 80% MISS",
+     "hook_options": [
+      "You add one cache server, and suddenly most of your keys miss at once. Why does one server cause that?",
+      "Your cache cluster grows from four servers to five, and the database gets flooded. What just happened?",
+      "You scale your cache up to handle traffic, and response times get worse. Why?",
+      "Interview question for you: how do you add a cache server without remapping almost every key?",
+      "Your hash of key modulo N works fine until N changes. Then what breaks?"
+     ],
+     "cover_text": "80% MISS?",
+     "search_phrase": "consistent hashing",
+     "caption_line1": "Consistent hashing explained: add a server without a cache meltdown",
+     "caption_cta": "Save this for your next system design interview.",
+     "hashtags": [
+      "#consistenthashing",
+      "#systemdesign",
+      "#distributedsystems",
+      "#scalability",
+      "#backend"
+     ],
+     "loop_line": "On a hash ring, only about a fifth of the keys move. Now add that server again:",
+     "fact_flags": "Assert in the demo: hash%4 -> hash%5 remaps ~80% of 100,000 keys; ring moves ~20%.",
+     "hook_chosen": 1,
+     "cover_visual": "v5 robot mascot on the cover (the robot plays the face role); cover text only (cover_kicker empty)",
+     "viral_rules": "2026-10-06 viral playbook (LATEST OVERRIDE); checked by pipeline/viral_checks.py --plan"
+    }
+   },
+   "2026-10-13": {
+    "ig_10:00": {
+     "topic": "Python GIL: why threads don't speed up CPU work",
+     "stack": "Python",
+     "style": "robot",
+     "reason": "concept explainer -> v5 robot mascot",
+     "hook_spoken": "You add four threads to your Python script, and the CPU-heavy part barely gets faster. What is holding it back?",
+     "hook_onscreen": "4 CORES. 1 AT A TIME.",
+     "fit": 3,
+     "hook_before_viral_2026-10-06": "Four threads. No speedup. Blame the GIL. -> 4 THREADS. 0 SPEEDUP.",
+     "hook_options": [
+      "You add four threads to your Python script, and the CPU-heavy part barely gets faster. What is holding it back?",
+      "Your eight-core laptop runs your Python loop on one core at a time. Why won't threads help?",
+      "You switch from threads to processes, and your Python job suddenly uses every core. What changed?",
+      "Interview question for you: why don't Python threads speed up CPU-bound work?",
+      "Your threaded Python downloader flies, but your threaded image resizer crawls. Why the difference?"
+     ],
+     "cover_text": "ONE LANE ONLY",
+     "search_phrase": "Python GIL",
+     "caption_line1": "Python GIL explained: why threads don't speed up CPU-bound code",
+     "caption_cta": "Save this before you reach for threads again.",
+     "hashtags": [
+      "#python",
+      "#pythonprogramming",
+      "#gil",
+      "#multithreading",
+      "#pythondeveloper"
+     ],
+     "loop_line": "CPU work: processes. Waiting work: threads. So, back to those four threads:",
+     "fact_flags": "⚠ 'barely gets faster' must match the timing measured on the box on build day (else reword); free-threaded build per PEP 703/779.",
+     "hook_chosen": 1,
+     "cover_visual": "v5 robot mascot on the cover (the robot plays the face role); cover text only (cover_kicker empty)",
+     "viral_rules": "2026-10-06 viral playbook (LATEST OVERRIDE); checked by pipeline/viral_checks.py --plan"
+    },
+    "fb_12:00": {
+     "topic": "TypeScript `type` vs `interface`",
+     "stack": "TypeScript",
+     "style": "quiz",
+     "reason": "X vs Y / guess-the-answer topic -> bold split-screen quiz",
+     "hook_spoken": "You use type for every shape in TypeScript, until you need to extend a library's declaration and it fails. Type or interface?",
+     "hook_onscreen": "REOPEN OR UNION?",
+     "fit": 3,
+     "hook_before_viral_2026-10-06": "type or interface? Here's the one real difference. -> TYPE OR INTERFACE?",
+     "hook_options": [
+      "You use type for every shape in TypeScript, until you need to extend a library's declaration and it fails. Type or interface?",
+      "Your team argues type versus interface in every code review. Is there one real difference?",
+      "You declare the same interface twice and TypeScript merges them. Would a type alias do that?",
+      "Interview question for you: in TypeScript, when must you use type instead of interface?",
+      "You need a union of two shapes, and your interface can't express it. Which keyword can?"
+     ],
+     "cover_text": "MERGE VS UNION",
+     "search_phrase": "TypeScript type vs interface",
+     "caption_line1": "TypeScript type vs interface: the one real difference and when to use each",
+     "caption_cta": "Comment which one your team uses, type or interface.",
+     "hashtags": [
+      "#typescript",
+      "#typescripttips",
+      "#frontend",
+      "#webdevelopment",
+      "#javascript"
+     ],
+     "loop_line": "Interface until you need a union or a tuple. Now, which would you pick for that library?",
+     "fact_flags": "TS Handbook 'Differences Between Type Aliases and Interfaces'; tsc --noEmit demo.",
+     "hook_chosen": 1,
+     "cover_visual": "red/green split + the 2 tech logos; cover text only (no kicker)",
+     "viral_rules": "2026-10-06 viral playbook (LATEST OVERRIDE); checked by pipeline/viral_checks.py --plan"
+    }
+   },
+   "2026-10-14": {
+    "ig_10:00": {
+     "topic": "Circuit breaker pattern (stop cascading failures)",
+     "stack": "System design",
+     "style": "whiteboard",
+     "reason": "steps / how-it-works topic -> whiteboard",
+     "hook_spoken": "You call one slow service without a timeout, and every service that calls it goes down too. How do you stop that?",
+     "hook_onscreen": "DOMINO OUTAGE",
+     "fit": 3,
+     "hook_before_viral_2026-10-06": "One slow service took down every other service. -> 1 SLOW SERVICE. ALL DOWN.",
+     "hook_options": [
+      "You call one slow service without a timeout, and every service that calls it goes down too. How do you stop that?",
+      "Your payment service slows down, and suddenly your whole checkout is offline. Why did one service take the rest down?",
+      "You keep retrying a failing service, and you make the outage worse. What should your code do instead?",
+      "Interview question for you: what is a circuit breaker, and when does it open?",
+      "Your threads pile up waiting on one dependency until your app stops answering. How do you fail fast?"
+     ],
+     "cover_text": "TRIP THE SWITCH",
+     "search_phrase": "circuit breaker pattern",
+     "caption_line1": "Circuit breaker pattern explained: stop cascading failures in microservices",
+     "caption_cta": "Send this to the dev who removed the timeouts.",
+     "hashtags": [
+      "#circuitbreaker",
+      "#microservices",
+      "#systemdesign",
+      "#distributedsystems",
+      "#resilience"
+     ],
+     "loop_line": "Timeout, trip, wait, test, recover. Now picture that slow service again:",
+     "fact_flags": "Fowler 'CircuitBreaker'; Azure Architecture Center 'Circuit Breaker pattern'.",
+     "hook_chosen": 1,
+     "cover_visual": "grid paper, one bold marker doodle (circle/underline) + the cover text only (no kicker)",
+     "viral_rules": "2026-10-06 viral playbook (LATEST OVERRIDE); checked by pipeline/viral_checks.py --plan"
+    },
+    "fb_12:00": {
+     "topic": "Fine-tuning vs RAG vs prompting: which one first",
+     "stack": "AI",
+     "style": "robot",
+     "reason": "concept explainer -> v5 robot mascot (2nd-best fit; whiteboard would clash with the rotation)",
+     "hook_spoken": "You fine-tune a model to teach it your company docs, and it can still get the facts wrong. What should you try first?",
+     "hook_onscreen": "PROMPT → RAG → TRAIN",
+     "fit": 2,
+     "hook_before_viral_2026-10-06": "Don't fine-tune yet. Try these two steps first. -> DON'T FINE-TUNE (YET)",
+     "hook_options": [
+      "You fine-tune a model to teach it your company docs, and it can still get the facts wrong. What should you try first?",
+      "Your team spends weeks fine-tuning when a better prompt would have fixed it. How do you know which you need?",
+      "You need your chatbot to know last week's policies. Fine-tune, RAG, or just prompt?",
+      "You keep adding examples to your prompt and it stops helping. Is it time to fine-tune, or not?",
+      "Interview question for you: when would you choose RAG over fine-tuning?"
+     ],
+     "cover_text": "WRONG ORDER?",
+     "search_phrase": "fine-tuning vs RAG",
+     "caption_line1": "Fine-tuning vs RAG vs prompting: which one to try first for your LLM app",
+     "caption_cta": "Share this with the teammate who wants to fine-tune today.",
+     "hashtags": [
+      "#llm",
+      "#finetuning",
+      "#rag",
+      "#generativeai",
+      "#aiengineering"
+     ],
+     "loop_line": "Prompt first, then retrieval, then fine-tuning. So, before you fine-tune on those docs:",
+     "fact_flags": "OpenAI 'Optimizing LLM accuracy'; fine-tuning is a poor way to add new facts.",
+     "hook_chosen": 1,
+     "cover_visual": "v5 robot mascot on the cover (the robot plays the face role); cover text only (cover_kicker empty)",
+     "viral_rules": "2026-10-06 viral playbook (LATEST OVERRIDE); checked by pipeline/viral_checks.py --plan"
+    }
+   },
+   "2026-10-15": {
+    "ig_10:00": {
+     "topic": "`var` vs `let` in a loop: 3, 3, 3",
+     "stack": "JavaScript",
+     "style": "quiz",
+     "reason": "X vs Y / guess-the-answer topic -> bold split-screen quiz",
+     "hook_spoken": "You loop to three with var and setTimeout, expecting 0, 1, 2. You get 3, 3, 3. Which one-word change fixes it?",
+     "hook_onscreen": "FUNCTION SCOPE OR BLOCK?",
+     "fit": 3,
+     "hook_before_viral_2026-10-06": "This loop should print 0, 1, 2. It prints 3, 3, 3. -> 3, 3, 3?!",
+     "hook_options": [
+      "You loop to three with var and setTimeout, expecting 0, 1, 2. You get 3, 3, 3. Which one-word change fixes it?",
+      "Your loop prints the same number three times, and the code looks fine. What's wrong?",
+      "You swap var for let, and your bug disappears. Do you know why?",
+      "Interview question for you: what does this loop print with var, and what changes with let?",
+      "Your click handlers all report the last index. Which keyword are you using in that loop?"
+     ],
+     "cover_text": "THE SCOPE TRAP",
+     "search_phrase": "var vs let",
+     "caption_line1": "JavaScript var vs let in a for loop: why setTimeout prints 3, 3, 3",
+     "caption_cta": "Comment what you guessed before the answer.",
+     "hashtags": [
+      "#javascript",
+      "#closures",
+      "#javascripttips",
+      "#frontend",
+      "#webdev"
+     ],
+     "loop_line": "var shares one i, let makes a fresh one each time. Now run that loop again:",
+     "fact_flags": "node demo asserted (3 3 3 vs 0 1 2).",
+     "hook_chosen": 1,
+     "cover_visual": "red/green split + the 2 tech logos; cover text only (no kicker)",
+     "viral_rules": "2026-10-06 viral playbook (LATEST OVERRIDE); checked by pipeline/viral_checks.py --plan"
+    },
+    "fb_12:00": {
+     "topic": "Rust ownership: who frees the memory?",
+     "stack": "Rust",
+     "style": "whiteboard",
+     "reason": "steps / how-it-works topic -> whiteboard (2nd-best fit; robot would clash with the rotation)",
+     "hook_spoken": "You move a String in Rust, use it again, and the compiler refuses to build. Who owns that memory now?",
+     "hook_onscreen": "ONE OWNER. ONE DROP.",
+     "fit": 2,
+     "hook_before_viral_2026-10-06": "Interview question: who frees memory in Rust? -> WHO FREES IT?",
+     "hook_options": [
+      "You move a String in Rust, use it again, and the compiler refuses to build. Who owns that memory now?",
+      "Your Rust code has no garbage collector and no free call. So who cleans up your memory?",
+      "You pass a String to a function, and suddenly you can't use it anymore. What did Rust just do?",
+      "Interview question for you: in Rust, when exactly is memory freed?",
+      "You fight the borrow checker for an hour over one variable. What rule is it enforcing?"
+     ],
+     "cover_text": "NO GARBAGE COLLECTOR",
+     "search_phrase": "Rust ownership",
+     "caption_line1": "Rust ownership explained: who frees memory, and why moved values break your build",
+     "caption_cta": "Save this for your first week of Rust.",
+     "hashtags": [
+      "#rust",
+      "#rustlang",
+      "#rustprogramming",
+      "#memorysafety",
+      "#systemsprogramming"
+     ],
+     "loop_line": "One owner, dropped at the end of its scope. So, after that move, who owns the memory?",
+     "fact_flags": "Real rustc E0382 'borrow of moved value' output (install rustc if missing).",
+     "hook_chosen": 1,
+     "cover_visual": "grid paper, one bold marker doodle (circle/underline) + the cover text only (no kicker)",
+     "viral_rules": "2026-10-06 viral playbook (LATEST OVERRIDE); checked by pipeline/viral_checks.py --plan"
+    }
+   },
+   "2026-10-16": {
+    "ig_10:00": {
+     "topic": "Optimistic vs pessimistic locking (lost update)",
+     "stack": "SQL / databases",
+     "style": "whiteboard",
+     "reason": "steps / how-it-works topic -> whiteboard (2nd-best fit; quiz would clash with the rotation)",
+     "hook_spoken": "You sell the last ticket to two buyers at once, and both get a confirmation. Which lock should your database use?",
+     "hook_onscreen": "STOCK: 1 → SOLD: 2",
+     "fit": 2,
+     "hook_before_viral_2026-10-06": "Two people bought the last ticket. Both got a confirmation. -> 2 BUYERS. 1 TICKET.",
+     "hook_options": [
+      "You sell the last ticket to two buyers at once, and both get a confirmation. Which lock should your database use?",
+      "Your two users click buy at the same second, and your stock goes negative. What did your code miss?",
+      "You read the stock, check it, then write it, and still oversell. Why isn't that enough?",
+      "Interview question for you: optimistic or pessimistic locking, and when would you use each?",
+      "Your update silently overwrites a teammate's change made a second earlier. How do you catch that?"
+     ],
+     "cover_text": "SOLD TWICE",
+     "search_phrase": "optimistic vs pessimistic locking",
+     "caption_line1": "Optimistic vs pessimistic locking explained: how to prevent lost updates in SQL",
+     "caption_cta": "Save this for your next backend interview.",
+     "hashtags": [
+      "#database",
+      "#concurrency",
+      "#transactions",
+      "#sql",
+      "#backend"
+     ],
+     "loop_line": "Lock the row, or check a version. Either way, that last ticket sells once. Now, back to those two buyers:",
+     "fact_flags": "PostgreSQL explicit locking (SELECT ... FOR UPDATE); version column UPDATE ... WHERE version=? -> 0 rows = retry.",
+     "hook_chosen": 1,
+     "cover_visual": "grid paper, one bold marker doodle (circle/underline) + the cover text only (no kicker)",
+     "viral_rules": "2026-10-06 viral playbook (LATEST OVERRIDE); checked by pipeline/viral_checks.py --plan"
+    },
+    "fb_12:00": {
+     "topic": "KV cache: why the AI pauses, then types fast",
+     "stack": "AI",
+     "style": "robot",
+     "reason": "concept explainer -> v5 robot mascot",
+     "hook_spoken": "You paste a long prompt, the AI makes you wait for the first word, then types fast. What's slowing your app?",
+     "hook_onscreen": "PAUSE… THEN SPRINT",
+     "fit": 3,
+     "hook_before_viral_2026-10-06": "Why does the AI pause, then type fast? -> SLOW START. FAST TYPING.",
+     "hook_options": [
+      "You paste a long prompt, the AI makes you wait for the first word, then types fast. What's slowing your app?",
+      "Your chatbot pauses on long chats, then streams quickly. Where does that delay come from?",
+      "You double your prompt length, and the wait before the first word grows. Why?",
+      "Interview question for you: what is the KV cache, and why does it make generation fast?",
+      "Your GPU memory fills up on long conversations, even with a small model. What is eating it?"
+     ],
+     "cover_text": "WHY THE PAUSE?",
+     "search_phrase": "KV cache",
+     "caption_line1": "KV cache explained: why LLM replies start slow, then stream fast",
+     "caption_cta": "Share this with a dev building a chatbot.",
+     "hashtags": [
+      "#llm",
+      "#aiengineering",
+      "#generativeai",
+      "#transformers",
+      "#llmops"
+     ],
+     "loop_line": "Prefill reads your prompt once, and the cache makes every next word quick. So, next time you paste a long prompt:",
+     "fact_flags": "vLLM PagedAttention paper; Hugging Face KV-cache docs (prefill vs decode, TTFT).",
+     "hook_chosen": 1,
+     "cover_visual": "v5 robot mascot on the cover (the robot plays the face role); cover text only (cover_kicker empty)",
+     "viral_rules": "2026-10-06 viral playbook (LATEST OVERRIDE); checked by pipeline/viral_checks.py --plan"
+    }
+   },
+   "2026-10-17": {
+    "ig_10:00": {
+     "topic": "`git reset` vs `git revert` (undo a pushed commit)",
+     "stack": "Git",
+     "style": "quiz",
+     "reason": "X vs Y / guess-the-answer topic -> bold split-screen quiz",
+     "hook_spoken": "You pushed a bad commit, then reset and force-pushed. Now your team's history is out of sync. Reset or revert: which was right?",
+     "hook_onscreen": "UNDO OR ERASE?",
+     "fit": 3,
+     "hook_before_viral_2026-10-06": "Pushed a bad commit. Reset or revert? -> RESET OR REVERT?",
+     "hook_options": [
+      "You pushed a bad commit, then reset and force-pushed. Now your team's history is out of sync. Reset or revert: which was right?",
+      "Your bad commit is already on main. Do you reset it away or revert it?",
+      "You run git reset hard on a shared branch, and your teammate's next pull fails. What should you have run?",
+      "Interview question for you: git reset or git revert, and when is each one safe?",
+      "You want to undo yesterday's pushed commit without breaking anyone's branch. Which command do you reach for?"
+     ],
+     "cover_text": "UNDO VS ERASE",
+     "search_phrase": "git reset vs git revert",
+     "caption_line1": "git reset vs git revert: the safe way to fix a pushed commit",
+     "caption_cta": "Save this before your next force-push.",
+     "hashtags": [
+      "#git",
+      "#github",
+      "#gitcommands",
+      "#versioncontrol",
+      "#devops"
+     ],
+     "loop_line": "Shared branch: revert. Local only: reset. So, the next time you push a bad commit:",
+     "fact_flags": "git-scm.com git-revert / git-reset; terminal demo in a temp repo.",
+     "hook_chosen": 1,
+     "cover_visual": "red/green split + the 2 tech logos; cover text only (no kicker)",
+     "viral_rules": "2026-10-06 viral playbook (LATEST OVERRIDE); checked by pipeline/viral_checks.py --plan"
+    },
+    "fb_12:00": {
+     "topic": "try/catch misses async errors (missing `await`)",
+     "stack": "Node.js",
+     "style": "whiteboard",
+     "reason": "steps / how-it-works topic -> whiteboard",
+     "hook_spoken": "Your try-catch wraps the async call, but the error still crashes your Node app. What one word did you forget?",
+     "hook_onscreen": "CAUGHT: NOTHING",
+     "fit": 3,
+     "hook_before_viral_2026-10-06": "This try-catch doesn't catch the error. -> TRY/CATCH MISSED IT",
+     "hook_options": [
+      "Your try-catch wraps the async call, but the error still crashes your Node app. What one word did you forget?",
+      "You wrapped it in try-catch, and your server still died with an unhandled rejection. Why?",
+      "Your catch block never runs, even though the promise clearly fails. What's missing?",
+      "Interview question for you: why doesn't try-catch catch this rejected promise?",
+      "You return a promise from inside try, and the error slips right past catch. How do you stop it?"
+     ],
+     "cover_text": "ONE WORD SHORT",
+     "search_phrase": "try/catch async errors",
+     "caption_line1": "try/catch async errors in Node.js: why a missing await still crashes your app",
+     "caption_cta": "Save this for your next Node.js code review.",
+     "hashtags": [
+      "#nodejs",
+      "#javascript",
+      "#asyncawait",
+      "#errorhandling",
+      "#backend"
+     ],
+     "loop_line": "Await the call, and catch sees it. So, what one word did you forget?",
+     "fact_flags": "nodejs.org 'unhandledRejection' (Node 15+ exits by default); node demo asserted.",
+     "hook_chosen": 1,
+     "cover_visual": "grid paper, one bold marker doodle (circle/underline) + the cover text only (no kicker)",
+     "viral_rules": "2026-10-06 viral playbook (LATEST OVERRIDE); checked by pipeline/viral_checks.py --plan"
+    }
+   },
+   "2026-10-18": {
+    "ig_10:00": {
+     "topic": "LLM evals: unit tests for your prompts",
+     "stack": "AI",
+     "style": "whiteboard",
+     "reason": "steps / how-it-works topic -> whiteboard (2nd-best fit; robot would clash with the rotation)",
+     "hook_spoken": "You change one line in your prompt, and your JSON output quietly breaks in production. How would you even know?",
+     "hook_onscreen": "NO TESTS? NO IDEA.",
+     "fit": 2,
+     "hook_before_viral_2026-10-06": "You changed one line in your prompt. What did it break? -> WHAT DID IT BREAK?",
+     "hook_options": [
+      "You change one line in your prompt, and your JSON output quietly breaks in production. How would you even know?",
+      "Your new model version feels better in chat and does worse on your real tasks. How would you catch that?",
+      "You test your prompt by reading three answers and shipping it. What could go wrong?",
+      "Interview question for you: how do you test an LLM feature before every release?",
+      "Your prompt fix solves one bug and creates two more nobody notices. How do you see them?"
+     ],
+     "cover_text": "DID IT BREAK?",
+     "search_phrase": "LLM evals",
+     "caption_line1": "LLM evals explained: unit tests for your prompts",
+     "caption_cta": "Share this with the teammate who edits prompts on Fridays.",
+     "hashtags": [
+      "#llm",
+      "#aiengineering",
+      "#promptengineering",
+      "#llmops",
+      "#generativeai"
+     ],
+     "loop_line": "Fixed inputs, automatic checks, on every change. Now change that one line again:",
+     "fact_flags": "OpenAI evals guide; Anthropic 'create evaluations'; tiny Python eval loop with a stub model (asserted).",
+     "hook_chosen": 1,
+     "cover_visual": "grid paper, one bold marker doodle (circle/underline) + the cover text only (no kicker)",
+     "viral_rules": "2026-10-06 viral playbook (LATEST OVERRIDE); checked by pipeline/viral_checks.py --plan"
+    },
+    "fb_12:00": {
+     "topic": "Deadlock: two threads, two locks, forever",
+     "stack": "Concurrency",
+     "style": "robot",
+     "reason": "concept explainer -> v5 robot mascot",
+     "hook_spoken": "Your two threads each hold one lock and wait for the other's, and your app freezes. How do you stop this deadlock?",
+     "hook_onscreen": "STUCK. FOREVER.",
+     "fit": 3,
+     "hook_before_viral_2026-10-06": "Two threads. Two locks. Both wait forever. -> WAITING FOREVER",
+     "hook_options": [
+      "Your two threads each hold one lock and wait for the other's, and your app freezes. How do you stop this deadlock?",
+      "You add a second lock to fix a race, and now your app hangs forever. What happened?",
+      "Your program shows zero CPU and zero progress, and nothing is crashing. What is it waiting for?",
+      "Interview question for you: what four conditions cause a deadlock, and which one is easiest to break?",
+      "You take lock A then B in one function, and B then A in another. Spot the bug?"
+     ],
+     "cover_text": "BOTH WAITING FOREVER",
+     "search_phrase": "deadlock",
+     "caption_line1": "Deadlock explained: two threads, two locks, and how lock ordering fixes it",
+     "caption_cta": "Save this for your next concurrency interview.",
+     "hashtags": [
+      "#deadlock",
+      "#concurrency",
+      "#multithreading",
+      "#operatingsystem",
+      "#threads"
+     ],
+     "loop_line": "Always take locks in the same order. Otherwise, your two threads end up right back here:",
+     "fact_flags": "OSTEP ch. 32; Python acquire(timeout=1) demo vs ordered locking (asserted).",
+     "hook_chosen": 1,
+     "cover_visual": "v5 robot mascot on the cover (the robot plays the face role); cover text only (cover_kicker empty)",
+     "viral_rules": "2026-10-06 viral playbook (LATEST OVERRIDE); checked by pipeline/viral_checks.py --plan"
+    }
+   }
+  },
+  "samples": {
+   "note": "throwaway style tests, NOT for publishing (PREBUILT_READY renamed SAMPLE_PREBUILT_READY.md)",
+   "whiteboard": "reels/_style_tests/wb-cors (CORS; same topic as FB 2026-10-11 whiteboard, can be adapted)",
+   "quiz": "reels/_style_tests/quiz-kill-9 (kill vs kill -9; FB 2026-10-09 is WHITEBOARD (user doodle override 2026-10-09 00:31 PKT), so rebuild in whiteboard style)",
+   "robot": "reels/_style_tests/robot-sample (copy of N+1 query v5 script)"
+  },
+  "viral_plan_2026-10-06": "User 2026-10-06 ~14:00 PKT (via ByteCode YouTube agent, source /workspace/youtube/bytecodemedia_yt/docs/VIRAL_PLAYBOOK.md): every slot 2026-10-07..10-18 has hook_options (5 written, hook_chosen = 1-based index of hook_spoken), hook_spoken (9-24 words, 'you' in first 6, names the cost/mistake, opens a question, first spoken words), hook_onscreen (different words from the spoken hook), cover_text (<=3 words, no word shared with the caption; cover_kicker empty), cover_visual, search_phrase + caption_line1 (search phrase in line 1), caption_cta (the ONE CTA; no separate question line; @bytecodemedia is appended as a plain mention), hashtags (exactly 5), loop_line (last spoken line, loops back to the hook). Builders run the same checks (pipeline/viral_checks.py) and fail qa_pass on any miss. Topics/styles unchanged. Generator: pipeline/plans/viral_plan_2026-10-07_to_18.py. Old hooks kept in hook_before_viral_2026-10-06.",
+  "override_2026-10-09": "User (Waqas) 2026-10-09 00:31 PKT: 'tomorrow both reels will be in doodle style for Facebook and Instagram' -> 2026-10-09 ig_10:00 (Git merge vs rebase, was quiz) and fb_12:00 (kill vs kill -9, already whiteboard) = style whiteboard (build_reel_v4.py --style whiteboard, Kokoro af_heart 0.82). 10-09 was not built yet, so 2026-10-10 is left as planned (IG whiteboard, FB robot). Note: IG is now whiteboard 10-08, 10-09, 10-10 (3 in a row) - confirm with the user or swap IG 10-10 to quiz/robot if the rotation rule should resume."
+ },
+ "published_log_2026-10-07": {
+  "ig_10:00": "https://www.instagram.com/bytecodemedia/reel/DeLjuXJBt5G/"
+ },
+ "published_log_2026-10-08": {
+  "ig_10:00": "https://www.instagram.com/bytecodemedia/reel/DeOIhrjtAoh/",
+  "fb_12:00": "https://www.facebook.com/reel/1659817529179223"
+ },
+ "published_log_2026-10-09": {
+  "ig_10:00": {
+   "reel": "reels/reel-git-merge-vs-rebase",
+   "url": "https://www.instagram.com/bytecodemedia/reel/DeQtjKXh3sl/",
+   "published_at": "2026-10-09T10:02:00+05:00",
+   "cover": "custom out/cover.png",
+   "caption_verified": true,
+   "fb_share": false
+  },
+  "fb_12:00": {
+   "reel": "reels/reel-kill-vs-kill-9",
+   "url": "https://www.facebook.com/reel/1640033334267135",
+   "published_at": "2026-10-09T12:00:06+05:00",
+   "cover": "custom out/cover.png",
+   "caption_verified": true,
+   "ig_share": false
+  }
+ }
+}

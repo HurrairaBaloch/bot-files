@@ -1,0 +1,27 @@
+{
+  "duration": 45,
+  "fps": 30,
+  "tries": [2.0, 6.4, 10.6],
+  "jerkDur": 0.7,
+  "backEnds": [4.4, 8.6],
+  "slumpEnd": 17.0,
+  "inspectEnd": 22.2,
+  "snap": 24.6,
+  "walkFreeEnd": 36.0,
+  "armsUpEnd": 39.4,
+  "ctaStart": 39.4,
+  "bubble": { "s": 12.4, "e": 14.6, "text": "I CAN'T LEAVE." },
+  "captions": [
+    { "s": 2.3, "e": 4.4, "text": "TRY 1 — YANKED BACK.", "gold": ["TRY", "1"] },
+    { "s": 6.7, "e": 8.6, "text": "TRY 2 — SAME SPOT.", "gold": ["TRY", "2"] },
+    { "s": 10.9, "e": 12.4, "text": "TRY 3 — STUCK.", "gold": ["TRY", "3"] },
+    { "s": 14.8, "e": 17.0, "text": "SAME ROPE SINCE CHILDHOOD.", "gold": ["ROPE"] },
+    { "s": 17.2, "e": 19.5, "text": "BUT LOOK CLOSER.", "gold": ["CLOSER"] },
+    { "s": 19.7, "e": 22.2, "text": "IT'S JUST A THREAD.", "gold": ["THREAD"] },
+    { "s": 22.4, "e": 24.5, "text": "ONE REAL PULL.", "gold": ["PULL"] },
+    { "s": 24.7, "e": 27.0, "text": "SNAP. YOU'RE FREE.", "gold": ["FREE"] },
+    { "s": 27.2, "e": 30.6, "text": "PAST THE OLD LIMIT.", "gold": ["LIMIT"] },
+    { "s": 30.8, "e": 34.8, "text": "THE ROPE WAS NEVER STRONG.", "gold": ["ROPE"] },
+    { "s": 35.0, "e": 39.2, "text": "ONLY THE BELIEF WAS.", "gold": ["BELIEF"] }
+  ]
+}

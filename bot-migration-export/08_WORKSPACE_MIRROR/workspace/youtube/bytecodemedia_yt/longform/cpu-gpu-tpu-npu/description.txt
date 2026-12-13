@@ -1,0 +1,37 @@
+CPU vs GPU vs TPU vs NPU explained in plain English: what each chip is built for, why GPUs took over AI training, why Google built its own TPU, and what the NPU in your phone and new laptop actually does.
+
+In under 5 minutes you get one growing map of all four processors and see exactly where each one sits between flexible and specialised. No maths background needed, just the one idea that makes AI hardware click.
+
+Chapters
+0:00 Four chips, one job: math
+0:15 The one idea: flexible vs fast
+0:29 CPU: the general-purpose brain
+1:14 GPU: thousands of simple cores
+2:03 TPU: Google's matrix machine
+2:49 NPU: AI inside your phone and laptop
+3:31 The whole map in one picture
+4:06 What this means for developers
+
+What you will learn
+- CPU: a few powerful, smart cores that run your OS, browser and program logic (AMD Ryzen 9 9950X: 16 cores)
+- GPU: thousands of simpler cores doing the same math side by side, which is why it powers AI (NVIDIA H100 SXM: 16,896 FP32 CUDA cores)
+- TPU: Google's tensor processing unit, a chip built only for neural-network matrix math, rented through Google Cloud
+- NPU: the neural processing unit, a low-power AI engine on the same chip as your CPU and GPU (Copilot+ PCs need 40+ TOPS)
+- Why many new laptops put a CPU, a GPU and an NPU on one single chip
+- What it means for developers: code runs on the CPU by default, and PyTorch moves the heavy math to a GPU when you ask
+
+Sources
+- AMD Ryzen 9 9950X specs: https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-9-9950x.html
+- NVIDIA Hopper (H100) architecture in depth: https://developer.nvidia.com/blog/nvidia-hopper-architecture-in-depth/
+- Jouppi et al., In-Datacenter Performance Analysis of a Tensor Processing Unit (ISCA 2017): https://arxiv.org/abs/1704.04760
+- Google, Introducing Gemini: https://blog.google/technology/ai/google-gemini-ai/
+- Apple, iPhone X and the A11 Bionic Neural Engine (2017): https://www.apple.com/newsroom/2017/09/the-future-is-here-iphone-x/
+- Microsoft, Copilot+ PCs developer guide (NPU, 40+ TOPS): https://learn.microsoft.com/en-us/windows/ai/npu-devices/
+
+Watch next, how ChatGPT works step by step: https://www.youtube.com/watch?v=52Esovl-QW4
+
+Subscribe for more: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+Follow ByteCode Media: Instagram https://www.instagram.com/bytecodemedia/ | Facebook https://www.facebook.com/profile.php?id=61594163806336
+
+#coding #programming #developer #softwareengineer #tech

@@ -1,0 +1,41 @@
+{
+ "pass": true,
+ "me": {
+  "dir": "reels/remotion-ai-engineer-path-2026",
+  "id": "career-moss",
+  "bg": "#123B10",
+  "bg_sampled": "#113A0E",
+  "accent": "#A3E635",
+  "accent2": "#7DD3FC"
+ },
+ "compared": [
+  {
+   "when": "2026-11-02 ig_10:00",
+   "other": "reels/remotion-uuid-vs-autoincrement",
+   "other_id": "network-teal",
+   "bg_dE": 31.9,
+   "min_accent_dE": 40.6,
+   "same_day": false,
+   "issues": []
+  },
+  {
+   "when": "2026-11-02 fb_10:30",
+   "other": "reels/remotion-laptop-specs-coding",
+   "other_id": "hardware-copper",
+   "bg_dE": 38.3,
+   "min_accent_dE": 14.0,
+   "same_day": false,
+   "issues": []
+  },
+  {
+   "when": "2026-11-01 ig_10:00",
+   "other": "reels/remotion-senior-code-rules",
+   "other_id": null,
+   "bg_dE": 82.2,
+   "min_accent_dE": 57.1,
+   "same_day": false,
+   "issues": []
+  }
+ ],
+ "info": "differs from 3 Reels (dE>=20.0)"
+}

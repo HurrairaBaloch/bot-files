@@ -1,0 +1,46 @@
+{
+  "slug": "nestjs-race-condition",
+  "source_path": "/workspace/instagram/reels/_fb_backfill/nestjs-race-condition",
+  "aliases": [
+    "reel-nestjs-race-charged-twice"
+  ],
+  "title": "NestJS Race Condition: Customer Charged Twice, 8ms Apart #shorts",
+  "description": "NestJS race condition explained: two requests 8 ms apart both read status pending and both call charge, a classic check-then-act race condition.\nThe fix: make check and write one atomic step (Prisma updateMany where status is still pending, or SELECT FOR UPDATE), and send an idempotency key to the payment provider to prevent a double charge.\nPostgreSQL docs, explicit row-level locking: https://www.postgresql.org/docs/current/explicit-locking.html\nShare this with the dev who writes your payment code.\n#shorts #nestjs #nodejs #backend #concurrency",
+  "tags": [
+    "nestjs race condition",
+    "race condition",
+    "check then act",
+    "nestjs",
+    "nest js",
+    "nodejs",
+    "prisma",
+    "prisma updatemany",
+    "select for update",
+    "idempotency key",
+    "double charge",
+    "charged twice",
+    "atomic update",
+    "concurrency",
+    "typescript"
+  ],
+  "playlist": "System Design & Backend, Explained",
+  "category": "Science & Technology",
+  "made_for_kids": false,
+  "language": "English",
+  "duration_s": 51.48,
+  "resolution": "720x1280",
+  "aspect_ratio": "9:16",
+  "has_audio": true,
+  "sha256": "6ac85341693ac2914001620347b07e3adc041e0fab9a4bfbe44976f9f445ebac",
+  "thumbnail": "cover.png",
+  "problems": [],
+  "blocked": false,
+  "warnings": [
+    "no PUBLISHED.json in source: Facebook-only backfill Reel (posted 2026-09-26, 47 FB views at staging); queued explicitly by user",
+    "source is the Business Suite 'Download HD' copy at 720x1280 (not 1080x1920); fine for Shorts",
+    "no cover.png in source: cover.png is the 2.5s hook frame upscaled to 1080x1920 (custom Shorts thumbnails can't be set until channel phone verification / from desktop Studio anyway)",
+    "description/title drafted from the FB caption only (caption's own follow line replaced by the standard one); content checked against a frame contact sheet"
+  ],
+  "draft_source": "hand-written",
+  "staged_at": "2026-10-04T14:17:21"
+}

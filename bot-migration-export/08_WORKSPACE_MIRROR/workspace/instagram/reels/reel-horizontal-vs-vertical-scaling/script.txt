@@ -1,0 +1,6 @@
+Horizontal vs vertical scaling — most teams confuse these two.
+You'll see the difference: one bigger machine versus many machines sharing the load.
+Vertical scaling means scale up — bigger CPU and RAM on one server. Simple, until you hit a ceiling.
+Horizontal scaling means scale out — add more servers behind a load balancer. Handles more traffic, with more moving parts.
+Takeaway: vertical is simpler early; horizontal is how you grow past one machine.
+Follow Bytecodemedia for more system design deep-dives.

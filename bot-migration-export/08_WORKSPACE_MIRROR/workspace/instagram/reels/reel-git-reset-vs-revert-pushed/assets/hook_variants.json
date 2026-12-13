@@ -1,0 +1,7 @@
+[
+ {"formula": "negative_contrast", "text": "You should never run git reset on a pushed commit. Why does it wreck your team's shared history?"},
+ {"formula": "outcome_preview", "text": "Watch your pushed commit vanish with git reset. Then see why Git rejects the push, and the safe undo."},
+ {"formula": "specific_problem", "text": "You pushed 1 bad commit and ran git reset. Why does Git now reject your push?"},
+ {"formula": "curiosity_gap", "text": "You can undo a pushed commit 2 ways, but only 1 keeps history safe. Which one is it?"},
+ {"formula": "stakes_address", "text": "Your git reset on a pushed commit can lose your team's work. Which undo is safe?"}
+]

@@ -1,0 +1,31 @@
+{
+  "slug": "remotion-password-already-leaked",
+  "n": 67,
+  "source_path": "/workspace/instagram/reels/remotion-password-already-leaked/out",
+  "source_published": "FB 2026-11-04 10:30 PKT (fb_10:30), https://www.facebook.com/reel/2187459115522239/",
+  "title": "Is Your Password Already Leaked? Check It the Safe Way",
+  "playlist": "ByteCode Shorts: Coding Tips & Gotchas",
+  "related_video": "j757KujtgXM",
+  "related_video_title": "JWT vs Session Authentication: Why Logout Still Returns 200 OK",
+  "made_for_kids": false,
+  "altered_content": "No",
+  "category": "Science & Technology",
+  "language": "English",
+  "resolution": "1080x1920",
+  "fps": 60,
+  "duration_s": 41.8,
+  "sha256": "0b75319115db8d4db22e9159501aaede396ec89d4380d8b72e1950758beddf80",
+  "approved_reel": {
+    "verdict": "APPROVE",
+    "score": 88,
+    "slot": "fb_10:30 2026-11-04"
+  },
+  "thumbnail": "cover.png",
+  "hashtags": "#shorts #coding #programming #developer #softwareengineer #tech",
+  "comment_question": "Will you check yours? Yes or no? Comment one word.",
+  "planned_publish": "2026-11-07 11:00 PKT",
+  "studio_dialog_time": "picker (GMT+0500) Local Time, 11:00; read zone label before saving",
+  "status": "NOT UPLOADED",
+  "yt_metadata_review": "PENDING (tech expert)",
+  "theme": "code-graphite (dark #16181D, accents #FACC15 / #4ADE80)"
+}

@@ -1,0 +1,1 @@
+Port already in use? sudo ss -ltnp 'sport = :80' (swap 80 for your port) shows which process holds it. Then stop that service or move your app to another port. Ever hit this? Yes or no? Comment one word. Linux folders explained: https://youtu.be/jYN2qNkGYO0

@@ -1,0 +1,118 @@
+[   0.0] Have you ever opened a Linux terminal and wondered,
+[   2.6] why is everything inside a single slash? Where is the C drive?
+[   6.5] Why are their folders called slash bin slash etc slash usr and slash var?
+[  12.6] And why does Linux seem so different from Windows?
+[  15.3] If you've ever been confused by the Linux file system, don't worry.
+[  18.5] In the next few minutes, you'll understand how Linux organizes everything,
+[  22.0] what each major directory is used for, and how to remember them forever.
+[  26.2] Let's start from the very top.
+[  28.0] Unlike Windows, Linux doesn't have separate drives like CD or E.
+[  33.0] Instead, Linux has a single starting point called the root directory.
+[  37.2] It's represented by just one character, slash.
+[  40.7] Think of it as the trunk of a tree, every file, every folder,
+[  44.3] every application, every hard drive, and even USB devices eventually become part of
+[  49.7] this one tree. No matter where something is stored,
+[  53.0] everything starts from the root. That's one of the biggest differences
+[  56.2] between Windows and Linux.
+[  58.2] Now let's walk through the most important folders.
+[  60.6] We'll start with one you'll use almost every day, slash home.
+[  64.6] This is where user files are stored. If your username is John,
+[  68.5] your personal folder will usually be slash home slash John.
+[  73.0] This is where you'll keep your documents, downloads, pictures,
+[  76.9] videos, projects, and everything related to your account.
+[  80.8] Think of it like your personal workspace. Every user gets their own home directory,
+[  85.6] keeping files separate from other users on the system.
+[  88.9] Next is the root user's home directory, which often confuses beginners.
+[  93.4] There's a folder called slash root. This is not the root of the file system.
+[  98.2] It's simply the home directory of the administrator account known as the root user.
+[ 103.0] So remember, slash is the root of the entire file system.
+[ 107.1] Slash root is just one folder inside it.
+[ 110.2] Now let's look at where Linux keeps its programs.
+[ 112.8] You'll often hear about slash bin. The word bin stands for binaries.
+[ 118.2] This folder contains essential command line programs that Linux needs to function.
+[ 122.9] Commands like lscpmvcatmkdir and many others live here or in related binary directories.
+[ 132.2] Think of slash bin as the toolbox that allows Linux to operate.
+[ 135.8] Without these commands, the system wouldn't be very useful.
+[ 139.2] Another important directory is slash sbin. The s stands for system.
+[ 145.0] This folder contains administrative tools used for managing the operating system.
+[ 149.6] Commands for networking, disk management, booting the system,
+[ 153.0] and system recovery are commonly found here.
+[ 155.7] Most regular users don't use these commands every day, but system administrators certainly do.
+[ 161.0] Now let's talk about one of the most important folders in Linux, slash ETC.
+[ 166.3] This is where Linux stores configuration files.
+[ 169.0] Almost every application has a configuration file somewhere inside slash ETC.
+[ 174.6] Want to change network settings?
+[ 176.3] Edit a configuration in slash ETC. Need to configure SSH?
+[ 181.2] It's inside slash ETC. DNS settings? Also inside slash ETC.
+[ 187.3] Instead of storing configuration inside the application itself, Linux keeps most settings here.
+[ 192.7] A simple way to remember it is slash ETC is the settings folder for your entire operating system.
+[ 199.4] Next is a directory beginners often misunderstand slash USR.
+[ 204.4] Many people assume it stands for user.
+[ 206.6] It actually comes from Unix system resources.
+[ 210.2] This folder contains most of the software installed on your system.
+[ 213.5] Applications, libraries, documentation, development tools, and shared resources all live here.
+[ 220.5] For example, slash USR slash bin contains thousands of executable programs.
+[ 226.8] Think of slash USR as the main software library of your Linux machine.
+[ 231.6] Applications also need shared code.
+[ 233.8] That's where slash lib comes in.
+[ 236.6] Libraries are reusable pieces of code that many applications share.
+[ 240.9] Instead of every program including the same code repeatedly,
+[ 244.0] Linux stores common functionality in shared libraries.
+[ 247.4] This saves disk space and makes updates much easier.
+[ 250.9] You can think of libraries as shared building blocks that applications borrow whenever they need them.
+[ 256.0] Now let's look at where Linux stores temporary files.
+[ 259.0] Slash TMP. As the name suggests, this directory is used for temporary data.
+[ 264.6] Applications create files here while they're running.
+[ 267.5] Many Linux systems automatically clean this directory during reboot,
+[ 271.1] so don't store anything important inside slash TMP unless you're okay with losing it.
+[ 276.2] Another useful folder is slash var.
+[ 279.4] The word var stands for variable.
+[ 281.8] Unlike application software which rarely changes, this folder contains files that
+[ 286.2] constantly grow and change. Things like system logs, application logs,
+[ 291.4] email queues, databases, printer queues, and cache files.
+[ 295.8] Whenever you're troubleshooting Linux slash var slash log is one of the first places you'll
+[ 300.9] check because it contains log files that explain what the system has been doing.
+[ 305.4] Now, suppose you plug in a USB drive.
+[ 307.9] Where does it appear? Usually inside directories like slash media or slash mnt.
+[ 313.7] The slash media directory is commonly used for automatically mounted devices such as USB drives
+[ 319.5] and DVDs. The slash mnt directory is often used by administrators when manually mounting
+[ 325.5] disks, network shares, or other storage devices.
+[ 329.1] This is another major difference from Windows.
+[ 331.8] Instead of assigning a drive letter, Linux simply attaches the new storage
+[ 336.2] somewhere within the existing directory tree.
+[ 339.0] You'll also come across slash dev.
+[ 341.8] This one is fascinating.
+[ 343.5] In Linux, almost everything is treated as a file.
+[ 346.7] Hard drives, USB devices, keyboards, mice, printers, even terminals.
+[ 352.6] They all appear as files inside slash dev.
+[ 356.2] For example, your hard disk might appear as slash dev slash sda.
+[ 361.8] This design allows programs to interact with hardware using the same file-based interface
+[ 366.9] they use for regular files. It's one of the reasons Linux is so flexible.
+[ 372.0] Another important folder is slash proc.
+[ 375.2] Unlike normal directories, slash proc doesn't actually exist on your hard disk.
+[ 380.3] It's a virtual file system created by the Linux kernel.
+[ 383.7] It contains live information about running processes,
+[ 387.0] CPU usage, memory, system configuration, and much more.
+[ 391.8] Whenever monitoring tools need information about your system,
+[ 394.9] they often read it from slash proc.
+[ 397.3] Think of it as a live dashboard of what's happening inside Linux right now.
+[ 401.6] There's also slash boot.
+[ 403.8] As the name suggests, this folder contains everything needed to start Linux.
+[ 408.3] The Linux kernel, bootloader files, and startup configuration all live here.
+[ 413.6] Without these files, your operating system wouldn't be able to boot.
+[ 417.5] So how do you remember all of these?
+[ 419.3] Instead of memorizing random folder names, group them by purpose.
+[ 423.4] User files live in slash home.
+[ 426.2] Programs live in slash bin, slash s bin, and slash usr.
+[ 431.6] Configuration files live in slash etc.
+[ 434.6] Shared libraries live in slash lib.
+[ 437.1] Logs and changing data live in slash var.
+[ 440.0] Temporary files live in slash tmp.
+[ 442.8] Hardware devices appear inside slash dev.
+[ 445.7] System information comes from slash proc.
+[ 448.4] Boot files live in slash boot.
+[ 450.7] External storage is mounted under slash media or slash mnt.
+[ 456.2] Once you understand this structure, navigating Linux becomes far less
+[ 460.0] intimidating.
+[ 460.9] And you'll know exactly where to look when installing software,
+[ 464.0] changing configurations, troubleshooting problems, or managing servers.

@@ -1,0 +1,14 @@
+[  0.00–  6.16] Claude! I don't want one wrong command to wipe out my app's data, so please use separate databases
+[  6.16– 11.84] for testing and production. Show a clear banner whenever I'm in production. Restrict bulk deletes
+[ 11.84– 17.68] to authorized users. Give each environment its own credentials. Cap how many records can be deleted
+[ 17.68– 22.56] at once. Get my approval before running destructive commands on production. Turn on
+[ 22.56– 27.92] deletion protection for my databases. Enforce delete permissions and limits on the server.
+[ 27.92– 31.20] Show exactly how many records a bulk action will affect.
+[ 31.20– 37.04] Require typed confirmation for high-impact deletes. Add a trash folder so users can restore deleted
+[ 37.04– 43.76] items. Turn on versioning for my file storage. Test every database migration on a staging copy first.
+[ 43.76– 48.96] Backup my database and uploaded files automatically. Turn on point-and-time recovery.
+[ 48.96– 53.92] Keep one backup that my production credentials can't delete. Alert me if a backup fails
+[ 53.92– 59.84] or data is deleted in bulk. Log every deletion with who did it and when. Test to restore in a
+[ 59.84– 64.88] separate environment. Make sure the app works with the restored data. And most importantly,
+[ 64.88– 69.84] tell me how much data I could lose, how long recovery would take, and what it would cost.
+[ 69.84– 75.20] Then wait for my approval. Comment data and grab the full checklist from the link in my bio.

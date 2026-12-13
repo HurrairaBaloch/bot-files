@@ -1,0 +1,12 @@
+{
+  "platform": "facebook",
+  "slot": "fb_extra_14:00",
+  "url": "https://www.facebook.com/reel/1101856189145747",
+  "reel_id_note": "ID from Business Suite content row (Copy reel ID); URL built from it, not loaded",
+  "published_at": "2026-10-30 13:55 PKT",
+  "cover": "custom out/cover.png",
+  "caption_verified": true,
+  "ig_share": false,
+  "sha256": "637c35c47ea1f61269227df7bc2cbfa1f72e8e72c51dfd68ca43eac5abfc0b2e",
+  "reel": "reels/remotion-pilot-click-a-link"
+}

@@ -1,0 +1,1443 @@
+{
+  "id": "password-hashing",
+  "title": "How Password Hashing Works",
+  "category": "HOW IT WORKS",
+  "short": "PASSWORDS",
+  "theme": "magenta",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 2072,
+  "voiceDuration": 67.482,
+  "scenes": [
+    {
+      "id": "hook",
+      "firstWord": 0.59,
+      "lastWord": 3.149,
+      "start": 0.0,
+      "end": 3.349,
+      "startFrame": 0,
+      "endFrame": 100
+    },
+    {
+      "id": "problem",
+      "firstWord": 3.954,
+      "lastWord": 8.86,
+      "start": 3.349,
+      "end": 9.406,
+      "startFrame": 100,
+      "endFrame": 282
+    },
+    {
+      "id": "question",
+      "firstWord": 9.82,
+      "lastWord": 13.466,
+      "start": 9.406,
+      "end": 13.88,
+      "startFrame": 282,
+      "endFrame": 416
+    },
+    {
+      "id": "salt",
+      "firstWord": 14.06,
+      "lastWord": 19.8,
+      "start": 13.88,
+      "end": 20.202,
+      "startFrame": 416,
+      "endFrame": 606
+    },
+    {
+      "id": "hash",
+      "firstWord": 20.617,
+      "lastWord": 27.122,
+      "start": 20.202,
+      "end": 27.652,
+      "startFrame": 606,
+      "endFrame": 830
+    },
+    {
+      "id": "repeat",
+      "firstWord": 27.83,
+      "lastWord": 36.68,
+      "start": 27.652,
+      "end": 37.07,
+      "startFrame": 830,
+      "endFrame": 1112
+    },
+    {
+      "id": "twist",
+      "firstWord": 37.487,
+      "lastWord": 46.33,
+      "start": 37.07,
+      "end": 46.872,
+      "startFrame": 1112,
+      "endFrame": 1406
+    },
+    {
+      "id": "check",
+      "firstWord": 47.289,
+      "lastWord": 54.961,
+      "start": 46.872,
+      "end": 55.402,
+      "startFrame": 1406,
+      "endFrame": 1662
+    },
+    {
+      "id": "recap",
+      "firstWord": 55.808,
+      "lastWord": 61.762,
+      "start": 55.402,
+      "end": 62.396,
+      "startFrame": 1662,
+      "endFrame": 1872
+    },
+    {
+      "id": "cta",
+      "firstWord": 62.811,
+      "lastWord": 66.776,
+      "start": 62.396,
+      "end": 69.082,
+      "startFrame": 1872,
+      "endFrame": 2072
+    }
+  ],
+  "words": [
+    {
+      "text": "Good",
+      "key": false,
+      "scene": "hook",
+      "start": 0.59,
+      "end": 0.85
+    },
+    {
+      "text": "sites",
+      "key": false,
+      "scene": "hook",
+      "start": 0.85,
+      "end": 1.1
+    },
+    {
+      "text": "hash",
+      "key": true,
+      "scene": "hook",
+      "start": 1.1,
+      "end": 1.33
+    },
+    {
+      "text": "your",
+      "key": false,
+      "scene": "hook",
+      "start": 1.33,
+      "end": 1.48
+    },
+    {
+      "text": "password",
+      "key": false,
+      "scene": "hook",
+      "start": 1.48,
+      "end": 2.05
+    },
+    {
+      "text": "600,000",
+      "key": true,
+      "scene": "hook",
+      "start": 2.05,
+      "end": 2.8
+    },
+    {
+      "text": "times.",
+      "key": false,
+      "scene": "hook",
+      "start": 2.8,
+      "end": 3.149
+    },
+    {
+      "text": "And",
+      "key": false,
+      "scene": "problem",
+      "start": 3.954,
+      "end": 4.02
+    },
+    {
+      "text": "they",
+      "key": false,
+      "scene": "problem",
+      "start": 4.02,
+      "end": 4.12
+    },
+    {
+      "text": "never",
+      "key": false,
+      "scene": "problem",
+      "start": 4.12,
+      "end": 4.32
+    },
+    {
+      "text": "save",
+      "key": false,
+      "scene": "problem",
+      "start": 4.32,
+      "end": 4.58
+    },
+    {
+      "text": "your",
+      "key": false,
+      "scene": "problem",
+      "start": 4.58,
+      "end": 4.72
+    },
+    {
+      "text": "real",
+      "key": false,
+      "scene": "problem",
+      "start": 4.72,
+      "end": 4.9
+    },
+    {
+      "text": "password.",
+      "key": true,
+      "scene": "problem",
+      "start": 4.9,
+      "end": 5.32
+    },
+    {
+      "text": "Because",
+      "key": false,
+      "scene": "problem",
+      "start": 5.903,
+      "end": 6.04
+    },
+    {
+      "text": "if",
+      "key": false,
+      "scene": "problem",
+      "start": 6.04,
+      "end": 6.2
+    },
+    {
+      "text": "hackers",
+      "key": false,
+      "scene": "problem",
+      "start": 6.2,
+      "end": 6.42
+    },
+    {
+      "text": "steal",
+      "key": false,
+      "scene": "problem",
+      "start": 6.42,
+      "end": 6.76
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "problem",
+      "start": 6.76,
+      "end": 6.92
+    },
+    {
+      "text": "database,",
+      "key": true,
+      "scene": "problem",
+      "start": 6.92,
+      "end": 7.492
+    },
+    {
+      "text": "every",
+      "key": false,
+      "scene": "problem",
+      "start": 7.698,
+      "end": 7.84
+    },
+    {
+      "text": "password",
+      "key": false,
+      "scene": "problem",
+      "start": 7.84,
+      "end": 8.28
+    },
+    {
+      "text": "leaks",
+      "key": false,
+      "scene": "problem",
+      "start": 8.28,
+      "end": 8.5
+    },
+    {
+      "text": "at",
+      "key": false,
+      "scene": "problem",
+      "start": 8.5,
+      "end": 8.66
+    },
+    {
+      "text": "once.",
+      "key": true,
+      "scene": "problem",
+      "start": 8.66,
+      "end": 8.86
+    },
+    {
+      "text": "So",
+      "key": false,
+      "scene": "question",
+      "start": 9.82,
+      "end": 9.926
+    },
+    {
+      "text": "how",
+      "key": false,
+      "scene": "question",
+      "start": 9.926,
+      "end": 10.066
+    },
+    {
+      "text": "can",
+      "key": false,
+      "scene": "question",
+      "start": 10.066,
+      "end": 10.226
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "question",
+      "start": 10.226,
+      "end": 10.306
+    },
+    {
+      "text": "site",
+      "key": false,
+      "scene": "question",
+      "start": 10.306,
+      "end": 10.526
+    },
+    {
+      "text": "check",
+      "key": true,
+      "scene": "question",
+      "start": 10.526,
+      "end": 10.766
+    },
+    {
+      "text": "your",
+      "key": false,
+      "scene": "question",
+      "start": 10.766,
+      "end": 10.946
+    },
+    {
+      "text": "login",
+      "key": false,
+      "scene": "question",
+      "start": 10.946,
+      "end": 11.206
+    },
+    {
+      "text": "without",
+      "key": false,
+      "scene": "question",
+      "start": 11.206,
+      "end": 11.486
+    },
+    {
+      "text": "knowing",
+      "key": true,
+      "scene": "question",
+      "start": 11.486,
+      "end": 11.846
+    },
+    {
+      "text": "your",
+      "key": false,
+      "scene": "question",
+      "start": 11.846,
+      "end": 11.986
+    },
+    {
+      "text": "password?",
+      "key": false,
+      "scene": "question",
+      "start": 11.986,
+      "end": 12.346
+    },
+    {
+      "text": "Let's",
+      "key": false,
+      "scene": "question",
+      "start": 12.961,
+      "end": 13.126
+    },
+    {
+      "text": "build",
+      "key": false,
+      "scene": "question",
+      "start": 13.126,
+      "end": 13.286
+    },
+    {
+      "text": "it.",
+      "key": false,
+      "scene": "question",
+      "start": 13.286,
+      "end": 13.466
+    },
+    {
+      "text": "Step",
+      "key": false,
+      "scene": "salt",
+      "start": 14.06,
+      "end": 14.4
+    },
+    {
+      "text": "one.",
+      "key": false,
+      "scene": "salt",
+      "start": 14.4,
+      "end": 14.757
+    },
+    {
+      "text": "Add",
+      "key": false,
+      "scene": "salt",
+      "start": 15.18,
+      "end": 15.32
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "salt",
+      "start": 15.32,
+      "end": 15.38
+    },
+    {
+      "text": "salt.",
+      "key": true,
+      "scene": "salt",
+      "start": 15.38,
+      "end": 15.67
+    },
+    {
+      "text": "That's",
+      "key": false,
+      "scene": "salt",
+      "start": 16.12,
+      "end": 16.3
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "salt",
+      "start": 16.3,
+      "end": 16.36
+    },
+    {
+      "text": "random",
+      "key": true,
+      "scene": "salt",
+      "start": 16.36,
+      "end": 16.62
+    },
+    {
+      "text": "string,",
+      "key": false,
+      "scene": "salt",
+      "start": 16.62,
+      "end": 16.97
+    },
+    {
+      "text": "made",
+      "key": false,
+      "scene": "salt",
+      "start": 17.3,
+      "end": 17.48
+    },
+    {
+      "text": "new",
+      "key": false,
+      "scene": "salt",
+      "start": 17.48,
+      "end": 17.66
+    },
+    {
+      "text": "for",
+      "key": false,
+      "scene": "salt",
+      "start": 17.66,
+      "end": 17.8
+    },
+    {
+      "text": "every",
+      "key": false,
+      "scene": "salt",
+      "start": 17.8,
+      "end": 18.05
+    },
+    {
+      "text": "user,",
+      "key": false,
+      "scene": "salt",
+      "start": 18.05,
+      "end": 18.42
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "salt",
+      "start": 18.65,
+      "end": 18.78
+    },
+    {
+      "text": "mixed",
+      "key": false,
+      "scene": "salt",
+      "start": 18.78,
+      "end": 19.0
+    },
+    {
+      "text": "into",
+      "key": false,
+      "scene": "salt",
+      "start": 19.0,
+      "end": 19.2
+    },
+    {
+      "text": "your",
+      "key": false,
+      "scene": "salt",
+      "start": 19.2,
+      "end": 19.35
+    },
+    {
+      "text": "password.",
+      "key": false,
+      "scene": "salt",
+      "start": 19.35,
+      "end": 19.8
+    },
+    {
+      "text": "Step",
+      "key": false,
+      "scene": "hash",
+      "start": 20.617,
+      "end": 20.782
+    },
+    {
+      "text": "two.",
+      "key": false,
+      "scene": "hash",
+      "start": 20.782,
+      "end": 21.522
+    },
+    {
+      "text": "Run",
+      "key": false,
+      "scene": "hash",
+      "start": 21.549,
+      "end": 21.622
+    },
+    {
+      "text": "it",
+      "key": false,
+      "scene": "hash",
+      "start": 21.622,
+      "end": 21.742
+    },
+    {
+      "text": "through",
+      "key": false,
+      "scene": "hash",
+      "start": 21.742,
+      "end": 21.862
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "hash",
+      "start": 21.862,
+      "end": 21.982
+    },
+    {
+      "text": "hash.",
+      "key": true,
+      "scene": "hash",
+      "start": 21.982,
+      "end": 22.262
+    },
+    {
+      "text": "Think",
+      "key": false,
+      "scene": "hash",
+      "start": 22.871,
+      "end": 22.962
+    },
+    {
+      "text": "of",
+      "key": false,
+      "scene": "hash",
+      "start": 22.962,
+      "end": 23.082
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "hash",
+      "start": 23.082,
+      "end": 23.162
+    },
+    {
+      "text": "one-way",
+      "key": true,
+      "scene": "hash",
+      "start": 23.162,
+      "end": 23.462
+    },
+    {
+      "text": "blender.",
+      "key": false,
+      "scene": "hash",
+      "start": 23.462,
+      "end": 23.742
+    },
+    {
+      "text": "Same",
+      "key": false,
+      "scene": "hash",
+      "start": 24.317,
+      "end": 24.482
+    },
+    {
+      "text": "input,",
+      "key": false,
+      "scene": "hash",
+      "start": 24.482,
+      "end": 24.782
+    },
+    {
+      "text": "same",
+      "key": false,
+      "scene": "hash",
+      "start": 25.242,
+      "end": 25.342
+    },
+    {
+      "text": "output.",
+      "key": false,
+      "scene": "hash",
+      "start": 25.342,
+      "end": 25.662
+    },
+    {
+      "text": "But",
+      "key": false,
+      "scene": "hash",
+      "start": 26.217,
+      "end": 26.277
+    },
+    {
+      "text": "you",
+      "key": false,
+      "scene": "hash",
+      "start": 26.262,
+      "end": 26.382
+    },
+    {
+      "text": "can't",
+      "key": false,
+      "scene": "hash",
+      "start": 26.382,
+      "end": 26.682
+    },
+    {
+      "text": "turn",
+      "key": false,
+      "scene": "hash",
+      "start": 26.682,
+      "end": 26.822
+    },
+    {
+      "text": "it",
+      "key": false,
+      "scene": "hash",
+      "start": 26.822,
+      "end": 26.922
+    },
+    {
+      "text": "back.",
+      "key": true,
+      "scene": "hash",
+      "start": 26.922,
+      "end": 27.122
+    },
+    {
+      "text": "Step",
+      "key": false,
+      "scene": "repeat",
+      "start": 27.83,
+      "end": 28.2
+    },
+    {
+      "text": "three.",
+      "key": false,
+      "scene": "repeat",
+      "start": 28.2,
+      "end": 28.62
+    },
+    {
+      "text": "Hash",
+      "key": false,
+      "scene": "repeat",
+      "start": 29.05,
+      "end": 29.25
+    },
+    {
+      "text": "it",
+      "key": false,
+      "scene": "repeat",
+      "start": 29.25,
+      "end": 29.35
+    },
+    {
+      "text": "again.",
+      "key": false,
+      "scene": "repeat",
+      "start": 29.35,
+      "end": 29.64
+    },
+    {
+      "text": "And",
+      "key": false,
+      "scene": "repeat",
+      "start": 30.07,
+      "end": 30.2
+    },
+    {
+      "text": "again.",
+      "key": false,
+      "scene": "repeat",
+      "start": 30.2,
+      "end": 30.54
+    },
+    {
+      "text": "600,000",
+      "key": true,
+      "scene": "repeat",
+      "start": 30.99,
+      "end": 31.95
+    },
+    {
+      "text": "times.",
+      "key": false,
+      "scene": "repeat",
+      "start": 31.95,
+      "end": 32.32
+    },
+    {
+      "text": "Your",
+      "key": false,
+      "scene": "repeat",
+      "start": 32.77,
+      "end": 32.9
+    },
+    {
+      "text": "login",
+      "key": false,
+      "scene": "repeat",
+      "start": 32.9,
+      "end": 33.2
+    },
+    {
+      "text": "waits",
+      "key": false,
+      "scene": "repeat",
+      "start": 33.2,
+      "end": 33.45
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "repeat",
+      "start": 33.45,
+      "end": 33.52
+    },
+    {
+      "text": "moment.",
+      "key": false,
+      "scene": "repeat",
+      "start": 33.52,
+      "end": 33.86
+    },
+    {
+      "text": "But",
+      "key": false,
+      "scene": "repeat",
+      "start": 34.3,
+      "end": 34.42
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "repeat",
+      "start": 34.42,
+      "end": 34.48
+    },
+    {
+      "text": "hacker",
+      "key": false,
+      "scene": "repeat",
+      "start": 34.48,
+      "end": 34.75
+    },
+    {
+      "text": "guessing",
+      "key": false,
+      "scene": "repeat",
+      "start": 34.75,
+      "end": 35.1
+    },
+    {
+      "text": "billions",
+      "key": true,
+      "scene": "repeat",
+      "start": 35.1,
+      "end": 35.5
+    },
+    {
+      "text": "of",
+      "key": false,
+      "scene": "repeat",
+      "start": 35.5,
+      "end": 35.6
+    },
+    {
+      "text": "passwords",
+      "key": false,
+      "scene": "repeat",
+      "start": 35.6,
+      "end": 36.05
+    },
+    {
+      "text": "gets",
+      "key": false,
+      "scene": "repeat",
+      "start": 36.05,
+      "end": 36.3
+    },
+    {
+      "text": "stuck.",
+      "key": true,
+      "scene": "repeat",
+      "start": 36.3,
+      "end": 36.68
+    },
+    {
+      "text": "But",
+      "key": false,
+      "scene": "twist",
+      "start": 37.487,
+      "end": 37.57
+    },
+    {
+      "text": "wait.",
+      "key": false,
+      "scene": "twist",
+      "start": 37.57,
+      "end": 37.75
+    },
+    {
+      "text": "Why",
+      "key": false,
+      "scene": "twist",
+      "start": 38.299,
+      "end": 38.39
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "twist",
+      "start": 38.39,
+      "end": 38.51
+    },
+    {
+      "text": "salt?",
+      "key": false,
+      "scene": "twist",
+      "start": 38.51,
+      "end": 38.71
+    },
+    {
+      "text": "Without",
+      "key": false,
+      "scene": "twist",
+      "start": 39.259,
+      "end": 39.43
+    },
+    {
+      "text": "it,",
+      "key": false,
+      "scene": "twist",
+      "start": 39.43,
+      "end": 39.598
+    },
+    {
+      "text": "two",
+      "key": false,
+      "scene": "twist",
+      "start": 39.962,
+      "end": 40.09
+    },
+    {
+      "text": "people",
+      "key": false,
+      "scene": "twist",
+      "start": 40.09,
+      "end": 40.39
+    },
+    {
+      "text": "with",
+      "key": false,
+      "scene": "twist",
+      "start": 40.39,
+      "end": 40.53
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "twist",
+      "start": 40.53,
+      "end": 40.69
+    },
+    {
+      "text": "same",
+      "key": false,
+      "scene": "twist",
+      "start": 40.69,
+      "end": 40.89
+    },
+    {
+      "text": "password",
+      "key": false,
+      "scene": "twist",
+      "start": 40.89,
+      "end": 41.25
+    },
+    {
+      "text": "get",
+      "key": false,
+      "scene": "twist",
+      "start": 41.25,
+      "end": 41.47
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "twist",
+      "start": 41.47,
+      "end": 41.61
+    },
+    {
+      "text": "same",
+      "key": true,
+      "scene": "twist",
+      "start": 41.61,
+      "end": 41.83
+    },
+    {
+      "text": "hash.",
+      "key": false,
+      "scene": "twist",
+      "start": 41.83,
+      "end": 42.11
+    },
+    {
+      "text": "Hackers",
+      "key": false,
+      "scene": "twist",
+      "start": 42.701,
+      "end": 43.01
+    },
+    {
+      "text": "keep",
+      "key": false,
+      "scene": "twist",
+      "start": 43.01,
+      "end": 43.15
+    },
+    {
+      "text": "giant",
+      "key": false,
+      "scene": "twist",
+      "start": 43.15,
+      "end": 43.47
+    },
+    {
+      "text": "lists",
+      "key": false,
+      "scene": "twist",
+      "start": 43.47,
+      "end": 43.73
+    },
+    {
+      "text": "of",
+      "key": false,
+      "scene": "twist",
+      "start": 43.73,
+      "end": 43.85
+    },
+    {
+      "text": "common",
+      "key": false,
+      "scene": "twist",
+      "start": 43.85,
+      "end": 44.11
+    },
+    {
+      "text": "hashes.",
+      "key": false,
+      "scene": "twist",
+      "start": 44.11,
+      "end": 44.57
+    },
+    {
+      "text": "Salt",
+      "key": false,
+      "scene": "twist",
+      "start": 45.122,
+      "end": 45.31
+    },
+    {
+      "text": "makes",
+      "key": false,
+      "scene": "twist",
+      "start": 45.31,
+      "end": 45.53
+    },
+    {
+      "text": "every",
+      "key": false,
+      "scene": "twist",
+      "start": 45.53,
+      "end": 45.77
+    },
+    {
+      "text": "hash",
+      "key": false,
+      "scene": "twist",
+      "start": 45.77,
+      "end": 46.03
+    },
+    {
+      "text": "unique.",
+      "key": true,
+      "scene": "twist",
+      "start": 46.03,
+      "end": 46.33
+    },
+    {
+      "text": "Step",
+      "key": false,
+      "scene": "check",
+      "start": 47.289,
+      "end": 47.472
+    },
+    {
+      "text": "four.",
+      "key": false,
+      "scene": "check",
+      "start": 47.472,
+      "end": 47.792
+    },
+    {
+      "text": "The",
+      "key": false,
+      "scene": "check",
+      "start": 48.318,
+      "end": 48.378
+    },
+    {
+      "text": "site",
+      "key": false,
+      "scene": "check",
+      "start": 48.372,
+      "end": 48.632
+    },
+    {
+      "text": "saves",
+      "key": false,
+      "scene": "check",
+      "start": 48.632,
+      "end": 48.972
+    },
+    {
+      "text": "only",
+      "key": false,
+      "scene": "check",
+      "start": 48.972,
+      "end": 49.272
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "check",
+      "start": 49.272,
+      "end": 49.432
+    },
+    {
+      "text": "salt",
+      "key": true,
+      "scene": "check",
+      "start": 49.432,
+      "end": 49.672
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "check",
+      "start": 49.672,
+      "end": 50.032
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "check",
+      "start": 50.032,
+      "end": 50.152
+    },
+    {
+      "text": "hash.",
+      "key": true,
+      "scene": "check",
+      "start": 50.152,
+      "end": 50.412
+    },
+    {
+      "text": "When",
+      "key": false,
+      "scene": "check",
+      "start": 50.979,
+      "end": 51.052
+    },
+    {
+      "text": "you",
+      "key": false,
+      "scene": "check",
+      "start": 51.052,
+      "end": 51.152
+    },
+    {
+      "text": "log",
+      "key": false,
+      "scene": "check",
+      "start": 51.152,
+      "end": 51.372
+    },
+    {
+      "text": "in,",
+      "key": false,
+      "scene": "check",
+      "start": 51.372,
+      "end": 51.592
+    },
+    {
+      "text": "it",
+      "key": false,
+      "scene": "check",
+      "start": 51.846,
+      "end": 51.906
+    },
+    {
+      "text": "runs",
+      "key": false,
+      "scene": "check",
+      "start": 51.892,
+      "end": 52.072
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "check",
+      "start": 52.072,
+      "end": 52.252
+    },
+    {
+      "text": "same",
+      "key": false,
+      "scene": "check",
+      "start": 52.252,
+      "end": 52.472
+    },
+    {
+      "text": "steps",
+      "key": false,
+      "scene": "check",
+      "start": 52.472,
+      "end": 52.752
+    },
+    {
+      "text": "again.",
+      "key": false,
+      "scene": "check",
+      "start": 52.752,
+      "end": 53.032
+    },
+    {
+      "text": "If",
+      "key": false,
+      "scene": "check",
+      "start": 53.545,
+      "end": 53.612
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "check",
+      "start": 53.612,
+      "end": 53.732
+    },
+    {
+      "text": "hashes",
+      "key": false,
+      "scene": "check",
+      "start": 53.732,
+      "end": 53.992
+    },
+    {
+      "text": "match,",
+      "key": true,
+      "scene": "check",
+      "start": 53.992,
+      "end": 54.272
+    },
+    {
+      "text": "you're",
+      "key": false,
+      "scene": "check",
+      "start": 54.722,
+      "end": 54.852
+    },
+    {
+      "text": "in.",
+      "key": false,
+      "scene": "check",
+      "start": 54.852,
+      "end": 54.961
+    },
+    {
+      "text": "So,",
+      "key": false,
+      "scene": "recap",
+      "start": 55.808,
+      "end": 56.12
+    },
+    {
+      "text": "add",
+      "key": false,
+      "scene": "recap",
+      "start": 56.385,
+      "end": 56.482
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "recap",
+      "start": 56.482,
+      "end": 56.582
+    },
+    {
+      "text": "salt,",
+      "key": true,
+      "scene": "recap",
+      "start": 56.582,
+      "end": 56.94
+    },
+    {
+      "text": "hash",
+      "key": true,
+      "scene": "recap",
+      "start": 57.244,
+      "end": 57.48
+    },
+    {
+      "text": "it,",
+      "key": false,
+      "scene": "recap",
+      "start": 57.48,
+      "end": 57.594
+    },
+    {
+      "text": "repeat",
+      "key": true,
+      "scene": "recap",
+      "start": 57.922,
+      "end": 58.14
+    },
+    {
+      "text": "it,",
+      "key": false,
+      "scene": "recap",
+      "start": 58.14,
+      "end": 58.315
+    },
+    {
+      "text": "then",
+      "key": false,
+      "scene": "recap",
+      "start": 58.701,
+      "end": 58.8
+    },
+    {
+      "text": "store",
+      "key": true,
+      "scene": "recap",
+      "start": 58.8,
+      "end": 59.0
+    },
+    {
+      "text": "and",
+      "key": true,
+      "scene": "recap",
+      "start": 59.0,
+      "end": 59.25
+    },
+    {
+      "text": "compare.",
+      "key": true,
+      "scene": "recap",
+      "start": 59.25,
+      "end": 59.806
+    },
+    {
+      "text": "Four",
+      "key": false,
+      "scene": "recap",
+      "start": 60.281,
+      "end": 60.52
+    },
+    {
+      "text": "steps,",
+      "key": false,
+      "scene": "recap",
+      "start": 60.52,
+      "end": 60.777
+    },
+    {
+      "text": "one",
+      "key": false,
+      "scene": "recap",
+      "start": 61.039,
+      "end": 61.2
+    },
+    {
+      "text": "safe",
+      "key": false,
+      "scene": "recap",
+      "start": 61.2,
+      "end": 61.45
+    },
+    {
+      "text": "password.",
+      "key": false,
+      "scene": "recap",
+      "start": 61.45,
+      "end": 61.762
+    },
+    {
+      "text": "Could",
+      "key": false,
+      "scene": "cta",
+      "start": 62.811,
+      "end": 62.896
+    },
+    {
+      "text": "you",
+      "key": false,
+      "scene": "cta",
+      "start": 62.896,
+      "end": 62.996
+    },
+    {
+      "text": "explain",
+      "key": false,
+      "scene": "cta",
+      "start": 62.996,
+      "end": 63.316
+    },
+    {
+      "text": "password",
+      "key": true,
+      "scene": "cta",
+      "start": 63.316,
+      "end": 63.716
+    },
+    {
+      "text": "hashing",
+      "key": true,
+      "scene": "cta",
+      "start": 63.716,
+      "end": 64.116
+    },
+    {
+      "text": "in",
+      "key": false,
+      "scene": "cta",
+      "start": 64.116,
+      "end": 64.236
+    },
+    {
+      "text": "an",
+      "key": false,
+      "scene": "cta",
+      "start": 64.236,
+      "end": 64.316
+    },
+    {
+      "text": "interview?",
+      "key": false,
+      "scene": "cta",
+      "start": 64.316,
+      "end": 64.596
+    },
+    {
+      "text": "Comment",
+      "key": true,
+      "scene": "cta",
+      "start": 65.161,
+      "end": 65.336
+    },
+    {
+      "text": "below,",
+      "key": false,
+      "scene": "cta",
+      "start": 65.336,
+      "end": 65.636
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "cta",
+      "start": 65.636,
+      "end": 66.116
+    },
+    {
+      "text": "follow",
+      "key": true,
+      "scene": "cta",
+      "start": 66.116,
+      "end": 66.396
+    },
+    {
+      "text": "for",
+      "key": false,
+      "scene": "cta",
+      "start": 66.396,
+      "end": 66.616
+    },
+    {
+      "text": "more.",
+      "key": false,
+      "scene": "cta",
+      "start": 66.616,
+      "end": 66.776
+    }
+  ]
+}

@@ -1,0 +1,555 @@
+1
+00:00:00,350 --> 00:00:01,790
+A Git branch can be a tiny
+
+2
+00:00:01,810 --> 00:00:03,090
+41-byte file.
+
+3
+00:00:03,430 --> 00:00:05,350
+Just 40 characters — a commit ID
+
+4
+00:00:05,370 --> 00:00:06,710
+— and a newline.
+
+5
+00:00:06,730 --> 00:00:07,170
+That's it.
+
+6
+00:00:07,410 --> 00:00:08,530
+So how does Git track a whole
+
+7
+00:00:08,550 --> 00:00:10,090
+project with something so small?
+
+8
+00:00:10,430 --> 00:00:11,410
+Let's see how Git works,
+
+9
+00:00:11,670 --> 00:00:12,490
+step by step,
+
+10
+00:00:12,670 --> 00:00:13,410
+in simple English.
+
+11
+00:00:14,138 --> 00:00:15,558
+First, what is Git?
+
+12
+00:00:15,898 --> 00:00:17,378
+Git is a version control system.
+
+13
+00:00:17,778 --> 00:00:19,298
+It saves the history of your files,
+
+14
+00:00:19,458 --> 00:00:20,418
+so you can go back,
+
+15
+00:00:20,678 --> 00:00:21,378
+try ideas,
+
+16
+00:00:21,598 --> 00:00:22,718
+and work with other people.
+
+17
+00:00:23,098 --> 00:00:23,718
+It is free,
+
+18
+00:00:23,998 --> 00:00:24,618
+open source,
+
+19
+00:00:24,978 --> 00:00:25,638
+and distributed:
+
+20
+00:00:26,118 --> 00:00:27,538
+every copy of the repo can have
+
+21
+00:00:27,558 --> 00:00:28,398
+the full history.
+
+22
+00:00:29,030 --> 00:00:30,030
+Here's the key idea.
+
+23
+00:00:30,050 --> 00:00:32,010
+Git does not store your project as
+
+24
+00:00:32,030 --> 00:00:32,810
+a list of diffs,
+
+25
+00:00:32,830 --> 00:00:33,910
+or only what changed.
+
+26
+00:00:34,350 --> 00:00:35,850
+Each commit is a snapshot of all
+
+27
+00:00:35,870 --> 00:00:37,370
+your tracked files at that moment.
+
+28
+00:00:37,710 --> 00:00:38,770
+If a file didn't change,
+
+29
+00:00:38,790 --> 00:00:40,430
+Git just points to the same file
+
+30
+00:00:40,450 --> 00:00:41,270
+it already stored.
+
+31
+00:00:41,882 --> 00:00:43,122
+Every commit gets a name:
+
+32
+00:00:43,422 --> 00:00:43,862
+a hash.
+
+33
+00:00:44,302 --> 00:00:45,322
+Think of it as a fingerprint.
+
+34
+00:00:45,802 --> 00:00:47,502
+With the default SHA-1,
+
+35
+00:00:47,662 --> 00:00:50,062
+that name is 40 hexadecimal characters —
+
+36
+00:00:50,082 --> 00:00:51,502
+the digits 0 to 9 and the
+
+37
+00:00:51,522 --> 00:00:52,562
+letters a to f.
+
+38
+00:00:52,862 --> 00:00:54,302
+Change one character in a file,
+
+39
+00:00:54,562 --> 00:00:55,242
+and the hash changes.
+
+40
+00:00:55,262 --> 00:00:58,622
+Git is also moving toward SHA-256,
+
+41
+00:00:58,822 --> 00:01:01,062
+which uses a longer 64-character name.
+
+42
+00:01:01,622 --> 00:01:03,102
+A commit is more than the files.
+
+43
+00:01:03,602 --> 00:01:05,362
+A commit object stores a pointer to
+
+44
+00:01:05,382 --> 00:01:07,022
+a tree — that's the snapshot of
+
+45
+00:01:07,042 --> 00:01:08,582
+the folder — plus the author,
+
+46
+00:01:08,822 --> 00:01:09,342
+the message,
+
+47
+00:01:09,642 --> 00:01:11,122
+and a pointer to the parent commit,
+
+48
+00:01:11,382 --> 00:01:12,282
+the one before it.
+
+49
+00:01:12,522 --> 00:01:13,842
+That's how history is a chain.
+
+50
+00:01:14,426 --> 00:01:15,706
+HEAD is the name Git uses for
+
+51
+00:01:15,726 --> 00:01:16,706
+where you are right now.
+
+52
+00:01:17,046 --> 00:01:17,866
+Most of the time,
+
+53
+00:01:17,986 --> 00:01:19,046
+HEAD points to a branch,
+
+54
+00:01:19,066 --> 00:01:21,126
+and that branch points to a commit.
+
+55
+00:01:21,466 --> 00:01:22,486
+When you make a new commit,
+
+56
+00:01:22,726 --> 00:01:24,046
+the branch moves forward to it.
+
+57
+00:01:24,566 --> 00:01:25,546
+So what is a branch?
+
+58
+00:01:25,986 --> 00:01:27,286
+A branch is just a pointer:
+
+59
+00:01:27,606 --> 00:01:28,926
+a name that points to a commit.
+
+60
+00:01:29,346 --> 00:01:30,246
+In the simple case,
+
+61
+00:01:30,426 --> 00:01:31,706
+it's a tiny file in Git's data
+
+62
+00:01:31,726 --> 00:01:34,366
+folder. The file holds the 40-character commit
+
+63
+00:01:34,386 --> 00:01:36,646
+ID and a newline — 41 bytes.
+
+64
+00:01:37,146 --> 00:01:38,686
+That's why creating a branch is cheap
+
+65
+00:01:38,706 --> 00:01:39,266
+and instant.
+
+66
+00:01:39,914 --> 00:01:41,594
+When you want to combine two branches,
+
+67
+00:01:41,814 --> 00:01:42,214
+you can merge.
+
+68
+00:01:42,234 --> 00:01:44,194
+Git finds a shared starting point,
+
+69
+00:01:44,414 --> 00:01:45,674
+then makes a new merge commit.
+
+70
+00:01:46,054 --> 00:01:47,714
+That merge commit has two parents —
+
+71
+00:01:47,734 --> 00:01:49,374
+it remembers both lines of history.
+
+72
+00:01:50,006 --> 00:01:51,166
+Rebase is different.
+
+73
+00:01:51,526 --> 00:01:53,366
+Rebase takes your commits and replays them
+
+74
+00:01:53,386 --> 00:01:54,546
+on top of another branch.
+
+75
+00:01:55,066 --> 00:01:56,686
+Each replayed commit is a new commit,
+
+76
+00:01:56,906 --> 00:01:57,686
+with a new hash.
+
+77
+00:01:58,186 --> 00:01:59,486
+The old commits are replaced.
+
+78
+00:02:00,046 --> 00:02:01,586
+The history looks like a straight line.
+
+79
+00:02:02,186 --> 00:02:03,186
+The important rule:
+
+80
+00:02:03,426 --> 00:02:05,086
+do not rebase commits that other people
+
+81
+00:02:05,106 --> 00:02:05,966
+already have.
+
+82
+00:02:06,286 --> 00:02:07,946
+Because rebase rewrites history,
+
+83
+00:02:08,086 --> 00:02:09,506
+their copies no longer match.
+
+84
+00:02:09,946 --> 00:02:10,746
+The Git book says:
+
+85
+00:02:10,986 --> 00:02:12,886
+do not rebase commits that exist outside
+
+86
+00:02:12,906 --> 00:02:14,906
+your repository and that people may have
+
+87
+00:02:14,926 --> 00:02:15,726
+based work on.
+
+88
+00:02:16,310 --> 00:02:17,930
+A remote is another copy of the
+
+89
+00:02:17,950 --> 00:02:19,530
+repo, often named origin,
+
+90
+00:02:19,830 --> 00:02:20,370
+like on GitHub.
+
+91
+00:02:20,910 --> 00:02:22,730
+Fetch downloads new commits from the remote,
+
+92
+00:02:22,990 --> 00:02:24,270
+but it does not change the files
+
+93
+00:02:24,290 --> 00:02:25,170
+you are working on.
+
+94
+00:02:25,510 --> 00:02:26,330
+Pull is fetch,
+
+95
+00:02:26,510 --> 00:02:28,110
+plus a second step that updates your
+
+96
+00:02:28,130 --> 00:02:28,810
+current branch.
+
+97
+00:02:29,270 --> 00:02:30,250
+That step may be a merge,
+
+98
+00:02:30,270 --> 00:02:31,470
+or a rebase,
+
+99
+00:02:31,490 --> 00:02:32,450
+if you set it that way.
+
+100
+00:02:33,002 --> 00:02:34,502
+Push sends your new commits to the
+
+101
+00:02:34,522 --> 00:02:36,622
+remote. If the remote already has newer
+
+102
+00:02:36,642 --> 00:02:37,762
+commits that you don't have,
+
+103
+00:02:37,782 --> 00:02:39,342
+Git rejects the push.
+
+104
+00:02:39,782 --> 00:02:40,922
+You need to fetch those commits,
+
+105
+00:02:41,062 --> 00:02:42,162
+combine them with your work,
+
+106
+00:02:42,402 --> 00:02:43,142
+and then push again.
+
+107
+00:02:43,542 --> 00:02:45,342
+This stops you from overwriting someone else's
+
+108
+00:02:45,362 --> 00:02:45,722
+work.
+
+109
+00:02:46,334 --> 00:02:47,714
+So, in an interview,
+
+110
+00:02:47,934 --> 00:02:48,714
+if someone asks,
+
+111
+00:02:48,974 --> 00:02:50,134
+Could you explain Git?
+
+112
+00:02:50,154 --> 00:02:51,114
+Say this in four steps.
+
+113
+00:02:51,134 --> 00:02:53,234
+One: commits are snapshots,
+
+114
+00:02:53,254 --> 00:02:54,314
+each named by a hash.
+
+115
+00:02:54,334 --> 00:02:56,594
+Two: a branch is a pointer to
+
+116
+00:02:56,614 --> 00:02:57,094
+a commit,
+
+117
+00:02:57,434 --> 00:02:58,294
+and HEAD is where you are.
+
+118
+00:02:58,314 --> 00:03:00,774
+Three: merge keeps both histories;
+
+119
+00:03:01,174 --> 00:03:03,234
+rebase rewrites commits into a straight line
+
+120
+00:03:03,254 --> 00:03:04,814
+— never rebase shared history.
+
+121
+00:03:04,834 --> 00:03:07,314
+Four: fetch copies from the remote;
+
+122
+00:03:07,594 --> 00:03:09,034
+pull also updates your branch;
+
+123
+00:03:09,374 --> 00:03:10,934
+push is rejected if the remote is
+
+124
+00:03:10,954 --> 00:03:11,314
+ahead.
+
+125
+00:03:11,930 --> 00:03:12,810
+Quick recap.
+
+126
+00:03:13,070 --> 00:03:15,410
+Commits are snapshots with 40-character names.
+
+127
+00:03:15,710 --> 00:03:17,050
+Branches are tiny pointers.
+
+128
+00:03:17,510 --> 00:03:18,190
+Merge joins;
+
+129
+00:03:18,450 --> 00:03:19,950
+rebase replays and rewrites.
+
+130
+00:03:20,330 --> 00:03:21,330
+Fetch, pull,
+
+131
+00:03:21,590 --> 00:03:22,970
+and push move work to and from
+
+132
+00:03:22,990 --> 00:03:23,430
+a remote.
+
+133
+00:03:24,086 --> 00:03:24,906
+If this helped,
+
+134
+00:03:25,046 --> 00:03:27,046
+subscribe to ByteCode Media for more coding,
+
+135
+00:03:27,066 --> 00:03:28,246
+explained simply.
+
+136
+00:03:28,646 --> 00:03:29,966
+Next, watch rate limiting,
+
+137
+00:03:30,166 --> 00:03:31,486
+or how a load balancer picks a
+
+138
+00:03:31,506 --> 00:03:33,126
+server. Both are right here on the
+
+139
+00:03:33,146 --> 00:03:34,666
+screen. See you in the next one.

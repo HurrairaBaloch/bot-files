@@ -1,0 +1,8 @@
+[
+ {"id":"hook","text":"One crash in reports took checkout down too. Everything ran in one process."},
+ {"id":"tryit","text":"Run both: kill the reports code. Monolith, everything stops. Microservices, checkout still answers.","tts":"Run both: kill the reports code. Monolith, everything stops. Micro-services, checkout still answers."},
+ {"id":"analogy","text":"A monolith is one big kitchen. One fire closes the whole restaurant. Microservices are food court stalls.","tts":"A monolith is one big kitchen. One fire closes the whole restaurant. Micro-services are food court stalls."},
+ {"id":"diagram","text":"One, a monolith is one codebase and one deploy. Two, microservices deploy each feature on its own. Three, they talk over the network, so calls can fail.","tts":"One, a monolith is one codebase and one deploy. Two, micro-services deploy each feature on its own. Three, they talk over the network, so calls can fail."},
+ {"id":"fix","text":"Common advice: start with a clean monolith, and split a service out when it needs its own scaling.","tts":"Common advice: start with a clean monolith, and split a service out when it needs its own scaling."},
+ {"id":"recap","text":"Monolith: simple, one deploy. Microservices: isolated failures, more moving parts. Which would you ship first?","tts":"Monolith: simple, one deploy. Micro-services: isolated failures, more moving parts. Which would you ship first?"}
+]

@@ -1,0 +1,492 @@
+{
+  "title": "Read replica lag: user saves, refreshes, sees old data",
+  "topic": "Read replica lag and read-your-writes consistency",
+  "style": "infographic",
+  "platform": "instagram",
+  "slot": "2026-10-11 ig_10:00",
+  "hook_spoken": "Your user edits their profile, hits refresh, and the old name is back. The save worked. So what happened?",
+  "hook_options": [
+    "Your user edits their profile, hits refresh, and the old name is back. The save worked. So what happened?",
+    "You add read replicas to scale your database, and users start seeing their own changes disappear. Why?",
+    "Your write goes to the primary, your read goes to a replica that is still behind. What does the user see?",
+    "Your interviewer asks how users can always see their own writes with read replicas. What's your answer?",
+    "You scaled reads with replicas, and now support tickets say saving is broken. Is it?"
+  ],
+  "onscreen_hook": "STALE READ Primary: new. Replica: behind.",
+  "search_phrase": "read replica lag",
+  "cover_title": "Where's my edit?",
+  "cover_kicker": "",
+  "cover": {
+    "nodes": [
+      {
+        "icon": "phone",
+        "col": "cyan"
+      },
+      {
+        "icon": "db",
+        "col": "teal"
+      },
+      {
+        "icon": "db",
+        "col": "amber",
+        "fail": "down"
+      }
+    ],
+    "fix_icon": "db"
+  },
+  "caption": {
+    "line1": "Read replica lag: why users see stale data right after saving (read-your-writes consistency)",
+    "cta": "Save this for your next system design interview.",
+    "hashtags": [
+      "#systemdesign",
+      "#databases",
+      "#postgresql",
+      "#scalability",
+      "#backenddevelopment"
+    ]
+  },
+  "alt_text": "Animated diagram: a user saves a profile edit to the primary database, then the refresh reads from a read replica that has not replayed the change yet and shows the old name (red); the fix in green routes that user's reads to the primary right after a write, or waits for the replica to catch up.",
+  "loop_line": "So next time the old name comes back after a refresh, check which database answered.",
+  "sources": [
+    "PostgreSQL 18 docs, 26.2.5 Streaming Replication: 'Streaming replication is asynchronous by default ... there is a small delay between committing a transaction in the primary and the changes becoming visible in the standby.' https://www.postgresql.org/docs/current/warm-standby.html (verified 2026-10-11)",
+    "Same page 26.2.5.2 Monitoring: lag measured by comparing WAL positions (pg_current_wal_lsn on the primary vs pg_last_wal_receive_lsn / pg_last_wal_replay_lsn on the standby).",
+    "Same page 26.2.8: synchronous_commit = remote_apply makes commits wait until standbys have replayed them (causal consistency, at a latency cost).",
+    "Read-your-writes consistency (a session guarantee): route a user's reads after their own write to the primary, or to a replica that has replayed past the write's position."
+  ],
+  "palette": "database",
+  "scenes": [
+    {
+      "narration": "Your user edits their profile, hits refresh, and the old name is back. The save worked. So what happened?",
+      "ig": {
+        "kind": "diagram",
+        "state": "bad",
+        "tag": "STALE READ",
+        "head": "Primary: new. Replica: behind.",
+        "head_size": 64,
+        "nodes": [
+          {
+            "id": "u",
+            "icon": "phone",
+            "x": 200,
+            "y": 620,
+            "label": "Your user",
+            "sub": "edits name",
+            "col": "cyan"
+          },
+          {
+            "id": "p",
+            "icon": "db",
+            "x": 880,
+            "y": 620,
+            "label": "Primary",
+            "sub": "new name",
+            "col": "teal"
+          },
+          {
+            "id": "r",
+            "icon": "db",
+            "x": 540,
+            "y": 1000,
+            "label": "Replica",
+            "sub": "old name",
+            "col": "amber",
+            "lab": "right"
+          }
+        ],
+        "edges": [
+          {
+            "a": "u",
+            "b": "p",
+            "flow": 0,
+            "col": "cyan",
+            "packet": "doc",
+            "cue": "edits",
+            "seq": [
+              [
+                "edits",
+                0.8,
+                "cyan"
+              ]
+            ]
+          },
+          {
+            "a": "p",
+            "b": "r",
+            "flow_type": "conveyor",
+            "flow": 1,
+            "col": "amber",
+            "cue": "refresh"
+          },
+          {
+            "a": "r",
+            "b": "u",
+            "flow": 0,
+            "col": "red",
+            "packet": "doc",
+            "cue": "refresh",
+            "seq": [
+              [
+                "refresh",
+                0.8,
+                "red"
+              ]
+            ]
+          }
+        ],
+        "events": [
+          {
+            "type": "chip",
+            "x": 540,
+            "y": 545,
+            "text": "save: 200 OK",
+            "col": "green",
+            "cue": "save worked",
+            "mono": true
+          },
+          {
+            "type": "callout",
+            "node": "u",
+            "text": "old name again",
+            "col": "red",
+            "cue": "old name",
+            "dx": 40,
+            "dy": 170
+          },
+          {
+            "type": "xmark",
+            "node": "u",
+            "cue": "old name"
+          },
+          {
+            "type": "stamp",
+            "x": 560,
+            "y": 1230,
+            "text": "STALE",
+            "cue": "what happened"
+          }
+        ]
+      }
+    },
+    {
+      "narration": "The mistake: you write to the primary, then read from a replica that's behind.",
+      "ig": {
+        "kind": "card",
+        "n": 1,
+        "of": 2,
+        "kicker": "THE WRONG WAY",
+        "head": "Write to primary, read from replica",
+        "sub": "right after the write",
+        "icon": "warning",
+        "col": "red",
+        "grad": "fire"
+      }
+    },
+    {
+      "narration": "Postgres replication is asynchronous by default. The primary commits, then streams the change. For a moment the replica still has the old row, and your refresh lands right there.",
+      "ig": {
+        "kind": "diagram",
+        "state": "bad",
+        "tag": "01 · THE WRONG WAY",
+        "head": "Read lands before replay",
+        "nodes": [
+          {
+            "id": "app",
+            "icon": "server",
+            "x": 200,
+            "y": 620,
+            "label": "Your app",
+            "col": "violet"
+          },
+          {
+            "id": "p",
+            "icon": "db",
+            "x": 880,
+            "y": 620,
+            "label": "Primary",
+            "sub": "committed",
+            "col": "teal",
+            "cue": "commits"
+          },
+          {
+            "id": "r",
+            "icon": "db",
+            "x": 540,
+            "y": 1000,
+            "label": "Replica",
+            "sub": "still replaying",
+            "col": "amber",
+            "lab": "right",
+            "cue": "replica"
+          }
+        ],
+        "edges": [
+          {
+            "a": "app",
+            "b": "p",
+            "flow": 0,
+            "col": "cyan",
+            "packet": "doc",
+            "cue": "commits",
+            "seq": [
+              [
+                "commits",
+                0.8,
+                "cyan"
+              ]
+            ]
+          },
+          {
+            "a": "p",
+            "b": "r",
+            "flow_type": "conveyor",
+            "flow": 1,
+            "col": "amber",
+            "cue": "streams"
+          },
+          {
+            "a": "app",
+            "b": "r",
+            "flow": 0,
+            "col": "red",
+            "packet": "doc",
+            "cue": "refresh",
+            "cut": "lands",
+            "seq": [
+              [
+                "refresh",
+                0.8,
+                "red"
+              ]
+            ],
+            "bend": 40
+          }
+        ],
+        "events": [
+          {
+            "type": "chip",
+            "x": 540,
+            "y": 470,
+            "text": "async by default",
+            "col": "amber",
+            "cue": "asynchronous",
+            "mono": true
+          },
+          {
+            "type": "clock",
+            "x": 250,
+            "y": 1110,
+            "label": "lag window",
+            "cue": "moment"
+          },
+          {
+            "type": "callout",
+            "node": "r",
+            "text": "old row",
+            "col": "red",
+            "cue": "old row",
+            "dx": 0,
+            "dy": -190
+          },
+          {
+            "type": "fail",
+            "node": "r",
+            "style": "down",
+            "cue": "refresh lands"
+          },
+          {
+            "type": "stamp",
+            "x": 640,
+            "y": 1240,
+            "text": "OLD DATA",
+            "cue": "right there"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "sound": "alarm",
+          "cue": "refresh lands"
+        }
+      ]
+    },
+    {
+      "narration": "The fix: make every user read their own writes.",
+      "ig": {
+        "kind": "card",
+        "n": 2,
+        "of": 2,
+        "kicker": "THE FIX",
+        "head": "Read your own writes",
+        "sub": "from the primary, or a caught-up replica",
+        "icon": "db",
+        "col": "green",
+        "grad": "fresh"
+      }
+    },
+    {
+      "narration": "After a user writes, send their reads to the primary for a few seconds. Or read from a replica only once it has replayed past that write. Everyone else keeps using replicas.",
+      "ig": {
+        "kind": "diagram",
+        "state": "good",
+        "tag": "02 · THE FIX",
+        "head": "Writer reads the primary",
+        "nodes": [
+          {
+            "id": "u",
+            "icon": "phone",
+            "x": 200,
+            "y": 620,
+            "label": "Your user",
+            "col": "cyan"
+          },
+          {
+            "id": "p",
+            "icon": "db",
+            "x": 880,
+            "y": 620,
+            "label": "Primary",
+            "sub": "new name",
+            "col": "green",
+            "cue": "primary"
+          },
+          {
+            "id": "o",
+            "icon": "users",
+            "x": 200,
+            "y": 1000,
+            "label": "Everyone else",
+            "col": "violet",
+            "lab": "right",
+            "cue": "Everyone"
+          },
+          {
+            "id": "r",
+            "icon": "db",
+            "x": 880,
+            "y": 1000,
+            "label": "Replica",
+            "col": "teal",
+            "cue": "Everyone"
+          }
+        ],
+        "edges": [
+          {
+            "a": "u",
+            "b": "p",
+            "flow": 2,
+            "col": "green",
+            "packet": "doc",
+            "cue": "send"
+          },
+          {
+            "a": "p",
+            "b": "u",
+            "flow_type": "response",
+            "flow": 1,
+            "col": "green",
+            "packet": "doc",
+            "cue": "primary"
+          },
+          {
+            "a": "o",
+            "b": "r",
+            "flow": 2,
+            "col": "teal",
+            "cue": "Everyone"
+          }
+        ],
+        "events": [
+          {
+            "type": "chip",
+            "x": 540,
+            "y": 470,
+            "text": "read-your-writes",
+            "col": "green",
+            "cue": "writes",
+            "mono": true
+          },
+          {
+            "type": "callout",
+            "node": "u",
+            "text": "few seconds on primary",
+            "col": "green",
+            "cue": "few seconds",
+            "dx": 60,
+            "dy": 170
+          },
+          {
+            "type": "check",
+            "node": "u",
+            "cue": "primary"
+          },
+          {
+            "type": "chip",
+            "x": 540,
+            "y": 1210,
+            "text": "or wait: replica past write LSN",
+            "col": "green",
+            "cue": "Or read",
+            "mono": true
+          },
+          {
+            "type": "check",
+            "node": "r",
+            "cue": "replayed"
+          },
+          {
+            "type": "check",
+            "node": "o",
+            "cue": "using"
+          }
+        ]
+      }
+    },
+    {
+      "narration": "Cheat sheet: replicas lag, the primary has the truth, and your reads follow your writes. Save this for your next system design interview. So next time the old name comes back after a refresh, check which database answered.",
+      "ig": {
+        "kind": "recap",
+        "head": "Replica lag in one page",
+        "sub": "read-your-writes",
+        "items": [
+          {
+            "n": 1,
+            "bad": "Assume replicas are instant",
+            "fix": "Expect replication lag",
+            "icon": "clock",
+            "col": "amber",
+            "cue": "replicas lag"
+          },
+          {
+            "n": 2,
+            "bad": "Read own write from replica",
+            "fix": "Read it from the primary",
+            "icon": "db",
+            "col": "teal",
+            "cue": "truth"
+          },
+          {
+            "n": 3,
+            "bad": "Send all reads to primary",
+            "fix": "Only the writer's, briefly",
+            "icon": "users",
+            "col": "violet",
+            "cue": "follow"
+          },
+          {
+            "n": 4,
+            "bad": "Ignore replica lag",
+            "fix": "Monitor replay lag",
+            "icon": "chart",
+            "col": "cyan",
+            "cue": "writes"
+          }
+        ],
+        "foot": {
+          "text": "Old name back? Check the replica.",
+          "col": "teal",
+          "cue": "old name"
+        }
+      }
+    }
+  ]
+}

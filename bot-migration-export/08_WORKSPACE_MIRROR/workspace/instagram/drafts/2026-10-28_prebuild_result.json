@@ -1,0 +1,30 @@
+{
+ "neon-linux-folders-plain-english": {
+  "sha": "60c3cea56cb06ddad92a048d1e49eec3b0adf42cf75d3a6adbedb4e5e14f3086",
+  "dur": 49.97,
+  "allpass": true,
+  "slot": "ig_10:00",
+  "plat": "instagram",
+  "time": "10:00",
+  "topic": "Linux folders finally make sense: what /etc, /bin, /home and /var actually hold",
+  "type": "{Tech} in Plain English",
+  "pal": "yellow lead + cyan/lime/pink/orange/violet (city map)",
+  "music": "synth_pulse_118bpm",
+  "opener": "LINUX tile + real bash error \"$ cd /settings -> bash: cd: /settings: No such file or directory\" + shaking NO /settings FOLDER + green \"settings live in /etc\"",
+  "yt": "https://youtu.be/EQ4_VQ7Ktyc (\"What Happens When You Type a URL? Finally Makes Sense\", oEmbed author ByteCode Media; no Linux long video exists, closest systems-fundamentals match)"
+ },
+ "neon-5-ways-devs-use-ai": {
+  "sha": "852d4f7c8561d5a20a338de8b772dd3a59210746b9f7edb7aef2a511e5178a6c",
+  "dur": 46.9,
+  "allpass": true,
+  "slot": "fb_10:30",
+  "plat": "facebook",
+  "time": "10:30",
+  "topic": "5 ways developers actually use AI every day (and the check that keeps it safe)",
+  "type": "AI tools / beginner-relatable",
+  "pal": "pink lead + cyan/green/yellow/violet/orange",
+  "music": "bcm_upbeat_loop_112bpm",
+  "opener": "AI chat window (JavaScript regex): AI suggests /\\d{5}/ for a 5-digit ZIP, real Node output /\\d{5}/.test(\"123456\") -> true + shaking 6 DIGITS PASSED + green CHECK IT: run a test",
+  "yt": "https://youtu.be/t_uXaF6orNk (\"How to Use AI as a Developer: 7 Senior Dev Rules\", oEmbed author ByteCode Media; direct topic match)"
+ }
+}

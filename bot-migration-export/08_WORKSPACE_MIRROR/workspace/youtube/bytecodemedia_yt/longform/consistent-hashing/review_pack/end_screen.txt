@@ -1,0 +1,5 @@
+End screen (last 20 s, from about 5:27 to 5:47; captions pill is hidden in this window and all cards sit above y=760 of 1080):
+- Video element 1: mZkSLPXnrAw  (Load Balancers Explained: How Your Request Picks a Server) - NGINX hash consistent chapter ties in directly
+- Video element 2: sdnCkl7NwlM  (Database Indexing Explained (228 ms to 0.08 ms)) - same System Design & Backend playlist
+- Subscribe element
+Place the elements in the bottom ~30% band (empty in the video during the last 20 s).

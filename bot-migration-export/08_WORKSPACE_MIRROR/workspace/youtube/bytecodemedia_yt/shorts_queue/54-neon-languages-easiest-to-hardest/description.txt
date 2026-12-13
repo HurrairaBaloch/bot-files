@@ -1,0 +1,18 @@
+Programming languages ranked by how hard they are for a beginner, and which one to learn first.
+Your first C program crashed with no explanation? Run it: gcc first.c and ./a.out prints Segmentation fault, with no line number. The same kind of bug in Python names the exact line: AttributeError, line 2. That crash was never your fault.
+Think of it like driving: automatic first, manual next, race car last.
+The ladder, ranked by learning difficulty (not a popularity list):
+1. Easiest: Python and JavaScript. No compile step, a garbage collector frees memory.
+2. Next: TypeScript, Go, Java. A compiler checks your types before anything runs.
+3. Harder: C and C++. You allocate and free memory yourself.
+4. Hardest: Rust. The borrow checker blocks code until ownership is right (error E0382: borrow of moved value).
+Verdict: start with Python, where errors name the line. Fix it, run it, climb the ladder later.
+
+Watch next: JavaScript sort() Puts 10 Before 2. Python Doesn't. Here's Why.: https://youtube.com/shorts/5jl9tOtbHZU
+
+Follow: Instagram https://www.instagram.com/bytecodemedia/ | Facebook https://www.facebook.com/profile.php?id=61594163806336
+Subscribe: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+#shorts #coding #programming #developer #softwareengineer #tech
+
+What was your first language? Comment one word.

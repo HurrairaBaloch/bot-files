@@ -1,0 +1,12 @@
+How password hashing works 🔐 Good sites never save your real password.
+
+1️⃣ Add a salt: a random string, new for every user
+2️⃣ Hash it: a one-way blender you can't turn back
+3️⃣ Repeat it: OWASP says 600,000+ rounds for PBKDF2-SHA256
+4️⃣ Store the salt + hash, then compare at login
+
+Why salt? Same password, different hash.
+
+Could you explain password hashing in an interview? Comment below 👇
+
+#bytecodemedia #passwordhashing #cybersecurity #howitworks #programming #coding #softwareengineering #techexplained #learntocode #interviewprep

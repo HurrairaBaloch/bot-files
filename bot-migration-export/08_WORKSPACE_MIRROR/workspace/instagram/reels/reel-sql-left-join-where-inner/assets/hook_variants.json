@@ -1,0 +1,7 @@
+[
+ {"formula": "negative_contrast", "text": "You wrote a left join to keep every user. One where line quietly threw two of them away."},
+ {"formula": "outcome_preview", "text": "Watch your left join drop two users with one where clause. Then see where the filter belongs."},
+ {"formula": "specific_problem", "text": "Your left join returns 1 row instead of 3. Why did the where clause delete your users?"},
+ {"formula": "curiosity_gap", "text": "You asked SQL for every user, but only 1 came back. Where did the other 2 go?"},
+ {"formula": "stakes_address", "text": "Your report shows 1 customer instead of 3. Which line in your left join hid the rest?"}
+]

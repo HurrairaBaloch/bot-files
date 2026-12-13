@@ -1,0 +1,7 @@
+# Title options (keyword-first, under 60 chars). Scores = my estimate (search demand x curiosity x clarity, /10).
+# vidIQ score not checked: no browser in this run (rule: check on YouTube search pages before upload).
+9.0  Concurrency vs Parallelism: Finally Explained Simply      (52)  <- PICK
+8.5  Concurrency vs Parallelism: Most Devs Get This Wrong       (52)
+8.5  Concurrency vs Parallelism in 5 Minutes (For Beginners)    (55)
+8.0  Concurrency vs Parallelism: The Interview Answer           (48)
+7.5  Concurrency vs Parallelism Explained: One Cook vs Two      (53)

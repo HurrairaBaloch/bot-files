@@ -1,0 +1,402 @@
+[
+  {
+    "word": "Your",
+    "start": 0.0,
+    "end": 0.24
+  },
+  {
+    "word": "database",
+    "start": 0.24,
+    "end": 0.6
+  },
+  {
+    "word": "is",
+    "start": 0.6,
+    "end": 1.14
+  },
+  {
+    "word": "drowning",
+    "start": 1.14,
+    "end": 1.56
+  },
+  {
+    "word": "in",
+    "start": 1.56,
+    "end": 1.96
+  },
+  {
+    "word": "the",
+    "start": 1.96,
+    "end": 2.1
+  },
+  {
+    "word": "same",
+    "start": 2.1,
+    "end": 2.38
+  },
+  {
+    "word": "query.",
+    "start": 2.38,
+    "end": 2.66
+  },
+  {
+    "word": "That",
+    "start": 3.22,
+    "end": 3.42
+  },
+  {
+    "word": "is",
+    "start": 3.42,
+    "end": 3.52
+  },
+  {
+    "word": "the",
+    "start": 3.52,
+    "end": 3.66
+  },
+  {
+    "word": "problem",
+    "start": 3.66,
+    "end": 4.08
+  },
+  {
+    "word": "Redis",
+    "start": 4.08,
+    "end": 4.46
+  },
+  {
+    "word": "caching",
+    "start": 4.46,
+    "end": 4.88
+  },
+  {
+    "word": "solves.",
+    "start": 4.88,
+    "end": 5.36
+  },
+  {
+    "word": "When",
+    "start": 5.96,
+    "end": 6.1
+  },
+  {
+    "word": "an",
+    "start": 6.1,
+    "end": 6.22
+  },
+  {
+    "word": "expensive",
+    "start": 6.22,
+    "end": 6.72
+  },
+  {
+    "word": "query",
+    "start": 6.72,
+    "end": 7.16
+  },
+  {
+    "word": "returns,",
+    "start": 7.16,
+    "end": 7.66
+  },
+  {
+    "word": "store",
+    "start": 8.14,
+    "end": 8.38
+  },
+  {
+    "word": "the",
+    "start": 8.38,
+    "end": 8.54
+  },
+  {
+    "word": "result",
+    "start": 8.54,
+    "end": 8.88
+  },
+  {
+    "word": "in",
+    "start": 8.88,
+    "end": 9.26
+  },
+  {
+    "word": "Redis",
+    "start": 9.26,
+    "end": 9.6
+  },
+  {
+    "word": "memory.",
+    "start": 9.6,
+    "end": 9.92
+  },
+  {
+    "word": "The",
+    "start": 10.5,
+    "end": 10.64
+  },
+  {
+    "word": "next",
+    "start": 10.64,
+    "end": 10.82
+  },
+  {
+    "word": "request",
+    "start": 10.82,
+    "end": 11.2
+  },
+  {
+    "word": "reads",
+    "start": 11.2,
+    "end": 11.7
+  },
+  {
+    "word": "Redis",
+    "start": 11.7,
+    "end": 12.08
+  },
+  {
+    "word": "first.",
+    "start": 12.08,
+    "end": 12.44
+  },
+  {
+    "word": "If",
+    "start": 13.04,
+    "end": 13.16
+  },
+  {
+    "word": "the",
+    "start": 13.16,
+    "end": 13.28
+  },
+  {
+    "word": "key",
+    "start": 13.28,
+    "end": 13.44
+  },
+  {
+    "word": "exists,",
+    "start": 13.44,
+    "end": 13.82
+  },
+  {
+    "word": "skip",
+    "start": 14.32,
+    "end": 14.56
+  },
+  {
+    "word": "the",
+    "start": 14.56,
+    "end": 14.76
+  },
+  {
+    "word": "database.",
+    "start": 14.76,
+    "end": 15.14
+  },
+  {
+    "word": "If",
+    "start": 15.82,
+    "end": 16.0
+  },
+  {
+    "word": "it",
+    "start": 16.0,
+    "end": 16.1
+  },
+  {
+    "word": "misses,",
+    "start": 16.1,
+    "end": 16.42
+  },
+  {
+    "word": "query",
+    "start": 16.86,
+    "end": 17.1
+  },
+  {
+    "word": "the",
+    "start": 17.1,
+    "end": 17.3
+  },
+  {
+    "word": "database,",
+    "start": 17.3,
+    "end": 17.72
+  },
+  {
+    "word": "then",
+    "start": 18.16,
+    "end": 18.38
+  },
+  {
+    "word": "fill",
+    "start": 18.38,
+    "end": 18.68
+  },
+  {
+    "word": "the",
+    "start": 18.68,
+    "end": 18.9
+  },
+  {
+    "word": "cache.",
+    "start": 18.9,
+    "end": 19.14
+  },
+  {
+    "word": "Use",
+    "start": 19.88,
+    "end": 20.02
+  },
+  {
+    "word": "a",
+    "start": 20.02,
+    "end": 20.16
+  },
+  {
+    "word": "time",
+    "start": 20.16,
+    "end": 20.42
+  },
+  {
+    "word": "to",
+    "start": 20.42,
+    "end": 20.58
+  },
+  {
+    "word": "live",
+    "start": 20.58,
+    "end": 20.82
+  },
+  {
+    "word": "so",
+    "start": 20.82,
+    "end": 21.22
+  },
+  {
+    "word": "stale",
+    "start": 21.22,
+    "end": 21.64
+  },
+  {
+    "word": "data",
+    "start": 21.64,
+    "end": 21.98
+  },
+  {
+    "word": "expires.",
+    "start": 21.98,
+    "end": 22.52
+  },
+  {
+    "word": "Take",
+    "start": 23.16,
+    "end": 23.3
+  },
+  {
+    "word": "away.",
+    "start": 23.3,
+    "end": 23.58
+  },
+  {
+    "word": "Cache",
+    "start": 24.08,
+    "end": 24.36
+  },
+  {
+    "word": "hot",
+    "start": 24.36,
+    "end": 24.54
+  },
+  {
+    "word": "reads",
+    "start": 24.54,
+    "end": 24.88
+  },
+  {
+    "word": "in",
+    "start": 24.88,
+    "end": 25.08
+  },
+  {
+    "word": "Redis",
+    "start": 25.08,
+    "end": 25.44
+  },
+  {
+    "word": "to",
+    "start": 25.44,
+    "end": 25.64
+  },
+  {
+    "word": "cut",
+    "start": 25.64,
+    "end": 25.88
+  },
+  {
+    "word": "latency",
+    "start": 25.88,
+    "end": 26.4
+  },
+  {
+    "word": "and",
+    "start": 26.4,
+    "end": 26.82
+  },
+  {
+    "word": "database",
+    "start": 26.82,
+    "end": 27.16
+  },
+  {
+    "word": "load.",
+    "start": 27.16,
+    "end": 27.64
+  },
+  {
+    "word": "Follow",
+    "start": 27.64,
+    "end": 28.48
+  },
+  {
+    "word": "bytecode",
+    "start": 28.48,
+    "end": 29.02
+  },
+  {
+    "word": "media",
+    "start": 29.02,
+    "end": 29.42
+  },
+  {
+    "word": "for",
+    "start": 29.42,
+    "end": 29.64
+  },
+  {
+    "word": "daily",
+    "start": 29.64,
+    "end": 29.92
+  },
+  {
+    "word": "backend",
+    "start": 29.92,
+    "end": 30.48
+  },
+  {
+    "word": "and",
+    "start": 30.48,
+    "end": 31.06
+  },
+  {
+    "word": "AI",
+    "start": 31.06,
+    "end": 31.36
+  },
+  {
+    "word": "reels.",
+    "start": 31.36,
+    "end": 31.9
+  }
+]

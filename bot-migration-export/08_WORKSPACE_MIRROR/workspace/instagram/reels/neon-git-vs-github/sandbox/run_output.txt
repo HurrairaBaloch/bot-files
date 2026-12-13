@@ -1,0 +1,12 @@
+git version 2.47.3
+branch after plain git init: master
+$ git push
+fatal: No configured push destination.
+$ git remote add origin <url>
+[without rename] $ git push -u origin main
+error: src refspec main does not match any
+$ git branch -M main
+branch now: main
+$ git push -u origin main
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.

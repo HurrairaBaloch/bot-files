@@ -1,0 +1,54 @@
+{
+  "date": "2026-11-24",
+  "slot": "ig_10:00",
+  "language": "en",
+  "language_note": "English only (overrides the old Hindi/Urdu Tue/Thu/Sat plan). Simple words, short sentences, every term explained.",
+  "voice": "en-US-AndrewNeural +8%",
+  "topic": "how-url-shorteners-work",
+  "title": "How short links work: 7 characters, room for 3.5 trillion links (save -> ID number -> base 62 -> redirect; twist: 62^7; bonus: cache)",
+  "category": "SYSTEM DESIGN",
+  "theme": "orange",
+  "accent": "#FF7A1A",
+  "previous_reel": {
+    "date": "2026-11-23",
+    "topic": "how-zip-works",
+    "theme": "purple",
+    "accent": "#B07CFF"
+  },
+  "template": "Nov 21 HTTPS / Nov 22 DNS structure: 'How X works' title, real big-number hook on frame 0, numbered steps, one device, InterviewSayThis recap, 'Could you explain X?' CTA",
+  "devices": [
+    "StampSlam",
+    "InterviewSayThis"
+  ],
+  "kit_used": [
+    "Headline",
+    "CtaScene"
+  ],
+  "duration_s": 72.9,
+  "frames": 2184,
+  "word_count_script": 195,
+  "facts": {
+    "hook_62_pow_7": "62^7 = 3,521,614,606,208 (a-z + A-Z + 0-9 = 62 symbols; 7 positions) -> said '3.5 trillion'. Pure arithmetic, checkable with python -c 'print(62**7)'.",
+    "bitly_7_chars": "Bitly's auto-generated back-halves are 7 characters of mixed case + digits: Bitly developer docs (https://dev.bitly.com/docs/tutorials/shorten-customize-links/); Flyn measured modal code length 7 on bit.ly from the Aug 2026 Common Crawl index (https://www.flyn.to/blog/short-url-code-length, 2026-09-10). The on-screen code aB3xK9q is illustrative.",
+    "long_links_2000": "Bitly shortens long URLs up to 2,048 characters (Bitly Support, 'How do I create links with Bitly?', updated 2026-07-20) -> said 'can be 2,000 characters long', shown 'UP TO 2,000+ CHARS'.",
+    "base62_example": "1,000,000 in base 62 with alphabet 0-9a-zA-Z = 4c92, because 4*62^3 + 12*62^2 + 9*62 + 2 = 1,000,000 (c = 12); computed on the box 2026-11-23.",
+    "powers_shown": "62^1..62^7 = 62; 3,844; 238,328; 14,776,336; 916,132,832; 56,800,235,584; 3,521,614,606,208 (bars: 5 chars 916 million, 6 chars 56.8 billion, 7 chars 3.5 trillion).",
+    "redirect_301": "Bitly answers a short-link click with HTTP 301 Moved Permanently; the on-screen demo domain sho.rt is a made-up example.",
+    "cache_counter": "The 'clicks served' counter is illustrative (no real-world claim)."
+  },
+  "youtube_short_repost": true,
+  "youtube_short_repost_note": "This IG Reel is also the YouTube Short repost for 2026-11-24 (Facebook is stopped; no FB Reel built).",
+  "composition": "UrlShortener",
+  "cover_composition": "UrlShortenerCover",
+  "script": "/workspace/video_project/ai-yotube/05_scripts/url-shortener.script.json",
+  "timing_fix": "/workspace/video_project/ai-yotube/05_scripts/_url_fix.py (snaps whisper word edges out of real silences; hook hold ends 0.2 s after speech)",
+  "scene_source": "/workspace/video_project/ai-yotube/04_projects/remotion-studio/src/videos/url-shortener/",
+  "built_at": "2026-11-23 19:01 PKT",
+  "status": "awaiting tech expert review",
+  "sha256": "faacb427f7f76b3b2e2388effe561f49ed0665ae2819c4018b0532abc1576051",
+  "loudness": {
+    "integrated_lufs": -14.0,
+    "true_peak_dbtp": -1.8,
+    "finalize": "finalize_video.py --tp=-2.0"
+  }
+}

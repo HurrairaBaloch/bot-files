@@ -1,0 +1,42 @@
+{
+  "slug": "git-reflog",
+  "source_path": "/workspace/instagram/reels/_fb_backfill/git-reflog",
+  "aliases": [
+    "reel-git-reflog-recover"
+  ],
+  "title": "git reflog: Recover Commits After git reset --hard #shorts",
+  "description": "git reflog: recover commits after git reset --hard.\nSave this before your next reset.\nFollow @bytecodemedia for daily backend & AI explainers\n#shorts #programming #git #versioncontrol #coding",
+  "tags": [
+    "git reflog",
+    "git reset --hard",
+    "recover lost commits",
+    "git",
+    "version control",
+    "git tips",
+    "learn coding",
+    "coding tips",
+    "programming",
+    "programming shorts",
+    "bytecode media"
+  ],
+  "playlist": "ByteCode Shorts: Coding Tips & Gotchas",
+  "category": "Science & Technology",
+  "made_for_kids": false,
+  "language": "English",
+  "duration_s": 45.67,
+  "resolution": "720x1280",
+  "aspect_ratio": "9:16",
+  "has_audio": true,
+  "sha256": "f80d99dde2bc4600cc485c981767ca7dc1e73eb6bce9cbd3e30cd107fdb44200",
+  "thumbnail": "cover.png",
+  "problems": [],
+  "blocked": false,
+  "warnings": [
+    "no PUBLISHED.json in source: Facebook-only backfill Reel (posted 2026-09-28, 188 FB views at staging); queued explicitly by user",
+    "source is the Business Suite 'Download HD' copy at 720x1280 (not 1080x1920); fine for Shorts",
+    "no cover.png in source: cover.png is the 2.5s hook frame upscaled to 1080x1920 (custom Shorts thumbnails can't be set until channel phone verification / from desktop Studio anyway)",
+    "description/title drafted from the FB caption only (caption's own follow line replaced by the standard one); content checked against a frame contact sheet"
+  ],
+  "draft_source": "hand-written",
+  "staged_at": "2026-10-04T14:17:20"
+}

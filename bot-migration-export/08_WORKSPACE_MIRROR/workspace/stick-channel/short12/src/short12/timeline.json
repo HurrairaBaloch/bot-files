@@ -1,0 +1,17 @@
+{
+  "duration": 26,
+  "fps": 30,
+  "bubble": { "s": 6.75, "e": 8.0, "text": "IT'S TOO HIGH." },
+  "captions": [
+    { "s": 0.7, "e": 2.45, "text": "JUMP 1 — TOO SHORT.", "gold": ["JUMP", "1"] },
+    { "s": 3.03, "e": 4.8, "text": "JUMP 2 — HARDER.", "gold": ["JUMP", "2"] },
+    { "s": 5.35, "e": 6.6, "text": "JUMP 3 — STILL SHORT.", "gold": ["JUMP", "3"] },
+    { "s": 8.1, "e": 9.35, "text": "TAKE A STEP BACK.", "gold": ["BACK"] },
+    { "s": 9.4, "e": 10.75, "text": "FEELS LIKE LOSING GROUND.", "gold": [] },
+    { "s": 10.8, "e": 12.25, "text": "NOW RUN AT IT.", "gold": ["RUN"] },
+    { "s": 12.7, "e": 14.3, "text": "JUMP 4 — OVER.", "gold": ["JUMP", "4"] },
+    { "s": 14.45, "e": 16.3, "text": "THE STEP BACK...", "gold": ["BACK"] },
+    { "s": 16.35, "e": 18.4, "text": "...WAS THE RUN-UP.", "gold": ["RUN-UP"] },
+    { "s": 18.45, "e": 21.1, "text": "BACK UP. THEN RUN AT IT.", "gold": ["BACK", "RUN"] }
+  ]
+}

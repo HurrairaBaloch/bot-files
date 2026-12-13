@@ -1,0 +1,15 @@
+Coding laptop freezing? The price isn't the problem. Check 3 specs first: RAM, storage, and the processor.
+RAM: official IDE requirement pages list 8 GB as a minimum and 16 GB for heavy work like phone emulators (Android Studio and Visual Studio system requirements, read 1 Nov 2026).
+Storage: they recommend a solid state drive (SSD), and one tool alone wants 32 GB free.
+Processor: a 64-bit chip with 4 or more cores.
+Easy pick: Type 1, 8 GB, for web and Python basics. Type 2, 16 GB, for apps and emulators.
+Remember: RAM, SSD, cores.
+
+Watch next: CPU vs GPU vs TPU vs NPU: Finally Know What Each Chip Does: https://youtu.be/58znTaYTDqE
+
+Follow: Instagram https://www.instagram.com/bytecodemedia/ | Facebook https://www.facebook.com/profile.php?id=61594163806336
+Subscribe: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+#shorts #coding #programming #developer #softwareengineer #tech
+
+Are you Type 1 or Type 2? Comment one word.

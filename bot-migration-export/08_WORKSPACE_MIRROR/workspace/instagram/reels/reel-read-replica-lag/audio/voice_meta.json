@@ -1,0 +1,29 @@
+{
+ "engine": "kokoro-onnx (Kokoro-82M v1.0)",
+ "voice": "af_heart",
+ "speed": 0.82,
+ "texts": [
+  "Your user edits their profile, hits refresh, and the old name is back. The save worked. So what happened?",
+  "The mistake: you write to the primary, then read from a replica that's behind.",
+  "Postgres replication is asynchronous by default. The primary commits, then streams the change. For a moment the replica still has the old row, and your refresh lands right there.",
+  "The fix: make every user read their own writes.",
+  "After a user writes, send their reads to the primary for a few seconds. Or read from a replica only once it has replayed past that write. Everyone else keeps using replicas.",
+  "Cheat sheet: replicas lag, the primary has the truth, and your reads follow your writes. Save this for your next system design interview. So next time the old name comes back after a refresh, check which database answered."
+ ],
+ "files": [
+  "scene_00.wav",
+  "scene_01.wav",
+  "scene_02.wav",
+  "scene_03.wav",
+  "scene_04.wav",
+  "scene_05.wav"
+ ],
+ "durations": [
+  7.15,
+  4.88,
+  12.9,
+  2.79,
+  11.84,
+  15.43
+ ]
+}

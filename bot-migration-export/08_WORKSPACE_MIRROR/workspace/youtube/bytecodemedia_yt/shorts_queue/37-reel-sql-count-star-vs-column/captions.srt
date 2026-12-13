@@ -1,0 +1,35 @@
+1
+00:00:00,000 --> 00:00:04,340
+Your signup report just lost 2 users to one count query. Why?
+
+2
+00:00:04,830 --> 00:00:08,550
+Run it: count star says 5. Count of email says 3.
+
+3
+00:00:09,290 --> 00:00:15,850
+Like a class register. Count the students: 5. Count the phone numbers written down: only 3.
+
+4
+00:00:16,640 --> 00:00:20,980
+Count star counts rows. Every row, even when a column is empty.
+
+5
+00:00:21,760 --> 00:00:27,440
+Count of a column counts values that are not null. Two emails are null, so they're skipped.
+
+6
+00:00:28,300 --> 00:00:34,780
+The fix: count users with count star. Need the missing emails? Star minus email gives 2.
+
+7
+00:00:35,440 --> 00:00:38,900
+Star counts every row. A column skips the nulls.
+
+8
+00:00:39,480 --> 00:00:44,160
+Send this to whoever builds your dashboards. One word: star, or column?
+
+9
+00:00:44,970 --> 00:00:46,730
+Still counting a column for users?

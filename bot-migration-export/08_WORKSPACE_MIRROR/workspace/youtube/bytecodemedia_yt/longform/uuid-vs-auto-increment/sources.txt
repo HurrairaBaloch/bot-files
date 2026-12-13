@@ -1,0 +1,6 @@
+RFC 9562, Universally Unique IDentifiers (UUIDs), 2024: https://www.rfc-editor.org/rfc/rfc9562
+ULID spec: https://github.com/ulid/spec
+Cuid2: https://github.com/paralleldrive/cuid2
+PostgreSQL 18 UUID functions: https://www.postgresql.org/docs/18/functions-uuid.html
+PostgreSQL UUID type: https://www.postgresql.org/docs/current/datatype-uuid.html
+MySQL 8.4 UUID_TO_BIN: https://dev.mysql.com/doc/refman/8.4/en/miscellaneous-functions.html

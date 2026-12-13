@@ -1,0 +1,7 @@
+Interview question: your API works in Postman, but the browser blocks it with a CORS error. Why?
+Step one. Your front end on port three thousand calls your API on port eight thousand. Different port, different origin.
+Step two. Preflight. Before a JSON post, the browser asks first with an options request.
+Step three. The server replies: allowed origin, allowed methods, allowed headers.
+Step four. The browser compares. No match? Blocked, CORS error. Match? Your real post goes out.
+Interview tip: CORS is not a firewall. The browser hides the response, but a simple get request still hits your server.
+Four steps: origin, preflight, headers, check. Save this for your next interview.

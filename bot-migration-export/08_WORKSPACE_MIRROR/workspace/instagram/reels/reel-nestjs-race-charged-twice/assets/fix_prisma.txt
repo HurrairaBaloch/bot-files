@@ -1,0 +1,6 @@
+const r = await prisma.order.updateMany({
+  where: { id, status: 'pending' },
+  data:  { status: 'processing' },
+});
+if (r.count !== 1) return; // lost race
+await charge(order);

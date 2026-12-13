@@ -1,0 +1,160 @@
+{
+ "duration": 46,
+ "crack": 22.043999999999997,
+ "arrive": 38.24399999999999,
+ "lastLaid": 36.443999999999996,
+ "scJump": 11,
+ "scFall": 11.9,
+ "scImpact": 12.7,
+ "loopXfade": 0.6,
+ "events": [
+  {
+   "t": 0.42000000000000004,
+   "type": "knock_mot"
+  },
+  {
+   "t": 0.6000000000000001,
+   "type": "knock_mot"
+  },
+  {
+   "t": 1.032,
+   "type": "knock_disc"
+  },
+  {
+   "t": 1.44,
+   "type": "knock_disc"
+  },
+  {
+   "t": 1.9200000000000002,
+   "type": "knock_mot"
+  },
+  {
+   "t": 2.1,
+   "type": "knock_mot"
+  },
+  {
+   "t": 3.42,
+   "type": "knock_mot"
+  },
+  {
+   "t": 3.6,
+   "type": "knock_mot"
+  },
+  {
+   "t": 4.4319999999999995,
+   "type": "knock_disc"
+  },
+  {
+   "t": 4.84,
+   "type": "knock_disc"
+  },
+  {
+   "t": 4.92,
+   "type": "knock_mot"
+  },
+  {
+   "t": 5.1000000000000005,
+   "type": "knock_mot"
+  },
+  {
+   "t": 6.7,
+   "type": "sigh_down"
+  },
+  {
+   "t": 7.831999999999999,
+   "type": "knock_disc"
+  },
+  {
+   "t": 8.239999999999998,
+   "type": "knock_disc"
+  },
+  {
+   "t": 11,
+   "type": "leap"
+  },
+  {
+   "t": 11.232,
+   "type": "knock_disc"
+  },
+  {
+   "t": 11.639999999999999,
+   "type": "knock_disc"
+  },
+  {
+   "t": 12.7,
+   "type": "boom"
+  },
+  {
+   "t": 14.632000000000001,
+   "type": "knock_disc"
+  },
+  {
+   "t": 15.040000000000001,
+   "type": "knock_disc"
+  },
+  {
+   "t": 18.032,
+   "type": "knock_disc"
+  },
+  {
+   "t": 18.439999999999998,
+   "type": "knock_disc"
+  },
+  {
+   "t": 21.432,
+   "type": "knock_disc"
+  },
+  {
+   "t": 21.84,
+   "type": "knock_disc"
+  },
+  {
+   "t": 22.093999999999998,
+   "type": "crack"
+  },
+  {
+   "t": 25.631999999999998,
+   "type": "knock_disc"
+  },
+  {
+   "t": 26.04,
+   "type": "knock_disc"
+  },
+  {
+   "t": 29.031999999999996,
+   "type": "knock_disc"
+  },
+  {
+   "t": 29.439999999999998,
+   "type": "knock_disc"
+  },
+  {
+   "t": 32.431999999999995,
+   "type": "knock_disc"
+  },
+  {
+   "t": 32.839999999999996,
+   "type": "knock_disc"
+  },
+  {
+   "t": 35.831999999999994,
+   "type": "knock_disc"
+  },
+  {
+   "t": 36.239999999999995,
+   "type": "knock_disc"
+  },
+  {
+   "t": 38.24399999999999,
+   "type": "door"
+  },
+  {
+   "t": 39.5,
+   "type": "door_through"
+  },
+  {
+   "t": 43.3,
+   "type": "hit"
+  }
+ ]
+}

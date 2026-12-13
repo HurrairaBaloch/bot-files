@@ -1,0 +1,70 @@
+{
+  "slug": "reel-finetune-vs-rag-vs-prompt",
+  "source_path": "/workspace/instagram/reels/reel-finetune-vs-rag-vs-prompt/out",
+  "title": "Fine-Tuning vs RAG vs Prompting: Which to Try First",
+  "description": "Fine-tuning vs RAG vs prompting: fine-tuning on your company docs can still get facts wrong. Which should you try first?\nLearn when prompt engineering is enough, when RAG fits, and when fine-tuning an LLM is worth it.\nStart with better prompts, add retrieval augmented generation (RAG) when the model needs fresh or private facts, and fine-tune only to change style, format or behavior. This order saves weeks of work and GPU cost.\nWhich one did your team try first?\n#shorts #coding #programming #developer #softwareengineer #tech",
+  "tags": [
+    "fine-tuning vs rag",
+    "rag vs fine tuning",
+    "fine-tuning vs rag vs prompting",
+    "retrieval augmented generation",
+    "prompt engineering",
+    "fine tune llm",
+    "rag explained",
+    "llm app",
+    "ai for developers",
+    "llm",
+    "generative ai",
+    "bytecode media"
+  ],
+  "playlist": "AI for Developers",
+  "related_video": "NS1a8GLcyao",
+  "made_for_kids": false,
+  "title_candidates": [
+    {
+      "title": "Fine-Tuning vs RAG vs Prompting: Which to Try First",
+      "score": 9,
+      "reason": "top search form '... vs ...' first, clear decision hook, 51 chars"
+    },
+    {
+      "title": "Fine-Tuning vs RAG: Stop Fine-Tuning Your Company Docs",
+      "score": 8,
+      "reason": "search phrase + concrete mistake; runner-up"
+    },
+    {
+      "title": "RAG vs Fine-Tuning Explained in 50 Seconds",
+      "score": 7,
+      "reason": "search phrase, weak hook"
+    },
+    {
+      "title": "Your Fine-Tuned LLM Still Gets Facts Wrong. Here's Why",
+      "score": 6,
+      "reason": "mistake hook, keyword not first"
+    },
+    {
+      "title": "When to Use RAG Instead of Fine-Tuning (Interview Q)",
+      "score": 6,
+      "reason": "interview angle, longer phrase"
+    }
+  ],
+  "runner_up": "Fine-Tuning vs RAG: Stop Fine-Tuning Your Company Docs",
+  "hashtags": "#shorts #coding #programming #developer #softwareengineer #tech",
+  "extra": false,
+  "draft_source": "hand-written",
+  "spoken_keyword_check": "title keyword in spoken hook within 10s: verify",
+  "uniqueness_check": "no overlap with last 10 uploads (AI cost / LLM architecture choice topics are new)",
+  "category": "Science & Technology",
+  "language": "English",
+  "duration_s": 53.68,
+  "resolution": "1080x1920",
+  "aspect_ratio": "9:16",
+  "has_audio": true,
+  "sha256": "4365371cb76232c98171b46696983b40b21df52a51ae0c6722940c1c49be3b30",
+  "thumbnail": "cover.png",
+  "problems": [],
+  "blocked": false,
+  "warnings": [
+    "staged manually; source has no PUBLISHED.json"
+  ],
+  "staged_at": "2026-10-12T17:16:11"
+}

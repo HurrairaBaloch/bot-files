@@ -1,0 +1,58 @@
+{
+  "id": "url-shortener",
+  "title": "How Short Links Work",
+  "category": "SYSTEM DESIGN",
+  "short": "SHORT LINKS",
+  "theme": "orange",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "gap_s": 0.25,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "A *short link* has *7* characters: room for *3.5 trillion*.",
+      "speak": "A short link has 7 characters: room for 3.5 trillion."
+    },
+    {
+      "id": "problem",
+      "text": "Real links can be *2,000* characters long. Hard to type, ugly in a message. So we use a *URL shortener*, like *Bitly*.",
+      "speak": "Real links can be 2,000 characters long. Hard to type, ugly in a message. So we use a URL shortener, like Bitly."
+    },
+    {
+      "id": "question",
+      "text": "But how do 7 characters find the *right* page, out of *trillions*? Let's shorten one link."
+    },
+    {
+      "id": "save",
+      "text": "Step one. The server saves your long link in a *database*, and gives it an *ID number*, like *one million*."
+    },
+    {
+      "id": "encode",
+      "text": "Step two. It writes that number in *base 62*: small a to z, capital A to Z, and 0 to 9. So *one million* becomes just *4c92*.",
+      "speak": "Step two. It writes that number in base 62: small a to z, capital A to Z, and 0 to 9. So one million becomes just 4 C 9 2."
+    },
+    {
+      "id": "redirect",
+      "text": "Step three. You click the link. The server looks up *4c92*, finds your long link, and sends your browser there. That's a *redirect*.",
+      "speak": "Step three. You click the link. The server looks up 4 C 9 2, finds your long link, and sends your browser there. That's a redirect."
+    },
+    {
+      "id": "twist",
+      "text": "But wait. Why *3.5 trillion*? Each of the 7 spots has *62* choices. 62 times itself, 7 times, is *3.5 trillion*. That's why 7 is *enough*.",
+      "speak": "But wait. Why 3.5 trillion? Each of the 7 spots has 62 choices. 62 times itself, 7 times, is 3.5 trillion. That's why 7 is enough."
+    },
+    {
+      "id": "cache",
+      "text": "And popular links live in a *cache*, a fast memory. So millions of clicks never touch the *database*."
+    },
+    {
+      "id": "recap",
+      "text": "So, *save* the link, get a *number*, write it in *base 62*, then *redirect*. Four steps, one short link."
+    },
+    {
+      "id": "cta",
+      "text": "Could you explain *URL shorteners* in an interview? *Comment* below, and *follow* for more."
+    }
+  ]
+}

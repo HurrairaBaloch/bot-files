@@ -1,0 +1,7 @@
+OpenAI and Anthropic launched new AI models ninety minutes apart.
+Same day, September twenty-second. Anthropic shipped Claude Opus five point five. Ninety minutes later, OpenAI shipped GPT-six Sol and Luna.
+Opus five point five: four dollars per million input tokens, twenty per million output. Anthropic says about forty percent cheaper than Opus five on typical workloads, and cache reads are twenty cents per million.
+GPT-six Sol: two dollars in, ten out — made for coding and complex work. Half the price of the five point six series.
+And Luna: ten cents in, fifty cents out — high-volume simple jobs like extract, summarize, or quick questions.
+So who for what? Opus five point five when you want Anthropic's top model. Sol for heavy coding. Luna when cost per call must stay tiny.
+Save this price map. Send it to a dev friend picking a model today.

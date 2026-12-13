@@ -1,0 +1,16 @@
+Sliding window vs fixed window — here's the difference.
+
+Part 2 was the token bucket. Part 3: two common window counters.
+
+WHAT: Fixed window resets every N seconds — near the boundary two windows can stack into a burst. Sliding window looks back over the last N seconds continuously.
+
+HOW:
+• Fixed = simple counter, but spiky at edges.
+• Sliding = continuous lookback, smoother cap.
+• Choose sliding when fairness matters more than simplicity.
+
+Takeaway: Fixed is simple but spiky at edges; sliding is smoother and fairer.
+
+Follow @bytecodemedia for more backend deep-dives.
+
+#ratelimiting #backend #systemdesign #techtips #softwareengineer

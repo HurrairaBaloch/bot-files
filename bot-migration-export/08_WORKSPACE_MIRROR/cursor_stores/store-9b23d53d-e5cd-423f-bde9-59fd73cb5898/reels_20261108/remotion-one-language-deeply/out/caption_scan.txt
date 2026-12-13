@@ -1,0 +1,8 @@
+0: One language wins. Python or Java? | words=6 | lines=2 | intersections=none | PASS (preserved original opening)
+1: One language beats five shallow starts | words=6 | lines=1 | intersections=none | PASS
+2: Who can finish an app? | words=5 | lines=1 | intersections=none | PASS
+3: Depth means debugging and testing | words=5 | lines=1 | intersections=none | PASS
+4: It is like cooking | words=4 | lines=1 | intersections=none | PASS
+5: Choose one language for your goal | words=6 | lines=1 | intersections=none | PASS
+6: Loops and debugging skills transfer | words=5 | lines=1 | intersections=none | PASS
+7: Breadth comes later. One language wins | words=6 | lines=1 | intersections=none | PASS

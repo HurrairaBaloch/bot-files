@@ -1,0 +1,1428 @@
+{
+  "id": "whatsapp-e2ee-ur",
+  "title": "WhatsApp end-to-end encryption kaise kaam karti hai",
+  "category": "SECURITY",
+  "short": "WHATSAPP E2EE",
+  "theme": "custom-gold",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 1800,
+  "voiceDuration": 58.39,
+  "voice": {
+    "voice": "ur-PK-AsadNeural",
+    "rate": "+8%"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "firstWord": 0.574,
+      "lastWord": 5.28,
+      "start": 0.0,
+      "end": 5.705,
+      "startFrame": 0,
+      "endFrame": 171
+    },
+    {
+      "id": "problem",
+      "firstWord": 5.885,
+      "lastWord": 8.027,
+      "start": 5.705,
+      "end": 8.405,
+      "startFrame": 171,
+      "endFrame": 252
+    },
+    {
+      "id": "keys",
+      "firstWord": 8.585,
+      "lastWord": 13.635,
+      "start": 8.405,
+      "end": 14.062,
+      "startFrame": 252,
+      "endFrame": 422
+    },
+    {
+      "id": "secret",
+      "firstWord": 14.242,
+      "lastWord": 18.559,
+      "start": 14.062,
+      "end": 18.973,
+      "startFrame": 422,
+      "endFrame": 569
+    },
+    {
+      "id": "lock",
+      "firstWord": 19.153,
+      "lastWord": 25.839,
+      "start": 18.973,
+      "end": 26.218,
+      "startFrame": 569,
+      "endFrame": 787
+    },
+    {
+      "id": "ratchet",
+      "firstWord": 26.398,
+      "lastWord": 30.907,
+      "start": 26.218,
+      "end": 31.367,
+      "startFrame": 787,
+      "endFrame": 941
+    },
+    {
+      "id": "verify",
+      "firstWord": 31.547,
+      "lastWord": 36.972,
+      "start": 31.367,
+      "end": 37.375,
+      "startFrame": 941,
+      "endFrame": 1121
+    },
+    {
+      "id": "twist",
+      "firstWord": 37.555,
+      "lastWord": 43.084,
+      "start": 37.375,
+      "end": 43.509,
+      "startFrame": 1121,
+      "endFrame": 1305
+    },
+    {
+      "id": "backup",
+      "firstWord": 43.689,
+      "lastWord": 48.133,
+      "start": 43.509,
+      "end": 48.535,
+      "startFrame": 1305,
+      "endFrame": 1456
+    },
+    {
+      "id": "recap",
+      "firstWord": 48.715,
+      "lastWord": 54.155,
+      "start": 48.535,
+      "end": 54.545,
+      "startFrame": 1456,
+      "endFrame": 1636
+    },
+    {
+      "id": "cta",
+      "firstWord": 54.725,
+      "lastWord": 58.02,
+      "start": 54.545,
+      "end": 59.99,
+      "startFrame": 1636,
+      "endFrame": 1800
+    }
+  ],
+  "words": [
+    {
+      "text": "Aap",
+      "key": false,
+      "scene": "hook",
+      "start": 0.574,
+      "end": 0.712
+    },
+    {
+      "text": "ka",
+      "key": false,
+      "scene": "hook",
+      "start": 0.712,
+      "end": 0.828
+    },
+    {
+      "text": "har",
+      "key": false,
+      "scene": "hook",
+      "start": 0.828,
+      "end": 1.002
+    },
+    {
+      "text": "message",
+      "key": true,
+      "scene": "hook",
+      "start": 1.037,
+      "end": 1.361
+    },
+    {
+      "text": "WhatsApp",
+      "key": false,
+      "scene": "hook",
+      "start": 1.395,
+      "end": 1.789
+    },
+    {
+      "text": "ke",
+      "key": false,
+      "scene": "hook",
+      "start": 1.812,
+      "end": 1.893
+    },
+    {
+      "text": "server",
+      "key": true,
+      "scene": "hook",
+      "start": 1.974,
+      "end": 2.206
+    },
+    {
+      "text": "se",
+      "key": false,
+      "scene": "hook",
+      "start": 2.298,
+      "end": 2.379
+    },
+    {
+      "text": "guzarta",
+      "key": false,
+      "scene": "hook",
+      "start": 2.437,
+      "end": 2.831
+    },
+    {
+      "text": "hai.",
+      "key": false,
+      "scene": "hook",
+      "start": 2.842,
+      "end": 2.969
+    },
+    {
+      "text": "Phir",
+      "key": false,
+      "scene": "hook",
+      "start": 3.289,
+      "end": 3.359
+    },
+    {
+      "text": "bhi",
+      "key": false,
+      "scene": "hook",
+      "start": 3.498,
+      "end": 3.614
+    },
+    {
+      "text": "WhatsApp",
+      "key": false,
+      "scene": "hook",
+      "start": 3.66,
+      "end": 4.03
+    },
+    {
+      "text": "khud",
+      "key": false,
+      "scene": "hook",
+      "start": 4.03,
+      "end": 4.227
+    },
+    {
+      "text": "usay",
+      "key": false,
+      "scene": "hook",
+      "start": 4.262,
+      "end": 4.447
+    },
+    {
+      "text": "parh",
+      "key": true,
+      "scene": "hook",
+      "start": 4.516,
+      "end": 4.644
+    },
+    {
+      "text": "nahi",
+      "key": true,
+      "scene": "hook",
+      "start": 4.678,
+      "end": 4.875
+    },
+    {
+      "text": "sakta.",
+      "key": false,
+      "scene": "hook",
+      "start": 4.898,
+      "end": 5.28
+    },
+    {
+      "text": "Toh",
+      "key": false,
+      "scene": "problem",
+      "start": 5.885,
+      "end": 5.955
+    },
+    {
+      "text": "lock",
+      "key": true,
+      "scene": "problem",
+      "start": 5.955,
+      "end": 6.14
+    },
+    {
+      "text": "kaun",
+      "key": false,
+      "scene": "problem",
+      "start": 6.256,
+      "end": 6.441
+    },
+    {
+      "text": "lagata",
+      "key": false,
+      "scene": "problem",
+      "start": 6.441,
+      "end": 6.823
+    },
+    {
+      "text": "hai,",
+      "key": false,
+      "scene": "problem",
+      "start": 6.834,
+      "end": 7.054
+    },
+    {
+      "text": "aur",
+      "key": false,
+      "scene": "problem",
+      "start": 7.112,
+      "end": 7.228
+    },
+    {
+      "text": "chabi",
+      "key": true,
+      "scene": "problem",
+      "start": 7.286,
+      "end": 7.575
+    },
+    {
+      "text": "kahan",
+      "key": false,
+      "scene": "problem",
+      "start": 7.621,
+      "end": 7.876
+    },
+    {
+      "text": "hai?",
+      "key": false,
+      "scene": "problem",
+      "start": 7.888,
+      "end": 8.027
+    },
+    {
+      "text": "Har",
+      "key": false,
+      "scene": "keys",
+      "start": 8.585,
+      "end": 8.62
+    },
+    {
+      "text": "phone",
+      "key": false,
+      "scene": "keys",
+      "start": 8.747,
+      "end": 8.979
+    },
+    {
+      "text": "do",
+      "key": false,
+      "scene": "keys",
+      "start": 9.037,
+      "end": 9.141
+    },
+    {
+      "text": "keys",
+      "key": true,
+      "scene": "keys",
+      "start": 9.21,
+      "end": 9.453
+    },
+    {
+      "text": "banata",
+      "key": false,
+      "scene": "keys",
+      "start": 9.5,
+      "end": 9.812
+    },
+    {
+      "text": "hai.",
+      "key": false,
+      "scene": "keys",
+      "start": 9.824,
+      "end": 9.986
+    },
+    {
+      "text": "Public",
+      "key": true,
+      "scene": "keys",
+      "start": 10.306,
+      "end": 10.341
+    },
+    {
+      "text": "key,",
+      "key": false,
+      "scene": "keys",
+      "start": 10.537,
+      "end": 10.642
+    },
+    {
+      "text": "sab",
+      "key": false,
+      "scene": "keys",
+      "start": 10.723,
+      "end": 10.873
+    },
+    {
+      "text": "ke",
+      "key": false,
+      "scene": "keys",
+      "start": 10.919,
+      "end": 11.0
+    },
+    {
+      "text": "liye.",
+      "key": false,
+      "scene": "keys",
+      "start": 11.024,
+      "end": 11.278
+    },
+    {
+      "text": "Aur",
+      "key": false,
+      "scene": "keys",
+      "start": 11.598,
+      "end": 11.737
+    },
+    {
+      "text": "private",
+      "key": true,
+      "scene": "keys",
+      "start": 11.737,
+      "end": 12.096
+    },
+    {
+      "text": "key,",
+      "key": false,
+      "scene": "keys",
+      "start": 12.119,
+      "end": 12.235
+    },
+    {
+      "text": "jo",
+      "key": false,
+      "scene": "keys",
+      "start": 12.269,
+      "end": 12.397
+    },
+    {
+      "text": "phone",
+      "key": false,
+      "scene": "keys",
+      "start": 12.432,
+      "end": 12.64
+    },
+    {
+      "text": "se",
+      "key": false,
+      "scene": "keys",
+      "start": 12.709,
+      "end": 12.802
+    },
+    {
+      "text": "bahar",
+      "key": true,
+      "scene": "keys",
+      "start": 12.86,
+      "end": 13.08
+    },
+    {
+      "text": "nahi",
+      "key": false,
+      "scene": "keys",
+      "start": 13.091,
+      "end": 13.276
+    },
+    {
+      "text": "jati.",
+      "key": false,
+      "scene": "keys",
+      "start": 13.311,
+      "end": 13.635
+    },
+    {
+      "text": "Keys",
+      "key": false,
+      "scene": "secret",
+      "start": 14.242,
+      "end": 14.335
+    },
+    {
+      "text": "mila",
+      "key": false,
+      "scene": "secret",
+      "start": 14.508,
+      "end": 14.74
+    },
+    {
+      "text": "kar,",
+      "key": false,
+      "scene": "secret",
+      "start": 14.786,
+      "end": 14.902
+    },
+    {
+      "text": "dono",
+      "key": false,
+      "scene": "secret",
+      "start": 14.983,
+      "end": 15.203
+    },
+    {
+      "text": "phones",
+      "key": false,
+      "scene": "secret",
+      "start": 15.238,
+      "end": 15.504
+    },
+    {
+      "text": "pe",
+      "key": false,
+      "scene": "secret",
+      "start": 15.55,
+      "end": 15.701
+    },
+    {
+      "text": "ek",
+      "key": false,
+      "scene": "secret",
+      "start": 15.712,
+      "end": 15.863
+    },
+    {
+      "text": "hi",
+      "key": false,
+      "scene": "secret",
+      "start": 15.897,
+      "end": 16.002
+    },
+    {
+      "text": "secret",
+      "key": true,
+      "scene": "secret",
+      "start": 16.048,
+      "end": 16.349
+    },
+    {
+      "text": "banta",
+      "key": false,
+      "scene": "secret",
+      "start": 16.418,
+      "end": 16.684
+    },
+    {
+      "text": "hai,",
+      "key": false,
+      "scene": "secret",
+      "start": 16.696,
+      "end": 16.951
+    },
+    {
+      "text": "jo",
+      "key": false,
+      "scene": "secret",
+      "start": 17.078,
+      "end": 17.159
+    },
+    {
+      "text": "network",
+      "key": false,
+      "scene": "secret",
+      "start": 17.182,
+      "end": 17.483
+    },
+    {
+      "text": "pe",
+      "key": false,
+      "scene": "secret",
+      "start": 17.552,
+      "end": 17.633
+    },
+    {
+      "text": "kabhi",
+      "key": false,
+      "scene": "secret",
+      "start": 17.68,
+      "end": 17.888
+    },
+    {
+      "text": "jata",
+      "key": true,
+      "scene": "secret",
+      "start": 17.911,
+      "end": 18.166
+    },
+    {
+      "text": "hi",
+      "key": false,
+      "scene": "secret",
+      "start": 18.177,
+      "end": 18.293
+    },
+    {
+      "text": "nahi.",
+      "key": false,
+      "scene": "secret",
+      "start": 18.316,
+      "end": 18.559
+    },
+    {
+      "text": "Message",
+      "key": false,
+      "scene": "lock",
+      "start": 19.153,
+      "end": 19.361
+    },
+    {
+      "text": "isi",
+      "key": false,
+      "scene": "lock",
+      "start": 19.477,
+      "end": 19.685
+    },
+    {
+      "text": "secret",
+      "key": false,
+      "scene": "lock",
+      "start": 19.755,
+      "end": 20.079
+    },
+    {
+      "text": "se",
+      "key": false,
+      "scene": "lock",
+      "start": 20.148,
+      "end": 20.229
+    },
+    {
+      "text": "lock",
+      "key": true,
+      "scene": "lock",
+      "start": 20.264,
+      "end": 20.496
+    },
+    {
+      "text": "hota",
+      "key": false,
+      "scene": "lock",
+      "start": 20.507,
+      "end": 20.785
+    },
+    {
+      "text": "hai.",
+      "key": false,
+      "scene": "lock",
+      "start": 20.797,
+      "end": 20.959
+    },
+    {
+      "text": "Isay",
+      "key": false,
+      "scene": "lock",
+      "start": 21.279,
+      "end": 21.464
+    },
+    {
+      "text": "Signal",
+      "key": true,
+      "scene": "lock",
+      "start": 21.464,
+      "end": 21.765
+    },
+    {
+      "text": "Protocol",
+      "key": true,
+      "scene": "lock",
+      "start": 21.834,
+      "end": 22.251
+    },
+    {
+      "text": "kehte",
+      "key": false,
+      "scene": "lock",
+      "start": 22.309,
+      "end": 22.575
+    },
+    {
+      "text": "hain,",
+      "key": false,
+      "scene": "lock",
+      "start": 22.598,
+      "end": 22.864
+    },
+    {
+      "text": "2016",
+      "key": true,
+      "scene": "lock",
+      "start": 22.98,
+      "end": 23.732
+    },
+    {
+      "text": "se",
+      "key": false,
+      "scene": "lock",
+      "start": 23.802,
+      "end": 23.883
+    },
+    {
+      "text": "WhatsApp",
+      "key": false,
+      "scene": "lock",
+      "start": 23.917,
+      "end": 24.299
+    },
+    {
+      "text": "ki",
+      "key": false,
+      "scene": "lock",
+      "start": 24.323,
+      "end": 24.415
+    },
+    {
+      "text": "har",
+      "key": false,
+      "scene": "lock",
+      "start": 24.438,
+      "end": 24.589
+    },
+    {
+      "text": "personal",
+      "key": true,
+      "scene": "lock",
+      "start": 24.658,
+      "end": 25.04
+    },
+    {
+      "text": "chat",
+      "key": false,
+      "scene": "lock",
+      "start": 25.086,
+      "end": 25.272
+    },
+    {
+      "text": "pe",
+      "key": false,
+      "scene": "lock",
+      "start": 25.353,
+      "end": 25.48
+    },
+    {
+      "text": "on.",
+      "key": true,
+      "scene": "lock",
+      "start": 25.538,
+      "end": 25.839
+    },
+    {
+      "text": "Har",
+      "key": false,
+      "scene": "ratchet",
+      "start": 26.398,
+      "end": 26.444
+    },
+    {
+      "text": "message",
+      "key": false,
+      "scene": "ratchet",
+      "start": 26.548,
+      "end": 26.884
+    },
+    {
+      "text": "ke",
+      "key": false,
+      "scene": "ratchet",
+      "start": 26.93,
+      "end": 27.023
+    },
+    {
+      "text": "baad",
+      "key": false,
+      "scene": "ratchet",
+      "start": 27.081,
+      "end": 27.289
+    },
+    {
+      "text": "key",
+      "key": false,
+      "scene": "ratchet",
+      "start": 27.347,
+      "end": 27.428
+    },
+    {
+      "text": "badal",
+      "key": true,
+      "scene": "ratchet",
+      "start": 27.486,
+      "end": 27.717
+    },
+    {
+      "text": "jati",
+      "key": false,
+      "scene": "ratchet",
+      "start": 27.74,
+      "end": 28.03
+    },
+    {
+      "text": "hai.",
+      "key": false,
+      "scene": "ratchet",
+      "start": 28.053,
+      "end": 28.215
+    },
+    {
+      "text": "Aaj",
+      "key": false,
+      "scene": "ratchet",
+      "start": 28.535,
+      "end": 28.616
+    },
+    {
+      "text": "ki",
+      "key": false,
+      "scene": "ratchet",
+      "start": 28.778,
+      "end": 28.882
+    },
+    {
+      "text": "key",
+      "key": false,
+      "scene": "ratchet",
+      "start": 28.94,
+      "end": 29.056
+    },
+    {
+      "text": "leak",
+      "key": true,
+      "scene": "ratchet",
+      "start": 29.067,
+      "end": 29.287
+    },
+    {
+      "text": "ho",
+      "key": false,
+      "scene": "ratchet",
+      "start": 29.31,
+      "end": 29.426
+    },
+    {
+      "text": "bhi",
+      "key": false,
+      "scene": "ratchet",
+      "start": 29.472,
+      "end": 29.588
+    },
+    {
+      "text": "jaye,",
+      "key": false,
+      "scene": "ratchet",
+      "start": 29.611,
+      "end": 29.843
+    },
+    {
+      "text": "purane",
+      "key": false,
+      "scene": "ratchet",
+      "start": 29.912,
+      "end": 30.178
+    },
+    {
+      "text": "messages",
+      "key": false,
+      "scene": "ratchet",
+      "start": 30.201,
+      "end": 30.618
+    },
+    {
+      "text": "safe.",
+      "key": true,
+      "scene": "ratchet",
+      "start": 30.664,
+      "end": 30.907
+    },
+    {
+      "text": "Shak",
+      "key": false,
+      "scene": "verify",
+      "start": 31.547,
+      "end": 31.559
+    },
+    {
+      "text": "ho",
+      "key": false,
+      "scene": "verify",
+      "start": 31.709,
+      "end": 31.837
+    },
+    {
+      "text": "toh",
+      "key": false,
+      "scene": "verify",
+      "start": 31.895,
+      "end": 31.964
+    },
+    {
+      "text": "contact",
+      "key": false,
+      "scene": "verify",
+      "start": 32.01,
+      "end": 32.404
+    },
+    {
+      "text": "info",
+      "key": false,
+      "scene": "verify",
+      "start": 32.427,
+      "end": 32.705
+    },
+    {
+      "text": "mein",
+      "key": false,
+      "scene": "verify",
+      "start": 32.728,
+      "end": 32.855
+    },
+    {
+      "text": "Encryption",
+      "key": true,
+      "scene": "verify",
+      "start": 32.855,
+      "end": 33.318
+    },
+    {
+      "text": "kholo.",
+      "key": false,
+      "scene": "verify",
+      "start": 33.376,
+      "end": 33.654
+    },
+    {
+      "text": "60",
+      "key": true,
+      "scene": "verify",
+      "start": 33.974,
+      "end": 34.159
+    },
+    {
+      "text": "digit",
+      "key": false,
+      "scene": "verify",
+      "start": 34.344,
+      "end": 34.599
+    },
+    {
+      "text": "code",
+      "key": false,
+      "scene": "verify",
+      "start": 34.657,
+      "end": 34.807
+    },
+    {
+      "text": "dono",
+      "key": false,
+      "scene": "verify",
+      "start": 34.9,
+      "end": 35.12
+    },
+    {
+      "text": "phones",
+      "key": false,
+      "scene": "verify",
+      "start": 35.154,
+      "end": 35.409
+    },
+    {
+      "text": "pe",
+      "key": false,
+      "scene": "verify",
+      "start": 35.455,
+      "end": 35.548
+    },
+    {
+      "text": "same,",
+      "key": true,
+      "scene": "verify",
+      "start": 35.629,
+      "end": 35.884
+    },
+    {
+      "text": "toh",
+      "key": false,
+      "scene": "verify",
+      "start": 35.953,
+      "end": 36.022
+    },
+    {
+      "text": "beech",
+      "key": false,
+      "scene": "verify",
+      "start": 36.092,
+      "end": 36.323
+    },
+    {
+      "text": "mein",
+      "key": false,
+      "scene": "verify",
+      "start": 36.37,
+      "end": 36.474
+    },
+    {
+      "text": "koi",
+      "key": false,
+      "scene": "verify",
+      "start": 36.532,
+      "end": 36.694
+    },
+    {
+      "text": "nahi.",
+      "key": false,
+      "scene": "verify",
+      "start": 36.717,
+      "end": 36.972
+    },
+    {
+      "text": "Lekin",
+      "key": false,
+      "scene": "twist",
+      "start": 37.555,
+      "end": 37.729
+    },
+    {
+      "text": "twist:",
+      "key": true,
+      "scene": "twist",
+      "start": 37.903,
+      "end": 38.215
+    },
+    {
+      "text": "WhatsApp",
+      "key": false,
+      "scene": "twist",
+      "start": 38.481,
+      "end": 38.863
+    },
+    {
+      "text": "ko",
+      "key": false,
+      "scene": "twist",
+      "start": 38.921,
+      "end": 39.014
+    },
+    {
+      "text": "phir",
+      "key": false,
+      "scene": "twist",
+      "start": 39.072,
+      "end": 39.211
+    },
+    {
+      "text": "bhi",
+      "key": false,
+      "scene": "twist",
+      "start": 39.268,
+      "end": 39.361
+    },
+    {
+      "text": "pata",
+      "key": false,
+      "scene": "twist",
+      "start": 39.419,
+      "end": 39.674
+    },
+    {
+      "text": "hota",
+      "key": false,
+      "scene": "twist",
+      "start": 39.685,
+      "end": 39.928
+    },
+    {
+      "text": "hai,",
+      "key": false,
+      "scene": "twist",
+      "start": 39.94,
+      "end": 40.136
+    },
+    {
+      "text": "aap",
+      "key": false,
+      "scene": "twist",
+      "start": 40.252,
+      "end": 40.38
+    },
+    {
+      "text": "kis",
+      "key": true,
+      "scene": "twist",
+      "start": 40.426,
+      "end": 40.588
+    },
+    {
+      "text": "se",
+      "key": false,
+      "scene": "twist",
+      "start": 40.599,
+      "end": 40.727
+    },
+    {
+      "text": "aur",
+      "key": false,
+      "scene": "twist",
+      "start": 40.785,
+      "end": 40.889
+    },
+    {
+      "text": "kab",
+      "key": true,
+      "scene": "twist",
+      "start": 40.97,
+      "end": 41.051
+    },
+    {
+      "text": "baat",
+      "key": false,
+      "scene": "twist",
+      "start": 41.143,
+      "end": 41.317
+    },
+    {
+      "text": "karte",
+      "key": false,
+      "scene": "twist",
+      "start": 41.398,
+      "end": 41.653
+    },
+    {
+      "text": "ho.",
+      "key": false,
+      "scene": "twist",
+      "start": 41.676,
+      "end": 41.838
+    },
+    {
+      "text": "Yeh",
+      "key": false,
+      "scene": "twist",
+      "start": 42.158,
+      "end": 42.239
+    },
+    {
+      "text": "hai",
+      "key": false,
+      "scene": "twist",
+      "start": 42.32,
+      "end": 42.505
+    },
+    {
+      "text": "metadata.",
+      "key": true,
+      "scene": "twist",
+      "start": 42.54,
+      "end": 43.084
+    },
+    {
+      "text": "Aur",
+      "key": false,
+      "scene": "backup",
+      "start": 43.689,
+      "end": 43.805
+    },
+    {
+      "text": "Google",
+      "key": false,
+      "scene": "backup",
+      "start": 43.805,
+      "end": 44.106
+    },
+    {
+      "text": "Drive",
+      "key": false,
+      "scene": "backup",
+      "start": 44.14,
+      "end": 44.441
+    },
+    {
+      "text": "ya",
+      "key": false,
+      "scene": "backup",
+      "start": 44.464,
+      "end": 44.557
+    },
+    {
+      "text": "iCloud",
+      "key": false,
+      "scene": "backup",
+      "start": 44.569,
+      "end": 44.927
+    },
+    {
+      "text": "backup,",
+      "key": true,
+      "scene": "backup",
+      "start": 45.02,
+      "end": 45.356
+    },
+    {
+      "text": "end-to-end",
+      "key": false,
+      "scene": "backup",
+      "start": 45.413,
+      "end": 45.888
+    },
+    {
+      "text": "encrypted",
+      "key": false,
+      "scene": "backup",
+      "start": 45.9,
+      "end": 46.339
+    },
+    {
+      "text": "nahi,",
+      "key": true,
+      "scene": "backup",
+      "start": 46.386,
+      "end": 46.721
+    },
+    {
+      "text": "jab",
+      "key": false,
+      "scene": "backup",
+      "start": 46.814,
+      "end": 46.941
+    },
+    {
+      "text": "tak",
+      "key": false,
+      "scene": "backup",
+      "start": 47.011,
+      "end": 47.126
+    },
+    {
+      "text": "aap",
+      "key": false,
+      "scene": "backup",
+      "start": 47.15,
+      "end": 47.277
+    },
+    {
+      "text": "khud",
+      "key": false,
+      "scene": "backup",
+      "start": 47.288,
+      "end": 47.462
+    },
+    {
+      "text": "on",
+      "key": true,
+      "scene": "backup",
+      "start": 47.508,
+      "end": 47.67
+    },
+    {
+      "text": "na",
+      "key": false,
+      "scene": "backup",
+      "start": 47.67,
+      "end": 47.821
+    },
+    {
+      "text": "karo.",
+      "key": false,
+      "scene": "backup",
+      "start": 47.867,
+      "end": 48.133
+    },
+    {
+      "text": "Keys",
+      "key": false,
+      "scene": "recap",
+      "start": 48.715,
+      "end": 48.831
+    },
+    {
+      "text": "phone",
+      "key": true,
+      "scene": "recap",
+      "start": 48.993,
+      "end": 49.19
+    },
+    {
+      "text": "pe.",
+      "key": false,
+      "scene": "recap",
+      "start": 49.271,
+      "end": 49.456
+    },
+    {
+      "text": "Secret",
+      "key": false,
+      "scene": "recap",
+      "start": 49.776,
+      "end": 50.089
+    },
+    {
+      "text": "kabhi",
+      "key": false,
+      "scene": "recap",
+      "start": 50.228,
+      "end": 50.424
+    },
+    {
+      "text": "travel",
+      "key": true,
+      "scene": "recap",
+      "start": 50.482,
+      "end": 50.795
+    },
+    {
+      "text": "nahi",
+      "key": false,
+      "scene": "recap",
+      "start": 50.795,
+      "end": 50.98
+    },
+    {
+      "text": "karta.",
+      "key": false,
+      "scene": "recap",
+      "start": 51.026,
+      "end": 51.397
+    },
+    {
+      "text": "Har",
+      "key": false,
+      "scene": "recap",
+      "start": 51.717,
+      "end": 51.763
+    },
+    {
+      "text": "message",
+      "key": false,
+      "scene": "recap",
+      "start": 51.867,
+      "end": 52.191
+    },
+    {
+      "text": "nayi",
+      "key": false,
+      "scene": "recap",
+      "start": 52.237,
+      "end": 52.423
+    },
+    {
+      "text": "key.",
+      "key": true,
+      "scene": "recap",
+      "start": 52.492,
+      "end": 52.666
+    },
+    {
+      "text": "Backup",
+      "key": true,
+      "scene": "recap",
+      "start": 52.986,
+      "end": 53.182
+    },
+    {
+      "text": "khud",
+      "key": false,
+      "scene": "recap",
+      "start": 53.344,
+      "end": 53.518
+    },
+    {
+      "text": "lock",
+      "key": false,
+      "scene": "recap",
+      "start": 53.576,
+      "end": 53.761
+    },
+    {
+      "text": "karo.",
+      "key": false,
+      "scene": "recap",
+      "start": 53.854,
+      "end": 54.155
+    },
+    {
+      "text": "Aap",
+      "key": false,
+      "scene": "cta",
+      "start": 54.725,
+      "end": 54.725
+    },
+    {
+      "text": "ka",
+      "key": false,
+      "scene": "cta",
+      "start": 54.864,
+      "end": 54.968
+    },
+    {
+      "text": "backup",
+      "key": false,
+      "scene": "cta",
+      "start": 55.026,
+      "end": 55.362
+    },
+    {
+      "text": "encrypted",
+      "key": false,
+      "scene": "cta",
+      "start": 55.373,
+      "end": 55.836
+    },
+    {
+      "text": "hai?",
+      "key": false,
+      "scene": "cta",
+      "start": 55.848,
+      "end": 56.021
+    },
+    {
+      "text": "Comment",
+      "key": true,
+      "scene": "cta",
+      "start": 56.341,
+      "end": 56.469
+    },
+    {
+      "text": "mein",
+      "key": false,
+      "scene": "cta",
+      "start": 56.619,
+      "end": 56.735
+    },
+    {
+      "text": "batao,",
+      "key": false,
+      "scene": "cta",
+      "start": 56.781,
+      "end": 57.198
+    },
+    {
+      "text": "aur",
+      "key": false,
+      "scene": "cta",
+      "start": 57.244,
+      "end": 57.36
+    },
+    {
+      "text": "follow",
+      "key": true,
+      "scene": "cta",
+      "start": 57.395,
+      "end": 57.661
+    },
+    {
+      "text": "karo.",
+      "key": false,
+      "scene": "cta",
+      "start": 57.719,
+      "end": 58.02
+    }
+  ]
+}

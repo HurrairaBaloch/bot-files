@@ -1,0 +1,24 @@
+{
+  "decision": "APPROVE",
+  "score": 88,
+  "sha256": "494b29ef8358e751338aabadab25edc9bf1d4e513e2c4d5d68cf5840d5ff5a0c",
+  "file": "longform/ssh-key-login/video.mp4",
+  "slot": "yt_long 2026-11-09 18:00 PKT",
+  "reviewer": "tech expert",
+  "reviewed_at": "2026-11-07 PKT",
+  "checks": {
+    "sha_verified": true,
+    "fps": "60/1, 1920x1080, 5:40.3",
+    "frame0": "terminal + nodes + chapter pill on frame 0, no blank",
+    "max_hold": "1.38s (independent scan, 480w); pack 1.50s",
+    "wrong_struck": "0:07.2-0:07.5",
+    "runtime_claim": "none spoken, no mismatch",
+    "facts": "RFC 4252/4253/8709 + OpenSSH man pages; publickey signature over session id, DH six keys, host key signs H, known_hosts, agent forwarding root risk: all accurate",
+    "description": "no IG/FB Follow line; Related j757KujtgXM (security) + jYN2qNkGYO0"
+  },
+  "minor_notes_no_reupload_needed": [
+    "0:07.6 struck 'password' packet label is crimson on crimson strike, lower contrast than rest; fine for this one, use navy/dark label text next time",
+    "Chapter 0:00 label 'Password myth struck' is fine; consider shorter chapter titles in future"
+  ],
+  "related_switch_after_live": "Switch to #72 SSH Short once built and live. #67 QwjzLk8taHo (password already leaked, security) OK to switch. #61 zvW9ymy_h04 (VPN, networking) also acceptable as security-adjacent, but lower priority; keep its networking route EQ4_VQ7Ktyc if unsure."
+}

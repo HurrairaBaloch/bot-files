@@ -1,0 +1,453 @@
+{
+ "title": "Dead-letter queue interview question: one poison message stalls the queue",
+ "topic": "Poison message blocks the queue (retries forever, fix with a dead-letter queue)",
+ "style": "infographic",
+ "format": "interview_question",
+ "platform": "facebook",
+ "slot": "2026-10-13 fb_10:30",
+ "palette": "devops",
+ "hook_spoken": "Your interviewer asks: one poison message retries forever. How do you unstick the queue?",
+ "hook_options": [
+  "Your interviewer asks: one poison message retries forever. How do you unstick the queue?",
+  "Your interviewer asks how one bad queue message can block every other order.",
+  "Interview question for you: what is a dead-letter queue, and when do you use it?",
+  "Your interviewer asks what you do after a consumer keeps crashing on one event.",
+  "Your interviewer asks how you stop infinite retries from stalling the whole queue."
+ ],
+ "onscreen_hook": "INTERVIEWER ASKS One bad order, nothing ships",
+ "search_phrase": "dead-letter queue",
+ "cover_title": "Stuck forever?",
+ "cover_kicker": "",
+ "cover": {
+  "nodes": [
+   {
+    "icon": "queue",
+    "col": "cyan"
+   },
+   {
+    "icon": "worker",
+    "col": "amber",
+    "fail": "down"
+   },
+   {
+    "icon": "inbox",
+    "col": "green"
+   }
+  ],
+  "fix_icon": "inbox"
+ },
+ "caption": {
+  "line1": "Dead-letter queue interview question: what happens to a poison message",
+  "cta": "Comment below: how would you answer this one?",
+  "hashtags": [
+   "#coding",
+   "#programming",
+   "#developer",
+   "#coder",
+   "#tech"
+  ]
+ },
+ "alt_text": "Animated interview-question diagram: a queue feeds a worker, one bad message makes the worker crash, it goes back to the front and retries forever while the orders behind it wait (shown in red as the common wrong answer, retry until it works). The right answer in green: a max receive count of five, after which the broker moves the message to a dead-letter queue, the main queue keeps flowing and an alert fires so the team can inspect, fix and redrive it.",
+ "loop_line": "Cap retries, then dead-letter and alert. How would you answer?",
+ "sources": [
+  "Amazon SQS Developer Guide, 'Using dead-letter queues': redrive policy with maxReceiveCount; when a message's ReceiveCount exceeds maxReceiveCount, SQS moves it to the DLQ; DLQ redrive moves messages back to the source queue; for FIFO queues a failing message blocks later messages in the same message group until it is processed or moved.",
+  "RabbitMQ docs 'Dead Letter Exchanges': messages rejected with requeue=false, expired by TTL, or over the queue length limit are dead-lettered; a nack with requeue=true returns the message to the queue, which can loop.",
+  "No code shown; generic self-drawn queue/worker icons only (no vendor logos)."
+ ],
+ "scenes": [
+  {
+   "narration": "Your interviewer asks: one poison message retries forever. How do you unstick the queue?",
+   "ig": {
+    "kind": "diagram",
+    "state": "bad",
+    "tag": "INTERVIEWER ASKS",
+    "head": "One bad order, nothing ships",
+    "head_size": 64,
+    "nodes": [
+     {
+      "id": "p",
+      "icon": "server",
+      "x": 200,
+      "y": 640,
+      "label": "Orders API",
+      "col": "cyan"
+     },
+     {
+      "id": "q",
+      "icon": "queue",
+      "x": 540,
+      "y": 640,
+      "label": "Queue",
+      "col": "blue"
+     },
+     {
+      "id": "w",
+      "icon": "worker",
+      "x": 880,
+      "y": 640,
+      "label": "Worker",
+      "col": "amber"
+     },
+     {
+      "id": "b",
+      "icon": "inbox",
+      "x": 540,
+      "y": 1020,
+      "label": "Orders waiting",
+      "col": "gray",
+      "lab": "right",
+      "cue": "unstick"
+     }
+    ],
+    "edges": [
+     {
+      "a": "p",
+      "b": "q",
+      "flow": 1,
+      "col": "cyan",
+      "packet": "mail"
+     },
+     {
+      "a": "q",
+      "b": "w",
+      "flow": 1,
+      "col": "red",
+      "packet": "bug"
+     },
+     {
+      "a": "w",
+      "b": "q",
+      "flow_type": "retry",
+      "flow": 1,
+      "col": "red",
+      "packet": "bug",
+      "cue": "retries"
+     }
+    ],
+    "events": [
+     {
+      "type": "fail",
+      "node": "w",
+      "style": "down",
+      "cue": "poison"
+     },
+     {
+      "type": "stamp",
+      "x": 300,
+      "y": 1240,
+      "text": "STUCK",
+      "cue": "forever"
+     }
+    ]
+   }
+  },
+  {
+   "narration": "The common wrong answer: no dead letter queue, just keep retrying until it works.",
+   "ig": {
+    "kind": "card",
+    "n": 1,
+    "of": 2,
+    "kicker": "COMMON WRONG ANSWER",
+    "head": "Retry until it works",
+    "sub": "a poison message never works",
+    "icon": "warning",
+    "col": "red",
+    "grad": "fire"
+   }
+  },
+  {
+   "narration": "But a poison message never works. It has a bad field, so the worker crashes, the message goes back to the front, and in an ordered queue everything behind it waits.",
+   "ig": {
+    "kind": "diagram",
+    "state": "bad",
+    "tag": "01 \u00b7 WRONG ANSWER",
+    "head": "Crash, requeue, repeat",
+    "nodes": [
+     {
+      "id": "q",
+      "icon": "queue",
+      "x": 260,
+      "y": 640,
+      "label": "Queue",
+      "col": "blue"
+     },
+     {
+      "id": "w",
+      "icon": "worker",
+      "x": 820,
+      "y": 640,
+      "label": "Worker",
+      "col": "amber",
+      "cue": "worker"
+     },
+     {
+      "id": "m",
+      "icon": "bug",
+      "x": 540,
+      "y": 880,
+      "label": "Bad field",
+      "sub": "qty: \"ten\"",
+      "col": "red",
+      "lab": "right",
+      "cue": "bad field"
+     },
+     {
+      "id": "o",
+      "icon": "inbox",
+      "x": 260,
+      "y": 1110,
+      "label": "Orders behind it",
+      "col": "gray",
+      "cue": "ordered"
+     }
+    ],
+    "edges": [
+     {
+      "a": "q",
+      "b": "w",
+      "flow": 1,
+      "col": "red",
+      "packet": "bug"
+     },
+     {
+      "a": "w",
+      "b": "q",
+      "flow_type": "retry",
+      "flow": 1,
+      "col": "red",
+      "packet": "bug",
+      "cue": "back to the front"
+     }
+    ],
+    "events": [
+     {
+      "type": "chip",
+      "x": 540,
+      "y": 500,
+      "text": "requeue: true",
+      "col": "red",
+      "cue": "never works",
+      "mono": true
+     },
+     {
+      "type": "fail",
+      "node": "w",
+      "style": "down",
+      "cue": "crashes"
+     },
+     {
+      "type": "xmark",
+      "node": "w",
+      "cue": "message goes"
+     },
+     {
+      "type": "waiting",
+      "nodes": [
+       "o"
+      ],
+      "cue": "everything",
+      "text": "waiting"
+     },
+     {
+      "type": "stamp",
+      "x": 640,
+      "y": 1250,
+      "text": "QUEUE STALLED",
+      "cue": "waits"
+     }
+    ]
+   }
+  },
+  {
+   "narration": "The right answer: cap the retries, then dead-letter it.",
+   "ig": {
+    "kind": "card",
+    "n": 2,
+    "of": 2,
+    "kicker": "THE RIGHT ANSWER",
+    "head": "Cap retries, then dead-letter",
+    "sub": "park it, keep the line moving",
+    "icon": "inbox",
+    "col": "green",
+    "grad": "fresh"
+   }
+  },
+  {
+   "narration": "Set a max receive count, say five. After five failed tries, the broker moves it to a dead letter queue. The main queue keeps flowing, and an alert tells you to inspect, fix, and redrive it.",
+   "ig": {
+    "kind": "diagram",
+    "state": "good",
+    "tag": "02 \u00b7 RIGHT ANSWER",
+    "head": "Park the poison, keep flowing",
+    "nodes": [
+     {
+      "id": "q",
+      "icon": "queue",
+      "x": 200,
+      "y": 700,
+      "label": "Queue",
+      "col": "blue"
+     },
+     {
+      "id": "w",
+      "icon": "worker",
+      "x": 540,
+      "y": 700,
+      "label": "Worker",
+      "col": "green"
+     },
+     {
+      "id": "d",
+      "icon": "db",
+      "x": 880,
+      "y": 700,
+      "label": "Orders saved",
+      "col": "green",
+      "cue": "keeps flowing"
+     },
+     {
+      "id": "l",
+      "icon": "inbox",
+      "x": 270,
+      "y": 1070,
+      "label": "Dead-letter queue",
+      "col": "amber",
+      "cue": "dead letter"
+     },
+     {
+      "id": "a",
+      "icon": "bell",
+      "x": 620,
+      "y": 1070,
+      "label": "Alert",
+      "sub": "inspect, fix, redrive",
+      "col": "cyan",
+      "lab": "right",
+      "cue": "alert"
+     }
+    ],
+    "edges": [
+     {
+      "a": "q",
+      "b": "w",
+      "flow": 1,
+      "col": "green",
+      "packet": "mail"
+     },
+     {
+      "a": "w",
+      "b": "d",
+      "flow": 1,
+      "col": "green",
+      "cue": "keeps flowing"
+     },
+     {
+      "a": "q",
+      "b": "l",
+      "flow": 0,
+      "col": "amber",
+      "packet": "bug",
+      "seq": [
+       [
+        "moves",
+        0.9,
+        "amber"
+       ]
+      ]
+     },
+     {
+      "a": "l",
+      "b": "a",
+      "flow": 0,
+      "col": "cyan",
+      "cue": "alert"
+     }
+    ],
+    "events": [
+     {
+      "type": "chip",
+      "x": 540,
+      "y": 880,
+      "text": "maxReceiveCount: 5",
+      "col": "green",
+      "cue": "max receive",
+      "mono": true
+     },
+     {
+      "type": "counter",
+      "node": "w",
+      "prefix": "tries ",
+      "steps": [
+       [
+        "say five",
+        1
+       ],
+       [
+        "After",
+        3
+       ],
+       [
+        "failed",
+        5
+       ]
+      ]
+     },
+     {
+      "type": "check",
+      "node": "l",
+      "cue": "moves"
+     },
+     {
+      "type": "check",
+      "node": "d",
+      "cue": "main queue"
+     },
+     {
+      "type": "check",
+      "node": "a",
+      "cue": "redrive"
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Cheat sheet: retries need a limit, failures need a dead letter queue, and that queue needs an alert. Cap retries, then dead-letter and alert. How would you answer?",
+   "ig": {
+    "kind": "recap",
+    "head": "Poison messages, fixed",
+    "sub": "never let one message block the line",
+    "items": [
+     {
+      "n": 1,
+      "bad": "Retry forever",
+      "fix": "Max receive count",
+      "icon": "clock",
+      "col": "amber",
+      "cue": "limit"
+     },
+     {
+      "n": 2,
+      "bad": "Requeue to the front",
+      "fix": "Dead-letter queue",
+      "icon": "inbox",
+      "col": "green",
+      "cue": "failures"
+     },
+     {
+      "n": 3,
+      "bad": "Fail in silence",
+      "fix": "Alert, fix, redrive",
+      "icon": "bell",
+      "col": "cyan",
+      "cue": "that queue"
+     }
+    ],
+    "foot": {
+     "text": "5 tries, then park it",
+     "col": "green",
+     "cue": "Cap"
+    }
+   }
+  }
+ ]
+}

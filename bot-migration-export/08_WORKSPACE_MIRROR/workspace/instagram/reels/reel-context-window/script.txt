@@ -1,0 +1,8 @@
+Just get a bigger context window — that fixes everything, right? Wrong.
+Context window — here's what it actually is.
+You'll learn the token budget that fits in one model call — and why bigger isn't free.
+Prompt, chat history, and output all share one window.
+Overflow the window — the model truncates or forgets the oldest parts.
+Cost and latency grow as the window grows — bigger isn't free.
+Smart retrieval like RAG beats stuffing everything into the prompt.
+Follow Bytecodemedia for more AI foundations.

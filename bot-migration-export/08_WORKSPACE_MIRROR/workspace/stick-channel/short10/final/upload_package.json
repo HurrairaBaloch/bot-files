@@ -1,0 +1,52 @@
+{
+  "channel": "MindStick Animated (@mindstickanimated) only",
+  "channel_id": "UCOMMY4iwu4Mteb-V9QttaJA",
+  "scheduled_for": "2026-12-08T12:00:00+05:00",
+  "video": "/workspace/stick-channel/short10/final/mindstick_short10_try_another_way.mp4",
+  "sha256": "8fd1fe7b7957225d7649d5adcc4042fa0756fb5e99f7da573cc9561dd2028df8",
+  "title": "Stop Pushing. Try Another Way. #shorts",
+  "description": "The door won't open, so he pushes harder. Three shoves, nothing. Then he looks closer: the sign says PULL.\nThe door was never locked. Harder isn't always better. Try another way.\n\nMusic: Hitman by Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttp://creativecommons.org/licenses/by/4.0/\n\n#shorts #motivation #mindset #selfimprovement #stickman",
+  "tags": [
+    "try another way",
+    "stop pushing",
+    "the door won't open",
+    "push or pull",
+    "work smarter not harder",
+    "change your approach",
+    "feeling stuck",
+    "harder isn't always better",
+    "problem solving mindset",
+    "keep going",
+    "motivation",
+    "mindset",
+    "self improvement",
+    "stickman animation",
+    "stick figure animation",
+    "stick figure story",
+    "motivational shorts",
+    "animated motivation",
+    "never give up",
+    "MindStick Animated"
+  ],
+  "settings": {
+    "visibility": "Public",
+    "made_for_kids": false,
+    "category": "Education",
+    "license": "Standard YouTube License",
+    "language": "English"
+  },
+  "pinned_comment": "What door have you been pushing too hard on? Sometimes the answer is just: pull.",
+  "music": {
+    "track": "Hitman",
+    "artist": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0 (attribution required, included in description)",
+    "source_file": "/workspace/stick-channel/music/KevinMacLeod_Hitman.mp3",
+    "excerpt": "52.0s-78.0s"
+  },
+  "thumbnails": [
+    "final/thumb_1080x1920.jpg",
+    "final/thumb_1280x720.jpg"
+  ],
+  "thumbnail_note": "FINAL. Posted titles and thumbnails are never changed (standing rule, Waqas 2026-12-02), so get these right before upload. A custom thumbnail needs phone verification (not enabled). If it is still not enabled at upload, skip it and keep the default. Wording matches the on-screen hook (THE DOOR WON'T OPEN.) and the recap (TRY ANOTHER WAY.), with DOOR and WAY gold as in the video.",
+  "notes": "Candidate render for the 2026-12-08 12:00 PKT slot. Music: Kevin MacLeod 'Hitman' (CC BY 4.0) excerpt + numpy SFX (scripts/build_short10_audio.py). No voiceover. Do not upload until Waqas confirms after tech expert QC/APPROVE of this exact sha256. No APPROVE.json or WAQAS_GO.json has been written."
+}

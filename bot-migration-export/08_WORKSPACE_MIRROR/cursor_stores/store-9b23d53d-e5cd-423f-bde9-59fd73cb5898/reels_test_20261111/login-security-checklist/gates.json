@@ -1,0 +1,110 @@
+{
+ "format_1080x1920_60fps": {
+  "pass": true,
+  "info": "1080x1920 60.0fps"
+ },
+ "duration_60_90": {
+  "pass": true,
+  "info": "74.40s"
+ },
+ "safe_zone_x40_940_y285_1635": {
+  "pass": true,
+  "info": "max_outside_px=0 fail_frames=[] samples=160"
+ },
+ "end_card_logo_subscribe": {
+  "pass": true,
+  "info": "content ends 72.51s, video 74.40s, grab out/end_card.png"
+ },
+ "voice_starts_0s": {
+  "pass": true,
+  "info": "first word \"Don't\" at 0.01s"
+ },
+ "voice_wps_2.2_2.8": {
+  "pass": true,
+  "info": "159 words / 71.57s voice span = 2.22 wps"
+ },
+ "items_25_each_2_to_3s": {
+  "pass": true,
+  "info": "n=25 min=2.0 max=2.96"
+ },
+ "layout_change_every_4s": {
+  "pass": true,
+  "info": "longest stretch without a layout/typography change=2.25s from 66.25s (pixel steps in safe box, 4fps)"
+ },
+ "no_hard_cuts_body_scene_0.3": {
+  "pass": true,
+  "info": "body cuts=[] (end-card entry cuts=[])"
+ },
+ "one_typography_system_headline_cap_70_90": {
+  "pass": true,
+  "info": "cap height 76-76px (font 104 Inter Black), second caption tracks=0, samples=81"
+ },
+ "headline_max_2_lines_in_safe_no_overlap": {
+  "pass": true,
+  "info": "max lines=2 inside_safe=True headline/prop overlaps at frames=[]"
+ },
+ "prop_dom_in_safe": {
+  "pass": true,
+  "info": "frames with prop DOM outside safe=[]"
+ },
+ "hero_45pct_by_1s": {
+  "pass": true,
+  "info": "hero (database) width at 1.0s=560px = 51.9% of frame"
+ },
+ "counter_n_of_25_in_safe": {
+  "pass": true,
+  "info": "counter box {'x': 60, 'y': 1474, 'w': 256, 'h': 124}"
+ },
+ "frame0_hook_complete": {
+  "pass": true,
+  "info": "frame 0 headline words=4 lines=2, hero+payoff chip '25 checks before you ship'; see out/frame0_180.png"
+ },
+ "loudness_-14_LUFS": {
+  "pass": true,
+  "info": "I=-14.0 LUFS TP=-1.4 dBFS"
+ },
+ "theme_deltaE_vs_prev_reels": {
+  "pass": true,
+  "info": "bg sampled #F4F0E8; {'career-orchid': {'bg': 26.5, 'accent': 134.3}, 'java-rust': {'bg': 77.2, 'accent': 66.0}}"
+ },
+ "tech_spelling": {
+  "pass": true,
+  "info": "clean"
+ },
+ "no_comment_word_card": {
+  "pass": true,
+  "info": "no \"Comment WORD\" text in headlines/props (only \"injected into a comment\" XSS label)"
+ },
+ "code_text_min_48px": {
+  "pass": true,
+  "info": "monospace sizes used=[48, 50, 52, 54, 56, 58, 60]"
+ },
+ "disclaimer_on_screen": {
+  "pass": true,
+  "info": "final 25-item list (outro, from +3.0s)"
+ },
+ "fix1_hook_le_3s_payoff_frame0": {
+  "pass": true,
+  "info": "item 1 starts at 2.984s (hook 2.98s); frame-0 payoff chip '25 checks before you ship' bbox={'x': 120, 'y': 1358, 'w': 740, 'h': 92}"
+ },
+ "fix2_i21_headline_on_voice": {
+  "pass": true,
+  "info": "i21 first headline word 'Secrets' revealed -0.001s vs measured voice onset"
+ },
+ "fix3_hero_card_50_70pct_every_beat": {
+  "pass": true,
+  "info": "hero card width 51.9-68.5% of 1080 over 27 beats (hook DB 560px, cards 740px)"
+ },
+ "fix3_band_1300_1450_filled": {
+  "pass": true,
+  "info": "prop content bottom y=1450-1450; band non-bg pixel coverage min 5.0% (i22), median 9.6%"
+ },
+ "fix4_prop_text_min_36px": {
+  "pass": true,
+  "info": "smallest in-prop text 36px ('alice@mail.com'); exception: 25-item final list rows 28px"
+ },
+ "fix5_acronym_timing_le_0.1s": {
+  "pass": true,
+  "info": "word seg reveal measured_onset delta: HTTPS i03 8.25 8.248 +0.002; HSTS i04 11.2 11.205 -0.005; HttpOnly i05 13.41 13.413 -0.003; SameSite: i07 18.68 18.683 -0.003; CSRF i18 45.22 45.216 +0.004; MFA i19 47.83 47.833 -0.003"
+ }
+}

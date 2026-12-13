@@ -1,0 +1,10 @@
+You type a URL and press enter.
+Can you name what happens next?
+Most people say: the browser asks, the server sends the page. Too thin.
+Think of mailing a letter. Look up the address, call ahead, agree on a secret code, then send it.
+The address lookup: example dot com goes to DNS, and comes back as an IP number.
+Calling ahead is the TCP handshake. The secret code is TLS, the S in https.
+Then the HTTP request goes out, the server replies, and the browser draws the page.
+That's five. The other four, in the order interviewers want, are in the full video.
+Comment one word: which stop surprised you?
+Full nine stop breakdown on our YouTube: ByteCode Media.

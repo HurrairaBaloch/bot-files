@@ -1,0 +1,39 @@
+{
+ "date": "2026-11-03",
+ "status": "APPROVED",
+ "proposed_at": "2026-11-02 18:15 PKT",
+ "proposed_to": "tech expert",
+ "slots": {
+  "ig_10:00": {
+   "type": "AI/LLM software explainer ({Tech} in Plain English)",
+   "bank_rank": 12,
+   "requested_by": "tech expert (PINNED via ByteCode YouTube, 2026-11-02 17:08 PKT)",
+   "title": "Hugging Face in plain English: where AI models live and how you grab one",
+   "line": "Running scenario of a dev who needs a sentiment model: the Hub holds models, datasets and Spaces (demo apps); a model card says what it does; the transformers pipeline loads it in about 3 lines. Model counts only as read live on huggingface.co at build time. YT will repost as a Short with Related video = How ChatGPT Works (52Esovl-QW4).",
+   "dup_check": "clear (checked 309 past Reel/Short items + rotation-log + PUBLISHED); no Hugging Face/transformers Reel or Short. Nearest are the LLM concept Reels (what is an LLM, tokens, temperature, API bill); this is the model hub/tool, not how LLMs work.",
+   "approved": true,
+   "status": "APPROVED",
+   "approved_by": "tech expert",
+   "approved_at": "2026-11-02 18:14 PKT",
+   "theme_pref": "ai-purple (else security-navy; never network-teal/hardware-copper)"
+  },
+  "fb_10:30": {
+   "type": "Career / beginner pick (Type 1 or 2)",
+   "bank_rank": 30,
+   "title": "The tech jobs growing fastest right now (and the skill behind each)",
+   "line": "Easy 'Type 1 or 2' pick (which grows faster: 1 software developer or 2 information security analyst?), then the reveal with projected 10-year growth for software developers, information security analysts and data scientists, using only the exact % shown in the US BLS Occupational Outlook Handbook at build time.",
+   "dup_check": "clear (checked 309 past Reel/Short items + rotation-log + PUBLISHED); no job-growth Reel or Short. Flag: 10-29 'skills that get you hired faster' and 10-30 junior/mid/senior are career too, but this is about which roles are growing (BLS data), not skills or levels.",
+   "approved": true,
+   "status": "APPROVED",
+   "approved_by": "tech expert",
+   "approved_at": "2026-11-02 18:14 PKT",
+   "theme_pref": "career-amber (else another passing theme)"
+  }
+ },
+ "skipped": {
+  "13-28": "previously judged not FB-suited; #12 pinned to IG; #29 used 11-02 FB",
+  "backup_fb": "#35 Is your password already leaked? (security) or #31 one language deeply vs five"
+ },
+ "approved_by": "tech expert",
+ "approved_at": "2026-11-02 18:14 PKT"
+}

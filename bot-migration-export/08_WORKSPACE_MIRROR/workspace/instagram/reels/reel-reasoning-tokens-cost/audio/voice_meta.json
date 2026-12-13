@@ -1,0 +1,29 @@
+{
+ "engine": "kokoro-onnx (Kokoro-82M v1.0)",
+ "voice": "af_heart",
+ "speed": 0.82,
+ "texts": [
+  "You turn on thinking mode, and your AI bill climbs while the answer looks the same. What are you paying for?",
+  "The mistake: high reasoning effort on every single request.",
+  "Reasoning models think before they answer. Those thinking tokens never appear in the reply, but they are billed as output tokens. In this docs example, only one hundred sixty two tokens were the answer you read.",
+  "The fix: route each request by how hard it is.",
+  "Simple prompts get low effort, or no thinking at all. Hard problems get high effort. Then cap output tokens, and watch reasoning tokens in your usage logs.",
+  "Cheat sheet: route by difficulty, read your reasoning tokens, and set an output cap. Low effort for simple tasks, high for hard ones. Now look at that bill again."
+ ],
+ "files": [
+  "scene_00.wav",
+  "scene_01.wav",
+  "scene_02.wav",
+  "scene_03.wav",
+  "scene_04.wav",
+  "scene_05.wav"
+ ],
+ "durations": [
+  7.1,
+  4.2,
+  15.57,
+  3.27,
+  11.41,
+  11.57
+ ]
+}

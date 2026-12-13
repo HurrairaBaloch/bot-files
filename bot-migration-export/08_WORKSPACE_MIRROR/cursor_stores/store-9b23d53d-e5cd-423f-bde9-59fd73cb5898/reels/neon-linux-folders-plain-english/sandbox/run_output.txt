@@ -1,0 +1,46 @@
+$ cd /settings
+bash: line 1: cd: /settings: No such file or directory
+$ ls -d /bin /etc /home /var /tmp
+/bin
+/etc
+/home
+/tmp
+/var
+$ ls /
+bin
+boot
+cursor
+dev
+etc
+exec-daemon
+home
+lib
+lib64
+media
+mnt
+node_modules
+opt
+pod-daemon
+proc
+root
+run
+sbin
+srv
+sys
+tini
+tmp
+usr
+var
+workspace
+$ cd /etc && pwd
+/etc
+$ ls -d /var/log
+/var/log
+$ ls /bin | grep -x -e ls -e cp -e mv
+cp
+ls
+mv
+$ ls -d /etc/hostname /etc/passwd
+/etc/hostname
+/etc/passwd
+GNU bash, version 5.2.37(1)-release (x86_64-pc-linux-gnu)

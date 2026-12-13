@@ -1,0 +1,6 @@
+{
+  "mean_absolute_rgb_difference": 0.0,
+  "max_channel_difference": 0,
+  "same_pixel_fraction": 1.0,
+  "note": "Frame-0 authored text/layout/body retained; tiny decoded pixel differences may arise from re-encoding."
+}

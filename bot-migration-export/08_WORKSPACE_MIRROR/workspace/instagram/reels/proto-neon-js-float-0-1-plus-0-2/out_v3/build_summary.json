@@ -1,0 +1,65 @@
+{
+ "format": "neon_motion",
+ "builder": "v4/formats/neon_build.py",
+ "spec": "/workspace/instagram/reels/proto-neon-js-float-0-1-plus-0-2/spec_v3.json",
+ "voice": "af_heart",
+ "speed": 0.85,
+ "palette": "neon_a",
+ "music": "lofi_chill_86bpm.wav",
+ "opener": "flow_converge",
+ "layout": "heading_diagram_result",
+ "first_frame": {
+  "text": "0.1 + 0.2 NOT 0.3 in JavaScript",
+  "kicker": "JAVASCRIPT",
+  "sub": "0.1 + 0.2 === 0.3 -> false",
+  "sub_at": 1.3,
+  "kind": "title",
+  "text_at": null
+ },
+ "segments": [
+  {
+   "id": "bug_hook",
+   "start": 0.15,
+   "end": 6.5
+  },
+  {
+   "id": "wrong",
+   "start": 6.85,
+   "end": 13.49
+  },
+  {
+   "id": "analogy",
+   "start": 13.84,
+   "end": 20.46
+  },
+  {
+   "id": "step1",
+   "start": 20.81,
+   "end": 32.33
+  },
+  {
+   "id": "fix",
+   "start": 32.68,
+   "end": 41.74
+  },
+  {
+   "id": "recap",
+   "start": 42.09,
+   "end": 49.21
+  }
+ ],
+ "duration": 50.16,
+ "supersample": 2,
+ "gates": {
+  "first_frame_check": "PASS",
+  "tech_spelling_check": "PASS",
+  "early_payoff_check": "PASS",
+  "empty_frame_check": [
+   "empty_frame: t=7.0s only 1.22% of body lit (< 2.0%)"
+  ],
+  "pacing_check": "PASS"
+ },
+ "gate_pass": false,
+ "variety_warns": [],
+ "sha256": "7d10b2fca1685827fdc744bd3bb7a059e457852e5c6edffdc0fa3a5a4a282b39"
+}

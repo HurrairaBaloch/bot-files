@@ -1,0 +1,17 @@
+Design patterns in plain English: the 5 you already use in real code.
+
+Singleton: one shared object, like your app config.
+Factory: ask for a payment and it builds the right class.
+Observer: one order event, every listener reacts (like subscriber notifications).
+Strategy: swap the algorithm (shipping price, map route) without touching the caller.
+Adapter: wrap an old interface (a legacy XML API) so it fits a new one.
+
+All five are in the 1994 "Gang of Four" book, Design Patterns: Elements of Reusable Object-Oriented Software, which catalogs 23 patterns.
+
+Watch next: Backend Finally Makes Sense: Every Layer in One Map: https://youtu.be/_VLi0aG-BO4
+
+Subscribe: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+#shorts #coding #programming #developer #softwareengineer #tech
+
+Which one did you use today? Comment.

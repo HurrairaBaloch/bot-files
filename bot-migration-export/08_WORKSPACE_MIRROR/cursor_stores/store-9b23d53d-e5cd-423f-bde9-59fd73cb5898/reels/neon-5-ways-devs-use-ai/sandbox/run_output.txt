@@ -1,0 +1,4 @@
+/\d{5}/.test("12345") -> true  /^\d{5}$/.test("12345") -> true
+/\d{5}/.test("123456") -> true  /^\d{5}$/.test("123456") -> false
+/\d{5}/.test("abc12345xyz") -> true  /^\d{5}$/.test("abc12345xyz") -> false
+v20.19.2

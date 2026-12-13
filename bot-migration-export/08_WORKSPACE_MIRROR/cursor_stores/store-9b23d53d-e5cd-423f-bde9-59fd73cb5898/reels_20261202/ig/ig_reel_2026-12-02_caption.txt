@@ -1,0 +1,13 @@
+How do 4 servers share 1 million requests? ⚖️
+
+A load balancer works like a helper at a supermarket door:
+1. It sends each request to a free server, like shoppers to lanes.
+2. Users only see one address, never the servers behind it.
+3. It picks a server with round robin or least connections.
+4. Health checks take broken servers out, then put them back in.
+
+Edge case: a user's login lives only on server 2? Comment how you'd fix it 👇
+
+Save this for your next interview.
+
+#bytecodemedia #coding #programming #developer #softwareengineer #tech #computerscience #systemdesign #loadbalancer #interviewprep

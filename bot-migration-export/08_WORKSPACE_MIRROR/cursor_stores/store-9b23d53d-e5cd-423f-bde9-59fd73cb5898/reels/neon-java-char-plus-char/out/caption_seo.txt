@@ -1,0 +1,17 @@
+Why does Java print 195 when you add 'a' + 'b'? 🤯
+
+Here's what's going on: single quotes make a char, and a char is really a number under the hood. 'a' is 97, 'b' is 98, so + does maths and you get 195. Java reads left to right, so 'a' + 'b' + "c" prints 195c.
+
+The fix: start with a String.
+System.out.println("" + 'a' + 'b'); // ab
+(or just use "ab" in double quotes)
+
+Single quotes are chars. Chars are numbers. Start with a String.
+
+Send this to a friend prepping for a Java interview.
+
+Your turn: what does 'x' + 'y' print? Comment the number 👇
+
+#coding #programming #developer #softwareengineer #tech
+
+Full deep dive on YouTube: https://youtu.be/NS1a8GLcyao

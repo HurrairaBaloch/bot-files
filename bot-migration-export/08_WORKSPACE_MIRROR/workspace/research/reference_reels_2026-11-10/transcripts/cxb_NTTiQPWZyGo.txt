@@ -1,0 +1,10 @@
+[  0.00-  5.84] Jev explained in plain English, most AI models like chat GPT and Claude are built to generate
+[  5.84- 10.60] text. But what if your software doesn't need text at all? What if it just needs a decision?
+[ 10.92- 16.74] That's the idea behind Jev, a new AI model from type safe AI, instead of generating a paragraph
+[ 16.74- 21.84] and then making your code parse that response. Jev takes your application state and structured
+[ 21.84- 26.52] questions, then returns type decisions with probabilities and confidence. So your software
+[ 26.52- 31.64] can ask things like which tool to call, whether to retry, or whether a request should go to a human.
+[ 32.02- 36.82] The interesting part is that Jev can evaluate multiple questions in parallel and type safe
+[ 36.82- 43.32] reports response times as low as 70 milliseconds. It's not trying to replace GPT or Claude, it's
+[ 43.42- 48.80] designed for the decisions happening around them. Basically, LLMs generate language, Jev
+[ 48.80- 50.44] is built to generate decisions.

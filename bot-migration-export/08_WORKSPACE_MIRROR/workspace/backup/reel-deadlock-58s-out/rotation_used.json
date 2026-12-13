@@ -1,0 +1,17 @@
+{
+ "format": "whiteboard",
+ "style": "whiteboard",
+ "voice": "af_heart",
+ "rate": "kokoro speed 0.82",
+ "music": "marimba_bounce_100bpm",
+ "sfx_set": "paper",
+ "cover_style": "whiteboard_grid",
+ "variant": "grid",
+ "font_pair": "marker_board",
+ "previous": {
+  "format": "meme",
+  "music": "bcm_upbeat_loop_112bpm",
+  "sfx_set": "gameshow",
+  "cover_style": "meme_yellow"
+ }
+}

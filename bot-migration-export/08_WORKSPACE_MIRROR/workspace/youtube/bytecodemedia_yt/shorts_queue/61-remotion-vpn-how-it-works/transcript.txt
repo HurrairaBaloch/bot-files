@@ -1,0 +1,7 @@
+You turned on a VPN, and ads still know you. Why?
+A VPN does not make you anonymous. Here is what it really does.
+It wraps your traffic in an encrypted tunnel, from your phone to the VPN server.
+Your Wi-Fi and internet provider see scrambled data going to one server, not the sites you visit.
+Websites see the VPN server's IP address, not your home IP address.
+But it can't hide your logins, your cookies, or your browser fingerprint. And the VPN company can see where your traffic goes.
+So a VPN hides your address, not you. That's why ads still know you.

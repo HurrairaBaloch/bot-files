@@ -1,0 +1,5 @@
+Sources / verification (2026-10-29):
+- Code run on the box (sandbox/demo.sh -> sandbox/run_output.txt, curl 8.14.1, nothing listening on :3000 = what another laptop sees): curl http://localhost:3000 -> "curl: (7) Failed to connect to localhost port 3000 after 0 ms: Could not connect to server" (exit 7); curl -sI https://example.com -> "HTTP/2 200".
+- localhost = the loopback name for the machine you are on (RFC 6761 s6.3 reserves "localhost" for loopback), so a localhost link on a resume cannot open on anyone else's computer.
+- "100 applications, 0 replies" is the hypothetical pain hook from the approved build notes, not a statistic. No hiring, salary or survey numbers on screen or in the caption, so no Stack Overflow survey / BLS citation needed. The 6 skills are the approved topic list (Git, SQL, one cloud, debugging, testing, shipping a deployed project); the verdict is labelled as an opinion ("My verdict").
+- Cloud names: AWS, Microsoft Azure, Google Cloud (GCP).

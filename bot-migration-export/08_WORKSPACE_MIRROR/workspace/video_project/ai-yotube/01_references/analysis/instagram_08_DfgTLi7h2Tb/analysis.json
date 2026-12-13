@@ -1,0 +1,28 @@
+{
+  "file": "01_references\\instagram\\08_DfgTLi7h2Tb.mp4",
+  "duration_s": 90.01,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "video_codec": "vp9",
+  "audio_codec": "aac",
+  "size_mb": 10.44,
+  "meta": {
+    "title": "Video by app.engineering",
+    "description": "How your phone knows which floor you are on?",
+    "uploader": "App Engineering",
+    "channel": "app.engineering",
+    "view_count": null,
+    "like_count": 613,
+    "tags": null,
+    "webpage_url": "https://www.instagram.com/reel/DfgTLi7h2Tb/"
+  },
+  "transcript": {
+    "language": "en",
+    "words": 261,
+    "segments": 32
+  },
+  "scene_count": 0,
+  "avg_shot_len_s": 90.01,
+  "scenes": []
+}

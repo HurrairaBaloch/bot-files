@@ -1,0 +1,16 @@
+CLAUDE.md is the file that makes AI coding agents remember your repo. Prompting harder will not do it.
+
+Every Claude Code session starts with a fresh context window.
+Put build commands, folder layout, and hard don'ts in a CLAUDE.md file at the project root. Claude reads it at session start.
+No CLAUDE.md? Claude Code can load AGENTS.md instead, so a repo already set up for other coding agents still works.
+Write rules that are short and concrete: always use pnpm, run tests before commit, never push straight to main.
+
+Source: Anthropic Claude Code docs, How Claude remembers your project: https://code.claude.com/docs/en/memory
+
+Watch next: How ChatGPT Actually Works (It Finally Makes Sense): https://youtu.be/52Esovl-QW4
+
+Subscribe: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+#shorts #coding #programming #developer #softwareengineer #tech
+
+Which rule would you add first? Comment it.

@@ -1,0 +1,44 @@
+[
+ {
+  "id": "hook",
+  "text": "Your server won't start. Address already in use. Don't reboot."
+ },
+ {
+  "id": "why",
+  "text": "Another program is already listening on that port. One command finds it."
+ },
+ {
+  "id": "cmd",
+  "text": "Run sudo ss -ltnp, filtered to port 80.",
+  "tts": "Run soo-doo S S, dash L T N P, filtered to port 80."
+ },
+ {
+  "id": "flags",
+  "text": "L means listening, T means TCP, N keeps port numbers, and P shows the process.",
+  "tts": "L means listening, T means T C P, N keeps port numbers, and P shows the process."
+ },
+ {
+  "id": "sudo",
+  "text": "Why sudo? Without root, it only shows your own processes. Other users' stay hidden.",
+  "tts": "Why soo-doo? Without root, it only shows your own processes. Other users' stay hidden."
+ },
+ {
+  "id": "found",
+  "text": "There it is: apache2 is holding port 80.",
+  "tts": "There it is: Apache 2 is holding port 80."
+ },
+ {
+  "id": "fix",
+  "text": "Fix it: stop that service with sudo systemctl stop apache2, or move your app to another port.",
+  "tts": "Fix it: stop that service with soo-doo system-control stop Apache 2, or move your app to another port."
+ },
+ {
+  "id": "lsof",
+  "text": "No ss? sudo lsof -i :80 works too.",
+  "tts": "No S S? Soo-doo L-S-O-F, dash i, colon 80, works too."
+ },
+ {
+  "id": "verdict",
+  "text": "Port in use means someone is already listening. Find them first. Ever hit this? Yes or no?"
+ }
+]

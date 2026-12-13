@@ -1,0 +1,12 @@
+{
+  "video": "/workspace/stick-channel/short07/final/mindstick_short07_whats_holding_you_back.mp4",
+  "sha256": "9a49c8f9fd112bd4f498e6f8e667570979b60a8cb30d3f48cfd3bf6e13d033de",
+  "title": "The Rope Was Never Strong #shorts",
+  "score": 86,
+  "decision": "approve",
+  "reviewer": "tech expert",
+  "reviewed_at": "2026-12-04T18:55:00+05:00",
+  "slot": "2026-12-05 12:00 PKT (Waqas 2026-12-04 14:29 PKT); posting still needs Waqas's go-ahead in stick Channel's own chat",
+  "qc": "/workspace/qc_mindstick_short07/QC_NOTES.md",
+  "notes": "Post as-is. Any rebuild voids this approval. Never change title or thumbnail after posting. Tech: sha match, 45.0s, -14.0 LUFS, -4.3 dBTP, no freeze/black/silence, safe zones clean. Short #06 fixes landed (action from frame 0, tucked kneel, bent elbows, motion to the end, gold key words); verified 18.5-20.5s frames myself. Future fixes: give each rope yank a real stumble/recoil (legs currently keep walking while he slides back at ~2s/6s/11s); add breathing or a slow droop during the 13-17s slump; make ROPE gold in the hook subtitle and THREAD gold on the thumbnail to match."
+}

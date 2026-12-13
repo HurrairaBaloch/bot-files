@@ -1,0 +1,9 @@
+Your signup report just lost 2 users to one count query. Why?
+Run it: count star says 5. Count of email says 3.
+Like a class register. Count the students: 5. Count the phone numbers written down: only 3.
+Count star counts rows. Every row, even when a column is empty.
+Count of a column counts values that are not null. Two emails are null, so they're skipped.
+The fix: count users with count star. Need the missing emails? Star minus email gives 2.
+Star counts every row. A column skips the nulls.
+Send this to whoever builds your dashboards. One word: star, or column?
+Still counting a column for users?

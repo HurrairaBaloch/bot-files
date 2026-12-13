@@ -1,0 +1,55 @@
+[
+ {
+  "id": "hook",
+  "text": "This cloud command failed over one word.",
+  "tts": "This cloud command failed over one word."
+ },
+ {
+  "id": "tryit",
+  "text": "AWS calls a server EC2. Azure calls it a Virtual Machine.",
+  "tts": "A W S calls a server E C two. Azure calls it a virtual machine."
+ },
+ {
+  "id": "analogy",
+  "text": "Like two phone brands: different names, same calls and photos."
+ },
+ {
+  "id": "d1",
+  "text": "One: servers. EC2 versus Azure Virtual Machines.",
+  "tts": "One: servers. E C two, versus Azure Virtual Machines."
+ },
+ {
+  "id": "d2",
+  "text": "Two: file storage. S3 versus Azure Blob Storage.",
+  "tts": "Two: file storage. S three, versus Azure Blob Storage."
+ },
+ {
+  "id": "q",
+  "text": "Quick vote: type 1 for AWS, or 2 for Azure.",
+  "tts": "Quick vote. Type one for A W S, or two for Azure."
+ },
+ {
+  "id": "d3",
+  "text": "Three: code without servers. Lambda versus Azure Functions.",
+  "tts": "Three: code without servers. Lambda, versus Azure Functions."
+ },
+ {
+  "id": "wins",
+  "text": "AWS wins if local jobs want it. Azure wins at Microsoft shops.",
+  "tts": "A W S wins if local jobs want it. Azure wins at Microsoft shops."
+ },
+ {
+  "id": "fix",
+  "text": "Learn one first. The ideas carry over.",
+  "tts": "Learn one first. The ideas carry over."
+ },
+ {
+  "id": "recap",
+  "text": "Servers, storage, serverless. Same ideas, different names."
+ },
+ {
+  "id": "cta",
+  "text": "So which first? Type 1 for AWS, or 2 for Azure.",
+  "tts": "So, which first? Type one for A W S, or two for Azure."
+ }
+]

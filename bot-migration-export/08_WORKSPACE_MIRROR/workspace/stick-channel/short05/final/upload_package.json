@@ -1,0 +1,45 @@
+{
+  "channel": "MindStick Animated (@mindstickanimated) only",
+  "channel_id": "UCOMMY4iwu4Mteb-V9QttaJA",
+  "scheduled_for": "2026-12-01T12:00:00+05:00",
+  "video": "/workspace/stick-channel/short05/final/mindstick_short05_the_load_was_the_problem.mp4",
+  "sha256": "9a8fdced79a46a4b0e1f069006f3b91f1f36a6529a3e8db2a3f0ee0ebb3ddeee",
+  "title": "The Load Was the Problem #shorts",
+  "description": "You're carrying too much. A stick figure walks a dark path under a huge bag, every step heavier than the last, and almost collapses. Then they look inside: five stones — YESTERDAY, WHAT IF, THEIR VOICE, MAYBE LATER, NOT ENOUGH. As each one hits the path, they stand a little taller. The empty bag is set down.\nYou were never too weak. The load was the problem. Put it down.\n\n#shorts #letgo #motivation #mindset #putitdown",
+  "tags": [
+    "the load was the problem",
+    "you're carrying too much",
+    "put it down",
+    "drop the weight",
+    "let it go",
+    "let go of the past",
+    "you were never too weak",
+    "motivation",
+    "mindset",
+    "self improvement",
+    "stickman animation",
+    "stick figure animation",
+    "stick figure story",
+    "motivational shorts",
+    "animated motivation",
+    "what you're carrying",
+    "emotional baggage",
+    "release the weight",
+    "don't carry it anymore",
+    "MindStick Animated"
+  ],
+  "settings": {
+    "visibility": "Public",
+    "made_for_kids": false,
+    "category": "Education",
+    "license": "Standard YouTube License",
+    "language": "English"
+  },
+  "pinned_comment": "You were never too weak. The load was the problem. Put it down.",
+  "thumbnails": [
+    "final/thumb_1080x1920.jpg",
+    "final/thumb_1280x720.jpg"
+  ],
+  "thumbnail_note": "Custom thumbnail needs phone verification (not enabled); skip at upload. Wording matches the on-screen hook (YOU'RE CARRYING TOO MUCH. / DROP THE WEIGHT.).",
+  "notes": "Candidate render. Fresh numpy score in scripts/build_short05_audio.py (C minor → Eb major lift, 88 BPM, not a reuse of #01–#04 stems). Do not upload until Waqas confirms after tech expert QC/APPROVE of this exact sha256. No APPROVE.json or WAQAS_GO.json has been written."
+}

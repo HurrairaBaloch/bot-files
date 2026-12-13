@@ -1,0 +1,47 @@
+1
+00:00:00,000 --> 00:00:02,866
+You installed Git, but git push fails.
+
+2
+00:00:02,866 --> 00:00:07,460
+New project, first push: Git says no push destination.
+
+3
+00:00:07,460 --> 00:00:10,476
+Because Git and GitHub are two different things.
+
+4
+00:00:10,476 --> 00:00:14,793
+Git is your phone's camera roll. GitHub is the cloud album.
+
+5
+00:00:14,793 --> 00:00:19,216
+Photos save on the phone first. Uploading is a separate step.
+
+6
+00:00:19,216 --> 00:00:23,171
+Quick question: which did you learn first, Git or GitHub?
+
+7
+00:00:23,171 --> 00:00:27,786
+One: Git tracks every change on your own computer, even offline.
+
+8
+00:00:27,786 --> 00:00:31,911
+Two: GitHub is a website that hosts a copy of your repo.
+
+9
+00:00:31,911 --> 00:00:36,505
+Three: a remote called origin links them. Push and pull sync.
+
+10
+00:00:36,505 --> 00:00:41,590
+Fix: add the remote, rename your branch to main, then push with dash u.
+
+11
+00:00:41,590 --> 00:00:46,184
+Git saves history. GitHub shares it. The remote connects them.
+
+12
+00:00:46,184 --> 00:00:50,266
+Git or GitHub, which came first for you? Comment one word.

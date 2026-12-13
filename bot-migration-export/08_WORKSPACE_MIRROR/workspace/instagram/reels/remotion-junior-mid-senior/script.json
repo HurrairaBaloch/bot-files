@@ -1,0 +1,42 @@
+[
+ {
+  "id": "hook",
+  "text": "Three years of coding, and still called junior?"
+ },
+ {
+  "id": "scope",
+  "text": "The title isn't about years. It's about scope."
+ },
+ {
+  "id": "j1",
+  "text": "A junior finishes a task someone else planned."
+ },
+ {
+  "id": "m1",
+  "text": "A mid-level dev owns a whole feature, start to finish."
+ },
+ {
+  "id": "s1",
+  "text": "A senior owns the problem, and decides what not to build."
+ },
+ {
+  "id": "j2",
+  "text": "In code review, a junior asks what's wrong."
+ },
+ {
+  "id": "m2",
+  "text": "A mid explains why it's wrong."
+ },
+ {
+  "id": "s2",
+  "text": "A senior fixes the pattern, so it stops happening."
+ },
+ {
+  "id": "s3",
+  "text": "And seniors say no to work that doesn't matter."
+ },
+ {
+  "id": "verdict",
+  "text": "So the jump isn't more code. It's more ownership. Own one thing end to end, and the title follows. Three years or not."
+ }
+]

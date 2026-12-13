@@ -1,0 +1,16 @@
+file                               dur  sr    F0med  F0std(st)  WER
+chatterbox_default.wav             15.3 24000    157    4.73   0.07
+chatterbox_ref_kokoro_lewis.wav    19.0 24000    119    4.03   0.04
+kokoro_af_heart.wav                19.6 24000    203    2.69   0.05
+kokoro_am_fenrir.wav               18.3 24000    133    4.35   0.04
+kokoro_am_michael.wav              22.1 24000    115    3.61   0.09
+kokoro_bf_emma.wav                 17.8 24000    181    2.17   0.09
+kokoro_blend_george_fenrir.wav     20.1 24000    138    3.93   0.07
+kokoro_bm_fable.wav                17.3 24000    108    4.84   0.13
+kokoro_bm_george.wav               20.8 24000    141    3.31   0.07
+kokoro_bm_lewis.wav                21.4 24000     89    3.59   0.02
+kokoro_bm_lewis_with_bed_DEMO.wav  24.0 48000     63    4.20   0.09
+piper_amy.wav                      22.6 22050    196    1.89   0.02
+piper_joe.wav                      18.1 22050     95    2.50   0.16
+piper_lessac.wav                   18.6 22050    201    4.56   0.07
+piper_ryan.wav                     16.5 22050    147    3.87   0.04

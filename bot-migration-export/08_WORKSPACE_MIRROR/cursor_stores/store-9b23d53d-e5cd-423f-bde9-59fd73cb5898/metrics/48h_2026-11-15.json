@@ -1,0 +1,8 @@
+{"reviewed_at":"2026-11-17 11:50 PKT","source":"IG grid counts only; FB Business Suite Insights>Content table only. No Reel played.",
+"ig_median_grid_views_recent12":186,"fb_median_views_last5":30,
+"reels":[
+{"platform":"instagram","date":"2026-11-15","slug":"hyperloglog","url":"https://www.instagram.com/bytecodemedia/reel/Dfv-uw3BZIX/","views":1472,"likes":18,"comments":0,"completion":null,"sends":null,"saves":null,"hold_3s":null,"skip_rate":null,"vs_median_views":7.9,"note":"Breakout, 2nd-best recent after Auto-INC vs UUIDv7 (1321)."},
+{"platform":"facebook","date":"2026-11-15","slug":"speculative-decoding","views":25,"viewers":24,"views_3s":7,"hold_3s":0.28,"watch_time":122977,"avg_play_s":5,"interactions":0,"shares":0,"comments":0,"vs_median_views":0.83,"note":"Weak distribution; hold ok. FB stopped Nov 16."}],
+"context":{"ig_grid":{"2026-11-17 whatsapp-e2ee":169,"2026-11-16 tail-latency":187,"2026-11-14 merkle-tree":185,"2026-11-13 lru-cache":332,"2026-11-12 token-bucket":235},"fb":{"kv-cache 11-16":27,"quantization 11-14":30,"wal 11-13":211,"bloom 11-12":69}},
+"diagnosis":"IG HLL 7.9x median: approximate-counting/surprising-trick topic worked. Other IG Reels cluster 170-330, so topic matters more than slot. FB speculative decoding 0.83x: AI-infra topic, no interactions.",
+"fix":"Favor surprising-trick / 'how X counts huge numbers' topics on IG; no FB cross-post flags (FB stopped)."}

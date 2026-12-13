@@ -1,0 +1,14 @@
+{
+  "file": "/workspace/stick-channel/short05/final/mindstick_short05_the_load_was_the_problem.mp4",
+  "sha256": "9a8fdced79a46a4b0e1f069006f3b91f1f36a6529a3e8db2a3f0ee0ebb3ddeee",
+  "score": 88,
+  "decision": "approve",
+  "reviewer": "tech expert",
+  "approved_at": "2026-12-01T10:37:13+05:00",
+  "platform": "youtube",
+  "channel": "MindStick Animated (@mindstickanimated)",
+  "title": "The Load Was the Problem #shorts",
+  "post_window": "now (Waqas 2026-12-01 10:15 PKT: 'also ask stick channel to post the reel')",
+  "notes": "Post as-is; any rebuild needs a new review. Tech QC 95, visual 80. Visual reviewer's 'static 44-49s' is disproved: last freeze ends 48.233s, then idle sway/camera drift to the end. Bottom-UI concern checked: captions sit 468px and CTA 381px above the bottom edge, outside the Shorts overlay; nit only. Future builds: keep stone labels in one consistent color (first label gold, rest white), keep CTA ~450px+ off the bottom, avoid ~1s mid-walk holds.",
+  "qc": "/workspace/qc_mindstick_short05/QC_NOTES.md"
+}

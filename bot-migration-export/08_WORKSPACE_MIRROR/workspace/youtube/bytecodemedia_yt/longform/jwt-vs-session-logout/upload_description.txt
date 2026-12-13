@@ -1,0 +1,26 @@
+JWT vs session logout, tested for real: I log out, replay the old JWT, and the server still answers 200 OK. The same test on an express-session route returns 401. This video is about stateless JWTs, the kind the server checks only by signature and expiry. Deleting the token on the client does not revoke a copy someone already has.
+
+You'll see a real Node.js + Express demo with real curl output, why logout can't revoke a stateless JWT, and 3 real fixes with their trade-offs: short-lived access tokens (5-15 min) with refresh token rotation revoked on the server at logout, a jti denylist in Redis, and a tokenVersion per user. Then when to pick sessions or JWTs.
+
+Chapters
+0:00 JWT logout bug: still 200 OK
+0:19 Session logout: 401 after destroy
+0:31 Stateless JWT: signature + exp only
+1:06 How a session is checked
+1:24 Why logout can't revoke a JWT
+2:07 Fix 1: short expiry + refresh token rotation
+3:22 Fix 2: jti denylist (real 401 after logout)
+3:52 Fix 3: tokenVersion per user
+4:13 Trade-offs and when to pick each
+5:16 Interview answer + recap
+5:54 Test your own logout
+
+Watch next:
+Database index: same query, 228ms to 0.08ms: https://youtu.be/sdnCkl7NwlM
+What happens when you type a URL: https://youtu.be/EQ4_VQ7Ktyc
+
+Subscribe for real bugs, real fixes: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+Follow ByteCode Media: Instagram https://www.instagram.com/bytecodemedia/ | Facebook https://www.facebook.com/profile.php?id=61594163806336
+
+#coding #programming #developer #softwareengineer #tech

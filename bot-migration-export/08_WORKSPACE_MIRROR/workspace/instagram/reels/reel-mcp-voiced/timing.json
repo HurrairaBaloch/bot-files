@@ -1,0 +1,58 @@
+[
+  {
+    "key": "hook",
+    "text": "MCP is not another agent framework.",
+    "file": "audio/hook.mp3",
+    "start": 0.0,
+    "end": 3.0,
+    "dur": 3.0
+  },
+  {
+    "key": "s1",
+    "text": "It's a standard way for an A I app to talk to tools.",
+    "file": "audio/s1.mp3",
+    "start": 3.0,
+    "end": 6.384,
+    "dur": 3.384
+  },
+  {
+    "key": "s2",
+    "text": "Think U S B C for models. One plug. Many tools.",
+    "file": "audio/s2.mp3",
+    "start": 6.384,
+    "end": 10.872,
+    "dur": 4.488
+  },
+  {
+    "key": "s3",
+    "text": "Your host connects through a client to an M C P server.",
+    "file": "audio/s3.mp3",
+    "start": 10.872,
+    "end": 14.736,
+    "dur": 3.864
+  },
+  {
+    "key": "s4",
+    "text": "That server exposes tools, resources, and prompts.",
+    "file": "audio/s4.mp3",
+    "start": 14.736,
+    "end": 19.008000000000003,
+    "dur": 4.272
+  },
+  {
+    "key": "s5",
+    "text": "Build the tool once. Any compatible client can call it.",
+    "file": "audio/s5.mp3",
+    "start": 19.008000000000003,
+    "end": 22.776000000000003,
+    "dur": 3.768
+  },
+  {
+    "key": "end",
+    "text": "Takeaway: M C P standardizes tool access. Stop rewriting integrations.",
+    "file": "audio/end.mp3",
+    "start": 22.776000000000003,
+    "end": 28.824000000000005,
+    "dur": 6.048
+  }
+]

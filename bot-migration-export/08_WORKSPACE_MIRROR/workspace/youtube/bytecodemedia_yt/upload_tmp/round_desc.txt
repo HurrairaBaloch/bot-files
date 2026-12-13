@@ -1,0 +1,8 @@
+Python round(2.5) returns 2, not 3. Python uses banker's rounding (round half to even), so 0.5 cases go to the nearest even number: round(2.5) is 2 and round(3.5) is 4. Need classic rounding? Use decimal with ROUND_HALF_UP.
+
+Did this surprise you? Comment YES or NO.
+
+Subscribe for daily coding explainers: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+Follow: Instagram https://www.instagram.com/bytecodemedia/ | Facebook https://www.facebook.com/profile.php?id=61594163806336
+
+#shorts #coding #programming #developer #softwareengineer #tech

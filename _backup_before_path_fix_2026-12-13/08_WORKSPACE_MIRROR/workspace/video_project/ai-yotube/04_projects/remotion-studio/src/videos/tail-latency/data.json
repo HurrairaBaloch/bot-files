@@ -1,0 +1,1100 @@
+{
+  "id": "tail-latency",
+  "title": "Tail Latency and Hedged Requests",
+  "category": "SYSTEM DESIGN",
+  "short": "TAIL LATENCY",
+  "theme": "cyan",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 1741,
+  "voiceDuration": 56.442,
+  "scenes": [
+    {
+      "id": "hook",
+      "firstWord": 0.35,
+      "lastWord": 3.47,
+      "start": 0.0,
+      "end": 3.788,
+      "startFrame": 0,
+      "endFrame": 114
+    },
+    {
+      "id": "server",
+      "firstWord": 4.128,
+      "lastWord": 10.508,
+      "start": 3.788,
+      "end": 11.23,
+      "startFrame": 114,
+      "endFrame": 337
+    },
+    {
+      "id": "fanout",
+      "firstWord": 11.41,
+      "lastWord": 15.79,
+      "start": 11.23,
+      "end": 16.232,
+      "startFrame": 337,
+      "endFrame": 487
+    },
+    {
+      "id": "math",
+      "firstWord": 16.412,
+      "lastWord": 22.752,
+      "start": 16.232,
+      "end": 23.298,
+      "startFrame": 487,
+      "endFrame": 699
+    },
+    {
+      "id": "rehook",
+      "firstWord": 23.478,
+      "lastWord": 28.158,
+      "start": 23.298,
+      "end": 28.684,
+      "startFrame": 699,
+      "endFrame": 861
+    },
+    {
+      "id": "hedge",
+      "firstWord": 28.864,
+      "lastWord": 34.884,
+      "start": 28.684,
+      "end": 35.462,
+      "startFrame": 861,
+      "endFrame": 1064
+    },
+    {
+      "id": "proof",
+      "firstWord": 35.642,
+      "lastWord": 43.142,
+      "start": 35.462,
+      "end": 43.776,
+      "startFrame": 1064,
+      "endFrame": 1313
+    },
+    {
+      "id": "cost",
+      "firstWord": 43.956,
+      "lastWord": 46.156,
+      "start": 43.776,
+      "end": 46.882,
+      "startFrame": 1313,
+      "endFrame": 1406
+    },
+    {
+      "id": "recap",
+      "firstWord": 47.062,
+      "lastWord": 52.082,
+      "start": 46.882,
+      "end": 52.652,
+      "startFrame": 1406,
+      "endFrame": 1580
+    },
+    {
+      "id": "cta",
+      "firstWord": 52.832,
+      "lastWord": 55.732,
+      "start": 52.652,
+      "end": 58.042,
+      "startFrame": 1580,
+      "endFrame": 1741
+    }
+  ],
+  "words": [
+    {
+      "text": "Tail",
+      "key": true,
+      "scene": "hook",
+      "start": 0.35,
+      "end": 0.61
+    },
+    {
+      "text": "latency",
+      "key": true,
+      "scene": "hook",
+      "start": 0.61,
+      "end": 1.03
+    },
+    {
+      "text": "can",
+      "key": false,
+      "scene": "hook",
+      "start": 1.03,
+      "end": 1.27
+    },
+    {
+      "text": "make",
+      "key": false,
+      "scene": "hook",
+      "start": 1.27,
+      "end": 1.43
+    },
+    {
+      "text": "63%",
+      "key": true,
+      "scene": "hook",
+      "start": 1.43,
+      "end": 1.93
+    },
+    {
+      "text": "of",
+      "key": false,
+      "scene": "hook",
+      "start": 2.41,
+      "end": 2.75
+    },
+    {
+      "text": "your",
+      "key": false,
+      "scene": "hook",
+      "start": 2.75,
+      "end": 2.85
+    },
+    {
+      "text": "pages",
+      "key": false,
+      "scene": "hook",
+      "start": 2.85,
+      "end": 3.09
+    },
+    {
+      "text": "slow.",
+      "key": false,
+      "scene": "hook",
+      "start": 3.09,
+      "end": 3.47
+    },
+    {
+      "text": "Say",
+      "key": false,
+      "scene": "server",
+      "start": 4.128,
+      "end": 4.428
+    },
+    {
+      "text": "one",
+      "key": false,
+      "scene": "server",
+      "start": 4.428,
+      "end": 4.648
+    },
+    {
+      "text": "server",
+      "key": false,
+      "scene": "server",
+      "start": 4.648,
+      "end": 4.948
+    },
+    {
+      "text": "answers",
+      "key": false,
+      "scene": "server",
+      "start": 4.948,
+      "end": 5.328
+    },
+    {
+      "text": "in",
+      "key": false,
+      "scene": "server",
+      "start": 5.328,
+      "end": 5.568
+    },
+    {
+      "text": "10",
+      "key": true,
+      "scene": "server",
+      "start": 5.568,
+      "end": 5.808
+    },
+    {
+      "text": "milliseconds.",
+      "key": true,
+      "scene": "server",
+      "start": 5.808,
+      "end": 6.268
+    },
+    {
+      "text": "But",
+      "key": false,
+      "scene": "server",
+      "start": 6.908,
+      "end": 7.048
+    },
+    {
+      "text": "one",
+      "key": false,
+      "scene": "server",
+      "start": 7.048,
+      "end": 7.268
+    },
+    {
+      "text": "request",
+      "key": false,
+      "scene": "server",
+      "start": 7.268,
+      "end": 7.628
+    },
+    {
+      "text": "in",
+      "key": false,
+      "scene": "server",
+      "start": 7.628,
+      "end": 7.888
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "server",
+      "start": 7.888,
+      "end": 8.048
+    },
+    {
+      "text": "hundred",
+      "key": true,
+      "scene": "server",
+      "start": 8.048,
+      "end": 8.208
+    },
+    {
+      "text": "takes",
+      "key": false,
+      "scene": "server",
+      "start": 8.208,
+      "end": 8.488
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "server",
+      "start": 8.488,
+      "end": 8.668
+    },
+    {
+      "text": "full",
+      "key": false,
+      "scene": "server",
+      "start": 8.668,
+      "end": 8.868
+    },
+    {
+      "text": "second.",
+      "key": true,
+      "scene": "server",
+      "start": 8.868,
+      "end": 9.188
+    },
+    {
+      "text": "That's",
+      "key": false,
+      "scene": "server",
+      "start": 9.648,
+      "end": 9.908
+    },
+    {
+      "text": "its",
+      "key": false,
+      "scene": "server",
+      "start": 9.908,
+      "end": 9.968
+    },
+    {
+      "text": "p99.",
+      "key": true,
+      "scene": "server",
+      "start": 9.968,
+      "end": 10.508
+    },
+    {
+      "text": "Now",
+      "key": false,
+      "scene": "fanout",
+      "start": 11.41,
+      "end": 11.69
+    },
+    {
+      "text": "one",
+      "key": false,
+      "scene": "fanout",
+      "start": 11.69,
+      "end": 11.95
+    },
+    {
+      "text": "page",
+      "key": false,
+      "scene": "fanout",
+      "start": 11.95,
+      "end": 12.19
+    },
+    {
+      "text": "asks",
+      "key": false,
+      "scene": "fanout",
+      "start": 12.19,
+      "end": 12.59
+    },
+    {
+      "text": "100",
+      "key": true,
+      "scene": "fanout",
+      "start": 12.59,
+      "end": 13.05
+    },
+    {
+      "text": "servers",
+      "key": false,
+      "scene": "fanout",
+      "start": 13.05,
+      "end": 13.47
+    },
+    {
+      "text": "at",
+      "key": false,
+      "scene": "fanout",
+      "start": 13.47,
+      "end": 13.65
+    },
+    {
+      "text": "once,",
+      "key": false,
+      "scene": "fanout",
+      "start": 13.65,
+      "end": 14.01
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "fanout",
+      "start": 14.25,
+      "end": 14.41
+    },
+    {
+      "text": "has",
+      "key": false,
+      "scene": "fanout",
+      "start": 14.41,
+      "end": 14.57
+    },
+    {
+      "text": "to",
+      "key": false,
+      "scene": "fanout",
+      "start": 14.57,
+      "end": 14.75
+    },
+    {
+      "text": "wait",
+      "key": false,
+      "scene": "fanout",
+      "start": 14.75,
+      "end": 14.97
+    },
+    {
+      "text": "for",
+      "key": false,
+      "scene": "fanout",
+      "start": 14.97,
+      "end": 15.15
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "fanout",
+      "start": 15.15,
+      "end": 15.23
+    },
+    {
+      "text": "slowest",
+      "key": true,
+      "scene": "fanout",
+      "start": 15.23,
+      "end": 15.61
+    },
+    {
+      "text": "one.",
+      "key": false,
+      "scene": "fanout",
+      "start": 15.61,
+      "end": 15.79
+    },
+    {
+      "text": "Chance",
+      "key": false,
+      "scene": "math",
+      "start": 16.412,
+      "end": 16.752
+    },
+    {
+      "text": "all",
+      "key": false,
+      "scene": "math",
+      "start": 16.752,
+      "end": 16.892
+    },
+    {
+      "text": "hundred",
+      "key": false,
+      "scene": "math",
+      "start": 16.892,
+      "end": 17.092
+    },
+    {
+      "text": "are",
+      "key": false,
+      "scene": "math",
+      "start": 17.092,
+      "end": 17.232
+    },
+    {
+      "text": "fast?",
+      "key": false,
+      "scene": "math",
+      "start": 17.232,
+      "end": 17.592
+    },
+    {
+      "text": "Only",
+      "key": false,
+      "scene": "math",
+      "start": 18.072,
+      "end": 18.312
+    },
+    {
+      "text": "about",
+      "key": false,
+      "scene": "math",
+      "start": 18.312,
+      "end": 18.532
+    },
+    {
+      "text": "37%.",
+      "key": true,
+      "scene": "math",
+      "start": 18.532,
+      "end": 19.492
+    },
+    {
+      "text": "So",
+      "key": false,
+      "scene": "math",
+      "start": 19.492,
+      "end": 20.212
+    },
+    {
+      "text": "63%",
+      "key": true,
+      "scene": "math",
+      "start": 20.212,
+      "end": 20.732
+    },
+    {
+      "text": "of",
+      "key": false,
+      "scene": "math",
+      "start": 21.092,
+      "end": 21.252
+    },
+    {
+      "text": "pages",
+      "key": false,
+      "scene": "math",
+      "start": 21.252,
+      "end": 21.532
+    },
+    {
+      "text": "wait",
+      "key": false,
+      "scene": "math",
+      "start": 21.532,
+      "end": 21.912
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "math",
+      "start": 21.912,
+      "end": 22.152
+    },
+    {
+      "text": "full",
+      "key": false,
+      "scene": "math",
+      "start": 22.152,
+      "end": 22.432
+    },
+    {
+      "text": "second.",
+      "key": true,
+      "scene": "math",
+      "start": 22.432,
+      "end": 22.752
+    },
+    {
+      "text": "So",
+      "key": false,
+      "scene": "rehook",
+      "start": 23.478,
+      "end": 23.718
+    },
+    {
+      "text": "you",
+      "key": false,
+      "scene": "rehook",
+      "start": 23.718,
+      "end": 23.798
+    },
+    {
+      "text": "buy",
+      "key": false,
+      "scene": "rehook",
+      "start": 23.798,
+      "end": 23.938
+    },
+    {
+      "text": "faster",
+      "key": false,
+      "scene": "rehook",
+      "start": 23.938,
+      "end": 24.238
+    },
+    {
+      "text": "servers?",
+      "key": false,
+      "scene": "rehook",
+      "start": 24.238,
+      "end": 24.598
+    },
+    {
+      "text": "No.",
+      "key": true,
+      "scene": "rehook",
+      "start": 25.118,
+      "end": 25.378
+    },
+    {
+      "text": "Google's",
+      "key": false,
+      "scene": "rehook",
+      "start": 25.758,
+      "end": 26.158
+    },
+    {
+      "text": "fix",
+      "key": false,
+      "scene": "rehook",
+      "start": 26.158,
+      "end": 26.358
+    },
+    {
+      "text": "sends",
+      "key": false,
+      "scene": "rehook",
+      "start": 26.358,
+      "end": 26.678
+    },
+    {
+      "text": "more",
+      "key": true,
+      "scene": "rehook",
+      "start": 26.678,
+      "end": 26.898
+    },
+    {
+      "text": "requests,",
+      "key": false,
+      "scene": "rehook",
+      "start": 26.898,
+      "end": 27.398
+    },
+    {
+      "text": "not",
+      "key": false,
+      "scene": "rehook",
+      "start": 27.778,
+      "end": 27.898
+    },
+    {
+      "text": "fewer.",
+      "key": false,
+      "scene": "rehook",
+      "start": 27.898,
+      "end": 28.158
+    },
+    {
+      "text": "It's",
+      "key": false,
+      "scene": "hedge",
+      "start": 28.864,
+      "end": 29.104
+    },
+    {
+      "text": "called",
+      "key": false,
+      "scene": "hedge",
+      "start": 29.104,
+      "end": 29.244
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "hedge",
+      "start": 29.244,
+      "end": 29.384
+    },
+    {
+      "text": "hedged",
+      "key": true,
+      "scene": "hedge",
+      "start": 29.384,
+      "end": 29.704
+    },
+    {
+      "text": "request.",
+      "key": true,
+      "scene": "hedge",
+      "start": 29.704,
+      "end": 30.004
+    },
+    {
+      "text": "If",
+      "key": false,
+      "scene": "hedge",
+      "start": 30.604,
+      "end": 30.704
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "hedge",
+      "start": 30.704,
+      "end": 30.804
+    },
+    {
+      "text": "reply",
+      "key": false,
+      "scene": "hedge",
+      "start": 30.804,
+      "end": 31.104
+    },
+    {
+      "text": "is",
+      "key": false,
+      "scene": "hedge",
+      "start": 31.104,
+      "end": 31.324
+    },
+    {
+      "text": "late,",
+      "key": false,
+      "scene": "hedge",
+      "start": 31.324,
+      "end": 31.564
+    },
+    {
+      "text": "send",
+      "key": false,
+      "scene": "hedge",
+      "start": 31.944,
+      "end": 32.044
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "hedge",
+      "start": 32.044,
+      "end": 32.254
+    },
+    {
+      "text": "copy",
+      "key": true,
+      "scene": "hedge",
+      "start": 32.254,
+      "end": 32.464
+    },
+    {
+      "text": "to",
+      "key": false,
+      "scene": "hedge",
+      "start": 32.464,
+      "end": 32.644
+    },
+    {
+      "text": "another",
+      "key": false,
+      "scene": "hedge",
+      "start": 32.644,
+      "end": 32.864
+    },
+    {
+      "text": "server,",
+      "key": false,
+      "scene": "hedge",
+      "start": 32.864,
+      "end": 33.204
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "hedge",
+      "start": 33.204,
+      "end": 33.664
+    },
+    {
+      "text": "use",
+      "key": false,
+      "scene": "hedge",
+      "start": 33.664,
+      "end": 33.864
+    },
+    {
+      "text": "whichever",
+      "key": false,
+      "scene": "hedge",
+      "start": 33.864,
+      "end": 34.184
+    },
+    {
+      "text": "answers",
+      "key": false,
+      "scene": "hedge",
+      "start": 34.184,
+      "end": 34.524
+    },
+    {
+      "text": "first.",
+      "key": true,
+      "scene": "hedge",
+      "start": 34.524,
+      "end": 34.884
+    },
+    {
+      "text": "In",
+      "key": false,
+      "scene": "proof",
+      "start": 35.642,
+      "end": 35.842
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "proof",
+      "start": 35.842,
+      "end": 35.942
+    },
+    {
+      "text": "Google",
+      "key": false,
+      "scene": "proof",
+      "start": 35.942,
+      "end": 36.182
+    },
+    {
+      "text": "Bigtable",
+      "key": true,
+      "scene": "proof",
+      "start": 36.182,
+      "end": 36.762
+    },
+    {
+      "text": "test,",
+      "key": false,
+      "scene": "proof",
+      "start": 36.762,
+      "end": 37.122
+    },
+    {
+      "text": "hedging",
+      "key": false,
+      "scene": "proof",
+      "start": 37.502,
+      "end": 37.762
+    },
+    {
+      "text": "after",
+      "key": false,
+      "scene": "proof",
+      "start": 37.762,
+      "end": 38.002
+    },
+    {
+      "text": "10",
+      "key": true,
+      "scene": "proof",
+      "start": 38.002,
+      "end": 38.392
+    },
+    {
+      "text": "milliseconds",
+      "key": true,
+      "scene": "proof",
+      "start": 38.392,
+      "end": 38.782
+    },
+    {
+      "text": "cut",
+      "key": false,
+      "scene": "proof",
+      "start": 38.782,
+      "end": 39.202
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "proof",
+      "start": 39.202,
+      "end": 39.382
+    },
+    {
+      "text": "slowest",
+      "key": false,
+      "scene": "proof",
+      "start": 39.382,
+      "end": 39.862
+    },
+    {
+      "text": "reads",
+      "key": false,
+      "scene": "proof",
+      "start": 39.862,
+      "end": 40.162
+    },
+    {
+      "text": "from",
+      "key": false,
+      "scene": "proof",
+      "start": 40.162,
+      "end": 40.402
+    },
+    {
+      "text": "1,800",
+      "key": true,
+      "scene": "proof",
+      "start": 40.402,
+      "end": 41.372
+    },
+    {
+      "text": "milliseconds",
+      "key": true,
+      "scene": "proof",
+      "start": 41.372,
+      "end": 42.342
+    },
+    {
+      "text": "to",
+      "key": false,
+      "scene": "proof",
+      "start": 42.342,
+      "end": 42.682
+    },
+    {
+      "text": "74.",
+      "key": true,
+      "scene": "proof",
+      "start": 42.682,
+      "end": 43.142
+    },
+    {
+      "text": "The",
+      "key": false,
+      "scene": "cost",
+      "start": 43.956,
+      "end": 44.156
+    },
+    {
+      "text": "cost?",
+      "key": false,
+      "scene": "cost",
+      "start": 44.156,
+      "end": 44.456
+    },
+    {
+      "text": "Just",
+      "key": false,
+      "scene": "cost",
+      "start": 44.916,
+      "end": 45.076
+    },
+    {
+      "text": "2%",
+      "key": true,
+      "scene": "cost",
+      "start": 45.076,
+      "end": 45.316
+    },
+    {
+      "text": "more",
+      "key": false,
+      "scene": "cost",
+      "start": 45.576,
+      "end": 45.836
+    },
+    {
+      "text": "requests.",
+      "key": false,
+      "scene": "cost",
+      "start": 45.836,
+      "end": 46.156
+    },
+    {
+      "text": "Fan-out",
+      "key": true,
+      "scene": "recap",
+      "start": 47.062,
+      "end": 47.462
+    },
+    {
+      "text": "multiplies",
+      "key": false,
+      "scene": "recap",
+      "start": 47.462,
+      "end": 48.082
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "recap",
+      "start": 48.082,
+      "end": 48.182
+    },
+    {
+      "text": "tail.",
+      "key": false,
+      "scene": "recap",
+      "start": 48.182,
+      "end": 48.422
+    },
+    {
+      "text": "Watch",
+      "key": false,
+      "scene": "recap",
+      "start": 48.842,
+      "end": 49.082
+    },
+    {
+      "text": "p99,",
+      "key": true,
+      "scene": "recap",
+      "start": 49.082,
+      "end": 49.762
+    },
+    {
+      "text": "not",
+      "key": false,
+      "scene": "recap",
+      "start": 50.162,
+      "end": 50.302
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "recap",
+      "start": 50.302,
+      "end": 50.462
+    },
+    {
+      "text": "average.",
+      "key": false,
+      "scene": "recap",
+      "start": 50.462,
+      "end": 50.782
+    },
+    {
+      "text": "Hedge",
+      "key": true,
+      "scene": "recap",
+      "start": 51.322,
+      "end": 51.522
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "recap",
+      "start": 51.522,
+      "end": 51.622
+    },
+    {
+      "text": "slow",
+      "key": false,
+      "scene": "recap",
+      "start": 51.622,
+      "end": 51.842
+    },
+    {
+      "text": "ones.",
+      "key": false,
+      "scene": "recap",
+      "start": 51.842,
+      "end": 52.082
+    },
+    {
+      "text": "Where",
+      "key": false,
+      "scene": "cta",
+      "start": 52.832,
+      "end": 53.052
+    },
+    {
+      "text": "would",
+      "key": false,
+      "scene": "cta",
+      "start": 53.052,
+      "end": 53.172
+    },
+    {
+      "text": "you",
+      "key": false,
+      "scene": "cta",
+      "start": 53.172,
+      "end": 53.272
+    },
+    {
+      "text": "hedge?",
+      "key": false,
+      "scene": "cta",
+      "start": 53.272,
+      "end": 53.552
+    },
+    {
+      "text": "Comment",
+      "key": true,
+      "scene": "cta",
+      "start": 53.992,
+      "end": 54.252
+    },
+    {
+      "text": "below,",
+      "key": false,
+      "scene": "cta",
+      "start": 54.252,
+      "end": 54.652
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "cta",
+      "start": 54.652,
+      "end": 55.092
+    },
+    {
+      "text": "follow",
+      "key": true,
+      "scene": "cta",
+      "start": 55.092,
+      "end": 55.352
+    },
+    {
+      "text": "for",
+      "key": false,
+      "scene": "cta",
+      "start": 55.352,
+      "end": 55.552
+    },
+    {
+      "text": "more.",
+      "key": false,
+      "scene": "cta",
+      "start": 55.552,
+      "end": 55.732
+    }
+  ]
+}

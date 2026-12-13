@@ -1,0 +1,19 @@
+NGINX in plain English: why users get "connection refused" on your site 🚪
+
+Real talk: your app usually listens on a port like 3000, but browsers knock on 443 for HTTPS. If nothing is listening there, curl gives you "Failed to connect... port 443".
+
+NGINX is the hotel front desk. It answers on 443, handles HTTPS, serves your images and CSS itself, and passes the rest to your app with proxy_pass.
+
+server {
+  listen 443 ssl;
+  location / { proxy_pass http://127.0.0.1:3000; }
+}
+(plus your ssl_certificate lines)
+
+Share this with the friend deploying their first app 🚀
+
+Which web server runs your projects right now? 👇
+
+#coding #programming #developer #softwareengineer #webdeveloper
+
+Full deep dive on YouTube: https://youtu.be/EQ4_VQ7Ktyc

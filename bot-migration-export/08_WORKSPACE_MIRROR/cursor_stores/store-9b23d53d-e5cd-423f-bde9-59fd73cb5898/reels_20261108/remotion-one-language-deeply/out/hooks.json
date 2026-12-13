@@ -1,0 +1,70 @@
+{
+  "audit": "Advisory retrospective hook alternatives; rendered hook is problem-first. This is not a claim of pre-render automatic selection.",
+  "variants": [
+    {
+      "text": "Five languages, but still stuck building alone?",
+      "score": 30,
+      "band": "WEAK",
+      "parts": {
+        "specificity": 34,
+        "address": 26,
+        "stakes": 22,
+        "curiosity": 59,
+        "brevity": 37
+      },
+      "rendered": true
+    },
+    {
+      "text": "Why do five languages still leave you stuck?",
+      "score": 33,
+      "band": "WEAK",
+      "parts": {
+        "specificity": 34,
+        "address": 46,
+        "stakes": 22,
+        "curiosity": 59,
+        "brevity": 44
+      },
+      "rendered": false
+    },
+    {
+      "text": "Do you need another language, or one finished project?",
+      "score": 42,
+      "band": "WEAK",
+      "parts": {
+        "specificity": 34,
+        "address": 76,
+        "stakes": 22,
+        "curiosity": 42,
+        "brevity": 100
+      },
+      "rendered": false
+    },
+    {
+      "text": "Your next language will not finish your first app.",
+      "score": 42,
+      "band": "WEAK",
+      "parts": {
+        "specificity": 34,
+        "address": 96,
+        "stakes": 22,
+        "curiosity": 24,
+        "brevity": 100
+      },
+      "rendered": false
+    },
+    {
+      "text": "Can you build with one language before collecting five?",
+      "score": 42,
+      "band": "WEAK",
+      "parts": {
+        "specificity": 34,
+        "address": 76,
+        "stakes": 22,
+        "curiosity": 42,
+        "brevity": 100
+      },
+      "rendered": false
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+[{"formula":"negative_contrast","text":"Your Java says two equal numbers are not equal. Why?"},
+ {"formula":"outcome_preview","text":"Watch your Java call two equal Integers different. Why?"},
+ {"formula":"specific_problem","text":"Your two equal Java Integers just compared as false. Why?"},
+ {"formula":"curiosity_gap","text":"You compared equal Integers in Java and got false. What happened?"},
+ {"formula":"stakes_address","text":"Your Java ID check passed tests, then failed at 128. Why?"}]

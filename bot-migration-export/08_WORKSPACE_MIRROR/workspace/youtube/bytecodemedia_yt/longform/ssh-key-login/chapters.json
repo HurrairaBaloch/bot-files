@@ -1,0 +1,1 @@
+[[0, "Password myth struck: what SSH really sends"], [55, "Key pair created: ssh-keygen -t ed25519"], [98, "authorized_keys: teach the server your key"], [133, "Challenge and signed reply"], [171, "Session keys: the key exchange before login"], [215, "What SSH does not hide"], [255, "ssh-agent, passphrase and agent forwarding"], [290, "Recap table"]]

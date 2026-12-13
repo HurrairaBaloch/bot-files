@@ -1,0 +1,45 @@
+{
+  "file": "01_references\\instagram\\07_Dfhpfa0xDze.mp4",
+  "duration_s": 102.33,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "video_codec": "vp9",
+  "audio_codec": "aac",
+  "size_mb": 21.83,
+  "meta": {
+    "title": "Video by virex.explains",
+    "description": "You open netflix.com, but how does your browser actually find and load the website?\n\nFour protocols work behind the scenes:\n\n🌐 DNS – Finds the server's IP address.\n🔗 TCP – Establishes a reliable connection.\n🔒 TLS – Encrypts the communication.\n📡 HTTP – Handles requests and responses.\n\nAnd here's something interesting: HTTPS isn't a separate protocol replacing HTTP. It's HTTP running securely over TLS.\n\nEvery time you visit a website, these technologies work together in milliseconds.\n\nDid you know what each of these protocols actually does? 👇\n\n#programming #networking #webdevelopment #dns #tcp",
+    "uploader": "Virex Explains",
+    "channel": "virex.explains",
+    "view_count": null,
+    "like_count": 3,
+    "tags": null,
+    "webpage_url": "https://www.instagram.com/reel/Dfhpfa0xDze/"
+  },
+  "transcript": {
+    "language": "en",
+    "words": 401,
+    "segments": 24
+  },
+  "scene_count": 4,
+  "avg_shot_len_s": 25.58,
+  "scenes": [
+    [
+      0.0,
+      43.57
+    ],
+    [
+      43.57,
+      45.73
+    ],
+    [
+      45.73,
+      89.8
+    ],
+    [
+      89.8,
+      102.33
+    ]
+  ]
+}

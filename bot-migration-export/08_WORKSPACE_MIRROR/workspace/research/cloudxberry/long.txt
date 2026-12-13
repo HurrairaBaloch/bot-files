@@ -1,0 +1,142 @@
+LPJ1zHDC0Ck|14000|NA|946|AWS Will Finally Make Sense After This Video
+JmZznmi2JVY|17000|NA|1708|I Bet Nobody Has Ever Explained the Security (IAM) Ecosystem Like This Before
+dZh68SpsgoI|30000|NA|1094|I Bet Nobody Has Ever Explained the OOP Concepts Like This Before
+SMYzc9FMXj0|125000|NA|869|NCM Just Killed LLM: This Time, It Might Be for Real
+yMbUr5op98Y|30000|NA|1283|The Complete JavaScript Ecosystem Explained in 20 Minutes
+3zFOJz9zi0Q|49000|NA|516|JSON vs JSONL vs NDJSON: The Most Confused Topic Finally Makes Sense
+sR2ceadjNUc|9700|NA|908|How GPUs Work? The Full Architecture Explained
+MqMD3Rbvl0Q|39000|NA|346|The 4 Lines Every CLAUDE.md Needs that Make Claude 100x Better
+RXhU9-oQCjY|122000|NA|564|10 Insanely Useful CLI Tools That Make Developers 10x More Productive
+b4IlyJSIlL0|82000|NA|857|10 Backend Design Pattern Laws of Senior Engineers and Architects
+Nxy_UROEkd4|98000|NA|1237|I Wish Someone Explained Programming to Me Like This
+gjCBASA-1as|200000|NA|1151|Reverse Engineer Anything (REA) Explained: The Software Industry Will Never Be the Same
+TR0RU2pmMeA|338000|NA|1536|I Bet Nobody Has Ever Explained the Networking Topics Like This Before
+XFNggsFFZJw|120000|NA|10435|AI Engineer Full Course in 3 Hours [FREE]
+7WQ_wfE7fss|11000|NA|276|I Tested 10 MCP Servers. These Are the Ones Worth Using For Local AI
+XKa-1vTLLsk|61000|NA|658|Stop Watching AI Tutorials. Read These 6 Books to Become a Real AI Engineer
+OnhaOGbLP-o|6000|NA|349|X (Twitter) System Design Architecture Explained for Absolute Beginners
+iDwVm6r33L0|63000|NA|730|From Code to Execution: Python’s Complete Ecosystem Explained in 12 Minutes
+NAEP-qL4VHc|18000|NA|782|The Only SQL Joins Explanation You Will Ever Need
+mZ27vUoOEB0|434000|NA|762|I Bet Nobody Has Ever Explained the Backend Ecosystem Like This Before
+o17zk_xZ51Y|4000|NA|369|Vertical vs Horizontal Scaling: The Most Confused Topic Finally Makes Sense
+ySu-7tNmDkw|19000|NA|789|Don't Attend a JAVA Interview Before Watching This Video
+zzUB2uJBS_s|15000|NA|231|Rust Explained in 4 Minutes: The Basics You Actually Need
+KStTlCaeVIM|20000|NA|282|HTMX Will Finally Make Sense After This Video
+A_5XNd7_3to|52000|NA|397|Transformers Explained: The "God" Architecture Behind LLM's
+9QPGpDduICw|16000|NA|252|Learn Go in 4 Minutes: The Basics You Actually Need
+CoNhUCdWcx4|19000|NA|286|Nobody Explained Linux systemd Like This Before
+vGAUfSr8-j0|28000|NA|344|x86 vs ARM: The Most Confused Topic Finally Makes Sense
+oetQNZp2MLM|8400|NA|360|Why Claude Won? TOP 7 Features That Changed AI Coding
+YgK_J4lWYjU|24000|NA|342|Elasticsearch Will Finally Make Sense After This Video
+TyfdM3EmJuc|98000|NA|269|URL vs URI: The Most Confused Topic Finally Makes Sense
+0LpMnmblOeI|13000|NA|419|Jev Explained: How It Really Works Behind The Scenes?
+hGIqNUXQlBU|32000|NA|497|10 SQL Features That Can Replace 90% of Your Backend Code
+FJaJ66a8OI8|8200|NA|296|OpenCV Will Finally Make Sense After This Video
+De4V2czb-8A|12000|NA|335|You Just Need to Learn These 10 Cloud Computing Topics
+1Dxdwjc1FYc|8900|NA|371|10 Open-Source AI Projects You Need to Try Right Now
+rhwgXj_MTGc|15000|NA|282|OpenTelemetry Finally Makes Sense After This Video
+tNs0NMNSmmM|9300|NA|475|AGI: The Technology That Could Change the World
+74qtRCZxUcY|9100|NA|390|Hexadecimal: The Secret Language of Programmers
+Y01eR7tUgnc|20000|NA|314|5 DSA Patterns That Solve 90% of Coding Problems
+y9lS_MM-z5o|18000|NA|228|PyTorch Will Finally Make Sense After This Video
+2snYdgNcxIg|28000|NA|570|7 Database Laws of Senior Backend Developer
+NrqScxAqz44|127000|NA|338|Auto Increment vs UUID: The Most Confused Topic Finally Makes Sense
+WBgVAhV_jfc|10000|NA|275|Windows vs Linux Commands: The Most Confused Topic Finally Makes Sense
+9_GksUJcAS0|7400|NA|242|Cursor's Origin: The End of GitHub?
+7Geeb8gdoSM|18000|NA|321|Ethernet Will Finally Make Sense After This Video
+SvjjPxwfhyg|7600|NA|375|I Wish Someone Showed Me This DevOps Roadmap When I Started
+WiDTchJuQf0|4100|NA|354|7 Coding Laws of Senior Python Developers
+kHytdCZIHsc|3300|NA|299|Every Type of Computer Network Explained in 5 Minutes
+XvziDv-rFxU|13000|NA|466|This Is What Separates Vibe Coders From Real Coders
+Zvc5QkrWgAU|23000|NA|301|Docker vs Podman Explained: Do We Still Need Docker?
+-40xErgJIBg|308000|NA|559|8 API Laws of Senior Backend Developer
+NzY42zCyNEk|2200|NA|275|LM Studio Will Finally Makes Sense After This Video
+LAQywjdmM6U|169000|NA|294|UNIX vs LINUX Explained: The Most Confused Topic Finally Makes Sense
+Q5Qz1g4BBZw|2100|NA|318|5 Ways Hackers Steal Your Password (And How to Stop Them)
+82fYczqpEhQ|9800|NA|284|Hermes Agent Will Finally Makes Sense After This Video
+GeJLiHf1wh8|4600|NA|598|$200 Claude and Codex Killers Are Here
+LoVAP1T2XOI|12000|NA|295|6 Survival Rules for Your Career by 2030
+JcYMtYbNUhU|421000|NA|339|7 Coding Laws of Senior Developer
+dNYavjXb1Gk|8300|NA|334|LangSmith in 5 Minutes (Clearly Explained)
+E4gkCE6_xiQ|40000|NA|347|Agent Harness Explained in 6 Minutes: The Next Big Thing in AI
+f7WkFZmURPo|39000|NA|427|Every Processing Unit Explained in 7 Minutes (CPU, GPU, TPU, NPU, DPU, QPU)
+yCl0CWiNAFE|5300|NA|318|10 Linux Productivity Tools I Can’t Live Without
+OMnxvL4bd34|5800|NA|230|Ollama Explained: Run AI Models Locally for FREE 🤯
+umiphSEMuS4|1400|NA|264|What is the Dark Web? You’re Only Seeing 5% of the Internet
+Ff-ozQ-SlSs|4700|NA|298|VPN Explained: How Does a VPN Actually Work?
+0w07kacfIso|5800|NA|213|What is Ansible? (Finally Makes Sense)
+vU3QK7kxvAc|6200|NA|324|Claude Can Now Watermark Its Text. But How? (Explained Clearly)
+Ym7e0noddpA|10000|NA|197|LangGraph in 3  Minutes (Explained Clearly)
+ywrlEV6g_jI|7400|NA|300|The 3 Most Confusing System Design Concepts (Finally Explained)
+eN-B35QiZiQ|7200|NA|439|20 AI Terminologies Explained in Simple English
+-n4DglZ7Afc|18000|NA|231|Vector Database Will Finally Makes Sense After This
+COUL9y5CTfM|5600|NA|297|n8n Will Finally Makes Sense After This Video
+eQxmaHH3X2w|3300|NA|374|The Superstar of Backend Development - NestJS Explained
+Sm9ZjLUsK7s|3400|NA|257|Learn MongoDB in 4 Minutes
+QojX9Nt4G1o|18000|NA|286|You Can’t Become a Backend Developer Without Understanding These (REST vs GraphQL vs gRPC)
+jxTtfaQDuto|3200|NA|357|STOP Sharing Your Data With AI Until You Know This
+kKGDV2JcW_g|3100|NA|277|IaaS vs PaaS vs SaaS vs FaaS vs CaaS - Cloud Service Models Explained
+aQH8lf6IY70|129000|NA|296|What is Hugging Face? (The GitHub for AI Models)
+9WIcDZhnCQw|6600|NA|551|Every Linux Distribution Explained (Which One Should You Pick?)
+ZBuDOmCCmsI|3000|NA|225|Why ChatGPT, Claude and Gemini Forgets Everything???
+7yNvsFrwpp0|565000|NA|402|MCP vs API Explained: Do We Still Need API After MCP?
+4jfFR-8QfL8|6100|NA|430|Learn Spring Boot in 8 Minutes (Beginner's Guide)
+7S9HKPwfxDM|13000|NA|292|Terraform in 5 Minutes (Explained Clearly)
+ToS3YSLyjWI|23000|NA|310|Every Core LINUX Concepts Explained in 5 Minutes
+_5b8CAf6dDc|6000|NA|571|12 Network Protocols Every Developer Should Know (Clearly Explained)
+kouzOffHqAE|61000|NA|305|LangChain in 5 Minutes (Explained Clearly)
+PbepTelNFwk|18000|NA|319|Generative AI vs Agentic AI vs AI Agents (The AI Topic Most People Gets Wrong)
+pr4oBqxh4v4|11000|NA|327|RabbitMQ Will Finally Makes Sense After This Video
+znW3v9eS11c|6600|NA|430|Microservices Will Finally Makes Sense After This Video
+qvjRcZcW8CY|1100000|NA|469|LINUX isn't Hard Once You Understand This (File Directories)
+yjqwhr23vCs|26000|NA|442|Apache Kafka Will Finally Makes Sense After This Video
+5Vxnx5Rd84o|3400|NA|294|Don't Attend a DevOps Interview Before Watching This Video
+9Gn3NewenYA|123000|NA|325|MCP Will Finally Makes Sense After This Video
+PsM_4WTuI8Y|43000|NA|310|Don't Attend a Backend Interview Before Watching This Video
+wYpMi-KjLkc|1600|NA|304|LLM Will Finally Makes Sense After This Video...
+18Np1pjkE3E|1400|NA|286|RAG, Embeddings & Vector Databases Explained Like You're 5 Years Old
+gd8PHeOiDkI|1500|NA|259|HTTP vs HTTPS vs SSL vs TLS (Explained Clearly)
+Cnxrb7d8RKw|NA|NA|435|Learn Apache Airflow in 8 Minutes (Explained Clearly)
+qPEzd63nebA|2300|NA|285|Kubernetes Will Finally Makes Sense After This Video
+NX_FxIju2X8|846|NA|318|How WhatsApp Delivers Billions of Messages Instantly? (WhatsApp System Design Explained)
+LpkiX2ZJ3YI|5600|NA|221|How NGINX Really Works Behind the Scenes (Easy Explanation)
+l8IVdDilppA|1100|NA|199|Learn Redis in 3 Minutes (Easy Explanation)
+sPmVacOjyJc|NA|NA|237|Inside Your PC: Every Component Finally Explained in 4 Minutes
+Zb54fXYD9CU|1300|NA|363|The Best OSI Model Explanation You'll Ever Find (Animated Explanation)
+8by7kzVhyDE|2000|NA|232|What is Jenkins and How it Really Works Behind the Scenes? (Explained Clearly in 4 Minutes)
+aTXWYHbVMYc|389|NA|432|Ranking the Most Powerful Tech Companies of All Time (10 to 1)
+BMtEOGe-onM|593|NA|359|Every HTTP Status Code Explained in 5 Minutes (Don't Build APIs Until You Understand This)
+eBiuNPlEi0Q|849|NA|558|Every Type of Cyber Attack Explained in One Video (Cybersecurity)
+CwNWNfZ_LVY|724|NA|299|How To Choose The Right AI Model For Your Work?
+XCb4E5B-AZI|76000|NA|227|How SSH Really Works Behind the Scenes? (Explained Clearly in 4 Minutes)
+4tA8imf9K1Q|1000|NA|283|LINUX Will Finally Makes Sense After This Video
+8z40p3gVILk|7000|NA|705|I Wish Someone Explained Databases Like This to Me (In 10 Minutes)
+fmg8c4VgPN0|2700|NA|548|10+ Years Senior Engineer Explains C# and .NET For Beginners
+P0yFiyJJLMY|1600|NA|286|Give Me Just 240 Seconds, I Will Explain Cloud Computing Clearly
+NkO7B2eXdLw|2100|NA|281|Give Me Just 4 Minutes, I Will Explain System Design Clearly
+QeMK6bwv4HU|971|NA|420|Why Your Code Works Locally but Fails for Real Users? (And How to Avoid It)
+D7yNq8xJSFc|7100|NA|323|10 Programming Books That Turn Coders Into Software Engineers
+FiIpOLGdcv0|1700|NA|303|What Exactly is Quantum Computing? (Explained Clearly)
+6VXJNhyzbOE|63000|NA|237|Hashing, Encryption, and Encoding: What’s the Difference?
+KH2Q_l95Htg|NA|NA|238|Evolution of Mobile Networks Explained [1G, 2G, 3G, 4G, 5G, 6G]
+bfp1fu7_BHk|3600|NA|330|How to Secure Your API? (10 Critical Mistakes to Avoid)
+wybtwtSjAHo|4900|NA|372|Every Operating System Explained in 6 Minutes
+Q6ZDabgXeLk|1600|NA|304|You’re Not Bad at Coding… You Just Never Learned This
+dAeK3Gnikbg|3300|NA|448|10 Backend Frameworks That Will Dominate 2026
+FCokcO7YhzE|6400|NA|335|10+ Years of Software Engineering Experience in 6 Minutes
+5QplYOAgevI|1200|NA|342|Top 10 JavaScript Concepts Made Simple for Beginners
+IhQqqjzA3QA|1000|NA|361|I Let OpenClaw Control My System… Here’s What Happened
+_0VdbimKPoY|946|NA|369|Every API Testing Types Explained (Don’t Choose the Wrong One)
+7EPEMGnHazo|5000|NA|361|Machine Learning Algorithms Will Finally Make Sense After This
+OgoXhRTrXzk|1300|NA|426|Top 10 AWS Services Explained in 7 Minutes
+rPcPm_v8EOg|28000|NA|383|Programming Language Difficulty Meter (Ranking 10 to 1)
+_lTECv25N2U|251000|NA|393|Every API Authentication Method Explained (Don’t Choose the Wrong One)
+8R7aGRSvKLk|48000|NA|373|10 Programming Languages That Will Dominate 2026
+L0VTxAO7BYU|2800|NA|380|DevOps Explained for Absolute Beginners (All Core Concepts)
+8rgC5ntNj0c|767|NA|386|How to Pick the Right Database for Your Project?
+G61yZPeneQU|2700|NA|342|System Design Finally Makes Sense to Me
+Z4_Cikopizw|1400|NA|256|Every API Type Explained in 4 Minutes
+_wBSiohgy0U|1500|NA|154|Docker Finally Makes Sense to Me
+rf5zi3Y4ziQ|1100|NA|210|Why You Should Learn Data Structures in 2026 (and Beyond)
+OMUeA2m_S7M|1800|NA|219|Every Networking Concepts Explained in 200 Seconds
+txE9MO7Vwl4|2600|NA|141|Every GitHub Concept Explained in 2 Minutes

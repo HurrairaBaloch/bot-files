@@ -1,0 +1,14 @@
+You stack three defers in one Go function.
+Which prints first?
+Guess wrong, and your cleanup runs in an order you didn't plan.
+Here's the rule. Defer doesn't run the call right away.
+It saves the call, and runs it when the function returns.
+Each defer goes on a stack. One, then two, then three on top.
+So when main returns, Go pops from the top. Three, two, one.
+Last in, first out, like a stack of plates.
+That's why you defer close right after open, and the release right after a lock.
+One more trap: arguments are evaluated at the defer line, not when it runs.
+X is one. You defer the print, then set x to two.
+The deferred print still shows x equals one.
+Save this for your next Go code review.
+Last in, first out. Now picture those three defers again:

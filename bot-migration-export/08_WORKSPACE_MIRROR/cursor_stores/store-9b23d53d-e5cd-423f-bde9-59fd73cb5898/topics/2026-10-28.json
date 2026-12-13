@@ -1,0 +1,29 @@
+{
+ "date": "2026-10-28",
+ "status": "APPROVED",
+ "proposed_at": "2026-10-27 18:15 PKT",
+ "proposed_to": "tech expert",
+ "slots": {
+  "ig_10:00": {
+   "type": "{Tech} in Plain English",
+   "bank_rank": 1,
+   "title": "Linux folders finally make sense: what /etc, /bin, /home and /var actually hold",
+   "line": "The Linux file system as a city map: each top folder is a numbered building (/bin programs, /etc settings, /home users, /var logs, /tmp scratch), facts per the Filesystem Hierarchy Standard; terminal mock window with ls /.",
+   "approved": true,
+   "dup_check": "clear (checked 200 past posts; no Linux, Unix or filesystem Reel or Short)",
+   "build_notes": "Keep city-map idea; FHS facts only; no distro-specific claims."
+  },
+  "fb_10:30": {
+   "type": "AI tools / beginner-relatable",
+   "bank_rank": 2,
+   "title": "5 ways developers actually use AI every day (and the check that keeps it safe)",
+   "line": "Explain an error, write tests, read unfamiliar code, draft docs, write regex/SQL; each a chat-window tile with a green 'check it' step; no usage-stat claims unless cited from the Stack Overflow Developer Survey 2025; 'Type 1 if you use AI daily, 2 if not yet'.",
+   "approved": true,
+   "dup_check": "clear (flag: past AI Reels were LLM concepts, prompt injection and agents, not daily dev workflows; checked 200 past posts)",
+   "build_notes": "Make the 'check it' step clear on every tile; cite SO Survey 2025 on screen if any stat is used, otherwise no numbers; binary Type 1/2 question on screen at ~50%. Review packs to tech expert by 08:30 PKT.",
+   "yt_link_hint": "https://youtu.be/t_uXaF6orNk"
+  }
+ },
+ "approved_by": "tech expert",
+ "approved_at": "2026-10-27 18:12 PKT"
+}

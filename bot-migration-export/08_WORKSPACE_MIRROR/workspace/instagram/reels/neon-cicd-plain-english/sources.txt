@@ -1,0 +1,5 @@
+GitHub Docs, "About continuous integration with GitHub Actions" (https://docs.github.com/en/actions/get-started/continuous-integration): CI = commit code to a shared repo often and automatically build and test each change.
+GitHub Docs, workflow syntax "jobs.<job_id>.needs": a job waits for the jobs it needs; if a needed job fails, the dependent job is skipped (deploy does not run when test fails).
+actions/checkout README (https://github.com/actions/checkout): current major version v7 (v7.0.1, 2026-07-20).
+Continuous delivery vs continuous deployment: delivery = every passing change is ready to release (release can need an approval); deployment = every passing change goes to production automatically (GitHub Docs "About continuous deployment with GitHub Actions"; Atlassian CI/CD guide).
+Local check: Python 3.13.5 python3 -m unittest -> broken cart.py "AssertionError: 20 != 10 / FAILED (failures=1)"; fixed -> "Ran 3 tests ... OK" (sandbox/run_output.txt).

@@ -1,0 +1,13 @@
+How does a CDN turn a 12,000 km trip into 20 km? 🌍
+
+A CDN works like a small library branch near your home:
+1. It keeps copies of files on edge servers in many cities.
+2. It sends you to the nearest edge server.
+3. Cache hit: the copy comes right away. Cache miss: it fetches once, then keeps a copy.
+4. Copies expire after a TTL, or the site purges them.
+
+Edge case: what if the page shows your own bank balance? Comment how you'd handle it 👇
+
+Save this for your next interview.
+
+#bytecodemedia #coding #programming #developer #softwareengineer #tech #computerscience #systemdesign #cdn #interviewprep

@@ -1,0 +1,8 @@
+[
+ {"id":"hook","text":"JavaScript sorts one, ten, two as one, ten, two. Python gives one, two, ten."},
+ {"id":"tryit","text":"Run it in the browser console: still one, ten, two. And five, twenty five, a hundred comes back backwards."},
+ {"id":"analogy","text":"Think of house numbers sorted like words. House ten lands before house two, because one comes before two."},
+ {"id":"diagram","text":"Step one, JavaScript's default sort turns every number into text. Step two, it compares that text character by character, so ten wins over two. Step three, Python compares the real numbers, so two comes first."},
+ {"id":"fix","text":"The fix in JavaScript: pass a compare function, a minus b. Now you get one, two, ten, just like Python."},
+ {"id":"recap","text":"Remember: JavaScript sorts as text by default, Python sorts numbers, and always pass a minus b."}
+]

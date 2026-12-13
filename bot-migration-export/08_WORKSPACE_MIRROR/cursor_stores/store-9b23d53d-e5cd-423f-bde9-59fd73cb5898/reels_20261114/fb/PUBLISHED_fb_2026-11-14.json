@@ -1,0 +1,16 @@
+{
+  "platform": "facebook",
+  "slot": "fb_10:30",
+  "date": "2026-11-14",
+  "video": "/workspace/video_project/out/fb_reel_2026-11-14.mp4",
+  "sha256": "d96e792ef3e9ba25163c56645a1e091c2a343f7731b207ac16494599a62d0ff8",
+  "topic": "llm-quantization",
+  "url": "https://www.facebook.com/reel/1495408062479507/",
+  "cover": "/workspace/video_project/out/fb_reel_2026-11-14_cover.png",
+  "caption_verified": true,
+  "ig_share": false,
+  "crop": "9:16",
+  "published_at": "2026-11-14 10:30:05 PKT",
+  "store": "/cursor/stores/store-9b23d53d-e5cd-423f-bde9-59fd73cb5898/reels_20261114/fb/",
+  "score": 86
+}

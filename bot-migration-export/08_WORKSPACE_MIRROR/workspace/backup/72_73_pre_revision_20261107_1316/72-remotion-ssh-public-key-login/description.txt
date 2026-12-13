@@ -1,0 +1,14 @@
+How SSH logs you in without a password: public-key authentication. Your private key never leaves the laptop. The server sends a challenge, your laptop signs it, and only the signature crosses the network.
+
+Password auth still sends the password through the encrypted tunnel. Public-key auth (RFC 4252) does not. The server checks authorized_keys and opens a shell.
+
+Sources: RFC 4252 (publickey auth), RFC 4253 (SSH transport), RFC 8709 (Ed25519), OpenSSH ssh / sshd / ssh-keygen man pages.
+
+Watch next: JWT vs Session Cookies: https://youtu.be/j757KujtgXM
+(After the SSH long video goes live Nov 9 18:00 PKT, Related will switch to that video.)
+
+Subscribe: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+#shorts #coding #programming #developer #softwareengineer #tech
+
+Keys or passwords for prod? Comment below.

@@ -1,0 +1,34 @@
+{
+ "duration_35_55": {
+  "pass": true,
+  "info": "45.9s"
+ },
+ "first_frame_check": {
+  "pass": true,
+  "info": "tech=['NGINX'] broken_output='curl https://localhost -> curl: (7) Failed to connect to localhost port 443: Could not connect to server (CONNECTION REFUSED)' lit=19.0% (manifest+pixels; no OCR on box)"
+ },
+ "tech_spelling": {
+  "pass": true,
+  "info": "clean"
+ },
+ "empty_frame_check": {
+  "pass": true,
+  "info": "samples=92 min_lit=4.03% empty_at=[]"
+ },
+ "early_payoff_6s": {
+  "pass": true,
+  "info": "payoff 'CONNECTION REFUSED tile (on screen from frame 0) shakes red under the terminal; APP ONLY ON :3000 tile below it' at 1.5s"
+ },
+ "spoken_hook_problem_first": {
+  "pass": true,
+  "info": "first spoken sentence='Users open your site and get connection refused.' words=8 title_only=False (title goes on the tile; speak the broken result first, <=10 words)"
+ },
+ "viral_ok": {
+  "pass": true,
+  "info": "viral_checks.check_caption: clean (5 pool hashtags, 1 CTA, caps/hype ok)"
+ },
+ "qa_pass": {
+  "pass": true,
+  "info": "-14.7 LUFS, TP -1.4 dBFS, freezes>=2s=0, black>=0.5s=0"
+ }
+}

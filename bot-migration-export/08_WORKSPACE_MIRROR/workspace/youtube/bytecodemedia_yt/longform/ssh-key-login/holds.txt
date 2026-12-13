@@ -1,0 +1,6 @@
+hold_scan: video.mp4
+method: ffmpeg crop=1920:900:0:150 (y150-1050, caption excluded), scale 240x112 gray, 60fps; frame counts as changed when >0.3% of pixels differ by >12/255 from the span's first frame
+frames 20416, duration 340.27s
+static spans > 2.0s:
+count >2s: 0; count >3s: 0
+MAX content hold: 1.50s at 5:27.08

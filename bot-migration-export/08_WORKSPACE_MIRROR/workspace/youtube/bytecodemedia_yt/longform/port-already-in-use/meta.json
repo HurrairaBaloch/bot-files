@@ -1,0 +1,118 @@
+{
+ "title": "Port 3000 Already in Use? Fix EADDRINUSE in One Command",
+ "tags": [
+  "port already in use",
+  "eaddrinuse",
+  "address already in use",
+  "port 3000 already in use",
+  "lsof -i",
+  "ss -ltnp",
+  "netstat -ano",
+  "taskkill",
+  "kill process on port",
+  "kill -9",
+  "time_wait",
+  "so_reuseaddr",
+  "docker port already allocated",
+  "node.js",
+  "linux commands"
+ ],
+ "chapters": [
+  [
+   0,
+   "Error: listen EADDRINUSE on port 3000"
+  ],
+  [
+   21,
+   "What a port is: one door, one listener"
+  ],
+  [
+   50,
+   "Why the port is busy"
+  ],
+  [
+   78,
+   "Find the process on Mac and Linux: lsof, ss"
+  ],
+  [
+   113,
+   "Find it on Windows: netstat and tasklist"
+  ],
+  [
+   138,
+   "Kill it safely: kill, kill -9, taskkill"
+  ],
+  [
+   173,
+   "TIME_WAIT and SO_REUSEADDR"
+  ],
+  [
+   217,
+   "Use another port: the PORT env var"
+  ],
+  [
+   244,
+   "Docker -p port conflicts"
+  ],
+  [
+   284,
+   "Recap: the port fix cheat sheet"
+  ]
+ ],
+ "slot": "2026-11-06T18:00+05:00",
+ "playlist": "Linux & DevOps Basics",
+ "made_for_kids": false,
+ "altered": false,
+ "end_screen": [
+  "jYN2qNkGYO0",
+  "TFPWzC7DbWU",
+  "subscribe"
+ ],
+ "related_shorts": [
+  "QHKDDpo0HBw",
+  "LiK1_YWZ4Fc",
+  "0eNm_CZ2od0",
+  "t7I9EbzEmlM",
+  "NlDQ3zAqyzw",
+  "bG45lhLqm9g"
+ ],
+ "sha256": "031a0c0519668c00c666e06017202be2b56e66d68993fc5f94ecdec97e6cb5d2",
+ "duration": 335.0,
+ "revision": 1,
+ "status": "public",
+ "related_switch_shorts": [
+  "QHKDDpo0HBw",
+  "t7I9EbzEmlM",
+  "bG45lhLqm9g"
+ ],
+ "approve": "APPROVE 87 sha 031a0c05",
+ "video_id": "Ye9S5SGgK88",
+ "scheduled": "2026-11-06 18:00 PKT",
+ "published": "2026-11-06 18:00 PKT",
+ "go_live_checked": "2026-11-06 18:49 PKT",
+ "pinned_comment": "posted+pinned as @bytecodemedia",
+ "related_switched": {
+  "QHKDDpo0HBw": {
+   "old": "jYN2qNkGYO0",
+   "old_title": "Linux Folders Finally Make Sense\u2026",
+   "new": "Ye9S5SGgK88"
+  },
+  "t7I9EbzEmlM": {
+   "old": "j757KujtgXM",
+   "old_title": "JWT vs Session Authentication: Why Logout Still Returns 200 OK",
+   "new": "Ye9S5SGgK88"
+  },
+  "bG45lhLqm9g": {
+   "old": "fKL5nPvFl1c",
+   "old_title": "REST vs GraphQL vs gRPC vs WebSocket: Every API Style Explained",
+   "new": "Ye9S5SGgK88"
+  }
+ },
+ "captions": "English published",
+ "playlist_confirmed": "Linux & DevOps Basics",
+ "end_screen_confirmed": [
+  "jYN2qNkGYO0",
+  "TFPWzC7DbWU",
+  "subscribe"
+ ]
+}

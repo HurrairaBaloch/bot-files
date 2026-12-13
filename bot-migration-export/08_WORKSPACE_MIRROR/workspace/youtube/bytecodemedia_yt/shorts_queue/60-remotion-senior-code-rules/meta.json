@@ -1,0 +1,62 @@
+{
+ "slug": "remotion-senior-code-rules",
+ "n": 60,
+ "source_path": "/workspace/instagram/reels/remotion-senior-code-rules/out",
+ "source_published": "IG 2026-11-01 10:00 PKT (fb-in slot ig_10:00), https://www.instagram.com/bytecodemedia/reel/DfL7m6cPLq6/",
+ "title": "5 Coding Rules Senior Developers Never Break (DRY, KISS, YAGNI)",
+ "alt_titles": [
+  "Your Code Works, But Nobody Can Change It. Why?",
+  "Clean Code Explained: 5 Rules in 45 Seconds",
+  "DRY vs KISS vs YAGNI: Coding Principles Explained"
+ ],
+ "description": "5 coding rules senior developers never break: your code works, but nobody can change it. More comments won't fix that. These rules will.\n1. DRY (don't repeat yourself): the same tax math in three places means three bugs. Write it once.\n2. KISS (keep it simple): a plain if beats a clever one-liner nobody can read.\n3. YAGNI (you aren't gonna need it): don't build a plugin system nobody asked for.\n4. One job per function: split the one that saves, emails and logs.\n5. Fail fast: check bad input at the door, not three calls later.\nFollow these five, and your code is easy to change again.\n\nWatch next: How to Use AI as a Developer: 7 Senior Dev Rules: https://youtu.be/t_uXaF6orNk\n\nFollow: Instagram https://www.instagram.com/bytecodemedia/ | Facebook https://www.facebook.com/profile.php?id=61594163806336\nSubscribe: https://www.youtube.com/@bytecodemedia?sub_confirmation=1\n\n#shorts #coding #programming #developer #softwareengineer #tech\n\nWhich rule do you break most? Comment one word.\n",
+ "pinned_comment": "Your code works, but nobody can change it. Which rule do you break most: DRY, KISS, YAGNI, one job per function, or fail fast? Comment one word.",
+ "comment_question": "Which rule do you break most? Comment one word.",
+ "tags": [
+  "clean code",
+  "coding principles",
+  "dry principle",
+  "kiss principle",
+  "yagni",
+  "single responsibility principle",
+  "fail fast",
+  "software design principles",
+  "senior developer",
+  "coding best practices",
+  "how to write clean code",
+  "programming tips",
+  "coding for beginners",
+  "software engineer"
+ ],
+ "playlist": "ByteCode Shorts: Coding Tips & Gotchas",
+ "related_video": "t_uXaF6orNk",
+ "related_video_title": "How to Use AI as a Developer: 7 Senior Dev Rules",
+ "related_reason": "Public long video (oEmbed title confirmed 2026-11-01 12:58 PKT). Same senior-developer-rules angle, and it is the long video fb-in linked in the IG caption. No clean-code long video exists. Runner-up: NS1a8GLcyao Vibe Coding Bugs: 5 Mistakes AI Agents Ship to Prod.",
+ "made_for_kids": false,
+ "altered_content": "No",
+ "category": "Science & Technology",
+ "language": "English",
+ "duration_s": 44.1,
+ "resolution": "1080x1920",
+ "fps": 60,
+ "sha256": "45ecc7907ae2ebf008362acbdc12d1f89e47f80a9b332073045174703f7ed2b6",
+ "approved_reel": {
+  "verdict": "APPROVE",
+  "score": 85,
+  "approved_sha": "45ecc7907ae2ebf008362acbdc12d1f89e47f80a9b332073045174703f7ed2b6",
+  "slot": "2026-11-01 ig_10:00"
+ },
+ "thumbnail": "cover.png",
+ "hashtags": "#shorts #coding #programming #developer #softwareengineer #tech",
+ "planned_publish": "2026-11-02 11:00 PKT",
+ "studio_dialog_time": "read the zone shown in the picker first (was GMT-0400 on 10-31; US DST ended Nov 1 so it may now be GMT-0500) and convert from PKT (UTC+5)",
+ "vidiq_keywords_to_check": [
+  "clean code",
+  "coding principles",
+  "dry kiss yagni",
+  "senior developer",
+  "coding best practices"
+ ],
+ "vidiq": "check on YouTube search results pages during upload",
+ "draft_source": "ByteCode YouTube SEO pack 2026-11-01 (as-is repost of tech expert-approved fb-in Reel; metadata only)"
+}

@@ -1,0 +1,16 @@
+[   0.0] eaturing.
+[   1.0] Explained in plain English.
+[   2.4] Most AI models like chat GPT and Claude are built to generate text, but what if your software
+[   8.0] doesn't need text at all?
+[   9.5] What if it just needs a decision?
+[  11.2] That's the idea.
+[  12.2] Jev, a new AIvelope from type AII, instead of generating a paragraph and then making
+[  17.6] your code parse that response.
+[  19.6] Jev takes your application state and structured questions, then returns type decisions with
+[  24.3] probabilities and confidence, so your software can ask things like which tool toymm, whether
+[  29.8] a request should go to a human.
+[  32.1] The interesting part is that Jev can evaluate multiple questions in parallel, and type safe
+[  37.0] reports response times as low as 70 milliseconds.
+[  40.6] It's designed for the decisions happening around them.
+[  45.9] Basically LLMs generate language.
+[  48.6] Jev is built to generate decisions.

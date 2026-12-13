@@ -1,0 +1,6763 @@
+{
+ "id": "concurrency-vs-parallelism-long",
+ "title": "Concurrency vs Parallelism",
+ "category": "CODING INTERVIEW",
+ "short": "CONCURRENCY VS PARALLELISM",
+ "theme": "mint",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "durationInFrames": 9586,
+ "voiceDuration": 311.93,
+ "scenes": [
+  {
+   "id": "hook",
+   "firstWord": 0.35,
+   "lastWord": 7.07,
+   "start": 0.0,
+   "end": 7.694,
+   "startFrame": 0,
+   "endFrame": 231
+  },
+  {
+   "id": "hook2",
+   "firstWord": 7.874,
+   "lastWord": 13.934,
+   "start": 7.694,
+   "end": 14.426,
+   "startFrame": 231,
+   "endFrame": 433
+  },
+  {
+   "id": "confuse",
+   "firstWord": 14.606,
+   "lastWord": 22.306,
+   "start": 14.426,
+   "end": 23.03,
+   "startFrame": 433,
+   "endFrame": 691
+  },
+  {
+   "id": "oneline",
+   "firstWord": 23.21,
+   "lastWord": 30.65,
+   "start": 23.03,
+   "end": 31.202,
+   "startFrame": 691,
+   "endFrame": 936
+  },
+  {
+   "id": "promise",
+   "firstWord": 31.382,
+   "lastWord": 40.222,
+   "start": 31.202,
+   "end": 40.934,
+   "startFrame": 936,
+   "endFrame": 1228
+  },
+  {
+   "id": "task",
+   "firstWord": 41.114,
+   "lastWord": 49.674,
+   "start": 40.934,
+   "end": 50.258,
+   "startFrame": 1228,
+   "endFrame": 1508
+  },
+  {
+   "id": "core",
+   "firstWord": 50.438,
+   "lastWord": 58.858,
+   "start": 50.258,
+   "end": 59.366,
+   "startFrame": 1508,
+   "endFrame": 1781
+  },
+  {
+   "id": "kitchen",
+   "firstWord": 59.546,
+   "lastWord": 64.246,
+   "start": 59.366,
+   "end": 64.802,
+   "startFrame": 1781,
+   "endFrame": 1944
+  },
+  {
+   "id": "serial",
+   "firstWord": 64.982,
+   "lastWord": 72.862,
+   "start": 64.802,
+   "end": 73.478,
+   "startFrame": 1944,
+   "endFrame": 2204
+  },
+  {
+   "id": "juggle",
+   "firstWord": 73.658,
+   "lastWord": 80.318,
+   "start": 73.478,
+   "end": 80.858,
+   "startFrame": 2204,
+   "endFrame": 2426
+  },
+  {
+   "id": "concdef",
+   "firstWord": 81.038,
+   "lastWord": 89.158,
+   "start": 80.858,
+   "end": 89.702,
+   "startFrame": 2426,
+   "endFrame": 2691
+  },
+  {
+   "id": "second",
+   "firstWord": 89.882,
+   "lastWord": 97.302,
+   "start": 89.702,
+   "end": 97.85,
+   "startFrame": 2691,
+   "endFrame": 2936
+  },
+  {
+   "id": "pardef",
+   "firstWord": 98.03,
+   "lastWord": 102.63,
+   "start": 97.85,
+   "end": 103.142,
+   "startFrame": 2936,
+   "endFrame": 3094
+  },
+  {
+   "id": "map",
+   "firstWord": 103.322,
+   "lastWord": 114.162,
+   "start": 103.142,
+   "end": 114.65,
+   "startFrame": 3094,
+   "endFrame": 3440
+  },
+  {
+   "id": "switch",
+   "firstWord": 114.83,
+   "lastWord": 125.69,
+   "start": 114.65,
+   "end": 126.302,
+   "startFrame": 3440,
+   "endFrame": 3789
+  },
+  {
+   "id": "illusion",
+   "firstWord": 126.482,
+   "lastWord": 134.122,
+   "start": 126.302,
+   "end": 134.618,
+   "startFrame": 3789,
+   "endFrame": 4039
+  },
+  {
+   "id": "waiting",
+   "firstWord": 134.798,
+   "lastWord": 149.462,
+   "start": 134.618,
+   "end": 149.582,
+   "startFrame": 4039,
+   "endFrame": 4487
+  },
+  {
+   "id": "usewait",
+   "firstWord": 149.762,
+   "lastWord": 157.522,
+   "start": 149.582,
+   "end": 158.186,
+   "startFrame": 4487,
+   "endFrame": 4746
+  },
+  {
+   "id": "async",
+   "firstWord": 158.366,
+   "lastWord": 169.166,
+   "start": 158.186,
+   "end": 169.742,
+   "startFrame": 4746,
+   "endFrame": 5092
+  },
+  {
+   "id": "cpubound",
+   "firstWord": 169.922,
+   "lastWord": 182.162,
+   "start": 169.742,
+   "end": 182.714,
+   "startFrame": 5092,
+   "endFrame": 5481
+  },
+  {
+   "id": "nohelp",
+   "firstWord": 182.894,
+   "lastWord": 190.314,
+   "start": 182.714,
+   "end": 190.982,
+   "startFrame": 5481,
+   "endFrame": 5729
+  },
+  {
+   "id": "split",
+   "firstWord": 191.162,
+   "lastWord": 201.682,
+   "start": 190.982,
+   "end": 202.322,
+   "startFrame": 5729,
+   "endFrame": 6070
+  },
+  {
+   "id": "upto",
+   "firstWord": 202.502,
+   "lastWord": 209.422,
+   "start": 202.322,
+   "end": 209.942,
+   "startFrame": 6070,
+   "endFrame": 6298
+  },
+  {
+   "id": "matrix",
+   "firstWord": 210.122,
+   "lastWord": 225.122,
+   "start": 209.942,
+   "end": 225.722,
+   "startFrame": 6298,
+   "endFrame": 6772
+  },
+  {
+   "id": "threads",
+   "firstWord": 225.902,
+   "lastWord": 235.642,
+   "start": 225.722,
+   "end": 236.15,
+   "startFrame": 6772,
+   "endFrame": 7084
+  },
+  {
+   "id": "danger",
+   "firstWord": 236.33,
+   "lastWord": 245.67,
+   "start": 236.15,
+   "end": 246.338,
+   "startFrame": 7084,
+   "endFrame": 7390
+  },
+  {
+   "id": "race",
+   "firstWord": 246.518,
+   "lastWord": 259.018,
+   "start": 246.338,
+   "end": 259.526,
+   "startFrame": 7390,
+   "endFrame": 7786
+  },
+  {
+   "id": "which",
+   "firstWord": 259.706,
+   "lastWord": 272.594,
+   "start": 259.526,
+   "end": 272.714,
+   "startFrame": 7786,
+   "endFrame": 8181
+  },
+  {
+   "id": "interview",
+   "firstWord": 272.894,
+   "lastWord": 289.194,
+   "start": 272.714,
+   "end": 289.79,
+   "startFrame": 8181,
+   "endFrame": 8694
+  },
+  {
+   "id": "recap",
+   "firstWord": 289.97,
+   "lastWord": 302.37,
+   "start": 289.79,
+   "end": 302.978,
+   "startFrame": 8694,
+   "endFrame": 9089
+  },
+  {
+   "id": "cta",
+   "firstWord": 303.158,
+   "lastWord": 311.058,
+   "start": 302.978,
+   "end": 319.53,
+   "startFrame": 9089,
+   "endFrame": 9586
+  }
+ ],
+ "words": [
+  {
+   "text": "Your",
+   "key": false,
+   "scene": "hook",
+   "start": 0.35,
+   "end": 0.67
+  },
+  {
+   "text": "app",
+   "key": false,
+   "scene": "hook",
+   "start": 0.67,
+   "end": 0.87
+  },
+  {
+   "text": "runs",
+   "key": false,
+   "scene": "hook",
+   "start": 0.87,
+   "end": 1.05
+  },
+  {
+   "text": "on",
+   "key": false,
+   "scene": "hook",
+   "start": 1.05,
+   "end": 1.23
+  },
+  {
+   "text": "one",
+   "key": false,
+   "scene": "hook",
+   "start": 1.23,
+   "end": 1.39
+  },
+  {
+   "text": "CPU",
+   "key": false,
+   "scene": "hook",
+   "start": 1.39,
+   "end": 1.69
+  },
+  {
+   "text": "core.",
+   "key": false,
+   "scene": "hook",
+   "start": 1.69,
+   "end": 2.13
+  },
+  {
+   "text": "A",
+   "key": false,
+   "scene": "hook",
+   "start": 2.13,
+   "end": 2.52
+  },
+  {
+   "text": "hundred",
+   "key": false,
+   "scene": "hook",
+   "start": 2.52,
+   "end": 2.91
+  },
+  {
+   "text": "users",
+   "key": false,
+   "scene": "hook",
+   "start": 2.91,
+   "end": 3.33
+  },
+  {
+   "text": "click",
+   "key": false,
+   "scene": "hook",
+   "start": 3.33,
+   "end": 3.59
+  },
+  {
+   "text": "at",
+   "key": false,
+   "scene": "hook",
+   "start": 3.59,
+   "end": 3.77
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "hook",
+   "start": 3.77,
+   "end": 3.87
+  },
+  {
+   "text": "same",
+   "key": false,
+   "scene": "hook",
+   "start": 3.87,
+   "end": 4.11
+  },
+  {
+   "text": "time.",
+   "key": false,
+   "scene": "hook",
+   "start": 4.11,
+   "end": 4.39
+  },
+  {
+   "text": "And",
+   "key": false,
+   "scene": "hook",
+   "start": 4.87,
+   "end": 4.99
+  },
+  {
+   "text": "somehow,",
+   "key": false,
+   "scene": "hook",
+   "start": 4.99,
+   "end": 5.33
+  },
+  {
+   "text": "every",
+   "key": false,
+   "scene": "hook",
+   "start": 5.65,
+   "end": 5.85
+  },
+  {
+   "text": "single",
+   "key": false,
+   "scene": "hook",
+   "start": 5.85,
+   "end": 6.15
+  },
+  {
+   "text": "one",
+   "key": false,
+   "scene": "hook",
+   "start": 6.15,
+   "end": 6.33
+  },
+  {
+   "text": "of",
+   "key": false,
+   "scene": "hook",
+   "start": 6.33,
+   "end": 6.43
+  },
+  {
+   "text": "them",
+   "key": false,
+   "scene": "hook",
+   "start": 6.43,
+   "end": 6.53
+  },
+  {
+   "text": "gets",
+   "key": false,
+   "scene": "hook",
+   "start": 6.53,
+   "end": 6.71
+  },
+  {
+   "text": "an",
+   "key": false,
+   "scene": "hook",
+   "start": 6.71,
+   "end": 6.85
+  },
+  {
+   "text": "answer.",
+   "key": false,
+   "scene": "hook",
+   "start": 6.85,
+   "end": 7.07
+  },
+  {
+   "text": "How",
+   "key": false,
+   "scene": "hook2",
+   "start": 7.874,
+   "end": 8.194
+  },
+  {
+   "text": "is",
+   "key": false,
+   "scene": "hook2",
+   "start": 8.194,
+   "end": 8.334
+  },
+  {
+   "text": "that",
+   "key": false,
+   "scene": "hook2",
+   "start": 8.334,
+   "end": 8.474
+  },
+  {
+   "text": "possible?",
+   "key": false,
+   "scene": "hook2",
+   "start": 8.474,
+   "end": 8.914
+  },
+  {
+   "text": "The",
+   "key": false,
+   "scene": "hook2",
+   "start": 9.514,
+   "end": 9.654
+  },
+  {
+   "text": "answer",
+   "key": false,
+   "scene": "hook2",
+   "start": 9.654,
+   "end": 9.934
+  },
+  {
+   "text": "is",
+   "key": false,
+   "scene": "hook2",
+   "start": 9.934,
+   "end": 10.094
+  },
+  {
+   "text": "concurrency.",
+   "key": false,
+   "scene": "hook2",
+   "start": 10.094,
+   "end": 10.714
+  },
+  {
+   "text": "And",
+   "key": false,
+   "scene": "hook2",
+   "start": 11.314,
+   "end": 11.394
+  },
+  {
+   "text": "no,",
+   "key": false,
+   "scene": "hook2",
+   "start": 11.394,
+   "end": 11.594
+  },
+  {
+   "text": "concurrency",
+   "key": false,
+   "scene": "hook2",
+   "start": 11.774,
+   "end": 12.314
+  },
+  {
+   "text": "is",
+   "key": false,
+   "scene": "hook2",
+   "start": 12.314,
+   "end": 12.534
+  },
+  {
+   "text": "not",
+   "key": false,
+   "scene": "hook2",
+   "start": 12.534,
+   "end": 12.754
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "hook2",
+   "start": 12.754,
+   "end": 12.954
+  },
+  {
+   "text": "same",
+   "key": false,
+   "scene": "hook2",
+   "start": 12.954,
+   "end": 13.174
+  },
+  {
+   "text": "as",
+   "key": false,
+   "scene": "hook2",
+   "start": 13.174,
+   "end": 13.294
+  },
+  {
+   "text": "parallelism.",
+   "key": false,
+   "scene": "hook2",
+   "start": 13.294,
+   "end": 13.934
+  },
+  {
+   "text": "Concurrency",
+   "key": false,
+   "scene": "confuse",
+   "start": 14.606,
+   "end": 15.366
+  },
+  {
+   "text": "and",
+   "key": false,
+   "scene": "confuse",
+   "start": 15.366,
+   "end": 15.586
+  },
+  {
+   "text": "parallelism",
+   "key": false,
+   "scene": "confuse",
+   "start": 15.586,
+   "end": 16.306
+  },
+  {
+   "text": "sound",
+   "key": false,
+   "scene": "confuse",
+   "start": 16.306,
+   "end": 16.566
+  },
+  {
+   "text": "like",
+   "key": false,
+   "scene": "confuse",
+   "start": 16.566,
+   "end": 16.746
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "confuse",
+   "start": 16.746,
+   "end": 16.866
+  },
+  {
+   "text": "same",
+   "key": false,
+   "scene": "confuse",
+   "start": 16.866,
+   "end": 17.106
+  },
+  {
+   "text": "thing.",
+   "key": false,
+   "scene": "confuse",
+   "start": 17.106,
+   "end": 17.366
+  },
+  {
+   "text": "Both",
+   "key": false,
+   "scene": "confuse",
+   "start": 17.806,
+   "end": 18.026
+  },
+  {
+   "text": "are",
+   "key": false,
+   "scene": "confuse",
+   "start": 18.026,
+   "end": 18.166
+  },
+  {
+   "text": "about",
+   "key": false,
+   "scene": "confuse",
+   "start": 18.166,
+   "end": 18.346
+  },
+  {
+   "text": "many",
+   "key": false,
+   "scene": "confuse",
+   "start": 18.346,
+   "end": 18.606
+  },
+  {
+   "text": "tasks.",
+   "key": false,
+   "scene": "confuse",
+   "start": 18.606,
+   "end": 19.026
+  },
+  {
+   "text": "So",
+   "key": false,
+   "scene": "confuse",
+   "start": 19.526,
+   "end": 19.766
+  },
+  {
+   "text": "most",
+   "key": false,
+   "scene": "confuse",
+   "start": 19.766,
+   "end": 20.006
+  },
+  {
+   "text": "developers",
+   "key": false,
+   "scene": "confuse",
+   "start": 20.006,
+   "end": 20.366
+  },
+  {
+   "text": "mix",
+   "key": false,
+   "scene": "confuse",
+   "start": 20.366,
+   "end": 20.746
+  },
+  {
+   "text": "them",
+   "key": false,
+   "scene": "confuse",
+   "start": 20.746,
+   "end": 20.966
+  },
+  {
+   "text": "up,",
+   "key": false,
+   "scene": "confuse",
+   "start": 20.966,
+   "end": 21.166
+  },
+  {
+   "text": "even",
+   "key": false,
+   "scene": "confuse",
+   "start": 21.406,
+   "end": 21.606
+  },
+  {
+   "text": "in",
+   "key": false,
+   "scene": "confuse",
+   "start": 21.606,
+   "end": 21.746
+  },
+  {
+   "text": "job",
+   "key": false,
+   "scene": "confuse",
+   "start": 21.746,
+   "end": 21.986
+  },
+  {
+   "text": "interviews.",
+   "key": false,
+   "scene": "confuse",
+   "start": 21.986,
+   "end": 22.306
+  },
+  {
+   "text": "Here",
+   "key": false,
+   "scene": "oneline",
+   "start": 23.21,
+   "end": 23.42
+  },
+  {
+   "text": "is",
+   "key": false,
+   "scene": "oneline",
+   "start": 23.42,
+   "end": 23.63
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "oneline",
+   "start": 23.63,
+   "end": 23.71
+  },
+  {
+   "text": "short",
+   "key": false,
+   "scene": "oneline",
+   "start": 23.71,
+   "end": 23.91
+  },
+  {
+   "text": "version.",
+   "key": false,
+   "scene": "oneline",
+   "start": 23.91,
+   "end": 24.25
+  },
+  {
+   "text": "Concurrency",
+   "key": false,
+   "scene": "oneline",
+   "start": 24.69,
+   "end": 25.27
+  },
+  {
+   "text": "means",
+   "key": false,
+   "scene": "oneline",
+   "start": 25.27,
+   "end": 25.51
+  },
+  {
+   "text": "dealing",
+   "key": false,
+   "scene": "oneline",
+   "start": 25.51,
+   "end": 25.87
+  },
+  {
+   "text": "with",
+   "key": false,
+   "scene": "oneline",
+   "start": 25.87,
+   "end": 26.09
+  },
+  {
+   "text": "many",
+   "key": false,
+   "scene": "oneline",
+   "start": 26.09,
+   "end": 26.47
+  },
+  {
+   "text": "tasks",
+   "key": false,
+   "scene": "oneline",
+   "start": 26.47,
+   "end": 26.85
+  },
+  {
+   "text": "at",
+   "key": false,
+   "scene": "oneline",
+   "start": 26.85,
+   "end": 27.03
+  },
+  {
+   "text": "once.",
+   "key": false,
+   "scene": "oneline",
+   "start": 27.03,
+   "end": 27.25
+  },
+  {
+   "text": "Parallelism",
+   "key": false,
+   "scene": "oneline",
+   "start": 27.81,
+   "end": 28.43
+  },
+  {
+   "text": "means",
+   "key": false,
+   "scene": "oneline",
+   "start": 28.43,
+   "end": 28.73
+  },
+  {
+   "text": "doing",
+   "key": false,
+   "scene": "oneline",
+   "start": 28.73,
+   "end": 28.97
+  },
+  {
+   "text": "many",
+   "key": false,
+   "scene": "oneline",
+   "start": 28.97,
+   "end": 29.35
+  },
+  {
+   "text": "tasks",
+   "key": false,
+   "scene": "oneline",
+   "start": 29.35,
+   "end": 29.81
+  },
+  {
+   "text": "at",
+   "key": false,
+   "scene": "oneline",
+   "start": 29.81,
+   "end": 30.01
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "oneline",
+   "start": 30.01,
+   "end": 30.13
+  },
+  {
+   "text": "same",
+   "key": false,
+   "scene": "oneline",
+   "start": 30.13,
+   "end": 30.33
+  },
+  {
+   "text": "instant.",
+   "key": false,
+   "scene": "oneline",
+   "start": 30.33,
+   "end": 30.65
+  },
+  {
+   "text": "That",
+   "key": false,
+   "scene": "promise",
+   "start": 31.382,
+   "end": 31.702
+  },
+  {
+   "text": "sounds",
+   "key": false,
+   "scene": "promise",
+   "start": 31.702,
+   "end": 31.902
+  },
+  {
+   "text": "like",
+   "key": false,
+   "scene": "promise",
+   "start": 31.902,
+   "end": 32.082
+  },
+  {
+   "text": "a",
+   "key": false,
+   "scene": "promise",
+   "start": 32.082,
+   "end": 32.182
+  },
+  {
+   "text": "small",
+   "key": false,
+   "scene": "promise",
+   "start": 32.182,
+   "end": 32.402
+  },
+  {
+   "text": "difference.",
+   "key": false,
+   "scene": "promise",
+   "start": 32.402,
+   "end": 32.802
+  },
+  {
+   "text": "But",
+   "key": false,
+   "scene": "promise",
+   "start": 33.222,
+   "end": 33.482
+  },
+  {
+   "text": "it",
+   "key": false,
+   "scene": "promise",
+   "start": 33.482,
+   "end": 33.602
+  },
+  {
+   "text": "changes",
+   "key": false,
+   "scene": "promise",
+   "start": 33.602,
+   "end": 33.842
+  },
+  {
+   "text": "how",
+   "key": false,
+   "scene": "promise",
+   "start": 33.842,
+   "end": 34.102
+  },
+  {
+   "text": "you",
+   "key": false,
+   "scene": "promise",
+   "start": 34.102,
+   "end": 34.242
+  },
+  {
+   "text": "write",
+   "key": false,
+   "scene": "promise",
+   "start": 34.242,
+   "end": 34.422
+  },
+  {
+   "text": "code,",
+   "key": false,
+   "scene": "promise",
+   "start": 34.422,
+   "end": 34.762
+  },
+  {
+   "text": "and",
+   "key": false,
+   "scene": "promise",
+   "start": 34.762,
+   "end": 35.222
+  },
+  {
+   "text": "how",
+   "key": false,
+   "scene": "promise",
+   "start": 35.222,
+   "end": 35.402
+  },
+  {
+   "text": "fast",
+   "key": false,
+   "scene": "promise",
+   "start": 35.402,
+   "end": 35.682
+  },
+  {
+   "text": "your",
+   "key": false,
+   "scene": "promise",
+   "start": 35.682,
+   "end": 35.882
+  },
+  {
+   "text": "program",
+   "key": false,
+   "scene": "promise",
+   "start": 35.882,
+   "end": 36.182
+  },
+  {
+   "text": "runs.",
+   "key": false,
+   "scene": "promise",
+   "start": 36.182,
+   "end": 36.582
+  },
+  {
+   "text": "So",
+   "key": false,
+   "scene": "promise",
+   "start": 37.162,
+   "end": 37.342
+  },
+  {
+   "text": "let's",
+   "key": false,
+   "scene": "promise",
+   "start": 37.342,
+   "end": 37.562
+  },
+  {
+   "text": "break",
+   "key": false,
+   "scene": "promise",
+   "start": 37.562,
+   "end": 37.702
+  },
+  {
+   "text": "it",
+   "key": false,
+   "scene": "promise",
+   "start": 37.702,
+   "end": 37.842
+  },
+  {
+   "text": "down,",
+   "key": false,
+   "scene": "promise",
+   "start": 37.842,
+   "end": 38.082
+  },
+  {
+   "text": "step",
+   "key": false,
+   "scene": "promise",
+   "start": 38.082,
+   "end": 38.542
+  },
+  {
+   "text": "by",
+   "key": false,
+   "scene": "promise",
+   "start": 38.542,
+   "end": 38.742
+  },
+  {
+   "text": "step,",
+   "key": false,
+   "scene": "promise",
+   "start": 38.742,
+   "end": 39.082
+  },
+  {
+   "text": "with",
+   "key": false,
+   "scene": "promise",
+   "start": 39.082,
+   "end": 39.482
+  },
+  {
+   "text": "simple",
+   "key": false,
+   "scene": "promise",
+   "start": 39.482,
+   "end": 39.802
+  },
+  {
+   "text": "examples.",
+   "key": false,
+   "scene": "promise",
+   "start": 39.802,
+   "end": 40.222
+  },
+  {
+   "text": "First,",
+   "key": false,
+   "scene": "task",
+   "start": 41.114,
+   "end": 41.554
+  },
+  {
+   "text": "what",
+   "key": false,
+   "scene": "task",
+   "start": 41.994,
+   "end": 42.154
+  },
+  {
+   "text": "is",
+   "key": false,
+   "scene": "task",
+   "start": 42.154,
+   "end": 42.254
+  },
+  {
+   "text": "a",
+   "key": false,
+   "scene": "task",
+   "start": 42.254,
+   "end": 42.374
+  },
+  {
+   "text": "task?",
+   "key": false,
+   "scene": "task",
+   "start": 42.374,
+   "end": 42.634
+  },
+  {
+   "text": "A",
+   "key": false,
+   "scene": "task",
+   "start": 43.174,
+   "end": 43.314
+  },
+  {
+   "text": "task",
+   "key": false,
+   "scene": "task",
+   "start": 43.314,
+   "end": 43.574
+  },
+  {
+   "text": "is",
+   "key": false,
+   "scene": "task",
+   "start": 43.574,
+   "end": 43.774
+  },
+  {
+   "text": "just",
+   "key": false,
+   "scene": "task",
+   "start": 43.774,
+   "end": 43.974
+  },
+  {
+   "text": "one",
+   "key": false,
+   "scene": "task",
+   "start": 43.974,
+   "end": 44.174
+  },
+  {
+   "text": "piece",
+   "key": false,
+   "scene": "task",
+   "start": 44.174,
+   "end": 44.354
+  },
+  {
+   "text": "of",
+   "key": false,
+   "scene": "task",
+   "start": 44.354,
+   "end": 44.534
+  },
+  {
+   "text": "work",
+   "key": false,
+   "scene": "task",
+   "start": 44.534,
+   "end": 44.714
+  },
+  {
+   "text": "your",
+   "key": false,
+   "scene": "task",
+   "start": 44.714,
+   "end": 44.874
+  },
+  {
+   "text": "program",
+   "key": false,
+   "scene": "task",
+   "start": 44.874,
+   "end": 45.274
+  },
+  {
+   "text": "must",
+   "key": false,
+   "scene": "task",
+   "start": 45.274,
+   "end": 45.614
+  },
+  {
+   "text": "do.",
+   "key": false,
+   "scene": "task",
+   "start": 45.614,
+   "end": 45.854
+  },
+  {
+   "text": "Like",
+   "key": false,
+   "scene": "task",
+   "start": 46.274,
+   "end": 46.454
+  },
+  {
+   "text": "answering",
+   "key": false,
+   "scene": "task",
+   "start": 46.454,
+   "end": 46.774
+  },
+  {
+   "text": "a",
+   "key": false,
+   "scene": "task",
+   "start": 46.774,
+   "end": 46.954
+  },
+  {
+   "text": "user,",
+   "key": false,
+   "scene": "task",
+   "start": 46.954,
+   "end": 47.274
+  },
+  {
+   "text": "reading",
+   "key": false,
+   "scene": "task",
+   "start": 47.614,
+   "end": 47.854
+  },
+  {
+   "text": "a",
+   "key": false,
+   "scene": "task",
+   "start": 47.854,
+   "end": 48.014
+  },
+  {
+   "text": "file,",
+   "key": false,
+   "scene": "task",
+   "start": 48.014,
+   "end": 48.394
+  },
+  {
+   "text": "or",
+   "key": false,
+   "scene": "task",
+   "start": 48.754,
+   "end": 48.814
+  },
+  {
+   "text": "resizing",
+   "key": false,
+   "scene": "task",
+   "start": 48.814,
+   "end": 49.294
+  },
+  {
+   "text": "a",
+   "key": false,
+   "scene": "task",
+   "start": 49.294,
+   "end": 49.454
+  },
+  {
+   "text": "photo.",
+   "key": false,
+   "scene": "task",
+   "start": 49.454,
+   "end": 49.674
+  },
+  {
+   "text": "Tasks",
+   "key": false,
+   "scene": "core",
+   "start": 50.438,
+   "end": 50.978
+  },
+  {
+   "text": "run",
+   "key": false,
+   "scene": "core",
+   "start": 50.978,
+   "end": 51.138
+  },
+  {
+   "text": "on",
+   "key": false,
+   "scene": "core",
+   "start": 51.138,
+   "end": 51.278
+  },
+  {
+   "text": "a",
+   "key": false,
+   "scene": "core",
+   "start": 51.278,
+   "end": 51.398
+  },
+  {
+   "text": "CPU",
+   "key": false,
+   "scene": "core",
+   "start": 51.398,
+   "end": 51.698
+  },
+  {
+   "text": "core.",
+   "key": false,
+   "scene": "core",
+   "start": 51.698,
+   "end": 52.118
+  },
+  {
+   "text": "A",
+   "key": false,
+   "scene": "core",
+   "start": 52.678,
+   "end": 52.758
+  },
+  {
+   "text": "core",
+   "key": false,
+   "scene": "core",
+   "start": 52.758,
+   "end": 52.978
+  },
+  {
+   "text": "is",
+   "key": false,
+   "scene": "core",
+   "start": 52.978,
+   "end": 53.138
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "core",
+   "start": 53.138,
+   "end": 53.238
+  },
+  {
+   "text": "part",
+   "key": false,
+   "scene": "core",
+   "start": 53.238,
+   "end": 53.498
+  },
+  {
+   "text": "of",
+   "key": false,
+   "scene": "core",
+   "start": 53.498,
+   "end": 53.598
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "core",
+   "start": 53.598,
+   "end": 53.698
+  },
+  {
+   "text": "processor",
+   "key": false,
+   "scene": "core",
+   "start": 53.698,
+   "end": 54.178
+  },
+  {
+   "text": "that",
+   "key": false,
+   "scene": "core",
+   "start": 54.178,
+   "end": 54.458
+  },
+  {
+   "text": "runs",
+   "key": false,
+   "scene": "core",
+   "start": 54.458,
+   "end": 54.678
+  },
+  {
+   "text": "instructions.",
+   "key": false,
+   "scene": "core",
+   "start": 54.678,
+   "end": 55.198
+  },
+  {
+   "text": "And",
+   "key": false,
+   "scene": "core",
+   "start": 55.738,
+   "end": 55.958
+  },
+  {
+   "text": "one",
+   "key": false,
+   "scene": "core",
+   "start": 55.958,
+   "end": 56.158
+  },
+  {
+   "text": "core",
+   "key": false,
+   "scene": "core",
+   "start": 56.158,
+   "end": 56.438
+  },
+  {
+   "text": "can",
+   "key": false,
+   "scene": "core",
+   "start": 56.438,
+   "end": 56.638
+  },
+  {
+   "text": "run",
+   "key": false,
+   "scene": "core",
+   "start": 56.638,
+   "end": 56.878
+  },
+  {
+   "text": "only",
+   "key": false,
+   "scene": "core",
+   "start": 56.878,
+   "end": 57.198
+  },
+  {
+   "text": "one",
+   "key": false,
+   "scene": "core",
+   "start": 57.198,
+   "end": 57.438
+  },
+  {
+   "text": "stream",
+   "key": false,
+   "scene": "core",
+   "start": 57.438,
+   "end": 57.678
+  },
+  {
+   "text": "of",
+   "key": false,
+   "scene": "core",
+   "start": 57.678,
+   "end": 57.818
+  },
+  {
+   "text": "instructions",
+   "key": false,
+   "scene": "core",
+   "start": 57.818,
+   "end": 58.278
+  },
+  {
+   "text": "at",
+   "key": false,
+   "scene": "core",
+   "start": 58.278,
+   "end": 58.498
+  },
+  {
+   "text": "a",
+   "key": false,
+   "scene": "core",
+   "start": 58.498,
+   "end": 58.578
+  },
+  {
+   "text": "time.",
+   "key": false,
+   "scene": "core",
+   "start": 58.578,
+   "end": 58.858
+  },
+  {
+   "text": "Let's",
+   "key": false,
+   "scene": "kitchen",
+   "start": 59.546,
+   "end": 59.946
+  },
+  {
+   "text": "use",
+   "key": false,
+   "scene": "kitchen",
+   "start": 59.946,
+   "end": 60.026
+  },
+  {
+   "text": "a",
+   "key": false,
+   "scene": "kitchen",
+   "start": 60.026,
+   "end": 60.126
+  },
+  {
+   "text": "kitchen.",
+   "key": false,
+   "scene": "kitchen",
+   "start": 60.126,
+   "end": 60.346
+  },
+  {
+   "text": "You",
+   "key": false,
+   "scene": "kitchen",
+   "start": 60.906,
+   "end": 61.046
+  },
+  {
+   "text": "are",
+   "key": false,
+   "scene": "kitchen",
+   "start": 61.046,
+   "end": 61.146
+  },
+  {
+   "text": "one",
+   "key": false,
+   "scene": "kitchen",
+   "start": 61.146,
+   "end": 61.326
+  },
+  {
+   "text": "cook.",
+   "key": false,
+   "scene": "kitchen",
+   "start": 61.326,
+   "end": 61.586
+  },
+  {
+   "text": "And",
+   "key": false,
+   "scene": "kitchen",
+   "start": 62.006,
+   "end": 62.246
+  },
+  {
+   "text": "you",
+   "key": false,
+   "scene": "kitchen",
+   "start": 62.246,
+   "end": 62.346
+  },
+  {
+   "text": "must",
+   "key": false,
+   "scene": "kitchen",
+   "start": 62.346,
+   "end": 62.506
+  },
+  {
+   "text": "make",
+   "key": false,
+   "scene": "kitchen",
+   "start": 62.506,
+   "end": 62.706
+  },
+  {
+   "text": "soup,",
+   "key": false,
+   "scene": "kitchen",
+   "start": 62.706,
+   "end": 63.006
+  },
+  {
+   "text": "rice,",
+   "key": false,
+   "scene": "kitchen",
+   "start": 63.326,
+   "end": 63.586
+  },
+  {
+   "text": "and",
+   "key": false,
+   "scene": "kitchen",
+   "start": 63.926,
+   "end": 63.986
+  },
+  {
+   "text": "tea.",
+   "key": false,
+   "scene": "kitchen",
+   "start": 63.986,
+   "end": 64.246
+  },
+  {
+   "text": "The",
+   "key": false,
+   "scene": "serial",
+   "start": 64.982,
+   "end": 65.302
+  },
+  {
+   "text": "slow",
+   "key": false,
+   "scene": "serial",
+   "start": 65.302,
+   "end": 65.522
+  },
+  {
+   "text": "way",
+   "key": false,
+   "scene": "serial",
+   "start": 65.522,
+   "end": 65.762
+  },
+  {
+   "text": "is",
+   "key": false,
+   "scene": "serial",
+   "start": 65.762,
+   "end": 65.902
+  },
+  {
+   "text": "one",
+   "key": false,
+   "scene": "serial",
+   "start": 65.902,
+   "end": 66.042
+  },
+  {
+   "text": "by",
+   "key": false,
+   "scene": "serial",
+   "start": 66.042,
+   "end": 66.222
+  },
+  {
+   "text": "one.",
+   "key": false,
+   "scene": "serial",
+   "start": 66.222,
+   "end": 66.502
+  },
+  {
+   "text": "Make",
+   "key": false,
+   "scene": "serial",
+   "start": 67.002,
+   "end": 67.122
+  },
+  {
+   "text": "all",
+   "key": false,
+   "scene": "serial",
+   "start": 67.122,
+   "end": 67.262
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "serial",
+   "start": 67.262,
+   "end": 67.382
+  },
+  {
+   "text": "soup.",
+   "key": false,
+   "scene": "serial",
+   "start": 67.382,
+   "end": 67.622
+  },
+  {
+   "text": "Then",
+   "key": false,
+   "scene": "serial",
+   "start": 68.062,
+   "end": 68.282
+  },
+  {
+   "text": "start",
+   "key": false,
+   "scene": "serial",
+   "start": 68.282,
+   "end": 68.482
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "serial",
+   "start": 68.482,
+   "end": 68.642
+  },
+  {
+   "text": "rice.",
+   "key": false,
+   "scene": "serial",
+   "start": 68.642,
+   "end": 68.862
+  },
+  {
+   "text": "Then",
+   "key": false,
+   "scene": "serial",
+   "start": 69.422,
+   "end": 69.662
+  },
+  {
+   "text": "make",
+   "key": false,
+   "scene": "serial",
+   "start": 69.662,
+   "end": 69.822
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "serial",
+   "start": 69.822,
+   "end": 69.942
+  },
+  {
+   "text": "tea.",
+   "key": false,
+   "scene": "serial",
+   "start": 69.942,
+   "end": 70.162
+  },
+  {
+   "text": "While",
+   "key": false,
+   "scene": "serial",
+   "start": 70.602,
+   "end": 70.782
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "serial",
+   "start": 70.782,
+   "end": 70.902
+  },
+  {
+   "text": "soup",
+   "key": false,
+   "scene": "serial",
+   "start": 70.902,
+   "end": 71.142
+  },
+  {
+   "text": "boils,",
+   "key": false,
+   "scene": "serial",
+   "start": 71.142,
+   "end": 71.402
+  },
+  {
+   "text": "you",
+   "key": false,
+   "scene": "serial",
+   "start": 71.682,
+   "end": 71.742
+  },
+  {
+   "text": "just",
+   "key": false,
+   "scene": "serial",
+   "start": 71.742,
+   "end": 71.942
+  },
+  {
+   "text": "stand",
+   "key": false,
+   "scene": "serial",
+   "start": 71.942,
+   "end": 72.182
+  },
+  {
+   "text": "there",
+   "key": false,
+   "scene": "serial",
+   "start": 72.182,
+   "end": 72.422
+  },
+  {
+   "text": "and",
+   "key": false,
+   "scene": "serial",
+   "start": 72.422,
+   "end": 72.622
+  },
+  {
+   "text": "wait.",
+   "key": false,
+   "scene": "serial",
+   "start": 72.622,
+   "end": 72.862
+  },
+  {
+   "text": "A",
+   "key": false,
+   "scene": "juggle",
+   "start": 73.658,
+   "end": 73.958
+  },
+  {
+   "text": "smart",
+   "key": false,
+   "scene": "juggle",
+   "start": 73.958,
+   "end": 74.178
+  },
+  {
+   "text": "cook",
+   "key": false,
+   "scene": "juggle",
+   "start": 74.178,
+   "end": 74.418
+  },
+  {
+   "text": "does",
+   "key": false,
+   "scene": "juggle",
+   "start": 74.418,
+   "end": 74.578
+  },
+  {
+   "text": "better.",
+   "key": false,
+   "scene": "juggle",
+   "start": 74.578,
+   "end": 74.878
+  },
+  {
+   "text": "Put",
+   "key": false,
+   "scene": "juggle",
+   "start": 75.298,
+   "end": 75.498
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "juggle",
+   "start": 75.498,
+   "end": 75.618
+  },
+  {
+   "text": "soup",
+   "key": false,
+   "scene": "juggle",
+   "start": 75.618,
+   "end": 75.838
+  },
+  {
+   "text": "on",
+   "key": false,
+   "scene": "juggle",
+   "start": 75.838,
+   "end": 75.998
+  },
+  {
+   "text": "to",
+   "key": false,
+   "scene": "juggle",
+   "start": 75.998,
+   "end": 76.078
+  },
+  {
+   "text": "boil.",
+   "key": false,
+   "scene": "juggle",
+   "start": 76.078,
+   "end": 76.278
+  },
+  {
+   "text": "While",
+   "key": false,
+   "scene": "juggle",
+   "start": 76.738,
+   "end": 76.958
+  },
+  {
+   "text": "it",
+   "key": false,
+   "scene": "juggle",
+   "start": 76.958,
+   "end": 77.058
+  },
+  {
+   "text": "boils,",
+   "key": false,
+   "scene": "juggle",
+   "start": 77.058,
+   "end": 77.298
+  },
+  {
+   "text": "wash",
+   "key": false,
+   "scene": "juggle",
+   "start": 77.638,
+   "end": 77.818
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "juggle",
+   "start": 77.818,
+   "end": 77.978
+  },
+  {
+   "text": "rice.",
+   "key": false,
+   "scene": "juggle",
+   "start": 77.978,
+   "end": 78.198
+  },
+  {
+   "text": "While",
+   "key": false,
+   "scene": "juggle",
+   "start": 78.678,
+   "end": 78.958
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "juggle",
+   "start": 78.958,
+   "end": 79.078
+  },
+  {
+   "text": "rice",
+   "key": false,
+   "scene": "juggle",
+   "start": 79.078,
+   "end": 79.278
+  },
+  {
+   "text": "cooks,",
+   "key": false,
+   "scene": "juggle",
+   "start": 79.278,
+   "end": 79.538
+  },
+  {
+   "text": "make",
+   "key": false,
+   "scene": "juggle",
+   "start": 79.898,
+   "end": 79.978
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "juggle",
+   "start": 79.978,
+   "end": 80.118
+  },
+  {
+   "text": "tea.",
+   "key": false,
+   "scene": "juggle",
+   "start": 80.118,
+   "end": 80.318
+  },
+  {
+   "text": "This",
+   "key": false,
+   "scene": "concdef",
+   "start": 81.038,
+   "end": 81.398
+  },
+  {
+   "text": "is",
+   "key": false,
+   "scene": "concdef",
+   "start": 81.398,
+   "end": 81.518
+  },
+  {
+   "text": "concurrency.",
+   "key": false,
+   "scene": "concdef",
+   "start": 81.518,
+   "end": 82.138
+  },
+  {
+   "text": "You",
+   "key": false,
+   "scene": "concdef",
+   "start": 82.718,
+   "end": 82.838
+  },
+  {
+   "text": "are",
+   "key": false,
+   "scene": "concdef",
+   "start": 82.838,
+   "end": 82.938
+  },
+  {
+   "text": "still",
+   "key": false,
+   "scene": "concdef",
+   "start": 82.938,
+   "end": 83.138
+  },
+  {
+   "text": "one",
+   "key": false,
+   "scene": "concdef",
+   "start": 83.138,
+   "end": 83.358
+  },
+  {
+   "text": "cook.",
+   "key": false,
+   "scene": "concdef",
+   "start": 83.358,
+   "end": 83.618
+  },
+  {
+   "text": "You",
+   "key": false,
+   "scene": "concdef",
+   "start": 84.178,
+   "end": 84.278
+  },
+  {
+   "text": "never",
+   "key": false,
+   "scene": "concdef",
+   "start": 84.278,
+   "end": 84.438
+  },
+  {
+   "text": "do",
+   "key": false,
+   "scene": "concdef",
+   "start": 84.438,
+   "end": 84.598
+  },
+  {
+   "text": "two",
+   "key": false,
+   "scene": "concdef",
+   "start": 84.598,
+   "end": 84.778
+  },
+  {
+   "text": "things",
+   "key": false,
+   "scene": "concdef",
+   "start": 84.778,
+   "end": 85.118
+  },
+  {
+   "text": "in",
+   "key": false,
+   "scene": "concdef",
+   "start": 85.118,
+   "end": 85.278
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "concdef",
+   "start": 85.278,
+   "end": 85.378
+  },
+  {
+   "text": "exact",
+   "key": false,
+   "scene": "concdef",
+   "start": 85.378,
+   "end": 85.718
+  },
+  {
+   "text": "same",
+   "key": false,
+   "scene": "concdef",
+   "start": 85.718,
+   "end": 85.938
+  },
+  {
+   "text": "second.",
+   "key": false,
+   "scene": "concdef",
+   "start": 85.938,
+   "end": 86.298
+  },
+  {
+   "text": "But",
+   "key": false,
+   "scene": "concdef",
+   "start": 86.738,
+   "end": 86.918
+  },
+  {
+   "text": "all",
+   "key": false,
+   "scene": "concdef",
+   "start": 86.918,
+   "end": 87.118
+  },
+  {
+   "text": "three",
+   "key": false,
+   "scene": "concdef",
+   "start": 87.118,
+   "end": 87.318
+  },
+  {
+   "text": "dishes",
+   "key": false,
+   "scene": "concdef",
+   "start": 87.318,
+   "end": 87.578
+  },
+  {
+   "text": "are",
+   "key": false,
+   "scene": "concdef",
+   "start": 87.578,
+   "end": 87.798
+  },
+  {
+   "text": "in",
+   "key": false,
+   "scene": "concdef",
+   "start": 87.798,
+   "end": 87.898
+  },
+  {
+   "text": "progress",
+   "key": false,
+   "scene": "concdef",
+   "start": 87.898,
+   "end": 88.278
+  },
+  {
+   "text": "at",
+   "key": false,
+   "scene": "concdef",
+   "start": 88.278,
+   "end": 88.538
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "concdef",
+   "start": 88.538,
+   "end": 88.638
+  },
+  {
+   "text": "same",
+   "key": false,
+   "scene": "concdef",
+   "start": 88.638,
+   "end": 88.858
+  },
+  {
+   "text": "time.",
+   "key": false,
+   "scene": "concdef",
+   "start": 88.858,
+   "end": 89.158
+  },
+  {
+   "text": "Now,",
+   "key": false,
+   "scene": "second",
+   "start": 89.882,
+   "end": 90.322
+  },
+  {
+   "text": "add",
+   "key": false,
+   "scene": "second",
+   "start": 90.642,
+   "end": 90.762
+  },
+  {
+   "text": "a",
+   "key": false,
+   "scene": "second",
+   "start": 90.762,
+   "end": 90.862
+  },
+  {
+   "text": "second",
+   "key": false,
+   "scene": "second",
+   "start": 90.862,
+   "end": 91.082
+  },
+  {
+   "text": "cook.",
+   "key": false,
+   "scene": "second",
+   "start": 91.082,
+   "end": 91.362
+  },
+  {
+   "text": "One",
+   "key": false,
+   "scene": "second",
+   "start": 91.942,
+   "end": 92.082
+  },
+  {
+   "text": "cook",
+   "key": false,
+   "scene": "second",
+   "start": 92.082,
+   "end": 92.262
+  },
+  {
+   "text": "makes",
+   "key": false,
+   "scene": "second",
+   "start": 92.262,
+   "end": 92.482
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "second",
+   "start": 92.482,
+   "end": 92.662
+  },
+  {
+   "text": "soup.",
+   "key": false,
+   "scene": "second",
+   "start": 92.662,
+   "end": 92.882
+  },
+  {
+   "text": "The",
+   "key": false,
+   "scene": "second",
+   "start": 93.342,
+   "end": 93.522
+  },
+  {
+   "text": "other",
+   "key": false,
+   "scene": "second",
+   "start": 93.522,
+   "end": 93.702
+  },
+  {
+   "text": "cook",
+   "key": false,
+   "scene": "second",
+   "start": 93.702,
+   "end": 93.902
+  },
+  {
+   "text": "makes",
+   "key": false,
+   "scene": "second",
+   "start": 93.902,
+   "end": 94.122
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "second",
+   "start": 94.122,
+   "end": 94.262
+  },
+  {
+   "text": "rice.",
+   "key": false,
+   "scene": "second",
+   "start": 94.262,
+   "end": 94.462
+  },
+  {
+   "text": "In",
+   "key": false,
+   "scene": "second",
+   "start": 95.042,
+   "end": 95.222
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "second",
+   "start": 95.222,
+   "end": 95.322
+  },
+  {
+   "text": "same",
+   "key": false,
+   "scene": "second",
+   "start": 95.322,
+   "end": 95.502
+  },
+  {
+   "text": "second,",
+   "key": false,
+   "scene": "second",
+   "start": 95.502,
+   "end": 95.902
+  },
+  {
+   "text": "two",
+   "key": false,
+   "scene": "second",
+   "start": 96.262,
+   "end": 96.422
+  },
+  {
+   "text": "things",
+   "key": false,
+   "scene": "second",
+   "start": 96.422,
+   "end": 96.682
+  },
+  {
+   "text": "really",
+   "key": false,
+   "scene": "second",
+   "start": 96.682,
+   "end": 96.982
+  },
+  {
+   "text": "happen.",
+   "key": false,
+   "scene": "second",
+   "start": 96.982,
+   "end": 97.302
+  },
+  {
+   "text": "This",
+   "key": false,
+   "scene": "pardef",
+   "start": 98.03,
+   "end": 98.41
+  },
+  {
+   "text": "is",
+   "key": false,
+   "scene": "pardef",
+   "start": 98.41,
+   "end": 98.51
+  },
+  {
+   "text": "parallelism.",
+   "key": false,
+   "scene": "pardef",
+   "start": 98.51,
+   "end": 99.25
+  },
+  {
+   "text": "Two",
+   "key": false,
+   "scene": "pardef",
+   "start": 99.57,
+   "end": 99.87
+  },
+  {
+   "text": "or",
+   "key": false,
+   "scene": "pardef",
+   "start": 99.87,
+   "end": 100.09
+  },
+  {
+   "text": "more",
+   "key": false,
+   "scene": "pardef",
+   "start": 100.09,
+   "end": 100.27
+  },
+  {
+   "text": "workers,",
+   "key": false,
+   "scene": "pardef",
+   "start": 100.27,
+   "end": 100.65
+  },
+  {
+   "text": "doing",
+   "key": false,
+   "scene": "pardef",
+   "start": 100.65,
+   "end": 101.15
+  },
+  {
+   "text": "work",
+   "key": false,
+   "scene": "pardef",
+   "start": 101.15,
+   "end": 101.43
+  },
+  {
+   "text": "at",
+   "key": false,
+   "scene": "pardef",
+   "start": 101.43,
+   "end": 101.59
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "pardef",
+   "start": 101.59,
+   "end": 101.69
+  },
+  {
+   "text": "exact",
+   "key": false,
+   "scene": "pardef",
+   "start": 101.69,
+   "end": 102.01
+  },
+  {
+   "text": "same",
+   "key": false,
+   "scene": "pardef",
+   "start": 102.01,
+   "end": 102.27
+  },
+  {
+   "text": "time.",
+   "key": false,
+   "scene": "pardef",
+   "start": 102.27,
+   "end": 102.63
+  },
+  {
+   "text": "Now",
+   "key": false,
+   "scene": "map",
+   "start": 103.322,
+   "end": 103.682
+  },
+  {
+   "text": "back",
+   "key": false,
+   "scene": "map",
+   "start": 103.782,
+   "end": 103.902
+  },
+  {
+   "text": "to",
+   "key": false,
+   "scene": "map",
+   "start": 103.902,
+   "end": 104.022
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "map",
+   "start": 104.022,
+   "end": 104.102
+  },
+  {
+   "text": "computer.",
+   "key": false,
+   "scene": "map",
+   "start": 104.102,
+   "end": 104.402
+  },
+  {
+   "text": "The",
+   "key": false,
+   "scene": "map",
+   "start": 104.982,
+   "end": 105.102
+  },
+  {
+   "text": "cook",
+   "key": false,
+   "scene": "map",
+   "start": 105.102,
+   "end": 105.262
+  },
+  {
+   "text": "is",
+   "key": false,
+   "scene": "map",
+   "start": 105.262,
+   "end": 105.482
+  },
+  {
+   "text": "a",
+   "key": false,
+   "scene": "map",
+   "start": 105.482,
+   "end": 105.602
+  },
+  {
+   "text": "CPU",
+   "key": false,
+   "scene": "map",
+   "start": 105.602,
+   "end": 105.922
+  },
+  {
+   "text": "core.",
+   "key": false,
+   "scene": "map",
+   "start": 105.922,
+   "end": 106.282
+  },
+  {
+   "text": "The",
+   "key": false,
+   "scene": "map",
+   "start": 106.902,
+   "end": 106.962
+  },
+  {
+   "text": "dishes",
+   "key": false,
+   "scene": "map",
+   "start": 106.962,
+   "end": 107.182
+  },
+  {
+   "text": "are",
+   "key": false,
+   "scene": "map",
+   "start": 107.182,
+   "end": 107.342
+  },
+  {
+   "text": "tasks.",
+   "key": false,
+   "scene": "map",
+   "start": 107.342,
+   "end": 107.682
+  },
+  {
+   "text": "One",
+   "key": false,
+   "scene": "map",
+   "start": 108.382,
+   "end": 108.522
+  },
+  {
+   "text": "core",
+   "key": false,
+   "scene": "map",
+   "start": 108.522,
+   "end": 108.702
+  },
+  {
+   "text": "switching",
+   "key": false,
+   "scene": "map",
+   "start": 108.702,
+   "end": 109.022
+  },
+  {
+   "text": "between",
+   "key": false,
+   "scene": "map",
+   "start": 109.022,
+   "end": 109.362
+  },
+  {
+   "text": "tasks",
+   "key": false,
+   "scene": "map",
+   "start": 109.362,
+   "end": 109.882
+  },
+  {
+   "text": "is",
+   "key": false,
+   "scene": "map",
+   "start": 109.882,
+   "end": 110.082
+  },
+  {
+   "text": "concurrency.",
+   "key": false,
+   "scene": "map",
+   "start": 110.082,
+   "end": 110.742
+  },
+  {
+   "text": "Many",
+   "key": false,
+   "scene": "map",
+   "start": 110.742,
+   "end": 111.462
+  },
+  {
+   "text": "cores",
+   "key": false,
+   "scene": "map",
+   "start": 111.462,
+   "end": 111.762
+  },
+  {
+   "text": "running",
+   "key": false,
+   "scene": "map",
+   "start": 111.762,
+   "end": 112.062
+  },
+  {
+   "text": "tasks",
+   "key": false,
+   "scene": "map",
+   "start": 112.062,
+   "end": 112.442
+  },
+  {
+   "text": "at",
+   "key": false,
+   "scene": "map",
+   "start": 112.442,
+   "end": 112.682
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "map",
+   "start": 112.682,
+   "end": 112.782
+  },
+  {
+   "text": "same",
+   "key": false,
+   "scene": "map",
+   "start": 112.782,
+   "end": 113.082
+  },
+  {
+   "text": "time",
+   "key": false,
+   "scene": "map",
+   "start": 113.082,
+   "end": 113.362
+  },
+  {
+   "text": "is",
+   "key": false,
+   "scene": "map",
+   "start": 113.362,
+   "end": 113.522
+  },
+  {
+   "text": "parallelism.",
+   "key": false,
+   "scene": "map",
+   "start": 113.522,
+   "end": 114.162
+  },
+  {
+   "text": "But",
+   "key": false,
+   "scene": "switch",
+   "start": 114.83,
+   "end": 115.13
+  },
+  {
+   "text": "how",
+   "key": false,
+   "scene": "switch",
+   "start": 115.13,
+   "end": 115.27
+  },
+  {
+   "text": "does",
+   "key": false,
+   "scene": "switch",
+   "start": 115.27,
+   "end": 115.39
+  },
+  {
+   "text": "one",
+   "key": false,
+   "scene": "switch",
+   "start": 115.39,
+   "end": 115.59
+  },
+  {
+   "text": "core",
+   "key": false,
+   "scene": "switch",
+   "start": 115.59,
+   "end": 115.73
+  },
+  {
+   "text": "switch?",
+   "key": false,
+   "scene": "switch",
+   "start": 115.73,
+   "end": 115.97
+  },
+  {
+   "text": "It",
+   "key": false,
+   "scene": "switch",
+   "start": 116.61,
+   "end": 116.73
+  },
+  {
+   "text": "does",
+   "key": false,
+   "scene": "switch",
+   "start": 116.73,
+   "end": 116.87
+  },
+  {
+   "text": "a",
+   "key": false,
+   "scene": "switch",
+   "start": 116.87,
+   "end": 116.97
+  },
+  {
+   "text": "context",
+   "key": false,
+   "scene": "switch",
+   "start": 116.97,
+   "end": 117.31
+  },
+  {
+   "text": "switch.",
+   "key": false,
+   "scene": "switch",
+   "start": 117.31,
+   "end": 117.69
+  },
+  {
+   "text": "The",
+   "key": false,
+   "scene": "switch",
+   "start": 118.27,
+   "end": 118.41
+  },
+  {
+   "text": "core",
+   "key": false,
+   "scene": "switch",
+   "start": 118.41,
+   "end": 118.61
+  },
+  {
+   "text": "saves",
+   "key": false,
+   "scene": "switch",
+   "start": 118.61,
+   "end": 118.87
+  },
+  {
+   "text": "where",
+   "key": false,
+   "scene": "switch",
+   "start": 118.87,
+   "end": 119.07
+  },
+  {
+   "text": "it",
+   "key": false,
+   "scene": "switch",
+   "start": 119.07,
+   "end": 119.15
+  },
+  {
+   "text": "stopped",
+   "key": false,
+   "scene": "switch",
+   "start": 119.15,
+   "end": 119.39
+  },
+  {
+   "text": "in",
+   "key": false,
+   "scene": "switch",
+   "start": 119.39,
+   "end": 119.57
+  },
+  {
+   "text": "task",
+   "key": false,
+   "scene": "switch",
+   "start": 119.57,
+   "end": 119.83
+  },
+  {
+   "text": "A.",
+   "key": false,
+   "scene": "switch",
+   "start": 119.83,
+   "end": 120.05
+  },
+  {
+   "text": "It",
+   "key": false,
+   "scene": "switch",
+   "start": 120.49,
+   "end": 120.59
+  },
+  {
+   "text": "loads",
+   "key": false,
+   "scene": "switch",
+   "start": 120.59,
+   "end": 120.83
+  },
+  {
+   "text": "task",
+   "key": false,
+   "scene": "switch",
+   "start": 120.83,
+   "end": 121.11
+  },
+  {
+   "text": "B,",
+   "key": false,
+   "scene": "switch",
+   "start": 121.11,
+   "end": 121.41
+  },
+  {
+   "text": "and",
+   "key": false,
+   "scene": "switch",
+   "start": 121.41,
+   "end": 121.79
+  },
+  {
+   "text": "runs",
+   "key": false,
+   "scene": "switch",
+   "start": 121.79,
+   "end": 122.03
+  },
+  {
+   "text": "it",
+   "key": false,
+   "scene": "switch",
+   "start": 122.03,
+   "end": 122.15
+  },
+  {
+   "text": "for",
+   "key": false,
+   "scene": "switch",
+   "start": 122.15,
+   "end": 122.29
+  },
+  {
+   "text": "a",
+   "key": false,
+   "scene": "switch",
+   "start": 122.29,
+   "end": 122.41
+  },
+  {
+   "text": "few",
+   "key": false,
+   "scene": "switch",
+   "start": 122.41,
+   "end": 122.57
+  },
+  {
+   "text": "milliseconds.",
+   "key": false,
+   "scene": "switch",
+   "start": 122.57,
+   "end": 123.07
+  },
+  {
+   "text": "A",
+   "key": false,
+   "scene": "switch",
+   "start": 123.71,
+   "end": 123.83
+  },
+  {
+   "text": "millisecond",
+   "key": false,
+   "scene": "switch",
+   "start": 123.83,
+   "end": 124.33
+  },
+  {
+   "text": "is",
+   "key": false,
+   "scene": "switch",
+   "start": 124.33,
+   "end": 124.53
+  },
+  {
+   "text": "one",
+   "key": false,
+   "scene": "switch",
+   "start": 124.53,
+   "end": 124.75
+  },
+  {
+   "text": "thousandth",
+   "key": false,
+   "scene": "switch",
+   "start": 124.75,
+   "end": 125.27
+  },
+  {
+   "text": "of",
+   "key": false,
+   "scene": "switch",
+   "start": 125.27,
+   "end": 125.35
+  },
+  {
+   "text": "a",
+   "key": false,
+   "scene": "switch",
+   "start": 125.35,
+   "end": 125.47
+  },
+  {
+   "text": "second.",
+   "key": false,
+   "scene": "switch",
+   "start": 125.47,
+   "end": 125.69
+  },
+  {
+   "text": "It",
+   "key": false,
+   "scene": "illusion",
+   "start": 126.482,
+   "end": 126.782
+  },
+  {
+   "text": "switches",
+   "key": false,
+   "scene": "illusion",
+   "start": 126.782,
+   "end": 127.102
+  },
+  {
+   "text": "so",
+   "key": false,
+   "scene": "illusion",
+   "start": 127.102,
+   "end": 127.402
+  },
+  {
+   "text": "fast",
+   "key": false,
+   "scene": "illusion",
+   "start": 127.402,
+   "end": 127.762
+  },
+  {
+   "text": "that",
+   "key": false,
+   "scene": "illusion",
+   "start": 127.762,
+   "end": 127.962
+  },
+  {
+   "text": "it",
+   "key": false,
+   "scene": "illusion",
+   "start": 127.962,
+   "end": 128.062
+  },
+  {
+   "text": "looks",
+   "key": false,
+   "scene": "illusion",
+   "start": 128.062,
+   "end": 128.222
+  },
+  {
+   "text": "like",
+   "key": false,
+   "scene": "illusion",
+   "start": 128.222,
+   "end": 128.442
+  },
+  {
+   "text": "everything",
+   "key": false,
+   "scene": "illusion",
+   "start": 128.442,
+   "end": 128.782
+  },
+  {
+   "text": "runs",
+   "key": false,
+   "scene": "illusion",
+   "start": 128.782,
+   "end": 129.122
+  },
+  {
+   "text": "together.",
+   "key": false,
+   "scene": "illusion",
+   "start": 129.122,
+   "end": 129.442
+  },
+  {
+   "text": "But",
+   "key": false,
+   "scene": "illusion",
+   "start": 129.982,
+   "end": 130.122
+  },
+  {
+   "text": "on",
+   "key": false,
+   "scene": "illusion",
+   "start": 130.122,
+   "end": 130.242
+  },
+  {
+   "text": "one",
+   "key": false,
+   "scene": "illusion",
+   "start": 130.242,
+   "end": 130.422
+  },
+  {
+   "text": "core,",
+   "key": false,
+   "scene": "illusion",
+   "start": 130.422,
+   "end": 130.682
+  },
+  {
+   "text": "that",
+   "key": false,
+   "scene": "illusion",
+   "start": 131.022,
+   "end": 131.162
+  },
+  {
+   "text": "is",
+   "key": false,
+   "scene": "illusion",
+   "start": 131.162,
+   "end": 131.262
+  },
+  {
+   "text": "an",
+   "key": false,
+   "scene": "illusion",
+   "start": 131.262,
+   "end": 131.342
+  },
+  {
+   "text": "illusion.",
+   "key": false,
+   "scene": "illusion",
+   "start": 131.342,
+   "end": 131.602
+  },
+  {
+   "text": "It",
+   "key": false,
+   "scene": "illusion",
+   "start": 132.162,
+   "end": 132.242
+  },
+  {
+   "text": "is",
+   "key": false,
+   "scene": "illusion",
+   "start": 132.242,
+   "end": 132.342
+  },
+  {
+   "text": "concurrency,",
+   "key": false,
+   "scene": "illusion",
+   "start": 132.342,
+   "end": 132.982
+  },
+  {
+   "text": "not",
+   "key": false,
+   "scene": "illusion",
+   "start": 133.302,
+   "end": 133.442
+  },
+  {
+   "text": "parallelism.",
+   "key": false,
+   "scene": "illusion",
+   "start": 133.442,
+   "end": 134.122
+  },
+  {
+   "text": "Concurrency",
+   "key": false,
+   "scene": "waiting",
+   "start": 134.798,
+   "end": 135.104
+  },
+  {
+   "text": "shines",
+   "key": false,
+   "scene": "waiting",
+   "start": 135.104,
+   "end": 135.409
+  },
+  {
+   "text": "when",
+   "key": false,
+   "scene": "waiting",
+   "start": 135.409,
+   "end": 135.715
+  },
+  {
+   "text": "tasks",
+   "key": false,
+   "scene": "waiting",
+   "start": 135.715,
+   "end": 136.02
+  },
+  {
+   "text": "wait.",
+   "key": false,
+   "scene": "waiting",
+   "start": 136.02,
+   "end": 136.326
+  },
+  {
+   "text": "Think",
+   "key": false,
+   "scene": "waiting",
+   "start": 136.326,
+   "end": 136.631
+  },
+  {
+   "text": "of",
+   "key": false,
+   "scene": "waiting",
+   "start": 136.631,
+   "end": 136.937
+  },
+  {
+   "text": "a",
+   "key": false,
+   "scene": "waiting",
+   "start": 136.937,
+   "end": 137.242
+  },
+  {
+   "text": "web",
+   "key": false,
+   "scene": "waiting",
+   "start": 137.242,
+   "end": 137.548
+  },
+  {
+   "text": "server.",
+   "key": false,
+   "scene": "waiting",
+   "start": 137.548,
+   "end": 137.853
+  },
+  {
+   "text": "A",
+   "key": false,
+   "scene": "waiting",
+   "start": 137.853,
+   "end": 138.159
+  },
+  {
+   "text": "user",
+   "key": false,
+   "scene": "waiting",
+   "start": 138.159,
+   "end": 138.464
+  },
+  {
+   "text": "asks",
+   "key": false,
+   "scene": "waiting",
+   "start": 138.464,
+   "end": 138.77
+  },
+  {
+   "text": "for",
+   "key": false,
+   "scene": "waiting",
+   "start": 138.77,
+   "end": 139.075
+  },
+  {
+   "text": "their",
+   "key": false,
+   "scene": "waiting",
+   "start": 139.075,
+   "end": 139.381
+  },
+  {
+   "text": "orders.",
+   "key": false,
+   "scene": "waiting",
+   "start": 139.381,
+   "end": 139.686
+  },
+  {
+   "text": "The",
+   "key": false,
+   "scene": "waiting",
+   "start": 139.686,
+   "end": 139.992
+  },
+  {
+   "text": "server",
+   "key": false,
+   "scene": "waiting",
+   "start": 139.992,
+   "end": 140.297
+  },
+  {
+   "text": "asks",
+   "key": false,
+   "scene": "waiting",
+   "start": 140.297,
+   "end": 140.603
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "waiting",
+   "start": 140.603,
+   "end": 140.908
+  },
+  {
+   "text": "database,",
+   "key": false,
+   "scene": "waiting",
+   "start": 140.908,
+   "end": 141.214
+  },
+  {
+   "text": "and",
+   "key": false,
+   "scene": "waiting",
+   "start": 141.214,
+   "end": 141.519
+  },
+  {
+   "text": "then",
+   "key": false,
+   "scene": "waiting",
+   "start": 141.519,
+   "end": 141.825
+  },
+  {
+   "text": "it",
+   "key": false,
+   "scene": "waiting",
+   "start": 141.825,
+   "end": 142.13
+  },
+  {
+   "text": "waits",
+   "key": false,
+   "scene": "waiting",
+   "start": 142.13,
+   "end": 142.436
+  },
+  {
+   "text": "for",
+   "key": false,
+   "scene": "waiting",
+   "start": 142.436,
+   "end": 142.741
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "waiting",
+   "start": 142.741,
+   "end": 143.047
+  },
+  {
+   "text": "answer.",
+   "key": false,
+   "scene": "waiting",
+   "start": 143.047,
+   "end": 143.352
+  },
+  {
+   "text": "This",
+   "key": false,
+   "scene": "waiting",
+   "start": 143.352,
+   "end": 143.658
+  },
+  {
+   "text": "kind",
+   "key": false,
+   "scene": "waiting",
+   "start": 143.658,
+   "end": 143.963
+  },
+  {
+   "text": "of",
+   "key": false,
+   "scene": "waiting",
+   "start": 143.963,
+   "end": 144.269
+  },
+  {
+   "text": "waiting",
+   "key": false,
+   "scene": "waiting",
+   "start": 144.269,
+   "end": 144.574
+  },
+  {
+   "text": "is",
+   "key": false,
+   "scene": "waiting",
+   "start": 144.574,
+   "end": 144.88
+  },
+  {
+   "text": "called",
+   "key": false,
+   "scene": "waiting",
+   "start": 144.88,
+   "end": 145.185
+  },
+  {
+   "text": "I/O,",
+   "key": false,
+   "scene": "waiting",
+   "start": 145.185,
+   "end": 145.491
+  },
+  {
+   "text": "short",
+   "key": false,
+   "scene": "waiting",
+   "start": 145.491,
+   "end": 145.796
+  },
+  {
+   "text": "for",
+   "key": false,
+   "scene": "waiting",
+   "start": 145.796,
+   "end": 146.102
+  },
+  {
+   "text": "input",
+   "key": false,
+   "scene": "waiting",
+   "start": 146.102,
+   "end": 146.407
+  },
+  {
+   "text": "and",
+   "key": false,
+   "scene": "waiting",
+   "start": 146.407,
+   "end": 146.713
+  },
+  {
+   "text": "output,",
+   "key": false,
+   "scene": "waiting",
+   "start": 146.713,
+   "end": 147.018
+  },
+  {
+   "text": "like",
+   "key": false,
+   "scene": "waiting",
+   "start": 147.018,
+   "end": 147.324
+  },
+  {
+   "text": "reading",
+   "key": false,
+   "scene": "waiting",
+   "start": 147.324,
+   "end": 147.629
+  },
+  {
+   "text": "from",
+   "key": false,
+   "scene": "waiting",
+   "start": 147.629,
+   "end": 147.935
+  },
+  {
+   "text": "a",
+   "key": false,
+   "scene": "waiting",
+   "start": 147.935,
+   "end": 148.24
+  },
+  {
+   "text": "disk",
+   "key": false,
+   "scene": "waiting",
+   "start": 148.24,
+   "end": 148.546
+  },
+  {
+   "text": "or",
+   "key": false,
+   "scene": "waiting",
+   "start": 148.546,
+   "end": 148.851
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "waiting",
+   "start": 148.851,
+   "end": 149.157
+  },
+  {
+   "text": "network.",
+   "key": false,
+   "scene": "waiting",
+   "start": 149.157,
+   "end": 149.462
+  },
+  {
+   "text": "While",
+   "key": false,
+   "scene": "usewait",
+   "start": 149.762,
+   "end": 150.102
+  },
+  {
+   "text": "one",
+   "key": false,
+   "scene": "usewait",
+   "start": 150.102,
+   "end": 150.282
+  },
+  {
+   "text": "request",
+   "key": false,
+   "scene": "usewait",
+   "start": 150.282,
+   "end": 150.502
+  },
+  {
+   "text": "waits",
+   "key": false,
+   "scene": "usewait",
+   "start": 150.502,
+   "end": 150.862
+  },
+  {
+   "text": "for",
+   "key": false,
+   "scene": "usewait",
+   "start": 150.862,
+   "end": 151.022
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "usewait",
+   "start": 151.022,
+   "end": 151.102
+  },
+  {
+   "text": "database,",
+   "key": false,
+   "scene": "usewait",
+   "start": 151.102,
+   "end": 151.482
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "usewait",
+   "start": 151.882,
+   "end": 151.962
+  },
+  {
+   "text": "core",
+   "key": false,
+   "scene": "usewait",
+   "start": 151.962,
+   "end": 152.162
+  },
+  {
+   "text": "works",
+   "key": false,
+   "scene": "usewait",
+   "start": 152.162,
+   "end": 152.502
+  },
+  {
+   "text": "on",
+   "key": false,
+   "scene": "usewait",
+   "start": 152.502,
+   "end": 152.642
+  },
+  {
+   "text": "another",
+   "key": false,
+   "scene": "usewait",
+   "start": 152.642,
+   "end": 152.862
+  },
+  {
+   "text": "request.",
+   "key": false,
+   "scene": "usewait",
+   "start": 152.862,
+   "end": 153.262
+  },
+  {
+   "text": "No",
+   "key": false,
+   "scene": "usewait",
+   "start": 153.822,
+   "end": 154.022
+  },
+  {
+   "text": "time",
+   "key": false,
+   "scene": "usewait",
+   "start": 154.022,
+   "end": 154.262
+  },
+  {
+   "text": "is",
+   "key": false,
+   "scene": "usewait",
+   "start": 154.262,
+   "end": 154.402
+  },
+  {
+   "text": "wasted.",
+   "key": false,
+   "scene": "usewait",
+   "start": 154.402,
+   "end": 154.742
+  },
+  {
+   "text": "That",
+   "key": false,
+   "scene": "usewait",
+   "start": 155.182,
+   "end": 155.402
+  },
+  {
+   "text": "is",
+   "key": false,
+   "scene": "usewait",
+   "start": 155.402,
+   "end": 155.502
+  },
+  {
+   "text": "how",
+   "key": false,
+   "scene": "usewait",
+   "start": 155.502,
+   "end": 155.622
+  },
+  {
+   "text": "one",
+   "key": false,
+   "scene": "usewait",
+   "start": 155.622,
+   "end": 155.822
+  },
+  {
+   "text": "server",
+   "key": false,
+   "scene": "usewait",
+   "start": 155.822,
+   "end": 156.122
+  },
+  {
+   "text": "can",
+   "key": false,
+   "scene": "usewait",
+   "start": 156.122,
+   "end": 156.362
+  },
+  {
+   "text": "handle",
+   "key": false,
+   "scene": "usewait",
+   "start": 156.362,
+   "end": 156.682
+  },
+  {
+   "text": "thousands",
+   "key": false,
+   "scene": "usewait",
+   "start": 156.682,
+   "end": 157.022
+  },
+  {
+   "text": "of",
+   "key": false,
+   "scene": "usewait",
+   "start": 157.022,
+   "end": 157.262
+  },
+  {
+   "text": "users.",
+   "key": false,
+   "scene": "usewait",
+   "start": 157.262,
+   "end": 157.522
+  },
+  {
+   "text": "In",
+   "key": false,
+   "scene": "async",
+   "start": 158.366,
+   "end": 158.686
+  },
+  {
+   "text": "code,",
+   "key": false,
+   "scene": "async",
+   "start": 158.686,
+   "end": 158.946
+  },
+  {
+   "text": "you",
+   "key": false,
+   "scene": "async",
+   "start": 159.346,
+   "end": 159.426
+  },
+  {
+   "text": "see",
+   "key": false,
+   "scene": "async",
+   "start": 159.426,
+   "end": 159.606
+  },
+  {
+   "text": "this",
+   "key": false,
+   "scene": "async",
+   "start": 159.606,
+   "end": 159.786
+  },
+  {
+   "text": "as",
+   "key": false,
+   "scene": "async",
+   "start": 159.786,
+   "end": 159.926
+  },
+  {
+   "text": "async",
+   "key": false,
+   "scene": "async",
+   "start": 159.926,
+   "end": 160.386
+  },
+  {
+   "text": "and",
+   "key": false,
+   "scene": "async",
+   "start": 160.386,
+   "end": 160.506
+  },
+  {
+   "text": "await,",
+   "key": false,
+   "scene": "async",
+   "start": 160.506,
+   "end": 160.746
+  },
+  {
+   "text": "in",
+   "key": false,
+   "scene": "async",
+   "start": 160.746,
+   "end": 161.226
+  },
+  {
+   "text": "JavaScript,",
+   "key": false,
+   "scene": "async",
+   "start": 161.226,
+   "end": 161.666
+  },
+  {
+   "text": "Python,",
+   "key": false,
+   "scene": "async",
+   "start": 162.186,
+   "end": 162.626
+  },
+  {
+   "text": "C",
+   "key": false,
+   "scene": "async",
+   "start": 163.166,
+   "end": 163.286
+  },
+  {
+   "text": "sharp,",
+   "key": false,
+   "scene": "async",
+   "start": 163.286,
+   "end": 163.586
+  },
+  {
+   "text": "and",
+   "key": false,
+   "scene": "async",
+   "start": 163.586,
+   "end": 164.006
+  },
+  {
+   "text": "more.",
+   "key": false,
+   "scene": "async",
+   "start": 164.006,
+   "end": 164.246
+  },
+  {
+   "text": "Await",
+   "key": false,
+   "scene": "async",
+   "start": 164.746,
+   "end": 165.026
+  },
+  {
+   "text": "means:",
+   "key": false,
+   "scene": "async",
+   "start": 165.026,
+   "end": 165.206
+  },
+  {
+   "text": "pause",
+   "key": false,
+   "scene": "async",
+   "start": 165.206,
+   "end": 165.846
+  },
+  {
+   "text": "this",
+   "key": false,
+   "scene": "async",
+   "start": 165.846,
+   "end": 166.086
+  },
+  {
+   "text": "task",
+   "key": false,
+   "scene": "async",
+   "start": 166.086,
+   "end": 166.386
+  },
+  {
+   "text": "here,",
+   "key": false,
+   "scene": "async",
+   "start": 166.386,
+   "end": 166.606
+  },
+  {
+   "text": "and",
+   "key": false,
+   "scene": "async",
+   "start": 166.606,
+   "end": 167.026
+  },
+  {
+   "text": "let",
+   "key": false,
+   "scene": "async",
+   "start": 167.026,
+   "end": 167.166
+  },
+  {
+   "text": "other",
+   "key": false,
+   "scene": "async",
+   "start": 167.166,
+   "end": 167.346
+  },
+  {
+   "text": "tasks",
+   "key": false,
+   "scene": "async",
+   "start": 167.346,
+   "end": 167.666
+  },
+  {
+   "text": "run",
+   "key": false,
+   "scene": "async",
+   "start": 167.666,
+   "end": 167.926
+  },
+  {
+   "text": "until",
+   "key": false,
+   "scene": "async",
+   "start": 167.926,
+   "end": 168.186
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "async",
+   "start": 168.186,
+   "end": 168.346
+  },
+  {
+   "text": "answer",
+   "key": false,
+   "scene": "async",
+   "start": 168.346,
+   "end": 168.586
+  },
+  {
+   "text": "comes",
+   "key": false,
+   "scene": "async",
+   "start": 168.586,
+   "end": 168.886
+  },
+  {
+   "text": "back.",
+   "key": false,
+   "scene": "async",
+   "start": 168.886,
+   "end": 169.166
+  },
+  {
+   "text": "But",
+   "key": false,
+   "scene": "cpubound",
+   "start": 169.922,
+   "end": 170.222
+  },
+  {
+   "text": "some",
+   "key": false,
+   "scene": "cpubound",
+   "start": 170.222,
+   "end": 170.422
+  },
+  {
+   "text": "tasks",
+   "key": false,
+   "scene": "cpubound",
+   "start": 170.422,
+   "end": 170.702
+  },
+  {
+   "text": "never",
+   "key": false,
+   "scene": "cpubound",
+   "start": 170.702,
+   "end": 170.942
+  },
+  {
+   "text": "wait.",
+   "key": false,
+   "scene": "cpubound",
+   "start": 170.942,
+   "end": 171.222
+  },
+  {
+   "text": "They",
+   "key": false,
+   "scene": "cpubound",
+   "start": 171.702,
+   "end": 171.822
+  },
+  {
+   "text": "just",
+   "key": false,
+   "scene": "cpubound",
+   "start": 171.822,
+   "end": 172.022
+  },
+  {
+   "text": "calculate.",
+   "key": false,
+   "scene": "cpubound",
+   "start": 172.022,
+   "end": 172.422
+  },
+  {
+   "text": "Like",
+   "key": false,
+   "scene": "cpubound",
+   "start": 172.982,
+   "end": 173.182
+  },
+  {
+   "text": "resizing",
+   "key": false,
+   "scene": "cpubound",
+   "start": 173.182,
+   "end": 173.702
+  },
+  {
+   "text": "a",
+   "key": false,
+   "scene": "cpubound",
+   "start": 173.702,
+   "end": 173.882
+  },
+  {
+   "text": "thousand",
+   "key": false,
+   "scene": "cpubound",
+   "start": 173.882,
+   "end": 174.162
+  },
+  {
+   "text": "photos,",
+   "key": false,
+   "scene": "cpubound",
+   "start": 174.162,
+   "end": 174.522
+  },
+  {
+   "text": "or",
+   "key": false,
+   "scene": "cpubound",
+   "start": 174.522,
+   "end": 174.942
+  },
+  {
+   "text": "training",
+   "key": false,
+   "scene": "cpubound",
+   "start": 174.942,
+   "end": 175.242
+  },
+  {
+   "text": "a",
+   "key": false,
+   "scene": "cpubound",
+   "start": 175.242,
+   "end": 175.402
+  },
+  {
+   "text": "model.",
+   "key": false,
+   "scene": "cpubound",
+   "start": 175.402,
+   "end": 175.642
+  },
+  {
+   "text": "We",
+   "key": false,
+   "scene": "cpubound",
+   "start": 176.142,
+   "end": 176.262
+  },
+  {
+   "text": "call",
+   "key": false,
+   "scene": "cpubound",
+   "start": 176.262,
+   "end": 176.462
+  },
+  {
+   "text": "these",
+   "key": false,
+   "scene": "cpubound",
+   "start": 176.462,
+   "end": 176.622
+  },
+  {
+   "text": "CPU-bound",
+   "key": false,
+   "scene": "cpubound",
+   "start": 176.622,
+   "end": 177.222
+  },
+  {
+   "text": "tasks.",
+   "key": false,
+   "scene": "cpubound",
+   "start": 177.222,
+   "end": 177.602
+  },
+  {
+   "text": "CPU-bound",
+   "key": false,
+   "scene": "cpubound",
+   "start": 177.602,
+   "end": 179.022
+  },
+  {
+   "text": "means",
+   "key": false,
+   "scene": "cpubound",
+   "start": 179.022,
+   "end": 179.242
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "cpubound",
+   "start": 179.242,
+   "end": 179.442
+  },
+  {
+   "text": "speed",
+   "key": false,
+   "scene": "cpubound",
+   "start": 179.442,
+   "end": 179.742
+  },
+  {
+   "text": "is",
+   "key": false,
+   "scene": "cpubound",
+   "start": 179.742,
+   "end": 179.922
+  },
+  {
+   "text": "limited",
+   "key": false,
+   "scene": "cpubound",
+   "start": 179.922,
+   "end": 180.202
+  },
+  {
+   "text": "by",
+   "key": false,
+   "scene": "cpubound",
+   "start": 180.202,
+   "end": 180.442
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "cpubound",
+   "start": 180.442,
+   "end": 180.562
+  },
+  {
+   "text": "processor,",
+   "key": false,
+   "scene": "cpubound",
+   "start": 180.562,
+   "end": 181.102
+  },
+  {
+   "text": "not",
+   "key": false,
+   "scene": "cpubound",
+   "start": 181.482,
+   "end": 181.682
+  },
+  {
+   "text": "by",
+   "key": false,
+   "scene": "cpubound",
+   "start": 181.682,
+   "end": 181.882
+  },
+  {
+   "text": "waiting.",
+   "key": false,
+   "scene": "cpubound",
+   "start": 181.882,
+   "end": 182.162
+  },
+  {
+   "text": "For",
+   "key": false,
+   "scene": "nohelp",
+   "start": 182.894,
+   "end": 183.214
+  },
+  {
+   "text": "CPU-bound",
+   "key": false,
+   "scene": "nohelp",
+   "start": 183.214,
+   "end": 183.934
+  },
+  {
+   "text": "work,",
+   "key": false,
+   "scene": "nohelp",
+   "start": 183.934,
+   "end": 184.214
+  },
+  {
+   "text": "switching",
+   "key": false,
+   "scene": "nohelp",
+   "start": 184.554,
+   "end": 184.894
+  },
+  {
+   "text": "does",
+   "key": false,
+   "scene": "nohelp",
+   "start": 184.894,
+   "end": 185.154
+  },
+  {
+   "text": "not",
+   "key": false,
+   "scene": "nohelp",
+   "start": 185.154,
+   "end": 185.354
+  },
+  {
+   "text": "help.",
+   "key": false,
+   "scene": "nohelp",
+   "start": 185.354,
+   "end": 185.594
+  },
+  {
+   "text": "The",
+   "key": false,
+   "scene": "nohelp",
+   "start": 186.074,
+   "end": 186.214
+  },
+  {
+   "text": "core",
+   "key": false,
+   "scene": "nohelp",
+   "start": 186.214,
+   "end": 186.434
+  },
+  {
+   "text": "is",
+   "key": false,
+   "scene": "nohelp",
+   "start": 186.434,
+   "end": 186.574
+  },
+  {
+   "text": "already",
+   "key": false,
+   "scene": "nohelp",
+   "start": 186.574,
+   "end": 186.894
+  },
+  {
+   "text": "busy",
+   "key": false,
+   "scene": "nohelp",
+   "start": 186.894,
+   "end": 187.234
+  },
+  {
+   "text": "all",
+   "key": false,
+   "scene": "nohelp",
+   "start": 187.234,
+   "end": 187.494
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "nohelp",
+   "start": 187.494,
+   "end": 187.634
+  },
+  {
+   "text": "time.",
+   "key": false,
+   "scene": "nohelp",
+   "start": 187.634,
+   "end": 187.914
+  },
+  {
+   "text": "Each",
+   "key": false,
+   "scene": "nohelp",
+   "start": 188.394,
+   "end": 188.554
+  },
+  {
+   "text": "switch",
+   "key": false,
+   "scene": "nohelp",
+   "start": 188.554,
+   "end": 188.874
+  },
+  {
+   "text": "just",
+   "key": false,
+   "scene": "nohelp",
+   "start": 188.874,
+   "end": 189.154
+  },
+  {
+   "text": "adds",
+   "key": false,
+   "scene": "nohelp",
+   "start": 189.154,
+   "end": 189.394
+  },
+  {
+   "text": "a",
+   "key": false,
+   "scene": "nohelp",
+   "start": 189.394,
+   "end": 189.534
+  },
+  {
+   "text": "little",
+   "key": false,
+   "scene": "nohelp",
+   "start": 189.534,
+   "end": 189.714
+  },
+  {
+   "text": "extra",
+   "key": false,
+   "scene": "nohelp",
+   "start": 189.714,
+   "end": 189.994
+  },
+  {
+   "text": "cost.",
+   "key": false,
+   "scene": "nohelp",
+   "start": 189.994,
+   "end": 190.314
+  },
+  {
+   "text": "Here",
+   "key": false,
+   "scene": "split",
+   "start": 191.162,
+   "end": 191.482
+  },
+  {
+   "text": "you",
+   "key": false,
+   "scene": "split",
+   "start": 191.482,
+   "end": 191.602
+  },
+  {
+   "text": "need",
+   "key": false,
+   "scene": "split",
+   "start": 191.602,
+   "end": 191.742
+  },
+  {
+   "text": "parallelism.",
+   "key": false,
+   "scene": "split",
+   "start": 191.742,
+   "end": 192.422
+  },
+  {
+   "text": "Split",
+   "key": false,
+   "scene": "split",
+   "start": 192.822,
+   "end": 193.122
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "split",
+   "start": 193.122,
+   "end": 193.302
+  },
+  {
+   "text": "photos",
+   "key": false,
+   "scene": "split",
+   "start": 193.302,
+   "end": 193.562
+  },
+  {
+   "text": "into",
+   "key": false,
+   "scene": "split",
+   "start": 193.562,
+   "end": 193.802
+  },
+  {
+   "text": "four",
+   "key": false,
+   "scene": "split",
+   "start": 193.802,
+   "end": 194.082
+  },
+  {
+   "text": "groups.",
+   "key": false,
+   "scene": "split",
+   "start": 194.082,
+   "end": 194.402
+  },
+  {
+   "text": "Give",
+   "key": false,
+   "scene": "split",
+   "start": 194.922,
+   "end": 195.082
+  },
+  {
+   "text": "each",
+   "key": false,
+   "scene": "split",
+   "start": 195.082,
+   "end": 195.222
+  },
+  {
+   "text": "group",
+   "key": false,
+   "scene": "split",
+   "start": 195.222,
+   "end": 195.502
+  },
+  {
+   "text": "to",
+   "key": false,
+   "scene": "split",
+   "start": 195.502,
+   "end": 195.662
+  },
+  {
+   "text": "a",
+   "key": false,
+   "scene": "split",
+   "start": 195.662,
+   "end": 195.802
+  },
+  {
+   "text": "different",
+   "key": false,
+   "scene": "split",
+   "start": 195.802,
+   "end": 195.982
+  },
+  {
+   "text": "core.",
+   "key": false,
+   "scene": "split",
+   "start": 195.982,
+   "end": 196.282
+  },
+  {
+   "text": "Now",
+   "key": false,
+   "scene": "split",
+   "start": 196.862,
+   "end": 196.982
+  },
+  {
+   "text": "four",
+   "key": false,
+   "scene": "split",
+   "start": 196.982,
+   "end": 197.202
+  },
+  {
+   "text": "photos",
+   "key": false,
+   "scene": "split",
+   "start": 197.202,
+   "end": 197.562
+  },
+  {
+   "text": "are",
+   "key": false,
+   "scene": "split",
+   "start": 197.562,
+   "end": 197.762
+  },
+  {
+   "text": "resized",
+   "key": false,
+   "scene": "split",
+   "start": 197.762,
+   "end": 198.182
+  },
+  {
+   "text": "at",
+   "key": false,
+   "scene": "split",
+   "start": 198.182,
+   "end": 198.382
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "split",
+   "start": 198.382,
+   "end": 198.502
+  },
+  {
+   "text": "same",
+   "key": false,
+   "scene": "split",
+   "start": 198.502,
+   "end": 198.702
+  },
+  {
+   "text": "instant.",
+   "key": false,
+   "scene": "split",
+   "start": 198.702,
+   "end": 199.062
+  },
+  {
+   "text": "So",
+   "key": false,
+   "scene": "split",
+   "start": 199.462,
+   "end": 199.722
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "split",
+   "start": 199.722,
+   "end": 199.822
+  },
+  {
+   "text": "job",
+   "key": false,
+   "scene": "split",
+   "start": 199.822,
+   "end": 200.062
+  },
+  {
+   "text": "can",
+   "key": false,
+   "scene": "split",
+   "start": 200.062,
+   "end": 200.262
+  },
+  {
+   "text": "finish",
+   "key": false,
+   "scene": "split",
+   "start": 200.262,
+   "end": 200.502
+  },
+  {
+   "text": "up",
+   "key": false,
+   "scene": "split",
+   "start": 200.502,
+   "end": 200.682
+  },
+  {
+   "text": "to",
+   "key": false,
+   "scene": "split",
+   "start": 200.682,
+   "end": 200.782
+  },
+  {
+   "text": "four",
+   "key": false,
+   "scene": "split",
+   "start": 200.782,
+   "end": 201.022
+  },
+  {
+   "text": "times",
+   "key": false,
+   "scene": "split",
+   "start": 201.022,
+   "end": 201.262
+  },
+  {
+   "text": "faster.",
+   "key": false,
+   "scene": "split",
+   "start": 201.262,
+   "end": 201.682
+  },
+  {
+   "text": "Why",
+   "key": false,
+   "scene": "upto",
+   "start": 202.502,
+   "end": 202.882
+  },
+  {
+   "text": "up",
+   "key": false,
+   "scene": "upto",
+   "start": 202.882,
+   "end": 203.002
+  },
+  {
+   "text": "to?",
+   "key": false,
+   "scene": "upto",
+   "start": 203.002,
+   "end": 203.142
+  },
+  {
+   "text": "Because",
+   "key": false,
+   "scene": "upto",
+   "start": 203.522,
+   "end": 203.802
+  },
+  {
+   "text": "splitting",
+   "key": false,
+   "scene": "upto",
+   "start": 203.802,
+   "end": 204.102
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "upto",
+   "start": 204.102,
+   "end": 204.322
+  },
+  {
+   "text": "work",
+   "key": false,
+   "scene": "upto",
+   "start": 204.322,
+   "end": 204.542
+  },
+  {
+   "text": "and",
+   "key": false,
+   "scene": "upto",
+   "start": 204.542,
+   "end": 204.762
+  },
+  {
+   "text": "joining",
+   "key": false,
+   "scene": "upto",
+   "start": 204.762,
+   "end": 205.062
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "upto",
+   "start": 205.062,
+   "end": 205.242
+  },
+  {
+   "text": "results",
+   "key": false,
+   "scene": "upto",
+   "start": 205.242,
+   "end": 205.602
+  },
+  {
+   "text": "also",
+   "key": false,
+   "scene": "upto",
+   "start": 205.602,
+   "end": 205.902
+  },
+  {
+   "text": "takes",
+   "key": false,
+   "scene": "upto",
+   "start": 205.902,
+   "end": 206.202
+  },
+  {
+   "text": "time.",
+   "key": false,
+   "scene": "upto",
+   "start": 206.202,
+   "end": 206.522
+  },
+  {
+   "text": "And",
+   "key": false,
+   "scene": "upto",
+   "start": 206.902,
+   "end": 207.102
+  },
+  {
+   "text": "some",
+   "key": false,
+   "scene": "upto",
+   "start": 207.102,
+   "end": 207.282
+  },
+  {
+   "text": "parts",
+   "key": false,
+   "scene": "upto",
+   "start": 207.282,
+   "end": 207.562
+  },
+  {
+   "text": "of",
+   "key": false,
+   "scene": "upto",
+   "start": 207.562,
+   "end": 207.702
+  },
+  {
+   "text": "a",
+   "key": false,
+   "scene": "upto",
+   "start": 207.702,
+   "end": 207.782
+  },
+  {
+   "text": "program",
+   "key": false,
+   "scene": "upto",
+   "start": 207.782,
+   "end": 208.182
+  },
+  {
+   "text": "cannot",
+   "key": false,
+   "scene": "upto",
+   "start": 208.182,
+   "end": 208.562
+  },
+  {
+   "text": "be",
+   "key": false,
+   "scene": "upto",
+   "start": 208.562,
+   "end": 208.822
+  },
+  {
+   "text": "split",
+   "key": false,
+   "scene": "upto",
+   "start": 208.822,
+   "end": 209.082
+  },
+  {
+   "text": "at",
+   "key": false,
+   "scene": "upto",
+   "start": 209.082,
+   "end": 209.242
+  },
+  {
+   "text": "all.",
+   "key": false,
+   "scene": "upto",
+   "start": 209.242,
+   "end": 209.422
+  },
+  {
+   "text": "You",
+   "key": false,
+   "scene": "matrix",
+   "start": 210.122,
+   "end": 210.422
+  },
+  {
+   "text": "can",
+   "key": false,
+   "scene": "matrix",
+   "start": 210.422,
+   "end": 210.542
+  },
+  {
+   "text": "also",
+   "key": false,
+   "scene": "matrix",
+   "start": 210.542,
+   "end": 210.762
+  },
+  {
+   "text": "have",
+   "key": false,
+   "scene": "matrix",
+   "start": 210.762,
+   "end": 211.002
+  },
+  {
+   "text": "one",
+   "key": false,
+   "scene": "matrix",
+   "start": 211.002,
+   "end": 211.162
+  },
+  {
+   "text": "without",
+   "key": false,
+   "scene": "matrix",
+   "start": 211.162,
+   "end": 211.342
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "matrix",
+   "start": 211.342,
+   "end": 211.602
+  },
+  {
+   "text": "other.",
+   "key": false,
+   "scene": "matrix",
+   "start": 211.602,
+   "end": 211.802
+  },
+  {
+   "text": "One",
+   "key": false,
+   "scene": "matrix",
+   "start": 212.362,
+   "end": 212.522
+  },
+  {
+   "text": "core",
+   "key": false,
+   "scene": "matrix",
+   "start": 212.522,
+   "end": 212.742
+  },
+  {
+   "text": "with",
+   "key": false,
+   "scene": "matrix",
+   "start": 212.742,
+   "end": 212.922
+  },
+  {
+   "text": "one",
+   "key": false,
+   "scene": "matrix",
+   "start": 212.922,
+   "end": 213.142
+  },
+  {
+   "text": "task",
+   "key": false,
+   "scene": "matrix",
+   "start": 213.142,
+   "end": 213.422
+  },
+  {
+   "text": "has",
+   "key": false,
+   "scene": "matrix",
+   "start": 213.422,
+   "end": 213.642
+  },
+  {
+   "text": "neither.",
+   "key": false,
+   "scene": "matrix",
+   "start": 213.642,
+   "end": 213.862
+  },
+  {
+   "text": "One",
+   "key": false,
+   "scene": "matrix",
+   "start": 214.442,
+   "end": 214.642
+  },
+  {
+   "text": "core",
+   "key": false,
+   "scene": "matrix",
+   "start": 214.642,
+   "end": 214.862
+  },
+  {
+   "text": "with",
+   "key": false,
+   "scene": "matrix",
+   "start": 214.862,
+   "end": 215.062
+  },
+  {
+   "text": "many",
+   "key": false,
+   "scene": "matrix",
+   "start": 215.062,
+   "end": 215.362
+  },
+  {
+   "text": "tasks",
+   "key": false,
+   "scene": "matrix",
+   "start": 215.362,
+   "end": 215.782
+  },
+  {
+   "text": "is",
+   "key": false,
+   "scene": "matrix",
+   "start": 215.782,
+   "end": 216.002
+  },
+  {
+   "text": "concurrency.",
+   "key": false,
+   "scene": "matrix",
+   "start": 216.002,
+   "end": 216.622
+  },
+  {
+   "text": "Many",
+   "key": false,
+   "scene": "matrix",
+   "start": 217.142,
+   "end": 217.362
+  },
+  {
+   "text": "cores",
+   "key": false,
+   "scene": "matrix",
+   "start": 217.362,
+   "end": 217.622
+  },
+  {
+   "text": "splitting",
+   "key": false,
+   "scene": "matrix",
+   "start": 217.622,
+   "end": 217.962
+  },
+  {
+   "text": "one",
+   "key": false,
+   "scene": "matrix",
+   "start": 217.962,
+   "end": 218.242
+  },
+  {
+   "text": "big",
+   "key": false,
+   "scene": "matrix",
+   "start": 218.242,
+   "end": 218.502
+  },
+  {
+   "text": "job",
+   "key": false,
+   "scene": "matrix",
+   "start": 218.502,
+   "end": 218.862
+  },
+  {
+   "text": "is",
+   "key": false,
+   "scene": "matrix",
+   "start": 218.862,
+   "end": 219.042
+  },
+  {
+   "text": "parallelism.",
+   "key": false,
+   "scene": "matrix",
+   "start": 219.042,
+   "end": 219.722
+  },
+  {
+   "text": "And",
+   "key": false,
+   "scene": "matrix",
+   "start": 220.102,
+   "end": 220.282
+  },
+  {
+   "text": "many",
+   "key": false,
+   "scene": "matrix",
+   "start": 220.282,
+   "end": 220.462
+  },
+  {
+   "text": "cores,",
+   "key": false,
+   "scene": "matrix",
+   "start": 220.462,
+   "end": 220.802
+  },
+  {
+   "text": "each",
+   "key": false,
+   "scene": "matrix",
+   "start": 221.102,
+   "end": 221.302
+  },
+  {
+   "text": "juggling",
+   "key": false,
+   "scene": "matrix",
+   "start": 221.302,
+   "end": 221.602
+  },
+  {
+   "text": "many",
+   "key": false,
+   "scene": "matrix",
+   "start": 221.602,
+   "end": 221.822
+  },
+  {
+   "text": "tasks,",
+   "key": false,
+   "scene": "matrix",
+   "start": 221.822,
+   "end": 222.282
+  },
+  {
+   "text": "is",
+   "key": false,
+   "scene": "matrix",
+   "start": 222.502,
+   "end": 222.582
+  },
+  {
+   "text": "both.",
+   "key": false,
+   "scene": "matrix",
+   "start": 222.582,
+   "end": 222.842
+  },
+  {
+   "text": "That",
+   "key": false,
+   "scene": "matrix",
+   "start": 223.402,
+   "end": 223.582
+  },
+  {
+   "text": "is",
+   "key": false,
+   "scene": "matrix",
+   "start": 223.582,
+   "end": 223.682
+  },
+  {
+   "text": "how",
+   "key": false,
+   "scene": "matrix",
+   "start": 223.682,
+   "end": 223.822
+  },
+  {
+   "text": "most",
+   "key": false,
+   "scene": "matrix",
+   "start": 223.822,
+   "end": 224.082
+  },
+  {
+   "text": "modern",
+   "key": false,
+   "scene": "matrix",
+   "start": 224.082,
+   "end": 224.482
+  },
+  {
+   "text": "servers",
+   "key": false,
+   "scene": "matrix",
+   "start": 224.482,
+   "end": 224.762
+  },
+  {
+   "text": "work.",
+   "key": false,
+   "scene": "matrix",
+   "start": 224.762,
+   "end": 225.122
+  },
+  {
+   "text": "You",
+   "key": false,
+   "scene": "threads",
+   "start": 225.902,
+   "end": 226.222
+  },
+  {
+   "text": "will",
+   "key": false,
+   "scene": "threads",
+   "start": 226.222,
+   "end": 226.322
+  },
+  {
+   "text": "often",
+   "key": false,
+   "scene": "threads",
+   "start": 226.322,
+   "end": 226.582
+  },
+  {
+   "text": "hear",
+   "key": false,
+   "scene": "threads",
+   "start": 226.582,
+   "end": 226.762
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "threads",
+   "start": 226.762,
+   "end": 226.882
+  },
+  {
+   "text": "word",
+   "key": false,
+   "scene": "threads",
+   "start": 226.882,
+   "end": 227.062
+  },
+  {
+   "text": "thread.",
+   "key": false,
+   "scene": "threads",
+   "start": 227.062,
+   "end": 227.342
+  },
+  {
+   "text": "A",
+   "key": false,
+   "scene": "threads",
+   "start": 227.882,
+   "end": 227.982
+  },
+  {
+   "text": "thread",
+   "key": false,
+   "scene": "threads",
+   "start": 227.982,
+   "end": 228.222
+  },
+  {
+   "text": "is",
+   "key": false,
+   "scene": "threads",
+   "start": 228.222,
+   "end": 228.482
+  },
+  {
+   "text": "one",
+   "key": false,
+   "scene": "threads",
+   "start": 228.482,
+   "end": 228.662
+  },
+  {
+   "text": "line",
+   "key": false,
+   "scene": "threads",
+   "start": 228.662,
+   "end": 228.862
+  },
+  {
+   "text": "of",
+   "key": false,
+   "scene": "threads",
+   "start": 228.862,
+   "end": 229.002
+  },
+  {
+   "text": "work",
+   "key": false,
+   "scene": "threads",
+   "start": 229.002,
+   "end": 229.262
+  },
+  {
+   "text": "inside",
+   "key": false,
+   "scene": "threads",
+   "start": 229.262,
+   "end": 229.662
+  },
+  {
+   "text": "your",
+   "key": false,
+   "scene": "threads",
+   "start": 229.662,
+   "end": 229.922
+  },
+  {
+   "text": "program.",
+   "key": false,
+   "scene": "threads",
+   "start": 229.922,
+   "end": 230.342
+  },
+  {
+   "text": "Many",
+   "key": false,
+   "scene": "threads",
+   "start": 230.922,
+   "end": 231.062
+  },
+  {
+   "text": "threads",
+   "key": false,
+   "scene": "threads",
+   "start": 231.062,
+   "end": 231.302
+  },
+  {
+   "text": "on",
+   "key": false,
+   "scene": "threads",
+   "start": 231.302,
+   "end": 231.502
+  },
+  {
+   "text": "one",
+   "key": false,
+   "scene": "threads",
+   "start": 231.502,
+   "end": 231.682
+  },
+  {
+   "text": "core",
+   "key": false,
+   "scene": "threads",
+   "start": 231.682,
+   "end": 231.882
+  },
+  {
+   "text": "give",
+   "key": false,
+   "scene": "threads",
+   "start": 231.882,
+   "end": 232.062
+  },
+  {
+   "text": "you",
+   "key": false,
+   "scene": "threads",
+   "start": 232.062,
+   "end": 232.182
+  },
+  {
+   "text": "concurrency.",
+   "key": false,
+   "scene": "threads",
+   "start": 232.182,
+   "end": 232.802
+  },
+  {
+   "text": "Many",
+   "key": false,
+   "scene": "threads",
+   "start": 233.242,
+   "end": 233.542
+  },
+  {
+   "text": "threads",
+   "key": false,
+   "scene": "threads",
+   "start": 233.542,
+   "end": 233.802
+  },
+  {
+   "text": "on",
+   "key": false,
+   "scene": "threads",
+   "start": 233.802,
+   "end": 233.982
+  },
+  {
+   "text": "many",
+   "key": false,
+   "scene": "threads",
+   "start": 233.982,
+   "end": 234.242
+  },
+  {
+   "text": "cores",
+   "key": false,
+   "scene": "threads",
+   "start": 234.242,
+   "end": 234.582
+  },
+  {
+   "text": "can",
+   "key": false,
+   "scene": "threads",
+   "start": 234.582,
+   "end": 234.782
+  },
+  {
+   "text": "give",
+   "key": false,
+   "scene": "threads",
+   "start": 234.782,
+   "end": 234.942
+  },
+  {
+   "text": "you",
+   "key": false,
+   "scene": "threads",
+   "start": 234.942,
+   "end": 235.022
+  },
+  {
+   "text": "parallelism.",
+   "key": false,
+   "scene": "threads",
+   "start": 235.022,
+   "end": 235.642
+  },
+  {
+   "text": "Running",
+   "key": false,
+   "scene": "danger",
+   "start": 236.33,
+   "end": 236.75
+  },
+  {
+   "text": "many",
+   "key": false,
+   "scene": "danger",
+   "start": 236.75,
+   "end": 236.99
+  },
+  {
+   "text": "tasks",
+   "key": false,
+   "scene": "danger",
+   "start": 236.99,
+   "end": 237.43
+  },
+  {
+   "text": "at",
+   "key": false,
+   "scene": "danger",
+   "start": 237.43,
+   "end": 237.61
+  },
+  {
+   "text": "once",
+   "key": false,
+   "scene": "danger",
+   "start": 237.61,
+   "end": 237.77
+  },
+  {
+   "text": "brings",
+   "key": false,
+   "scene": "danger",
+   "start": 237.77,
+   "end": 238.05
+  },
+  {
+   "text": "one",
+   "key": false,
+   "scene": "danger",
+   "start": 238.05,
+   "end": 238.33
+  },
+  {
+   "text": "big",
+   "key": false,
+   "scene": "danger",
+   "start": 238.33,
+   "end": 238.53
+  },
+  {
+   "text": "danger,",
+   "key": false,
+   "scene": "danger",
+   "start": 238.53,
+   "end": 238.93
+  },
+  {
+   "text": "called",
+   "key": false,
+   "scene": "danger",
+   "start": 239.23,
+   "end": 239.43
+  },
+  {
+   "text": "a",
+   "key": false,
+   "scene": "danger",
+   "start": 239.43,
+   "end": 239.57
+  },
+  {
+   "text": "race",
+   "key": false,
+   "scene": "danger",
+   "start": 239.57,
+   "end": 239.77
+  },
+  {
+   "text": "condition.",
+   "key": false,
+   "scene": "danger",
+   "start": 239.77,
+   "end": 240.15
+  },
+  {
+   "text": "That",
+   "key": false,
+   "scene": "danger",
+   "start": 240.71,
+   "end": 240.85
+  },
+  {
+   "text": "is",
+   "key": false,
+   "scene": "danger",
+   "start": 240.85,
+   "end": 240.97
+  },
+  {
+   "text": "when",
+   "key": false,
+   "scene": "danger",
+   "start": 240.97,
+   "end": 241.11
+  },
+  {
+   "text": "two",
+   "key": false,
+   "scene": "danger",
+   "start": 241.11,
+   "end": 241.33
+  },
+  {
+   "text": "tasks",
+   "key": false,
+   "scene": "danger",
+   "start": 241.33,
+   "end": 241.71
+  },
+  {
+   "text": "change",
+   "key": false,
+   "scene": "danger",
+   "start": 241.71,
+   "end": 242.01
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "danger",
+   "start": 242.01,
+   "end": 242.25
+  },
+  {
+   "text": "same",
+   "key": false,
+   "scene": "danger",
+   "start": 242.25,
+   "end": 242.53
+  },
+  {
+   "text": "data",
+   "key": false,
+   "scene": "danger",
+   "start": 242.53,
+   "end": 242.87
+  },
+  {
+   "text": "at",
+   "key": false,
+   "scene": "danger",
+   "start": 242.87,
+   "end": 243.01
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "danger",
+   "start": 243.01,
+   "end": 243.11
+  },
+  {
+   "text": "same",
+   "key": false,
+   "scene": "danger",
+   "start": 243.11,
+   "end": 243.35
+  },
+  {
+   "text": "time,",
+   "key": false,
+   "scene": "danger",
+   "start": 243.35,
+   "end": 243.69
+  },
+  {
+   "text": "and",
+   "key": false,
+   "scene": "danger",
+   "start": 244.01,
+   "end": 244.13
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "danger",
+   "start": 244.13,
+   "end": 244.21
+  },
+  {
+   "text": "result",
+   "key": false,
+   "scene": "danger",
+   "start": 244.21,
+   "end": 244.47
+  },
+  {
+   "text": "depends",
+   "key": false,
+   "scene": "danger",
+   "start": 244.47,
+   "end": 244.77
+  },
+  {
+   "text": "on",
+   "key": false,
+   "scene": "danger",
+   "start": 244.77,
+   "end": 245.01
+  },
+  {
+   "text": "who",
+   "key": false,
+   "scene": "danger",
+   "start": 245.01,
+   "end": 245.17
+  },
+  {
+   "text": "goes",
+   "key": false,
+   "scene": "danger",
+   "start": 245.17,
+   "end": 245.39
+  },
+  {
+   "text": "first.",
+   "key": false,
+   "scene": "danger",
+   "start": 245.39,
+   "end": 245.67
+  },
+  {
+   "text": "Two",
+   "key": false,
+   "scene": "race",
+   "start": 246.518,
+   "end": 246.858
+  },
+  {
+   "text": "tasks",
+   "key": false,
+   "scene": "race",
+   "start": 246.858,
+   "end": 247.178
+  },
+  {
+   "text": "read",
+   "key": false,
+   "scene": "race",
+   "start": 247.178,
+   "end": 247.398
+  },
+  {
+   "text": "a",
+   "key": false,
+   "scene": "race",
+   "start": 247.398,
+   "end": 247.478
+  },
+  {
+   "text": "counter.",
+   "key": false,
+   "scene": "race",
+   "start": 247.478,
+   "end": 247.698
+  },
+  {
+   "text": "It",
+   "key": false,
+   "scene": "race",
+   "start": 248.278,
+   "end": 248.378
+  },
+  {
+   "text": "says",
+   "key": false,
+   "scene": "race",
+   "start": 248.378,
+   "end": 248.558
+  },
+  {
+   "text": "5.",
+   "key": false,
+   "scene": "race",
+   "start": 248.558,
+   "end": 248.898
+  },
+  {
+   "text": "Both",
+   "key": false,
+   "scene": "race",
+   "start": 249.418,
+   "end": 249.638
+  },
+  {
+   "text": "add",
+   "key": false,
+   "scene": "race",
+   "start": 249.638,
+   "end": 249.818
+  },
+  {
+   "text": "one.",
+   "key": false,
+   "scene": "race",
+   "start": 249.818,
+   "end": 250.498
+  },
+  {
+   "text": "Both",
+   "key": false,
+   "scene": "race",
+   "start": 250.498,
+   "end": 250.658
+  },
+  {
+   "text": "write",
+   "key": false,
+   "scene": "race",
+   "start": 250.658,
+   "end": 250.898
+  },
+  {
+   "text": "6.",
+   "key": false,
+   "scene": "race",
+   "start": 250.898,
+   "end": 251.238
+  },
+  {
+   "text": "But",
+   "key": false,
+   "scene": "race",
+   "start": 251.838,
+   "end": 251.998
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "race",
+   "start": 251.998,
+   "end": 252.098
+  },
+  {
+   "text": "right",
+   "key": false,
+   "scene": "race",
+   "start": 252.098,
+   "end": 252.318
+  },
+  {
+   "text": "answer",
+   "key": false,
+   "scene": "race",
+   "start": 252.318,
+   "end": 252.598
+  },
+  {
+   "text": "is",
+   "key": false,
+   "scene": "race",
+   "start": 252.598,
+   "end": 252.758
+  },
+  {
+   "text": "7.",
+   "key": false,
+   "scene": "race",
+   "start": 252.758,
+   "end": 253.058
+  },
+  {
+   "text": "One",
+   "key": false,
+   "scene": "race",
+   "start": 253.578,
+   "end": 253.718
+  },
+  {
+   "text": "update",
+   "key": false,
+   "scene": "race",
+   "start": 253.718,
+   "end": 253.958
+  },
+  {
+   "text": "is",
+   "key": false,
+   "scene": "race",
+   "start": 253.958,
+   "end": 254.158
+  },
+  {
+   "text": "lost.",
+   "key": false,
+   "scene": "race",
+   "start": 254.158,
+   "end": 254.438
+  },
+  {
+   "text": "A",
+   "key": false,
+   "scene": "race",
+   "start": 255.058,
+   "end": 255.158
+  },
+  {
+   "text": "lock",
+   "key": false,
+   "scene": "race",
+   "start": 255.158,
+   "end": 255.338
+  },
+  {
+   "text": "fixes",
+   "key": false,
+   "scene": "race",
+   "start": 255.338,
+   "end": 255.638
+  },
+  {
+   "text": "this.",
+   "key": false,
+   "scene": "race",
+   "start": 255.638,
+   "end": 255.918
+  },
+  {
+   "text": "A",
+   "key": false,
+   "scene": "race",
+   "start": 256.498,
+   "end": 256.658
+  },
+  {
+   "text": "lock",
+   "key": false,
+   "scene": "race",
+   "start": 256.658,
+   "end": 256.858
+  },
+  {
+   "text": "lets",
+   "key": false,
+   "scene": "race",
+   "start": 256.858,
+   "end": 257.018
+  },
+  {
+   "text": "only",
+   "key": false,
+   "scene": "race",
+   "start": 257.018,
+   "end": 257.278
+  },
+  {
+   "text": "one",
+   "key": false,
+   "scene": "race",
+   "start": 257.278,
+   "end": 257.558
+  },
+  {
+   "text": "task",
+   "key": false,
+   "scene": "race",
+   "start": 257.558,
+   "end": 257.838
+  },
+  {
+   "text": "change",
+   "key": false,
+   "scene": "race",
+   "start": 257.838,
+   "end": 258.118
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "race",
+   "start": 258.118,
+   "end": 258.318
+  },
+  {
+   "text": "data",
+   "key": false,
+   "scene": "race",
+   "start": 258.318,
+   "end": 258.558
+  },
+  {
+   "text": "at",
+   "key": false,
+   "scene": "race",
+   "start": 258.558,
+   "end": 258.678
+  },
+  {
+   "text": "a",
+   "key": false,
+   "scene": "race",
+   "start": 258.678,
+   "end": 258.758
+  },
+  {
+   "text": "time.",
+   "key": false,
+   "scene": "race",
+   "start": 258.758,
+   "end": 259.018
+  },
+  {
+   "text": "So",
+   "key": false,
+   "scene": "which",
+   "start": 259.706,
+   "end": 260.066
+  },
+  {
+   "text": "which",
+   "key": false,
+   "scene": "which",
+   "start": 260.126,
+   "end": 260.226
+  },
+  {
+   "text": "one",
+   "key": false,
+   "scene": "which",
+   "start": 260.226,
+   "end": 260.366
+  },
+  {
+   "text": "do",
+   "key": false,
+   "scene": "which",
+   "start": 260.366,
+   "end": 260.446
+  },
+  {
+   "text": "you",
+   "key": false,
+   "scene": "which",
+   "start": 260.446,
+   "end": 260.506
+  },
+  {
+   "text": "need?",
+   "key": false,
+   "scene": "which",
+   "start": 260.506,
+   "end": 260.746
+  },
+  {
+   "text": "If",
+   "key": false,
+   "scene": "which",
+   "start": 261.246,
+   "end": 261.386
+  },
+  {
+   "text": "your",
+   "key": false,
+   "scene": "which",
+   "start": 261.386,
+   "end": 261.486
+  },
+  {
+   "text": "tasks",
+   "key": false,
+   "scene": "which",
+   "start": 261.486,
+   "end": 261.786
+  },
+  {
+   "text": "spend",
+   "key": false,
+   "scene": "which",
+   "start": 261.786,
+   "end": 262.026
+  },
+  {
+   "text": "time",
+   "key": false,
+   "scene": "which",
+   "start": 262.026,
+   "end": 262.286
+  },
+  {
+   "text": "waiting,",
+   "key": false,
+   "scene": "which",
+   "start": 262.286,
+   "end": 262.586
+  },
+  {
+   "text": "for",
+   "key": false,
+   "scene": "which",
+   "start": 262.586,
+   "end": 262.926
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "which",
+   "start": 262.926,
+   "end": 263.026
+  },
+  {
+   "text": "network,",
+   "key": false,
+   "scene": "which",
+   "start": 263.026,
+   "end": 263.346
+  },
+  {
+   "text": "a",
+   "key": false,
+   "scene": "which",
+   "start": 263.786,
+   "end": 263.826
+  },
+  {
+   "text": "database,",
+   "key": false,
+   "scene": "which",
+   "start": 263.826,
+   "end": 264.106
+  },
+  {
+   "text": "or",
+   "key": false,
+   "scene": "which",
+   "start": 264.606,
+   "end": 264.686
+  },
+  {
+   "text": "files,",
+   "key": false,
+   "scene": "which",
+   "start": 264.686,
+   "end": 265.086
+  },
+  {
+   "text": "use",
+   "key": false,
+   "scene": "which",
+   "start": 265.466,
+   "end": 265.606
+  },
+  {
+   "text": "concurrency,",
+   "key": false,
+   "scene": "which",
+   "start": 265.606,
+   "end": 266.226
+  },
+  {
+   "text": "like",
+   "key": false,
+   "scene": "which",
+   "start": 266.226,
+   "end": 266.746
+  },
+  {
+   "text": "async",
+   "key": false,
+   "scene": "which",
+   "start": 266.746,
+   "end": 267.126
+  },
+  {
+   "text": "code.",
+   "key": false,
+   "scene": "which",
+   "start": 267.126,
+   "end": 267.446
+  },
+  {
+   "text": "If",
+   "key": false,
+   "scene": "which",
+   "start": 267.946,
+   "end": 268.086
+  },
+  {
+   "text": "your",
+   "key": false,
+   "scene": "which",
+   "start": 268.086,
+   "end": 268.206
+  },
+  {
+   "text": "tasks",
+   "key": false,
+   "scene": "which",
+   "start": 268.206,
+   "end": 268.506
+  },
+  {
+   "text": "do",
+   "key": false,
+   "scene": "which",
+   "start": 268.506,
+   "end": 268.686
+  },
+  {
+   "text": "heavy",
+   "key": false,
+   "scene": "which",
+   "start": 268.686,
+   "end": 268.926
+  },
+  {
+   "text": "math,",
+   "key": false,
+   "scene": "which",
+   "start": 268.926,
+   "end": 269.266
+  },
+  {
+   "text": "use",
+   "key": false,
+   "scene": "which",
+   "start": 269.686,
+   "end": 269.766
+  },
+  {
+   "text": "parallelism,",
+   "key": false,
+   "scene": "which",
+   "start": 269.766,
+   "end": 270.466
+  },
+  {
+   "text": "and",
+   "key": false,
+   "scene": "which",
+   "start": 270.466,
+   "end": 270.906
+  },
+  {
+   "text": "spread",
+   "key": false,
+   "scene": "which",
+   "start": 270.906,
+   "end": 271.166
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "which",
+   "start": 271.166,
+   "end": 271.306
+  },
+  {
+   "text": "work",
+   "key": false,
+   "scene": "which",
+   "start": 271.306,
+   "end": 271.486
+  },
+  {
+   "text": "across",
+   "key": false,
+   "scene": "which",
+   "start": 271.486,
+   "end": 271.706
+  },
+  {
+   "text": "cores.",
+   "key": false,
+   "scene": "which",
+   "start": 271.706,
+   "end": 272.594
+  },
+  {
+   "text": "In",
+   "key": false,
+   "scene": "interview",
+   "start": 272.894,
+   "end": 273.194
+  },
+  {
+   "text": "an",
+   "key": false,
+   "scene": "interview",
+   "start": 273.194,
+   "end": 273.274
+  },
+  {
+   "text": "interview,",
+   "key": false,
+   "scene": "interview",
+   "start": 273.274,
+   "end": 273.574
+  },
+  {
+   "text": "say",
+   "key": false,
+   "scene": "interview",
+   "start": 273.954,
+   "end": 274.094
+  },
+  {
+   "text": "it",
+   "key": false,
+   "scene": "interview",
+   "start": 274.094,
+   "end": 274.194
+  },
+  {
+   "text": "like",
+   "key": false,
+   "scene": "interview",
+   "start": 274.194,
+   "end": 274.314
+  },
+  {
+   "text": "this.",
+   "key": false,
+   "scene": "interview",
+   "start": 274.314,
+   "end": 274.554
+  },
+  {
+   "text": "Concurrency",
+   "key": false,
+   "scene": "interview",
+   "start": 275.074,
+   "end": 275.614
+  },
+  {
+   "text": "is",
+   "key": false,
+   "scene": "interview",
+   "start": 275.614,
+   "end": 275.854
+  },
+  {
+   "text": "about",
+   "key": false,
+   "scene": "interview",
+   "start": 275.854,
+   "end": 276.054
+  },
+  {
+   "text": "structure:",
+   "key": false,
+   "scene": "interview",
+   "start": 276.054,
+   "end": 276.514
+  },
+  {
+   "text": "dealing",
+   "key": false,
+   "scene": "interview",
+   "start": 276.834,
+   "end": 277.094
+  },
+  {
+   "text": "with",
+   "key": false,
+   "scene": "interview",
+   "start": 277.094,
+   "end": 277.314
+  },
+  {
+   "text": "many",
+   "key": false,
+   "scene": "interview",
+   "start": 277.314,
+   "end": 277.674
+  },
+  {
+   "text": "tasks",
+   "key": false,
+   "scene": "interview",
+   "start": 277.674,
+   "end": 278.094
+  },
+  {
+   "text": "at",
+   "key": false,
+   "scene": "interview",
+   "start": 278.094,
+   "end": 278.294
+  },
+  {
+   "text": "once,",
+   "key": false,
+   "scene": "interview",
+   "start": 278.294,
+   "end": 278.574
+  },
+  {
+   "text": "by",
+   "key": false,
+   "scene": "interview",
+   "start": 278.574,
+   "end": 279.034
+  },
+  {
+   "text": "switching",
+   "key": false,
+   "scene": "interview",
+   "start": 279.034,
+   "end": 279.374
+  },
+  {
+   "text": "between",
+   "key": false,
+   "scene": "interview",
+   "start": 279.374,
+   "end": 279.734
+  },
+  {
+   "text": "them.",
+   "key": false,
+   "scene": "interview",
+   "start": 279.734,
+   "end": 280.014
+  },
+  {
+   "text": "Parallelism",
+   "key": false,
+   "scene": "interview",
+   "start": 280.474,
+   "end": 281.054
+  },
+  {
+   "text": "is",
+   "key": false,
+   "scene": "interview",
+   "start": 281.054,
+   "end": 281.274
+  },
+  {
+   "text": "about",
+   "key": false,
+   "scene": "interview",
+   "start": 281.274,
+   "end": 281.474
+  },
+  {
+   "text": "execution:",
+   "key": false,
+   "scene": "interview",
+   "start": 281.474,
+   "end": 281.954
+  },
+  {
+   "text": "running",
+   "key": false,
+   "scene": "interview",
+   "start": 282.454,
+   "end": 282.614
+  },
+  {
+   "text": "many",
+   "key": false,
+   "scene": "interview",
+   "start": 282.614,
+   "end": 282.914
+  },
+  {
+   "text": "tasks",
+   "key": false,
+   "scene": "interview",
+   "start": 282.914,
+   "end": 283.374
+  },
+  {
+   "text": "at",
+   "key": false,
+   "scene": "interview",
+   "start": 283.374,
+   "end": 283.574
+  },
+  {
+   "text": "the",
+   "key": false,
+   "scene": "interview",
+   "start": 283.574,
+   "end": 283.694
+  },
+  {
+   "text": "same",
+   "key": false,
+   "scene": "interview",
+   "start": 283.694,
+   "end": 283.934
+  },
+  {
+   "text": "instant,",
+   "key": false,
+   "scene": "interview",
+   "start": 283.934,
+   "end": 284.334
+  },
+  {
+   "text": "on",
+   "key": false,
+   "scene": "interview",
+   "start": 284.334,
+   "end": 284.734
+  },
+  {
+   "text": "many",
+   "key": false,
+   "scene": "interview",
+   "start": 284.734,
+   "end": 285.014
+  },
+  {
+   "text": "cores.",
+   "key": false,
+   "scene": "interview",
+   "start": 285.014,
+   "end": 285.294
+  },
+  {
+   "text": "Concurrency",
+   "key": false,
+   "scene": "interview",
+   "start": 285.874,
+   "end": 286.434
+  },
+  {
+   "text": "helps",
+   "key": false,
+   "scene": "interview",
+   "start": 286.434,
+   "end": 286.674
+  },
+  {
+   "text": "with",
+   "key": false,
+   "scene": "interview",
+   "start": 286.674,
+   "end": 286.874
+  },
+  {
+   "text": "waiting.",
+   "key": false,
+   "scene": "interview",
+   "start": 286.874,
+   "end": 287.634
+  },
+  {
+   "text": "Parallelism",
+   "key": false,
+   "scene": "interview",
+   "start": 287.634,
+   "end": 288.214
+  },
+  {
+   "text": "helps",
+   "key": false,
+   "scene": "interview",
+   "start": 288.214,
+   "end": 288.474
+  },
+  {
+   "text": "with",
+   "key": false,
+   "scene": "interview",
+   "start": 288.474,
+   "end": 288.694
+  },
+  {
+   "text": "heavy",
+   "key": false,
+   "scene": "interview",
+   "start": 288.694,
+   "end": 288.934
+  },
+  {
+   "text": "work.",
+   "key": false,
+   "scene": "interview",
+   "start": 288.934,
+   "end": 289.194
+  },
+  {
+   "text": "Quick",
+   "key": false,
+   "scene": "recap",
+   "start": 289.97,
+   "end": 290.39
+  },
+  {
+   "text": "recap.",
+   "key": false,
+   "scene": "recap",
+   "start": 290.39,
+   "end": 290.73
+  },
+  {
+   "text": "One",
+   "key": false,
+   "scene": "recap",
+   "start": 291.27,
+   "end": 291.45
+  },
+  {
+   "text": "cook",
+   "key": false,
+   "scene": "recap",
+   "start": 291.45,
+   "end": 291.63
+  },
+  {
+   "text": "switching",
+   "key": false,
+   "scene": "recap",
+   "start": 291.63,
+   "end": 291.97
+  },
+  {
+   "text": "dishes",
+   "key": false,
+   "scene": "recap",
+   "start": 291.97,
+   "end": 292.31
+  },
+  {
+   "text": "is",
+   "key": false,
+   "scene": "recap",
+   "start": 292.31,
+   "end": 292.53
+  },
+  {
+   "text": "concurrency.",
+   "key": false,
+   "scene": "recap",
+   "start": 292.53,
+   "end": 293.15
+  },
+  {
+   "text": "Many",
+   "key": false,
+   "scene": "recap",
+   "start": 293.71,
+   "end": 293.89
+  },
+  {
+   "text": "cooks",
+   "key": false,
+   "scene": "recap",
+   "start": 293.89,
+   "end": 294.15
+  },
+  {
+   "text": "working",
+   "key": false,
+   "scene": "recap",
+   "start": 294.15,
+   "end": 294.47
+  },
+  {
+   "text": "together",
+   "key": false,
+   "scene": "recap",
+   "start": 294.47,
+   "end": 294.81
+  },
+  {
+   "text": "is",
+   "key": false,
+   "scene": "recap",
+   "start": 294.81,
+   "end": 295.09
+  },
+  {
+   "text": "parallelism.",
+   "key": false,
+   "scene": "recap",
+   "start": 295.09,
+   "end": 295.81
+  },
+  {
+   "text": "Waiting",
+   "key": false,
+   "scene": "recap",
+   "start": 296.17,
+   "end": 296.43
+  },
+  {
+   "text": "tasks",
+   "key": false,
+   "scene": "recap",
+   "start": 296.43,
+   "end": 296.75
+  },
+  {
+   "text": "need",
+   "key": false,
+   "scene": "recap",
+   "start": 296.75,
+   "end": 297.05
+  },
+  {
+   "text": "concurrency.",
+   "key": false,
+   "scene": "recap",
+   "start": 297.05,
+   "end": 297.75
+  },
+  {
+   "text": "Heavy",
+   "key": false,
+   "scene": "recap",
+   "start": 298.25,
+   "end": 298.39
+  },
+  {
+   "text": "tasks",
+   "key": false,
+   "scene": "recap",
+   "start": 298.39,
+   "end": 298.77
+  },
+  {
+   "text": "need",
+   "key": false,
+   "scene": "recap",
+   "start": 298.77,
+   "end": 299.03
+  },
+  {
+   "text": "parallelism.",
+   "key": false,
+   "scene": "recap",
+   "start": 299.03,
+   "end": 299.71
+  },
+  {
+   "text": "And",
+   "key": false,
+   "scene": "recap",
+   "start": 300.13,
+   "end": 300.25
+  },
+  {
+   "text": "when",
+   "key": false,
+   "scene": "recap",
+   "start": 300.25,
+   "end": 300.37
+  },
+  {
+   "text": "tasks",
+   "key": false,
+   "scene": "recap",
+   "start": 300.37,
+   "end": 300.65
+  },
+  {
+   "text": "share",
+   "key": false,
+   "scene": "recap",
+   "start": 300.65,
+   "end": 300.93
+  },
+  {
+   "text": "data,",
+   "key": false,
+   "scene": "recap",
+   "start": 300.93,
+   "end": 301.21
+  },
+  {
+   "text": "protect",
+   "key": false,
+   "scene": "recap",
+   "start": 301.53,
+   "end": 301.77
+  },
+  {
+   "text": "it",
+   "key": false,
+   "scene": "recap",
+   "start": 301.77,
+   "end": 301.95
+  },
+  {
+   "text": "with",
+   "key": false,
+   "scene": "recap",
+   "start": 301.95,
+   "end": 302.05
+  },
+  {
+   "text": "a",
+   "key": false,
+   "scene": "recap",
+   "start": 302.05,
+   "end": 302.15
+  },
+  {
+   "text": "lock.",
+   "key": false,
+   "scene": "recap",
+   "start": 302.15,
+   "end": 302.37
+  },
+  {
+   "text": "If",
+   "key": false,
+   "scene": "cta",
+   "start": 303.158,
+   "end": 303.458
+  },
+  {
+   "text": "this",
+   "key": false,
+   "scene": "cta",
+   "start": 303.458,
+   "end": 303.598
+  },
+  {
+   "text": "finally",
+   "key": false,
+   "scene": "cta",
+   "start": 303.598,
+   "end": 303.898
+  },
+  {
+   "text": "made",
+   "key": false,
+   "scene": "cta",
+   "start": 303.898,
+   "end": 304.198
+  },
+  {
+   "text": "it",
+   "key": false,
+   "scene": "cta",
+   "start": 304.198,
+   "end": 304.298
+  },
+  {
+   "text": "clear,",
+   "key": false,
+   "scene": "cta",
+   "start": 304.298,
+   "end": 304.578
+  },
+  {
+   "text": "subscribe",
+   "key": false,
+   "scene": "cta",
+   "start": 304.978,
+   "end": 305.278
+  },
+  {
+   "text": "to",
+   "key": false,
+   "scene": "cta",
+   "start": 305.278,
+   "end": 305.538
+  },
+  {
+   "text": "ByteCode",
+   "key": false,
+   "scene": "cta",
+   "start": 305.538,
+   "end": 305.978
+  },
+  {
+   "text": "Media",
+   "key": false,
+   "scene": "cta",
+   "start": 305.978,
+   "end": 306.338
+  },
+  {
+   "text": "for",
+   "key": false,
+   "scene": "cta",
+   "start": 306.338,
+   "end": 306.558
+  },
+  {
+   "text": "more",
+   "key": false,
+   "scene": "cta",
+   "start": 306.558,
+   "end": 306.778
+  },
+  {
+   "text": "simple",
+   "key": false,
+   "scene": "cta",
+   "start": 306.778,
+   "end": 307.098
+  },
+  {
+   "text": "explanations.",
+   "key": false,
+   "scene": "cta",
+   "start": 307.098,
+   "end": 307.718
+  },
+  {
+   "text": "And",
+   "key": false,
+   "scene": "cta",
+   "start": 308.318,
+   "end": 308.538
+  },
+  {
+   "text": "watch",
+   "key": false,
+   "scene": "cta",
+   "start": 308.538,
+   "end": 308.758
+  },
+  {
+   "text": "this",
+   "key": false,
+   "scene": "cta",
+   "start": 308.758,
+   "end": 308.978
+  },
+  {
+   "text": "video",
+   "key": false,
+   "scene": "cta",
+   "start": 308.978,
+   "end": 309.258
+  },
+  {
+   "text": "next,",
+   "key": false,
+   "scene": "cta",
+   "start": 309.258,
+   "end": 309.578
+  },
+  {
+   "text": "to",
+   "key": false,
+   "scene": "cta",
+   "start": 309.858,
+   "end": 309.978
+  },
+  {
+   "text": "see",
+   "key": false,
+   "scene": "cta",
+   "start": 309.978,
+   "end": 310.138
+  },
+  {
+   "text": "how",
+   "key": false,
+   "scene": "cta",
+   "start": 310.138,
+   "end": 310.358
+  },
+  {
+   "text": "Git",
+   "key": false,
+   "scene": "cta",
+   "start": 310.358,
+   "end": 310.518
+  },
+  {
+   "text": "really",
+   "key": false,
+   "scene": "cta",
+   "start": 310.518,
+   "end": 310.778
+  },
+  {
+   "text": "works.",
+   "key": false,
+   "scene": "cta",
+   "start": 310.778,
+   "end": 311.058
+  }
+ ]
+}

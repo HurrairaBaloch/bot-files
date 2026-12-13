@@ -1,0 +1,70 @@
+{
+  "slug": "reel-python-gil-threads",
+  "source_path": "/workspace/instagram/reels/reel-python-gil-threads/out",
+  "title": "Python Interview Questions: Why Threads Don't Speed Up (GIL Explained)",
+  "description": "Python interview questions: why don't 4 Python threads speed up a CPU-bound job? The GIL explained.\nThe global interpreter lock (GIL) in CPython lets only one thread run Python bytecode at a time, so threads take turns on one core. The right answer: use multiprocessing (a process pool) for CPU work, since each process gets its own interpreter and GIL. Threads are still fine for waiting work like network calls.\nProcesses for CPU work, threads for waiting work. How would you answer this one in an interview?\n\n#shorts #coding #programming #developer #softwareengineer #tech",
+  "tags": [
+    "python interview questions",
+    "python gil explained",
+    "gil in python",
+    "python gil",
+    "global interpreter lock python",
+    "python multiprocessing",
+    "python threading vs multiprocessing",
+    "python concurrency",
+    "multiprocessing in python",
+    "python interview",
+    "python multithreading",
+    "coding",
+    "programming",
+    "developer",
+    "softwareengineer",
+    "tech",
+    "bytecode media"
+  ],
+  "playlist": "Coding Interview Prep",
+  "related_video": "0YzZpwNnViw",
+  "made_for_kids": false,
+  "category": "Science & Technology",
+  "language": "English",
+  "duration_s": 56.65,
+  "resolution": "1080x1920",
+  "aspect_ratio": "9:16",
+  "has_audio": true,
+  "sha256": "35b70ef108a52c76fd1ebf45bc7aa82cca2cce426546a465b0bfc349be1ae2ae",
+  "thumbnail": "cover.png",
+  "problems": [],
+  "blocked": false,
+  "warnings": [],
+  "draft_source": "reviewed 2026-10-13 with vidIQ",
+  "staged_at": "2026-10-13T11:06:06",
+  "hashtags": "#shorts #coding #programming #developer #softwareengineer #tech",
+  "title_candidates": [
+    {
+      "title": "Python Interview Questions: Why Threads Don't Speed Up (GIL Explained)",
+      "score": 9,
+      "reason": "vidIQ: 'python interview questions' 68 HIGH (best), 'python gil explained' 61; search phrase first + open-loop hook"
+    },
+    {
+      "title": "Python GIL Explained: Why 4 Threads Use 1 Core",
+      "score": 8,
+      "reason": "python gil explained 61, concrete contrast"
+    },
+    {
+      "title": "Python Interview Question: Threads vs Multiprocessing for CPU Work",
+      "score": 7,
+      "reason": "68 phrase + 57 phrase, weaker hook"
+    },
+    {
+      "title": "Why Python Threads Don't Speed Up Your Code (GIL)",
+      "score": 7,
+      "reason": "curiosity, search phrase not first"
+    },
+    {
+      "title": "Global Interpreter Lock in Python, Interview Answer",
+      "score": 6,
+      "reason": "59 phrase, flat"
+    }
+  ],
+  "vidiq_checked": "2026-10-13 11:07 PKT: python interview questions 68, python gil explained 61, gil in python 64(rel), python gil 59, global interpreter lock python 59, python threading vs multiprocessing 57, python multiprocessing 56, python multithreading 51"
+}

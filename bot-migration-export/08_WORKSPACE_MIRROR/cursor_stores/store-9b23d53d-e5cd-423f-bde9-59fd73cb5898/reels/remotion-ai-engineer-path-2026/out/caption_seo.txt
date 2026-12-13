@@ -1,0 +1,15 @@
+How to become an AI engineer in 2026: no maths PhD, just 6 skills in order 🗺️
+
+1. Python: write and debug real scripts
+2. Model APIs: send a prompt, read the reply, handle errors and cost
+3. LLM basics: tokens, context windows, why models make things up
+4. RAG: pull the right pieces of your own docs into the prompt
+5. Evals: test outputs on real examples so you know a change helped
+6. Deploy: ship it behind an API, log every call, watch speed and cost
+
+📤 Send this to a friend who wants to get into AI.
+💬 Which step are you on? Comment the number.
+
+#ai #programming #coding #developer #career
+
+Full deep dive on YouTube: https://youtu.be/t_uXaF6orNk

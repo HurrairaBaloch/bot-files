@@ -1,0 +1,57 @@
+[
+ {
+  "id": "hook",
+  "text": "Java prints 195 when you add two letters.",
+  "tts": "Java prints one hundred ninety-five, when you add two letters."
+ },
+ {
+  "id": "tryit",
+  "text": "Run it: 'a' plus 'b' gives 195, not ab.",
+  "tts": "Run it. a plus b gives one ninety-five. Not a b."
+ },
+ {
+  "id": "why",
+  "text": "Single quotes make a char, and a char is secretly a number.",
+  "tts": "Single quotes make a char. And a char is secretly a number."
+ },
+ {
+  "id": "analogy",
+  "text": "Think of a cinema. Every letter has its own seat number.",
+  "tts": "Think of a cinema. Every letter has its own seat number."
+ },
+ {
+  "id": "analogy2",
+  "text": "Small a is seat 97. Small b is seat 98.",
+  "tts": "Small a is seat ninety-seven. Small b is seat ninety-eight."
+ },
+ {
+  "id": "d1",
+  "text": "One: plus between two chars does maths, not text.",
+  "tts": "One: plus between two chars does maths, not text."
+ },
+ {
+  "id": "d2",
+  "text": "Two: Java turns both into ints. 97 plus 98.",
+  "tts": "Two: Java turns both into ints. Ninety-seven, plus ninety-eight."
+ },
+ {
+  "id": "d3",
+  "text": "Three: it reads left to right, so a string after them gives 195c.",
+  "tts": "Three: it reads left to right. So a string after them gives, one ninety-five c."
+ },
+ {
+  "id": "fix",
+  "text": "Fix: start with a string. Empty quotes, then 'a', then 'b', prints ab.",
+  "tts": "Fix: start with a string. Empty quotes, then a, then b, prints a b."
+ },
+ {
+  "id": "recap",
+  "text": "Single quotes are chars. Chars are numbers. Start with a string.",
+  "tts": "Single quotes are chars. Chars are numbers. Start with a string."
+ },
+ {
+  "id": "cta",
+  "text": "Save this for your Java interview. What does 'x' plus 'y' print? Comment the number.",
+  "tts": "Save this for your Java interview. What does x plus y print? Comment the number."
+ }
+]

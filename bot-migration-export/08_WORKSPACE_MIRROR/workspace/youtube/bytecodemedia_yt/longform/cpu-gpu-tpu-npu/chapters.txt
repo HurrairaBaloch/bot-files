@@ -1,0 +1,8 @@
+0:00 Four chips, one job: math
+0:15 The one idea: flexible vs fast
+0:29 CPU: the general-purpose brain
+1:14 GPU: thousands of simple cores
+2:03 TPU: Google's matrix machine
+2:49 NPU: AI inside your phone and laptop
+3:31 The whole map in one picture
+4:06 What this means for developers

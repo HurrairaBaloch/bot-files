@@ -1,0 +1,13 @@
+SQL interview question #13: why does a LEFT JOIN return 1 row instead of 3 when you add a WHERE filter?
+The LEFT JOIN keeps every user first and fills NULLs where no paid order matches. Then WHERE o.status = 'paid' checks each row, NULL = 'paid' is never true, so the unmatched users drop and it behaves like an INNER JOIN. Fix: move the filter into the ON clause and all 3 users stay.
+Code from the video (SQLite, 3 users): WHERE returns Ana|50 only; ON returns Ana|50, Bilal|NULL, Zoya|NULL.
+
+Speed up slow SQL queries with an index: https://youtu.be/sdnCkl7NwlM
+
+Follow ByteCode Media:
+Instagram: https://www.instagram.com/bytecodemedia/
+Facebook: https://www.facebook.com/profile.php?id=61594163806336
+
+#shorts #coding #programming #developer #softwareengineer #tech
+
+One word in the comments: WHERE or ON?

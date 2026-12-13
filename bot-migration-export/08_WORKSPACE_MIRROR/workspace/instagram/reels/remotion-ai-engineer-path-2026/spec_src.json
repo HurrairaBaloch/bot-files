@@ -1,0 +1,342 @@
+{
+ "themeId": "career-moss",
+ "date": "2026-11-05",
+ "staticCam": true,
+ "hook": {
+  "big": [
+   ""
+  ],
+  "win": {
+   "title": "",
+   "lines": []
+  },
+  "out": -5,
+  "back": 9999,
+  "shake": 9999
+ },
+ "titles": [
+  [
+   0,
+   "",
+   ""
+  ]
+ ],
+ "cam": [
+  [
+   0,
+   450,
+   500,
+   1
+  ]
+ ],
+ "nodes": [],
+ "arrows": [],
+ "fitEnd": false,
+ "topCaptions": [
+  [
+   0,
+   "No *maths PhD* needed"
+  ],
+  [
+   "@The job",
+   "Build products on *models*"
+  ],
+  [
+   "@Step one",
+   "Step 1: *Python* that works"
+  ],
+  [
+   "@Step two",
+   "Step 2: *call model APIs*"
+  ],
+  [
+   "@Step three",
+   "Step 3: learn *LLM basics*"
+  ],
+  [
+   "@Step four",
+   "Step 4: *RAG* your docs"
+  ],
+  [
+   "@Step five",
+   "Step 5: *evals* prove it"
+  ],
+  [
+   "@Step six",
+   "Step 6: *deploy* and watch"
+  ],
+  [
+   "@Six steps, in",
+   "Which step? *Comment the number*"
+  ]
+ ],
+ "blocks": [
+  {
+   "type": "strike",
+   "tpl": "card",
+   "at": -0.6,
+   "wrong": "You need a maths PhD",
+   "right": "6 skills, in order",
+   "icon": "GraduationCap",
+   "swapAt": "@become",
+   "note": "skills and steps, not degrees",
+   "lineAt": 0.2,
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "checklist",
+   "at": "@Step three",
+   "items": [
+    "Tokens",
+    "Context windows",
+    "Why models make things up"
+   ],
+   "counterLabel": "LLM BASICS",
+   "step": 0.9,
+   "start": "@Tokens",
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "table",
+   "at": "@Step five",
+   "cols": [
+    "Test case",
+    "Old prompt",
+    "New prompt"
+   ],
+   "rows": [
+    [
+     "refund question",
+     "wrong",
+     "right"
+    ],
+    [
+     "login question",
+     "right",
+     "right"
+    ],
+    [
+     "typo in query",
+     "wrong",
+     "right"
+    ]
+   ],
+   "key": 2,
+   "keyAt": "@know",
+   "rowAt": [
+    0.9,
+    1.9,
+    2.9
+   ],
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "rail",
+   "at": "@Six steps, in",
+   "items": [
+    {
+     "title": "Python"
+    },
+    {
+     "title": "Model APIs"
+    },
+    {
+     "title": "LLM basics"
+    },
+    {
+     "title": "RAG"
+    },
+    {
+     "title": "Evals"
+    },
+    {
+     "title": "Deploy"
+    }
+   ],
+   "step": 0.3,
+   "top": 515,
+   "height": 950
+  }
+ ],
+ "motions": [
+  {
+   "type": "springwords",
+   "at": "@The job",
+   "words": [
+    "Build",
+    "on top of",
+    "models"
+   ],
+   "accent": [
+    0
+   ],
+   "step": 0.6,
+   "sub": "products, not new maths",
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "springwords",
+   "at": "@Here's",
+   "words": [
+    "6 steps",
+    "one path"
+   ],
+   "accent": [
+    0
+   ],
+   "step": 0.6,
+   "sub": "Python \u2192 deploy",
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "typing",
+   "at": "@Step one",
+   "title": "step1.py",
+   "cmds": [
+    "def total(prices):",
+    "    return sum(prices)",
+    "print(total([3, 4]))"
+   ],
+   "out": [
+    "7"
+   ],
+   "cps": 24,
+   "startAt": 0.4,
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "springwords",
+   "at": "@Step two",
+   "words": [
+    "prompt",
+    "\u2192 model",
+    "\u2192 reply"
+   ],
+   "accent": [
+    1
+   ],
+   "step": 0.9,
+   "sub": "+ handle errors and cost",
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "drawgraph",
+   "at": "@Step four",
+   "lines": [
+    {
+     "pts": [
+      [
+       0.08,
+       0.45
+      ],
+      [
+       0.5,
+       0.45
+      ]
+     ],
+     "c": "accent2",
+     "at": 1.6,
+     "dur": 1.2
+    },
+    {
+     "pts": [
+      [
+       0.5,
+       0.45
+      ],
+      [
+       0.92,
+       0.45
+      ]
+     ],
+     "c": "accent",
+     "at": 3.2,
+     "dur": 1.2
+    }
+   ],
+   "nodes": [
+    {
+     "x": 0.08,
+     "y": 0.45,
+     "c": "accent2",
+     "at": 1.4
+    },
+    {
+     "x": 0.5,
+     "y": 0.45,
+     "c": "ink",
+     "at": 2.8
+    },
+    {
+     "x": 0.92,
+     "y": 0.45,
+     "c": "accent",
+     "at": 4.4
+    }
+   ],
+   "labels": [
+    {
+     "x": 0.0,
+     "y": 0.3,
+     "text": "your docs",
+     "c": "accent2",
+     "at": 1.5
+    },
+    {
+     "x": 0.38,
+     "y": 0.62,
+     "text": "prompt",
+     "c": "ink",
+     "at": 2.9
+    },
+    {
+     "x": 0.78,
+     "y": 0.3,
+     "text": "model",
+     "c": "accent",
+     "at": 4.4
+    }
+   ],
+   "caption": "right pieces \u2192 prompt \u2192 answer",
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "springwords",
+   "at": "@Step six",
+   "words": [
+    "Ship it",
+    "log calls",
+    "watch cost"
+   ],
+   "accent": [
+    0
+   ],
+   "step": 1.2,
+   "sub": "speed + cost",
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "springwords",
+   "at": "@Comment",
+   "words": [
+    "Comment",
+    "the number"
+   ],
+   "accent": [
+    1
+   ],
+   "step": 0.4,
+   "top": 515,
+   "height": 950
+  }
+ ]
+}

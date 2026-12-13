@@ -1,0 +1,29 @@
+{
+ "engine": "kokoro-onnx (Kokoro-82M v1.0)",
+ "voice": "af_heart",
+ "speed": 0.82,
+ "texts": [
+  "Your pod just died. Kubernetes replaced it, with a new IP, and nothing broke.",
+  "Three objects work together. The Service is the front door. The Deployment manages a ReplicaSet, which keeps your Pods running.",
+  "A Pod is the smallest thing you deploy: containers sharing one IP. Pods are temporary. A dead Pod gets replaced, never moved.",
+  "A Deployment sets how many copies you want. Ask for three, and its ReplicaSet keeps three running. If one crashes, a replacement starts.",
+  "A Service gives your Pods one stable IP and DNS name, finds them by label, and spreads traffic across them.",
+  "Recap. Pods run containers, Deployments keep them alive, Services give one stable address."
+ ],
+ "files": [
+  "scene_00.wav",
+  "scene_01.wav",
+  "scene_02.wav",
+  "scene_03.wav",
+  "scene_04.wav",
+  "scene_05.wav"
+ ],
+ "durations": [
+  5.88,
+  8.83,
+  10.07,
+  10.07,
+  8.19,
+  6.81
+ ]
+}

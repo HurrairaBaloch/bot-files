@@ -1,0 +1,49 @@
+{
+  "file": "01_references\\instagram\\06_DdttI7oyswS.mp4",
+  "duration_s": 23.53,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "video_codec": "vp9",
+  "audio_codec": "aac",
+  "size_mb": 3.56,
+  "meta": {
+    "title": "Video by peter.visuals",
+    "description": "Viral Content Formula. Comment the word “Info” I’ll send you 3000+ viral hooks with Reel links.",
+    "uploader": "Peter | Content Marketing",
+    "channel": "peter.visuals",
+    "view_count": null,
+    "like_count": 4845,
+    "tags": null,
+    "webpage_url": "https://www.instagram.com/reel/DdttI7oyswS/"
+  },
+  "transcript": {
+    "language": "en",
+    "words": 93,
+    "segments": 15
+  },
+  "scene_count": 5,
+  "avg_shot_len_s": 4.71,
+  "scenes": [
+    [
+      0.0,
+      9.73
+    ],
+    [
+      9.73,
+      11.77
+    ],
+    [
+      11.77,
+      15.8
+    ],
+    [
+      15.8,
+      17.43
+    ],
+    [
+      17.43,
+      23.53
+    ]
+  ]
+}

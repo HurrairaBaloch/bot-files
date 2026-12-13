@@ -1,0 +1,6 @@
+5 scored hook variants (score /100: problem-first, concrete output at 0s, <=10 words, curiosity, beginner-relatable for FB)
+1. [specific problem callout] "One tab crashed this Python script." + frame0 terminal python3 total.py -> TabError: inconsistent use of tabs and spaces in indentation — 89  <- PICKED (6 words)
+2. [curiosity gap] "Tabs and spaces look the same. Python disagrees." — 81
+3. [negative contrast] "Your code is fine. Your indentation isn't." — 74 (vaguer)
+4. [debate] "Tabs or spaces? Python already picked a side." — 72 (no broken output spoken)
+5. [outcome preview] "Fix TabError in one editor command." — 60 (tutorial framing)

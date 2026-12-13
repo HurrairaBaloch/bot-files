@@ -1,0 +1,10 @@
+0:00 Error: listen EADDRINUSE on port 3000
+0:21 What a port is: one door, one listener
+0:50 Why the port is busy
+1:18 Find the process on Mac and Linux: lsof, ss
+1:53 Find it on Windows: netstat and tasklist
+2:18 Kill it safely: kill, kill -9, taskkill
+2:53 TIME_WAIT and SO_REUSEADDR
+3:37 Use another port: the PORT env var
+4:04 Docker -p port conflicts
+4:44 Recap: the port fix cheat sheet

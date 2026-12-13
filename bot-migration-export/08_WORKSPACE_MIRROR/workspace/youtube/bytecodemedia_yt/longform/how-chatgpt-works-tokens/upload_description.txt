@@ -1,0 +1,38 @@
+You type one question, and a second later a full answer streams in, word by word. It feels like it understands you. It doesn't: it plays one guessing game, thousands of times in a row, and once you see that game, everything about AI coding tools starts to make sense.
+
+How does ChatGPT actually work? In this video, ByteCode Media explains it in plain English, from the moment you press Enter to the last word on your screen.
+
+So instead of definitions, we follow one prompt all the way through: "Write a birthday message for my mom." One neon diagram grows with every chapter until the whole machine fits in one picture.
+
+We start with what happens when you press Enter, and why the reply does not exist yet. Then we cut the prompt into tokens with the real open-source tiktoken library (7 tokens, real IDs), see why spaces, capitals, rare words and other languages change the count, and turn those tokens into numbers and embeddings. Next comes attention and the transformer: how every word looks at the others, layer after layer. Then the surprise: the model only outputs one list of probabilities, picks one word, and loops, which is why answers stream. We finish with the context window (why it forgets), temperature (why the same prompt gives a different answer), training (pre-training, fine-tuning and human feedback), and why it confidently makes things up.
+
+Everything on screen is either a real run on my machine (tiktoken 0.14.0) or clearly labelled as a toy or an illustration. No live AI is called and no ChatGPT output is faked.
+
+CHAPTERS
+0:00 Seven numbered pieces
+0:12 The whole machine in one picture
+0:34 You press Enter, and nothing is waiting
+1:10 Your words get chopped into tokens
+2:55 Tokens turn into numbers with meaning
+4:05 Every word looks at the others
+5:27 The surprise: one list of probabilities
+6:07 Pick one word, then loop again
+6:47 Why it forgets your mom's name
+7:42 Same prompt, different birthday message
+8:38 Where the guesses come from
+9:21 Teaching a text continuer some manners
+10:03 Why it confidently makes things up
+11:02 Connecting the dots
+
+WHO THIS IS FOR
+Developers, students and curious non-coders who use ChatGPT, Claude, Copilot or Cursor every day but have never seen what happens inside. No maths or machine learning background needed. If you have ever wondered why it forgets, why it gives a different answer each time, or why it sounds sure and is still wrong, this one is for you.
+
+Sources: Vaswani et al. 2017, Attention Is All You Need; Brown et al. 2020, Language Models are Few-Shot Learners (GPT-3); Ouyang et al. 2022, Training language models to follow instructions with human feedback (InstructGPT); OpenAI, Introducing ChatGPT; OpenAI model docs (GPT-4o, 128,000-token context window); OpenAI 2025, Why language models hallucinate.
+
+Watch next, build your own MCP server: https://youtu.be/EpeMZ5GYpXI
+
+Subscribe for more: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+Follow ByteCode Media: Instagram https://www.instagram.com/bytecodemedia/ | Facebook https://www.facebook.com/profile.php?id=61594163806336
+
+#coding #programming #developer #softwareengineer #tech

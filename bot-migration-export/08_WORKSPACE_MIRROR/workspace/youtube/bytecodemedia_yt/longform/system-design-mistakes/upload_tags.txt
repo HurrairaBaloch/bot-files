@@ -1,0 +1,1 @@
+system design mistakes, system design interview, system design interview mistakes, system design for beginners, cache stampede, read replicas, cache aside, message queue, idempotency key, rate limiting, single point of failure, four golden signals, scalability, backend engineering, ByteCode Media

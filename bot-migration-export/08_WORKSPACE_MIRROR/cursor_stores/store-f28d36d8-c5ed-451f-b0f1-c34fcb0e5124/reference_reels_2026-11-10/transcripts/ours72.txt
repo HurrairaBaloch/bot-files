@@ -1,0 +1,15 @@
+[  0.00-  4.34] With SSH public key login, no password goes to the server.
+[  5.14-  6.44] Watch what actually happens.
+[  7.18-  9.16] You type SSH ADA at prod.
+[  9.80- 11.58] Your laptop prepares session data.
+[ 12.20- 16.22] Your laptop signs session data, including the session identifier,
+[ 16.62- 17.60] with the private key.
+[ 18.32- 19.94] That key never leaves the machine.
+[ 20.64- 22.70] Only the signature crosses the network.
+[ 23.38- 26.66] The server checks authorized keys and opens a shell.
+[ 27.74- 29.50] Password auth would still send the password
+[ 29.50- 30.22] through the tunnel.
+[ 31.10- 32.44] Public key auth never does.
+[ 33.10- 34.26] Private key stays home.
+[ 35.00- 36.42] Keys or passwords for prod?
+[ 37.00- 37.62] Comment below.

@@ -1,0 +1,1786 @@
+{
+ "updated": "2026-11-13 19:50 PKT",
+ "note": "Every past IG/FB Reel build dir and ByteCode Short slug. Includes unposted builds. Close variants count as repeats. Refreshed 2026-11-07 17:55 PKT for Nov 8 proposal (added YT shorts 70-73: Unix vs Linux, CLAUDE.md, SSH, JSON vs JSONL as USED).",
+ "count": 370,
+ "items": [
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "_archive"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "_backups"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "_fb_backfill"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "_gen"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "_style_tests"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "neon-4-python-errors-beginners"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "neon-env-file-plain-english"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "neon-every-api-style-explained",
+   "title": "already APPROVED 86, sha 41a2e2d2…"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "neon-git-merge-vs-rebase"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "neon-git-vs-github"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "neon-java-char-plus-char"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "neon-js-vs-python-sort"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "neon-kafka-plain-english"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "neon-monolith-vs-microservices"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "neon-nginx-plain-english"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "neon-python-round-2-5-bankers"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "neon-tabs-vs-spaces"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "proto-neon-js-float-0-1-plus-0-2"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-01-rag-chunking"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-401-vs-403",
+   "title": "401 vs 403: Unauthorized vs Forbidden"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-agent-failure-modes"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-agentic-part1"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-agentic-part2-mcp"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-agentic-part3-tool-calling"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-agentic-part4-multi-agent"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-ai-agent"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-api-auth-keys-oauth-jwt"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-api-versioning"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-caching-strategies"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-cap-theorem"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-circuit-breaker",
+   "title": "Circuit breaker interview question: stop cascading failures"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-connection-pool-exhaustion",
+   "title": "Connection pool exhaustion: too many connections after scaling up"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-consistent-hashing",
+   "title": "Consistent hashing: add one server without a cache meltdown"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-context-window"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-cors-error",
+   "title": "CORS error: works in Postman, fails in the browser"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-database-indexing"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-deadlock",
+   "title": "Deadlock interview question: two threads, two locks, forever"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-deadlock-30",
+   "title": "Interview Question #4: deadlock"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-docker-compose"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-docker-container-vs-vm"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-docker-images-vs-containers"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-docker-networks"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-docker-volumes"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-dockerfile"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-email-prompt-injection-agent",
+   "title": "quiz versus/redteal; clarity structure; af_heart 0.82, 53.10s; code checks PASS assets/guard.py `ran summarize` / `BLOCKED: ask a human` / `ran send_email`; qa_pass true, viral_ok true; cover PROMPT INJECTION (deep_rose"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-few-shot-vs-zero-shot"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-finetune-vs-rag-vs-prompt",
+   "title": "Fine-tuning vs RAG vs prompting: which one first"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-git-merge-vs-rebase",
+   "title": "whiteboard"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-git-reflog-recover"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-git-reset-vs-revert-pushed",
+   "title": "whiteboard/grid; clarity structure; af_heart 0.82, 51.60s; code checks PASS assets/run_demo.sh git 2.47.3 throwaway bare repo: reset push rejected, revert push accepted; qa_pass true, viral_ok true; cover RESET OR REVERT? (plum_lilac"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-go-defer-order",
+   "title": "Go defer order: guess the output"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-hashing-vs-encryption",
+   "title": "style quiz, af_heart 0.82, 57.43s, code checks PASS: assets/demo.py hashlib.scrypt + hmac.compare_digest, right password -> True / wrong password -> False; qa_pass true, viral_ok true; cover LOCK OR SHRED?"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-hindsight-agent-memory"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-horizontal-vs-vertical-scaling"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-http-302-post-becomes-get",
+   "title": "Why 301 vs 302 vs 307 breaks POST redirects (Interview Question #17"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-http-404-410-400",
+   "title": "Why 404 vs 410 vs 400 breaks API clients (Interview Question #9"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-http-429-retry-after",
+   "title": "What HTTP 429 and Retry-After mean for your API (Interview Question #22"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-http-put-vs-patch-one-field",
+   "title": "When to use PUT vs PATCH for one field (Interview Question #14"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-idempotency-apis"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-inner-vs-left-join"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-java-hashmap-internals"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-java-hashmap-mutable-key",
+   "title": "Why mutating a HashMap key loses your entry (Interview Question #15"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-java-integer-cache-128",
+   "title": "Why 127 == 127 but 128 != 128 in Java (Interview Question #21"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-java-string-equals",
+   "title": "Java == vs .equals("
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-jev-vs-llm"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-js-event-loop-guess-output"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-js-foreach-await-trap"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-js-loose-vs-strict-equality",
+   "title": "JavaScript == vs ===: why '0' == 0 is true"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-js-settimeout-zero-runs-last",
+   "title": "Why setTimeout(0"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-js-var-loop-prints-3",
+   "title": "Why your for-loop with var prints the wrong value (Interview Question #20"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-jwt-access-refresh"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-k8s-pod-deployment-service"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-kill-vs-kill-9",
+   "title": "style whiteboard, af_heart 0.82, 47.73s, code checks PASS: assets/demo.py SIGTERM -> cleanup done / SIGKILL -> no output (exit -9"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-llm-api-bill"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-llm-temperature"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-llm-tokens"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-mcp-voiced"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-mcp-vs-tools"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-message-queues"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-n-plus-1-query-v5"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-nestjs-race-charged-twice"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-opus-55-vs-gpt6-sol"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-pagination-cursor-vs-offset"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-poison-message-dlq",
+   "title": "Dead-letter queue interview question: one poison message stalls the queue"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-process-vs-thread"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-prompt-caching"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-prompt-injection-document"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-python-gil-threads",
+   "title": "Python GIL interview question: why threads don't speed up CPU work"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-python-is-vs-equals",
+   "title": "Python is vs ==: value vs identity"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-python-list-copy-b-equals-a",
+   "title": "code/ide-dark — previous IG = quiz (HashMap"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-python-mutable-default",
+   "title": "Python mutable default argument: why the second call prints [1, 2]"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-rag-part2-chunking"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-rag-part3-embeddings"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-rag-part4-vector-databases"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-rag-part5-hallucinating"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-rate-limit-part2-token-bucket"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-rate-limit-part3-sliding-window"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-rate-limit-part4-distributed"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-react-stale-closure-counter"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-read-replica-lag",
+   "title": "Read replica lag: user saves, refreshes, sees old data"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-reasoning-tokens-cost",
+   "title": "infographic v2 restored builder, palette ai, af_heart 0.82, 57.32s, code check PASS usage.py -> '1186 1024 162' (OpenAI reasoning guide example"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-redis-cache"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-rest-vs-graphql"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-sessions-load-balancer",
+   "title": "Logged out after adding a second server: sessions in server memory"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-slopsquatting",
+   "title": "Slopsquatting: your AI suggests a package that doesn't exist"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-sql-count-star-vs-column",
+   "title": "FB only, Business Suite Share now, custom cover.png thumbnail, caption typed exactly — xclip missing"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-sql-index-function-on-column",
+   "title": "whiteboard/grid — differs from fb_10:30 code; previous Reel overall code so no whiteboard twice; title card \"SQL index skipped: 100,000 rows read\", sub \"plan: SCAN users\" ~2s, real SQLite plan `SCAN users` in the demo; af_heart 0.82, 53.50s; code checks PASS Python sqlite3 (SQLite 3.46.1"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-sql-injection-login",
+   "title": "SQL injection: one quote logs you in as admin"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-sql-left-join-where-inner",
+   "title": "quiz versus/redteal — calendar said whiteboard, overridden: previous FB Reel was whiteboard; demo 3.51s, `Ana|50` on screen ~4.5s; af_heart 0.82, 53.70s; code checks PASS sqlite3 3.50.4 assets/run_demo.sh (queries.sql on in-memory setup.sql"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-sql-null-notin-trap"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-sql-primary-key-vs-unique",
+   "title": "PRIMARY KEY vs UNIQUE: what's the real difference (Interview Question #16"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-sql-vs-nosql-choose",
+   "title": "SQL vs NoSQL: how to actually choose"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-sql-where-null",
+   "title": "SQL WHERE = NULL returns nothing / Interview Question #7"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-streaming-responses"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-structured-outputs",
+   "title": "style robot, af_heart 0.82, 55.84s, code checks PASS: scene 2 regex re.match + json.loads on reply \"Sure! {...}\" -> regex: None / json: Expecting value; scene 5 Pydantic User.model_validate_json -> Ada 36; assets/demo.py also asserts ValidationError on missing/wrong-type field; API names verified on official OpenAI/Gemini/Claude docs 2026-10-08; qa_pass true, viral_ok true; cover JSON, GUARANTEED"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-tcp-vs-udp-video-calls",
+   "title": "TCP vs UDP: why video calls use UDP"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-teaser-claude-cursor-pricing",
+   "title": "Teaser: Claude Code vs Cursor pricing"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-teaser-url-9-stops",
+   "title": "Teaser: What happens when you type a URL (9 stops"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-token-bucket"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-token-costs-providers"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-typescript-any-vs-unknown"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-webhooks-explained"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-what-happens-when-you-type-a-url",
+   "title": "What happens when you type a URL"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-what-is-docker"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "reel-what-is-llm"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "01-reel-401-vs-403"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "03-reel-sql-injection-login"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "04-java-hashmap"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "05-reel-what-happens-when-you-type-a-url"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "06-sql-null-not-in"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "07-reel-tcp-vs-udp-video-calls"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "08-async-await-foreach"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "09-reel-sql-vs-nosql-choose"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "10-react-stale-closure"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "11-reel-n-plus-1-query-v5"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "12-prompt-injection"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "13-nestjs-race-condition"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "14-reel-go-defer-order"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "15-reel-structured-outputs"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "16-reel-process-vs-thread"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "17-reel-sessions-load-balancer"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "18-reel-docker-container-vs-vm"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "19-reel-slopsquatting"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "20-reel-cors-error"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "21-reel-reasoning-tokens-cost"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "22-reel-finetune-vs-rag-vs-prompt"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "23-reel-python-gil-threads"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "24-reel-poison-message-dlq"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "25-reel-deadlock-30"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "26-reel-circuit-breaker"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "27-reel-python-mutable-default"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "28-reel-teaser-claude-cursor-pricing"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "29-reel-js-loose-vs-strict-equality"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "30-reel-teaser-url-9-stops"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "31-reel-sql-where-null"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "32-reel-java-string-equals"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "33-reel-js-settimeout-zero-runs-last"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "34-reel-sql-left-join-where-inner"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "35-reel-http-put-vs-patch-one-field"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "36-reel-java-hashmap-mutable-key"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "37-reel-sql-count-star-vs-column"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "38-reel-sql-primary-key-vs-unique"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "39-reel-java-integer-cache-128"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "42-neon-every-api-style-explained"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "46-neon-env-file-plain-english"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "47-neon-git-vs-github"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "48-neon-java-char-plus-char"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "49-neon-tabs-vs-spaces"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "README.md"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "_build"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "queue_tool.py"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "queue_tool.py.bak_20261008"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "queue_tool.py.bak_20261010"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "queue_tool.py.bak_20261012"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "queue_tool.py.bak_20261013"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "queue_tool.py.bak_20261014"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "queue_tool.py.bak_20261014b"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "queue_tool.py.bak_20261014c"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "queue_tool.py.bak_20261016"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "queue_tool.py.bak_20261016_pre_yas"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "uploaded.json"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "uploaded_log.json"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "uploaded_log.json.bak_20261008"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "uploaded_log.json.bak_20261020"
+  },
+  {
+   "source": "yt_short_original",
+   "slug": "cors-postman-vs-browser"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "neon-cicd-plain-english",
+   "title": "CI/CD in plain English (IG 2026-10-27, prebuilt pending review)"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "neon-aws-vs-azure",
+   "title": "AWS vs Azure: which cloud first (FB 2026-10-27, prebuilt pending review)"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "OLD-reel-mcp-DO-NOT-UPLOAD.mp4"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "WRONG-dup-of-react-stale-closure"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "async-await-foreach"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "git-reflog"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "java-hashmap"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "nestjs-race-condition"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "prompt-injection"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "react-stale-closure"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "sql-null-not-in"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "50-neon-aws-vs-azure"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "51-neon-cicd-plain-english"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "uploaded.json.bak_20261027_50_51"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "uploaded.json.bak_20261027_pull"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "neon-5-ways-devs-use-ai"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "neon-linux-folders-plain-english"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "neon-languages-easiest-to-hardest"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "neon-skills-hired-faster"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "55-neon-skills-hired-faster"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "54-neon-languages-easiest-to-hardest"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "uploaded.json.bak_20261028_52_53"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "52-neon-linux-folders-plain-english"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "53-neon-5-ways-devs-use-ai"
+  },
+  {
+   "source": "yt_short_queue",
+   "slug": "uploaded.json.bak_20261029_54_55"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "remotion-backend-one-map"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "remotion-junior-mid-senior"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "remotion-pilot-click-a-link"
+  },
+  {
+   "source": "yt_short",
+   "slug": "56-remotion-backend-one-map"
+  },
+  {
+   "source": "yt_short",
+   "slug": "57-remotion-junior-mid-senior"
+  },
+  {
+   "source": "ig_reel",
+   "slug": "remotion-cs-concepts-map",
+   "topic": "6 CS concepts every developer uses",
+   "date": "2026-10-31"
+  },
+  {
+   "source": "fb_reel",
+   "slug": "remotion-cpu-gpu-tpu-npu",
+   "topic": "CPU vs GPU vs TPU vs NPU",
+   "date": "2026-10-31"
+  },
+  {
+   "date": "2026-11-01",
+   "slot": "fb_10:30",
+   "title": "How a VPN actually works (and what it can't hide)",
+   "status": "used",
+   "bank_rank": 33,
+   "approved_by": "tech expert",
+   "approved_at": "2026-10-31 18:15 PKT"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "_mk_review_pack_20261029.py"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "remotion-cpu-gpu-tpu-npu"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "remotion-cs-concepts-map"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "remotion-senior-code-rules"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "remotion-vpn-how-it-works"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "01-reel-401-vs-403"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "03-reel-sql-injection-login"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "04-java-hashmap"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "05-reel-what-happens-when-you-type-a-url"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "06-sql-null-not-in"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "07-reel-tcp-vs-udp-video-calls"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "08-async-await-foreach"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "09-reel-sql-vs-nosql-choose"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "10-react-stale-closure"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "11-reel-n-plus-1-query-v5"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "12-prompt-injection"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "13-nestjs-race-condition"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "14-reel-go-defer-order"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "15-reel-structured-outputs"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "16-reel-process-vs-thread"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "17-reel-sessions-load-balancer"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "18-reel-docker-container-vs-vm"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "19-reel-slopsquatting"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "20-reel-cors-error"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "21-reel-reasoning-tokens-cost"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "22-reel-finetune-vs-rag-vs-prompt"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "23-reel-python-gil-threads"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "24-reel-poison-message-dlq"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "25-reel-deadlock-30"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "26-reel-circuit-breaker"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "27-reel-python-mutable-default"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "28-reel-teaser-claude-cursor-pricing"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "29-reel-js-loose-vs-strict-equality"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "30-reel-teaser-url-9-stops"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "31-reel-sql-where-null"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "32-reel-java-string-equals"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "33-reel-js-settimeout-zero-runs-last"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "34-reel-sql-left-join-where-inner"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "35-reel-http-put-vs-patch-one-field"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "36-reel-java-hashmap-mutable-key"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "37-reel-sql-count-star-vs-column"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "38-reel-sql-primary-key-vs-unique"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "39-reel-java-integer-cache-128"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "42-neon-every-api-style-explained"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "46-neon-env-file-plain-english"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "47-neon-git-vs-github"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "48-neon-java-char-plus-char"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "49-neon-tabs-vs-spaces"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "50-neon-aws-vs-azure"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "51-neon-cicd-plain-english"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "52-neon-linux-folders-plain-english"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "53-neon-5-ways-devs-use-ai"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "54-neon-languages-easiest-to-hardest"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "55-neon-skills-hired-faster"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "56-remotion-backend-one-map"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "57-remotion-junior-mid-senior"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "58-remotion-cs-concepts-map"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "59-remotion-cpu-gpu-tpu-npu"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "60-remotion-senior-code-rules"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "61-remotion-vpn-how-it-works"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "README.md"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "_build"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "queue_tool.py"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "queue_tool.py.bak_20261008"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "queue_tool.py.bak_20261010"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "queue_tool.py.bak_20261012"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "queue_tool.py.bak_20261013"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "queue_tool.py.bak_20261014"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "queue_tool.py.bak_20261014b"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "queue_tool.py.bak_20261014c"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "queue_tool.py.bak_20261016"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "queue_tool.py.bak_20261016_pre_yas"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "uploaded.json"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "uploaded.json.bak_20261027_50_51"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "uploaded.json.bak_20261027_pull"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "uploaded.json.bak_20261028_52_53"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "uploaded.json.bak_20261029_54_55"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "uploaded.json.bak_20261030_56_57"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "uploaded.json.bak_20261030_pull54"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "uploaded.json.bak_20261031_58_59"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "uploaded.json.bak_20261101_60_61"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "uploaded_log.json"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "uploaded_log.json.bak_20261008"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "uploaded_log.json.bak_20261020"
+  },
+  {
+   "source": "yt_shorts_original",
+   "slug": "cors-postman-vs-browser"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "remotion-laptop-specs-coding"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "remotion-laptop-specs-coding.bak_20261101_revise"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "remotion-uuid-vs-autoincrement"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "remotion-uuid-vs-autoincrement.bak_20261101_revise"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "62-remotion-uuid-vs-autoincrement"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "uploaded.json.bak_20261102_62"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "remotion-fastest-growing-tech-jobs"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "remotion-hugging-face-plain-english"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "_fb_backfill/react-stale-closure"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "_fb_backfill/nestjs-race-condition"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "_fb_backfill/git-reflog"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "_fb_backfill/async-await-foreach"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "_fb_backfill/prompt-injection"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "_fb_backfill/sql-null-not-in"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "_fb_backfill/java-hashmap"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "_archive/WRONG-dup-of-react-stale-closure"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "_archive/OLD-reel-mcp-DO-NOT-UPLOAD.mp4"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "63-remotion-hugging-face-plain-english"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "64-remotion-laptop-specs-coding"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "65-remotion-fastest-growing-tech-jobs"
+  },
+  {
+   "source": "published_instagram",
+   "slug": "reels/reel-mcp-vs-tools",
+   "title": null
+  },
+  {
+   "source": "published_facebook",
+   "slug": "reels/reel-rag-part4-vector-databases",
+   "title": null
+  },
+  {
+   "source": "published_instagram",
+   "slug": "reels/reel-rag-part4-vector-databases",
+   "title": null
+  },
+  {
+   "source": "published_facebook",
+   "slug": "reels/reel-python-mutable-default",
+   "title": null
+  },
+  {
+   "source": "published_facebook",
+   "slug": "reels/reel-401-vs-403",
+   "title": null
+  },
+  {
+   "source": "published_facebook",
+   "slug": "reels/reel-what-happens-when-you-type-a-url",
+   "title": null
+  },
+  {
+   "source": "published_instagram",
+   "slug": "reels/reel-what-happens-when-you-type-a-url",
+   "title": null
+  },
+  {
+   "source": "published_facebook",
+   "slug": "reels/reel-kill-vs-kill-9",
+   "title": null
+  },
+  {
+   "source": "published_facebook",
+   "slug": "reels/reel-slopsquatting",
+   "title": "AI-hallucinated packages (slopsquatting)"
+  },
+  {
+   "source": "published_facebook",
+   "slug": "reels/reel-cors-error",
+   "title": "CORS error explained"
+  },
+  {
+   "source": "published_instagram",
+   "slug": "reels/reel-sessions-load-balancer",
+   "title": "Logged out after adding a 2nd server"
+  },
+  {
+   "source": "published_facebook",
+   "slug": "reels/reel-consistent-hashing",
+   "title": "Consistent hashing"
+  },
+  {
+   "source": "published_facebook",
+   "slug": "reels/reel-connection-pool-exhaustion",
+   "title": "DB connection pool exhaustion"
+  },
+  {
+   "source": "published_instagram",
+   "slug": "reels/reel-read-replica-lag",
+   "title": "Read replica lag"
+  },
+  {
+   "source": "published_instagram",
+   "slug": "reels/reel-teaser-url-9-stops",
+   "title": "Teaser: What happens when you type a URL (9 stops)"
+  },
+  {
+   "source": "published_facebook",
+   "slug": "reels/reel-teaser-url-9-stops",
+   "title": "Teaser: What happens when you type a URL (9 stops)"
+  },
+  {
+   "source": "published_instagram",
+   "slug": "reels/reel-js-settimeout-zero-runs-last",
+   "title": "JavaScript event loop: why setTimeout(0) doesn't run first"
+  },
+  {
+   "source": "published_facebook",
+   "slug": "reels/reel-http-302-post-becomes-get",
+   "title": "Why 301 vs 302 vs 307 breaks POST redirects"
+  },
+  {
+   "source": "published_facebook",
+   "slug": "neon-js-vs-python-sort",
+   "title": "JavaScript vs Python: [1, 10, 2].sort()"
+  },
+  {
+   "source": "published_instagram",
+   "slug": "neon-env-file-plain-english",
+   "title": ".env file explained in plain English"
+  },
+  {
+   "source": "published_instagram",
+   "slug": "neon-languages-easiest-to-hardest",
+   "title": "Every programming language ranked easiest to hardest"
+  },
+  {
+   "source": "published_facebook",
+   "slug": "remotion-pilot-click-a-link",
+   "title": "What happens when you click a link"
+  },
+  {
+   "source": "published_instagram",
+   "slug": "remotion-cs-concepts-map",
+   "title": "6 computer science ideas, one map"
+  },
+  {
+   "source": "published_facebook",
+   "slug": "remotion-cpu-gpu-tpu-npu",
+   "title": "CPU vs GPU vs TPU vs NPU"
+  },
+  {
+   "source": "published_facebook",
+   "slug": "neon-linux-folders-plain-english",
+   "title": "Linux folders in plain English (FB re-post of IG Reel, 461 IG views at 48h)"
+  },
+  {
+   "source": "published_instagram",
+   "slug": "remotion-uuid-vs-autoincrement",
+   "title": "Auto-increment vs UUID"
+  },
+  {
+   "source": "published_facebook",
+   "slug": "remotion-laptop-specs-coding",
+   "title": "Laptop specs for coding"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "remotion-password-already-leaked"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "remotion-url-vs-uri-vs-urn"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "66-remotion-url-vs-uri-vs-urn"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "67-remotion-password-already-leaked"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "remotion-port-already-in-use"
+  },
+  {
+   "source": "ig_fb_reel_dir",
+   "slug": "remotion-ai-engineer-path-2026"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "70-remotion-unix-vs-linux",
+   "bank_rank": 10,
+   "title": "Unix vs Linux",
+   "status": "used",
+   "note": "ByteCode Short; treat bank #10 as USED"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "71-remotion-claude-md-agents",
+   "bank_rank": 25,
+   "title": "CLAUDE.md / AGENTS.md",
+   "status": "used",
+   "note": "ByteCode Short; treat bank #25 as USED"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "72-remotion-ssh-public-key-login",
+   "bank_rank": 17,
+   "title": "How SSH logs you in without a password",
+   "status": "used",
+   "note": "ByteCode Short; treat bank #17 as USED"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "73-remotion-json-vs-jsonl",
+   "bank_rank": 21,
+   "title": "JSON vs JSONL",
+   "status": "used",
+   "note": "ByteCode Short; treat bank #21 as USED"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "68-remotion-port-already-in-use"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "69-remotion-ai-engineer-path-2026"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "70-remotion-unix-vs-linux"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "71-remotion-claude-md-agents"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "72-remotion-ssh-public-key-login"
+  },
+  {
+   "source": "yt_shorts_queue",
+   "slug": "73-remotion-json-vs-jsonl"
+  },
+  {
+   "source": "ai_yotube_reel",
+   "slug": "lru-cache",
+   "title": "How an LRU cache works (IG 2026-11-13, built 2026-11-12, theme=orange, NOT published)"
+  },
+  {
+   "source": "ai_yotube_reel",
+   "slug": "write-ahead-log",
+   "title": "How a write-ahead log works (FB 2026-11-13, built 2026-11-12, theme=purple, NOT published)"
+  },
+  {
+   "source": "ai_yotube_reel",
+   "slug": "merkle-tree",
+   "title": "How a Merkle tree works (IG 2026-11-14, built 2026-11-13, theme=mint, NOT published)"
+  },
+  {
+   "source": "ai_yotube_reel",
+   "slug": "llm-quantization",
+   "title": "How LLM quantization works (FB 2026-11-14, built 2026-11-13, theme=cyan, NOT published)"
+  }
+ ],
+ "upcoming": [
+  {
+   "date": "2026-10-27",
+   "slot": "ig_10:00",
+   "title": "CI/CD in plain English: how code ships without anyone pressing deploy"
+  },
+  {
+   "date": "2026-10-27",
+   "slot": "fb_10:30",
+   "title": "AWS vs Azure: which cloud should you learn first?"
+  },
+  {
+   "date": "2026-10-28",
+   "slot": "ig_10:00",
+   "title": "Linux folders finally make sense: what /etc, /bin, /home and /var actually hold",
+   "status": "used",
+   "bank_rank": 1
+  },
+  {
+   "date": "2026-10-28",
+   "slot": "fb_10:30",
+   "title": "5 ways developers actually use AI every day (and the check that keeps it safe)",
+   "status": "used",
+   "bank_rank": 2
+  },
+  {
+   "date": "2026-10-29",
+   "slot": "ig_10:00",
+   "title": "Every programming language ranked from easiest to hardest",
+   "status": "used",
+   "bank_rank": 3
+  },
+  {
+   "date": "2026-10-29",
+   "slot": "fb_10:30",
+   "title": "The skills that actually get developers hired faster",
+   "status": "used",
+   "bank_rank": 4
+  },
+  {
+   "date": "2026-10-30",
+   "slot": "ig_10:00",
+   "title": "The whole backend in one map: every layer a request passes through",
+   "status": "used",
+   "bank_rank": 9,
+   "approved_by": "tech expert",
+   "approved_at": "2026-10-29 18:04 PKT"
+  },
+  {
+   "date": "2026-10-30",
+   "slot": "fb_10:30",
+   "title": "Junior vs mid vs senior developer: what actually changes",
+   "status": "used",
+   "bank_rank": 7,
+   "approved_by": "tech expert",
+   "approved_at": "2026-10-29 18:04 PKT"
+  },
+  {
+   "date": "2026-10-31",
+   "slot": "ig_10:00",
+   "title": "The 6 CS concepts every developer actually uses (in one map)",
+   "status": "used",
+   "bank_rank": 6
+  },
+  {
+   "date": "2026-10-31",
+   "slot": "fb_10:30",
+   "title": "CPU vs GPU vs TPU vs NPU: which chip does what",
+   "status": "used",
+   "bank_rank": 23
+  },
+  {
+   "date": "2026-11-01",
+   "slot": "ig_10:00",
+   "title": "The coding rules senior developers never break: DRY, KISS, YAGNI and more",
+   "status": "used",
+   "bank_rank": 8,
+   "approved_by": "tech expert",
+   "approved_at": "2026-10-31 18:15 PKT"
+  },
+  {
+   "date": "2026-11-01",
+   "slot": "fb_10:30",
+   "title": "How a VPN actually works (and what it can't hide)",
+   "status": "used",
+   "bank_rank": 33,
+   "approved_by": "tech expert",
+   "approved_at": "2026-10-31 18:15 PKT"
+  },
+  {
+   "date": "2026-11-02",
+   "slot": "ig_10:00",
+   "title": "Auto-increment ID or UUID: which one should your table use?",
+   "status": "used",
+   "bank_rank": 11,
+   "approved_by": "tech expert",
+   "approved_at": "2026-11-01 18:07 PKT"
+  },
+  {
+   "date": "2026-11-02",
+   "slot": "fb_10:30",
+   "title": "Buying a laptop for coding? Check these 3 specs first",
+   "status": "used",
+   "bank_rank": 29,
+   "approved_by": "tech expert",
+   "approved_at": "2026-11-01 18:07 PKT"
+  },
+  {
+   "date": "2026-11-03",
+   "slot": "ig_10:00",
+   "title": "Hugging Face in plain English: where AI models live and how you grab one",
+   "status": "used",
+   "bank_rank": 12,
+   "approved_by": "tech expert",
+   "approved_at": "2026-11-02 18:14 PKT"
+  },
+  {
+   "date": "2026-11-03",
+   "slot": "fb_10:30",
+   "title": "The tech jobs growing fastest right now (and the skill behind each)",
+   "status": "used",
+   "bank_rank": 30,
+   "approved_by": "tech expert",
+   "approved_at": "2026-11-02 18:14 PKT"
+  },
+  {
+   "date": "2026-11-04",
+   "slot": "ig_10:00",
+   "title": "URL vs URI vs URN: which word is actually right?",
+   "status": "upcoming",
+   "bank_rank": 15,
+   "proposed_at": "2026-11-03 18:14 PKT",
+   "approved_by": "tech expert",
+   "approved_at": "2026-11-03 18:20 PKT"
+  },
+  {
+   "date": "2026-11-04",
+   "slot": "fb_10:30",
+   "title": "Is your password already leaked?",
+   "status": "upcoming",
+   "type": "new",
+   "bank_rank": 35,
+   "approved_by": "tech expert",
+   "approved_at": "2026-11-03 18:20 PKT"
+  },
+  {
+   "date": "2026-11-05",
+   "slot": "ig_10:00",
+   "title": "Port already in use? Find the culprit in 1 command",
+   "status": "upcoming",
+   "bank_rank": "pinned",
+   "proposed_at": "2026-11-04 18:12 PKT",
+   "approved_by": "tech expert",
+   "approved_at": "2026-11-04 18:10 PKT",
+   "type": "new"
+  },
+  {
+   "date": "2026-11-05",
+   "slot": "fb_10:30",
+   "title": "How to become an AI engineer in 2026: the whole path in one map",
+   "status": "upcoming",
+   "bank_rank": 14,
+   "proposed_at": "2026-11-04 18:12 PKT",
+   "approved_by": "tech expert",
+   "approved_at": "2026-11-04 18:10 PKT",
+   "type": "new"
+  },
+  {
+   "date": "2026-11-08",
+   "slot": "ig_10:00",
+   "title": "Why learning one language deeply beats learning five",
+   "status": "upcoming",
+   "type": "new",
+   "bank_rank": 31,
+   "proposed_at": "2026-11-07 17:55 PKT"
+  },
+  {
+   "date": "2026-11-08",
+   "slot": "fb_10:30",
+   "title": "Is Java dead? Where Java still runs the world",
+   "status": "upcoming",
+   "type": "new",
+   "bank_rank": 28,
+   "proposed_at": "2026-11-07 17:55 PKT"
+  },
+  {
+   "date": "2026-11-08",
+   "slot": "extra_ig_14:00",
+   "title": "The tech jobs growing fastest right now (FB→IG cross-post)",
+   "status": "upcoming",
+   "type": "crosspost",
+   "source_slug": "remotion-fastest-growing-tech-jobs",
+   "proposed_at": "2026-11-07 17:55 PKT"
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+ASSERT_OK lost=fe9cbe9 after=82be0b6 expire=90.days
+REFLOG_LINES=3

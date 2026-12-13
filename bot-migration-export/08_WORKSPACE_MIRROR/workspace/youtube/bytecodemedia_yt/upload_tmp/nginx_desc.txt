@@ -1,0 +1,8 @@
+NGINX explained in plain English. Your app listens on port 3000, but users hit port 443 and get connection refused. NGINX works like a hotel front desk: it takes HTTPS on 443, serves images and CSS itself, and forwards everything else to your app as a reverse proxy.
+
+Do you use NGINX or something else? Comment one word.
+
+Subscribe for daily coding explainers: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+Follow: Instagram https://www.instagram.com/bytecodemedia/ | Facebook https://www.facebook.com/profile.php?id=61594163806336
+
+#shorts #coding #programming #developer #softwareengineer #tech

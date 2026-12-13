@@ -1,0 +1,14 @@
+[  0.00-  4.68] NGINX explained in plain English, your app is running perfectly, then suddenly thousands
+[  4.68-  5.78] of users show up.
+[  6.18- 10.06] If everyone directly hits your application server, it can quickly become overwhelmed,
+[ 10.56- 12.20] so you put NGINX in front of it.
+[ 12.66- 14.62] Think of NGINX as a smart traffic controller.
+[ 15.22- 17.02] Every request comes to NGINX first.
+[ 17.72- 19.08] Need an image or a static file?
+[ 19.68- 20.96] NGINX can return it directly.
+[ 21.58- 22.42] Need the application?
+[ 23.12- 27.44] NGINX forwards the request to your server, and if you have multiple servers, it can
+[ 27.44- 28.82] distribute traffic between them.
+[ 29.34- 34.32] So instead of users directly hitting your application, NGINX stands in front, receives
+[ 34.32- 37.24] the traffic, and sends each request where it needs to go.
+[ 37.72- 42.38] That's why NGINX is used as a web server, reverse proxy, and load balancer.

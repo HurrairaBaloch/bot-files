@@ -1,0 +1,29 @@
+{
+ "engine": "kokoro-onnx (Kokoro-82M v1.0)",
+ "voice": "af_heart",
+ "speed": 0.82,
+ "texts": [
+  "Your AI assistant suggests a package that doesn't exist, and an attacker may have already registered that name. Would you notice?",
+  "The mistake: installing it without checking the name.",
+  "In one study of sixteen code models, about one in five suggested packages didn't exist. Attackers can register those names first. You install it, and its install script runs on your machine. That's called slopsquatting.",
+  "The fix: verify before you install.",
+  "Look it up first. When was it published, how many downloads, is there a real repo? Then pin it in your lockfile.",
+  "Cheat sheet: look it up, check its age, pin it. Share this with a dev who trusts every AI suggestion. Because next time, the package your AI suggests might not exist."
+ ],
+ "files": [
+  "scene_00.wav",
+  "scene_01.wav",
+  "scene_02.wav",
+  "scene_03.wav",
+  "scene_04.wav",
+  "scene_05.wav"
+ ],
+ "durations": [
+  8.79,
+  3.12,
+  16.43,
+  2.55,
+  7.38,
+  12.28
+ ]
+}

@@ -1,0 +1,18 @@
+Tabs vs spaces in Python: why one tab crashes your script with TabError.
+Line 3 of this script starts with a tab while every other line uses 4 spaces. On screen they look the same, but Python sees different characters, and Python 3 refuses to mix tabs and spaces in one block: TabError: inconsistent use of tabs and spaces in indentation.
+What the official style guides say:
+Python, PEP 8: use 4 spaces per indentation level.
+Go, gofmt: tabs for indentation.
+Fix: run Convert Indentation to Spaces in your editor, then run the script again.
+Never mix them. Python likes spaces. Go likes tabs.
+
+Watch next: Python round(2.5) Gives 2, Not 3: https://youtube.com/shorts/BA7OF6SRzf0
+
+Follow ByteCode Media:
+Instagram: https://www.instagram.com/bytecodemedia/
+Facebook: https://www.facebook.com/profile.php?id=61594163806336
+Subscribe: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+#shorts #coding #programming #developer #softwareengineer #tech
+
+Team tabs or team spaces? Type 1 for tabs or 2 for spaces in the comments.

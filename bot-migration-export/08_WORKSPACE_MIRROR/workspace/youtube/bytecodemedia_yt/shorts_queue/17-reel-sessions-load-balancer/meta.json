@@ -1,0 +1,45 @@
+{
+  "slug": "reel-sessions-load-balancer",
+  "source_path": "/workspace/instagram/reels/reel-sessions-load-balancer",
+  "aliases": [
+    "reel-sessions-load-balancer",
+    "sessions-load-balancer"
+  ],
+  "title": "Logged Out After Adding a Server? Sticky Sessions Explained #shorts",
+  "description": "Users logged out after adding a second server behind a load balancer? Sessions stored in server memory are the cause.\nSticky sessions vs a shared session store (like Redis): how to keep users logged in when you scale horizontally.\nOWASP Session Management Cheat Sheet: https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html\nSend this to your backend team.\n#shorts #systemdesign #loadbalancing #backend #scalability",
+  "tags": [
+    "sticky sessions",
+    "load balancer sessions",
+    "session store redis",
+    "users logged out load balancer",
+    "horizontal scaling sessions",
+    "stateless server",
+    "session affinity",
+    "redis session",
+    "system design",
+    "load balancing",
+    "backend development",
+    "scalability",
+    "system design interview",
+    "distributed sessions",
+    "stiky sessions"
+  ],
+  "playlist": "System Design & Backend, Explained",
+  "category": "Science & Technology",
+  "made_for_kids": false,
+  "language": "English",
+  "duration_s": 54.17,
+  "resolution": "1080x1920",
+  "aspect_ratio": "9:16",
+  "has_audio": true,
+  "sha256": "44783c86bd222833c08dfa046128e28e67279a74ffbc96c09ccbe098b8874e25",
+  "thumbnail": "cover.png",
+  "problems": [],
+  "blocked": false,
+  "extra": true,
+  "warnings": [
+    "EXTRA upload requested by user 2026-10-10 11:03 (today's IG Reel); not counted toward the 2/day limit"
+  ],
+  "draft_source": "hand-written",
+  "staged_at": "2026-10-10T11:04:05"
+}

@@ -1,0 +1,11 @@
+A red X just stopped your code from going live.
+You pushed one commit. A robot ran the tests. One failed.
+That robot is CI: every change gets tested automatically.
+Think of a bakery belt. Every cake is tasted before the shelf.
+One: you push. Two: a fresh machine builds your code.
+Three: tests run. One failure stops the line right here.
+Four: deploy. Only green code ships. That part is CD.
+The robot is one file. GitHub Actions runs it on every push.
+Fix the bug, push again. All green, and it ships.
+Push, test, ship. Red stops the line. Green goes live.
+Does your project have CI yet? Comment yes or no.

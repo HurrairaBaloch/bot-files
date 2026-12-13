@@ -1,0 +1,16 @@
+{
+ "reviewed_at": "2026-10-23 11:50 PKT",
+ "source": "FB: Meta Business Suite Insights > Content table only (no per-post panels). IG: Reels grid view counts only. No Reel played.",
+ "watch_time_unit": "table value inferred as ms (watch time / views matches avg play time column)",
+ "fb_median_views_oct15_20": 208,
+ "fb_median_3s_hold_oct15_20": 0.1043,
+ "ig_median_grid_views_recent6": 115.5,
+ "reels": [
+  {"platform":"facebook","slot":"fb_10:30","date":"2026-10-21","slug":"reel-http-429-retry-after","views":99,"reach":94,"viewers":92,"views_3s":17,"hold_3s":0.1717,"watch_time_ms":271334,"avg_watch_s":2.74,"avg_play_time_table_s":3,"views_15s":null,"views_1min":null,"completion":null,"reactions":1,"comments":0,"shares":0,"saves":0,"follows":0,"vs_median_views":0.48},
+  {"platform":"instagram","slot":"ig_10:00","date":"2026-10-21","slug":"reel-java-integer-cache-128","url":"https://www.instagram.com/bytecodemedia/reel/Devm1FGB1sa/","views":130,"completion":null,"sends":null,"saves":null,"avg_watch_s":null,"skip_rate":null,"vs_median_views":1.13,"note":"Grid count only; was already 130 ~2h after posting, flat since"}
+ ],
+ "context_fb_table": {"2026-10-22 10:30 every API style (neon, ~25h)":{"views":66,"reach":56,"3s":17,"hold_3s":0.258,"watch_time_ms":279021,"avg_watch_s":4.23,"interactions":0},"2026-10-23 10:30 JS vs Python sort (~1h20)":{"views":0}},
+ "ig_grid_recent": {"De0wccqh0P3 (Oct 23, ~1h50)":133,"DeyLotEuYAf (Oct 22 Kafka, ~26h)":89,"Devm1FGB1sa":130,"DetCCRPs5Xg":114,"DeqdSJRP_G8":117,"Den4cRrBSnd":117,"DelTrscPnnm":111,"DeisacmJuJ5":78},
+ "diagnosis": "Hook is no longer the weak point on FB: 3s hold 17.2% (429) and 25.8% (API styles, neon + new spoken-hook gate) vs 10.4% median; avg watch 2.7s and 4.2s vs ~1.7-2s before. The weak point is now FB distribution: 99 views (0.48x median) and 66 at ~25h, with zero shares/comments/saves on every FB Reel since Oct 17. Narrow topics (one HTTP status code) reach fewer people; engagement signals are nil. IG steady at/above median (130, Oct 23 already 133 in <2h); Kafka explainer lagging at 89.",
+ "fix": "MASTER override 2026-10-23 48h: keep spoken_hook_problem_first gate (working). FB 10:30 topic picks favour broad-audience types (career/skills 2026, Top-N, X vs Y) over single-niche items like one HTTP code; FB caption first line must be a one-word-answer question naming the topic keyword, and the narration's final line asks that same one-word question to drive comments. Backup MASTER_REEL_INSTRUCTIONS.md.bak_20261023_48h."
+}

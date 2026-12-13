@@ -1,0 +1,40 @@
+You run npm run dev and Node stops with "Error: listen EADDRINUSE: address already in use :::3000". Restarting the laptop works, but it is the slowest fix there is. Something is still listening on port 3000, and one command tells you what.
+
+In this video, ByteCode Media follows one dev server from the error to the fix. We cover what a port is (one door number on one IP address, one listener per port and address), why the port is busy (an old server, an orphaned background watcher, a Docker container, another app), how to find the process with lsof -i :3000 and ss -ltnp on Mac and Linux, or netstat -ano with findstr and tasklist on Windows, how to stop it safely with kill, kill -9 only if needed, and taskkill /PID /F, what TIME_WAIT and SO_REUSEADDR really do, how to pick another port with the PORT environment variable, and how Docker -p host:container conflicts work.
+
+CHAPTERS
+0:00 Error: listen EADDRINUSE on port 3000
+0:21 What a port is: one door, one listener
+0:50 Why the port is busy
+1:18 Find the process on Mac and Linux: lsof, ss
+1:53 Find it on Windows: netstat and tasklist
+2:18 Kill it safely: kill, kill -9, taskkill
+2:53 TIME_WAIT and SO_REUSEADDR
+3:37 Use another port: the PORT env var
+4:04 Docker -p port conflicts
+4:44 Recap: the port fix cheat sheet
+
+WHO THIS IS FOR
+Developers and students who run local dev servers with Node.js, Docker or any web framework. A terminal is all you need.
+
+Sources:
+Node.js net docs (server.listen, EADDRINUSE): https://nodejs.org/api/net.html
+lsof(8) man page: https://man7.org/linux/man-pages/man8/lsof.8.html
+ss(8) man page: https://man7.org/linux/man-pages/man8/ss.8.html
+kill(1) man page: https://man7.org/linux/man-pages/man1/kill.1.html
+socket(7) man page, SO_REUSEADDR: https://man7.org/linux/man-pages/man7/socket.7.html
+tcp(7) man page, TIME_WAIT: https://man7.org/linux/man-pages/man7/tcp.7.html
+libuv uv__tcp_bind sets SO_REUSEADDR on Unix: https://github.com/libuv/libuv/blob/v1.x/src/unix/tcp.c
+Microsoft netstat: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat
+Microsoft tasklist: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/tasklist
+Microsoft taskkill: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/taskkill
+Docker port publishing: https://docs.docker.com/engine/network/port-publishing/
+Next.js CLI (env: PORT): https://nextjs.org/docs/app/api-reference/cli/next
+Vite server.port and strictPort: https://vite.dev/config/server-options
+
+Watch next, Linux folders finally make sense: https://youtu.be/jYN2qNkGYO0
+UUID vs Auto-Increment, the database ID choice that leaks your data: https://youtu.be/TFPWzC7DbWU
+
+Subscribe for more: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+#coding #programming #developer #softwareengineer #tech

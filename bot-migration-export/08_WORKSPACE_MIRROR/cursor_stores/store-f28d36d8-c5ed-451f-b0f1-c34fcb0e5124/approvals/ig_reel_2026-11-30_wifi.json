@@ -1,0 +1,17 @@
+{
+  "video": "/workspace/video_project/out/ig_reel_2026-11-30.mp4",
+  "sha256": "d871d63ba016947fe511f69a600fc1e6015d265c74045ba2e929f372559f6270",
+  "topic": "How WiFi works",
+  "score": 88,
+  "decision": "approve",
+  "reviewer": "tech expert",
+  "reviewed_at": "2026-11-29T19:13:14+05:00",
+  "platforms": [
+    "instagram"
+  ],
+  "window": "2026-11-30 09:45-10:30 PKT",
+  "youtube_short_repost": "do not hand to ByteCode YouTube; Instagram only",
+  "facebook": "stopped; do not post",
+  "qc": "/workspace/qc1130/QC_NOTES.md",
+  "notes": "Post as-is. A rebuild needs a new review. Cover: /workspace/video_project/out/ig_reel_2026-11-30_cover.png. Caption: /workspace/video_project/out/ig_reel_2026-11-30_caption.txt. Future builds: keep a number and its unit in one caption chunk from the first frame (2.4 sat alone for ~0.6s before GHz joined)."
+}

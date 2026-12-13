@@ -1,0 +1,66 @@
+0.24 s00_00.wav | You click, you
+0.00 s00_01.wav | It
+1.00 s00_02.wav | In the next few minutes, we'll build the whole backend as one map, layer by layer, so it finally makes sense.
+1.00 s01_00.wav | It starts with the client.
+1.00 s01_01.wav | That's your browser or your phone app.
+0.67 s01_02.wav | It doesn't hold the shop's data. It doesn't hold the shop's data.
+1.00 s01_03.wav | It just sends a request and waits for an answer.
+1.00 s01_04.wav | Think of a customer at a counter.
+1.00 s01_05.wav | The customer asks, and the kitchen does the work.
+1.00 s01_06.wav | Everything else on this map is the kitchen.
+1.00 s02_00.wav | But the client only knows a name, like shop dot com.
+1.00 s02_01.wav | Computers talk in numbers, called IP addresses.
+1.00 s02_02.wav | DNS, the domain name system, turns the name into an address.
+1.00 s02_03.wav | It's the phone book of the internet.
+1.00 s02_04.wav | And the answer gets cached for a while, so the lookup doesn't happen every single time.
+1.00 s03_00.wav | Next comes the C D N, a content delivery network.
+1.00 s03_01.wav | It's a set of servers spread around the world that keep copies of your images, scripts and styles close to your users.
+1.00 s03_02.wav | Someone in Karachi gets the logo from a nearby server, not from a machine on the other side of the planet.
+1.00 s03_03.wav | It's like local shops stocking the same bestseller, so nobody waits for shipping.
+1.00 s04_00.wav | Requests that need fresh data move on to the load balancer.
+1.00 s04_01.wav | One server can only handle so much, so you run several copies of your app.
+1.00 s04_02.wav | The load balancer spreads requests across them, and if one server crashes, it stops sending traffic there.
+1.00 s04_03.wav | Picture a host at a busy restaurant, seating each guest with a free waiter.
+1.00 s04_04.wav | Users never see it, but it's a big part of why a site stays up when one machine dies.
+1.00 s05_00.wav | Now we reach the API server, where your actual code runs.
+1.00 s05_01.wav | It checks who you are, validates the order, applies the business rules and decides what to read or write.
+1.00 s05_02.wav | Node, Django, Spring and Go all live here.
+1.00 s05_03.wav | This is the chef.
+1.00 s05_04.wav | It follows the recipe, but it doesn't store the ingredients.
+1.00 s05_05.wav | A good API server keeps no memory between requests, which is why the load balancer can send you to any copy.
+1.00 s06_00.wav | Asking the database for the same thing again and again is slow, so we add a cache.
+1.00 s06_01.wav | Tools like Reddis keep hot data in memory, and memory is far faster than disk.
+1.00 s06_02.wav | It's the chef keeping the most used spices on the counter instead of walking to the store room.
+1.00 s06_03.wav | The hard part isn't speed.
+1.00 s06_04.wav | It's knowing when cached data is out of date.
+1.00 s07_00.wav | Behind the cache sits the database, the source of truth.
+1.00 s07_01.wav | Users, orders, payments.
+1.00 s07_02.wav | A relational database like Postgres Q L stores rows in tables and uses transactions, so an order and its payment are saved together, or not at all.
+1.00 s07_03.wav | That's the bank vault of the map.
+1.00 s07_04.wav | Slower to open than the counter, but built so nothing gets lost.
+1.00 s08_00.wav | Some work shouldn't make the user wait.
+1.00 s08_01.wav | Sending the receipt email, resizing a photo, updating stock.
+1.00 s08_02.wav | The API server drops a message into a queue, like RabbitMQ or Amazon S Q S, and replies right away.
+1.00 s08_03.wav | Background workers pick up messages and do the work.
+1.00 s08_04.wav | It's the ticket rail in a kitchen.
+1.00 s08_05.wav | Orders hang there, and cooks take the next one when they're free.
+1.00 s09_00.wav | Finally, files.
+1.00 s09_01.wav | Photos, videos, PDF invoices.
+1.00 s09_02.wav | They don't belong in your database.
+1.00 s09_03.wav | They go to object storage, like Amazon S three, which launched in two thousand six.
+1.00 s09_04.wav | Each file gets a key, and you fetch it by that key.
+1.00 s09_05.wav | Think of a giant warehouse with numbered shelves.
+1.00 s09_06.wav | The database just remembers the shelf number, and the C D N can hand the file straight to your users.
+1.00 s10_00.wav | So here's the whole map.
+1.00 s10_01.wav | The client asks.
+1.00 s10_02.wav | DNS finds the address.
+1.00 s10_03.wav | The C D N serves what it can from nearby.
+1.00 s10_04.wav | The load balancer spreads the rest.
+1.00 s10_05.wav | The API server runs your logic, checking the cache first, then the database.
+1.00 s10_06.wav | Slow jobs go to the queue, and files sit in object storage.
+1.00 s10_07.wav | The verdict you don't need all nine on day one.
+1.00 s10_08.wav | A small app is often just an API server and a database.
+1.00 s10_09.wav | Every other box gets added when a real problem shows up.
+1.00 s11_00.wav | If you want to see the chips that run all of this, my CPU, GPU, TPU and NPU video is on screen now.
+1.00 s11_01.wav | Which box on this map do you use least?
+1.00 s11_02.wav | Tell me in the comments.

@@ -1,0 +1,38 @@
+[
+ {
+  "id": "hook",
+  "text": "Your search went from instant to forty-one seconds. Why?"
+ },
+ {
+  "id": "map",
+  "text": "Six computer science ideas explain bugs like this. Here they are, in one map."
+ },
+ {
+  "id": "bigo",
+  "text": "Big O tells you how work grows as data grows. A loop inside a loop gets slow, fast."
+ },
+ {
+  "id": "rec",
+  "text": "Recursion is a function that calls itself on a smaller piece, like folders inside folders."
+ },
+ {
+  "id": "hash",
+  "text": "A hash table finds any item by its key in one step, like a coat check ticket."
+ },
+ {
+  "id": "tree",
+  "text": "Trees and graphs store connections. Folders are a tree. Your friends list is a graph."
+ },
+ {
+  "id": "mem",
+  "text": "The stack holds short-lived function data. The heap holds objects that live longer."
+ },
+ {
+  "id": "conc",
+  "text": "Concurrency means many tasks at once. Two tasks touching the same data can collide."
+ },
+ {
+  "id": "verdict",
+  "text": "Learn these six, and forty-one seconds goes back to instant."
+ }
+]

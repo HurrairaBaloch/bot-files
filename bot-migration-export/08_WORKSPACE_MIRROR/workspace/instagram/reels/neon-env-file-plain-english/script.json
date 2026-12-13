@@ -1,0 +1,13 @@
+[
+ {"id":"hook","text":"Your API key prints undefined in Node.js.","tts":"Your A P I key prints undefined in Node J S."},
+ {"id":"tryit","text":"Run node app.js. It reads process.env and finds nothing.","tts":"Run node app dot J S. It reads process dot env, and finds nothing."},
+ {"id":"why","text":"Plain English: Node does not read your .env file by itself.","tts":"Plain English: Node does not read your dot env file by itself."},
+ {"id":"analogy","text":"Think of .env as a sticky note. Nobody reads it out loud.","tts":"Think of dot env as a sticky note. Nobody reads it out loud."},
+ {"id":"d1","text":"One: environment variables are settings that live outside your code.","tts":"One: environment variables are settings that live outside your code."},
+ {"id":"d2","text":"Two: the .env file stores them as name equals value lines.","tts":"Two: the dot env file stores them as name equals value lines."},
+ {"id":"d3","text":"Three: something must load that file before your code runs.","tts":"Three: something must load that file before your code runs."},
+ {"id":"fix","text":"Since Node 20.6, add the env-file flag. Now the key prints.","tts":"Since Node twenty point six, add the env file flag. Now the key prints."},
+ {"id":"fix2","text":"Then put .env in .gitignore, so keys never reach GitHub.","tts":"Then put dot env in dot git ignore, so keys never reach GitHub."},
+ {"id":"recap","text":"Settings outside code. Not auto-loaded. Load it, and gitignore it.","tts":"Settings outside code. Not auto loaded. Load it, and git ignore it."},
+ {"id":"cta","text":"Save this for your next Node app. Ever leaked a key?","tts":"Save this for your next Node app. Ever leaked a key?"}
+]

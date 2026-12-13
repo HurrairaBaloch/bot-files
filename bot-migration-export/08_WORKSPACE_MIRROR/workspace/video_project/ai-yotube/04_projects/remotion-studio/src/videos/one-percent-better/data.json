@@ -1,0 +1,1039 @@
+{
+  "id": "one-percent-better",
+  "title": "The 1% Better Rule",
+  "category": "LIFE",
+  "short": "1% BETTER",
+  "theme": "lime",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 1490,
+  "voiceDuration": 48.076,
+  "scenes": [
+    {
+      "id": "hook",
+      "firstWord": 0.35,
+      "lastWord": 2.05,
+      "start": 0.0,
+      "end": 2.532,
+      "startFrame": 0,
+      "endFrame": 76
+    },
+    {
+      "id": "answer",
+      "firstWord": 2.712,
+      "lastWord": 6.032,
+      "start": 2.532,
+      "end": 6.454,
+      "startFrame": 76,
+      "endFrame": 194
+    },
+    {
+      "id": "idea",
+      "firstWord": 6.634,
+      "lastWord": 10.674,
+      "start": 6.454,
+      "end": 11.24,
+      "startFrame": 194,
+      "endFrame": 337
+    },
+    {
+      "id": "math",
+      "firstWord": 11.42,
+      "lastWord": 15.52,
+      "start": 11.24,
+      "end": 15.978,
+      "startFrame": 337,
+      "endFrame": 479
+    },
+    {
+      "id": "curve",
+      "firstWord": 16.158,
+      "lastWord": 19.398,
+      "start": 15.978,
+      "end": 19.924,
+      "startFrame": 479,
+      "endFrame": 598
+    },
+    {
+      "id": "year",
+      "firstWord": 20.104,
+      "lastWord": 25.224,
+      "start": 19.924,
+      "end": 25.742,
+      "startFrame": 598,
+      "endFrame": 772
+    },
+    {
+      "id": "down",
+      "firstWord": 25.922,
+      "lastWord": 30.122,
+      "start": 25.742,
+      "end": 30.672,
+      "startFrame": 772,
+      "endFrame": 920
+    },
+    {
+      "id": "twist",
+      "firstWord": 30.852,
+      "lastWord": 35.632,
+      "start": 30.672,
+      "end": 36.202,
+      "startFrame": 920,
+      "endFrame": 1086
+    },
+    {
+      "id": "do",
+      "firstWord": 36.382,
+      "lastWord": 39.702,
+      "start": 36.202,
+      "end": 40.22,
+      "startFrame": 1086,
+      "endFrame": 1207
+    },
+    {
+      "id": "recap",
+      "firstWord": 40.4,
+      "lastWord": 43.32,
+      "start": 40.22,
+      "end": 43.998,
+      "startFrame": 1207,
+      "endFrame": 1320
+    },
+    {
+      "id": "cta",
+      "firstWord": 44.178,
+      "lastWord": 47.358,
+      "start": 43.998,
+      "end": 49.676,
+      "startFrame": 1320,
+      "endFrame": 1490
+    }
+  ],
+  "words": [
+    {
+      "text": "Get",
+      "key": false,
+      "scene": "hook",
+      "start": 0.35,
+      "end": 0.59
+    },
+    {
+      "text": "one",
+      "key": true,
+      "scene": "hook",
+      "start": 0.59,
+      "end": 0.83
+    },
+    {
+      "text": "percent",
+      "key": true,
+      "scene": "hook",
+      "start": 0.83,
+      "end": 1.07
+    },
+    {
+      "text": "better",
+      "key": false,
+      "scene": "hook",
+      "start": 1.07,
+      "end": 1.43
+    },
+    {
+      "text": "every",
+      "key": false,
+      "scene": "hook",
+      "start": 1.43,
+      "end": 1.81
+    },
+    {
+      "text": "day.",
+      "key": false,
+      "scene": "hook",
+      "start": 1.81,
+      "end": 2.05
+    },
+    {
+      "text": "In",
+      "key": false,
+      "scene": "answer",
+      "start": 2.712,
+      "end": 2.932
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "answer",
+      "start": 2.932,
+      "end": 3.032
+    },
+    {
+      "text": "year,",
+      "key": false,
+      "scene": "answer",
+      "start": 3.032,
+      "end": 3.272
+    },
+    {
+      "text": "you're",
+      "key": false,
+      "scene": "answer",
+      "start": 3.612,
+      "end": 3.772
+    },
+    {
+      "text": "thirty-seven",
+      "key": true,
+      "scene": "answer",
+      "start": 3.772,
+      "end": 4.172
+    },
+    {
+      "text": "times",
+      "key": true,
+      "scene": "answer",
+      "start": 4.172,
+      "end": 4.572
+    },
+    {
+      "text": "better.",
+      "key": false,
+      "scene": "answer",
+      "start": 4.572,
+      "end": 4.892
+    },
+    {
+      "text": "That's",
+      "key": false,
+      "scene": "answer",
+      "start": 5.312,
+      "end": 5.532
+    },
+    {
+      "text": "compounding.",
+      "key": true,
+      "scene": "answer",
+      "start": 5.532,
+      "end": 6.032
+    },
+    {
+      "text": "Most",
+      "key": false,
+      "scene": "idea",
+      "start": 6.634,
+      "end": 6.914
+    },
+    {
+      "text": "people",
+      "key": false,
+      "scene": "idea",
+      "start": 6.914,
+      "end": 7.174
+    },
+    {
+      "text": "wait",
+      "key": false,
+      "scene": "idea",
+      "start": 7.174,
+      "end": 7.434
+    },
+    {
+      "text": "for",
+      "key": false,
+      "scene": "idea",
+      "start": 7.434,
+      "end": 7.614
+    },
+    {
+      "text": "motivation.",
+      "key": true,
+      "scene": "idea",
+      "start": 7.614,
+      "end": 8.094
+    },
+    {
+      "text": "It",
+      "key": false,
+      "scene": "idea",
+      "start": 8.534,
+      "end": 8.654
+    },
+    {
+      "text": "fades.",
+      "key": false,
+      "scene": "idea",
+      "start": 8.654,
+      "end": 8.934
+    },
+    {
+      "text": "Tiny",
+      "key": true,
+      "scene": "idea",
+      "start": 9.414,
+      "end": 9.694
+    },
+    {
+      "text": "daily",
+      "key": false,
+      "scene": "idea",
+      "start": 9.694,
+      "end": 9.934
+    },
+    {
+      "text": "work",
+      "key": false,
+      "scene": "idea",
+      "start": 9.934,
+      "end": 10.294
+    },
+    {
+      "text": "does",
+      "key": false,
+      "scene": "idea",
+      "start": 10.294,
+      "end": 10.454
+    },
+    {
+      "text": "not.",
+      "key": false,
+      "scene": "idea",
+      "start": 10.454,
+      "end": 10.674
+    },
+    {
+      "text": "Each",
+      "key": false,
+      "scene": "math",
+      "start": 11.42,
+      "end": 11.7
+    },
+    {
+      "text": "day",
+      "key": false,
+      "scene": "math",
+      "start": 11.7,
+      "end": 11.92
+    },
+    {
+      "text": "multiplies",
+      "key": false,
+      "scene": "math",
+      "start": 11.92,
+      "end": 12.58
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "math",
+      "start": 12.58,
+      "end": 12.72
+    },
+    {
+      "text": "last",
+      "key": false,
+      "scene": "math",
+      "start": 12.72,
+      "end": 13.02
+    },
+    {
+      "text": "by",
+      "key": false,
+      "scene": "math",
+      "start": 13.02,
+      "end": 13.26
+    },
+    {
+      "text": "one",
+      "key": true,
+      "scene": "math",
+      "start": 13.26,
+      "end": 13.65
+    },
+    {
+      "text": "point",
+      "key": true,
+      "scene": "math",
+      "start": 13.65,
+      "end": 14.04
+    },
+    {
+      "text": "zero",
+      "key": true,
+      "scene": "math",
+      "start": 14.04,
+      "end": 14.43
+    },
+    {
+      "text": "one.",
+      "key": true,
+      "scene": "math",
+      "start": 14.43,
+      "end": 14.82
+    },
+    {
+      "text": "Do",
+      "key": false,
+      "scene": "math",
+      "start": 14.82,
+      "end": 14.96
+    },
+    {
+      "text": "that",
+      "key": false,
+      "scene": "math",
+      "start": 14.96,
+      "end": 15.12
+    },
+    {
+      "text": "for",
+      "key": false,
+      "scene": "math",
+      "start": 15.12,
+      "end": 15.3
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "math",
+      "start": 15.3,
+      "end": 15.38
+    },
+    {
+      "text": "year.",
+      "key": true,
+      "scene": "math",
+      "start": 15.38,
+      "end": 15.52
+    },
+    {
+      "text": "Day",
+      "key": false,
+      "scene": "curve",
+      "start": 16.158,
+      "end": 16.398
+    },
+    {
+      "text": "one",
+      "key": true,
+      "scene": "curve",
+      "start": 16.398,
+      "end": 16.578
+    },
+    {
+      "text": "looks",
+      "key": false,
+      "scene": "curve",
+      "start": 16.578,
+      "end": 16.718
+    },
+    {
+      "text": "flat.",
+      "key": false,
+      "scene": "curve",
+      "start": 16.718,
+      "end": 17.018
+    },
+    {
+      "text": "By",
+      "key": false,
+      "scene": "curve",
+      "start": 17.498,
+      "end": 17.598
+    },
+    {
+      "text": "day",
+      "key": false,
+      "scene": "curve",
+      "start": 17.598,
+      "end": 17.758
+    },
+    {
+      "text": "one",
+      "key": true,
+      "scene": "curve",
+      "start": 17.758,
+      "end": 18.148
+    },
+    {
+      "text": "hundred,",
+      "key": true,
+      "scene": "curve",
+      "start": 18.148,
+      "end": 18.538
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "curve",
+      "start": 18.538,
+      "end": 18.638
+    },
+    {
+      "text": "curve",
+      "key": false,
+      "scene": "curve",
+      "start": 18.638,
+      "end": 18.878
+    },
+    {
+      "text": "goes",
+      "key": false,
+      "scene": "curve",
+      "start": 18.878,
+      "end": 19.098
+    },
+    {
+      "text": "steep.",
+      "key": true,
+      "scene": "curve",
+      "start": 19.098,
+      "end": 19.398
+    },
+    {
+      "text": "Keep",
+      "key": false,
+      "scene": "year",
+      "start": 20.104,
+      "end": 20.344
+    },
+    {
+      "text": "going",
+      "key": false,
+      "scene": "year",
+      "start": 20.344,
+      "end": 20.604
+    },
+    {
+      "text": "all",
+      "key": false,
+      "scene": "year",
+      "start": 20.604,
+      "end": 20.984
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "year",
+      "start": 20.984,
+      "end": 21.124
+    },
+    {
+      "text": "way",
+      "key": false,
+      "scene": "year",
+      "start": 21.124,
+      "end": 21.264
+    },
+    {
+      "text": "to",
+      "key": false,
+      "scene": "year",
+      "start": 21.264,
+      "end": 21.424
+    },
+    {
+      "text": "day",
+      "key": false,
+      "scene": "year",
+      "start": 21.424,
+      "end": 21.564
+    },
+    {
+      "text": "three",
+      "key": true,
+      "scene": "year",
+      "start": 21.564,
+      "end": 22.084
+    },
+    {
+      "text": "hundred",
+      "key": true,
+      "scene": "year",
+      "start": 22.084,
+      "end": 22.604
+    },
+    {
+      "text": "sixty-five,",
+      "key": true,
+      "scene": "year",
+      "start": 22.604,
+      "end": 23.124
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "year",
+      "start": 23.124,
+      "end": 23.284
+    },
+    {
+      "text": "that",
+      "key": false,
+      "scene": "year",
+      "start": 23.284,
+      "end": 23.444
+    },
+    {
+      "text": "line",
+      "key": false,
+      "scene": "year",
+      "start": 23.444,
+      "end": 23.684
+    },
+    {
+      "text": "hits",
+      "key": false,
+      "scene": "year",
+      "start": 23.684,
+      "end": 23.904
+    },
+    {
+      "text": "thirty-seven",
+      "key": true,
+      "scene": "year",
+      "start": 23.904,
+      "end": 24.344
+    },
+    {
+      "text": "times",
+      "key": true,
+      "scene": "year",
+      "start": 24.344,
+      "end": 24.804
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "year",
+      "start": 24.804,
+      "end": 25.004
+    },
+    {
+      "text": "start.",
+      "key": false,
+      "scene": "year",
+      "start": 25.004,
+      "end": 25.224
+    },
+    {
+      "text": "The",
+      "key": false,
+      "scene": "down",
+      "start": 25.922,
+      "end": 26.122
+    },
+    {
+      "text": "flip",
+      "key": false,
+      "scene": "down",
+      "start": 26.122,
+      "end": 26.302
+    },
+    {
+      "text": "side",
+      "key": false,
+      "scene": "down",
+      "start": 26.302,
+      "end": 26.582
+    },
+    {
+      "text": "is",
+      "key": false,
+      "scene": "down",
+      "start": 26.582,
+      "end": 26.742
+    },
+    {
+      "text": "just",
+      "key": false,
+      "scene": "down",
+      "start": 26.742,
+      "end": 26.942
+    },
+    {
+      "text": "as",
+      "key": false,
+      "scene": "down",
+      "start": 26.942,
+      "end": 27.102
+    },
+    {
+      "text": "real.",
+      "key": false,
+      "scene": "down",
+      "start": 27.102,
+      "end": 27.342
+    },
+    {
+      "text": "One",
+      "key": false,
+      "scene": "down",
+      "start": 27.342,
+      "end": 27.802
+    },
+    {
+      "text": "percent",
+      "key": false,
+      "scene": "down",
+      "start": 27.802,
+      "end": 28.262
+    },
+    {
+      "text": "worse",
+      "key": true,
+      "scene": "down",
+      "start": 28.262,
+      "end": 28.582
+    },
+    {
+      "text": "each",
+      "key": false,
+      "scene": "down",
+      "start": 28.582,
+      "end": 28.882
+    },
+    {
+      "text": "day",
+      "key": false,
+      "scene": "down",
+      "start": 28.882,
+      "end": 29.162
+    },
+    {
+      "text": "lands",
+      "key": false,
+      "scene": "down",
+      "start": 29.162,
+      "end": 29.522
+    },
+    {
+      "text": "you",
+      "key": false,
+      "scene": "down",
+      "start": 29.522,
+      "end": 29.682
+    },
+    {
+      "text": "near",
+      "key": false,
+      "scene": "down",
+      "start": 29.682,
+      "end": 29.842
+    },
+    {
+      "text": "zero.",
+      "key": true,
+      "scene": "down",
+      "start": 29.842,
+      "end": 30.122
+    },
+    {
+      "text": "Here's",
+      "key": false,
+      "scene": "twist",
+      "start": 30.852,
+      "end": 31.172
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "twist",
+      "start": 31.172,
+      "end": 31.252
+    },
+    {
+      "text": "twist.",
+      "key": true,
+      "scene": "twist",
+      "start": 31.252,
+      "end": 31.512
+    },
+    {
+      "text": "Miss",
+      "key": false,
+      "scene": "twist",
+      "start": 32.012,
+      "end": 32.192
+    },
+    {
+      "text": "one",
+      "key": true,
+      "scene": "twist",
+      "start": 32.192,
+      "end": 32.392
+    },
+    {
+      "text": "day?",
+      "key": false,
+      "scene": "twist",
+      "start": 32.392,
+      "end": 32.572
+    },
+    {
+      "text": "Fine.",
+      "key": false,
+      "scene": "twist",
+      "start": 32.972,
+      "end": 33.212
+    },
+    {
+      "text": "Miss",
+      "key": false,
+      "scene": "twist",
+      "start": 33.652,
+      "end": 33.872
+    },
+    {
+      "text": "two,",
+      "key": true,
+      "scene": "twist",
+      "start": 33.872,
+      "end": 34.152
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "twist",
+      "start": 34.512,
+      "end": 34.612
+    },
+    {
+      "text": "stopping",
+      "key": false,
+      "scene": "twist",
+      "start": 34.612,
+      "end": 34.892
+    },
+    {
+      "text": "becomes",
+      "key": false,
+      "scene": "twist",
+      "start": 34.892,
+      "end": 35.232
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "twist",
+      "start": 35.232,
+      "end": 35.432
+    },
+    {
+      "text": "habit.",
+      "key": true,
+      "scene": "twist",
+      "start": 35.432,
+      "end": 35.632
+    },
+    {
+      "text": "Don't",
+      "key": false,
+      "scene": "do",
+      "start": 36.382,
+      "end": 36.682
+    },
+    {
+      "text": "chase",
+      "key": false,
+      "scene": "do",
+      "start": 36.682,
+      "end": 36.802
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "do",
+      "start": 36.802,
+      "end": 36.962
+    },
+    {
+      "text": "perfect",
+      "key": true,
+      "scene": "do",
+      "start": 36.962,
+      "end": 37.202
+    },
+    {
+      "text": "day.",
+      "key": false,
+      "scene": "do",
+      "start": 37.202,
+      "end": 37.542
+    },
+    {
+      "text": "Protect",
+      "key": false,
+      "scene": "do",
+      "start": 37.902,
+      "end": 38.162
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "do",
+      "start": 38.162,
+      "end": 38.402
+    },
+    {
+      "text": "streak.",
+      "key": true,
+      "scene": "do",
+      "start": 38.402,
+      "end": 38.662
+    },
+    {
+      "text": "Show",
+      "key": false,
+      "scene": "do",
+      "start": 39.142,
+      "end": 39.342
+    },
+    {
+      "text": "up",
+      "key": false,
+      "scene": "do",
+      "start": 39.342,
+      "end": 39.482
+    },
+    {
+      "text": "small.",
+      "key": true,
+      "scene": "do",
+      "start": 39.482,
+      "end": 39.702
+    },
+    {
+      "text": "One",
+      "key": true,
+      "scene": "recap",
+      "start": 40.4,
+      "end": 40.66
+    },
+    {
+      "text": "percent",
+      "key": true,
+      "scene": "recap",
+      "start": 40.66,
+      "end": 40.92
+    },
+    {
+      "text": "daily.",
+      "key": false,
+      "scene": "recap",
+      "start": 40.92,
+      "end": 41.28
+    },
+    {
+      "text": "Compound",
+      "key": true,
+      "scene": "recap",
+      "start": 41.66,
+      "end": 42.12
+    },
+    {
+      "text": "it.",
+      "key": false,
+      "scene": "recap",
+      "start": 42.12,
+      "end": 42.24
+    },
+    {
+      "text": "Never",
+      "key": false,
+      "scene": "recap",
+      "start": 42.58,
+      "end": 42.78
+    },
+    {
+      "text": "skip",
+      "key": false,
+      "scene": "recap",
+      "start": 42.78,
+      "end": 43.0
+    },
+    {
+      "text": "twice.",
+      "key": true,
+      "scene": "recap",
+      "start": 43.0,
+      "end": 43.32
+    },
+    {
+      "text": "What's",
+      "key": false,
+      "scene": "cta",
+      "start": 44.178,
+      "end": 44.478
+    },
+    {
+      "text": "your",
+      "key": false,
+      "scene": "cta",
+      "start": 44.478,
+      "end": 44.538
+    },
+    {
+      "text": "one",
+      "key": false,
+      "scene": "cta",
+      "start": 44.538,
+      "end": 44.738
+    },
+    {
+      "text": "percent",
+      "key": false,
+      "scene": "cta",
+      "start": 44.738,
+      "end": 44.938
+    },
+    {
+      "text": "today?",
+      "key": false,
+      "scene": "cta",
+      "start": 44.938,
+      "end": 45.258
+    },
+    {
+      "text": "Comment",
+      "key": true,
+      "scene": "cta",
+      "start": 45.578,
+      "end": 45.898
+    },
+    {
+      "text": "below,",
+      "key": false,
+      "scene": "cta",
+      "start": 45.898,
+      "end": 46.318
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "cta",
+      "start": 46.318,
+      "end": 46.738
+    },
+    {
+      "text": "follow",
+      "key": true,
+      "scene": "cta",
+      "start": 46.738,
+      "end": 46.978
+    },
+    {
+      "text": "for",
+      "key": false,
+      "scene": "cta",
+      "start": 46.978,
+      "end": 47.198
+    },
+    {
+      "text": "more.",
+      "key": false,
+      "scene": "cta",
+      "start": 47.198,
+      "end": 47.358
+    }
+  ]
+}

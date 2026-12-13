@@ -1,0 +1,14 @@
+{
+  "platform": "facebook",
+  "url": "https://www.facebook.com/reel/1622610246266922",
+  "url_note": "built from reel ID copied in Business Suite (no copy-link option); not opened",
+  "published_at": "2026-10-18 10:30 PKT",
+  "slot": "fb_10:30",
+  "date": "2026-10-18",
+  "topic": "Why LEFT JOIN + WHERE becomes an INNER JOIN",
+  "series": "Interview Question #13",
+  "cover": "out/cover.png",
+  "caption_verified": true,
+  "instagram_shared": false,
+  "sha256": "1a4c169ff21094a71726aeea2c80798fdd5f53dd88958d9cff79dd26e12e900b"
+}

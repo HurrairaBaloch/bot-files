@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-07",
+  "platform": "instagram",
+  "account": "@bytecodemedia",
+  "language": "en",
+  "topic": "how-browser-caching-works",
+  "title": "How Browser Caching Works",
+  "category": "HOW IT WORKS",
+  "theme": "cyan",
+  "accent": "#5EE7FF",
+  "theme_note": "cyan: differs from Dec 6 mint, Dec 5 purple, Dec 4 orange, Dec 2 lime (last cyan Dec 1)",
+  "distinct_from_cdn": "Focus is the browser's own cache on your device (Cache-Control max-age, cache hit, ETag / If-None-Match, 304). No edge servers, no CDN.",
+  "hook": "Interviewer asked: how does your browser keep a file for 1 year?",
+  "hook_number": "1 year (Cache-Control: max-age=31536000, MDN HTTP caching guide)",
+  "hook_timing": {
+    "voice_at_s": 0.0,
+    "payoff_number_spoken_s": 2.351,
+    "payoff_caption_s": 2.551,
+    "payoff_on_screen": "'1 year' card from frame 0",
+    "hook_audio_end_s": 2.796,
+    "hook_hold_end_s": 2.996
+  },
+  "voice": {
+    "engine": "edge-tts 7.3.1 (venv)",
+    "voice": "en-US-AndrewNeural",
+    "rate": "+8%"
+  },
+  "acronyms_spoken": "TTS text: 'Cache Control', 'E Tag', '304' as 'three oh four', 'max age'. Whisper re-listen: step4 'E Tag' first came out 'file ZTag' -> sentence changed to 'sends the E Tag of its copy' and re-voiced; recap heard as 'e-tag', '304'; hook 'one year'.",
+  "steps_on_screen": [
+    "01 Keep a copy",
+    "02 The label",
+    "03 Cache hit",
+    "04 Ask first"
+  ],
+  "recap_spoken_steps": 4,
+  "analogy": "Milk in your fridge vs a trip to the store for every glass (AnalogyCard with fridge+milk icon, step 1, 'FRIDGE = CACHE · STORE = SERVER')",
+  "devices": [
+    "StampSlam ('HIT', step 3)",
+    "InterviewSayThis (recap, template)"
+  ],
+  "nov27_upgrades_applied": [
+    "Interviewer-asked hook, voice at frame 0 (lead silence cut), payoff '1 year' spoken at 2.35 s, '1 year' card + moving cache board on frame 0",
+    "Real-life analogy drawn early in step 1 (fridge / milk vs store)",
+    "SFX on every visual change (pop/whoosh/click/tick/buzz/chime), ducked music bed under voice (ReelShell)",
+    "Word-synced keyword captions, 2-3 word chunks; number+unit merged ('1 year', '3600 seconds', '1 hour', '304 Not Modified', 'Four steps')",
+    "Continuous Camera pan/zoom across one board (5 rows); motion every <=2 s",
+    "Persistent INTERVIEW PREP badge; 'Save this for your next interview' before recap (with 4-step strip filling the lower half)",
+    "Cliffhanger edge case (bug fixed but users keep the old file for a year -> how would you fix it) + 'Could you explain browser caching?' CTA, final frame held 1.5 s",
+    "Dark cyan theme with glowing accents"
+  ],
+  "banner_check": {
+    "result": "PASS (25 banners/labels checked; 3 fixed before render: '1 download of each file' now waits for the bars to finish, 'label received' waits for the file tile to arrive, 'FRESH FOR 1 hour' / '= 1 year' appear when '1' is spoken so each holds >=1 s)",
+    "table": [
+      "scene    label                                            start      end  board/narration  result",
+      "hook     CACHE HIT chip + NOT ASKED                      0.00s   3.00s  from frame 0: dots flow cache->browser, server greyed  OK",
+      "problem  'opening site' -> 'visit 1'                     4.13s   9.63s  'open a website' spoken; downloads start at 'Pictures'  OK",
+      "problem  'visit 2' / 'visit 3'                           9.63s  12.83s  bars reset+refill at 'again' / 'visit'  OK",
+      "problem  '1 download of each file'                       9.13s  10.63s  shown only after all 3 bars full  OK",
+      "problem  '2 / 3 downloads of each file'                 10.63s  12.83s  after 2nd / 3rd refill completes  OK",
+      "problem  'slow page'                                    10.63s  12.83s  said 'slow'  OK",
+      "problem  WASTES DATA + red data bar                     11.90s  12.83s  said 'data'  OK",
+      "question 4 STEPS (solid)                                15.33s  16.33s  4 cards 01-04 popped before  OK",
+      "step1    'cache empty' -> 'N copies saved'              24.60s  27.10s  count = tiles visible (+1 per tile pop)  OK",
+      "step2    'downloading' -> 'label received'              30.60s  36.97s  tile reaches browser at sends+12  OK",
+      "step2    FRESH FOR 1 hour                               36.97s  37.90s  bar full since '3600 seconds'  OK",
+      "step3    CACHE HIT banner + HIT stamp                   39.27s  41.80s  stamp left side of lower board, off banner  OK",
+      "step3    VISIT 2: SAME PAGE                             40.00s  48.93s  said 'open the page again'  OK",
+      "step3    STILL FRESH / NO REQUEST / LOADS FROM DEVICE   41.87s  48.93s  at 'still' / 'no' / 'fast'  OK",
+      "twist    1 HOUR LATER, bar drains                       49.93s  50.57s  bar reaches 0 at hour+8f  OK",
+      "twist    STALE banner + red tile                        51.40s  56.37s  bar already 0 (50.57s) before STALE  OK",
+      "twist    DOWNLOAD IT ALL AGAIN?                         54.43s  56.37s  said 'download'  OK",
+      "step4    'asking server' (request dot moving)           56.37s  65.10s  GET + If-None-Match shown  OK",
+      "step4    ETAG \"v7\" = VERSION ID                         61.53s  74.57s  said 'short ID'  OK",
+      "step4    NOTHING CHANGED                                63.67s  74.57s  said 'nothing changed'  OK",
+      "step4    304 Not Modified banner                        65.10s  69.13s  304 response card lit, dot stops  OK",
+      "step4    COPY KEPT + KEEP USING THE COPY                69.13s  74.57s  tile glows  OK",
+      "step4    = 1 year                                       73.67s  74.57s  max-age=31536000 strip lit  OK",
+      "recap    marks 1-4 + 'Four steps'                       77.87s  91.33s  marks at copies/Cache-Control/hit/ETag  OK",
+      "edge     OLD COPY FOR 1 year                            96.57s  99.00s  user's tile red at 'year'  OK"
+    ]
+  },
+  "sources": [
+    {
+      "claim": "Browser (private) cache, fresh vs stale, revalidation with If-None-Match/ETag, max-age=31536000 for versioned files, cache busting",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching"
+    },
+    {
+      "claim": "Cache-Control max-age = seconds the response stays fresh",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cache-Control"
+    },
+    {
+      "claim": "ETag identifies a specific version of a resource",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/ETag"
+    },
+    {
+      "claim": "304 Not Modified: no need to retransmit; must not contain a body",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/304"
+    },
+    {
+      "claim": "HTTP Caching standard",
+      "url": "https://www.rfc-editor.org/rfc/rfc9111.html"
+    }
+  ],
+  "sources_note": "All 5 URLs returned HTTP 200 without redirect on 2026-12-06 PKT. https://www.rfc-editor.org/rfc/rfc9111 (301 redirect) was dropped for the .html URL. No named-company claims.",
+  "composition": "BrowserCaching",
+  "cover_composition": "BrowserCachingCover",
+  "script": "/workspace/video_project/ai-yotube/05_scripts/browser-caching.script.json",
+  "timing_fix": "/workspace/video_project/ai-yotube/05_scripts/_bc_fix.py + _bc_patch.py",
+  "render_script": "/workspace/video_project/ai-yotube/05_scripts/_bc_render_chunks.sh",
+  "chunk_check": "/workspace/video_project/ai-yotube/05_scripts/_bc_chunks.py (max 3 words/chunk, no lone-word chunks; only flag: recap 'and gets 304' = status code, no unit)",
+  "scene_source": "/workspace/video_project/ai-yotube/04_projects/remotion-studio/src/videos/browser-caching/",
+  "duration_s": 107.0,
+  "frames": 3210,
+  "fps": 30,
+  "resolution": "1080x1920",
+  "word_count_script": 320,
+  "caption_words": 89,
+  "caption_words_note": "89 words incl. 10 hashtags (plus 2 emoji)",
+  "caption_hashtags": 10,
+  "cover": "/workspace/video_project/out/ig_reel_2026-12-07_cover.png",
+  "cover_wording": "How browser caching works · 1 year · ONE FILE, KEPT FOR · in your browser · YOUR DEVICE · CACHE HIT (identical to hook frame)",
+  "caption": "/workspace/video_project/out/ig_reel_2026-12-07_caption.txt",
+  "contact_sheet": "/workspace/video_project/out/ig_reel_2026-12-07_contact.png",
+  "built_at": "2026-12-06 PKT",
+  "status": "built for review: not posted, no APPROVE.json",
+  "sha256": "54714dfd30f181aea22f933e79e98bba3a77bb107ea5161daf68ebe03ace499d",
+  "loudness": {
+    "integrated_lufs": -14.0,
+    "true_peak_dbtp": -1.8,
+    "finalize": "finalize_video.py --tp=-2.0, check_loudness.py PASS"
+  },
+  "render": "one chunked render (7 x <=500-frame muted chunks + one WAV, concurrency 3, timeout 240 s), muxed, then finalize. No extra render passes.",
+  "known_issues": "Frame 0: top bar/INTERVIEW PREP badge fade in over the first frames and the first caption word pops in dim (ReelShell default, same as Dec 6). Karaoke shows the first word of a chunk alone for ~0.2 s until the next word is spoken (template behaviour; no one-word chunks). Board chips for '1 hour'/'1 year' light when '1' is spoken, ~0.2 s before the caption token. Step 3 shows a dim CACHE MISS card for contrast (not narrated). Step 4 shows the upcoming 304/max-age cards dimmed before they are spoken."
+}

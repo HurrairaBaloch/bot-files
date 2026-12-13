@@ -1,0 +1,76 @@
+{
+ "reviewed_at": "2026-10-29 11:55 PKT",
+ "source": "FB: Meta Business Suite Insights > Content table only (range Sep 30-Oct 27; table dates ~11.5h behind PKT; rows matched by caption). IG: Reels grid view counts only. No Reel played or opened.",
+ "watch_time_unit": "table value inferred as ms (watch_time/views matches avg play column)",
+ "fb_median_views_prev_n11": 101,
+ "fb_median_views_last6_oct22_28": 56.0,
+ "fb_median_3s_hold_prev": 0.146,
+ "ig_median_grid_views_recent10": 129.5,
+ "reels": [
+  {
+   "platform": "facebook",
+   "slot": "fb_10:30",
+   "date": "2026-10-27",
+   "slug": "neon-aws-vs-azure",
+   "url": "https://www.facebook.com/reel/122129442189472126",
+   "views": 40,
+   "reach": 38,
+   "viewers": 35,
+   "views_3s": 9,
+   "hold_3s": 0.225,
+   "watch_time_ms": 266185,
+   "avg_watch_s": 6.65,
+   "avg_play_time_table_s": 8,
+   "views_15s": null,
+   "views_1min": null,
+   "completion": null,
+   "interactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "sends": 0,
+   "follows": 0,
+   "vs_median_views": 0.4,
+   "note": "15s/1-min columns not in table. Flat (39 at ~25h). Best FB avg watch yet, lowest distribution."
+  },
+  {
+   "platform": "instagram",
+   "slot": "ig_10:00",
+   "date": "2026-10-27",
+   "slug": "neon-cicd-plain-english",
+   "url": "https://www.instagram.com/bytecodemedia/reel/De_DmZRufpQ/",
+   "views": 109,
+   "completion": null,
+   "sends": null,
+   "saves": null,
+   "avg_watch_s": null,
+   "hold_3s": null,
+   "skip_rate": null,
+   "vs_median_views": 0.84,
+   "note": "Grid count only; flat at 109 since ~25h"
+  }
+ ],
+ "context": {
+  "ig_2026-10-28_linux_folders_~26h": {
+   "views": 448,
+   "vs_median": 3.46,
+   "note": "IG breakout, best IG Reel in recent 10 (~3.5x). Topic = #1 bank pick modelled on CXB 1.1M Linux directories video; tour-of-a-thing-everyone-sees format."
+  },
+  "fb_2026-10-28_5_ways_devs_use_ai_~25h": {
+   "views": 47,
+   "reach": 46,
+   "views_3s": 8,
+   "hold_3s": 0.17,
+   "watch_time_ms": 78649,
+   "avg_watch_s": 1.67,
+   "interactions": 0
+  },
+  "fb_2026-10-29_skills_hired_faster_~1h": {
+   "views": 3
+  },
+  "ig_2026-10-29_DfENMALhMKA_~2h": 23,
+  "fb_banner": "Meta says FB reach metric goes away Oct 31; Viewers becomes primary. Use viewers going forward."
+ },
+ "diagnosis": "FB AWS vs Azure held best (22.5% 3s hold, 6.7s avg watch) but got 0.4x median views and 0 interactions: retention isn't earning FB distribution; topic breadth is (Tabs vs spaces 202). IG CI/CD was slightly under median (0.84x). Big signal: IG Linux folders hit 448 (~3.5x median) in ~26h, the 'walk through every part of something everyone sees, each part a numbered tile' format from the top CXB long-video topic.",
+ "fix": "Topic proposals from 2026-10-29 18:00: rank 'Every X explained / tour' topics derived from CXB's top long videos (100k+ views) first for IG, e.g. whole-backend map, every chip CPU/GPU/TPU/NPU, Unix vs Linux; for FB keep broad everyone-has-a-side debates over niche vendor comparisons (AWS vs Azure 40 views). Builds: reuse the Linux-folders structure (city-map analogy, numbered building per part, one line each) for tour topics. FB metrics: track Viewers instead of Reach from Oct 31."
+}

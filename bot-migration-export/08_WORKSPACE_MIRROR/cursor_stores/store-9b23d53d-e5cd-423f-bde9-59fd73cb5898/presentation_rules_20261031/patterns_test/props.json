@@ -1,0 +1,175 @@
+{
+ "theme": {
+  "bg": "#FFFFFF",
+  "bgGrid": "rgba(60,60,90,0.06)",
+  "card": "#FFFFFF",
+  "ink": "#15172B",
+  "sub": "#5B6178",
+  "accent": "#7C3AED",
+  "accent2": "#0E9F6E",
+  "shadow": "0 10px 30px rgba(21,23,43,0.10), 0 2px 6px rgba(21,23,43,0.06)",
+  "bad": "#E5484D"
+ },
+ "dur": 20.8,
+ "captions": [
+  [
+   0.0,
+   "Why is *SnackDash* slow?"
+  ],
+  [
+   2.6,
+   "Menu loads in *12 ms*"
+  ],
+  [
+   5.2,
+   "*35 of 50* hit the cache"
+  ],
+  [
+   7.800000000000001,
+   "Model plus *what* equals agent?"
+  ],
+  [
+   10.4,
+   "SnackDash deploy *checklist*"
+  ],
+  [
+   13.0,
+   "Partition orders by *date*"
+  ],
+  [
+   15.600000000000001,
+   "Four ways to *log in*"
+  ],
+  [
+   18.2,
+   "Stop *N+1 queries*"
+  ]
+ ],
+ "blocks": [
+  {
+   "type": "strike",
+   "at": 0.0,
+   "off": 2.3000000000000003,
+   "wrong": "More servers",
+   "right": "Add a cache",
+   "icon": "Server",
+   "note": "SnackDash reads the same menu 1M times"
+  },
+  {
+   "type": "bignum",
+   "at": 2.6,
+   "off": 4.9,
+   "value": 12,
+   "unit": "milliseconds per load",
+   "from": 900
+  },
+  {
+   "type": "dots",
+   "at": 5.2,
+   "off": 7.500000000000001,
+   "count": 50,
+   "cols": 10,
+   "hi": 35,
+   "hiLabel": "of 50 requests served from cache"
+  },
+  {
+   "type": "equation",
+   "at": 7.800000000000001,
+   "off": 10.1,
+   "a": "The model",
+   "b": "Tools + loop",
+   "result": "An agent",
+   "aIcon": "Brain",
+   "bIcon": "Wrench",
+   "rIcon": "Bot"
+  },
+  {
+   "type": "checklist",
+   "at": 10.4,
+   "off": 12.7,
+   "items": [
+    "Tests pass",
+    "Build image",
+    "Run migration",
+    "Ship it"
+   ],
+   "counterLabel": "DONE"
+  },
+  {
+   "type": "table",
+   "at": 13.0,
+   "off": 15.299999999999999,
+   "cols": [
+    "order_id",
+    "date",
+    "city"
+   ],
+   "rows": [
+    [
+     "1041",
+     "Oct 01",
+     "Lahore"
+    ],
+    [
+     "1042",
+     "Oct 01",
+     "Karachi"
+    ],
+    [
+     "2210",
+     "Oct 15",
+     "Lahore"
+    ],
+    [
+     "3307",
+     "Oct 30",
+     "Multan"
+    ]
+   ],
+   "key": 1
+  },
+  {
+   "type": "rail",
+   "at": 15.600000000000001,
+   "off": 17.900000000000002,
+   "items": [
+    {
+     "title": "API key",
+     "icon": "Key"
+    },
+    {
+     "title": "Basic auth",
+     "icon": "Lock"
+    },
+    {
+     "title": "OAuth 2.0",
+     "icon": "ShieldCheck"
+    },
+    {
+     "title": "JWT",
+     "icon": "Ticket"
+    }
+   ]
+  },
+  {
+   "type": "code",
+   "at": 18.2,
+   "off": 20.5,
+   "title": "orders.js",
+   "bad": [
+    "for (o of orders)",
+    "  o.user = await getUser(o)",
+    "render(orders)",
+    "// 1 query per order"
+   ],
+   "good": [
+    "ids = orders.map(o => o.uid)",
+    "users = await getUsers(ids)",
+    "render(orders, users)",
+    "// 1 query total"
+   ],
+   "key": 1,
+   "swapAt": 1.4
+  }
+ ]
+}

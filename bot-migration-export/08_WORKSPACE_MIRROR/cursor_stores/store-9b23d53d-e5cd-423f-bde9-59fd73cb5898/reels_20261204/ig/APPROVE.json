@@ -1,0 +1,15 @@
+{
+  "video": "/workspace/video_project/out/ig_reel_2026-12-04.mp4",
+  "sha256": "f2aa7c9c8e3c265c757257f2ce90f20d1a9d4d11ba6e241a5a73f19705e468c9",
+  "topic": "How a CDN works",
+  "score": 86,
+  "decision": "approve",
+  "reviewer": "tech expert",
+  "reviewed_at": "2026-12-04T14:30:00+05:00",
+  "platforms": ["instagram"],
+  "window": "2026-12-04 now (late; Waqas 2026-12-04 14:11 PKT asked to continue and post)",
+  "youtube_short_repost": "do not hand to ByteCode YouTube; Instagram only",
+  "facebook": "do not post",
+  "qc": "/workspace/qc_ig_2026-12-04/QC_NOTES.md",
+  "notes": "Post as-is. A rebuild needs a new review. Tech: no must-fix (no hold >=1.5s, -14.1 LUFS, -2.8 dBTP, safe zones clean, number+unit together). Visual 90. Should-fix approved as-is to save usage: 73.5-83s step-4 banner 'OLD COPIES DELETED EVERYWHERE' shows while the edge copy is still v1 with TTL running (purge banner early). This is a REPEAT of the Dec 2 premature-status-label issue: future builds MUST add a pre-render check that every banner/status label matches board state at its timestamp. Other future fixes: karaoke reveals lone words ('page' 16.6s, 'That's', 'Four'), so reveal in 2-3 word phrases; hold the final CTA frame ~1.5-2s longer; add ambient motion in the 0:22-0:25 and 1:43-1:46 near-static beats."
+}

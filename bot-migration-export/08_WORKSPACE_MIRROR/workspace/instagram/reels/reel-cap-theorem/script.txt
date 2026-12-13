@@ -1,0 +1,7 @@
+Most engineers memorize CAP as three letters. Almost nobody can explain what you give up when the network splits.
+CAP theorem in plain terms.
+You'll learn Consistency, Availability, and Partition tolerance — and why you can only keep two when the network breaks.
+What: CAP is about multiple nodes. Consistency — every read sees the latest write. Availability — every request gets a response. Partition tolerance — keep working when nodes cannot talk. Networks will partition — P is not optional.
+How: Two nodes. Partition hits — the link breaks. CP: block disagreeing writes — stay consistent, lose availability. AP: keep answering both sides — stay available, reads may disagree. You do not get C and A across a real partition.
+Takeaway: when the network splits, pick CP or AP on purpose — don't pretend you can keep both.
+Follow Bytecodemedia for more backend and system design deep-dives.

@@ -1,0 +1,3 @@
+file '/workspace/instagram/reels/reel-idempotency-apis/audio/silence_lead.mp3'
+file '/workspace/instagram/reels/reel-idempotency-apis/audio/voice_norm.mp3'
+file '/workspace/instagram/reels/reel-idempotency-apis/audio/silence_tail.mp3'

@@ -1,0 +1,43 @@
+1
+00:00:00,000 --> 00:00:04,870
+Linux has no settings folder. Settings live in /etc.
+
+2
+00:00:04,870 --> 00:00:10,300
+Type ls / and you get short names: bin, etc, home, var.
+
+3
+00:00:10,300 --> 00:00:14,190
+Think of it as a city map. Each folder is one building.
+
+4
+00:00:14,190 --> 00:00:19,190
+One: /bin is the tool shed. Commands like ls and cp.
+
+5
+00:00:19,190 --> 00:00:24,470
+Two: /etc is city hall. System settings, as text files.
+
+6
+00:00:24,470 --> 00:00:28,790
+Three: /home is housing. Each user gets a folder.
+
+7
+00:00:28,790 --> 00:00:33,770
+Four: /var is the records office. Logs grow in /var/log.
+
+8
+00:00:33,770 --> 00:00:37,830
+And /tmp is scratch paper. Don't keep anything there.
+
+9
+00:00:37,830 --> 00:00:41,980
+Lost? Settings in /etc. Errors in /var/log.
+
+10
+00:00:41,980 --> 00:00:46,440
+Tools in bin. Settings in etc. Logs in var.
+
+11
+00:00:46,440 --> 00:00:49,990
+Which folder confused you most? Comment one word.

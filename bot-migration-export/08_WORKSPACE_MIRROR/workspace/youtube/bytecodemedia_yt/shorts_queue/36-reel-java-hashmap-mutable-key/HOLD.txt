@@ -1,0 +1,1 @@
+HOLD 2026-10-20 09:24: tech expert REVISE 82 on sha ebd79906. Don't upload. Wait for fb-in's YouTube-ready version (frame 0 'Java HashMap returns null', System.out.println), then send its new sha to tech expert. Keep the metadata. If not approved by 14:55, use the Oct 21 10:00 slot.

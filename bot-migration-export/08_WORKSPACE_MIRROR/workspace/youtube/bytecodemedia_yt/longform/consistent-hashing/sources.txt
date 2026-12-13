@@ -1,0 +1,16 @@
+Every number in the narration, with its source
+------------------------------------------------
+80 percent / 80.03 percent move (4 -> 5 servers, mod N): own test, ch_sim.py (1,000,000 keys "user:0".."user:999999", md5). Math: a key stays only if h mod 4 == h mod 5, i.e. h mod 20 in {0,1,2,3} = 4/20 = 1 in 5 stays, 4 in 5 move.
+About 91 percent (10 -> 11): ch_sim.py = 90.87%. Math: N/(N+1) = 10/11 = 90.9%.
+99 percent (100 -> 101): ch_sim.py = 99.0%. Math: 100/101 = 99.0%.
+27 mod 4 = 3, 27 mod 5 = 2, 27/4 = 6 r 3: arithmetic (27 is an example hash, labelled "small example numbers" on screen).
+9 in 10 hits -> about 8 in 10 miss -> about 8x DB load: arithmetic. Misses after = 10% old misses + 90% x 80% moved = 82%; 82/10 = 8.2x (assumes the 80% move from the test above, equal popularity of keys).
+20 percent / one key in five moves with consistent hashing: expected share 1/(N+1) = 1/5; ch_sim.py with 200 virtual nodes measured 19.78%; jump hash port measured 19.9%.
+1997, MIT: Karger, Lehman, Leighton, Panigrahy, Levine, Lewin (MIT), "Consistent Hashing and Random Trees", ACM STOC 1997. https://dl.acm.org/doi/10.1145/258533.258660
+53 percent / 4 percent (5 servers, 1 point each): ch_sim.py shares = 28.0, 52.7, 11.0, 4.3, 3.9 %.
+200 points per server -> 19 to 21 percent: ch_sim.py shares = 20.8, 20.0, 18.7, 20.7, 19.8 % (18.7 rounds to 19).
+1,000 points -> about 10 steps of binary search: log2(1000) = 9.97.
+Amazon Dynamo 2007 uses consistent hashing + virtual nodes; replicas on N-1 clockwise successors: DeCandia et al., "Dynamo: Amazon's Highly Available Key-value Store", SOSP 2007, sections 4.2-4.3. https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf ("next two" = N=3; the paper: "The common (N,R,W) configuration used by several instances of Dynamo is (3,2,2)").
+Cassandra 4.0 num_tokens default 16, down from 256: CASSANDRA-13701, NEWS.txt 4.0.0. https://github.com/apache/cassandra/blob/cassandra-4.0.0/NEWS.txt
+NGINX "hash key consistent" uses ketama: ngx_http_upstream_module docs. https://nginx.org/en/docs/http/ngx_http_upstream_module.html#hash
+Jump consistent hash, 2014, Google, "about 5 lines of code", no storage, more even, buckets must be numbered sequentially (better for storage than web caching): Lamping & Veach, arXiv:1406.2294. https://arxiv.org/abs/1406.2294

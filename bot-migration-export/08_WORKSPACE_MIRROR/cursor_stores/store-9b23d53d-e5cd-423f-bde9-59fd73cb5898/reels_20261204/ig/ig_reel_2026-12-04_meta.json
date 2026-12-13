@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-04",
+  "platform": "instagram",
+  "slot": "IG daily Reel (built Dec 4 for today)",
+  "youtube_short_repost": false,
+  "youtube_note": "Instagram only; no same-day Short repost, no Facebook.",
+  "language": "en",
+  "topic": "how-a-cdn-works",
+  "title": "How a CDN works",
+  "theme": "orange",
+  "accent": "#FF7A1A",
+  "theme_note": "orange theme from brand.ts, unchanged. Orange #FF7A1A was last used Nov 29 (wifi); Dec 1 cyan and Dec 2 lime were different. Not an adjacent-day repeat.",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "tts": "edge-tts 7.3.1 (venv /workspace/video_project/.venv)",
+  "continuation_note": "Same topic as the stalled Dec 3 build (CDN). Reused its caption and cover unchanged (copied to the 2026-12-04 names). Scenes, voice, timing and the 4 chunks 0-1499 were produced Dec 2-3; chunks 1500-3422 and audio were rendered Dec 4. Box was NOT reset (all project files intact).",
+  "number_hook": {
+    "on_screen": "12,000 km trip, turned into 20 km",
+    "spoken": "A CDN turns a 12,000 km trip into 20 km.",
+    "fact": "Example distances, not a claim about a named company. Light in fiber ~200,000 km/s: 12,000 km one way = 60 ms, round trip 120 ms, 3 round trips for a new secure page = 360 ms. 20 km = about 0.1 ms one way, so 'under 1 millisecond' holds."
+  },
+  "steps": [
+    "Copies near you (library branch analogy)",
+    "The nearest edge",
+    "Hit or miss",
+    "Copies expire (TTL, purge)"
+  ],
+  "nits_handled": {
+    "number_and_unit_one_chunk": "_cdn_chunks.py simulation of the karaoke chunker over data.json: 128 chunks, 0 flagged (no lone word, no bare number), max 3 words. '12,000 km', '200,000 km', '120 milliseconds', '360 milliseconds', '1 millisecond', '1 hour' stay together.",
+    "status_labels_in_sync": "Not re-audited in this lean pass; Scenes.tsx unchanged since Dec 3 12:15 (backup cdn_build_notes/Scenes.tsx.bak_20261203). Contact sheet shows the hit/miss/expire/purge banners matching board state in the 24 sampled frames.",
+    "caption_blank_lines": "No double blank lines (cat -s equals the file).",
+    "meta_numbers": "duration, frames, sha and loudness below were read from the final mp4 after finalize."
+  },
+  "composition": "Cdn",
+  "script": "/workspace/video_project/ai-yotube/05_scripts/cdn.script.json",
+  "timing_fix": "/workspace/video_project/ai-yotube/05_scripts/_cdn_fix.py",
+  "render_script": "/workspace/video_project/ai-yotube/05_scripts/_cdn_render_chunks.sh",
+  "scene_source": "/workspace/video_project/ai-yotube/04_projects/remotion-studio/src/videos/cdn/",
+  "duration_s": 114.1,
+  "frames": 3423,
+  "fps": 30,
+  "resolution": "1080x1920",
+  "word_count_script": 337,
+  "caption_words": 96,
+  "caption_hashtags": 10,
+  "cover": "/workspace/video_project/out/ig_reel_2026-12-04_cover.png",
+  "caption": "/workspace/video_project/out/ig_reel_2026-12-04_caption.txt",
+  "contact_sheet": "/workspace/video_project/out/ig_contact_sheet_2026-12-04.png",
+  "built_at": "2026-12-04 PKT",
+  "status": "built for review: not posted, no APPROVE.json",
+  "sha256": "f2aa7c9c8e3c265c757257f2ce90f20d1a9d4d11ba6e241a5a73f19705e468c9",
+  "loudness": {
+    "integrated_lufs": -14.1,
+    "true_peak_dbtp": -2.8,
+    "finalize": "finalize_video.py --tp=-3.0, check_loudness.py PASS"
+  },
+  "render": "one chunked render (7 x <=500-frame muted chunks + one WAV, concurrency 3), muxed to cdn_raw.mov, then finalize. No extra passes.",
+  "known_issues": "Not frame-by-frame QC'd (lean build, one render). Orange theme repeats Nov 29 (wifi). Sampled contact-sheet frame 4 (~19 s, problem scene) shows the single caption word 'page' while the chunker simulation reports 0 lone words, so check it live. Status-label sync was not re-audited beyond the 24 sampled frames. Frame 0 fades the top bar/INTERVIEW PREP badge in over the first frames (ReelShell default)."
+}

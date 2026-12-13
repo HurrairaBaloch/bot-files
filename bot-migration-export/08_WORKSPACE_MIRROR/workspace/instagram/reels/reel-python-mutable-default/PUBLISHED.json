@@ -1,0 +1,13 @@
+{
+  "platform": "instagram",
+  "url": "https://www.instagram.com/bytecodemedia/reel/DegKJGhNxG4/",
+  "published_at": "2026-10-15 10:01 PKT",
+  "slot": "ig_10:00",
+  "date": "2026-10-15",
+  "topic": "Python mutable default argument: why the second call prints [1, 2]",
+  "cover": "out/cover.png",
+  "verify_pending": false,
+  "facebook_shared": false,
+  "series": "Interview Question #5",
+  "ai_label": true
+}

@@ -1,0 +1,7 @@
+You take two locks in crossed order, and your app freezes forever.
+Thread one holds X, wants Y. Thread two holds Y, wants X.
+Neither lets go.
+Wrong answer: just wait longer. The cycle never breaks.
+Right answer: one global lock order. Always X, then Y.
+Send this to a friend with an interview this week.
+One word in the comments: order, or timeout? Because crossed locks freeze your app forever.

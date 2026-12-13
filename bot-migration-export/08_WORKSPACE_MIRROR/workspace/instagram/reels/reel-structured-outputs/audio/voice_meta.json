@@ -1,0 +1,29 @@
+{
+ "engine": "kokoro-onnx (Kokoro-82M v1.0)",
+ "voice": "af_heart",
+ "speed": 0.82,
+ "texts": [
+  "You parse your AI's replies with regex, and one extra sentence breaks production. What if the model had to fill your schema?",
+  "One friendly word before the JSON. Your regex finds nothing, and json loads crashes.",
+  "JSON mode promises valid JSON, but keys can go missing. Structured outputs follow your schema.",
+  "In OpenAI, set strict to true. Gemini wants a JSON mime type, and Claude uses output config format.",
+  "A Pydantic class is your schema. It turns the reply into a typed object, or raises an error.",
+  "Share this with the dev still writing regex for AI replies. Schema in, valid JSON out, and you still validate it. Still tempted by that regex?"
+ ],
+ "files": [
+  "scene_00.wav",
+  "scene_01.wav",
+  "scene_02.wav",
+  "scene_03.wav",
+  "scene_04.wav",
+  "scene_05.wav"
+ ],
+ "durations": [
+  8.53,
+  6.78,
+  7.65,
+  8.74,
+  7.03,
+  11.41
+ ]
+}

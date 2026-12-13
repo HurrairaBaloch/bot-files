@@ -1,0 +1,67 @@
+1
+00:00:00,150 --> 00:00:02,670
+Your new coding laptop freezes. Was
+
+2
+00:00:02,670 --> 00:00:04,950
+it the price? No. Three specs
+
+3
+00:00:04,950 --> 00:00:07,550
+matter first: RAM, storage, and the
+
+4
+00:00:07,550 --> 00:00:11,880
+processor. RAM first. Official tool pages
+
+5
+00:00:11,880 --> 00:00:13,760
+list 8 GB as a minimum,
+
+6
+00:00:13,760 --> 00:00:16,480
+and 16 GB for heavy work
+
+7
+00:00:16,480 --> 00:00:19,950
+like phone emulators. Storage next. They
+
+8
+00:00:19,950 --> 00:00:22,290
+recommend a solid state drive, and
+
+9
+00:00:22,290 --> 00:00:24,690
+one tool alone wants 32 GB
+
+10
+00:00:24,690 --> 00:00:27,760
+free. For the processor, they recommend
+
+11
+00:00:27,760 --> 00:00:29,860
+a 64 bit chip with 4
+
+12
+00:00:29,860 --> 00:00:31,950
+or more cores. So here's the
+
+13
+00:00:31,950 --> 00:00:34,630
+easy pick. Type 1, 8 GB,
+
+14
+00:00:35,010 --> 00:00:37,430
+for web and Python basics. Type
+
+15
+00:00:37,430 --> 00:00:40,070
+2, 16 GB, for apps and
+
+16
+00:00:40,070 --> 00:00:44,170
+emulators. So remember. RAM, SSD, cores.
+
+17
+00:00:44,170 --> 00:00:45,790
+Are you Type 1 or 2?

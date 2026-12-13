@@ -1,0 +1,15 @@
+Idempotency in APIs — why it matters.
+
+WHAT: Repeating the same request has the same effect as doing it once — safe retries.
+
+HOW:
+• Client sends a unique Idempotency-Key
+• Server stores the first result
+• Same key → same response (no double charge / create)
+
+Takeaway: design write APIs for retries — networks fail; idempotent endpoints save you.
+
+Follow @bytecodemedia for more backend deep-dives.
+
+#softwareengineering #idempotency #apidesign #api #restapi
+@bytecodemedia

@@ -1,0 +1,6 @@
+5 scored hook variants (score /100: problem-first, concrete output at 0s, <=10 words, curiosity)
+1. [specific problem callout] "Users open your site and get connection refused." + frame0 terminal curl https://localhost -> 'Failed to connect to localhost port 443' + CONNECTION REFUSED tile — 90  <- PICKED (8 words)
+2. [negative contrast] "Your app works on port 3000, not on your domain." — 80 (11 words)
+3. [stakes] "No reverse proxy means no HTTPS for your users." — 72 (not strictly true: apps can terminate TLS themselves)
+4. [outcome preview] "Eight lines of NGINX config put your app online." — 66 (no broken output)
+5. [curiosity gap] "Every big site hides its app behind NGINX." — 40 (uncheckable claim; rejected)

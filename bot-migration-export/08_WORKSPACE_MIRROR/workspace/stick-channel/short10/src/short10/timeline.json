@@ -1,0 +1,28 @@
+{
+  "duration": 26,
+  "fps": 30,
+  "tries": [1.0, 3.7, 6.4],
+  "jerkDur": 0.9,
+  "slumpEnd": 10.2,
+  "lookEnd": 11.6,
+  "reachEnd": 12.6,
+  "snap": 12.6,
+  "pullEnd": 13.6,
+  "walkFreeEnd": 17.6,
+  "armsUpEnd": 20.6,
+  "waveEnd": 23.0,
+  "ctaStart": 21.9,
+  "signGlow": 10.4,
+  "bubble": { "s": 8.3, "e": 10.0, "text": "IT'S LOCKED." },
+  "captions": [
+    { "s": 1.4, "e": 3.5, "text": "SHOVE 1 — HARDER.", "gold": ["SHOVE", "1"] },
+    { "s": 4.1, "e": 6.2, "text": "SHOVE 2 — HARDER.", "gold": ["SHOVE", "2"] },
+    { "s": 6.8, "e": 8.2, "text": "SHOVE 3 — NOTHING.", "gold": ["SHOVE", "3"] },
+    { "s": 10.2, "e": 11.6, "text": "LOOK CLOSER.", "gold": [] },
+    { "s": 11.7, "e": 13.4, "text": "IT SAYS PULL.", "gold": ["PULL"] },
+    { "s": 13.6, "e": 15.9, "text": "THE DOOR WAS NEVER LOCKED.", "gold": ["DOOR"] },
+    { "s": 16.0, "e": 17.9, "text": "HE PUSHED THE WRONG WAY.", "gold": ["WAY"] },
+    { "s": 18.0, "e": 19.9, "text": "HARDER ISN'T ALWAYS BETTER.", "gold": [] },
+    { "s": 20.0, "e": 21.8, "text": "TRY ANOTHER WAY.", "gold": ["WAY"] }
+  ]
+}

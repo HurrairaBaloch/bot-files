@@ -1,0 +1,11 @@
+Linux has no settings folder. Settings live in /etc.
+Type ls / and you get short names: bin, etc, home, var.
+Think of it as a city map. Each folder is one building.
+One: /bin is the tool shed. Commands like ls and cp.
+Two: /etc is city hall. System settings, as text files.
+Three: /home is housing. Each user gets a folder.
+Four: /var is the records office. Logs grow in /var/log.
+And /tmp is scratch paper. Don't keep anything there.
+Lost? Settings in /etc. Errors in /var/log.
+Tools in bin. Settings in etc. Logs in var.
+Which folder confused you most? Comment one word.

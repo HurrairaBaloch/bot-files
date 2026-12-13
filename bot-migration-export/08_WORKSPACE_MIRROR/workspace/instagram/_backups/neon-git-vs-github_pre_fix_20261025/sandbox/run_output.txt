@@ -1,0 +1,7 @@
+git version 2.47.3
+$ git push
+fatal: No configured push destination.
+$ git remote add origin <url>
+$ git push -u origin main
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.

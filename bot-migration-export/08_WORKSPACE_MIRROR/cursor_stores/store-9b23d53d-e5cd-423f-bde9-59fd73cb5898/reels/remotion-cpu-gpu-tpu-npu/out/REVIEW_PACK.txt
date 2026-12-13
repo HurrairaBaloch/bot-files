@@ -1,0 +1,39 @@
+REVIEW PACK reels/remotion-cpu-gpu-tpu-npu (fb_10:30 2026-10-31) style=remotion_smooth 1080x1920 60fps, engine pipeline/remotion/engine (safe-area + end-card build)
+mp4: /workspace/instagram/reels/remotion-cpu-gpu-tpu-npu/out/reel.mp4
+sha256: 26ecf2048be8f613cc442aa4f7300cd3f87ab98b3481e483bf4c766884e3134d
+duration: 51.1s (incl. 1.8s end card)  LUFS: -14.0 (TP -1.4 dBTP), soft lofi music bed under VO
+voice: Kokoro af_heart speed 0.85
+gates: ALL PASS {"duration_35_55": true, "first_frame_check": true, "tech_spelling": true, "empty_frame_check": true, "early_payoff_6s": true, "spoken_hook_problem_first": true, "safe_zone_4x5_icons": true, "end_card_logo_subscribe": true}
+safe-zone grab: /workspace/instagram/reels/remotion-cpu-gpu-tpu-npu/out/safe_zone_overlay.png
+end card grab: /workspace/instagram/reels/remotion-cpu-gpu-tpu-npu/out/end_card.png
+review sheet: /workspace/instagram/reels/remotion-cpu-gpu-tpu-npu/out/review_sheet.jpg   cover: /workspace/instagram/reels/remotion-cpu-gpu-tpu-npu/out/cover.png
+YouTube link: https://youtu.be/58znTaYTDqE (oEmbed 200: "CPU vs GPU vs TPU vs NPU: Finally Know What Each Chip Does")
+final map text scale: ~0.83x (2 columns, >=0.8x)
+script: Your AI feature is running on the wrong chip. Your devices have up to four kinds of chip. Here is what each one does. The CPU has a few powerful cores. It runs a few dozen tasks at once, each one as fast as possible. The GPU runs thousands of small tasks in parallel. That's why it's great for graphics and training AI. A TPU is Google's custom chip for machine learning, built for huge matrix math. An NPU is built for AI right on your phone or laptop, at low power, so your battery lasts. So: general work, CPU. Thousands at once, GPU. Google scale training, TPU. AI on your device, NPU. Pick the right chip.
+CHIP FACT SOURCES (vendor docs only):
+- CPU 'few dozen threads, each as fast as possible' / GPU 'thousands in parallel': NVIDIA CUDA C++ Programming Guide 1.1 'The Benefits of Using GPUs' https://docs.nvidia.com/cuda/archive/12.4.0/cuda-c-programming-guide/index.html ("CPU ... can execute a few tens of these threads in parallel, the GPU ... thousands of them in parallel")
+- GPU for graphics + AI/ML: Intel 'What Is a GPU?' https://www.intel.com/content/www/us/en/products/docs/processors/what-is-a-gpu.html
+- TPU = Google's custom ASIC for ML, large matrix operations: Google Cloud 'Introduction to Cloud TPU' https://cloud.google.com/tpu/docs/intro-to-tpu
+- NPU = on-device AI inference at low power, battery life: Qualcomm 'Power up your app experiences with a dedicated NPU' https://www.qualcomm.com/snapdragon/laptops-and-tablets/npu-powered-ai-experiences and Qualcomm NPU whitepaper https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/Unlocking-on-device-generative-AI-with-an-NPU-and-heterogeneous-computing.pdf
+- Hook Task Manager panel (CPU 100%/NPU 0%, fan, battery) is an illustrative scenario, not a vendor spec claim.
+Layout: NO arrows. 2x2 grid of rounded chip cards with colour-filled icon tiles; CPU = 4 big cores, GPU = 72-cell grid of small cores, TPU = 5x5 matrix grid, NPU = low-power battery card.
+
+CAPTION:
+Your AI feature might be running on the wrong chip. Here is what each one actually does. ⚡
+
+CPU: a few powerful cores, a few dozen tasks at once, each as fast as possible.
+GPU: thousands of small tasks in parallel, great for graphics and AI training.
+TPU: Google's custom chip for machine learning and huge matrix math.
+NPU: AI right on your phone or laptop, at low power.
+
+Send this to a friend who still thinks a GPU is just for games.
+
+Which chip is doing the work in your phone right now? Comment one word.
+
+#tech #programming #ai #computerscience #developer
+
+Full deep dive on YouTube: https://youtu.be/58znTaYTDqE
+
+
+REVISION 2026-10-30 (REVISE 80 fixes): static full-grid camera (no pans), active card highlighted; empty slots draw in during intro beat; grid scale 0.956x (~1.15x larger, width-limited — 1.5x would exceed safe box x 40-940). Facts unchanged.
+sha256: 26ecf2048be8f613cc442aa4f7300cd3f87ab98b3481e483bf4c766884e3134d

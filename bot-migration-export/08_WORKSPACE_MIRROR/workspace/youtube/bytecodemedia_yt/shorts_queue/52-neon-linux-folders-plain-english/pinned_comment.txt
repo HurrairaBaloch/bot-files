@@ -1,0 +1,1 @@
+Which Linux folder confused you most? Comment one word: bin, etc, home, var or tmp. Bonus: when a server breaks, which folder do you open first?

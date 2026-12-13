@@ -1,0 +1,64 @@
+{
+  "id": "browser-caching",
+  "title": "How Browser Caching Works",
+  "category": "HOW IT WORKS",
+  "short": "Caching",
+  "theme": "cyan",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "gap_s": 0.25,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Interviewer asked: how does your browser keep a file for *1 year*?"
+    },
+    {
+      "id": "problem",
+      "text": "Every time you open a website, your browser needs files. Pictures, styles, and code. Downloading them again on every visit is *slow*, and it wastes your *data*."
+    },
+    {
+      "id": "question",
+      "text": "So how does the browser skip the download? Let's build it."
+    },
+    {
+      "id": "step1",
+      "text": "Step one. Think of *milk* in your *fridge*. You don't go to the store for every glass. You keep a copy at home. The browser *cache* is your fridge. It keeps *copies* of files right on your device."
+    },
+    {
+      "id": "step2",
+      "text": "Step two. The *label*. With each file, the server sends a note called *Cache-Control*. Here it says max age is *3600 seconds*. So the copy stays *fresh* for *1 hour*.",
+      "speak": "Step two. The label. With each file, the server sends a note called Cache Control. Here it says max age is 3600 seconds. So the copy stays fresh for 1 hour."
+    },
+    {
+      "id": "step3",
+      "text": "Step three. *Cache hit*. You open the page again. The copy is still fresh. So the browser uses it right away, with *no request* to the server. That's why the page loads so fast."
+    },
+    {
+      "id": "twist",
+      "text": "But wait. After one hour, the copy is *stale*. That means too old to trust. Does the browser download the whole file again?"
+    },
+    {
+      "id": "step4",
+      "text": "Step four. *Ask first*. The browser sends the *ETag* of its copy. That's a short ID for this version of the file. If nothing changed, the server says *304* *Not Modified*, with *no file* inside. The browser keeps its copy. And for files that never change, sites set max age to *1 year*.",
+      "speak": "Step four. Ask first. The browser sends the E Tag of its copy. That's a short ID for this version of the file. If nothing changed, the server says three oh four, Not Modified, with no file inside. The browser keeps its copy. And for files that never change, sites set max age to 1 year."
+    },
+    {
+      "id": "save",
+      "text": "*Save* this for your next *interview*."
+    },
+    {
+      "id": "recap",
+      "text": "So, the browser keeps *copies* in its cache. *Cache-Control* says how long a copy stays *fresh*. A fresh copy is a *cache hit*, with no request. A stale copy sends its *ETag*, and gets *304* if nothing changed. Four steps, and that's browser caching.",
+      "speak": "So, the browser keeps copies in its cache. Cache Control says how long a copy stays fresh. A fresh copy is a cache hit, with no request. A stale copy sends its E Tag, and gets three oh four if nothing changed. Four steps, and that's browser caching."
+    },
+    {
+      "id": "edge",
+      "text": "Now the edge case. You fix a bug in your code file. But users keep the old copy for a whole *year*. *Comment* how you would fix it."
+    },
+    {
+      "id": "cta",
+      "text": "Could you explain *browser caching* in an interview? *Comment* below, and *follow* for more."
+    }
+  ]
+}

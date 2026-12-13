@@ -1,0 +1,52 @@
+{
+  "slug": "neon-every-api-style-explained",
+  "source_path": "/workspace/instagram/reels/neon-every-api-style-explained/out",
+  "title": "REST vs GraphQL vs gRPC vs WebSocket: Every API Style Explained",
+  "alt_titles": [
+    "Every API Style Explained: REST, GraphQL, gRPC, WebSocket",
+    "REST vs GraphQL vs gRPC: Which API Should You Use?",
+    "API Types Explained in Plain English (REST, GraphQL, gRPC, WebSocket)",
+    "GraphQL vs REST: Why Your API Sends 40 Fields",
+    "Which API Style to Use? REST vs GraphQL vs gRPC vs WebSocket"
+  ],
+  "description": "Every API style explained in plain English: REST vs GraphQL vs gRPC vs WebSocket, and when to use each one.\nYour screen needs 2 fields but GET /users/1 sends 40. That is over-fetching, a classic REST trade-off with fixed endpoints.\nREST: simple URLs plus HTTP methods, great for public APIs.\nGraphQL: the client asks for exactly the fields it needs.\ngRPC: compact binary (Protocol Buffers) messages for fast service-to-service calls.\nWebSocket: one open connection for live updates like chat.\n\nFull video: What happens when you type a URL (DNS, TCP, TLS, HTTP): https://youtu.be/EQ4_VQ7Ktyc\n\nFollow ByteCode Media:\nInstagram: https://www.instagram.com/bytecodemedia/\nFacebook: https://www.facebook.com/profile.php?id=61594163806336\nSubscribe: https://www.youtube.com/@bytecodemedia?sub_confirmation=1\n\n#shorts #coding #programming #developer #softwareengineer #tech\n\nOne word in the comments: REST, GraphQL, gRPC or WebSocket?\n",
+  "pinned_comment": "One word in the comments: REST, GraphQL, gRPC or WebSocket?",
+  "tags": [
+    "rest vs graphql",
+    "rest vs graphql vs grpc",
+    "graphql vs rest",
+    "grpc vs rest",
+    "api styles explained",
+    "types of apis",
+    "rest api explained",
+    "graphql explained",
+    "grpc explained",
+    "websocket explained",
+    "api design",
+    "system design interview",
+    "backend development",
+    "programming",
+    "software engineer"
+  ],
+  "playlist": "Explained in Plain English",
+  "related_video": "EQ4_VQ7Ktyc",
+  "made_for_kids": false,
+  "altered_content": "No",
+  "category": "Science & Technology",
+  "language": "English",
+  "duration_s": 54.57,
+  "resolution": "1080x1920",
+  "sha256": "41a2e2d2474bcc70b7b6bcf4811ed445d9513fc9c6669508607884cf6c4df197",
+  "approved_reel": {
+    "verdict": "APPROVE",
+    "score": 86,
+    "approved_sha": "41a2e2d2474bcc70b7b6bcf4811ed445d9513fc9c6669508607884cf6c4df197",
+    "fb_url": "https://www.facebook.com/reel/1422504499386988"
+  },
+  "thumbnail": "cover.png",
+  "hashtags": "#shorts #coding #programming #developer #softwareengineer #tech",
+  "planned_publish": "2026-10-24 15:00 PKT (if APPROVE by ~14:50), else 2026-10-25 10:00 PKT",
+  "staged_at": "2026-10-24T09:20:00",
+  "draft_source": "ByteCode YouTube SEO pack 2026-10-24 (awaiting tech expert APPROVE)",
+  "vidiq": "not checked this run (no browser step); title/tags built from search-phrase patterns, to verify before upload"
+}

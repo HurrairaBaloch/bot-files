@@ -1,0 +1,75 @@
+{
+  "file": "01_references\\youtube\\03_JcYMtYbNUhU.mp4",
+  "duration_s": 338.37,
+  "width": 1920,
+  "height": 1080,
+  "fps": 60.0,
+  "video_codec": "av1",
+  "audio_codec": "opus",
+  "size_mb": 11.67,
+  "meta": {
+    "title": "7 Coding Laws of Senior Developer",
+    "description": "In this video, Cloud X Berry explains seven coding habits that make you a better developer, in a simple and beginner-friendly way.\n\nYou open a pull request to change one line. The line takes a minute. Then you spend the rest of the afternoon working out what data actually holds, which of five optional fields is set this time, why the one operation that matters is buried three levels deep, and whether the function you just touched quietly sends an email. The change was small. Understanding it was not.\n\nThat is not fixed by learning another programming language. At some point the biggest improvement comes from something less glamorous — making code easier to understand, easier to change, and harder to break. It is also what you start noticing when you work with experienced engineers: they do not write more clever code. In a lot of cases they write less of it.\n\nSo we go through seven habits, and each one gets the same treatment — the version most of us write first, then the clearer one, in the same file, rewritten in place so you can see exactly what moved. Guard clauses instead of three nested checks. A name that says pendingOrder instead of data. External services kept behind a boundary so their field names never ripple through your codebase. A type that means paid, so the invalid state is harder to build in the first place. A decision pulled out of the side effects it triggers, so you can test it without touching a database. An error code a machine can act on, next to a message a human can read. And pull requests small enough that a reviewer can actually hold them in their head.\n\nNone of it will eliminate every bug. That is not the claim. The claim is narrower and more useful: each habit makes the next change easier — and the next fifty after that.\n\nCHAPTERS\n0:24  1 — Keep the main path easy to follow\n0:57  2 — Name things by meaning\n1:30  3 — Keep external systems behind a boundary\n2:20  4 — Make invalid states harder to represent\n3:00  5 — Separate decisions from actions\n3:40  6 — Make errors useful\n4:19  7 — Keep your changes focused\n5:01  All seven, and the idea underneath\n\n\nWHO THIS IS FOR\nDevelopers a year or two in who write code that works and want to know why senior engineers keep rewriting it, backend engineers who have inherited a codebase where every small change turns into an afternoon, and anyone heading into interviews where code quality, refactoring or design comes up.\n\n#cleancode #softwareengineering #codingtips #softwaredesign #backend #programming",
+    "uploader": "Cloud X Berry",
+    "channel": "Cloud X Berry",
+    "view_count": 465670,
+    "like_count": 7686,
+    "tags": [
+      "coding habits",
+      "coding tips",
+      "senior developer",
+      "senior developer tips",
+      "software developer",
+      "software engineering",
+      "software development",
+      "developer productivity",
+      "programming tips",
+      "coding best practices",
+      "clean code",
+      "clean coding",
+      "code quality",
+      "writing better code",
+      "programming best practices",
+      "junior developer",
+      "junior vs senior developer",
+      "developer mindset",
+      "coding skills",
+      "programming skills",
+      "developer career",
+      "career advice for developers",
+      "tech career",
+      "programming",
+      "tech explained"
+    ],
+    "webpage_url": "https://www.youtube.com/watch?v=JcYMtYbNUhU"
+  },
+  "transcript": {
+    "language": "en",
+    "words": 1042,
+    "segments": 126
+  },
+  "scene_count": 5,
+  "avg_shot_len_s": 67.67,
+  "scenes": [
+    [
+      0.0,
+      36.67
+    ],
+    [
+      36.67,
+      109.87
+    ],
+    [
+      109.87,
+      245.0
+    ],
+    [
+      245.0,
+      294.0
+    ],
+    [
+      294.0,
+      338.33
+    ]
+  ]
+}

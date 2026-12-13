@@ -1,0 +1,3 @@
+Primary Key vs Unique Key in SQL: Why 2 NULLs Got In
+Primary Key vs Unique Key: 2 NULLs Got In
+SQL Unique Constraint Let In 2 NULLs (Interview Q)

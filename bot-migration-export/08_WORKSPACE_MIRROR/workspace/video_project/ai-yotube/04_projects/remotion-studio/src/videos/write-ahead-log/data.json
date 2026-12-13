@@ -1,0 +1,1291 @@
+{
+  "id": "write-ahead-log",
+  "title": "How a Write-Ahead Log Works",
+  "category": "DATABASES",
+  "short": "WRITE-AHEAD LOG",
+  "theme": "purple",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 1916,
+  "voiceDuration": 62.26,
+  "scenes": [
+    {
+      "id": "hook",
+      "firstWord": 0.35,
+      "lastWord": 2.89,
+      "start": 0.0,
+      "end": 3.372,
+      "startFrame": 0,
+      "endFrame": 101
+    },
+    {
+      "id": "answer",
+      "firstWord": 3.552,
+      "lastWord": 7.872,
+      "start": 3.372,
+      "end": 8.494,
+      "startFrame": 101,
+      "endFrame": 255
+    },
+    {
+      "id": "why",
+      "firstWord": 8.674,
+      "lastWord": 14.954,
+      "start": 8.494,
+      "end": 15.44,
+      "startFrame": 255,
+      "endFrame": 463
+    },
+    {
+      "id": "append",
+      "firstWord": 15.62,
+      "lastWord": 21.236,
+      "start": 15.44,
+      "end": 21.306,
+      "startFrame": 463,
+      "endFrame": 639
+    },
+    {
+      "id": "commit",
+      "firstWord": 21.486,
+      "lastWord": 25.846,
+      "start": 21.306,
+      "end": 26.5,
+      "startFrame": 639,
+      "endFrame": 795
+    },
+    {
+      "id": "crash",
+      "firstWord": 26.68,
+      "lastWord": 30.8,
+      "start": 26.5,
+      "end": 31.262,
+      "startFrame": 795,
+      "endFrame": 938
+    },
+    {
+      "id": "replay",
+      "firstWord": 31.442,
+      "lastWord": 36.962,
+      "start": 31.262,
+      "end": 37.512,
+      "startFrame": 938,
+      "endFrame": 1125
+    },
+    {
+      "id": "twist",
+      "firstWord": 37.692,
+      "lastWord": 44.272,
+      "start": 37.512,
+      "end": 44.89,
+      "startFrame": 1125,
+      "endFrame": 1347
+    },
+    {
+      "id": "real",
+      "firstWord": 45.07,
+      "lastWord": 52.99,
+      "start": 44.89,
+      "end": 53.516,
+      "startFrame": 1347,
+      "endFrame": 1605
+    },
+    {
+      "id": "recap",
+      "firstWord": 53.696,
+      "lastWord": 57.436,
+      "start": 53.516,
+      "end": 58.062,
+      "startFrame": 1605,
+      "endFrame": 1742
+    },
+    {
+      "id": "cta",
+      "firstWord": 58.242,
+      "lastWord": 61.542,
+      "start": 58.062,
+      "end": 63.86,
+      "startFrame": 1742,
+      "endFrame": 1916
+    }
+  ],
+  "words": [
+    {
+      "text": "The",
+      "key": false,
+      "scene": "hook",
+      "start": 0.35,
+      "end": 0.53
+    },
+    {
+      "text": "power",
+      "key": false,
+      "scene": "hook",
+      "start": 0.53,
+      "end": 0.81
+    },
+    {
+      "text": "dies",
+      "key": false,
+      "scene": "hook",
+      "start": 0.81,
+      "end": 1.05
+    },
+    {
+      "text": "mid-write.",
+      "key": true,
+      "scene": "hook",
+      "start": 1.05,
+      "end": 1.89
+    },
+    {
+      "text": "Why",
+      "key": false,
+      "scene": "hook",
+      "start": 1.89,
+      "end": 2.09
+    },
+    {
+      "text": "is",
+      "key": false,
+      "scene": "hook",
+      "start": 2.09,
+      "end": 2.19
+    },
+    {
+      "text": "your",
+      "key": false,
+      "scene": "hook",
+      "start": 2.19,
+      "end": 2.29
+    },
+    {
+      "text": "data",
+      "key": false,
+      "scene": "hook",
+      "start": 2.29,
+      "end": 2.45
+    },
+    {
+      "text": "still",
+      "key": false,
+      "scene": "hook",
+      "start": 2.45,
+      "end": 2.69
+    },
+    {
+      "text": "there?",
+      "key": true,
+      "scene": "hook",
+      "start": 2.69,
+      "end": 2.89
+    },
+    {
+      "text": "Because",
+      "key": false,
+      "scene": "answer",
+      "start": 3.552,
+      "end": 3.872
+    },
+    {
+      "text": "of",
+      "key": false,
+      "scene": "answer",
+      "start": 3.872,
+      "end": 4.032
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "answer",
+      "start": 4.032,
+      "end": 4.132
+    },
+    {
+      "text": "write-ahead",
+      "key": true,
+      "scene": "answer",
+      "start": 4.132,
+      "end": 4.612
+    },
+    {
+      "text": "log.",
+      "key": true,
+      "scene": "answer",
+      "start": 4.612,
+      "end": 4.852
+    },
+    {
+      "text": "The",
+      "key": false,
+      "scene": "answer",
+      "start": 5.292,
+      "end": 5.432
+    },
+    {
+      "text": "database",
+      "key": false,
+      "scene": "answer",
+      "start": 5.432,
+      "end": 5.732
+    },
+    {
+      "text": "writes",
+      "key": false,
+      "scene": "answer",
+      "start": 5.732,
+      "end": 6.212
+    },
+    {
+      "text": "every",
+      "key": false,
+      "scene": "answer",
+      "start": 6.212,
+      "end": 6.612
+    },
+    {
+      "text": "change",
+      "key": false,
+      "scene": "answer",
+      "start": 6.612,
+      "end": 6.972
+    },
+    {
+      "text": "to",
+      "key": false,
+      "scene": "answer",
+      "start": 6.972,
+      "end": 7.252
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "answer",
+      "start": 7.252,
+      "end": 7.352
+    },
+    {
+      "text": "log",
+      "key": true,
+      "scene": "answer",
+      "start": 7.352,
+      "end": 7.552
+    },
+    {
+      "text": "first.",
+      "key": false,
+      "scene": "answer",
+      "start": 7.552,
+      "end": 7.872
+    },
+    {
+      "text": "Updating",
+      "key": false,
+      "scene": "why",
+      "start": 8.674,
+      "end": 9.154
+    },
+    {
+      "text": "tables",
+      "key": false,
+      "scene": "why",
+      "start": 9.154,
+      "end": 9.434
+    },
+    {
+      "text": "means",
+      "key": false,
+      "scene": "why",
+      "start": 9.434,
+      "end": 9.774
+    },
+    {
+      "text": "random",
+      "key": true,
+      "scene": "why",
+      "start": 9.774,
+      "end": 10.194
+    },
+    {
+      "text": "writes",
+      "key": false,
+      "scene": "why",
+      "start": 10.194,
+      "end": 10.554
+    },
+    {
+      "text": "all",
+      "key": false,
+      "scene": "why",
+      "start": 10.554,
+      "end": 10.974
+    },
+    {
+      "text": "over",
+      "key": false,
+      "scene": "why",
+      "start": 10.974,
+      "end": 11.174
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "why",
+      "start": 11.174,
+      "end": 11.294
+    },
+    {
+      "text": "disk.",
+      "key": false,
+      "scene": "why",
+      "start": 11.294,
+      "end": 11.594
+    },
+    {
+      "text": "Adding",
+      "key": false,
+      "scene": "why",
+      "start": 11.954,
+      "end": 12.214
+    },
+    {
+      "text": "to",
+      "key": false,
+      "scene": "why",
+      "start": 12.214,
+      "end": 12.394
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "why",
+      "start": 12.394,
+      "end": 12.494
+    },
+    {
+      "text": "end",
+      "key": false,
+      "scene": "why",
+      "start": 12.494,
+      "end": 12.734
+    },
+    {
+      "text": "of",
+      "key": false,
+      "scene": "why",
+      "start": 12.734,
+      "end": 12.834
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "why",
+      "start": 12.834,
+      "end": 12.914
+    },
+    {
+      "text": "log",
+      "key": false,
+      "scene": "why",
+      "start": 12.914,
+      "end": 13.194
+    },
+    {
+      "text": "is",
+      "key": false,
+      "scene": "why",
+      "start": 13.194,
+      "end": 13.554
+    },
+    {
+      "text": "one",
+      "key": false,
+      "scene": "why",
+      "start": 13.554,
+      "end": 13.834
+    },
+    {
+      "text": "fast",
+      "key": false,
+      "scene": "why",
+      "start": 13.834,
+      "end": 14.234
+    },
+    {
+      "text": "sequential",
+      "key": true,
+      "scene": "why",
+      "start": 14.234,
+      "end": 14.634
+    },
+    {
+      "text": "write.",
+      "key": false,
+      "scene": "why",
+      "start": 14.634,
+      "end": 14.954
+    },
+    {
+      "text": "Step",
+      "key": false,
+      "scene": "append",
+      "start": 15.62,
+      "end": 15.92
+    },
+    {
+      "text": "one:",
+      "key": false,
+      "scene": "append",
+      "start": 15.92,
+      "end": 16.5
+    },
+    {
+      "text": "append",
+      "key": true,
+      "scene": "append",
+      "start": 16.5,
+      "end": 16.8
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "append",
+      "start": 16.8,
+      "end": 16.9
+    },
+    {
+      "text": "change",
+      "key": false,
+      "scene": "append",
+      "start": 16.9,
+      "end": 17.12
+    },
+    {
+      "text": "to",
+      "key": false,
+      "scene": "append",
+      "start": 17.12,
+      "end": 17.32
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "append",
+      "start": 17.32,
+      "end": 17.4
+    },
+    {
+      "text": "log.",
+      "key": false,
+      "scene": "append",
+      "start": 17.4,
+      "end": 18.04
+    },
+    {
+      "text": "Step",
+      "key": false,
+      "scene": "append",
+      "start": 18.04,
+      "end": 18.28
+    },
+    {
+      "text": "two:",
+      "key": false,
+      "scene": "append",
+      "start": 18.28,
+      "end": 18.77
+    },
+    {
+      "text": "flush",
+      "key": true,
+      "scene": "append",
+      "start": 18.77,
+      "end": 19.26
+    },
+    {
+      "text": "it",
+      "key": false,
+      "scene": "append",
+      "start": 19.26,
+      "end": 19.36
+    },
+    {
+      "text": "to",
+      "key": false,
+      "scene": "append",
+      "start": 19.36,
+      "end": 19.48
+    },
+    {
+      "text": "disk",
+      "key": false,
+      "scene": "append",
+      "start": 19.48,
+      "end": 19.74
+    },
+    {
+      "text": "with",
+      "key": false,
+      "scene": "append",
+      "start": 19.74,
+      "end": 19.92
+    },
+    {
+      "text": "fsync.",
+      "key": true,
+      "scene": "append",
+      "start": 19.92,
+      "end": 21.236
+    },
+    {
+      "text": "Only",
+      "key": false,
+      "scene": "commit",
+      "start": 21.486,
+      "end": 21.746
+    },
+    {
+      "text": "then",
+      "key": false,
+      "scene": "commit",
+      "start": 21.746,
+      "end": 21.906
+    },
+    {
+      "text": "does",
+      "key": false,
+      "scene": "commit",
+      "start": 21.906,
+      "end": 22.066
+    },
+    {
+      "text": "it",
+      "key": false,
+      "scene": "commit",
+      "start": 22.066,
+      "end": 22.166
+    },
+    {
+      "text": "say",
+      "key": false,
+      "scene": "commit",
+      "start": 22.166,
+      "end": 22.346
+    },
+    {
+      "text": "committed.",
+      "key": true,
+      "scene": "commit",
+      "start": 22.346,
+      "end": 22.666
+    },
+    {
+      "text": "The",
+      "key": false,
+      "scene": "commit",
+      "start": 23.146,
+      "end": 23.246
+    },
+    {
+      "text": "real",
+      "key": false,
+      "scene": "commit",
+      "start": 23.246,
+      "end": 23.446
+    },
+    {
+      "text": "table",
+      "key": false,
+      "scene": "commit",
+      "start": 23.446,
+      "end": 23.666
+    },
+    {
+      "text": "pages",
+      "key": false,
+      "scene": "commit",
+      "start": 23.666,
+      "end": 24.046
+    },
+    {
+      "text": "get",
+      "key": false,
+      "scene": "commit",
+      "start": 24.046,
+      "end": 24.306
+    },
+    {
+      "text": "updated",
+      "key": false,
+      "scene": "commit",
+      "start": 24.306,
+      "end": 24.686
+    },
+    {
+      "text": "later,",
+      "key": true,
+      "scene": "commit",
+      "start": 24.686,
+      "end": 25.046
+    },
+    {
+      "text": "in",
+      "key": false,
+      "scene": "commit",
+      "start": 25.046,
+      "end": 25.466
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "commit",
+      "start": 25.466,
+      "end": 25.546
+    },
+    {
+      "text": "background.",
+      "key": false,
+      "scene": "commit",
+      "start": 25.546,
+      "end": 25.846
+    },
+    {
+      "text": "Now",
+      "key": false,
+      "scene": "crash",
+      "start": 26.68,
+      "end": 26.9
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "crash",
+      "start": 26.9,
+      "end": 27.0
+    },
+    {
+      "text": "power",
+      "key": false,
+      "scene": "crash",
+      "start": 27.0,
+      "end": 27.2
+    },
+    {
+      "text": "cuts.",
+      "key": true,
+      "scene": "crash",
+      "start": 27.2,
+      "end": 27.5
+    },
+    {
+      "text": "Some",
+      "key": false,
+      "scene": "crash",
+      "start": 28.06,
+      "end": 28.24
+    },
+    {
+      "text": "pages",
+      "key": false,
+      "scene": "crash",
+      "start": 28.24,
+      "end": 28.52
+    },
+    {
+      "text": "on",
+      "key": false,
+      "scene": "crash",
+      "start": 28.52,
+      "end": 28.74
+    },
+    {
+      "text": "disk",
+      "key": false,
+      "scene": "crash",
+      "start": 28.74,
+      "end": 29.02
+    },
+    {
+      "text": "are",
+      "key": false,
+      "scene": "crash",
+      "start": 29.02,
+      "end": 29.2
+    },
+    {
+      "text": "stale,",
+      "key": true,
+      "scene": "crash",
+      "start": 29.2,
+      "end": 29.66
+    },
+    {
+      "text": "others",
+      "key": false,
+      "scene": "crash",
+      "start": 29.94,
+      "end": 30.12
+    },
+    {
+      "text": "are",
+      "key": false,
+      "scene": "crash",
+      "start": 30.12,
+      "end": 30.34
+    },
+    {
+      "text": "half",
+      "key": false,
+      "scene": "crash",
+      "start": 30.34,
+      "end": 30.6
+    },
+    {
+      "text": "written.",
+      "key": false,
+      "scene": "crash",
+      "start": 30.6,
+      "end": 30.8
+    },
+    {
+      "text": "On",
+      "key": false,
+      "scene": "replay",
+      "start": 31.442,
+      "end": 31.682
+    },
+    {
+      "text": "restart,",
+      "key": false,
+      "scene": "replay",
+      "start": 31.682,
+      "end": 32.042
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "replay",
+      "start": 32.442,
+      "end": 32.582
+    },
+    {
+      "text": "database",
+      "key": false,
+      "scene": "replay",
+      "start": 32.582,
+      "end": 32.902
+    },
+    {
+      "text": "replays",
+      "key": true,
+      "scene": "replay",
+      "start": 32.902,
+      "end": 33.622
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "replay",
+      "start": 33.622,
+      "end": 33.722
+    },
+    {
+      "text": "log",
+      "key": false,
+      "scene": "replay",
+      "start": 33.722,
+      "end": 34.042
+    },
+    {
+      "text": "from",
+      "key": false,
+      "scene": "replay",
+      "start": 34.042,
+      "end": 34.262
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "replay",
+      "start": 34.262,
+      "end": 34.402
+    },
+    {
+      "text": "last",
+      "key": false,
+      "scene": "replay",
+      "start": 34.402,
+      "end": 34.662
+    },
+    {
+      "text": "checkpoint.",
+      "key": false,
+      "scene": "replay",
+      "start": 34.662,
+      "end": 35.042
+    },
+    {
+      "text": "Every",
+      "key": false,
+      "scene": "replay",
+      "start": 35.562,
+      "end": 35.782
+    },
+    {
+      "text": "committed",
+      "key": false,
+      "scene": "replay",
+      "start": 35.782,
+      "end": 36.082
+    },
+    {
+      "text": "change",
+      "key": false,
+      "scene": "replay",
+      "start": 36.082,
+      "end": 36.402
+    },
+    {
+      "text": "comes",
+      "key": false,
+      "scene": "replay",
+      "start": 36.402,
+      "end": 36.682
+    },
+    {
+      "text": "back.",
+      "key": true,
+      "scene": "replay",
+      "start": 36.682,
+      "end": 36.962
+    },
+    {
+      "text": "But",
+      "key": false,
+      "scene": "twist",
+      "start": 37.692,
+      "end": 37.912
+    },
+    {
+      "text": "here's",
+      "key": false,
+      "scene": "twist",
+      "start": 37.912,
+      "end": 38.152
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "twist",
+      "start": 38.152,
+      "end": 38.232
+    },
+    {
+      "text": "twist.",
+      "key": true,
+      "scene": "twist",
+      "start": 38.232,
+      "end": 38.472
+    },
+    {
+      "text": "The",
+      "key": false,
+      "scene": "twist",
+      "start": 39.012,
+      "end": 39.112
+    },
+    {
+      "text": "log",
+      "key": false,
+      "scene": "twist",
+      "start": 39.112,
+      "end": 39.312
+    },
+    {
+      "text": "would",
+      "key": false,
+      "scene": "twist",
+      "start": 39.312,
+      "end": 39.492
+    },
+    {
+      "text": "grow",
+      "key": false,
+      "scene": "twist",
+      "start": 39.492,
+      "end": 39.712
+    },
+    {
+      "text": "forever.",
+      "key": true,
+      "scene": "twist",
+      "start": 39.712,
+      "end": 40.112
+    },
+    {
+      "text": "So",
+      "key": false,
+      "scene": "twist",
+      "start": 40.592,
+      "end": 40.772
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "twist",
+      "start": 40.772,
+      "end": 40.932
+    },
+    {
+      "text": "checkpoint",
+      "key": true,
+      "scene": "twist",
+      "start": 40.932,
+      "end": 41.152
+    },
+    {
+      "text": "writes",
+      "key": false,
+      "scene": "twist",
+      "start": 41.152,
+      "end": 41.532
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "twist",
+      "start": 41.532,
+      "end": 41.732
+    },
+    {
+      "text": "pages",
+      "key": false,
+      "scene": "twist",
+      "start": 41.732,
+      "end": 41.992
+    },
+    {
+      "text": "to",
+      "key": false,
+      "scene": "twist",
+      "start": 41.992,
+      "end": 42.212
+    },
+    {
+      "text": "disk,",
+      "key": false,
+      "scene": "twist",
+      "start": 42.212,
+      "end": 42.572
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "twist",
+      "start": 42.572,
+      "end": 42.932
+    },
+    {
+      "text": "old",
+      "key": false,
+      "scene": "twist",
+      "start": 42.932,
+      "end": 43.172
+    },
+    {
+      "text": "log",
+      "key": false,
+      "scene": "twist",
+      "start": 43.172,
+      "end": 43.412
+    },
+    {
+      "text": "files",
+      "key": false,
+      "scene": "twist",
+      "start": 43.412,
+      "end": 43.712
+    },
+    {
+      "text": "get",
+      "key": false,
+      "scene": "twist",
+      "start": 43.712,
+      "end": 43.952
+    },
+    {
+      "text": "recycled.",
+      "key": true,
+      "scene": "twist",
+      "start": 43.952,
+      "end": 44.272
+    },
+    {
+      "text": "Postgres",
+      "key": true,
+      "scene": "real",
+      "start": 45.07,
+      "end": 45.53
+    },
+    {
+      "text": "calls",
+      "key": false,
+      "scene": "real",
+      "start": 45.53,
+      "end": 45.83
+    },
+    {
+      "text": "it",
+      "key": false,
+      "scene": "real",
+      "start": 45.83,
+      "end": 46.01
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "real",
+      "start": 46.01,
+      "end": 46.11
+    },
+    {
+      "text": "WAL.",
+      "key": true,
+      "scene": "real",
+      "start": 46.11,
+      "end": 46.79
+    },
+    {
+      "text": "SQLite",
+      "key": true,
+      "scene": "real",
+      "start": 47.47,
+      "end": 48.11
+    },
+    {
+      "text": "has",
+      "key": false,
+      "scene": "real",
+      "start": 48.11,
+      "end": 48.31
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "real",
+      "start": 48.31,
+      "end": 48.47
+    },
+    {
+      "text": "WAL",
+      "key": true,
+      "scene": "real",
+      "start": 48.47,
+      "end": 49.31
+    },
+    {
+      "text": "mode.",
+      "key": true,
+      "scene": "real",
+      "start": 49.31,
+      "end": 49.63
+    },
+    {
+      "text": "MySQL's",
+      "key": true,
+      "scene": "real",
+      "start": 50.25,
+      "end": 51.01
+    },
+    {
+      "text": "InnoDB",
+      "key": true,
+      "scene": "real",
+      "start": 51.01,
+      "end": 51.81
+    },
+    {
+      "text": "uses",
+      "key": false,
+      "scene": "real",
+      "start": 51.81,
+      "end": 52.27
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "real",
+      "start": 52.27,
+      "end": 52.49
+    },
+    {
+      "text": "redo",
+      "key": true,
+      "scene": "real",
+      "start": 52.49,
+      "end": 52.69
+    },
+    {
+      "text": "log.",
+      "key": true,
+      "scene": "real",
+      "start": 52.69,
+      "end": 52.99
+    },
+    {
+      "text": "Log",
+      "key": true,
+      "scene": "recap",
+      "start": 53.696,
+      "end": 53.936
+    },
+    {
+      "text": "it",
+      "key": false,
+      "scene": "recap",
+      "start": 53.936,
+      "end": 54.076
+    },
+    {
+      "text": "first.",
+      "key": false,
+      "scene": "recap",
+      "start": 54.076,
+      "end": 54.276
+    },
+    {
+      "text": "Flush",
+      "key": true,
+      "scene": "recap",
+      "start": 54.756,
+      "end": 55.096
+    },
+    {
+      "text": "it.",
+      "key": false,
+      "scene": "recap",
+      "start": 55.096,
+      "end": 55.196
+    },
+    {
+      "text": "Say",
+      "key": false,
+      "scene": "recap",
+      "start": 55.556,
+      "end": 55.756
+    },
+    {
+      "text": "committed.",
+      "key": true,
+      "scene": "recap",
+      "start": 55.756,
+      "end": 56.076
+    },
+    {
+      "text": "Replay",
+      "key": true,
+      "scene": "recap",
+      "start": 56.476,
+      "end": 56.816
+    },
+    {
+      "text": "after",
+      "key": false,
+      "scene": "recap",
+      "start": 56.816,
+      "end": 57.076
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "recap",
+      "start": 57.076,
+      "end": 57.216
+    },
+    {
+      "text": "crash.",
+      "key": false,
+      "scene": "recap",
+      "start": 57.216,
+      "end": 57.436
+    },
+    {
+      "text": "Which",
+      "key": false,
+      "scene": "cta",
+      "start": 58.242,
+      "end": 58.482
+    },
+    {
+      "text": "database",
+      "key": false,
+      "scene": "cta",
+      "start": 58.482,
+      "end": 58.802
+    },
+    {
+      "text": "do",
+      "key": false,
+      "scene": "cta",
+      "start": 58.802,
+      "end": 59.102
+    },
+    {
+      "text": "you",
+      "key": false,
+      "scene": "cta",
+      "start": 59.102,
+      "end": 59.182
+    },
+    {
+      "text": "use?",
+      "key": false,
+      "scene": "cta",
+      "start": 59.182,
+      "end": 59.462
+    },
+    {
+      "text": "Comment",
+      "key": true,
+      "scene": "cta",
+      "start": 59.782,
+      "end": 60.082
+    },
+    {
+      "text": "below,",
+      "key": false,
+      "scene": "cta",
+      "start": 60.082,
+      "end": 60.502
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "cta",
+      "start": 60.502,
+      "end": 60.902
+    },
+    {
+      "text": "follow",
+      "key": true,
+      "scene": "cta",
+      "start": 60.902,
+      "end": 61.162
+    },
+    {
+      "text": "for",
+      "key": false,
+      "scene": "cta",
+      "start": 61.162,
+      "end": 61.382
+    },
+    {
+      "text": "more.",
+      "key": false,
+      "scene": "cta",
+      "start": 61.382,
+      "end": 61.542
+    }
+  ]
+}

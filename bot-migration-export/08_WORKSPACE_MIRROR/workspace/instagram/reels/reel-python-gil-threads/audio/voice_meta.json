@@ -1,0 +1,29 @@
+{
+ "engine": "kokoro-onnx (Kokoro-82M v1.0)",
+ "voice": "af_heart",
+ "speed": 0.82,
+ "texts": [
+  "Your interviewer asks why four Python threads barely speed up a CPU job. What's blocking them?",
+  "The common wrong answer: ignore the lock, more threads means more cores working.",
+  "In standard CPython, one global interpreter lock lets only one thread run Python code at a time. So they take turns. On our test box, four threads took the same time as one.",
+  "The right answer: use processes for CPU work.",
+  "Each process gets its own interpreter and its own lock, so all four cores get busy. On the same box, that ran about three times faster. Threads still help waiting work, like network calls.",
+  "Cheat sheet: processes for CPU work, threads for waiting work, and the free threaded build only if your libraries support it. How would you answer?"
+ ],
+ "files": [
+  "scene_00.wav",
+  "scene_01.wav",
+  "scene_02.wav",
+  "scene_03.wav",
+  "scene_04.wav",
+  "scene_05.wav"
+ ],
+ "durations": [
+  6.59,
+  5.26,
+  13.4,
+  3.32,
+  13.8,
+  10.08
+ ]
+}

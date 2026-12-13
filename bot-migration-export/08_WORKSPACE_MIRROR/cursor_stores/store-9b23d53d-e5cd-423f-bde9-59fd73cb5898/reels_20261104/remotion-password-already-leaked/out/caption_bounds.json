@@ -1,0 +1,10 @@
+{
+ "pass": true,
+ "top_min_y": 335,
+ "bottom_max_y": 1589,
+ "worst_bottom_t": 8.8,
+ "worst_top_t": 5.4,
+ "frames": 399,
+ "thr": 14,
+ "grab": "/workspace/instagram/reels/remotion-password-already-leaked/out/caption_box_grab.png"
+}

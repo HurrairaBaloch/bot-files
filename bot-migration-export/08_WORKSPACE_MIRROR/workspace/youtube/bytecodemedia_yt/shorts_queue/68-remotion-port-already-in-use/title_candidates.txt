@@ -1,0 +1,4 @@
+90 | Port Already in Use? Find What's Holding It in 1 Command | search phrase "port already in use" first, curiosity question, number; honest: one ss command finds the holder
+87 | Address Already in Use? Don't Reboot, Run This | exact error text + the on-screen hook line, but "Run This" is vaguer
+85 | Port 80 Already in Use? One Linux Command Finds It | adds Linux keyword, but port 80 narrows it for people hitting 3000/8080
+80 | ss -ltnp Explained: Who Is Holding Your Port? | command keyword, narrower audience

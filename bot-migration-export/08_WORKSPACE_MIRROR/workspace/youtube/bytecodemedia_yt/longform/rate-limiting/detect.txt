@@ -1,0 +1,1 @@
+lavfi.freezedetect.freeze_start: 272.066667 (end CTA hold, inside end-screen window)

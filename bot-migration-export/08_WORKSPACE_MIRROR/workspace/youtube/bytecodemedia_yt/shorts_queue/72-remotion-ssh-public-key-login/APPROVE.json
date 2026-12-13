@@ -1,0 +1,84 @@
+{
+  "verdict": "APPROVE",
+  "decision": "APPROVE",
+  "score": 88,
+  "sha256": "9ce2137c4280c0527d2c6156ce98d96dd84596c7e5569f46cfa054cfd69ee76f",
+  "file": "72-remotion-ssh-public-key-login/reel.mp4",
+  "slot": "yt_short 2026-11-09 11:00 PKT",
+  "formatId": "terminal",
+  "themeId": "network-teal",
+  "reviewer": "tech expert",
+  "reviewed_at": "2026-11-07 13:25 PKT",
+  "revision": 2,
+  "supersedes": {
+    "file": "REVIEW_TECH_EXPERT.json",
+    "rev1_sha256": "657f9b004c8c188958c3d85dd1bc4846d97906711d1531872886f2106fe3364a",
+    "rev1_decision": "REVISE",
+    "rev1_score": 78
+  },
+  "checks": {
+    "sha_verified": true,
+    "sha_root_and_out_match": true,
+    "fps": "60/1, 1080x1920, 2440 frames, video 40.667s (container 40.70s), AAC 48kHz",
+    "icon_tile_banned": "pass — no Cover.tsx centered icon-tile hero",
+    "format_match": "pass — F3 terminal: full-bleed dark stage, dense window with payoff, prefilled ssh ada@prod, first debug line, and three step bars on frame 0",
+    "same_day_pair": "pass — terminal + #73 quiz",
+    "frame0_180px": "pass — '0 passwords sent', 'Public-key login sends no password', ssh ada@prod, and the three SIGN / SEND / VERIFY steps all read at 180px",
+    "frame0_not_black": "pass — frames at 0.0s, 0.4s and 0.8s are fully populated (caption + terminal + steps). blackdetect 35.133–35.950s (0.817s) is the dark-theme springwords beat; caption 'Private key stays home' and 'Keys' remain visible — not a blank opening",
+    "max_hold": "0.98s official crop=1080:1350:0:285,scale=360,mpdecimate=hi=64*12:lo=64*5:frac=0.33 (max gap 30.383→31.367). Holds PASS.",
+    "top_caption": "pass — 'Public-key login sends no password' (5 words) is one line; later captions 'Sign session data with your key', 'Only a signature crosses', 'Password auth still sends it', 'Private key stays home' are full phrases on one line with the spoken key term lit (no lone Sign/Only)",
+    "captions_when_spoken": "pass — key terms lit; spoken chips at ~0:25 sit below '0 passwords sent' and no longer cover the LAPTOP→PROD diagram",
+    "safe_area": "pass — no mid-word wrap; no diagram/chip overlap; checklist 'Sign session data + session / id' wraps on a word boundary, not mid-word",
+    "motion_shows_concept": "pass — debug1 Offering/accepts, laptop signs session data + session id, signature crosses (password labeled under the arrow), compare types password vs signature + RFC 4252 section 7",
+    "end_card": "pass — animated ByteCode logo + SUBSCRIBE (~39.3s) → SUBSCRIBED (~40.0s)",
+    "facts": "pass — voice, captions.srt, transcript, onscreen, description.txt and pinned_comment.txt say the laptop signs session data including the session identifier. No 'server sends a challenge' / 'Type ssh, get a challenge' / 'Client signs a challenge' on those surfaces. RFC 4252 publickey, authorized_keys, private key never sent, password auth still sends the password over the encrypted tunnel: correct.",
+    "description": "pass — no IG/FB Follow line; Subscribe + Related j757KujtgXM present; challenge wording removed",
+    "related": "pass — j757KujtgXM for now; switch to SSH long after it is Public Nov 9 18:00 PKT",
+    "challenge_wording": "gone from voice / captions.srt / transcript / script.json / onscreen.json / description.txt / pinned_comment.txt / evidence/words.json. Remaining hit: stale out/caption_seo.txt (rev1 copy) — do not paste at upload. evidence/primary_sources.md correctly notes there is no separate server-sent challenge."
+  },
+  "rev1_fixes": [
+    {
+      "at": "0:00 caption wrap",
+      "status": "fixed",
+      "note": "Now 'Public-key login sends no password' on one line."
+    },
+    {
+      "at": "0:00 sparse floating terminal",
+      "status": "fixed",
+      "note": "Full-bleed dark terminal, dense with payoff + command + debug1 + three step bars; readable at 180px."
+    },
+    {
+      "at": "challenge wording",
+      "status": "fixed",
+      "note": "Production voice/captions/description/pinned use session data + session identifier. Checklist: 'Sign session data + session id'."
+    },
+    {
+      "at": "0:10 Sign / 0:17 Only lone words",
+      "status": "fixed",
+      "note": "Full phrases appear immediately; key terms ('session', 'signature', 'sends', 'stays') are lit."
+    },
+    {
+      "at": "0:19–0:22 chips overlap diagram",
+      "status": "fixed",
+      "note": "At ~0:25 chips sit under '0 passwords sent'; diagram labels stay readable."
+    },
+    {
+      "at": "0:23–0:29 mid-word wrap",
+      "status": "fixed",
+      "note": "Compare reads 'password auth: password' / 'publickey auth: signature' / 'RFC 4252, section 7' with no split words."
+    },
+    {
+      "at": "packet diagram password strike (soft)",
+      "status": "addressed",
+      "note": "Gray 'password' label now sits under the signature arrow plus a large '0 passwords sent'. Contrast is low (same family as the SSH long-video minor note)."
+    }
+  ],
+  "minor_notes_no_reupload_needed": [
+    "Do not paste out/caption_seo.txt at upload — it is stale rev1 SEO and still says 'The server sends a challenge…'. Use description.txt (clean).",
+    "Password label under the ~0:22 signature arrow is dim gray; readable if you look for it, but lower contrast than the rest of the diagram.",
+    "Checklist item 1 wraps 'session' / 'id' at a word boundary inside the card — not a mid-word break.",
+    "Brief compare→checklist dissolve around 0:33 stacks both scenes for a fraction of a second.",
+    "After the hook, the three step bars leave and the terminal interior is emptier; frame 0 (the 180px test) stays dense."
+  ],
+  "notes": "APPROVE 88. SHA verified 9ce2137c4280c0527d2c6156ce98d96dd84596c7e5569f46cfa054cfd69ee76f on both reel.mp4 and out/reel.mp4. 60fps 1080x1920, 40.667s video. All seven rev1 REVIEW_TECH_EXPERT fixes landed. Official hold 0.98s PASS. Frame 0/0.4/0.8s are content-dense, not the blackdetect interval. Distinct from same-day #73 quiz at 180px. Slot yt_short 2026-11-09 11:00 PKT."
+}

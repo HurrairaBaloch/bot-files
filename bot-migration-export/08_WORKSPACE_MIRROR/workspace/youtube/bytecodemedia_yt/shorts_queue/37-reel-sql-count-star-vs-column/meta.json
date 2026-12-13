@@ -1,0 +1,29 @@
+{
+  "slug": "reel-sql-count-star-vs-column",
+  "source_path": "/workspace/instagram/reels/reel-sql-count-star-vs-column/out",
+  "title": "SQL COUNT(*) vs COUNT(column): Why Your Count Is Wrong",
+  "description": "SQL interview question #19: why does COUNT(*) say 5 but COUNT(email) say 3 on the same table?\nCOUNT(*) counts every row, even when a column is empty. COUNT(column) counts only non-NULL values, so the 2 rows with a NULL email are skipped. Fix: count users with COUNT(*), and COUNT(*) - COUNT(email) gives the 2 missing emails.\nCode from the video (SQLite, 5 users, 2 NULL emails): COUNT(*) returns 5; COUNT(email) returns 3.\n\nSpeed up slow SQL queries with an index: https://youtu.be/sdnCkl7NwlM\n\nFollow ByteCode Media:\nInstagram: https://www.instagram.com/bytecodemedia/\nFacebook: https://www.facebook.com/profile.php?id=61594163806336\nSubscribe: https://www.youtube.com/@bytecodemedia?sub_confirmation=1\n\n#shorts #coding #programming #developer #softwareengineer #tech\n\nOne word in the comments: star or column?\n",
+  "tags": [
+    "sql count",
+    "count star vs count column",
+    "sql count null",
+    "sql interview questions",
+    "sql interview questions and answers",
+    "sql tutorial for beginners",
+    "sql count function",
+    "count(*) vs count(column)",
+    "sql null values",
+    "mysql count",
+    "postgresql count",
+    "database interview questions",
+    "learn sql",
+    "coding interview",
+    "software engineer"
+  ],
+  "related_video": "sdnCkl7NwlM",
+  "made_for_kids": false,
+  "hashtags": "#shorts #coding #programming #developer #softwareengineer #tech",
+  "sha256": "b5f7ad7dcd9f71259d7b3a9d7261ff156c4fe7d679b73299e67b91bf3798a3ef",
+  "youtube_url": "https://youtube.com/shorts/byYhKrsHvPE",
+  "note": "meta.json backfilled 2026-10-20 14:25 PKT by the Shorts routine so queue_tool tracks the already-uploaded #37 (scheduled 15:00 PKT per docs/upload_log.md)."
+}

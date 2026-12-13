@@ -1,0 +1,60 @@
+{
+  "decision": "REVISE",
+  "score": 76,
+  "sha256": "1dad2c2f5d76e8e4333aedacc523484f2d1ef28836bc0c1a9acad210f853e31f",
+  "file": "73-remotion-json-vs-jsonl/reel.mp4",
+  "slot": "yt_short 2026-11-09 15:00 PKT",
+  "formatId": "quiz",
+  "themeId": "db-green",
+  "reviewer": "tech expert",
+  "reviewed_at": "2026-11-07 13:15 PKT",
+  "checks": {
+    "sha_verified": true,
+    "fps": "60/1, 1080x1920, 35.70s",
+    "icon_tile_banned": "pass \u2014 no Cover.tsx centered icon-tile hero",
+    "format_match": "partial \u2014 unanswered A/B quiz hook matches F5; extra wrapping top caption and a leftover floating 'streams' word are not in the F5 sample",
+    "same_day_pair": "pass \u2014 quiz + #72 terminal (not editor+terminal)",
+    "frame0_180px": "question and A/B bars readable and distinct from #72; caption wraps; orange 'streams' still visible as a third element",
+    "max_hold": "1.92s official crop=1080:1350:0:285,scale=360,mpdecimate=hi=64*12:lo=64*5:frac=0.33 starting ~31.88s (pack claimed 3.75s from 29.75s \u2014 not reproduced). Holds PASS.",
+    "top_caption": "FAIL \u2014 'Which format streams rows?' wraps to 2 lines on frame 0; 'Fine-tunes prefer JSONL rows' also wraps ~0:28",
+    "captions_when_spoken": "pass, key terms lit",
+    "motion_shows_concept": "FAIL in the body \u2014 JSONL demo wraps each object onto two lines (contradicts the lesson); queue cards overlap and clip",
+    "end_card": "pass \u2014 logo at ~0:34, then SUBSCRIBE \u2192 SUBSCRIBED",
+    "facts": "pass \u2014 JSONL = NDJSON = one JSON object per line (newline-delimited); a JSON array is typically loaded as a whole; stream / append / skip a bad line are real JSONL advantages; common shape for fine-tune/eval dumps. Optional precision: JSON Lines allows any JSON value, not only objects.",
+    "description": "pass \u2014 no IG/FB Follow line; Related 52Esovl-QW4",
+    "related": "pass \u2014 52Esovl-QW4 How ChatGPT Actually Works; playlist AI for Developers: LLMs, RAG & Agents"
+  },
+  "fixes": [
+    {
+      "at": "0:00 frame 0",
+      "issue": "Top caption 'Which format streams rows?' (4 words) wraps to two lines (y 347-395 and 434-468). Same one-line rule as #71 rev1.",
+      "fix": "Fit the hook caption on a single 4\u20137 word line, e.g. a shorter phrasing that still asks which format streams."
+    },
+    {
+      "at": "0:00\u20130:16 quiz body",
+      "issue": "A leftover orange word 'streams' floats between the command bar and the A/B answers for the whole quiz, including after the caption has changed to 'Whole array must load' and during the reveal. Not in the F5 sample; it reads as a stuck graphic.",
+      "fix": "Use the accent only inside the top caption (light the spoken word). Do not leave a separate floating accent word on the quiz."
+    },
+    {
+      "at": "0:13 reveal",
+      "issue": "Top caption word-builds, so the reveal frame shows a lone giant word 'One' while A is struck and B gets YES.",
+      "fix": "Show the full caption 'One object per line' as soon as that phrase starts, and light 'per'."
+    },
+    {
+      "at": "0:16\u20130:19 typing `head -n 2 train.jsonl`",
+      "issue": "Each sample line wraps mid-word ('use' / 'r') so each JSON object occupies two lines. That visually contradicts 'one object per line' \u2014 the point of the Short.",
+      "fix": "Use shorter valid JSONL rows that fit one object on one line in the window, e.g. {\"prompt\":\"...\"} or a truncated {\"messages\":[...]} so no word splits and each row is visually one line."
+    },
+    {
+      "at": "0:19\u20130:21 JSONL line queue",
+      "issue": "Queue cards overlap and clip. Text piles up as 'prompt{\"'prompt\":' and 'stream \u2192' collides with the third card. Unreadable; not Cloud X Berry quality.",
+      "fix": "Rebuild the queue so each card is a short, fully visible JSONL line with no overlap, or replace this beat with a clean vertical list of three one-line objects plus a stream arrow."
+    },
+    {
+      "at": "0:28",
+      "issue": "Top caption 'Fine-tunes prefer JSONL rows' wraps to two lines.",
+      "fix": "Keep it to one 4\u20137 word line (e.g. 'Fine-tunes prefer JSONL')."
+    }
+  ],
+  "notes": "REVISE 76. SHA verified 1dad2c2f5d76e8e4333aedacc523484f2d1ef28836bc0c1a9acad210f853e31f. 60fps 1080x1920 35.70s. Official hold scan max gap 1.92s (pack's 3.75s @29.75s not reproduced) \u2014 holds PASS. Format is quiz, unanswered on frame 0, distinct from same-day #72 terminal at 180px. Facts check out (JSONL/NDJSON = one JSON object per line; array typically must load as a whole; stream/append/skip-bad-line). End card, no IG/FB Follow, Related 52Esovl-QW4 all OK. Required fixes: (1) 0:00 top caption 'Which format streams rows?' wraps to 2 lines. (2) Floating leftover 'streams' sits between the command and A/B for the whole quiz. (3) ~0:13 reveal top caption is a lone word 'One'. (4) ~0:16\u20130:19 head -n 2 output wraps mid-word ('use/r') so each object looks like two lines \u2014 contradicts the lesson. (5) ~0:19\u20130:21 queue cards overlap and clip (unreadable). (6) ~0:28 'Fine-tunes prefer JSONL rows' also wraps. Soft: unanswered quiz is held ~13s (F5 says hold for a beat; consider striking A when the voice explains the array must load ~0:09). Optional precision: JSON Lines allows any JSON value, not only objects; 'object' is fine for fine-tune rows."
+}

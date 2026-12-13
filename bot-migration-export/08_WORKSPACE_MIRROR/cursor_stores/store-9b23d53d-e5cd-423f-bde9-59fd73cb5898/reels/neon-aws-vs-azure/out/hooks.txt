@@ -1,0 +1,6 @@
+5 scored hook variants (score /100: problem-first, concrete output at 0s, <=10 words, curiosity, beginner-relatable for FB)
+1. [specific problem callout] "This cloud command failed over one word." + frame0 terminal $ aws vm create -> Found invalid choice 'vm' + "vm" IS AN AZURE WORD — 87  <- PICKED (7 words)
+2. [debate] "AWS or Azure? Pick wrong and nothing works... or does it?" — 78
+3. [curiosity gap] "Same server, two names. Which do you learn first?" — 77
+4. [negative contrast] "You don't need both clouds. You need one." — 70
+5. [title-only] "AWS vs Azure for beginners." — 55 (no broken output)

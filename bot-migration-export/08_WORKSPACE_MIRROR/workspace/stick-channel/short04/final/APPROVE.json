@@ -1,0 +1,15 @@
+{
+  "file": "/workspace/stick-channel/short04/final/mindstick_short04_closer_than_it_looks.mp4",
+  "sha256": "ffba5bc3b7083a1a500200c9594c816789cc429cb0e95878b3949ebe1b8dab3c",
+  "score": 89,
+  "decision": "approve",
+  "reviewer": "tech expert",
+  "approved_at": "2026-11-30T01:42:31+05:00",
+  "platform": "youtube",
+  "channel": "MindStick Animated (@mindstickanimated)",
+  "title": "The Top Is Closer Than It Looks #shorts",
+  "post_window": "2026-11-30 12:00 PM PKT",
+  "requires": "Waqas's own go-ahead in stick Channel chat",
+  "notes": "Post as-is; any rebuild needs a new review. No custom thumbnail or pinned comment (phone verification pending). Visual review called 0:37–end static; frame check and freezedetect disagree: no hold ≥ 1.5s, last freeze ends at 48.533s, then a real camera ease 49.50–49.97. Character is relatively still during the recap, which is a nit only. Future builds: keep holds under 1.5s; give the figure a little idle motion during recap; tone down the gold light leak during the climb so the door stays a surprise; keep a number/unit or repeated gold word consistent (second STEP. in STEP AFTER STEP. stayed white).",
+  "qc": "/workspace/qc_mindstick_short04/QC_NOTES.md"
+}

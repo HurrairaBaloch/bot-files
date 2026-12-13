@@ -1,0 +1,13 @@
+Java interview question #8: why does a == b print false for two Strings with the same text, while a.equals(b) prints true?
+In Java string comparison, == checks object identity (is it the same object?). new String("hi") creates a new object each time, so == is false. equals() compares the characters, so use it to compare string content. (String literals can share one pooled object, which is why == sometimes seems to work.)
+Code from the video (Java 17): a == b prints false, a.equals(b) prints true.
+
+System design mistakes that fail interviews: https://youtu.be/0YzZpwNnViw
+
+Follow ByteCode Media:
+Instagram: https://www.instagram.com/bytecodemedia/
+Facebook: https://www.facebook.com/profile.php?id=61594163806336
+
+#shorts #coding #programming #developer #softwareengineer #tech
+
+One word in the comments: identity or content?

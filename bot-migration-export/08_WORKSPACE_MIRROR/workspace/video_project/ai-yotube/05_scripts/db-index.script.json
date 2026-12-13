@@ -1,0 +1,64 @@
+{
+  "id": "db-index",
+  "title": "How a Database Index Works",
+  "category": "HOW IT WORKS",
+  "short": "INDEX",
+  "theme": "cyan",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "gap_s": 0.25,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Interviewer asked how to find *one row* in *100 million*, in *27 steps*.",
+      "speak": "Interviewer asked how to find one row in 100 million, in 27 steps."
+    },
+    {
+      "id": "problem",
+      "text": "A table can hold *100 million* rows. Read them *one by one*, and you may scan *millions* just to find one. That is far too *slow*."
+    },
+    {
+      "id": "question",
+      "text": "So how does an *index* find one row in about *27 steps*? Let's build it."
+    },
+    {
+      "id": "step1",
+      "text": "Step one. Think of a *book's index*. You don't read every *page* to find a word. You open the index, then *jump* to the right page. A database index does the same for *rows*."
+    },
+    {
+      "id": "step2",
+      "text": "Step two. The index keeps keys in *sorted* order. To find your value, it looks in the *middle*. If your key is smaller, it drops the *right half*. If it's bigger, it drops the left. Each step cuts the work in *half*."
+    },
+    {
+      "id": "step3",
+      "text": "Step three. Start with *100 million* keys. Cut in half, again and again. After about *27 steps*, only *one* key is left. That is *binary search*. And each of those keys *points* to a real row in the table."
+    },
+    {
+      "id": "twist",
+      "text": "But wait. If each of those *27 steps* reads from the *disk*, you still wait *27 times*."
+    },
+    {
+      "id": "step4",
+      "text": "Step four. A real index is often a *B-tree*. Each *page* holds many keys, so one read jumps a long way. That is often *3 or 4* page reads. And that's how you find *one row* in *100 million*.",
+      "speak": "Step four. A real index is often a B tree. Each page holds many keys, so one read jumps a long way. That is often 3 or 4 page reads. And that's how you find one row in 100 million."
+    },
+    {
+      "id": "save",
+      "text": "*Save* this for your next *interview*."
+    },
+    {
+      "id": "recap",
+      "text": "So, an index works like a *book's index*, it stays *sorted* and cuts the search in *half*, it *points* to the real row, and a *B-tree* keeps many keys on each page. Four steps, and that's a database index.",
+      "speak": "So, an index works like a book's index, it stays sorted and cuts the search in half, it points to the real row, and a B tree keeps many keys on each page. Four steps, and that's a database index."
+    },
+    {
+      "id": "edge",
+      "text": "Now the edge case. What if you search a column that has *no index*? *Comment* how you'd fix it."
+    },
+    {
+      "id": "cta",
+      "text": "Could you explain a *database index* in an interview? *Comment* below, and *follow* for more."
+    }
+  ]
+}

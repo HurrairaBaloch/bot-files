@@ -1,0 +1,10 @@
+{
+ "pass": true,
+ "top_min_y": 332,
+ "bottom_max_y": 1596,
+ "worst_bottom_t": 0.1,
+ "worst_top_t": 43.5,
+ "frames": 501,
+ "thr": 14,
+ "grab": "/workspace/instagram/reels/remotion-uuid-vs-autoincrement/out/caption_box_grab.png"
+}

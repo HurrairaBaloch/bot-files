@@ -1,0 +1,14 @@
+{
+  "file": "/workspace/stick-channel/short06/final/mindstick_short06_youre_not_broken.mp4",
+  "sha256": "7bbc280a60e368cc0948c2a42adbefe3e026fb699c9e81873f0e21cbcb1e598b",
+  "score": 86,
+  "decision": "approve",
+  "reviewer": "tech expert",
+  "approved_at": "2026-12-04T14:28:00+05:00",
+  "platform": "youtube",
+  "channel": "MindStick Animated (@mindstickanimated)",
+  "title": "You're Not Broken, Mend It in Gold #shorts",
+  "post_window": "now, after Waqas's go-ahead in stick Channel's chat (Waqas 2026-12-04 14:11 PKT asked to post the stick channel short)",
+  "notes": "Post as-is; any rebuild needs a new review. Title and thumbnail are final and must never change after posting. Tech QC full pass (no hold >=1.5s, -13.9 LUFS, -4.2 dBTP, safe zones clean). Visual 65 was driven by a false 'static 0:27-0:44' claim, disproved: freezedetect n=0.001 d=1 from 26s finds none, and frames show pose, beam and caption changes. Future builds: open on action within 1s (not a slow walk-in), shorten the kneeling back leg, bend/ease arms when reaching, add more character motion in the last 15s, gold the key word consistently (CRACKS in 'ONE POT. FIVE CRACKS.'), and avoid back-to-back ~1s holds (31.5-33.3s).",
+  "qc": "/workspace/qc_mindstick_short06/QC_NOTES.md"
+}

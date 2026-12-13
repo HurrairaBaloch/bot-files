@@ -1,0 +1,34 @@
+{
+ "duration_35_55": {
+  "pass": true,
+  "info": "47.1s"
+ },
+ "first_frame_check": {
+  "pass": true,
+  "info": "tech=['GitHub', 'CI/CD'] broken_output=\"browser CI run: build PASS, test FAIL (red), deploy SKIP + 'AssertionError: 20 != 10' (red) + DEPLOY BLOCKED tile\" lit=19.2% (manifest+pixels; no OCR on box)"
+ },
+ "tech_spelling": {
+  "pass": true,
+  "info": "clean"
+ },
+ "empty_frame_check": {
+  "pass": true,
+  "info": "samples=94 min_lit=2.10% empty_at=[]"
+ },
+ "early_payoff_6s": {
+  "pass": true,
+  "info": "payoff 'DEPLOY BLOCKED tile shakes red under the failed CI run (test FAIL, AssertionError: 20 != 10) visible from frame 0' at 1.5s"
+ },
+ "spoken_hook_problem_first": {
+  "pass": true,
+  "info": "first spoken sentence='A red X just stopped your code from going live.' words=10 title_only=False (title goes on the tile; speak the broken result first, <=10 words)"
+ },
+ "viral_ok": {
+  "pass": true,
+  "info": "viral_checks.check_caption: clean (5 pool hashtags, 1 CTA, caps/hype ok)"
+ },
+ "qa_pass": {
+  "pass": true,
+  "info": "-14.7 LUFS, TP -1.5 dBFS, freezes>=2s=0, black>=0.5s=0"
+ }
+}

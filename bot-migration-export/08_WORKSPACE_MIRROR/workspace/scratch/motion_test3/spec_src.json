@@ -1,0 +1,180 @@
+{
+ "themeId": "hardware-copper",
+ "staticCam": true,
+ "hook": {
+  "big": [
+   ""
+  ],
+  "win": {
+   "title": "",
+   "lines": []
+  },
+  "out": -5,
+  "back": 9999,
+  "shake": 9999
+ },
+ "titles": [
+  [
+   0,
+   "",
+   ""
+  ]
+ ],
+ "cam": [
+  [
+   0,
+   450,
+   500,
+   1
+  ]
+ ],
+ "nodes": [],
+ "arrows": [],
+ "fitEnd": false,
+ "topCaptions": [
+  [
+   0,
+   "Why is this SQL *so slow*?"
+  ],
+  [
+   "@Without help",
+   "It reads *every* single row"
+  ],
+  [
+   "@An index",
+   "An *index* is a tree"
+  ],
+  [
+   "@One line",
+   "One line adds the *index*"
+  ],
+  [
+   "@Then add",
+   "Then put a *cache* in front"
+  ],
+  [
+   "@That turns",
+   "Five seconds to *2 ms*"
+  ],
+  [
+   "@So remember",
+   "*Index* it, then *cache* it"
+  ]
+ ],
+ "blocks": [
+  {
+   "type": "strike",
+   "at": -0.6,
+   "wrong": "Buy a bigger server",
+   "right": "Add an index",
+   "icon": "Server",
+   "swapAt": "@Why?",
+   "note": "SQL query: 5.0 s",
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "dots",
+   "at": "@Without help",
+   "count": 100,
+   "cols": 10,
+   "hi": 100,
+   "hiLabel": "rows scanned",
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "code",
+   "at": "@One line",
+   "title": "schema.sql",
+   "key": 0,
+   "hlAt": 0.4,
+   "swapAt": "@Create an",
+   "bad": [
+    "-- no index",
+    "SELECT * FROM users",
+    "WHERE email = ?"
+   ],
+   "good": [
+    "CREATE INDEX idx_email",
+    "ON users(email);",
+    "-- now a tree lookup"
+   ],
+   "badOut": "> full scan: 5.0 s",
+   "goodOut": "> index seek: 3 hops",
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "checklist",
+   "at": "@So remember",
+   "step": 1.9,
+   "items": [
+    "Index what you search",
+    "Cache what you read"
+   ],
+   "counterLabel": "RULES",
+   "top": 515,
+   "height": 950
+  }
+ ],
+ "motions": [
+  {
+   "type": "tree",
+   "at": "@An index",
+   "levels": [
+    [
+     "root"
+    ],
+    [
+     "A-M",
+     "N-Z"
+    ],
+    [
+     "A-F",
+     "G-M",
+     "N-S",
+     "T-Z"
+    ]
+   ],
+   "step": 1.1,
+   "label": "3 hops to your row",
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "cache",
+   "at": "@Then add",
+   "reqs": [
+    {
+     "key": "id7",
+     "hit": false,
+     "at": "@misses"
+    },
+    {
+     "key": "id7",
+     "hit": true,
+     "at": "@next one"
+    }
+   ],
+   "app": "App",
+   "cache": "Cache",
+   "db": "Database",
+   "hitMs": "2 ms",
+   "missMs": "5 s",
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "counter",
+   "at": "@That turns",
+   "value": 2,
+   "from": 5000,
+   "suffix": " ms",
+   "label": "per request",
+   "dur": 1.6,
+   "top": 515,
+   "height": 950
+  }
+ ]
+}

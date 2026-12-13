@@ -1,0 +1,14 @@
+Port already in use? "Address already in use" (EADDRINUSE) means another program is already listening on that port. Don't reboot the server: one Linux command shows who is holding it.
+sudo ss -ltnp 'sport = :80'
+-l listening sockets, -t TCP, -n numeric ports, -p the process that owns the socket.
+Why sudo? Without root, ss only shows processes you own. Other users' processes stay hidden.
+Found apache2 on port 80? Stop it with sudo systemctl stop apache2, or run your app on another port (like 8080). No ss? sudo lsof -i :80 does the same job.
+Source: https://man7.org/linux/man-pages/man8/ss.8.html
+
+Watch next: Linux Folders Finally Make Sense: What /etc, /bin, /home and /var Actually Hold: https://youtu.be/jYN2qNkGYO0
+
+Subscribe: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+#shorts #coding #programming #developer #softwareengineer #tech
+
+Ever hit this? Yes or no? Comment one word.

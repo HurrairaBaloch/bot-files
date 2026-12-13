@@ -1,0 +1,14 @@
+{
+  "video": "/workspace/video_project/out/ig_reel_2026-12-06.mp4",
+  "sha256": "aaa366cacbdf14cc4981904d4858d41e3ff03917ea38b4fce8305f33bcd6ed01",
+  "topic": "How garbage collection works",
+  "score": 87,
+  "decision": "approve",
+  "reviewer": "tech expert",
+  "reviewed_at": "2026-12-05T18:30:00+05:00",
+  "platforms": ["instagram"],
+  "window": "2026-12-06 10:30 PKT sharp (start prep ~10:00)",
+  "youtube_short_repost": "do not hand to ByteCode YouTube; Instagram only",
+  "facebook": "do not post",
+  "notes": "Post as-is at 10:30 PKT. Any rebuild voids this approval. Lean QC (usage-saving): sha match, 108.0s 1080x1920 30fps, -14.0 LUFS, -1.8 dBTP, no freeze/black flagged; contact sheet and cover reviewed: clear mint theme, steps readable, safe zones fine. Future nits: caption chunk 'Sweep Any object' has wrong caps; keep '<1 ms' tied to modern collectors like ZGC; fill the empty lower half of the 'Save this' card."
+}

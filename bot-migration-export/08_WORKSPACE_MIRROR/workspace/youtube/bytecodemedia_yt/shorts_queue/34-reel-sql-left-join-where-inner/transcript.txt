@@ -1,0 +1,9 @@
+[hook] 0.00-3.51s  Your left join returns 1 row instead of 3.
+[demo] 3.51-9.07s  Why did the where clause delete your users? Run it, and only Ana comes back.
+[analogy] 9.07-16.30s  Think of a class roster matched to homework. Keep only done rows, and kids with no homework vanish.
+[how1] 16.30-22.54s  The left join keeps everyone first. Users with no matching paid order get nulls.
+[how2] 22.54-29.87s  Then where checks each row. Null equals paid is never true, so those rows drop, like an inner join.
+[fix] 29.87-37.65s  The fix: move the filter into the on clause. Now all 3 users stay, with nulls where nothing matched.
+[summary] 37.65-43.39s  Filter in where, and unmatched rows disappear. Filter in on, and they stay.
+[cta] 43.39-50.57s  Tag the teammate whose report is missing customers. Which clause gets the filter: where, or on?
+[loop] 50.57-53.26s  Still filtering your left join in where?

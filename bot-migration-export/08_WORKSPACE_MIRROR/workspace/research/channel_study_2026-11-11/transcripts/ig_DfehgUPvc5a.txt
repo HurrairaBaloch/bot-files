@@ -1,0 +1,28 @@
+[  0.00–  2.48] Let's build an AI data center.
+[  2.48–  8.88] Inside a vast hall with a massive supply of power and water, rows of steel racks are installed,
+[  8.88– 11.76] each one fed by power cables running overhead.
+[ 11.76– 16.88] Into those racks go the servers, packed with GPUs, the chips that power AI,
+[ 16.88– 22.40] each with its own high bandwidth memory running quadrillions of calculations every second.
+[ 22.40– 27.04] Alongside them, CPUs run the system and keep the GPUs fed with work.
+[ 27.04– 30.88] The biggest AI models train on thousands of GPUs together.
+[ 30.88– 34.96] So NVLink switches tie GPUs together at extreme speed.
+[ 34.96– 40.72] Inside each server or across an entire rack, every GPU gets its own network card.
+[ 40.72– 44.72] Optical transceivers turn its data into light that races through layers of
+[ 44.72– 51.20] InfiniBand or Ethernet switches until tens of thousands of GPUs work as one giant computer.
+[ 51.20– 57.60] To learn, they need data, streamed non-stop from ultra-fast NVMe storage on a network of its own.
+[ 57.60– 59.84] All that computing turns into heat.
+[ 59.84– 64.88] A single rack can put out over 100 kilowatts, far more than air can handle.
+[ 64.88– 69.36] So coolant distribution units pump liquid through cold plates on the hottest chips,
+[ 69.36– 73.20] air handlers cool to rest, and the heat flows out to cooling towers.
+[ 73.20– 77.20] And to reach the world, fiber optic cables from multiple internet providers
+[ 77.20– 81.28] enter through separate paths so no single cut can take us offline.
+[ 81.28– 83.20] Finally, we protect it all.
+[ 83.20– 86.96] Batteries and diesel generators keep everything running if the grid fails.
+[ 86.96– 92.08] Early smoke detection and fire suppression, fences, man traps, biometric doors,
+[ 92.08– 96.72] and a control room watching every watt, every degree, every drop of coolant,
+[ 96.72– 99.76] with a separate management network that reaches every machine,
+[ 99.76–101.84] even if the main network goes down.
+[101.84–105.76] Flip the switch. Power flows in. GPUs fire.
+[105.76–109.12] Heat flows out. And a model begins to learn.
+[109.12–111.04] That's an AI data center.
+[111.04–114.24] A factory that turns electricity into intelligence.

@@ -1,0 +1,21 @@
+[  0.00–  3.92] Five things to remember if you want to build reliable apps.
+[  3.92–  6.56] Number one is structuring your data.
+[  6.56– 10.24] Imagine someone cancels their subscription, but your app keeps charging them because their
+[ 10.24– 13.20] billing information and account status disagree.
+[ 13.20– 17.92] Make sure your database links users, subscriptions, and payments, and use transactions to keep
+[ 17.92– 20.44] related database changes together.
+[ 20.44– 23.04] Number two is working with APIs.
+[ 23.04– 27.84] If an API stops responding to your app's requests, does your whole app freeze?
+[ 27.84– 31.00] One unavailable service shouldn't take everything down.
+[ 31.00– 36.00] Set a timeout so requests don't wait forever, handle the error, and keep unaffected features
+[ 36.00– 37.00] working.
+[ 37.00– 39.08] Number three is access control.
+[ 39.08– 42.04] A login screen alone doesn't protect your data.
+[ 42.04– 46.84] If someone changes a document's ID in a request, can they open someone else's document?
+[ 46.84– 50.36] Your server must check permissions on every request.
+[ 50.36– 53.12] Hiding a button doesn't protect what's behind it.
+[ 53.12– 54.92] Number four is debugging.
+[ 54.92– 59.34] When a customer says it's not working, you need a specific explanation.
+[ 84.92– 86.40] with database changes.
+[ 86.40– 90.12] Putting the old code back won't necessarily restore the old data.
+[ 90.12– 92.88] Grab the checklist from the link in my bio and follow for more.

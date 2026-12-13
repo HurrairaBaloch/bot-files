@@ -1,0 +1,18 @@
+Message queues — Kafka & RabbitMQ — why you need one.
+
+Your checkout timed out — and the email never sent. Sync HTTP chains break under load.
+
+WHAT: A message queue sits between producers and consumers. Producers publish jobs/events; consumers process them asynchronously. Kafka and RabbitMQ are common tools for this pattern.
+
+HOW:
+• API receives order → puts message on the queue
+• Worker picks it up → email / charge / inventory
+• Producer does not wait
+• Retries + buffering absorb spikes
+
+Takeaway: queues decouple producers from consumers so spikes don't take down your API.
+
+Follow @bytecodemedia for more backend deep-dives.
+
+#messagequeues #kafka #backend #systemdesign #softwareengineer
+@bytecodemedia

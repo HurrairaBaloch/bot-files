@@ -1,0 +1,18 @@
+A 25-point login security checklist for developers. Run it before you ship any app with a sign-in.
+
+Passwords: hash with Argon2 or bcrypt, and use a unique random salt per user.
+Transport: HTTPS everywhere, and HSTS to block downgrades.
+Cookies: HttpOnly, Secure, and SameSite set to Lax or Strict.
+Sessions: rotate on login and expire idle sessions.
+Access: authorize every request on the server and check the user owns the record (IDOR).
+Data: parameterized queries, server-side input validation, and a least-privilege database user.
+Brute force: rate limit login attempts per IP and add backoff after failures. Keep login errors generic.
+Extras: CSRF tokens, MFA through an authenticator app, single-use reset tokens, secrets kept out of the repo and the client, rotation of leaked keys, a Content Security Policy, dependency audits, and logging failed logins without logging passwords.
+
+This isn't a pentest. It's a pre-ship checklist, so save it for your next launch.
+
+Watch next: JWT vs Session, and why logout is harder than it looks: https://youtu.be/j757KujtgXM
+
+Subscribe: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+#Shorts #websecurity #cybersecurity #programming #webdevelopment #coding

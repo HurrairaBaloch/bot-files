@@ -1,0 +1,15 @@
+{
+  "video": "/workspace/video_project/out/ig_reel_2026-12-05.mp4",
+  "sha256": "08805f440b5305c48ee5d3219e3947ac7161d0d3e1c9eae64aae2136d9ebffff",
+  "topic": "How JWT login works",
+  "score": 88,
+  "decision": "approve",
+  "reviewer": "tech expert",
+  "reviewed_at": "2026-12-04T18:30:00+05:00",
+  "platforms": ["instagram"],
+  "window": "2026-12-05 10:30 PKT (Waqas 2026-12-04 14:29 PKT: IG Reel daily at 10:30 on time)",
+  "youtube_short_repost": "do not hand to ByteCode YouTube; Instagram only",
+  "facebook": "do not post",
+  "qc": "/workspace/qc_ig_2026-12-05/QC_NOTES.md",
+  "notes": "Post as-is at 10:30 PKT. Any rebuild voids this approval and needs a new review. Tech: sha match, 114.0s, -14.0 LUFS, -1.8 dBTP, no black/silence, only freeze is the designed 3s end hold (111-114s). Safe zones clean (karaoke ends ~y1456, nothing below y1536). Banner pre-render check worked: SEALS DON'T MATCH/REJECTED/EXPIRED all match board state. Visual 90. Future fixes (no rebuild now): TTS says 'JWD' around 1:36, so spell it 'J W T' in the TTS text; 'user_4 2' spacing ~55s; end-card 'JWT login?' spacing looks tight; header/payload cards show typ/exp that the sample Base64url doesn't encode, so keep the decoded cards matching the token; say Base64url; countdown 15:00 shows ~1 frame; REJECTED stamp overlaps the SEALS DON'T MATCH banner ~1s; 0:00 ring stays next to NEW TOKEN VALID."
+}

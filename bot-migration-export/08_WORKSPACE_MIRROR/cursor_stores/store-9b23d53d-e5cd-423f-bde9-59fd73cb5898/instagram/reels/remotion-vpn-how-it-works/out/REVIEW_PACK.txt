@@ -1,0 +1,40 @@
+REVIEW PACK reels/remotion-vpn-how-it-works (fb_10:30 2026-11-01) style=remotion_smooth patterns 1080x1920 60fps, engine pipeline/remotion/engine (Oct 31 presentation rules)
+mp4: /workspace/instagram/reels/remotion-vpn-how-it-works/out/reel.mp4
+sha256: fa73b444e323eb670c33c32538cd839316b7d53bfdd043e8804e7f414af247b2
+duration: 42.7s (incl. 1.8s end card)  LUFS: -14.0 via final_audio, soft music bed marimba_bounce_100bpm
+voice: Kokoro af_heart speed 0.85   font: Inter   camera: static (staticCam, 0 pans)   theme: light periwinkle (#EEF3FF bg, #4F46E5 accent)
+gates: {"duration_35_55": {"pass": true, "info": "42.7s"}, "first_frame_check": {"pass": true, "info": "tech=['VPN'] broken_output=\"'Anonymous' card (red eye-off icon) struck out in red at ~1s -> 'Hidden IP'; 'Ads still know it's you'\" lit=99.0% (manifest+pixels; no OCR on box)"}, "tech_spelling": {"pass": true, "info": "clean"}, "empty_frame_check": {"pass": true, "info": "samples=85 min_lit=96.96% empty_at=[]"}, "early_payoff_6s": {"pass": true, "info": "payoff 'Anonymous struck out -> Hidden IP' at 1.6s"}, "spoken_hook_problem_first": {"pass": true, "info": "first spoken sentence='You turned on a VPN, and ads still know you.' words=10 title_only=False (title goes on the tile; speak the broken result first, <=10 words)"}, "safe_zone_4x5_icons": {"pass": true, "info": "max_outside_px=0 fail_frames=[] overlay=/workspace/instagram/reels/remotion-vpn-how-it-works/out/safe_zone_overlay.png"}, "end_card_logo_subscribe": {"pass": true, "info": "props.dur=40.87 video=42.70s end_card_grab=/workspace/instagram/reels/remotion-vpn-how-it-works/out/end_card.png (needs Remotion engine >=2026-10-30 safe build)"}}
+soft gates: {"soft_top_caption_4_7_words": true, "soft_no_camera_pan": true, "soft_arrow_flow_max_1": true, "soft_patterns_2_4": true}
+safe-zone grab: /workspace/instagram/reels/remotion-vpn-how-it-works/out/safe_zone_overlay.png
+end card grab: /workspace/instagram/reels/remotion-vpn-how-it-works/out/end_card.png
+review sheet: /workspace/instagram/reels/remotion-vpn-how-it-works/out/review_sheet.jpg   cover: /workspace/instagram/reels/remotion-vpn-how-it-works/out/cover.png
+key frames: /workspace/instagram/reels/remotion-vpn-how-it-works/out/key_0.0s.png  /workspace/instagram/reels/remotion-vpn-how-it-works/out/key_1.8s.png  /workspace/instagram/reels/remotion-vpn-how-it-works/out/key_11.0s.png  /workspace/instagram/reels/remotion-vpn-how-it-works/out/key_23.0s.png  /workspace/instagram/reels/remotion-vpn-how-it-works/out/key_31.0s.png
+YouTube link: https://youtu.be/EQ4_VQ7Ktyc (oEmbed 200 on 2026-10-31 19:33 PKT: "What Happens When You Type a URL? Finally Makes Sense", author ByteCode Media)
+Layout: Patterns: strike (Anonymous -> Hidden IP, frame 0; verdict strike Hides you -> Hides your IP loops back), equation (Your traffic + Encryption = VPN tunnel), table x2 (who sees what; key column highlighted), rail (4 things a VPN can't hide). No anonymity claims; says the VPN company can see where traffic goes.
+top captions: 0s Does a *VPN* hide you? | 6.76s What a VPN *really* does | 8.68s An *encrypted tunnel* to one server | 14.15s Who sees *what* now? | 21.03s What do *websites* see? | 26.56s What a VPN *can't* hide | 35.42s Hides your *IP*, not you
+script: You turned on a VPN, and ads still know you. Why? A VPN does not make you anonymous. Here is what it really does. It wraps your traffic in an encrypted tunnel, from your phone to the VPN server. Your Wi-Fi and internet provider see scrambled data going to one server, not the sites you visit. Websites see the VPN server's IP address, not your home IP address. But it can't hide your logins, your cookies, or your browser fingerprint. And the VPN company can see where your traffic goes. So a VPN hides your address, not you. That's why ads still know you.
+SOURCES (vendor/RFC docs only):
+- RFC 4301 Security Architecture for IP (IPsec), tunnel mode: https://www.rfc-editor.org/rfc/rfc4301
+- WireGuard protocol docs (encrypted IP packets over UDP between peers): https://www.wireguard.com/protocol/
+- Mozilla VPN, VPN vs web proxy (encrypted tunnel between device and provider; conceals IP): https://www.mozilla.org/en-US/products/vpn/resource-center/the-difference-between-a-vpn-and-a-web-proxy/
+- Mozilla blog, Do you need a VPN? (the VPN provider can still log your browsing): https://blog.mozilla.org/en/firefox/do-you-need-a-vpn/
+- Mozilla blog, digital fingerprint (fingerprinting works even with VPN + cookies cleared): https://blog.mozilla.org/en/firefox/privacy-security/this-is-your-digital-fingerprint/
+- Norton (Gen Digital), Can you be tracked with a VPN? (cookies, fingerprinting, logins still identify you): https://us.norton.com/blog/vpn/can-you-be-tracked-with-a-vpn
+
+CAPTION:
+You turned on a VPN, and ads still know it's you. Here's why. 🔒
+
+A VPN wraps your traffic in an encrypted tunnel from your device to the VPN server.
+Your Wi-Fi and internet provider see scrambled data going to one server.
+Websites see the VPN server's IP address, not yours.
+It can't hide your logins, cookies or browser fingerprint, and the VPN company can see where your traffic goes.
+
+Save this, and send it to a friend who thinks a VPN makes them invisible.
+
+Do you use a VPN? Comment one word.
+
+#vpn #cybersecurity #privacy #tech #internet
+
+Full deep dive on YouTube: https://youtu.be/EQ4_VQ7Ktyc
+
+APPROVE.json: not written (tech expert only). Not published.

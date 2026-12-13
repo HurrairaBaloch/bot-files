@@ -1,0 +1,3409 @@
+{
+"texts": [
+"Stop burning a full chat model on every yes or no inside your agents. Jev is TypeSafe's first System One model. You send a state and typed questions, and you get calibrated decisions back in one round trip.",
+"Chat models are built to write text for humans. Jev is built to decide for software. TypeSafe says end-to-end latency is about seventy to five hundred milliseconds, with probabilities and confidence on every answer.",
+"Jev is not a smaller chatbot. It is TypeSafe's flagship System One model. Ask choice, with up to two hundred fifty-five labelled options; score on an ordered scale; and noul, a zero to one yes-or-no. The name comes from Kahneman and Jevons.",
+"Why does this matter? TypeSafe claims Jev is far faster and cheaper than LLMs on classify and route tasks. Pricing is input tokens only; output is free. Official TypeSafe pricing is about four cents per million input tokens. And the fixed answer shape cannot make a type error.",
+"Every call has the same contract. Send a state\u2014a string or structured data\u2014plus a map of typed questions. Jev evaluates every question in parallel, then returns an answers map your app branches on. Adding questions barely changes latency.",
+"Here is a real-shaped support ticket from the official TypeSafe quickstart. The state is an angry Stripe connect message. Questions mix a choice for which team should handle it, and a noul asking if the message is urgent.",
+"The sample response resolves to model Jev one point thirteen. Under answers, department is a choice with the winning option, confidence, and a full probability map. isurgent is a noul between zero and one. Your code reads those fields directly\u2014no schema gymnastics.",
+"Setup uses official TypeSafe. Get early access, create a key in the console, and export TYPESAFEAPIKEY on the server. Then POST to api.typesafe.ai slash v one slash systemone. Keep the key out of the browser and out of git.",
+"Here is the first curl. Export TYPESAFEAPIKEY \u2014 that is A P I, not A P T. POST to api.typesafe.ai slash v one slash systemone with model jev-latest, a state, and typed questions. You get an answers object, not a paragraph of prose.",
+"Prefer a client? Install typesafe-sdk for Python. TypeSafeClient reads TYPESAFEAPIKEY and defaults to jev-latest. Pass state plus Choice and Noul questions into systemone, then read answers department choice and isurgent noul as normal attributes.",
+"If you already use LangChain, install langchain-typesafe and use TypeSafeClassifier. Pass state and questions to invoke, then read the nouls map. Same decision surface, wired into an agent node or middleware hook.",
+"Use case one: ticket routing. One choice question sends billing, bugs, or sales to the right queue. A noul can flag urgency, and confidence tells you when to auto-route versus ask a human.",
+"Use case two: guardrails for AI agents. LangChain documents AutoModeMiddleware, which uses Jev to inspect tool calls for risky actions before they execute. You want that check fast and typed, not another slow chat completion.",
+"Use case three: model routing. LangChain's ModelRouterMiddleware lets Jev pick a cheap model for simple lookups and a stronger model for high-stakes work. Keep frontier spend for the hard turns.",
+"Use case four: confidence gates. Choice and Score return confidence with every answer. TypeSafe's pattern is simple: auto-handle high-confidence decisions in code, and send only the uncertain cases to a human or a larger LLM.",
+"Know the limits. Jev does not generate text, so it will not draft the reply or rewrite your code. It complements an LLM; it does not replace one. TypeSafe documents sixty-four K tokens for state plus questions, and thirty-two K for state plus the longest question.",
+"Quick recap. Jev takes state and typed questions and returns decisions software can trust, with probabilities and confidence. Use it to route tickets, gate tool calls, pick models, and escalate only when unsure. Official path is api.typesafe.ai with TYPESAFEAPIKEY. Subscribe to ByteCode Media for more AI for developers."
+],
+"words": [
+[
+{
+"w": "Stop",
+"s": 0.0,
+"e": 0.34
+},
+{
+"w": "burning",
+"s": 0.34,
+"e": 0.68
+},
+{
+"w": "a",
+"s": 0.68,
+"e": 0.92
+},
+{
+"w": "full",
+"s": 0.92,
+"e": 1.14
+},
+{
+"w": "chat",
+"s": 1.14,
+"e": 1.38
+},
+{
+"w": "model",
+"s": 1.38,
+"e": 1.7
+},
+{
+"w": "on",
+"s": 1.7,
+"e": 1.94
+},
+{
+"w": "every",
+"s": 1.94,
+"e": 2.22
+},
+{
+"w": "yes",
+"s": 2.22,
+"e": 2.44
+},
+{
+"w": "or",
+"s": 2.44,
+"e": 2.7
+},
+{
+"w": "no",
+"s": 2.7,
+"e": 2.98
+},
+{
+"w": "inside",
+"s": 2.98,
+"e": 3.52
+},
+{
+"w": "your",
+"s": 3.52,
+"e": 3.76
+},
+{
+"w": "agents.",
+"s": 3.76,
+"e": 4.18
+},
+{
+"w": "Jev",
+"s": 5.08,
+"e": 5.18
+},
+{
+"w": "is",
+"s": 5.18,
+"e": 5.42
+},
+{
+"w": "TypeSafe's",
+"s": 5.42,
+"e": 6.1
+},
+{
+"w": "first",
+"s": 6.1,
+"e": 6.34
+},
+{
+"w": "System",
+"s": 6.34,
+"e": 6.72
+},
+{
+"w": "One",
+"s": 6.72,
+"e": 7.0
+},
+{
+"w": "model.",
+"s": 7.0,
+"e": 7.3
+},
+{
+"w": "You",
+"s": 7.92,
+"e": 8.0
+},
+{
+"w": "send",
+"s": 8.0,
+"e": 8.2
+},
+{
+"w": "a",
+"s": 8.2,
+"e": 8.32
+},
+{
+"w": "state",
+"s": 8.32,
+"e": 8.62
+},
+{
+"w": "and",
+"s": 8.62,
+"e": 8.82
+},
+{
+"w": "typed",
+"s": 8.82,
+"e": 9.08
+},
+{
+"w": "questions,",
+"s": 9.08,
+"e": 9.6
+},
+{
+"w": "and",
+"s": 10.1,
+"e": 10.26
+},
+{
+"w": "you",
+"s": 10.26,
+"e": 10.36
+},
+{
+"w": "get",
+"s": 10.36,
+"e": 10.54
+},
+{
+"w": "calibrated",
+"s": 10.54,
+"e": 11.02
+},
+{
+"w": "decisions",
+"s": 11.02,
+"e": 11.56
+},
+{
+"w": "back",
+"s": 11.56,
+"e": 12.0
+},
+{
+"w": "in",
+"s": 12.0,
+"e": 12.22
+},
+{
+"w": "one",
+"s": 12.22,
+"e": 12.48
+},
+{
+"w": "round",
+"s": 12.48,
+"e": 12.66
+},
+{
+"w": "trip.",
+"s": 12.66,
+"e": 12.92
+}
+],
+[
+{
+"w": "Chat",
+"s": 0.0,
+"e": 0.24
+},
+{
+"w": "models",
+"s": 0.24,
+"e": 0.58
+},
+{
+"w": "are",
+"s": 0.58,
+"e": 0.84
+},
+{
+"w": "built",
+"s": 0.84,
+"e": 1.04
+},
+{
+"w": "to",
+"s": 1.04,
+"e": 1.28
+},
+{
+"w": "write",
+"s": 1.28,
+"e": 1.46
+},
+{
+"w": "text",
+"s": 1.46,
+"e": 1.82
+},
+{
+"w": "for",
+"s": 1.82,
+"e": 2.08
+},
+{
+"w": "humans.",
+"s": 2.08,
+"e": 2.54
+},
+{
+"w": "Jev",
+"s": 3.4,
+"e": 3.48
+},
+{
+"w": "is",
+"s": 3.48,
+"e": 3.7
+},
+{
+"w": "built",
+"s": 3.7,
+"e": 3.92
+},
+{
+"w": "to",
+"s": 3.92,
+"e": 4.14
+},
+{
+"w": "decide",
+"s": 4.14,
+"e": 4.52
+},
+{
+"w": "for",
+"s": 4.52,
+"e": 4.76
+},
+{
+"w": "software.",
+"s": 4.76,
+"e": 5.28
+},
+{
+"w": "TypeSafe",
+"s": 6.16,
+"e": 6.633
+},
+{
+"w": "says",
+"s": 6.633,
+"e": 6.869
+},
+{
+"w": "end-to-end",
+"s": 6.869,
+"e": 7.46
+},
+{
+"w": "latency",
+"s": 7.46,
+"e": 7.84
+},
+{
+"w": "is",
+"s": 7.84,
+"e": 8.48
+},
+{
+"w": "about",
+"s": 8.48,
+"e": 8.74
+},
+{
+"w": "seventy",
+"s": 8.74,
+"e": 9.24
+},
+{
+"w": "to",
+"s": 9.24,
+"e": 9.44
+},
+{
+"w": "five",
+"s": 9.44,
+"e": 9.629
+},
+{
+"w": "hundred",
+"s": 9.629,
+"e": 9.96
+},
+{
+"w": "milliseconds,",
+"s": 9.96,
+"e": 10.48
+},
+{
+"w": "with",
+"s": 10.48,
+"e": 11.26
+},
+{
+"w": "probabilities",
+"s": 11.26,
+"e": 11.78
+},
+{
+"w": "and",
+"s": 11.78,
+"e": 12.3
+},
+{
+"w": "confidence",
+"s": 12.3,
+"e": 12.78
+},
+{
+"w": "on",
+"s": 12.78,
+"e": 13.1
+},
+{
+"w": "every",
+"s": 13.1,
+"e": 13.4
+},
+{
+"w": "answer.",
+"s": 13.4,
+"e": 13.74
+}
+],
+[
+{
+"w": "Jev",
+"s": 0.0,
+"e": 0.36
+},
+{
+"w": "is",
+"s": 0.36,
+"e": 0.52
+},
+{
+"w": "not",
+"s": 0.52,
+"e": 0.74
+},
+{
+"w": "a",
+"s": 0.74,
+"e": 0.9
+},
+{
+"w": "smaller",
+"s": 0.9,
+"e": 1.32
+},
+{
+"w": "chatbot.",
+"s": 1.32,
+"e": 1.8
+},
+{
+"w": "It",
+"s": 2.34,
+"e": 2.42
+},
+{
+"w": "is",
+"s": 2.42,
+"e": 2.66
+},
+{
+"w": "TypeSafe's",
+"s": 2.66,
+"e": 3.38
+},
+{
+"w": "flagship",
+"s": 3.38,
+"e": 3.64
+},
+{
+"w": "System",
+"s": 3.64,
+"e": 4.12
+},
+{
+"w": "One",
+"s": 4.12,
+"e": 4.4
+},
+{
+"w": "model.",
+"s": 4.4,
+"e": 4.78
+},
+{
+"w": "Ask",
+"s": 5.64,
+"e": 5.76
+},
+{
+"w": "choice,",
+"s": 5.76,
+"e": 6.08
+},
+{
+"w": "with",
+"s": 6.46,
+"e": 6.52
+},
+{
+"w": "up",
+"s": 6.52,
+"e": 6.66
+},
+{
+"w": "to",
+"s": 6.66,
+"e": 6.84
+},
+{
+"w": "two",
+"s": 6.84,
+"e": 7.0
+},
+{
+"w": "hundred",
+"s": 7.0,
+"e": 7.3
+},
+{
+"w": "fifty-five",
+"s": 7.3,
+"e": 8.2
+},
+{
+"w": "labelled",
+"s": 8.2,
+"e": 8.42
+},
+{
+"w": "options;",
+"s": 8.42,
+"e": 8.94
+},
+{
+"w": "score",
+"s": 9.62,
+"e": 9.62
+},
+{
+"w": "on",
+"s": 9.62,
+"e": 9.86
+},
+{
+"w": "an",
+"s": 9.86,
+"e": 10.0
+},
+{
+"w": "ordered",
+"s": 10.0,
+"e": 10.22
+},
+{
+"w": "scale;",
+"s": 10.22,
+"e": 10.56
+},
+{
+"w": "and",
+"s": 10.98,
+"e": 11.14
+},
+{
+"w": "noul,",
+"s": 11.14,
+"e": 11.48
+},
+{
+"w": "a",
+"s": 11.82,
+"e": 11.9
+},
+{
+"w": "zero",
+"s": 11.9,
+"e": 12.24
+},
+{
+"w": "to",
+"s": 12.24,
+"e": 12.44
+},
+{
+"w": "one",
+"s": 12.44,
+"e": 12.66
+},
+{
+"w": "yes-or-no.",
+"s": 12.66,
+"e": 13.2
+},
+{
+"w": "The",
+"s": 13.84,
+"e": 14.04
+},
+{
+"w": "name",
+"s": 14.04,
+"e": 14.24
+},
+{
+"w": "comes",
+"s": 14.24,
+"e": 14.54
+},
+{
+"w": "from",
+"s": 14.54,
+"e": 14.8
+},
+{
+"w": "Kahneman",
+"s": 14.8,
+"e": 15.24
+},
+{
+"w": "and",
+"s": 15.24,
+"e": 15.52
+},
+{
+"w": "Jevons.",
+"s": 15.52,
+"e": 15.96
+}
+],
+[
+{
+"w": "Why",
+"s": 0.0,
+"e": 0.16
+},
+{
+"w": "does",
+"s": 0.16,
+"e": 0.32
+},
+{
+"w": "this",
+"s": 0.32,
+"e": 0.48
+},
+{
+"w": "matter?",
+"s": 0.48,
+"e": 0.8
+},
+{
+"w": "TypeSafe",
+"s": 1.32,
+"e": 1.66
+},
+{
+"w": "claims",
+"s": 1.66,
+"e": 2.08
+},
+{
+"w": "Jev",
+"s": 2.08,
+"e": 2.44
+},
+{
+"w": "is",
+"s": 2.44,
+"e": 2.64
+},
+{
+"w": "far",
+"s": 2.64,
+"e": 2.94
+},
+{
+"w": "faster",
+"s": 2.94,
+"e": 3.4
+},
+{
+"w": "and",
+"s": 3.4,
+"e": 3.7
+},
+{
+"w": "cheaper",
+"s": 3.7,
+"e": 3.94
+},
+{
+"w": "than",
+"s": 3.94,
+"e": 4.24
+},
+{
+"w": "LLMs",
+"s": 4.24,
+"e": 4.86
+},
+{
+"w": "on",
+"s": 4.86,
+"e": 5.12
+},
+{
+"w": "classify",
+"s": 5.12,
+"e": 5.56
+},
+{
+"w": "and",
+"s": 5.56,
+"e": 5.92
+},
+{
+"w": "route",
+"s": 5.92,
+"e": 6.14
+},
+{
+"w": "tasks.",
+"s": 6.14,
+"e": 6.66
+},
+{
+"w": "Pricing",
+"s": 7.62,
+"e": 7.62
+},
+{
+"w": "is",
+"s": 7.62,
+"e": 7.84
+},
+{
+"w": "input",
+"s": 7.84,
+"e": 8.2
+},
+{
+"w": "tokens",
+"s": 8.2,
+"e": 8.62
+},
+{
+"w": "only;",
+"s": 8.62,
+"e": 9.06
+},
+{
+"w": "output",
+"s": 9.54,
+"e": 9.84
+},
+{
+"w": "is",
+"s": 9.84,
+"e": 10.08
+},
+{
+"w": "free.",
+"s": 10.08,
+"e": 10.38
+},
+{
+"w": "Official",
+"s": 11.38,
+"e": 11.38
+},
+{
+"w": "TypeSafe",
+"s": 11.38,
+"e": 11.92
+},
+{
+"w": "pricing",
+"s": 11.92,
+"e": 12.4
+},
+{
+"w": "is",
+"s": 12.4,
+"e": 12.7
+},
+{
+"w": "about",
+"s": 12.7,
+"e": 12.92
+},
+{
+"w": "four",
+"s": 12.92,
+"e": 13.178
+},
+{
+"w": "cents",
+"s": 13.178,
+"e": 13.5
+},
+{
+"w": "per",
+"s": 13.5,
+"e": 13.82
+},
+{
+"w": "million",
+"s": 13.82,
+"e": 14.12
+},
+{
+"w": "input",
+"s": 14.12,
+"e": 14.54
+},
+{
+"w": "tokens.",
+"s": 14.54,
+"e": 15.14
+},
+{
+"w": "And",
+"s": 15.74,
+"e": 15.84
+},
+{
+"w": "the",
+"s": 15.84,
+"e": 15.96
+},
+{
+"w": "fixed",
+"s": 15.96,
+"e": 16.18
+},
+{
+"w": "answer",
+"s": 16.18,
+"e": 16.6
+},
+{
+"w": "shape",
+"s": 16.6,
+"e": 16.96
+},
+{
+"w": "cannot",
+"s": 16.96,
+"e": 17.32
+},
+{
+"w": "make",
+"s": 17.32,
+"e": 17.58
+},
+{
+"w": "a",
+"s": 17.58,
+"e": 17.72
+},
+{
+"w": "type",
+"s": 17.72,
+"e": 17.92
+},
+{
+"w": "error.",
+"s": 17.92,
+"e": 18.16
+}
+],
+[
+{
+"w": "Every",
+"s": 0.0,
+"e": 0.26
+},
+{
+"w": "call",
+"s": 0.26,
+"e": 0.58
+},
+{
+"w": "has",
+"s": 0.58,
+"e": 0.84
+},
+{
+"w": "the",
+"s": 0.84,
+"e": 1.06
+},
+{
+"w": "same",
+"s": 1.06,
+"e": 1.28
+},
+{
+"w": "contract.",
+"s": 1.28,
+"e": 1.88
+},
+{
+"w": "Send",
+"s": 2.52,
+"e": 2.66
+},
+{
+"w": "a",
+"s": 2.66,
+"e": 2.82
+},
+{
+"w": "state\u2014a",
+"s": 2.82,
+"e": 3.62
+},
+{
+"w": "string",
+"s": 3.62,
+"e": 4.06
+},
+{
+"w": "or",
+"s": 4.06,
+"e": 4.4
+},
+{
+"w": "structured",
+"s": 4.4,
+"e": 4.74
+},
+{
+"w": "data\u2014plus",
+"s": 4.74,
+"e": 5.76
+},
+{
+"w": "a",
+"s": 5.76,
+"e": 5.94
+},
+{
+"w": "map",
+"s": 5.94,
+"e": 6.12
+},
+{
+"w": "of",
+"s": 6.12,
+"e": 6.3
+},
+{
+"w": "typed",
+"s": 6.3,
+"e": 6.56
+},
+{
+"w": "questions.",
+"s": 6.56,
+"e": 7.16
+},
+{
+"w": "Jev",
+"s": 8.06,
+"e": 8.18
+},
+{
+"w": "evaluates",
+"s": 8.18,
+"e": 8.3
+},
+{
+"w": "every",
+"s": 8.3,
+"e": 9.16
+},
+{
+"w": "question",
+"s": 9.16,
+"e": 9.46
+},
+{
+"w": "in",
+"s": 9.46,
+"e": 9.76
+},
+{
+"w": "parallel,",
+"s": 9.76,
+"e": 10.18
+},
+{
+"w": "then",
+"s": 10.54,
+"e": 10.74
+},
+{
+"w": "returns",
+"s": 10.74,
+"e": 11.16
+},
+{
+"w": "an",
+"s": 11.16,
+"e": 11.4
+},
+{
+"w": "answers",
+"s": 11.4,
+"e": 11.82
+},
+{
+"w": "map",
+"s": 11.82,
+"e": 12.16
+},
+{
+"w": "your",
+"s": 12.16,
+"e": 12.34
+},
+{
+"w": "app",
+"s": 12.34,
+"e": 12.56
+},
+{
+"w": "branches",
+"s": 12.56,
+"e": 12.96
+},
+{
+"w": "on.",
+"s": 12.96,
+"e": 13.28
+},
+{
+"w": "Adding",
+"s": 13.86,
+"e": 14.1
+},
+{
+"w": "questions",
+"s": 14.1,
+"e": 14.64
+},
+{
+"w": "barely",
+"s": 14.64,
+"e": 15.02
+},
+{
+"w": "changes",
+"s": 15.02,
+"e": 15.6
+},
+{
+"w": "latency.",
+"s": 15.6,
+"e": 15.98
+}
+],
+[
+{
+"w": "Here",
+"s": 0.0,
+"e": 0.2
+},
+{
+"w": "is",
+"s": 0.2,
+"e": 0.42
+},
+{
+"w": "a",
+"s": 0.42,
+"e": 0.56
+},
+{
+"w": "real-shaped",
+"s": 0.56,
+"e": 1.18
+},
+{
+"w": "support",
+"s": 1.18,
+"e": 1.62
+},
+{
+"w": "ticket",
+"s": 1.62,
+"e": 1.96
+},
+{
+"w": "from",
+"s": 1.96,
+"e": 2.24
+},
+{
+"w": "the",
+"s": 2.24,
+"e": 2.4
+},
+{
+"w": "official",
+"s": 2.4,
+"e": 2.78
+},
+{
+"w": "TypeSafe",
+"s": 2.78,
+"e": 3.36
+},
+{
+"w": "quickstart.",
+"s": 3.36,
+"e": 3.86
+},
+{
+"w": "The",
+"s": 4.58,
+"e": 4.68
+},
+{
+"w": "state",
+"s": 4.68,
+"e": 4.98
+},
+{
+"w": "is",
+"s": 4.98,
+"e": 5.36
+},
+{
+"w": "an",
+"s": 5.36,
+"e": 5.5
+},
+{
+"w": "angry",
+"s": 5.5,
+"e": 5.88
+},
+{
+"w": "Stripe",
+"s": 5.88,
+"e": 6.38
+},
+{
+"w": "connect",
+"s": 6.38,
+"e": 6.6
+},
+{
+"w": "message.",
+"s": 6.6,
+"e": 7.12
+},
+{
+"w": "Questions",
+"s": 7.88,
+"e": 8.2
+},
+{
+"w": "mix",
+"s": 8.2,
+"e": 8.52
+},
+{
+"w": "a",
+"s": 8.52,
+"e": 8.68
+},
+{
+"w": "choice",
+"s": 8.68,
+"e": 8.92
+},
+{
+"w": "for",
+"s": 8.92,
+"e": 9.18
+},
+{
+"w": "which",
+"s": 9.18,
+"e": 9.36
+},
+{
+"w": "team",
+"s": 9.36,
+"e": 9.64
+},
+{
+"w": "should",
+"s": 9.64,
+"e": 9.84
+},
+{
+"w": "handle",
+"s": 9.84,
+"e": 10.18
+},
+{
+"w": "it,",
+"s": 10.18,
+"e": 10.46
+},
+{
+"w": "and",
+"s": 10.46,
+"e": 10.88
+},
+{
+"w": "a",
+"s": 10.88,
+"e": 11.0
+},
+{
+"w": "noul",
+"s": 11.0,
+"e": 11.46
+},
+{
+"w": "asking",
+"s": 11.46,
+"e": 11.76
+},
+{
+"w": "if",
+"s": 11.76,
+"e": 12.06
+},
+{
+"w": "the",
+"s": 12.06,
+"e": 12.18
+},
+{
+"w": "message",
+"s": 12.18,
+"e": 12.48
+},
+{
+"w": "is",
+"s": 12.48,
+"e": 12.72
+},
+{
+"w": "urgent.",
+"s": 12.72,
+"e": 12.98
+}
+],
+[
+{
+"w": "The",
+"s": 0.0,
+"e": 0.14
+},
+{
+"w": "sample",
+"s": 0.14,
+"e": 0.46
+},
+{
+"w": "response",
+"s": 0.46,
+"e": 0.9
+},
+{
+"w": "resolves",
+"s": 0.9,
+"e": 1.46
+},
+{
+"w": "to",
+"s": 1.46,
+"e": 1.8
+},
+{
+"w": "model",
+"s": 1.8,
+"e": 2.1
+},
+{
+"w": "Jev",
+"s": 2.1,
+"e": 2.48
+},
+{
+"w": "one",
+"s": 2.48,
+"e": 2.674
+},
+{
+"w": "point",
+"s": 2.674,
+"e": 2.998
+},
+{
+"w": "thirteen.",
+"s": 2.998,
+"e": 3.58
+},
+{
+"w": "Under",
+"s": 4.28,
+"e": 4.48
+},
+{
+"w": "answers,",
+"s": 4.48,
+"e": 4.88
+},
+{
+"w": "department",
+"s": 5.4,
+"e": 5.7
+},
+{
+"w": "is",
+"s": 5.7,
+"e": 6.06
+},
+{
+"w": "a",
+"s": 6.06,
+"e": 6.24
+},
+{
+"w": "choice",
+"s": 6.24,
+"e": 6.4
+},
+{
+"w": "with",
+"s": 6.4,
+"e": 6.66
+},
+{
+"w": "the",
+"s": 6.66,
+"e": 6.8
+},
+{
+"w": "winning",
+"s": 6.8,
+"e": 7.0
+},
+{
+"w": "option,",
+"s": 7.0,
+"e": 7.46
+},
+{
+"w": "confidence,",
+"s": 8.0,
+"e": 8.3
+},
+{
+"w": "and",
+"s": 8.92,
+"e": 9.04
+},
+{
+"w": "a",
+"s": 9.04,
+"e": 9.16
+},
+{
+"w": "full",
+"s": 9.16,
+"e": 9.38
+},
+{
+"w": "probability",
+"s": 9.38,
+"e": 9.88
+},
+{
+"w": "map.",
+"s": 9.88,
+"e": 10.32
+},
+{
+"w": "isurgent",
+"s": 11.06,
+"e": 11.52
+},
+{
+"w": "is",
+"s": 11.52,
+"e": 11.7
+},
+{
+"w": "a",
+"s": 11.7,
+"e": 11.82
+},
+{
+"w": "noul",
+"s": 11.82,
+"e": 12.06
+},
+{
+"w": "between",
+"s": 12.06,
+"e": 12.48
+},
+{
+"w": "zero",
+"s": 12.48,
+"e": 12.92
+},
+{
+"w": "and",
+"s": 12.92,
+"e": 13.28
+},
+{
+"w": "one.",
+"s": 13.28,
+"e": 13.54
+},
+{
+"w": "Your",
+"s": 14.26,
+"e": 14.44
+},
+{
+"w": "code",
+"s": 14.44,
+"e": 14.84
+},
+{
+"w": "reads",
+"s": 14.84,
+"e": 15.24
+},
+{
+"w": "those",
+"s": 15.24,
+"e": 15.48
+},
+{
+"w": "fields",
+"s": 15.48,
+"e": 15.9
+},
+{
+"w": "directly\u2014no",
+"s": 15.9,
+"e": 17.04
+},
+{
+"w": "schema",
+"s": 17.04,
+"e": 17.4
+},
+{
+"w": "gymnastics.",
+"s": 17.4,
+"e": 18.02
+}
+],
+[
+{
+"w": "Setup",
+"s": 0.0,
+"e": 0.3
+},
+{
+"w": "uses",
+"s": 0.3,
+"e": 0.72
+},
+{
+"w": "official",
+"s": 0.72,
+"e": 1.2
+},
+{
+"w": "TypeSafe.",
+"s": 1.2,
+"e": 1.78
+},
+{
+"w": "Get",
+"s": 2.42,
+"e": 2.52
+},
+{
+"w": "early",
+"s": 2.52,
+"e": 2.86
+},
+{
+"w": "access,",
+"s": 2.86,
+"e": 3.34
+},
+{
+"w": "create",
+"s": 3.7,
+"e": 3.92
+},
+{
+"w": "a",
+"s": 3.92,
+"e": 4.06
+},
+{
+"w": "key",
+"s": 4.06,
+"e": 4.22
+},
+{
+"w": "in",
+"s": 4.22,
+"e": 4.36
+},
+{
+"w": "the",
+"s": 4.36,
+"e": 4.46
+},
+{
+"w": "console,",
+"s": 4.46,
+"e": 4.88
+},
+{
+"w": "and",
+"s": 5.2,
+"e": 5.32
+},
+{
+"w": "export",
+"s": 5.32,
+"e": 5.78
+},
+{
+"w": "TYPESAFEAPIKEY",
+"s": 5.78,
+"e": 6.78
+},
+{
+"w": "on",
+"s": 6.78,
+"e": 6.92
+},
+{
+"w": "the",
+"s": 6.92,
+"e": 7.08
+},
+{
+"w": "server.",
+"s": 7.08,
+"e": 7.38
+},
+{
+"w": "Then",
+"s": 8.02,
+"e": 8.24
+},
+{
+"w": "POST",
+"s": 8.24,
+"e": 8.52
+},
+{
+"w": "to",
+"s": 8.52,
+"e": 8.74
+},
+{
+"w": "api.typesafe.ai",
+"s": 8.74,
+"e": 11.02
+},
+{
+"w": "slash",
+"s": 11.02,
+"e": 11.42
+},
+{
+"w": "v",
+"s": 11.42,
+"e": 11.595
+},
+{
+"w": "one",
+"s": 11.595,
+"e": 12.12
+},
+{
+"w": "slash",
+"s": 12.12,
+"e": 12.52
+},
+{
+"w": "systemone.",
+"s": 12.52,
+"e": 12.643
+},
+{
+"w": "Keep",
+"s": 12.643,
+"e": 12.693
+},
+{
+"w": "the",
+"s": 12.693,
+"e": 12.73
+},
+{
+"w": "key",
+"s": 12.73,
+"e": 12.767
+},
+{
+"w": "out",
+"s": 12.767,
+"e": 12.804
+},
+{
+"w": "of",
+"s": 12.804,
+"e": 12.829
+},
+{
+"w": "the",
+"s": 12.829,
+"e": 12.866
+},
+{
+"w": "browser",
+"s": 12.866,
+"e": 12.952
+},
+{
+"w": "and",
+"s": 12.952,
+"e": 12.989
+},
+{
+"w": "out",
+"s": 12.989,
+"e": 13.026
+},
+{
+"w": "of",
+"s": 13.026,
+"e": 13.051
+},
+{
+"w": "git.",
+"s": 13.051,
+"e": 13.1
+}
+],
+[
+{
+"w": "Here",
+"s": 0.0,
+"e": 0.374,
+"fallback": true
+},
+{
+"w": "is",
+"s": 0.374,
+"e": 0.624,
+"fallback": true
+},
+{
+"w": "the",
+"s": 0.624,
+"e": 0.936,
+"fallback": true
+},
+{
+"w": "first",
+"s": 0.936,
+"e": 1.373,
+"fallback": true
+},
+{
+"w": "curl.",
+"s": 1.373,
+"e": 1.81,
+"fallback": true
+},
+{
+"w": "Export",
+"s": 1.81,
+"e": 2.309,
+"fallback": true
+},
+{
+"w": "TYPESAFEAPIKEY",
+"s": 2.309,
+"e": 3.307,
+"fallback": true
+},
+{
+"w": "\u2014",
+"s": 3.307,
+"e": 3.494,
+"fallback": true
+},
+{
+"w": "that",
+"s": 3.494,
+"e": 3.869,
+"fallback": true
+},
+{
+"w": "is",
+"s": 3.869,
+"e": 4.118,
+"fallback": true
+},
+{
+"w": "A",
+"s": 4.118,
+"e": 4.306,
+"fallback": true
+},
+{
+"w": "P",
+"s": 4.306,
+"e": 4.493,
+"fallback": true
+},
+{
+"w": "I,",
+"s": 4.493,
+"e": 4.742,
+"fallback": true
+},
+{
+"w": "not",
+"s": 4.742,
+"e": 5.054,
+"fallback": true
+},
+{
+"w": "A",
+"s": 5.054,
+"e": 5.242,
+"fallback": true
+},
+{
+"w": "P",
+"s": 5.242,
+"e": 5.429,
+"fallback": true
+},
+{
+"w": "T.",
+"s": 5.429,
+"e": 5.678,
+"fallback": true
+},
+{
+"w": "POST",
+"s": 5.678,
+"e": 6.053,
+"fallback": true
+},
+{
+"w": "to",
+"s": 6.053,
+"e": 6.302,
+"fallback": true
+},
+{
+"w": "api.typesafe.ai",
+"s": 6.302,
+"e": 7.363,
+"fallback": true
+},
+{
+"w": "slash",
+"s": 7.363,
+"e": 7.8,
+"fallback": true
+},
+{
+"w": "v",
+"s": 7.8,
+"e": 7.987,
+"fallback": true
+},
+{
+"w": "one",
+"s": 7.987,
+"e": 8.299,
+"fallback": true
+},
+{
+"w": "slash",
+"s": 8.299,
+"e": 8.736,
+"fallback": true
+},
+{
+"w": "systemone",
+"s": 8.736,
+"e": 9.422,
+"fallback": true
+},
+{
+"w": "with",
+"s": 9.422,
+"e": 9.797,
+"fallback": true
+},
+{
+"w": "model",
+"s": 9.797,
+"e": 10.234,
+"fallback": true
+},
+{
+"w": "jev-latest,",
+"s": 10.234,
+"e": 11.045,
+"fallback": true
+},
+{
+"w": "a",
+"s": 11.045,
+"e": 11.232,
+"fallback": true
+},
+{
+"w": "state,",
+"s": 11.232,
+"e": 11.731,
+"fallback": true
+},
+{
+"w": "and",
+"s": 11.731,
+"e": 12.043,
+"fallback": true
+},
+{
+"w": "typed",
+"s": 12.043,
+"e": 12.48,
+"fallback": true
+},
+{
+"w": "questions.",
+"s": 12.48,
+"e": 13.229,
+"fallback": true
+},
+{
+"w": "You",
+"s": 13.229,
+"e": 13.541,
+"fallback": true
+},
+{
+"w": "get",
+"s": 13.541,
+"e": 13.853,
+"fallback": true
+},
+{
+"w": "an",
+"s": 13.853,
+"e": 14.102,
+"fallback": true
+},
+{
+"w": "answers",
+"s": 14.102,
+"e": 14.664,
+"fallback": true
+},
+{
+"w": "object,",
+"s": 14.664,
+"e": 15.226,
+"fallback": true
+},
+{
+"w": "not",
+"s": 15.226,
+"e": 15.538,
+"fallback": true
+},
+{
+"w": "a",
+"s": 15.538,
+"e": 15.725,
+"fallback": true
+},
+{
+"w": "paragraph",
+"s": 15.725,
+"e": 16.411,
+"fallback": true
+},
+{
+"w": "of",
+"s": 16.411,
+"e": 16.661,
+"fallback": true
+},
+{
+"w": "prose.",
+"s": 16.661,
+"e": 17.16,
+"fallback": true
+}
+],
+[
+{
+"w": "Prefer",
+"s": 0.0,
+"e": 0.489,
+"fallback": true
+},
+{
+"w": "a",
+"s": 0.489,
+"e": 0.672,
+"fallback": true
+},
+{
+"w": "client?",
+"s": 0.672,
+"e": 1.221,
+"fallback": true
+},
+{
+"w": "Install",
+"s": 1.221,
+"e": 1.771,
+"fallback": true
+},
+{
+"w": "typesafe-sdk",
+"s": 1.771,
+"e": 2.626,
+"fallback": true
+},
+{
+"w": "for",
+"s": 2.626,
+"e": 2.931,
+"fallback": true
+},
+{
+"w": "Python.",
+"s": 2.931,
+"e": 3.481,
+"fallback": true
+},
+{
+"w": "TypeSafeClient",
+"s": 3.481,
+"e": 4.458,
+"fallback": true
+},
+{
+"w": "reads",
+"s": 4.458,
+"e": 4.885,
+"fallback": true
+},
+{
+"w": "TYPESAFEAPIKEY",
+"s": 4.885,
+"e": 5.862,
+"fallback": true
+},
+{
+"w": "and",
+"s": 5.862,
+"e": 6.167,
+"fallback": true
+},
+{
+"w": "defaults",
+"s": 6.167,
+"e": 6.778,
+"fallback": true
+},
+{
+"w": "to",
+"s": 6.778,
+"e": 7.022,
+"fallback": true
+},
+{
+"w": "jev-latest.",
+"s": 7.022,
+"e": 7.816,
+"fallback": true
+},
+{
+"w": "Pass",
+"s": 7.816,
+"e": 8.183,
+"fallback": true
+},
+{
+"w": "state",
+"s": 8.183,
+"e": 8.61,
+"fallback": true
+},
+{
+"w": "plus",
+"s": 8.61,
+"e": 8.976,
+"fallback": true
+},
+{
+"w": "Choice",
+"s": 8.976,
+"e": 9.465,
+"fallback": true
+},
+{
+"w": "and",
+"s": 9.465,
+"e": 9.77,
+"fallback": true
+},
+{
+"w": "Noul",
+"s": 9.77,
+"e": 10.137,
+"fallback": true
+},
+{
+"w": "questions",
+"s": 10.137,
+"e": 10.808,
+"fallback": true
+},
+{
+"w": "into",
+"s": 10.808,
+"e": 11.175,
+"fallback": true
+},
+{
+"w": "systemone,",
+"s": 11.175,
+"e": 11.907,
+"fallback": true
+},
+{
+"w": "then",
+"s": 11.907,
+"e": 12.274,
+"fallback": true
+},
+{
+"w": "read",
+"s": 12.274,
+"e": 12.64,
+"fallback": true
+},
+{
+"w": "answers",
+"s": 12.64,
+"e": 13.19,
+"fallback": true
+},
+{
+"w": "department",
+"s": 13.19,
+"e": 13.923,
+"fallback": true
+},
+{
+"w": "choice",
+"s": 13.923,
+"e": 14.411,
+"fallback": true
+},
+{
+"w": "and",
+"s": 14.411,
+"e": 14.716,
+"fallback": true
+},
+{
+"w": "isurgent",
+"s": 14.716,
+"e": 15.327,
+"fallback": true
+},
+{
+"w": "noul",
+"s": 15.327,
+"e": 15.693,
+"fallback": true
+},
+{
+"w": "as",
+"s": 15.693,
+"e": 15.938,
+"fallback": true
+},
+{
+"w": "normal",
+"s": 15.938,
+"e": 16.426,
+"fallback": true
+},
+{
+"w": "attributes.",
+"s": 16.426,
+"e": 17.22,
+"fallback": true
+}
+],
+[
+{
+"w": "If",
+"s": 0.0,
+"e": 0.12
+},
+{
+"w": "you",
+"s": 0.12,
+"e": 0.24
+},
+{
+"w": "already",
+"s": 0.24,
+"e": 0.54
+},
+{
+"w": "use",
+"s": 0.54,
+"e": 0.82
+},
+{
+"w": "LangChain,",
+"s": 0.82,
+"e": 1.4
+},
+{
+"w": "install",
+"s": 1.86,
+"e": 2.22
+},
+{
+"w": "langchain-typesafe",
+"s": 2.22,
+"e": 3.2
+},
+{
+"w": "and",
+"s": 3.2,
+"e": 3.6
+},
+{
+"w": "use",
+"s": 3.6,
+"e": 3.82
+},
+{
+"w": "TypeSafeClassifier.",
+"s": 3.82,
+"e": 5.08
+},
+{
+"w": "Pass",
+"s": 5.76,
+"e": 5.92
+},
+{
+"w": "state",
+"s": 5.92,
+"e": 6.24
+},
+{
+"w": "and",
+"s": 6.24,
+"e": 6.44
+},
+{
+"w": "questions",
+"s": 6.44,
+"e": 6.82
+},
+{
+"w": "to",
+"s": 6.82,
+"e": 7.16
+},
+{
+"w": "invoke,",
+"s": 7.16,
+"e": 7.54
+},
+{
+"w": "then",
+"s": 7.92,
+"e": 8.12
+},
+{
+"w": "read",
+"s": 8.12,
+"e": 8.38
+},
+{
+"w": "the",
+"s": 8.38,
+"e": 8.54
+},
+{
+"w": "nouls",
+"s": 8.54,
+"e": 8.84
+},
+{
+"w": "map.",
+"s": 8.84,
+"e": 9.12
+},
+{
+"w": "Same",
+"s": 9.82,
+"e": 10.08
+},
+{
+"w": "decision",
+"s": 10.08,
+"e": 10.48
+},
+{
+"w": "surface,",
+"s": 10.48,
+"e": 10.96
+},
+{
+"w": "wired",
+"s": 11.36,
+"e": 11.66
+},
+{
+"w": "into",
+"s": 11.66,
+"e": 11.96
+},
+{
+"w": "an",
+"s": 11.96,
+"e": 12.16
+},
+{
+"w": "agent",
+"s": 12.16,
+"e": 12.522
+},
+{
+"w": "node",
+"s": 12.522,
+"e": 12.884
+},
+{
+"w": "or",
+"s": 12.884,
+"e": 13.246
+},
+{
+"w": "middleware",
+"s": 13.246,
+"e": 13.608
+},
+{
+"w": "hook.",
+"s": 13.608,
+"e": 13.97
+}
+],
+[
+{
+"w": "Use",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "case",
+"s": 0.22,
+"e": 0.44
+},
+{
+"w": "one:",
+"s": 0.44,
+"e": 0.78
+},
+{
+"w": "ticket",
+"s": 1.16,
+"e": 1.3
+},
+{
+"w": "routing.",
+"s": 1.3,
+"e": 1.74
+},
+{
+"w": "One",
+"s": 2.56,
+"e": 2.66
+},
+{
+"w": "choice",
+"s": 2.66,
+"e": 3.02
+},
+{
+"w": "question",
+"s": 3.02,
+"e": 3.46
+},
+{
+"w": "sends",
+"s": 3.46,
+"e": 3.88
+},
+{
+"w": "billing,",
+"s": 3.88,
+"e": 4.28
+},
+{
+"w": "bugs,",
+"s": 4.68,
+"e": 4.86
+},
+{
+"w": "or",
+"s": 5.16,
+"e": 5.24
+},
+{
+"w": "sales",
+"s": 5.24,
+"e": 5.58
+},
+{
+"w": "to",
+"s": 5.58,
+"e": 5.84
+},
+{
+"w": "the",
+"s": 5.84,
+"e": 5.94
+},
+{
+"w": "right",
+"s": 5.94,
+"e": 6.14
+},
+{
+"w": "queue.",
+"s": 6.14,
+"e": 6.44
+},
+{
+"w": "A",
+"s": 7.12,
+"e": 7.2
+},
+{
+"w": "noul",
+"s": 7.2,
+"e": 7.44
+},
+{
+"w": "can",
+"s": 7.44,
+"e": 7.72
+},
+{
+"w": "flag",
+"s": 7.72,
+"e": 8.1
+},
+{
+"w": "urgency,",
+"s": 8.1,
+"e": 8.62
+},
+{
+"w": "and",
+"s": 8.62,
+"e": 9.26
+},
+{
+"w": "confidence",
+"s": 9.26,
+"e": 9.68
+},
+{
+"w": "tells",
+"s": 9.68,
+"e": 10.04
+},
+{
+"w": "you",
+"s": 10.04,
+"e": 10.3
+},
+{
+"w": "when",
+"s": 10.3,
+"e": 10.5
+},
+{
+"w": "to",
+"s": 10.5,
+"e": 10.68
+},
+{
+"w": "auto-route",
+"s": 10.68,
+"e": 11.18
+},
+{
+"w": "versus",
+"s": 11.18,
+"e": 11.64
+},
+{
+"w": "ask",
+"s": 11.64,
+"e": 12.02
+},
+{
+"w": "a",
+"s": 12.02,
+"e": 12.16
+},
+{
+"w": "human.",
+"s": 12.16,
+"e": 12.34
+}
+],
+[
+{
+"w": "Use",
+"s": 0.0,
+"e": 0.24
+},
+{
+"w": "case",
+"s": 0.24,
+"e": 0.42
+},
+{
+"w": "two:",
+"s": 0.42,
+"e": 0.88
+},
+{
+"w": "guardrails",
+"s": 1.48,
+"e": 1.84
+},
+{
+"w": "for",
+"s": 1.84,
+"e": 2.02
+},
+{
+"w": "AI",
+"s": 2.02,
+"e": 2.46
+},
+{
+"w": "agents.",
+"s": 2.46,
+"e": 3.0
+},
+{
+"w": "LangChain",
+"s": 3.92,
+"e": 4.34
+},
+{
+"w": "documents",
+"s": 4.34,
+"e": 4.92
+},
+{
+"w": "AutoModeMiddleware,",
+"s": 4.92,
+"e": 6.1
+},
+{
+"w": "which",
+"s": 6.48,
+"e": 6.62
+},
+{
+"w": "uses",
+"s": 6.62,
+"e": 6.98
+},
+{
+"w": "Jev",
+"s": 6.98,
+"e": 7.36
+},
+{
+"w": "to",
+"s": 7.36,
+"e": 7.6
+},
+{
+"w": "inspect",
+"s": 7.6,
+"e": 8.02
+},
+{
+"w": "tool",
+"s": 8.02,
+"e": 8.36
+},
+{
+"w": "calls",
+"s": 8.36,
+"e": 8.66
+},
+{
+"w": "for",
+"s": 8.66,
+"e": 8.94
+},
+{
+"w": "risky",
+"s": 8.94,
+"e": 9.24
+},
+{
+"w": "actions",
+"s": 9.24,
+"e": 9.8
+},
+{
+"w": "before",
+"s": 9.8,
+"e": 10.16
+},
+{
+"w": "they",
+"s": 10.16,
+"e": 10.36
+},
+{
+"w": "execute.",
+"s": 10.36,
+"e": 10.88
+},
+{
+"w": "You",
+"s": 11.46,
+"e": 11.66
+},
+{
+"w": "want",
+"s": 11.66,
+"e": 11.86
+},
+{
+"w": "that",
+"s": 11.86,
+"e": 12.04
+},
+{
+"w": "check",
+"s": 12.04,
+"e": 12.26
+},
+{
+"w": "fast",
+"s": 12.26,
+"e": 12.68
+},
+{
+"w": "and",
+"s": 12.68,
+"e": 12.94
+},
+{
+"w": "typed,",
+"s": 12.94,
+"e": 13.4
+},
+{
+"w": "not",
+"s": 13.4,
+"e": 13.64
+},
+{
+"w": "another",
+"s": 13.64,
+"e": 14.2
+},
+{
+"w": "slow",
+"s": 14.2,
+"e": 14.52
+},
+{
+"w": "chat",
+"s": 14.52,
+"e": 14.84
+},
+{
+"w": "completion.",
+"s": 14.84,
+"e": 15.22
+}
+],
+[
+{
+"w": "Use",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "case",
+"s": 0.22,
+"e": 0.42
+},
+{
+"w": "three:",
+"s": 0.42,
+"e": 0.9
+},
+{
+"w": "model",
+"s": 1.38,
+"e": 1.48
+},
+{
+"w": "routing.",
+"s": 1.48,
+"e": 2.0
+},
+{
+"w": "LangChain's",
+"s": 2.84,
+"e": 3.466
+},
+{
+"w": "ModelRouterMiddleware",
+"s": 3.466,
+"e": 4.66
+},
+{
+"w": "lets",
+"s": 4.66,
+"e": 5.16
+},
+{
+"w": "Jev",
+"s": 5.16,
+"e": 5.46
+},
+{
+"w": "pick",
+"s": 5.46,
+"e": 5.72
+},
+{
+"w": "a",
+"s": 5.72,
+"e": 5.84
+},
+{
+"w": "cheap",
+"s": 5.84,
+"e": 6.1
+},
+{
+"w": "model",
+"s": 6.1,
+"e": 6.4
+},
+{
+"w": "for",
+"s": 6.4,
+"e": 6.64
+},
+{
+"w": "simple",
+"s": 6.64,
+"e": 7.0
+},
+{
+"w": "lookups",
+"s": 7.0,
+"e": 7.46
+},
+{
+"w": "and",
+"s": 7.46,
+"e": 7.92
+},
+{
+"w": "a",
+"s": 7.92,
+"e": 8.02
+},
+{
+"w": "stronger",
+"s": 8.02,
+"e": 8.32
+},
+{
+"w": "model",
+"s": 8.32,
+"e": 8.7
+},
+{
+"w": "for",
+"s": 8.7,
+"e": 8.96
+},
+{
+"w": "high-stakes",
+"s": 8.96,
+"e": 9.44
+},
+{
+"w": "work.",
+"s": 9.44,
+"e": 9.84
+},
+{
+"w": "Keep",
+"s": 10.56,
+"e": 10.72
+},
+{
+"w": "frontier",
+"s": 10.72,
+"e": 11.12
+},
+{
+"w": "spend",
+"s": 11.12,
+"e": 11.54
+},
+{
+"w": "for",
+"s": 11.54,
+"e": 11.76
+},
+{
+"w": "the",
+"s": 11.76,
+"e": 11.84
+},
+{
+"w": "hard",
+"s": 11.84,
+"e": 12.06
+},
+{
+"w": "turns.",
+"s": 12.06,
+"e": 12.34
+}
+],
+[
+{
+"w": "Use",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "case",
+"s": 0.22,
+"e": 0.44
+},
+{
+"w": "four:",
+"s": 0.44,
+"e": 0.86
+},
+{
+"w": "confidence",
+"s": 1.36,
+"e": 1.62
+},
+{
+"w": "gates.",
+"s": 2.14,
+"e": 2.14
+},
+{
+"w": "Choice",
+"s": 3.16,
+"e": 3.16
+},
+{
+"w": "and",
+"s": 3.16,
+"e": 3.378
+},
+{
+"w": "Score",
+"s": 3.378,
+"e": 3.74
+},
+{
+"w": "return",
+"s": 3.74,
+"e": 4.16
+},
+{
+"w": "confidence",
+"s": 4.16,
+"e": 4.7
+},
+{
+"w": "with",
+"s": 4.7,
+"e": 4.94
+},
+{
+"w": "every",
+"s": 4.94,
+"e": 5.26
+},
+{
+"w": "answer.",
+"s": 5.26,
+"e": 5.68
+},
+{
+"w": "TypeSafe's",
+"s": 6.44,
+"e": 7.02
+},
+{
+"w": "pattern",
+"s": 7.02,
+"e": 7.28
+},
+{
+"w": "is",
+"s": 7.28,
+"e": 7.58
+},
+{
+"w": "simple:",
+"s": 7.58,
+"e": 7.96
+},
+{
+"w": "auto-handle",
+"s": 8.52,
+"e": 9.062
+},
+{
+"w": "high-confidence",
+"s": 9.062,
+"e": 9.8
+},
+{
+"w": "decisions",
+"s": 9.8,
+"e": 10.42
+},
+{
+"w": "in",
+"s": 10.42,
+"e": 10.62
+},
+{
+"w": "code,",
+"s": 10.62,
+"e": 10.88
+},
+{
+"w": "and",
+"s": 11.18,
+"e": 11.54
+},
+{
+"w": "send",
+"s": 11.54,
+"e": 11.7
+},
+{
+"w": "only",
+"s": 11.7,
+"e": 12.16
+},
+{
+"w": "the",
+"s": 12.16,
+"e": 12.34
+},
+{
+"w": "uncertain",
+"s": 12.34,
+"e": 12.8
+},
+{
+"w": "cases",
+"s": 12.8,
+"e": 13.32
+},
+{
+"w": "to",
+"s": 13.32,
+"e": 13.74
+},
+{
+"w": "a",
+"s": 13.74,
+"e": 13.86
+},
+{
+"w": "human",
+"s": 13.86,
+"e": 14.2
+},
+{
+"w": "or",
+"s": 14.2,
+"e": 14.6
+},
+{
+"w": "a",
+"s": 14.6,
+"e": 14.78
+},
+{
+"w": "larger",
+"s": 14.78,
+"e": 15.18
+},
+{
+"w": "LLM.",
+"s": 15.18,
+"e": 15.82
+}
+],
+[
+{
+"w": "Know",
+"s": 0.0,
+"e": 0.2
+},
+{
+"w": "the",
+"s": 0.2,
+"e": 0.36
+},
+{
+"w": "limits.",
+"s": 0.36,
+"e": 0.64
+},
+{
+"w": "Jev",
+"s": 1.32,
+"e": 1.78
+},
+{
+"w": "does",
+"s": 1.82,
+"e": 1.82
+},
+{
+"w": "not",
+"s": 1.82,
+"e": 2.08
+},
+{
+"w": "generate",
+"s": 2.08,
+"e": 2.5
+},
+{
+"w": "text,",
+"s": 2.5,
+"e": 2.96
+},
+{
+"w": "so",
+"s": 3.38,
+"e": 3.4
+},
+{
+"w": "it",
+"s": 3.4,
+"e": 3.5
+},
+{
+"w": "will",
+"s": 3.5,
+"e": 3.6
+},
+{
+"w": "not",
+"s": 3.6,
+"e": 3.86
+},
+{
+"w": "draft",
+"s": 3.86,
+"e": 4.2
+},
+{
+"w": "the",
+"s": 4.2,
+"e": 4.36
+},
+{
+"w": "reply",
+"s": 4.36,
+"e": 4.78
+},
+{
+"w": "or",
+"s": 4.78,
+"e": 5.14
+},
+{
+"w": "rewrite",
+"s": 5.14,
+"e": 5.5
+},
+{
+"w": "your",
+"s": 5.5,
+"e": 5.68
+},
+{
+"w": "code.",
+"s": 5.68,
+"e": 6.04
+},
+{
+"w": "It",
+"s": 6.64,
+"e": 6.76
+},
+{
+"w": "complements",
+"s": 6.76,
+"e": 7.34
+},
+{
+"w": "an",
+"s": 7.34,
+"e": 7.54
+},
+{
+"w": "LLM;",
+"s": 7.54,
+"e": 8.32
+},
+{
+"w": "it",
+"s": 8.68,
+"e": 8.82
+},
+{
+"w": "does",
+"s": 8.82,
+"e": 8.98
+},
+{
+"w": "not",
+"s": 8.98,
+"e": 9.22
+},
+{
+"w": "replace",
+"s": 9.22,
+"e": 9.52
+},
+{
+"w": "one.",
+"s": 9.52,
+"e": 9.92
+},
+{
+"w": "TypeSafe",
+"s": 9.92,
+"e": 11.04
+},
+{
+"w": "documents",
+"s": 11.04,
+"e": 11.52
+},
+{
+"w": "sixty-four",
+"s": 11.52,
+"e": 12.556
+},
+{
+"w": "K",
+"s": 12.556,
+"e": 12.66
+},
+{
+"w": "tokens",
+"s": 12.66,
+"e": 13.14
+},
+{
+"w": "for",
+"s": 13.14,
+"e": 13.4
+},
+{
+"w": "state",
+"s": 13.4,
+"e": 13.66
+},
+{
+"w": "plus",
+"s": 13.66,
+"e": 13.88
+},
+{
+"w": "questions,",
+"s": 13.88,
+"e": 14.44
+},
+{
+"w": "and",
+"s": 14.92,
+"e": 15.12
+},
+{
+"w": "thirty-two",
+"s": 15.12,
+"e": 15.92
+},
+{
+"w": "K",
+"s": 15.92,
+"e": 16.0
+},
+{
+"w": "for",
+"s": 16.0,
+"e": 16.26
+},
+{
+"w": "state",
+"s": 16.26,
+"e": 16.58
+},
+{
+"w": "plus",
+"s": 16.58,
+"e": 16.92
+},
+{
+"w": "the",
+"s": 16.92,
+"e": 17.14
+},
+{
+"w": "longest",
+"s": 17.14,
+"e": 17.42
+},
+{
+"w": "question.",
+"s": 17.42,
+"e": 17.84
+}
+],
+[
+{
+"w": "Quick",
+"s": 0.0,
+"e": 0.18
+},
+{
+"w": "recap.",
+"s": 0.18,
+"e": 0.58
+},
+{
+"w": "Jev",
+"s": 1.34,
+"e": 1.42
+},
+{
+"w": "takes",
+"s": 1.42,
+"e": 1.7
+},
+{
+"w": "state",
+"s": 1.7,
+"e": 2.02
+},
+{
+"w": "and",
+"s": 2.02,
+"e": 2.22
+},
+{
+"w": "typed",
+"s": 2.22,
+"e": 2.46
+},
+{
+"w": "questions",
+"s": 2.46,
+"e": 2.96
+},
+{
+"w": "and",
+"s": 2.96,
+"e": 3.26
+},
+{
+"w": "returns",
+"s": 3.26,
+"e": 3.68
+},
+{
+"w": "decisions",
+"s": 3.68,
+"e": 4.04
+},
+{
+"w": "software",
+"s": 4.04,
+"e": 4.64
+},
+{
+"w": "can",
+"s": 4.64,
+"e": 4.86
+},
+{
+"w": "trust,",
+"s": 4.86,
+"e": 5.22
+},
+{
+"w": "with",
+"s": 5.22,
+"e": 5.66
+},
+{
+"w": "probabilities",
+"s": 5.66,
+"e": 6.16
+},
+{
+"w": "and",
+"s": 6.16,
+"e": 6.62
+},
+{
+"w": "confidence.",
+"s": 6.62,
+"e": 7.14
+},
+{
+"w": "Use",
+"s": 7.86,
+"e": 8.04
+},
+{
+"w": "it",
+"s": 8.04,
+"e": 8.18
+},
+{
+"w": "to",
+"s": 8.18,
+"e": 8.3
+},
+{
+"w": "route",
+"s": 8.3,
+"e": 8.5
+},
+{
+"w": "tickets,",
+"s": 8.5,
+"e": 8.98
+},
+{
+"w": "gate",
+"s": 9.42,
+"e": 9.46
+},
+{
+"w": "tool",
+"s": 9.46,
+"e": 9.7
+},
+{
+"w": "calls,",
+"s": 9.7,
+"e": 10.1
+},
+{
+"w": "pick",
+"s": 10.28,
+"e": 10.4
+},
+{
+"w": "models,",
+"s": 10.4,
+"e": 10.76
+},
+{
+"w": "and",
+"s": 10.96,
+"e": 11.04
+},
+{
+"w": "escalate",
+"s": 11.04,
+"e": 11.46
+},
+{
+"w": "only",
+"s": 11.46,
+"e": 11.88
+},
+{
+"w": "when",
+"s": 11.88,
+"e": 12.08
+},
+{
+"w": "unsure.",
+"s": 12.08,
+"e": 12.48
+},
+{
+"w": "Official",
+"s": 13.42,
+"e": 13.58
+},
+{
+"w": "path",
+"s": 13.58,
+"e": 13.9
+},
+{
+"w": "is",
+"s": 13.9,
+"e": 14.16
+},
+{
+"w": "api.typesafe.ai",
+"s": 14.16,
+"e": 16.48
+},
+{
+"w": "with",
+"s": 16.48,
+"e": 16.8
+},
+{
+"w": "TYPESAFEAPIKEY.",
+"s": 16.8,
+"e": 17.68
+},
+{
+"w": "Subscribe",
+"s": 18.32,
+"e": 18.92
+},
+{
+"w": "to",
+"s": 18.92,
+"e": 19.18
+},
+{
+"w": "ByteCode",
+"s": 19.18,
+"e": 19.62
+},
+{
+"w": "Media",
+"s": 19.62,
+"e": 19.98
+},
+{
+"w": "for",
+"s": 19.98,
+"e": 20.34
+},
+{
+"w": "more",
+"s": 20.34,
+"e": 20.58
+},
+{
+"w": "AI",
+"s": 20.58,
+"e": 21.04
+},
+{
+"w": "for",
+"s": 21.04,
+"e": 21.36
+},
+{
+"w": "developers.",
+"s": 21.36,
+"e": 21.7
+}
+]
+]
+}

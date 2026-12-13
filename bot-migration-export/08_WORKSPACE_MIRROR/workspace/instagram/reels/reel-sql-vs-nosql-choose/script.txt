@@ -1,0 +1,7 @@
+SQL or NoSQL? It's not about speed.
+The real choice is data shape and access pattern.
+Choose SQL for relational data, joins, and strong transactions. Use Postgres or MySQL.
+Choose NoSQL for flexible documents as one unit, huge horizontal scale, or key access. Use MongoDB or DynamoDB.
+Both can be fast. MongoDB ships multi-document ACID since four point zero.
+Remember this claim: NoSQL equals no transactions is false.
+So pick by shape, not speed. Save this for your next backend interview.

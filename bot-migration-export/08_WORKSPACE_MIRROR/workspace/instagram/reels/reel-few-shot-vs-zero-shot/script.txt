@@ -1,0 +1,7 @@
+Zero-shot asks with no examples. Few-shot shows the model the pattern first.
+Few-shot vs zero-shot prompting.
+You'll learn what each means, and when few-shot beats a blank ask.
+What: Zero-shot means you ask with no examples — just the instruction. Few-shot means you include a few input-to-output examples so the model copies the pattern.
+How: Side by side — zero-shot is one clear ask. Few-shot adds two or three examples first. Use few-shot for format, niche style, or consistency. Zero-shot is enough for simple, well-known tasks.
+Takeaway: start zero-shot; switch to few-shot when the output format or style keeps drifting.
+Follow Bytecodemedia for more prompt engineering.

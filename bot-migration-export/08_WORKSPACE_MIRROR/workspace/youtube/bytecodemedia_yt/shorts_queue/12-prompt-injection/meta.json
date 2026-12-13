@@ -1,0 +1,46 @@
+{
+  "slug": "prompt-injection",
+  "source_path": "/workspace/instagram/reels/_fb_backfill/prompt-injection",
+  "aliases": [
+    "reel-prompt-injection-document"
+  ],
+  "title": "Indirect Prompt Injection: AI Agent Hijacked by a README #shorts",
+  "description": "Indirect prompt injection explained: hidden instructions in a README the AI agent reads make it call its tools, when the user only asked for a summary.\nHow to prevent prompt injection in AI agents: treat fetched content as data, give least-privilege tools, and require human approval for risky actions (OWASP LLM01).\nOWASP LLM01 Prompt Injection: https://genai.owasp.org/llmrisk/llm01-prompt-injection/\nShare this with a friend building AI agents.\n#shorts #ai #llm #aiagents #cybersecurity",
+  "tags": [
+    "prompt injection",
+    "indirect prompt injection",
+    "prompt injection attack",
+    "how to prevent prompt injection",
+    "prompt injection defense",
+    "ai agent security",
+    "ai agents",
+    "llm security",
+    "llm",
+    "owasp llm top 10",
+    "owasp llm01",
+    "least privilege",
+    "human in the loop",
+    "generative ai",
+    "prompt injecton"
+  ],
+  "playlist": "AI for Developers: LLMs, RAG & Agents",
+  "category": "Science & Technology",
+  "made_for_kids": false,
+  "language": "English",
+  "duration_s": 57.11,
+  "resolution": "720x1280",
+  "aspect_ratio": "9:16",
+  "has_audio": true,
+  "sha256": "8a3b3dcfcd29c4df34153945cc57a9d17405b9cdd4d37dc026ad6a763b9d9faf",
+  "thumbnail": "cover.png",
+  "problems": [],
+  "blocked": false,
+  "warnings": [
+    "no PUBLISHED.json in source: Facebook-only backfill Reel (posted 2026-09-27, 47 FB views at staging); queued explicitly by user",
+    "source is the Business Suite 'Download HD' copy at 720x1280 (not 1080x1920); fine for Shorts",
+    "no cover.png in source: cover.png is the 2.5s hook frame upscaled to 1080x1920 (custom Shorts thumbnails can't be set until channel phone verification / from desktop Studio anyway)",
+    "description/title drafted from the FB caption only (caption's own follow line replaced by the standard one); content checked against a frame contact sheet"
+  ],
+  "draft_source": "hand-written",
+  "staged_at": "2026-10-04T14:17:21"
+}

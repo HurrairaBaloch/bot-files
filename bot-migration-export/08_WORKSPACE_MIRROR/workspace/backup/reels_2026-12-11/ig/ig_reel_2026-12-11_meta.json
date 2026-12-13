@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-11",
+  "platform": "instagram",
+  "account": "@bytecodemedia",
+  "language": "en",
+  "topic": "how-bluetooth-works",
+  "title": "How Bluetooth Works",
+  "category": "HOW IT WORKS",
+  "theme": "purple",
+  "accent": "#B07CFF",
+  "theme_note": "purple: not orange #FF7A1A (Dec 10), lime #C6FF3D (Dec 9), magenta (Dec 8), cyan (Dec 7) or mint (Dec 6); last purple Dec 5. Themes/outro otherwise unchanged.",
+  "topic_check": "Everyday tech (Dec 9 rule 1; Bluetooth is named in that rule's example list). No Bluetooth entry in out/PUBLISHED_*.json, out/ig_reel_*_meta.json, /workspace/instagram/calendar-v2-progress.json or 05_scripts. Not in done list (HTTPS, DNS, ZIP, short links, QR, password hashing, GPS, JPEG, packet routing, cookies, WiFi, DB index, load balancer, CDN, JWT, GC (Dec 6), browser caching, hash map, 2FA, tap to pay). Caching/GC were skipped: both already done and dev-only topics are banned by the Dec 9 rules.",
+  "frame0_scenario_line": "You just put in your earbuds",
+  "hook": "Your earbuds jump channels 1,600 times a second. How?",
+  "hook_number": "1,600 hops per second (Classic Bluetooth, 'usually performs 1600 hops per second', Wikipedia: Bluetooth)",
+  "hook_timing": {
+    "voice_at_s": 0.0,
+    "payoff_number_spoken_s": 1.06,
+    "payoff_caption_s": 2.46,
+    "payoff_on_screen": "'EARBUDS JUMP CHANNELS 1,600 times a second' card + hopping channel strip from frame 0",
+    "hook_audio_end_s": 3.252,
+    "hook_hold_end_s": 3.452
+  },
+  "voice": {
+    "engine": "edge-tts 7.3.1 (venv)",
+    "voice": "en-US-AndrewNeural",
+    "rate": "+8%"
+  },
+  "tts_note": "edge-tts returned NoAudioReceived for '1,600' with a comma, so TTS text uses '1600' (speak field); captions/screen show '1,600'. Whisper check of the VO hears 'Bluetooth', 'Wi-Fi', '79 channels', '1600 times' correctly.",
+  "acronyms_spoken": "none needed (no acronyms in narration)",
+  "steps_on_screen": [
+    "01 · STEP 1 Ask who is near",
+    "02 · STEP 2 A secret handshake",
+    "THE CATCH A crowded radio band (rehook, unnumbered)",
+    "03 · STEP 3 Hop channels",
+    "04 · STEP 4 Small packets"
+  ],
+  "recap_spoken_steps": 4,
+  "analogy": "Calling out in a dark room and a friend calling back their name = phone search signal + earbuds answering with their name (AnalogyCard, start of step 1)",
+  "devices": [
+    "StampSlam ('SKIPPED', end of step 3, below the board)",
+    "InterviewSayThis (recap, template)"
+  ],
+  "example_data": "Made-up illustration values: device name 'My Earbuds', shared key 7F3A 91C2 5B0D, hop pattern 23 61 07 44 15 (then 61 44 70 32 52 after busy channels 3-23 are skipped), packets P1-P6 with P4 broken then resent, 6 other phones in the room.",
+  "numbers_in_render": {
+    "hop_rate": "1,600 times a second",
+    "channels": "79 channels",
+    "steps": 4,
+    "duration_s": 102.07,
+    "frames": 3062
+  },
+  "closing_comment_question": "Guess how many Bluetooth devices you own? Comment your number (on screen: 'Guess how many Bluetooth devices?')",
+  "edge_case_question": "You leave your phone in another room, behind a wall. Will the music keep playing?",
+  "nov27_upgrades_applied": [
+    "Surprise hook spoken from frame 0 (lead silence cut, hook pause squeezed), payoff '1,600' spoken at ~1.06 s, number card + hopping channel strip + PushIn from frame 0; hook hold ends 0.2 s after speech (3.45 s)",
+    "Real-life analogy drawn early in step 1 (calling out in a dark room, a friend calls back)",
+    "SFX on every visual change (pop/whoosh/click/tick/buzz/chime), ducked music bed under voice (ReelShell)",
+    "Word-synced keyword captions, 2-3 word chunks, 0 lone chunks; '1,600 times', '79 channels' and 'Four steps,' are single tokens",
+    "Continuous Camera pan/zoom across one board (5 rows) for steps 1-4 incl. mid-video rehook; no motion-gap warnings",
+    "Persistent INTERVIEW PREP badge; 'Save this for your next interview' before recap (4-step tiles in lower half)",
+    "Cliffhanger edge case (phone in another room behind a wall) + comment CTA, final frame held ~1.5 s longer with idle sweep",
+    "Dark purple theme with glowing accents; red/amber text on dark plates"
+  ],
+  "dec9_new_rules_applied": [
+    "Rule 1: everyday tech (Bluetooth earbuds) with a real checkable big-number hook (1,600 hops a second)",
+    "Rule 3: frame 0 shows a real-life scenario line ('You just put in your earbuds')",
+    "Rule 4: ends with a simple comment-bait question ('Guess how many Bluetooth devices you own?')",
+    "Length and template kept (102 s vs Dec 10 101 s; same ReelShell/Camera/InterviewSayThis structure)"
+  ],
+  "banner_check": {
+    "result": "PASS",
+    "fixed_pre_render": "twist 'CROWDED' (not spoken) -> 'SAME BAND' at 'same'; twist line 'So why no dropouts?' -> 'Why doesn't it cut out?' (matches voice); step 2 default chip 'tap connect' shown before tapping -> 'not paired yet'; header 'MAKING A SHARED KEY' only from 'secret key'; step 3/4 default chips no longer pre-announce ('one radio band', 'your music'); '1,600 times' card text hidden until spoken; 'NO GAP' label moved to 'never' so it holds >=1 s; hook card 'EVERY second' -> 'a second' (matches voice)",
+    "rows": [
+      "hook       0.00-  3.45  card '1,600 times / a second'; board 'NOW ON CHANNEL nn' (cycles with the lit bar)  | from frame 0; label number always = lit channel bar",
+      "problem    3.45-  5.38  'case opens'  | 'You open the case' spoken; lid lifts at 'open'",
+      "problem    5.38-  7.73  'earbuds found' + phone shows My Earbuds  | 'Pop. Your phone shows your earbuds'",
+      "problem    7.73-  9.28  'music plays' + ♪ PLAYING + waves  | 'Music plays'",
+      "problem    9.28- 13.22  NO WIRES (amber plate) + wire-off icon  | 'no wires' spoken",
+      "problem   11.02- 14.49  THE ROOM · 6 OTHER PHONES (6 phone icons pop)  | 'full of other phones' spoken",
+      "problem   13.22- 14.49  STAY TOGETHER? (amber plate)  | 'stay together' spoken",
+      "question  14.49- 18.22  01-04 cards, 4 STEPS  | 4 STEPS at 'build'",
+      "step1     18.22- 29.80  'who is near?' -> 'phone searches' -> 'pairing mode' -> 'earbuds answer' -> 'shown in a list'  | search icon at 'search'; PAIRING MODE label at 'pairing'; bubble at 'answer'; list at 'shows'",
+      "step1     26.65- 29.80  bubble \"I'm here: My Earbuds\"  | 'answer with their name'",
+      "step2     29.80- 41.04  'not paired yet' -> 'tap connect' -> 'shared secret key' -> 'pairing' -> 'key saved' -> 'auto reconnect'  | CONNECT pressed at 'tap'; key 7F3A 91C2 5B0D at 'secret key'; KEY SAVED rows at 'save'",
+      "step2     39.52- 41.04  NEXT TIME: RECONNECT ON THEIR OWN  | 'they reconnect on their own'",
+      "twist     44.13- 46.41  SAME BAND (amber) [Wi-Fi red bars + icon from 'Wi-Fi', microwave from 'microwave']  | 'use the same radio band'",
+      "twist     46.41- 47.49  MUSIC CUT OUT? (red plate) + 'Why doesn't it cut out?'  | 'why doesn't your music cut out'",
+      "step3     47.49- 61.87  'one radio band' -> '79 channels' -> '1,600 hops a second' -> 'same hop pattern' -> 'busy ones skipped'  | 79-channel plate at '79 channels'; '1,600 times' card text hidden until spoken; hopping starts at '1,600 times'; red busy bars + safe hops at 'skipped'",
+      "step3     60.85- 61.87  StampSlam SKIPPED (y 1185, right, below board; no banner covered)  | 'get skipped'",
+      "step4     61.87- 74.75  'your music' -> 'music → packets' -> 'check code' -> '✗ P4 BROKEN' -> 'sent again' -> 'usually no gap'  | packets pop at 'cut'; ✓ OK tags at 'check'; P4 red at 'broken' -> ✓ at 'again'",
+      "step4     70.92- 74.75  P4 sent again on the next hop  | 'sent again on the next hop'",
+      "step4     73.33- 74.75  MOST OF THE TIME: NO GAP  | 'you never hear a gap' (shows at 'never')",
+      "save      74.75- 76.87  SAVE THIS for your next interview + 4 step tiles  | 'Save this for your next interview'",
+      "recap     76.87- 87.30  4 items + marks 1-4 + 'Four steps, that's Bluetooth'  | marks at asks/secret/hop/packets",
+      "edge      87.30- 94.22  EDGE CASE card; PHONE · ROOM 2 at 'another'; WALL at 'wall'; STILL PLAYING? at 'playing'  | each on its spoken word",
+      "cta       94.22-102.17  Guess how many Bluetooth devices? + Save/Share/Follow  | comment box types at 'comment'",
+      "recap 'Four steps' at 85.111 -> full brightness until 87.295 2.18 s",
+      "RESULT PASS"
+    ]
+  },
+  "sources": [
+    {
+      "claim": "Classic Bluetooth: 79 channels of 1 MHz, usually 1600 hops per second; 2.4 GHz band; pairing creates a shared link key that both devices store; discoverable devices send their name on request; CRC packets retransmitted until acknowledged",
+      "url": "https://en.wikipedia.org/wiki/Bluetooth"
+    },
+    {
+      "claim": "Microwave ovens (2.45 GHz), Wi-Fi and Bluetooth share the 2.4 GHz ISM band",
+      "url": "https://en.wikipedia.org/wiki/ISM_radio_band"
+    },
+    {
+      "claim": "Frequency hopping: sender and receiver switch channels in the same pseudorandom pattern",
+      "url": "https://en.wikipedia.org/wiki/Frequency-hopping_spread_spectrum"
+    }
+  ],
+  "sources_checked": "all 3 URLs returned HTTP 200 without redirect on 2026-12-10 (curl)",
+  "named_company_claims": "none",
+  "caption_word_count": 71,
+  "caption_word_count_excl_hashtags": 61,
+  "duration_s": 102.07,
+  "container_duration_s": 102.2,
+  "frames": 3062,
+  "fps": 30,
+  "resolution": "1080x1920",
+  "loudness": "I=-14.0 LUFS, TP=-1.9 dBTP (check_loudness PASS; finalize --tp=-2.0)",
+  "sha256": "bbe66a55c3344922ea6b36aa062547d0afabe071ae1da46fea4334e96ffa7aba",
+  "script": "/workspace/video_project/ai-yotube/05_scripts/bluetooth.script.json",
+  "scenes_dir": "/workspace/video_project/ai-yotube/04_projects/remotion-studio/src/videos/bluetooth",
+  "build_helpers": "05_scripts/_bt_fix.py, _bt_caps.py, _bt_banner_check.py, _bt_render_chunks.sh; work files /workspace/video_project/bt_work/",
+  "shared_change": "none (videos/index.ts registers Bluetooth + BluetoothCover)",
+  "store_mirror": "original store /cursor/stores/store-9b23d53d-... missing; no reels_2026-12-* mirror exists anywhere on the box; fallback copy in /workspace/backup/reels_2026-12-11/ig/"
+}

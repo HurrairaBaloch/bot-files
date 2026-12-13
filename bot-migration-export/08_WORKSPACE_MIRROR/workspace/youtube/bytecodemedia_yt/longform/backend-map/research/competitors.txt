@@ -1,0 +1,8 @@
+XBu54nfzxAQ 2989935 778 SuperSimpleDev | Backend web development - a complete overview
+SSo-z16wEnc 96463 401 Going Headless with John | What Is A Backend For A Frontend (BFF) Architecture Pattern
+E8Cfb0dHjrI 54 892 Injajul's Vision | Why Every Serious Backend Uses These Layers| The Secret Behind Clean Backend Architecture
+NzEYYemQ3_8 147226 326 Tamara Jost | Frontend, API, Backend and Database explained
+0y6FtKsg6J4 662907 285 ByteByteGo | What is OSI Model | Real World Examples
+vOVfZNNfZ-E 15 436 Tejav Academy | Layered Architecture Explained 🚀 | The Foundation of Every Backend System (System Design)
+vlGY8w2MM5U 13 422 DinhDev | The Basics of Every Backend System
+gOghS3BmaxI 224522 161 Code ON 코드온 | How the Backend works? Server, Application, Database, and API ( by CodeON Jason K )

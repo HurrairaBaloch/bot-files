@@ -1,0 +1,10 @@
+Three years of coding, and still called junior?
+The title isn't about years. It's about scope.
+A junior finishes a task someone else planned.
+A mid-level dev owns a whole feature, start to finish.
+A senior owns the problem, and decides what not to build.
+In code review, a junior asks what's wrong.
+A mid explains why it's wrong.
+A senior fixes the pattern, so it stops happening.
+And seniors say no to work that doesn't matter.
+So the jump isn't more code. It's more ownership. Own one thing end to end, and the title follows. Three years or not.

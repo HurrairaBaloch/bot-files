@@ -1,0 +1,7 @@
+Java is dead? The evidence says no.
+Java ranks third in the November 2026 TIOBE index. That measures popularity, not job openings.
+Android still supports Java. Kotlin is recommended for new Android development, but Java remains supported.
+Spring builds Java backend applications. Banks use Java too. Deutsche Bank documents its Java engineering work.
+Minecraft Java Edition still exists. That is the edition name, not a claim about every Minecraft version.
+A language can be older without being obsolete. Existing systems need maintenance, and teams choose tools for their requirements.
+Do not pick a language from a meme. Check the ecosystem. Java is not dead. Dead or alive?

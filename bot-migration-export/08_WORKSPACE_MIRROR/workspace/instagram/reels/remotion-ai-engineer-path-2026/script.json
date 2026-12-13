@@ -1,0 +1,43 @@
+[
+ {
+  "id": "hook",
+  "text": "No maths PhD needed to become an AI engineer."
+ },
+ {
+  "id": "map",
+  "text": "The job is building products on top of models. Here's the path in six steps."
+ },
+ {
+  "id": "s1",
+  "text": "Step one: Python, well enough to write and debug real scripts."
+ },
+ {
+  "id": "s2",
+  "text": "Step two: call model APIs. Send a prompt, read the reply, handle errors and cost.",
+  "tts": "Step two: call model A P I's. Send a prompt, read the reply, handle errors and cost."
+ },
+ {
+  "id": "s3",
+  "text": "Step three: LLM basics. Tokens, context windows, and why models make things up.",
+  "tts": "Step three: L L M basics. Tokens, context windows, and why models make things up."
+ },
+ {
+  "id": "s4",
+  "text": "Step four: RAG. Pull the right pieces of your own docs into the prompt.",
+  "tts": "Step four: R A G. Pull the right pieces of your own docs into the prompt."
+ },
+ {
+  "id": "s5",
+  "text": "Step five: evals. Test outputs on real examples, so you know a change actually helped.",
+  "tts": "Step five: ee-vals. Test outputs on real examples, so you know a change actually helped."
+ },
+ {
+  "id": "s6",
+  "text": "Step six: deploy it behind an API, log every call, and watch speed and cost.",
+  "tts": "Step six: deploy it behind an A P I, log every call, and watch speed and cost."
+ },
+ {
+  "id": "verdict",
+  "text": "Six steps, in order. Which step are you on? Comment the number."
+ }
+]

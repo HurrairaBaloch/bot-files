@@ -1,0 +1,7 @@
+Part 3 was embeddings. Part 4: vector databases — where those vectors live and get searched.
+You'll learn what a vector database is, how it stores embeddings, and why RAG needs one.
+A vector database stores embedding vectors and finds the nearest neighbors fast.
+You insert chunks as vectors, index them, then query with a new vector to pull similar docs.
+RAG needs this so retrieval stays fast when you have thousands or millions of chunks.
+Takeaway: embeddings create meaning — the vector DB finds the nearest ones at scale.
+Follow Bytecodemedia for more backend and AI deep-dives.

@@ -1,0 +1,29 @@
+{
+  "id": "totp-codes",
+  "title": "How 2FA Codes Work",
+  "category": "HOW IT WORKS",
+  "short": "2FA codes",
+  "theme": "lime",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "gap_s": 0.25,
+  "scenes": [
+    { "id": "hook", "text": "Interviewer asked: a new code every *30 seconds* with no internet. How?" },
+    { "id": "problem", "text": "You log in and your app shows *6 digits*. Your phone is in airplane mode. It never talks to the server. Yet the server knows the right code. Is it *magic*?" },
+    { "id": "question", "text": "So how do two machines agree without talking? Let's build it." },
+    { "id": "step1", "text": "Step one. A *shared secret*. Think of two friends who know the same *secret recipe*. When you scan the *QR code*, your app and the server get the same *secret key*. It is shared just once.",
+      "speak": "Step one. A shared secret. Think of two friends who know the same secret recipe. When you scan the Q R code, your app and the server get the same secret key. It is shared just once." },
+    { "id": "step2", "text": "Step two. The *clock*. Both sides read the time and cut it into *30 second* windows. At 12:00:10 both are in the *same window*. At 12:00:30 a *new window* starts.",
+      "speak": "Step two. The clock. Both sides read the time and cut it into 30 second windows. At twelve oh oh ten both are in the same window. At twelve oh oh thirty a new window starts." },
+    { "id": "step3", "text": "Step three. *Mix* them. The app puts the secret and the window number into a *hash function*. It works like a blender. Same inputs give the same output. Then it keeps just *6 digits*. The server does the same math, so it gets the *same code*." },
+    { "id": "twist", "text": "But wait. What if your phone clock is a few seconds *off*? Is your code now *wrong*?" },
+    { "id": "step4", "text": "Step four. A *grace window*. Many servers also accept the code from *one window* before or after. So a small clock drift still works. And there are *1 million* possible codes, so guessing is hard." },
+    { "id": "save", "text": "*Save* this for your next *interview*." },
+    { "id": "recap", "text": "So, a *shared secret* from the QR code. A *clock* cut into 30 second windows. A *hash* that turns both into 6 digits. And a *grace window* for clock drift. Four steps, and that's a 2FA code.",
+      "speak": "So, a shared secret from the Q R code. A clock cut into 30 second windows. A hash that turns both into 6 digits. And a grace window for clock drift. Four steps, and that's a two F A code." },
+    { "id": "edge", "text": "Now the edge case. What if someone *steals* a code you just used? Can they *log in* with it? *Comment* your answer." },
+    { "id": "cta", "text": "Could you explain *2FA codes* in an interview? *Comment* below, and *follow* for more.",
+      "speak": "Could you explain two F A codes in an interview? Comment below, and follow for more." }
+  ]
+}

@@ -1,0 +1,1 @@
+Interview tip: if someone asks "design a rate limiter", answer in 4 steps: what you limit by (user ID or API key), which algorithm (token bucket), where counters live (shared store with atomic updates), and what you return (429 + Retry-After). Which algorithm does your team use? Tell me below.

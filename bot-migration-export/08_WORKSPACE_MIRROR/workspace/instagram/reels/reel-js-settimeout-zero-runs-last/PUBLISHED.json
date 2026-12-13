@@ -1,0 +1,16 @@
+{
+  "platform": "instagram",
+  "url": "https://www.instagram.com/bytecodemedia/reel/Den4cRrBSnd/",
+  "published_at": "2026-10-18 10:00 PKT",
+  "slot": "ig_10:00",
+  "date": "2026-10-18",
+  "topic": "JavaScript event loop: why setTimeout(0) doesn't run first",
+  "cover": "out/cover.png",
+  "verify_pending": false,
+  "facebook_shared": false,
+  "series": "Interview Question #12",
+  "ai_label": true,
+  "alt_text_set": false,
+  "caption_verified": true,
+  "sha256": "99e0a788d183a0312e6bccc8ea5ed2e4f2bd1b3fef32dd0e89675471153ee760"
+}

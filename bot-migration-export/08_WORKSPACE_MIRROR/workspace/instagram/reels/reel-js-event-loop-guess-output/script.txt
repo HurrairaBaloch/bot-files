@@ -1,0 +1,10 @@
+Four lines of JavaScript. Guess the order they print.
+If you said A, B, C, D, top to bottom, that's the trap.
+JavaScript runs one thing at a time, on the call stack. So line one prints A right away.
+setTimeout doesn't run B now. Even with zero milliseconds, B is scheduled for later, in the task queue.
+The promise callback goes somewhere else: the microtask queue.
+Line four is normal code, so D prints right after A.
+Now the stack is empty. The event loop empties the microtask queue first, so C prints. Only then does B run, last.
+So the answer is A, D, C, B.
+Remember the rule: normal code first, then promises, then timers.
+Send this to a dev friend and see if they get it right.

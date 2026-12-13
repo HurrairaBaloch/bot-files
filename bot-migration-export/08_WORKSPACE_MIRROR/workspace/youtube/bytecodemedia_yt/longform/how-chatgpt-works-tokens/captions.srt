@@ -1,0 +1,887 @@
+1
+00:00:00,000 --> 00:00:02,460
+You type, write a birthday message for my mom,
+
+2
+00:00:02,600 --> 00:00:07,030
+and press Enter. ChatGPT never reads those words. It
+
+3
+00:00:07,040 --> 00:00:10,250
+reads seven numbered pieces. Then it plays one guessing
+
+4
+00:00:10,260 --> 00:00:11,720
+game, over and over.
+
+5
+00:00:12,910 --> 00:00:15,720
+Here is the whole machine, in one picture. Your
+
+6
+00:00:15,730 --> 00:00:20,080
+prompt becomes tokens, tokens become numbers, attention mixes in
+
+7
+00:00:20,090 --> 00:00:23,020
+meaning, and the model guesses the next word, again
+
+8
+00:00:23,030 --> 00:00:25,660
+and again. By the end of this video, every
+
+9
+00:00:25,670 --> 00:00:28,900
+box will make sense. No live AI is called
+
+10
+00:00:28,910 --> 00:00:31,480
+here. Every number is a real run on my
+
+11
+00:00:31,490 --> 00:00:33,910
+machine, or clearly marked as a toy.
+
+12
+00:00:35,080 --> 00:00:37,600
+So let's follow one prompt all the way through.
+
+13
+00:00:38,200 --> 00:00:40,970
+Write a birthday message for my mom. The moment
+
+14
+00:00:40,980 --> 00:00:43,470
+you press Enter, your text is sent to the
+
+15
+00:00:43,480 --> 00:00:46,370
+model, along with the rest of the chat. There
+
+16
+00:00:46,380 --> 00:00:50,050
+is no database of answers waiting somewhere. The reply
+
+17
+00:00:50,060 --> 00:00:52,450
+does not exist yet. It will be built one
+
+18
+00:00:52,460 --> 00:00:53,480
+piece at a time.
+
+19
+00:00:54,610 --> 00:00:56,690
+Here is the kind of reply you might get.
+
+20
+00:00:57,110 --> 00:01:01,640
+This is an illustration, not real ChatGPT output. Notice
+
+21
+00:01:01,650 --> 00:01:04,340
+how it arrives: a few letters at a time,
+
+22
+00:01:04,350 --> 00:01:07,200
+never all at once. That streaming is a clue
+
+23
+00:01:07,210 --> 00:01:09,140
+to how the whole thing works, and we will
+
+24
+00:01:09,150 --> 00:01:10,030
+come back to it.
+
+25
+00:01:11,130 --> 00:01:14,360
+Chapter two. Before the model sees anything, a tokenizer
+
+26
+00:01:14,370 --> 00:01:17,740
+chops your text into pieces called tokens. Here is
+
+27
+00:01:17,750 --> 00:01:21,160
+the real output from tiktoken, the open source tokenizer
+
+28
+00:01:21,170 --> 00:01:25,930
+library. Our prompt is seven tokens. Write, space a,
+
+29
+00:01:26,110 --> 00:01:30,160
+space birthday, space message, space for, space my, space
+
+30
+00:01:30,170 --> 00:01:30,590
+mom.
+
+31
+00:01:31,750 --> 00:01:34,280
+Notice the spaces. They are glued to the front
+
+32
+00:01:34,290 --> 00:01:37,800
+of the word. And tiny changes matter. Birthday with
+
+33
+00:01:37,810 --> 00:01:40,940
+a space in front is one token. Birthday with
+
+34
+00:01:40,950 --> 00:01:43,440
+no space is a different token, with a different
+
+35
+00:01:43,450 --> 00:01:46,600
+number. Birthday with a capital B is a third
+
+36
+00:01:46,610 --> 00:01:49,810
+one. To the model, these are three separate pieces.
+
+37
+00:01:51,150 --> 00:01:54,510
+Common words get one token. Rare words get split.
+
+38
+00:01:55,090 --> 00:01:59,500
+Unbelievable is three pieces. Strawberry is three too: s
+
+39
+00:01:59,510 --> 00:02:02,840
+t, r a w, and berry. The model never
+
+40
+00:02:02,850 --> 00:02:05,900
+sees the letters inside a token. That is one
+
+41
+00:02:05,910 --> 00:02:08,000
+reason it can stumble when you ask it to
+
+42
+00:02:08,010 --> 00:02:09,370
+count the r's in strawberry.
+
+43
+00:02:10,660 --> 00:02:13,990
+Languages are not equal either. How are you, in
+
+44
+00:02:14,000 --> 00:02:17,650
+English, is four tokens. The same question in Urdu
+
+45
+00:02:17,660 --> 00:02:22,210
+was sixteen tokens on the older GPT-4 tokenizer, because
+
+46
+00:02:22,220 --> 00:02:25,590
+many letters fell apart into raw bytes. The newer
+
+47
+00:02:25,600 --> 00:02:30,070
+GPT-4o tokenizer has about two hundred thousand pieces in
+
+48
+00:02:30,080 --> 00:02:33,210
+its vocabulary, twice as many, and gets it down
+
+49
+00:02:33,220 --> 00:02:33,700
+to four.
+
+50
+00:02:34,850 --> 00:02:38,070
+This is the whole script. Eighteen lines of Python.
+
+51
+00:02:38,750 --> 00:02:42,560
+No API key, no model, just the tokenizer. And
+
+52
+00:02:42,570 --> 00:02:45,460
+this matters for you, because limits and prices are
+
+53
+00:02:45,470 --> 00:02:49,480
+counted in tokens, not words. The same message can
+
+54
+00:02:49,490 --> 00:02:52,820
+cost four times more on the older tokenizer, just
+
+55
+00:02:52,830 --> 00:02:54,750
+because of the language it is written in.
+
+56
+00:02:55,850 --> 00:02:58,790
+Chapter three. The model cannot read text at all,
+
+57
+00:02:58,910 --> 00:03:01,600
+so every token is swapped for its ID, a
+
+58
+00:03:01,610 --> 00:03:05,180
+fixed number in the vocabulary. Space birthday is token
+
+59
+00:03:05,190 --> 00:03:09,480
+seventeen thousand, seven hundred and fifteen. Space mom is
+
+60
+00:03:09,490 --> 00:03:12,920
+three thousand, three hundred and seventeen. But an ID
+
+61
+00:03:12,930 --> 00:03:15,571
+is only a label, like a locker number. Locker
+
+62
+00:03:15,581 --> 00:03:19,020
+thirty is not more similar to locker thirty one.
+
+63
+00:03:20,020 --> 00:03:21,750
+So each ID is looked up in a big
+
+64
+00:03:21,760 --> 00:03:24,850
+table and turned into an embedding: a long list
+
+65
+00:03:24,860 --> 00:03:28,030
+of numbers that the model learned in training. Words
+
+66
+00:03:28,040 --> 00:03:30,210
+that are used in similar ways end up with
+
+67
+00:03:30,220 --> 00:03:33,170
+similar lists. Here is a toy with just three
+
+68
+00:03:33,180 --> 00:03:35,950
+made up numbers per word. Mom and mother score
+
+69
+00:03:35,960 --> 00:03:39,890
+zero point nine nine. Mom and cake, only zero
+
+70
+00:03:39,900 --> 00:03:40,800
+point one six.
+
+71
+00:03:42,090 --> 00:03:45,980
+Real models use far more numbers. In the GPT-3
+
+72
+00:03:45,990 --> 00:03:49,140
+paper from twenty twenty, every token became a list
+
+73
+00:03:49,150 --> 00:03:52,290
+of twelve thousand, two hundred and eighty eight numbers,
+
+74
+00:03:52,810 --> 00:03:54,880
+inside a model with a hundred and seventy five
+
+75
+00:03:54,890 --> 00:03:59,310
+billion parameters. Parameters are the knobs that training tunes.
+
+76
+00:04:00,090 --> 00:04:02,980
+OpenAI has not published these numbers for the models
+
+77
+00:04:02,990 --> 00:04:04,950
+behind ChatGPT today.
+
+78
+00:04:06,150 --> 00:04:09,780
+Chapter four, the clever part. Words change meaning based
+
+79
+00:04:09,790 --> 00:04:13,200
+on their neighbours. Mom next to birthday message means
+
+80
+00:04:13,210 --> 00:04:17,120
+you want something warm, short, and personal. The model
+
+81
+00:04:17,130 --> 00:04:19,220
+needs a way for every token to look at
+
+82
+00:04:19,230 --> 00:04:21,550
+the others. That way is called attention.
+
+83
+00:04:22,910 --> 00:04:27,030
+With attention, each position scores every earlier token: how
+
+84
+00:04:27,050 --> 00:04:28,990
+much does this one matter to me right now?
+
+85
+00:04:29,410 --> 00:04:31,870
+Those scores become weights that add up to one.
+
+86
+00:04:32,430 --> 00:04:35,140
+In this toy, with made up scores, the next
+
+87
+00:04:35,150 --> 00:04:38,160
+word leans most on birthday and mom, and barely
+
+88
+00:04:38,170 --> 00:04:41,080
+on a and for. A real model learns these
+
+89
+00:04:41,090 --> 00:04:42,070
+weights by itself.
+
+90
+00:04:43,350 --> 00:04:46,220
+This idea is the heart of the transformer, the
+
+91
+00:04:46,230 --> 00:04:49,300
+design from a twenty seventeen paper called Attention Is
+
+92
+00:04:49,310 --> 00:04:52,580
+All You Need. A transformer stacks the same block
+
+93
+00:04:52,590 --> 00:04:58,360
+many times: attention, then a small neural network. GPT-3
+
+94
+00:04:58,370 --> 00:05:01,800
+had ninety six of these layers. Each layer refines
+
+95
+00:05:01,810 --> 00:05:03,750
+every token's numbers a little more.
+
+96
+00:05:04,860 --> 00:05:07,340
+And attention does not run just once per layer.
+
+97
+00:05:07,840 --> 00:05:11,250
+It runs many attention heads side by side. Different
+
+98
+00:05:11,260 --> 00:05:14,310
+heads can end up tracking different patterns, like grammar,
+
+99
+00:05:14,320 --> 00:05:18,210
+or which word a pronoun points to. Nobody programs
+
+100
+00:05:18,220 --> 00:05:21,750
+those roles. They emerge in training. By the last
+
+101
+00:05:21,760 --> 00:05:23,750
+layer, the numbers at the end of your prompt
+
+102
+00:05:23,760 --> 00:05:26,200
+hold a rich idea of what should come next.
+
+103
+00:05:27,420 --> 00:05:30,890
+Chapter five. Here is the surprise. After all that
+
+104
+00:05:30,900 --> 00:05:33,950
+work, the model does not output a sentence. It
+
+105
+00:05:33,960 --> 00:05:37,170
+outputs one list: a probability for every token in
+
+106
+00:05:37,180 --> 00:05:40,390
+its vocabulary. Every one of those two hundred thousand
+
+107
+00:05:40,400 --> 00:05:43,870
+pieces gets a score. Happy might score high. Dear
+
+108
+00:05:43,880 --> 00:05:46,680
+might score high. Banana gets almost nothing.
+
+109
+00:05:47,920 --> 00:05:50,390
+To show this without faking anything, I built a
+
+110
+00:05:50,400 --> 00:05:54,190
+tiny model. Big warning: this is a toy. It
+
+111
+00:05:54,200 --> 00:05:57,010
+is not a transformer. It just counts which word
+
+112
+00:05:57,020 --> 00:06:00,650
+follows which, in six made up birthday lines. After
+
+113
+00:06:00,660 --> 00:06:03,730
+the word happy, it says: birthday eighty percent, day
+
+114
+00:06:03,740 --> 00:06:06,780
+twenty percent. That list is all one step produces.
+
+115
+00:06:08,170 --> 00:06:10,260
+Chapter six. So how do you get a whole
+
+116
+00:06:10,270 --> 00:06:13,450
+message? The model picks one token from that list,
+
+117
+00:06:13,570 --> 00:06:15,300
+adds it to the end of the text, and
+
+118
+00:06:15,310 --> 00:06:19,010
+runs everything again, with the new token included. Happy.
+
+119
+00:06:19,550 --> 00:06:24,100
+Then birthday. Then to, you, mom, exclamation mark. Each
+
+120
+00:06:24,110 --> 00:06:26,210
+new word is one full trip through the machine.
+
+121
+00:06:27,450 --> 00:06:30,060
+That is why the answer streams in. You are
+
+122
+00:06:30,070 --> 00:06:33,500
+literally watching the loop run. A long reply is
+
+123
+00:06:33,510 --> 00:06:36,720
+hundreds of trips, and each one rereads everything so
+
+124
+00:06:36,730 --> 00:06:39,420
+far. It is also why the model can't go
+
+125
+00:06:39,430 --> 00:06:42,520
+back and edit an earlier word. Once a token
+
+126
+00:06:42,530 --> 00:06:45,160
+is picked, it becomes part of the input for
+
+127
+00:06:45,170 --> 00:06:46,350
+every step after it.
+
+128
+00:06:47,410 --> 00:06:50,900
+Chapter seven, why it forgets. The model has no
+
+129
+00:06:50,910 --> 00:06:54,460
+memory between those trips. Every step, it rereads the
+
+130
+00:06:54,470 --> 00:06:58,840
+whole conversation as tokens: your messages, its replies, and
+
+131
+00:06:58,850 --> 00:07:02,080
+any hidden instructions. The most tokens it can take
+
+132
+00:07:02,090 --> 00:07:04,470
+in at once is called the context window.
+
+133
+00:07:05,760 --> 00:07:09,990
+Windows have grown a lot. GPT-3 handled two thousand
+
+134
+00:07:10,000 --> 00:07:14,610
+and forty eight tokens. GPT-4o, for example, had a
+
+135
+00:07:14,620 --> 00:07:17,570
+window of a hundred and twenty eight thousand. That
+
+136
+00:07:17,580 --> 00:07:21,170
+sounds endless, but a long chat, pasted code, and
+
+137
+00:07:21,180 --> 00:07:22,540
+documents all fill it up.
+
+138
+00:07:23,630 --> 00:07:26,860
+When a conversation outgrows the window, something has to
+
+139
+00:07:26,870 --> 00:07:30,880
+go. The oldest tokens get dropped, or summarized by
+
+140
+00:07:30,890 --> 00:07:33,340
+the app. So if you told it your mom's
+
+141
+00:07:33,350 --> 00:07:35,780
+name an hour ago, that may simply not be
+
+142
+00:07:35,790 --> 00:07:38,260
+in the window any more. It did not forget
+
+143
+00:07:38,270 --> 00:07:41,060
+like a person. It was never shown those tokens
+
+144
+00:07:41,070 --> 00:07:41,810
+this time.
+
+145
+00:07:42,970 --> 00:07:45,620
+Chapter eight. Why does the same prompt give a
+
+146
+00:07:45,630 --> 00:07:49,000
+different birthday message each time? Because picking the token
+
+147
+00:07:49,010 --> 00:07:52,820
+is a dice roll, weighted by the probabilities. A
+
+148
+00:07:52,830 --> 00:07:56,330
+setting called temperature controls how adventurous that roll is.
+
+149
+00:07:56,910 --> 00:07:59,330
+Here is my toy again, after the word mom.
+
+150
+00:08:00,520 --> 00:08:04,050
+At temperature one, it uses the real counts: exclamation
+
+151
+00:08:04,060 --> 00:08:07,370
+mark sixty seven percent, ever and full stop seventeen
+
+152
+00:08:07,380 --> 00:08:10,590
+each. At zero point two, the top choice takes
+
+153
+00:08:10,600 --> 00:08:14,570
+almost everything: the safe word wins every time. At
+
+154
+00:08:14,580 --> 00:08:17,310
+two, the bars flatten and rarer words get a
+
+155
+00:08:17,320 --> 00:08:21,230
+real chance. Same model, same counts. Only the dice
+
+156
+00:08:21,240 --> 00:08:21,720
+changed.
+
+157
+00:08:22,980 --> 00:08:26,420
+That is the trade off. Low temperature is predictable,
+
+158
+00:08:26,660 --> 00:08:29,930
+good for code and facts. Higher temperature is more
+
+159
+00:08:29,940 --> 00:08:33,210
+varied, good for brainstorming, but more likely to drift
+
+160
+00:08:33,220 --> 00:08:36,310
+off track. Many apps let you adjust it, or
+
+161
+00:08:36,320 --> 00:08:37,620
+quietly pick it for you.
+
+162
+00:08:38,710 --> 00:08:41,790
+Chapter nine. Where do all those probabilities come from?
+
+163
+00:08:42,150 --> 00:08:45,780
+Training. The first stage is called pre training. The
+
+164
+00:08:45,790 --> 00:08:48,440
+model reads an enormous amount of text and plays
+
+165
+00:08:48,450 --> 00:08:51,890
+one game, billions of times: hide the next token,
+
+166
+00:08:52,030 --> 00:08:54,800
+and guess it. When the guess is wrong, every
+
+167
+00:08:54,810 --> 00:08:57,580
+parameter gets nudged a tiny bit, so the right
+
+168
+00:08:57,590 --> 00:08:59,490
+token becomes a little more likely.
+
+169
+00:09:00,760 --> 00:09:04,680
+Nobody writes rules about grammar, facts, or birthday messages.
+
+170
+00:09:05,380 --> 00:09:07,710
+They soak in as side effects of getting better
+
+171
+00:09:07,720 --> 00:09:10,321
+at guessing. But a model fresh out of pre
+
+172
+00:09:10,331 --> 00:09:14,270
+training is a text continuer, not an assistant. Ask
+
+173
+00:09:14,280 --> 00:09:16,470
+it a question, and it might just write more
+
+174
+00:09:16,480 --> 00:09:19,650
+questions, because that is what often follows a question
+
+175
+00:09:19,660 --> 00:09:20,600
+in text online.
+
+176
+00:09:21,860 --> 00:09:25,820
+Chapter ten, teaching it manners. Next comes fine tuning.
+
+177
+00:09:26,400 --> 00:09:29,790
+People write example conversations: a prompt, and a good
+
+178
+00:09:29,800 --> 00:09:32,930
+reply. The model trains on those and learns the
+
+179
+00:09:32,940 --> 00:09:36,250
+shape of a helpful answer. This is called supervised
+
+180
+00:09:36,260 --> 00:09:37,240
+fine tuning.
+
+181
+00:09:38,470 --> 00:09:43,400
+Then comes RLHF, reinforcement learning from human feedback. The
+
+182
+00:09:43,410 --> 00:09:46,700
+model writes several answers to the same prompt. People
+
+183
+00:09:46,710 --> 00:09:50,100
+rank them, best to worst. A separate reward model
+
+184
+00:09:50,110 --> 00:09:52,880
+learns to predict those rankings, and the chat model
+
+185
+00:09:52,890 --> 00:09:56,840
+is trained to earn a higher reward. OpenAI described
+
+186
+00:09:56,850 --> 00:10:01,120
+this in its Instruct GPT paper, and said ChatGPT
+
+187
+00:10:01,130 --> 00:10:02,610
+was trained the same way.
+
+188
+00:10:03,640 --> 00:10:06,410
+Chapter eleven, why it makes things up. Look at
+
+189
+00:10:06,420 --> 00:10:09,210
+the loop again. At every step, the model must
+
+190
+00:10:09,220 --> 00:10:12,490
+output a likely next token. There is no step
+
+191
+00:10:12,500 --> 00:10:15,070
+that checks a fact against a source. If the
+
+192
+00:10:15,080 --> 00:10:18,090
+true answer was rare or missing in training, a
+
+193
+00:10:18,100 --> 00:10:20,930
+fluent guess still comes out, in the same confident
+
+194
+00:10:20,940 --> 00:10:21,420
+tone.
+
+195
+00:10:23,140 --> 00:10:26,030
+OpenAI's own research from twenty twenty five adds a
+
+196
+00:10:26,040 --> 00:10:29,650
+second reason. Training and tests usually score a right
+
+197
+00:10:29,660 --> 00:10:31,870
+answer as one point, and I don't know as
+
+198
+00:10:31,880 --> 00:10:35,610
+zero. Their example: asked for someone's birthday it doesn't
+
+199
+00:10:35,620 --> 00:10:38,270
+know, a guess like September tenth has a one
+
+200
+00:10:38,280 --> 00:10:40,610
+in three hundred and sixty five chance of being
+
+201
+00:10:40,620 --> 00:10:43,560
+right. Saying I don't know is a guaranteed zero.
+
+202
+00:10:44,040 --> 00:10:45,740
+So guessing wins on the scoreboard.
+
+203
+00:10:47,040 --> 00:10:50,070
+So models learn to guess when unsure. Newer models
+
+204
+00:10:50,080 --> 00:10:53,270
+are better at admitting uncertainty, but no model is
+
+205
+00:10:53,280 --> 00:10:56,920
+immune. That is why you still check code, numbers,
+
+206
+00:10:57,180 --> 00:11:00,350
+names, and sources. A fluent answer is not the
+
+207
+00:11:00,360 --> 00:11:01,460
+same as a true one.
+
+208
+00:11:02,570 --> 00:11:05,920
+Let's connect the dots. You press Enter. Your prompt
+
+209
+00:11:05,930 --> 00:11:10,350
+is cut into tokens. Tokens become IDs, then embeddings.
+
+210
+00:11:11,050 --> 00:11:14,820
+Attention mixes in context, layer after layer. The model
+
+211
+00:11:14,830 --> 00:11:18,750
+scores every possible next token, temperature shapes the pick,
+
+212
+00:11:18,910 --> 00:11:20,980
+and the loop runs again until the reply is
+
+213
+00:11:20,990 --> 00:11:24,030
+done. The context window limits what it can see.
+
+214
+00:11:24,610 --> 00:11:27,860
+Pre training taught it language. Fine tuning and human
+
+215
+00:11:27,870 --> 00:11:30,520
+feedback taught it to help. And because it predicts
+
+216
+00:11:30,530 --> 00:11:33,240
+instead of looking things up, it can sound sure
+
+217
+00:11:33,250 --> 00:11:34,310
+and still be wrong.
+
+218
+00:11:35,490 --> 00:11:38,260
+Try it yourself: paste a sentence in your own
+
+219
+00:11:38,270 --> 00:11:40,980
+language into a token counter, and tell me the
+
+220
+00:11:40,990 --> 00:11:44,420
+number in the comments. Then watch how AI tools
+
+221
+00:11:44,430 --> 00:11:47,560
+connect to your own data, in my MCP server
+
+222
+00:11:47,570 --> 00:11:50,890
+video. And subscribe, so the next one finds you.

@@ -1,0 +1,4 @@
+90 | Backend Explained: Which of 8 Layers Makes Your Page Slow? | keyword first (backend explained), number 8 = the 8 boxes on the map, curiosity question from the on-screen hook; does not copy the long video title
+85 | How the Backend Works: Every Layer in One Map | strong search keyword, but close to the long video title Backend Finally Makes Sense: Every Layer in One Map
+80 | Your Page Takes 8 Seconds. Which Backend Layer Is Slow? | pain hook first, keyword later
+74 | DNS, Load Balancer, Cache, Queue: Backend in One Map | tool names, a list, weak curiosity

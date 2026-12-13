@@ -1,0 +1,53 @@
+[  0.00-  2.24] Where should your JWT live?
+[  2.78-  4.08] Local storage or a cookie?
+[  4.36-  7.86] Pick wrong and one bad script can walk away with your login.
+[  8.48- 10.46] Most tutorials say local storage,
+[ 11.10- 13.88] one line of code and the token survives a refresh.
+[ 14.32- 16.54] But any JavaScript on your page can read it.
+[ 16.74- 20.56] Your code, an analytics tag or a hacked NPM package.
+[ 20.94- 23.16] One little script, that's all I need.
+[ 23.52- 24.44] That's XSS.
+[ 25.10- 27.18] A malicious script runs inside your page,
+[ 27.38- 29.18] reads the token and sends it away.
+[ 29.18- 32.92] Now the attacker can use it from any machine until it expires.
+[ 33.56- 36.74] So move it to a cookie with the HTTP only flag.
+[ 37.14- 39.18] Now JavaScript can't read it at all.
+[ 40.48- 41.94] Document.cookie shows me nothing.
+[ 42.38- 44.58] And the browser attaches it to requests by itself.
+[ 45.26- 48.12] Sounds perfect, but that's exactly the new problem.
+[ 48.48- 50.96] You're logged into your bank and you open an evil site.
+[ 51.36- 53.18] It quietly submits a form to the bank
+[ 53.18- 55.26] and the browser attaches your cookie.
+[ 55.68- 57.00] That's CSRF.
+[ 57.56- 59.30] The attacker never reads your token.
+[ 59.92- 61.38] They just make your browser use it.
+[ 61.70- 62.80] The fix is same-site.
+[ 63.20- 66.38] With lax, the cookie stays home on cross-site post requests.
+[ 66.84- 69.96] With strict, it stays home on every cross-site request.
+[ 70.44- 72.84] Add secure so it only travels over HTTPS.
+[ 73.50- 76.20] Now one header does all of it, but here's the honest part.
+[ 76.90- 80.12] HTTP only doesn't make cross-site scripting harmless.
+[ 80.74- 83.24] A script on your page still can't read the token,
+[ 83.44- 85.24] but it can send requests while you're there.
+[ 85.24- 86.86] The difference is theft.
+[ 87.58- 89.62] That attack ends when the page closes.
+[ 90.42- 92.70] A stolen token keeps working from the, from anywhere..
+[ 93.16- 94.30] So what do real apps do?
+[ 94.60- 95.42] A common setup.
+[ 95.94- 97.64] The access token stays in memory
+[ 97.64-101.36] and the refresh token sits in an HTTP only cookie.
+[101.68-103.56] Reload the page, memory is gone.
+[103.94-106.56] So the app quietly asks for a new access token.
+[106.92-109.36] The strongest option is a backend for frontend.
+[109.68-111.70] The browser holds only a session cookie
+[111.70-114.36] and the tokens never reach the browser at all.
+[114.36-115.42] So here's the rule.
+[116.08-118.28] Local storage is the easiest to steal from.
+[119.06-120.26] Cookies need same site.
+[120.72-123.30] And for sensitive apps, keep tokens on the server.
+[123.76-124.06] Quick quiz.
+[124.62-126.98] Can JavaScript read an HTTP only cookie?
+[127.36-128.34] Comment yes or no.
+[128.84-130.26] Comment token for the cheat sheet.
+[130.80-132.86] Next, how you stay logged in for weeks
+[132.86-134.40] on a 15 minute token.

@@ -1,0 +1,52 @@
+{
+ "date": "2026-11-01",
+ "status": "APPROVED",
+ "proposed_at": "2026-10-31 18:10 PKT",
+ "proposed_to": "tech expert",
+ "slots": {
+  "ig_10:00": {
+   "type": "Top-N laws / principles (tour-style list for IG)",
+   "bank_rank": 8,
+   "title": "The coding rules senior developers never break: DRY, KISS, YAGNI and more",
+   "line": "5-6 numbered rule cards (DRY, KISS, YAGNI, single responsibility, fail fast, leave it cleaner), each with a tiny bad-vs-good code card; ends on the full rule grid as the loop frame. No salary or popularity claims.",
+   "approved": true,
+   "dup_check": "clear (checked 230 past Reel/Short dirs + rotation-log + used_topics.json); no DRY/KISS/YAGNI/principles Reel or Short. Flag: FB ran junior vs mid vs senior on 10-30, but that was career scope and on FB; this is code rules on IG.",
+   "decision": "APPROVE"
+  },
+  "fb_10:30": {
+   "type": "How X works",
+   "bank_rank": 33,
+   "title": "How a VPN actually works (and what it can't hide)",
+   "line": "Encrypted tunnel from your device to the VPN server, sites see the VPN server's IP; it does NOT stop logins, cookies or browser fingerprinting from tracking you.",
+   "approved": true,
+   "decision": "SWAP from #11 (UUID vs auto-increment too niche for FB; FB reach follows everyday-action topics). #11 saved for IG later.",
+   "dup_check": "clear (backup from 18:10 proposal)"
+  }
+ },
+ "skipped": {
+  "5": "Underrated salary skills: still a close variant of the 10-29 hired-faster Reel",
+  "10": "Unix vs Linux: Linux core tech repeats the 10-28 IG Linux folders Reel and its 10-31 FB re-post",
+  "11": "UUID vs auto-increment: swapped out of FB by tech expert; back to available, save for IG later"
+ },
+ "approved_at": "2026-10-31 18:15 PKT",
+ "approved_by": "tech expert (standing user permission)",
+ "build_notes": {
+  "all": [
+   "Apply Oct 31 presentation rules: frame-0 confusion hook (question caption, 1 accent keyword, icon card) with the wrong idea struck out early",
+   "One top caption of 4-7 words; visual changes every 1.5-2s",
+   "Static camera, no pans",
+   "2-4 patterns from strike/bignum/dots/equation/checklist/table/rail/code; arrow flow max once",
+   "Light or dark theme chosen per topic",
+   "Same Inter font, 60fps ease-out smoothness, af_heart 0.85, -14 LUFS final_audio, 35-55s",
+   "Safe box x40-940 y285-1635; animated ByteCode logo + SUBSCRIBE/bell end card (1.8s, no spoken ask)",
+   "Review pack includes safe-zone grab and end-card grab; APPROVE.json from tech expert required"
+  ],
+  "ig_10:00": [
+   "Bad-vs-good code cards 4-8 lines each, key line highlighted, bad swaps to good in place"
+  ],
+  "fb_10:30": [
+   "VPN facts from vendor or RFC docs only (e.g. WireGuard/OpenVPN docs, IPsec RFC 4301, cite in sources)",
+   "No 'makes you anonymous' overclaims; state what it can't hide (logins, cookies, fingerprinting, VPN provider sees traffic)"
+  ]
+ }
+}

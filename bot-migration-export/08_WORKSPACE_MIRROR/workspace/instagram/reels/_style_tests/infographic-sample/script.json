@@ -1,0 +1,423 @@
+{
+  "title": "Retry storm: why instant retries take your API down",
+  "topic": "Retry storm (exponential backoff + jitter)",
+  "style": "infographic",
+  "platform": "instagram",
+  "slot": "SAMPLE (not for publishing)",
+  "hook_spoken": "Your API slows down for two seconds, and your own retries finish it off. Why does that happen?",
+  "hook_options": [
+    "Your API slows down for two seconds, and your own retries finish it off. Why does that happen?",
+    "You add retries to make your app reliable, and they take your API down instead. How?",
+    "Your server was only slow, but your clients' retries turned it into an outage. What went wrong?",
+    "You retry every failed request instantly. Here is why that turns a small slowdown into a 503.",
+    "Your interviewer asks what happens when a thousand clients retry at once. What do you answer?"
+  ],
+  "search_phrase": "Retry storm",
+  "cover_title": "You DDoSed yourself",
+  "cover_kicker": "",
+  "cover": {
+    "nodes": [
+      {
+        "icon": "users",
+        "col": "cyan"
+      },
+      {
+        "icon": "server",
+        "col": "blue",
+        "fail": "melt"
+      },
+      {
+        "icon": "db",
+        "col": "amber"
+      }
+    ],
+    "fix_icon": "clock"
+  },
+  "caption": {
+    "line1": "Retry storm: why instant retries turn a slow API into an outage (exponential backoff + jitter)",
+    "cta": "Save this for your next system design interview.",
+    "hashtags": [
+      "#systemdesign",
+      "#distributedsystems",
+      "#backend",
+      "#microservices",
+      "#api"
+    ]
+  },
+  "alt_text": "Animated architecture diagram: clients retry instantly and overload a slow API server (red, 503), then the fix in green: exponential backoff, random jitter and a retry cap.",
+  "loop_line": "Because two slow seconds should never take your API down.",
+  "sources": [
+    "AWS Builders' Library, 'Timeouts, retries, and backoff with jitter' (Marc Brooker): retries can amplify load; use capped exponential backoff with jitter.",
+    "AWS Architecture Blog, 'Exponential Backoff And Jitter' (2015): jitter spreads retries so clients stop retrying in sync.",
+    "Arithmetic shown: 1,000 requests x (1 try + 3 retries) = 4,000 requests; 2 ** n for n in 0..3 = [1, 2, 4, 8] (code card run by the builder)."
+  ],
+  "scenes": [
+    {
+      "narration": "Your API slows down for two seconds, and your own retries finish it off. Why does that happen?",
+      "ig": {
+        "kind": "diagram",
+        "state": "bad",
+        "tag": "RETRY STORM",
+        "head": "Slow for 2 seconds. Then 503.",
+        "nodes": [
+          {
+            "id": "u",
+            "icon": "users",
+            "x": 540,
+            "y": 590,
+            "label": "Clients",
+            "sub": "your apps",
+            "col": "cyan",
+            "lab": "right"
+          },
+          {
+            "id": "a",
+            "icon": "server",
+            "x": 540,
+            "y": 850,
+            "label": "API server",
+            "col": "blue",
+            "lab": "right"
+          },
+          {
+            "id": "d",
+            "icon": "db",
+            "x": 540,
+            "y": 1110,
+            "label": "Database",
+            "sub": "slow for 2 s",
+            "col": "amber",
+            "lab": "right"
+          }
+        ],
+        "edges": [
+          {
+            "a": "u",
+            "b": "a",
+            "flow": 3,
+            "col": "cyan",
+            "ramp": [
+              "retries",
+              "finish"
+            ],
+            "to": 14
+          },
+          {
+            "a": "a",
+            "b": "d",
+            "flow": 3,
+            "col": "cyan"
+          }
+        ],
+        "events": [
+          {
+            "type": "clock",
+            "x": 250,
+            "y": 1110,
+            "label": "+2.0 s",
+            "cue": "two seconds"
+          },
+          {
+            "type": "callout",
+            "node": "u",
+            "text": "retry, retry, retry",
+            "col": "red",
+            "cue": "retries",
+            "dx": -250,
+            "dy": 130
+          },
+          {
+            "type": "fail",
+            "node": "a",
+            "style": "melt",
+            "cue": "finish"
+          },
+          {
+            "type": "stamp",
+            "x": 330,
+            "y": 850,
+            "text": "503",
+            "cue": "why"
+          }
+        ]
+      }
+    },
+    {
+      "narration": "Here's the mistake: every client retries instantly.",
+      "ig": {
+        "kind": "card",
+        "n": 1,
+        "of": 2,
+        "kicker": "THE WRONG WAY",
+        "head": "Retry instantly, every time",
+        "sub": "no wait, no limit",
+        "icon": "clock",
+        "col": "red",
+        "grad": "fire"
+      }
+    },
+    {
+      "narration": "A thousand requests time out together. Each one retries right away, three times. Now the slow server gets four thousand requests, and never recovers. That's a retry storm.",
+      "ig": {
+        "kind": "diagram",
+        "state": "bad",
+        "tag": "01 · THE WRONG WAY",
+        "head": "Every retry hits at once",
+        "nodes": [
+          {
+            "id": "u",
+            "icon": "users",
+            "x": 540,
+            "y": 590,
+            "label": "Clients",
+            "sub": "1,000 requests",
+            "col": "cyan",
+            "lab": "right"
+          },
+          {
+            "id": "a",
+            "icon": "server",
+            "x": 540,
+            "y": 860,
+            "label": "API server",
+            "sub": "already slow",
+            "col": "blue",
+            "lab": "right",
+            "cue": "time out"
+          },
+          {
+            "id": "d",
+            "icon": "db",
+            "x": 540,
+            "y": 1110,
+            "label": "Database",
+            "col": "amber",
+            "lab": "right",
+            "cue": "time out"
+          }
+        ],
+        "edges": [
+          {
+            "a": "u",
+            "b": "a",
+            "flow": 4,
+            "col": "cyan",
+            "burst": "right away"
+          },
+          {
+            "a": "a",
+            "b": "d",
+            "flow": 3,
+            "col": "cyan",
+            "cue": "time out"
+          }
+        ],
+        "events": [
+          {
+            "type": "callout",
+            "node": "u",
+            "text": "3 instant retries each",
+            "col": "red",
+            "cue": "three times",
+            "dx": -250,
+            "dy": 130
+          },
+          {
+            "type": "meter",
+            "node": "a",
+            "label": "load",
+            "t0": "slow server",
+            "until": "never",
+            "dx": -310,
+            "dy": -20
+          },
+          {
+            "type": "math",
+            "x": 540,
+            "y": 1270,
+            "text": "1,000 × (1 + 3) = 4,000 requests",
+            "cue": "four thousand"
+          },
+          {
+            "type": "fail",
+            "node": "a",
+            "style": "overload",
+            "cue": "never"
+          },
+          {
+            "type": "stamp",
+            "x": 300,
+            "y": 720,
+            "text": "RETRY STORM",
+            "cue": "storm"
+          }
+        ]
+      }
+    },
+    {
+      "narration": "The fix is three small changes.",
+      "ig": {
+        "kind": "card",
+        "n": 2,
+        "of": 2,
+        "kicker": "THE FIX",
+        "head": "Back off. Jitter. Cap it.",
+        "sub": "the answer interviewers want",
+        "icon": "shield",
+        "col": "green",
+        "grad": "fresh"
+      }
+    },
+    {
+      "narration": "Wait longer after each failure: one second, then two, then four. Add random jitter, so clients stop retrying in sync. And cap the retries, so a client finally gives up.",
+      "ig": {
+        "kind": "diagram",
+        "state": "good",
+        "tag": "02 · THE FIX",
+        "head": "Back off + add jitter",
+        "nodes": [
+          {
+            "id": "u",
+            "icon": "users",
+            "x": 200,
+            "y": 620,
+            "label": "Clients",
+            "col": "cyan"
+          },
+          {
+            "id": "a",
+            "icon": "server",
+            "x": 540,
+            "y": 620,
+            "label": "API server",
+            "col": "blue"
+          },
+          {
+            "id": "d",
+            "icon": "db",
+            "x": 880,
+            "y": 620,
+            "label": "Database",
+            "col": "amber"
+          }
+        ],
+        "edges": [
+          {
+            "a": "u",
+            "b": "a",
+            "flow": 0,
+            "col": "green",
+            "seq": [
+              [
+                "one second",
+                0.9,
+                "green"
+              ],
+              [
+                "two",
+                0.9,
+                "green"
+              ],
+              [
+                "four",
+                0.9,
+                "green"
+              ]
+            ]
+          },
+          {
+            "a": "a",
+            "b": "d",
+            "flow": 2,
+            "col": "green"
+          }
+        ],
+        "events": [
+          {
+            "type": "code",
+            "y": 830,
+            "title": "backoff.py",
+            "lines": [
+              "delays = [2 ** n for n in range(4)]",
+              "print(delays)"
+            ],
+            "output": [
+              "[1, 2, 4, 8]"
+            ],
+            "cue": "wait longer",
+            "out_cue": "four",
+            "check": {
+              "lang": "python"
+            }
+          },
+          {
+            "type": "callout",
+            "node": "u",
+            "text": "+ random jitter",
+            "col": "violet",
+            "cue": "add random",
+            "dx": 60,
+            "dy": -150
+          },
+          {
+            "type": "chip",
+            "x": 540,
+            "y": 1180,
+            "text": "max 3 retries, then give up",
+            "col": "green",
+            "cue": "cap"
+          },
+          {
+            "type": "check",
+            "node": "a",
+            "cue": "gives up"
+          },
+          {
+            "type": "check",
+            "node": "u",
+            "cue": "in sync"
+          }
+        ]
+      }
+    },
+    {
+      "narration": "Cheat sheet: back off, add jitter, cap your retries. Save this for your next system design interview. Because two slow seconds should never take your API down.",
+      "ig": {
+        "kind": "recap",
+        "head": "Retry cheat sheet",
+        "sub": "say this in the interview",
+        "items": [
+          {
+            "n": 1,
+            "bad": "Retry instantly",
+            "fix": "Exponential backoff: 1 s, 2 s, 4 s",
+            "icon": "clock",
+            "col": "cyan",
+            "cue": "back off"
+          },
+          {
+            "n": 2,
+            "bad": "Every client in sync",
+            "fix": "Add random jitter",
+            "icon": "users",
+            "col": "violet",
+            "cue": "jitter"
+          },
+          {
+            "n": 3,
+            "bad": "Retry forever",
+            "fix": "Cap retries, then give up",
+            "icon": "shield",
+            "col": "green",
+            "cue": "cap"
+          }
+        ],
+        "foot": {
+          "text": "2 slow seconds ≠ an outage",
+          "col": "cyan",
+          "cue": "because"
+        }
+      }
+    }
+  ]
+}

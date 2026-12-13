@@ -1,0 +1,14 @@
+You turned on a VPN, and ads still know it's you. Here's why. 🔒
+
+A VPN wraps your traffic in an encrypted tunnel from your device to the VPN server.
+Your Wi-Fi and internet provider see scrambled data going to one server.
+Websites see the VPN server's IP address, not yours.
+It can't hide your logins, cookies or browser fingerprint, and the VPN company can see where your traffic goes.
+
+Save this, and send it to a friend who thinks a VPN makes them invisible.
+
+Do you use a VPN? Comment one word.
+
+#vpn #cybersecurity #privacy #tech #internet
+
+Full deep dive on YouTube: https://youtu.be/EQ4_VQ7Ktyc

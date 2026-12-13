@@ -1,0 +1,7 @@
+This SQL query returned zero rows. The table has a thousand.
+First trap. WHERE status not equal banned. Null status rows vanish. You get two, not four.
+Worse. WHERE id NOT IN a subquery. One null in that list, and you get zero rows.
+Null means unknown. Unknown equals banned is unknown. Not unknown is still unknown. Filters drop unknown. TRUE only passes.
+Use IS DISTINCT FROM banned. Or NOT EXISTS. Or check nulls with IS NULL.
+Rule. Null is unknown, not a value. NOT IN with null returns nothing. DISTINCT FROM keeps nulls. EXISTS is safe. Always handle null.
+Send this to a friend who writes SQL. Follow bytecodemedia.

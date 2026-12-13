@@ -1,0 +1,16 @@
+Is your password already leaked? Think nobody still uses "password"? Have I Been Pwned has seen it in data breaches 52,372,427 times (Pwned Passwords count, verified 3 Nov 2026).
+Never type your password into a random site to find out. The safe check uses k-anonymity:
+1. Your device hashes the password with SHA-1.
+2. It sends only the first 5 characters of that hash.
+3. The site sends back every leaked hash that starts with those 5 characters, and your device compares the rest locally. Neither your password nor its full hash leaves your device.
+If it matches: change it everywhere, use a password manager, and turn on two-factor. Leaked passwords get tried first.
+Source: https://haveibeenpwned.com/API/v3#PwnedPasswords
+
+Watch next: JWT vs Session Authentication: Why Logout Still Returns 200 OK: https://youtu.be/j757KujtgXM
+
+Follow: Instagram https://www.instagram.com/bytecodemedia/ | Facebook https://www.facebook.com/profile.php?id=61594163806336
+Subscribe: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+#shorts #coding #programming #developer #softwareengineer #tech
+
+Will you check yours? Yes or no? Comment one word.

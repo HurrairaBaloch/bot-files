@@ -1,0 +1,26 @@
+{
+ "duration_35_55": {
+  "pass": true,
+  "info": "39.2s"
+ },
+ "first_frame_check": {
+  "pass": true,
+  "info": "tech=['GitHub'] broken_output=\"GitHub PR review: 'Changes requested' + '14 comments from senior dev' (red) on a dev with title Junior Developer; shakes at 1.4s\" lit=99.7% (manifest+pixels; no OCR on box)"
+ },
+ "tech_spelling": {
+  "pass": true,
+  "info": "clean"
+ },
+ "empty_frame_check": {
+  "pass": true,
+  "info": "samples=78 min_lit=99.00% empty_at=[]"
+ },
+ "early_payoff_6s": {
+  "pass": true,
+  "info": "payoff 'Changes-requested PR shakes red under '3 years in. Still junior?' visible from frame 0' at 1.4s"
+ },
+ "spoken_hook_problem_first": {
+  "pass": true,
+  "info": "first spoken sentence='Three years of coding, and still called junior?' words=8 title_only=False (title goes on the tile; speak the broken result first, <=10 words)"
+ }
+}

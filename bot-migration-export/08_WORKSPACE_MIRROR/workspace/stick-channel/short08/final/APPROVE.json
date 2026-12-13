@@ -1,0 +1,11 @@
+{
+  "video": "/workspace/stick-channel/short08/final/mindstick_short08_lean_into_the_wind.mp4",
+  "sha256": "aad0a40fe734e89df45cb18b6bf6af167706cd4259701a3e01e4badb748d8368",
+  "title": "Lean Into the Wind #shorts",
+  "score": 85,
+  "decision": "approve",
+  "reviewer": "tech expert",
+  "reviewed_at": "2026-12-05T18:45:00+05:00",
+  "window": "2026-12-06 12:00 PKT sharp, only after WAQAS_GO",
+  "notes": "Lean QC (usage-saving): sha match, -14.0 LUFS, -2.6 dBTP, frame tile reviewed. Clear story, gold key words, setbacks and slump read well. Future: make the figure bigger (it sits small in the middle third), make wind streaks stronger, keep the figure behind the reeds on exit. Any rebuild voids this approval."
+}

@@ -1,0 +1,14 @@
+0 {'fig_px': 27477, 'fig_h': 537, 'bbox': (181, 712, 425, 1249), 'fig_yellow_px': 0, 'fig_warm_px': 0, 'ring10_px': 16738, 'ring10_yellow_px': 0, 'fig_mean_rgb': (254, 254, 254)}
+5.3 {'fig_px': 28521, 'fig_h': 487, 'bbox': (137, 762, 395, 1249), 'fig_yellow_px': 0, 'fig_warm_px': 0, 'ring10_px': 17658, 'ring10_yellow_px': 0, 'fig_mean_rgb': (254, 254, 254)}
+9.8 {'fig_px': 36311, 'fig_h': 576, 'bbox': (273, 672, 539, 1248), 'fig_yellow_px': 0, 'fig_warm_px': 0, 'ring10_px': 22122, 'ring10_yellow_px': 0, 'fig_mean_rgb': (254, 254, 254)}
+12.6 {'fig_px': 39613, 'fig_h': 427, 'bbox': (142, 822, 538, 1249), 'fig_yellow_px': 0, 'fig_warm_px': 0, 'ring10_px': 22731, 'ring10_yellow_px': 0, 'fig_mean_rgb': (254, 254, 254)}
+13.79 {'fig_px': 22727, 'fig_h': 401, 'bbox': (214, 848, 549, 1249), 'fig_yellow_px': 0, 'fig_warm_px': 0, 'ring10_px': 14994, 'ring10_yellow_px': 0, 'fig_mean_rgb': (254, 254, 254)}
+14.8 {'fig_px': 22279, 'fig_h': 407, 'bbox': (374, 842, 551, 1249), 'fig_yellow_px': 0, 'fig_warm_px': 0, 'ring10_px': 14609, 'ring10_yellow_px': 0, 'fig_mean_rgb': (254, 254, 254)}
+16.5 {'fig_px': 17376, 'fig_h': 381, 'bbox': (392, 868, 545, 1249), 'fig_yellow_px': 0, 'fig_warm_px': 0, 'ring10_px': 12591, 'ring10_yellow_px': 0, 'fig_mean_rgb': (254, 254, 254)}
+18.5 {'fig_px': 24772, 'fig_h': 582, 'bbox': (327, 667, 613, 1249), 'fig_yellow_px': 0, 'fig_warm_px': 0, 'ring10_px': 19006, 'ring10_yellow_px': 0, 'fig_mean_rgb': (254, 254, 254)}
+21.0 {'fig_px': 25898, 'fig_h': 582, 'bbox': (286, 667, 574, 1249), 'fig_yellow_px': 0, 'fig_warm_px': 0, 'ring10_px': 19014, 'ring10_yellow_px': 0, 'fig_mean_rgb': (254, 254, 254)}
+25.95 {'fig_px': 28058, 'fig_h': 548, 'bbox': (162, 701, 425, 1249), 'fig_yellow_px': 0, 'fig_warm_px': 0, 'ring10_px': 16987, 'ring10_yellow_px': 0, 'fig_mean_rgb': (254, 254, 254)}
+full-height 0 553 (712, 1265)
+full-height 14.8 467 (841, 1308)
+full-height 16.5 434 (868, 1302)
+full-height 18.5 615 (667, 1282)

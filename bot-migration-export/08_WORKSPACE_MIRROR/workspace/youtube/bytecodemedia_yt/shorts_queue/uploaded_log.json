@@ -1,0 +1,251 @@
+{
+  "uploaded": [
+    {
+      "slug": "reel-401-vs-403",
+      "source_path": "/workspace/instagram/reels/reel-401-vs-403/out",
+      "sha256": "48a8a12526db293ba8fe5b2c5b7e1efac8bb3189bd7b4d40f72add48cc4c53c1",
+      "youtube_url": "https://youtube.com/shorts/Cn3qsdcRFAU",
+      "uploaded_at": "2026-10-04T14:11:40+05:00"
+    },
+    {
+      "slug": "reel-sql-injection-login",
+      "source_path": "/workspace/instagram/reels/reel-sql-injection-login/out",
+      "sha256": "858b815b824b89dc713f42f63130517b683a6f80a7ccde93c53ec79ca57bb6a9",
+      "youtube_url": "https://youtube.com/shorts/dlQ04yx786c",
+      "uploaded_at": "2026-10-04T17:11:35+05:00"
+    },
+    {
+      "slug": "java-hashmap",
+      "source_path": "/workspace/instagram/reels/_fb_backfill/java-hashmap",
+      "sha256": "4bd5e3e2a3781f60e22c38404280313edc4881e8a89cda1561f688948b0fb1c1",
+      "youtube_url": "https://youtube.com/shorts/Y6z6YbpgYYM",
+      "uploaded_at": "2026-10-05T11:04:59+05:00"
+    },
+    {
+      "slug": "reel-what-happens-when-you-type-a-url",
+      "source_path": "/workspace/instagram/reels/reel-what-happens-when-you-type-a-url/out",
+      "sha256": "54a82da021433f40adc19a0c57724724f48c6e92fb5a210e75f26b4e672cddd9",
+      "youtube_url": "https://youtube.com/shorts/EXup8RlJbHQ",
+      "uploaded_at": "2026-10-05T17:07:00+05:00"
+    },
+    {
+      "slug": "sql-null-not-in",
+      "source_path": "/workspace/instagram/reels/_fb_backfill/sql-null-not-in",
+      "sha256": "029e73bdca7d077bdd79235b1b4c835483f12dab1bfecd8484122064b8487990",
+      "youtube_url": "https://youtube.com/shorts/bGynoKk9ZVU",
+      "uploaded_at": "2026-10-06T11:06:01+05:00"
+    },
+    {
+      "slug": "reel-tcp-vs-udp-video-calls",
+      "source_path": "/workspace/instagram/reels/reel-tcp-vs-udp-video-calls/out",
+      "sha256": "16627fb51c13483898730f1eb227f91e36f462a9a7c9681d21b5054b14295c75",
+      "youtube_url": "https://youtube.com/shorts/c52rzQlk3uk",
+      "uploaded_at": "2026-10-06T17:13:57+05:00"
+    },
+    {
+      "slug": "async-await-foreach",
+      "source_path": "/workspace/instagram/reels/_fb_backfill/async-await-foreach",
+      "sha256": "41c826bd98bcc1a5f7d5ae085ece0ef918b95b20e92283edd5ac64640a6758ee",
+      "youtube_url": "https://youtube.com/shorts/3yl6bE9aCZg",
+      "uploaded_at": "2026-10-07T11:05:55+05:00"
+    },
+    {
+      "slug": "reel-sql-vs-nosql-choose",
+      "source_path": "/workspace/instagram/reels/reel-sql-vs-nosql-choose/out",
+      "sha256": "2c76e9925ddd1e668d20437be7200dbd1752812ca7b48225c915d466eb270c58",
+      "youtube_url": "https://youtube.com/shorts/vOF6d-9dPx4",
+      "uploaded_at": "2026-10-07T17:08:41+05:00"
+    },
+    {
+      "slug": "react-stale-closure",
+      "source_path": "/workspace/instagram/reels/_fb_backfill/react-stale-closure",
+      "sha256": "d1492275272d9348cd335dd4487bb5af07d9ade45b3d8be45625b63ffc4ea782",
+      "youtube_url": "https://youtube.com/shorts/PmS8Yf8A_yM",
+      "uploaded_at": "2026-10-08T11:11:53+05:00"
+    },
+    {
+      "slug": "reel-go-defer-order",
+      "source_path": "/workspace/instagram/reels/reel-go-defer-order",
+      "sha256": "83df0cb68f9b342db1eed53a40c6e74b6c335bece03beb0a0436859d0278a7bb",
+      "youtube_url": "https://youtube.com/shorts/U_-2eAMZRk0",
+      "uploaded_at": "2026-10-08T12:30:00+05:00",
+      "extra": true,
+      "note": "scheduled extra, user request 2026-10-08"
+    },
+    {
+      "slug": "reel-structured-outputs",
+      "source_path": "/workspace/instagram/reels/reel-structured-outputs",
+      "sha256": "4c99636f98ade0a28a15fab436479c9d69847a24a50f156c34accbe5acf12ef6",
+      "youtube_url": "https://youtube.com/shorts/Yb7YMhVIy-c",
+      "uploaded_at": "2026-10-08T15:00:00+05:00",
+      "extra": true,
+      "note": "scheduled extra, user request 2026-10-08"
+    },
+    {
+      "slug": "reel-n-plus-1-query-v5",
+      "source_path": "/workspace/instagram/reels/reel-n-plus-1-query-v5/out",
+      "sha256": "89c8e9d3c91e5a47908adb57dac41718496bad69ecd4bf6ef3f413ea0b9eeca1",
+      "youtube_url": "https://youtube.com/shorts/_fYhFnz0ht0",
+      "uploaded_at": "2026-10-08T17:08:59+05:00"
+    },
+    {
+      "slug": "prompt-injection",
+      "source_path": "/workspace/instagram/reels/_fb_backfill/prompt-injection",
+      "sha256": "8a3b3dcfcd29c4df34153945cc57a9d17405b9cdd4d37dc026ad6a763b9d9faf",
+      "youtube_url": "https://youtube.com/shorts/6tmUE5Q5Jzg",
+      "uploaded_at": "2026-10-09T11:04:14+05:00"
+    },
+    {
+      "slug": "nestjs-race-condition",
+      "source_path": "/workspace/instagram/reels/_fb_backfill/nestjs-race-condition",
+      "sha256": "6ac85341693ac2914001620347b07e3adc041e0fab9a4bfbe44976f9f445ebac",
+      "youtube_url": "https://youtube.com/shorts/cfXYye3ioGg",
+      "uploaded_at": "2026-10-09T17:21:41+05:00"
+    },
+    {
+      "slug": "reel-process-vs-thread",
+      "source_path": "/workspace/instagram/reels/reel-process-vs-thread/out",
+      "sha256": "badc8fb3e981255ee7cd5129a9d833dc7dd270c8b63b39e88867748e3d142317",
+      "youtube_url": "https://youtube.com/shorts/rzMCj_vqH0A",
+      "uploaded_at": "2026-10-10T11:05:11+05:00"
+    },
+    {
+      "slug": "reel-sessions-load-balancer",
+      "source_path": "/workspace/instagram/reels/reel-sessions-load-balancer",
+      "sha256": "44783c86bd222833c08dfa046128e28e67279a74ffbc96c09ccbe098b8874e25",
+      "youtube_url": "https://youtube.com/shorts/wLVqFAhMh1E",
+      "uploaded_at": "2026-10-10T13:15:00+05:00",
+      "extra": true,
+      "note": "scheduled extra, user request 2026-10-10"
+    },
+    {
+      "slug": "reel-docker-container-vs-vm",
+      "source_path": "/workspace/instagram/reels/reel-docker-container-vs-vm/out",
+      "sha256": "fe7185f602c10984d0943253c043e163cea6c6f4327d48b22d010dbb8287d6c1",
+      "youtube_url": "https://youtube.com/shorts/tog0huZnOUw",
+      "uploaded_at": "2026-10-10T17:07:48+05:00"
+    },
+    {
+      "slug": "reel-slopsquatting",
+      "source_path": "/workspace/instagram/reels/reel-slopsquatting/out",
+      "sha256": "6541bfa42a1809dfdc000727fb16e1aa352cad0f585f635a8e4ab428b96a5fca",
+      "youtube_url": "https://youtube.com/shorts/jZGALcZt27I",
+      "uploaded_at": "2026-10-11T11:04:29+05:00"
+    },
+    {
+      "slug": "reel-cors-error",
+      "source_path": "/workspace/instagram/reels/reel-cors-error/out",
+      "sha256": "a0b5638d3dceefcdf6e2ffbb6d4453e7dfae3fb10e4bbbd936c95014b28eb79d",
+      "youtube_url": "https://youtube.com/shorts/zEm2MECpoUs",
+      "uploaded_at": "2026-10-11T17:04:44+05:00"
+    },
+    {
+      "slug": "reel-reasoning-tokens-cost",
+      "source_path": "/workspace/instagram/reels/reel-reasoning-tokens-cost/out",
+      "sha256": "de22fbb4f8345120cc5139a5f8b3def95703b7926d867389d2d99793ccba85db",
+      "youtube_url": "https://youtube.com/shorts/SX63cRlf0no",
+      "uploaded_at": "2026-10-12T17:18:22+05:00"
+    },
+    {
+      "slug": "reel-finetune-vs-rag-vs-prompt",
+      "source_path": "/workspace/instagram/reels/reel-finetune-vs-rag-vs-prompt/out",
+      "sha256": "4365371cb76232c98171b46696983b40b21df52a51ae0c6722940c1c49be3b30",
+      "youtube_url": "https://youtube.com/shorts/zJ5ZOpw5nlM",
+      "uploaded_at": "2026-10-12T17:23:52+05:00"
+    },
+    {
+      "slug": "reel-python-gil-threads",
+      "source_path": "/workspace/instagram/reels/reel-python-gil-threads/out",
+      "sha256": "35b70ef108a52c76fd1ebf45bc7aa82cca2cce426546a465b0bfc349be1ae2ae",
+      "youtube_url": "https://youtube.com/shorts/o0UR_lkFFbc",
+      "uploaded_at": "2026-10-13T11:11:21+05:00"
+    },
+    {
+      "slug": "reel-poison-message-dlq",
+      "source_path": "/workspace/instagram/reels/reel-poison-message-dlq/out",
+      "sha256": "254cbe18095b49fa66c853ae69f9e7bfcd3f9abfb87363c6d5588e7af276ddb5",
+      "youtube_url": "https://youtube.com/shorts/sj1Qx20OBMs",
+      "uploaded_at": "2026-10-13T17:12:29+05:00"
+    },
+    {
+      "slug": "reel-deadlock-30",
+      "source_path": "/workspace/instagram/reels/reel-deadlock-30/out",
+      "sha256": "b7ab17bfaf52bac59dd9eb5a260bde4611e062a7dc0644b4e2fc4f474ed948fa",
+      "youtube_url": "https://youtube.com/shorts/TRNY_YTcOFc",
+      "uploaded_at": "2026-10-14T15:07:32+05:00"
+    },
+    {
+      "slug": "reel-circuit-breaker",
+      "source_path": "/workspace/instagram/reels/reel-circuit-breaker/out",
+      "sha256": "55c257b91d8392c8d3c12920c1c608f51dbef7891f202809698655cadbe7a579",
+      "youtube_url": "https://youtube.com/shorts/_mpmy-T1Mcg",
+      "uploaded_at": "2026-10-15T10:09:36+05:00"
+    },
+    {
+      "slug": "reel-python-mutable-default",
+      "source_path": "/workspace/instagram/reels/reel-python-mutable-default/out",
+      "sha256": "b48ec4ff5dd93aca3414459498c4b4dc7157aed69b94a7b3a02e149f3869da8e",
+      "youtube_url": "https://youtube.com/shorts/nyizRU9EinU",
+      "uploaded_at": "2026-10-15T18:05:37+05:00"
+    },
+    {
+      "slug": "reel-js-loose-vs-strict-equality",
+      "source_path": "/workspace/instagram/reels/reel-js-loose-vs-strict-equality/out",
+      "sha256": "2cdd3aef7578dc95c0ca6ed927c125642dd5f4221cd3f3488c2595caa126de01",
+      "youtube_url": "https://youtube.com/shorts/gDk_AlEHEUw",
+      "uploaded_at": "2026-10-16T09:25:58+05:00"
+    },
+    {
+      "slug": "reel-teaser-url-9-stops",
+      "source_path": "/workspace/instagram/reels/reel-teaser-url-9-stops/out",
+      "sha256": "76fcb7c6decfd5a11c45cd3cd80a367dec586e6fad45f07b450d5d82134b713a",
+      "youtube_url": "https://youtube.com/shorts/IldS1Xz2ueI",
+      "uploaded_at": "2026-10-16T14:50:30+05:00"
+    },
+    {
+      "slug": "reel-sql-where-null",
+      "source_path": "/workspace/instagram/reels/reel-sql-where-null/out",
+      "sha256": "fb8c5b4638e46e94ac80d943f672a96e8d7cde112177065b55ee523ebe38a4ff",
+      "youtube_url": "https://youtube.com/shorts/oygKJ69kB-A",
+      "uploaded_at": "2026-10-17T09:23:46+05:00"
+    },
+    {
+      "slug": "reel-java-string-equals",
+      "source_path": "/workspace/instagram/reels/reel-java-string-equals/out",
+      "sha256": "c2600bd3846157929ef890fcea9cb88f022a9777c5b4c308a7e1df4d56a20a33",
+      "youtube_url": "https://youtube.com/shorts/1Z8wwvz7C-E",
+      "uploaded_at": "2026-10-17T14:30:46+05:00"
+    },
+    {
+      "slug": "reel-js-settimeout-zero-runs-last",
+      "source_path": "/workspace/instagram/reels/reel-js-settimeout-zero-runs-last/out",
+      "sha256": "99e0a788d183a0312e6bccc8ea5ed2e4f2bd1b3fef32dd0e89675471153ee760",
+      "youtube_url": "https://youtube.com/shorts/Di_J4XgtZRY",
+      "uploaded_at": "2026-10-18T14:30:00+05:00",
+      "note": "marked late 2026-10-20 (uploaded via Studio earlier)"
+    },
+    {
+      "slug": "reel-sql-left-join-where-inner",
+      "source_path": "/workspace/instagram/reels/reel-sql-left-join-where-inner/out",
+      "sha256": "1a4c169ff21094a71726aeea2c80798fdd5f53dd88958d9cff79dd26e12e900b",
+      "youtube_url": "https://youtube.com/shorts/RztyIESxQ-c",
+      "uploaded_at": "2026-10-19T09:30:00+05:00",
+      "note": "marked late 2026-10-20 (uploaded via Studio earlier)"
+    },
+    {
+      "slug": "reel-http-put-vs-patch-one-field",
+      "source_path": "/workspace/instagram/reels/reel-http-put-vs-patch-one-field/out",
+      "sha256": "f488f8c2ad0de5f334ec748ec001abefbed35999b1dffa3ded623c1b0ec8780d",
+      "youtube_url": "https://youtube.com/shorts/7s7Uts8MyVI",
+      "uploaded_at": "2026-10-19T14:40:00+05:00",
+      "note": "marked late 2026-10-20 (uploaded via Studio earlier)"
+    },
+    {
+      "slug": "reel-sql-count-star-vs-column",
+      "source_path": "/workspace/instagram/reels/reel-sql-count-star-vs-column/out",
+      "sha256": "b5f7ad7dcd9f71259d7b3a9d7261ff156c4fe7d679b73299e67b91bf3798a3ef",
+      "youtube_url": "https://youtube.com/shorts/byYhKrsHvPE",
+      "uploaded_at": "2026-10-20T14:22:39+05:00"
+    }
+  ]
+}

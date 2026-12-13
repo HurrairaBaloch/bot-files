@@ -1,0 +1,16 @@
+{
+ "slot": "2026-10-25 10:30 PKT fb_10:30 (Facebook only)",
+ "title": "Git vs GitHub: why your first git push fails",
+ "hooks": "5 scored hook variants (score /100: problem-first, concrete output at 0s, <=10 words, curiosity, beginner-relatable for FB)\n1. [specific problem callout] \"You installed Git, but git push fails.\" + frame0 terminal `$ git push` -> `fatal: No configured push destination.` \u2014 89  <- PICKED (7 words)\n2. [curiosity gap] \"Git and GitHub are not the same thing.\" \u2014 80 (no broken output in speech)\n3. [negative contrast] \"GitHub is not Git, and your push proves it.\" \u2014 74\n4. [stakes] \"Your code never left your laptop.\" \u2014 72 (vaguer)\n5. [outcome preview] \"Push your first project to GitHub in two commands.\" \u2014 58 (tutorial framing)\n",
+ "code": [
+  [
+   "sandbox/demo.sh",
+   "code_demo.sh"
+  ],
+  [
+   "sandbox/run_output.txt",
+   "code_run_output.txt"
+  ]
+ ],
+ "notes": "Type: X vs Y comparison (beginner, broad FB). neon_motion v3; orange/violet/cyan, synth_pulse music (FB 10-24 violet/lime + bcm_upbeat). Opener = comparison split tiles + failing terminal at frame 0. 12 scenes, longest 4.6s. Mid-runtime comment question scene at 19.2s (39%) + pill during d1 (~47%) + end. Code PASS git 2.47.3 (local bare repo stands in for GitHub): git push -> fatal: No configured push destination.; after remote add, push -u -> branch 'main' set up to track 'origin/main'. YT: no topic long video -> channel URL.\n\n2026-10-25 tech expert FIX applied: fix window re-rendered as GitHub order (git remote add origin <url> / git branch -M main / git push -u origin main) + note \"plain git init may create master\"; fix narration now says rename your branch to main. Verified with git 2.47.3, fresh config (no init.defaultBranch): plain git init -> master; push -u origin main before rename -> \"error: src refspec main does not match any\"; after branch -M main -> pushed, tracking origin/main. Caption: same 3 commands, YT https://youtu.be/t_uXaF6orNk (oEmbed author ByteCode Media), send-to-a-friend line. Previous sha 49f8e857...cdc1cb superseded."
+}

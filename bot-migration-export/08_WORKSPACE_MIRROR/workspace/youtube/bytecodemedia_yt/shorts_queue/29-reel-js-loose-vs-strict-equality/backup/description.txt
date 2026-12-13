@@ -1,0 +1,11 @@
+JavaScript interview question #6: why is '0' == 0 true, and should you use == or ===?
+Double equals converts types first (type coercion), so '0' and even '' equal 0. Triple equals checks type and value, so use === by default.
+Send this to a friend learning JavaScript.
+
+Follow ByteCode Media:
+Instagram: https://www.instagram.com/bytecodemedia/
+Facebook: https://www.facebook.com/profile.php?id=61594163806336
+
+#shorts #coding #programming #developer #softwareengineer #tech
+
+One word: double or triple? Comment below.

@@ -1,0 +1,22 @@
+RAG Part 5 — why your RAG app is hallucinating (series ends).
+
+Part 4 was vector DBs. Your RAG still invents answers — why?
+
+WHAT: Hallucination = confident text that is NOT grounded in retrieved docs (missing, wrong, or ignored context).
+
+HOW:
+• Wrong chunks retrieved
+• Chunks too small / too large
+• No re-ranking
+• Prompt ignores citations
+• Stale index
+• Model invents when unsure
+
+Fix: better retrieval + force cite-or-say-I-don't-know.
+
+Takeaway: usually a retrieval + grounding problem — not just the model.
+
+Follow @bytecodemedia for more backend and AI deep-dives.
+
+#RAG #AIengineering #LLMs #backend #softwareengineer
+@bytecodemedia

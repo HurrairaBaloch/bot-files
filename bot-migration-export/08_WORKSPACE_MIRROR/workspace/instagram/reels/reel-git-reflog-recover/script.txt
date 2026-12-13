@@ -1,0 +1,8 @@
+You ran git reset hard and lost a day of work. It's not gone.
+git log looks empty because reset moved HEAD. The commit is still on disk.
+Type git reflog. It is a diary of every HEAD move, including the one you just undid.
+Find the line with your commit message. Copy that short hash — usually the entry at one.
+Safest fix: git branch rescue, then the hash. Or reset hard to that hash to move HEAD back.
+By default the reflog keeps entries for ninety days. After that, act fast or they can vanish.
+Cheatsheet: git reflog, find the hash, then branch rescue. Save this before you panic.
+Send this to a friend before their next hard reset. Follow bytecodemedia. Not gone — reflog.

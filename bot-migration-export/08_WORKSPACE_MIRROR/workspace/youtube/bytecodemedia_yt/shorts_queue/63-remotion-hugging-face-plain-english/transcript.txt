@@ -1,0 +1,7 @@
+You need an AI model. Do you train one from scratch?
+No. You grab one from Hugging Face, the GitHub of AI models.
+The Hub has three shelves. Models, datasets to train them, and Spaces, which are live demo apps.
+Today it lists over 3.2 million models.
+Before you grab one, read its model card: what it does, what data trained it, and its license.
+Then three steps in Python. Import pipeline, pick a task, and pass your text. It answers: positive.
+So remember. Hub, card, pipeline. Which model will you try first?

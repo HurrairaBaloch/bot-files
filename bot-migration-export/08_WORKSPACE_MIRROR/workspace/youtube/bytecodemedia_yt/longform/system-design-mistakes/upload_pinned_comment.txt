@@ -1,0 +1,1 @@
+Quick check from mistake 2: a cache key is read 2,000 times a second and takes 0.2 s to rebuild. When it expires, about how many identical queries hit the database? (Answer at 01:26.) And which of the 5 mistakes bit you in production? Reply with the number.

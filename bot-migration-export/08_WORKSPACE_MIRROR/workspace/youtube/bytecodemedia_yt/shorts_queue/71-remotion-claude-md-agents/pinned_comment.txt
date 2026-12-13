@@ -1,0 +1,1 @@
+Every Claude Code session starts fresh. Put concrete rules in CLAUDE.md at the repo root, or use AGENTS.md if you have no CLAUDE.md. Which rule would you add first? How ChatGPT actually works: https://youtu.be/52Esovl-QW4

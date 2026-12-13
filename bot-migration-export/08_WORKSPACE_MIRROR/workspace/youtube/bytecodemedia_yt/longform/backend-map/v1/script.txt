@@ -1,0 +1,24 @@
+[S0 HOOK]
+You click Buy, and at least eight systems wake up behind that one button. Most developers can name two. In the next few minutes, we'll build the whole backend as one map, layer by layer, so it finally makes sense.
+[S1 CLIENT]
+It starts with the client. That's your browser or your phone app. It doesn't hold the shop's data. It just sends a request and waits for an answer. Think of a customer at a counter. The customer asks, and the kitchen does the work. Everything else on this map is the kitchen.
+[S2 DNS]
+But the client only knows a name, like shop dot com. Computers talk in numbers, called IP addresses. DNS, the domain name system, turns the name into an address. It's the phone book of the internet. And the answer gets cached for a while, so the lookup doesn't happen every single time.
+[S3 CDN]
+Next comes the CDN, a content delivery network. It's a set of servers spread around the world that keep copies of your images, scripts and styles close to your users. Someone in Karachi gets the logo from a nearby server, not from a machine on the other side of the planet. It's like local shops stocking the same bestseller, so nobody waits for shipping.
+[S4 LOAD BALANCER]
+Requests that need fresh data move on to the load balancer. One server can only handle so much, so you run several copies of your app. The load balancer spreads requests across them, and if one server crashes, it stops sending traffic there. Picture a host at a busy restaurant, seating each guest with a free waiter. Users never see it, but it's a big part of why a site stays up when one machine dies.
+[S5 API SERVER]
+Now we reach the API server, where your actual code runs. It checks who you are, validates the order, applies the business rules and decides what to read or write. Node, Django, Spring and Go all live here. This is the chef. It follows the recipe, but it doesn't store the ingredients. A good API server keeps no memory between requests, which is why the load balancer can send you to any copy.
+[S6 CACHE]
+Asking the database for the same thing again and again is slow, so we add a cache. Tools like Redis keep hot data in memory, and memory is far faster than disk. It's the chef keeping the most used spices on the counter instead of walking to the store room. The hard part isn't speed. It's knowing when cached data is out of date.
+[S7 DATABASE]
+Behind the cache sits the database, the source of truth. Users, orders, payments. A relational database like PostgreSQL stores rows in tables and uses transactions, so an order and its payment are saved together, or not at all. That's the bank vault of the map. Slower to open than the counter, but built so nothing gets lost.
+[S8 QUEUE AND WORKERS]
+Some work shouldn't make the user wait. Sending the receipt email, resizing a photo, updating stock. The API server drops a message into a queue, like RabbitMQ or Amazon SQS, and replies right away. Background workers pick up messages and do the work. It's the ticket rail in a kitchen. Orders hang there, and cooks take the next one when they're free.
+[S9 OBJECT STORAGE]
+Finally, files. Photos, videos, PDF invoices. They don't belong in your database. They go to object storage, like Amazon S3, which launched in 2006. Each file gets a key, and you fetch it by that key. Think of a giant warehouse with numbered shelves. The database just remembers the shelf number, and the CDN can hand the file straight to your users.
+[S10 THE WHOLE MAP]
+So here's the whole map. The client asks. DNS finds the address. The CDN serves what it can from nearby. The load balancer spreads the rest. The API server runs your logic, checking the cache first, then the database. Slow jobs go to the queue, and files sit in object storage. The verdict: you don't need all nine on day one. A small app is often just an API server and a database. Every other box gets added when a real problem shows up.
+[S11 WATCH NEXT]
+If you want to see the chips that run all of this, my CPU, GPU, TPU and NPU video is on screen now. Which box on this map do you use least? Tell me in the comments.

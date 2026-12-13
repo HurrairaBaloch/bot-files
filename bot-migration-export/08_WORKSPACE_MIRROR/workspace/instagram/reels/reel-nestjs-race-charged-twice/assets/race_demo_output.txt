@@ -1,0 +1,38 @@
+{
+  "buggy": {
+    "r1": {
+      "reqId": "r1",
+      "charged": true,
+      "chargeId": "ch_r1"
+    },
+    "r2": {
+      "reqId": "r2",
+      "charged": true,
+      "chargeId": "ch_r2"
+    },
+    "chargeCount": 2,
+    "charges": [
+      "ch_r1",
+      "ch_r2"
+    ]
+  },
+  "atomic": {
+    "r1": {
+      "reqId": "r1",
+      "charged": true,
+      "chargeId": "ch_r1",
+      "count": 1
+    },
+    "r2": {
+      "reqId": "r2",
+      "charged": false,
+      "reason": "lost_race",
+      "count": 0
+    },
+    "chargeCount": 1,
+    "charges": [
+      "ch_r1"
+    ]
+  }
+}
+ASSERT_OK buggy=2 atomic=1

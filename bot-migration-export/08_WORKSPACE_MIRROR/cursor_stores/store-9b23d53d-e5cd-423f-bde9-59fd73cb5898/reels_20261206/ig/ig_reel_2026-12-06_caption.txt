@@ -1,0 +1,7 @@
+Interviewer asked: how does Java's garbage collection pause for under 1 millisecond? 🧹
+
+Garbage collection in 4 steps: objects your code can't reach are garbage. The collector marks everything it can reach from the roots, sweeps the rest, and checks young objects most often.
+
+Edge case: your app keeps adding objects to a list and never removes them. What is this bug called? Comment below 👇
+
+#bytecodemedia #garbagecollection #java #coding #programming #developer #softwareengineer #codinginterview #computerscience #tech

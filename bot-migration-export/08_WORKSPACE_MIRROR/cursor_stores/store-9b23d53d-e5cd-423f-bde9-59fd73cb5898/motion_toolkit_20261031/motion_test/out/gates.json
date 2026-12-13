@@ -1,0 +1,34 @@
+{
+ "duration_35_55": {
+  "pass": true,
+  "info": "36.9s"
+ },
+ "first_frame_check": {
+  "pass": true,
+  "info": "tech=['Git'] broken_output=\"'Copy folders' card (red folder icon) struck out at ~2s, swapped to 'Git commits'; project_final_v2_REAL\" lit=12.3% (manifest+pixels; no OCR on box)"
+ },
+ "tech_spelling": {
+  "pass": true,
+  "info": "clean"
+ },
+ "empty_frame_check": {
+  "pass": true,
+  "info": "samples=74 min_lit=2.49% empty_at=[]"
+ },
+ "early_payoff_6s": {
+  "pass": true,
+  "info": "payoff 'Copy folders struck out -> Git commits' at 4.8s"
+ },
+ "spoken_hook_problem_first": {
+  "pass": true,
+  "info": "first spoken sentence='You lost a whole day of work.' words=7 title_only=False (title goes on the tile; speak the broken result first, <=10 words)"
+ },
+ "safe_zone_4x5_icons": {
+  "pass": true,
+  "info": "max_outside_px=0 fail_frames=[] overlay=/workspace/scratch/motion_test/out/safe_zone_overlay.png"
+ },
+ "end_card_logo_subscribe": {
+  "pass": true,
+  "info": "props.dur=35.08 video=36.90s end_card_grab=/workspace/scratch/motion_test/out/end_card.png (needs Remotion engine >=2026-10-30 safe build)"
+ }
+}

@@ -1,0 +1,773 @@
+{
+ "theme": {
+  "bg": "#F2FBF7",
+  "bgGrid": "rgba(10,90,60,0.08)",
+  "card": "#FFFFFF",
+  "ink": "#0F2A20",
+  "sub": "#456B5C",
+  "accent": "#047857",
+  "accent2": "#2563EB",
+  "line": "#A9CDBE",
+  "bad": "#DC2626",
+  "shadow": "0 10px 30px rgba(15,42,32,0.10), 0 2px 6px rgba(15,42,32,0.06)"
+ },
+ "staticCam": true,
+ "hook": {
+  "big": [
+   ""
+  ],
+  "win": {
+   "title": "",
+   "lines": []
+  },
+  "out": -5,
+  "back": 9999,
+  "shake": 9999
+ },
+ "titles": [
+  [
+   0,
+   "",
+   ""
+  ]
+ ],
+ "cam": [
+  [
+   0,
+   450,
+   500,
+   1
+  ]
+ ],
+ "nodes": [],
+ "arrows": [],
+ "fitEnd": false,
+ "topCaptions": [
+  [
+   0,
+   "Why can't anyone change your *Python*?"
+  ],
+  [
+   3.72,
+   "Five rules *senior devs* follow"
+  ],
+  [
+   9.02,
+   "1. *DRY*: write it once"
+  ],
+  [
+   15.94,
+   "2. *KISS*: keep it simple"
+  ],
+  [
+   21.56,
+   "3. *YAGNI*: skip the extras"
+  ],
+  [
+   26.73,
+   "4. *One job* per function"
+  ],
+  [
+   32.5,
+   "5. *Fail fast* at the door"
+  ],
+  [
+   37.78,
+   "Five rules, *easy* changes"
+  ]
+ ],
+ "blocks": [
+  {
+   "type": "strike",
+   "at": -0.6,
+   "off": 4.9,
+   "wrong": "Comments",
+   "right": "Better rules",
+   "icon": "MessageSquareText",
+   "swapAt": 2.2,
+   "note": "SnackDash: 1 change, 9 files",
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "rail",
+   "at": 5.1,
+   "off": 8.72,
+   "step": 0.45,
+   "items": [
+    {
+     "title": "DRY",
+     "sub": "write it once",
+     "icon": "Copy"
+    },
+    {
+     "title": "KISS",
+     "sub": "keep it simple",
+     "icon": "Feather"
+    },
+    {
+     "title": "YAGNI",
+     "sub": "skip the extras",
+     "icon": "Scissors"
+    },
+    {
+     "title": "One job",
+     "sub": "per function",
+     "icon": "Target"
+    },
+    {
+     "title": "Fail fast",
+     "sub": "check at the door",
+     "icon": "ShieldAlert"
+    }
+   ],
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "code",
+   "at": 9.02,
+   "off": 15.64,
+   "title": "snackdash/tax.py",
+   "key": 0,
+   "swapAt": 5.24,
+   "bad": [
+    "cart = price * 1.17",
+    "invoice = price * 1.17",
+    "refund = price * 1.17",
+    "# 3 copies, 3 bugs"
+   ],
+   "good": [
+    "TAX = 1.17",
+    "cart = price * TAX",
+    "invoice = price * TAX",
+    "refund = price * TAX"
+   ],
+   "top": 515,
+   "height": 950,
+   "lh": 2.1
+  },
+  {
+   "type": "code",
+   "at": 15.94,
+   "off": 21.26,
+   "title": "snackdash/fee.py",
+   "key": 1,
+   "swapAt": 3.86,
+   "bad": [
+    "def fee(km, pro):",
+    "  return (2 if pro else 4) \\",
+    "    if km > 5 else \\",
+    "    (0 if pro else 1)"
+   ],
+   "good": [
+    "def fee(km, pro):",
+    "  if km <= 5:",
+    "    return 0 if pro else 1",
+    "  return 2 if pro else 4"
+   ],
+   "top": 515,
+   "height": 950,
+   "lh": 2.1
+  },
+  {
+   "type": "code",
+   "at": 21.56,
+   "off": 26.43,
+   "title": "snackdash/pay.py",
+   "key": 0,
+   "swapAt": 2.74,
+   "bad": [
+    "class PluginLoader:",
+    "  def scan(self): ...",
+    "  def register(self): ...",
+    "def pay(card): ..."
+   ],
+   "good": [
+    "def pay(card):",
+    "  return gateway.charge(card)",
+    "",
+    "# add plugins when needed"
+   ],
+   "top": 515,
+   "height": 950,
+   "lh": 2.1
+  },
+  {
+   "type": "code",
+   "at": 26.73,
+   "off": 32.2,
+   "title": "snackdash/orders.py",
+   "key": 2,
+   "swapAt": 2.52,
+   "bad": [
+    "def save_order(o):",
+    "  db.insert(o)",
+    "  mail.send(o.user)",
+    "  log.write(o)"
+   ],
+   "good": [
+    "def save_order(o):",
+    "  db.insert(o)",
+    "notify(o)  # own job",
+    "audit(o)   # own job"
+   ],
+   "top": 515,
+   "height": 950,
+   "lh": 2.1
+  },
+  {
+   "type": "code",
+   "at": 32.5,
+   "off": 37.48,
+   "title": "snackdash/ship.py",
+   "key": 1,
+   "swapAt": 2.92,
+   "bad": [
+    "def ship(order):",
+    "  addr = order.addr",
+    "  label = make(addr)",
+    "  # crashes 3 calls later"
+   ],
+   "good": [
+    "def ship(order):",
+    "  if not order.addr:",
+    "    raise ValueError(\"addr\")",
+    "  label = make(order.addr)"
+   ],
+   "top": 515,
+   "height": 950,
+   "lh": 2.1
+  },
+  {
+   "type": "checklist",
+   "at": 37.78,
+   "off": 42.27,
+   "step": 0.4,
+   "items": [
+    "DRY",
+    "KISS",
+    "YAGNI",
+    "One job",
+    "Fail fast"
+   ],
+   "counterLabel": "RULES",
+   "top": 515,
+   "height": 950
+  }
+ ],
+ "words": [
+  [
+   0.15,
+   0.41,
+   "Your"
+  ],
+  [
+   0.41,
+   0.69,
+   "code"
+  ],
+  [
+   0.69,
+   1.01,
+   "works,"
+  ],
+  [
+   1.11,
+   1.23,
+   "but"
+  ],
+  [
+   1.23,
+   1.49,
+   "nobody"
+  ],
+  [
+   1.49,
+   1.83,
+   "can"
+  ],
+  [
+   1.83,
+   2.07,
+   "change"
+  ],
+  [
+   2.07,
+   2.47,
+   "it."
+  ],
+  [
+   2.79,
+   3.05,
+   "Why?"
+  ],
+  [
+   3.72,
+   5.1,
+   "More"
+  ],
+  [
+   5.1,
+   5.15,
+   "comments"
+  ],
+  [
+   5.15,
+   5.2,
+   "won't"
+  ],
+  [
+   5.2,
+   5.25,
+   "save"
+  ],
+  [
+   5.25,
+   5.3,
+   "it."
+  ],
+  [
+   5.1,
+   5.98,
+   "Senior"
+  ],
+  [
+   5.98,
+   6.6,
+   "developers"
+  ],
+  [
+   6.6,
+   7.04,
+   "follow"
+  ],
+  [
+   7.04,
+   7.46,
+   "five"
+  ],
+  [
+   7.46,
+   7.88,
+   "rules"
+  ],
+  [
+   7.88,
+   8.44,
+   "instead."
+  ],
+  [
+   9.02,
+   9.34,
+   "One."
+  ],
+  [
+   9.58,
+   9.76,
+   "Don't"
+  ],
+  [
+   9.76,
+   10.02,
+   "repeat"
+  ],
+  [
+   10.02,
+   10.46,
+   "yourself."
+  ],
+  [
+   11.06,
+   11.16,
+   "The"
+  ],
+  [
+   11.16,
+   11.46,
+   "same"
+  ],
+  [
+   11.46,
+   11.78,
+   "tax"
+  ],
+  [
+   11.78,
+   12.12,
+   "math"
+  ],
+  [
+   12.12,
+   12.38,
+   "in"
+  ],
+  [
+   12.38,
+   12.62,
+   "three"
+  ],
+  [
+   12.62,
+   13.06,
+   "places"
+  ],
+  [
+   13.06,
+   13.4,
+   "means"
+  ],
+  [
+   13.4,
+   13.8,
+   "three"
+  ],
+  [
+   13.8,
+   14.26,
+   "bugs."
+  ],
+  [
+   14.26,
+   15.1,
+   "Write"
+  ],
+  [
+   15.1,
+   15.15,
+   "it"
+  ],
+  [
+   15.1,
+   15.38,
+   "once."
+  ],
+  [
+   15.94,
+   16.24,
+   "Two."
+  ],
+  [
+   16.68,
+   16.76,
+   "Keep"
+  ],
+  [
+   16.76,
+   16.9,
+   "it"
+  ],
+  [
+   16.9,
+   17.32,
+   "simple."
+  ],
+  [
+   17.98,
+   18.08,
+   "A"
+  ],
+  [
+   18.08,
+   18.34,
+   "plain"
+  ],
+  [
+   18.34,
+   18.58,
+   "if"
+  ],
+  [
+   18.58,
+   18.8,
+   "beats"
+  ],
+  [
+   18.8,
+   18.98,
+   "a"
+  ],
+  [
+   19.12,
+   19.16,
+   "clever"
+  ],
+  [
+   19.16,
+   19.8,
+   "one-liner"
+  ],
+  [
+   19.8,
+   20.24,
+   "nobody"
+  ],
+  [
+   20.24,
+   20.62,
+   "can"
+  ],
+  [
+   20.62,
+   20.9,
+   "read."
+  ],
+  [
+   21.56,
+   22.28,
+   "Three."
+  ],
+  [
+   22.28,
+   22.38,
+   "You"
+  ],
+  [
+   22.38,
+   22.58,
+   "aren't"
+  ],
+  [
+   22.58,
+   22.7,
+   "gonna"
+  ],
+  [
+   22.7,
+   22.96,
+   "need"
+  ],
+  [
+   22.96,
+   23.28,
+   "it."
+  ],
+  [
+   23.76,
+   24.02,
+   "Don't"
+  ],
+  [
+   24.02,
+   24.12,
+   "build"
+  ],
+  [
+   24.12,
+   24.3,
+   "a"
+  ],
+  [
+   24.3,
+   24.66,
+   "plugin"
+  ],
+  [
+   24.66,
+   24.98,
+   "system"
+  ],
+  [
+   24.98,
+   25.38,
+   "nobody"
+  ],
+  [
+   25.38,
+   25.86,
+   "asked"
+  ],
+  [
+   25.86,
+   26.16,
+   "for."
+  ],
+  [
+   26.73,
+   26.78,
+   "Four."
+  ],
+  [
+   26.73,
+   27.43,
+   "One"
+  ],
+  [
+   27.43,
+   27.87,
+   "job"
+  ],
+  [
+   27.87,
+   28.13,
+   "per"
+  ],
+  [
+   28.13,
+   28.57,
+   "function."
+  ],
+  [
+   29.25,
+   29.49,
+   "Split"
+  ],
+  [
+   29.49,
+   29.63,
+   "the"
+  ],
+  [
+   29.63,
+   29.77,
+   "one"
+  ],
+  [
+   29.77,
+   29.97,
+   "that"
+  ],
+  [
+   29.97,
+   30.47,
+   "saves,"
+  ],
+  [
+   30.79,
+   31.15,
+   "emails,"
+  ],
+  [
+   31.49,
+   31.55,
+   "and"
+  ],
+  [
+   31.55,
+   31.83,
+   "logs."
+  ],
+  [
+   32.5,
+   32.98,
+   "Five."
+  ],
+  [
+   33.44,
+   33.44,
+   "Fail"
+  ],
+  [
+   33.44,
+   33.92,
+   "fast."
+  ],
+  [
+   34.64,
+   34.74,
+   "Check"
+  ],
+  [
+   34.74,
+   35.02,
+   "bad"
+  ],
+  [
+   35.02,
+   35.42,
+   "input"
+  ],
+  [
+   35.42,
+   35.58,
+   "at"
+  ],
+  [
+   35.58,
+   35.68,
+   "the"
+  ],
+  [
+   35.68,
+   35.94,
+   "door,"
+  ],
+  [
+   36.14,
+   36.3,
+   "not"
+  ],
+  [
+   36.3,
+   36.56,
+   "three"
+  ],
+  [
+   36.56,
+   36.86,
+   "calls"
+  ],
+  [
+   36.86,
+   37.18,
+   "later."
+  ],
+  [
+   37.78,
+   38.18,
+   "Follow"
+  ],
+  [
+   38.18,
+   38.46,
+   "these"
+  ],
+  [
+   38.46,
+   38.84,
+   "five,"
+  ],
+  [
+   39.18,
+   39.4,
+   "and"
+  ],
+  [
+   39.4,
+   39.52,
+   "your"
+  ],
+  [
+   39.52,
+   39.8,
+   "code"
+  ],
+  [
+   39.8,
+   40.0,
+   "is"
+  ],
+  [
+   40.0,
+   40.28,
+   "easy"
+  ],
+  [
+   40.28,
+   40.52,
+   "to"
+  ],
+  [
+   40.52,
+   40.76,
+   "change"
+  ],
+  [
+   40.76,
+   41.06,
+   "again."
+  ]
+ ],
+ "dur": 42.27,
+ "audio": "remotion-senior-code-rules.wav"
+}

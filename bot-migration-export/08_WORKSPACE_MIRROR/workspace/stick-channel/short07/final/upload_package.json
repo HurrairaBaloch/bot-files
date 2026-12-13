@@ -1,0 +1,45 @@
+{
+  "channel": "MindStick Animated (@mindstickanimated) only",
+  "channel_id": "UCOMMY4iwu4Mteb-V9QttaJA",
+  "scheduled_for": "2026-12-05T12:00:00+05:00",
+  "video": "/workspace/stick-channel/short07/final/mindstick_short07_whats_holding_you_back.mp4",
+  "sha256": "9a49c8f9fd112bd4f498e6f8e667570979b60a8cb30d3f48cfd3bf6e13d033de",
+  "title": "The Rope Was Never Strong #shorts",
+  "description": "What's holding you back? A stick figure is tied to a small peg. Three tries, three times yanked back to the same spot. Same rope since childhood. Then they look closer: it's just a thread. One real pull, and it snaps.\nThe rope was never strong. Only the belief was. Pull once. Walk free.\n\n#shorts #motivation #mindset #selfimprovement #nevergiveup",
+  "tags": [
+    "what's holding you back",
+    "the rope was never strong",
+    "it's just a thread",
+    "pull once walk free",
+    "elephant rope story",
+    "limiting beliefs",
+    "break free",
+    "self belief",
+    "comfort zone",
+    "mental chains",
+    "motivation",
+    "mindset",
+    "self improvement",
+    "stickman animation",
+    "stick figure animation",
+    "stick figure story",
+    "motivational shorts",
+    "animated motivation",
+    "never give up",
+    "MindStick Animated"
+  ],
+  "settings": {
+    "visibility": "Public",
+    "made_for_kids": false,
+    "category": "Education",
+    "license": "Standard YouTube License",
+    "language": "English"
+  },
+  "pinned_comment": "What's your rope? The thing you keep stopping at might just be a thread. Pull once.",
+  "thumbnails": [
+    "final/thumb_1080x1920.jpg",
+    "final/thumb_1280x720.jpg"
+  ],
+  "thumbnail_note": "FINAL. Posted titles and thumbnails are never changed (standing rule, Waqas 2026-12-02), so get these right before upload. Custom thumbnail needs phone verification (not enabled); if still not enabled at upload, skip it and keep the default. Wording matches the on-screen hook (WHAT'S HOLDING YOU BACK? / IT'S JUST A THREAD.).",
+  "notes": "Candidate render for the 2026-12-05 12:00 PKT slot. Fresh numpy/scipy score in scripts/build_short07_audio.py (G minor to relative Bb major, 84 BPM, kalimba / frame drum / bowed drone / rope-creak palette, not a reuse of #01–#06). Do not upload until Waqas confirms after tech expert QC/APPROVE of this exact sha256. No APPROVE.json or WAQAS_GO.json has been written."
+}

@@ -1,0 +1,7 @@
+URL or URI? Most devs think they are rivals. They are not.
+Per RFC 3986, URI is the whole family. Any string that identifies a resource.
+A URL is a URI that says where to find it, like an https link.
+A URN is a URI that only names it, like a book's ISBN. It never says where to fetch it.
+So a URI can be a locator, a name, or both.
+And modern web specs, like WHATWG, just say URL for web addresses.
+Every URL is a URI. In docs, URL is fine for anything you can fetch. URL or URI?

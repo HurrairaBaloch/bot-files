@@ -1,0 +1,43 @@
+1
+00:00:00,000 --> 00:00:02,550
+One tab crashed this Python script.
+
+2
+00:00:02,550 --> 00:00:07,440
+Line three starts with a tab. Every other line uses four spaces.
+
+3
+00:00:07,440 --> 00:00:11,930
+On screen they look the same. Python sees different characters.
+
+4
+00:00:11,930 --> 00:00:16,970
+Think of stairs: a tab is one big step, spaces are small steps.
+
+5
+00:00:16,970 --> 00:00:22,190
+One: Python's style guide, PEP 8, prefers spaces. Four per level.
+
+6
+00:00:22,190 --> 00:00:26,040
+Quick vote: type 1 for tabs, or 2 for spaces.
+
+7
+00:00:26,040 --> 00:00:29,630
+Two: Go's formatter, gofmt, indents with tabs.
+
+8
+00:00:29,630 --> 00:00:35,120
+Three: Python 3 refuses to mix them in one block. That's the TabError.
+
+9
+00:00:35,120 --> 00:00:40,290
+Fix: convert indentation to spaces in your editor, then run it again.
+
+10
+00:00:40,290 --> 00:00:44,370
+Never mix them. Python likes spaces. Go likes tabs.
+
+11
+00:00:44,370 --> 00:00:49,480
+So, team tabs or team spaces? Type 1 or 2 in the comments.

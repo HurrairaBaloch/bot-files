@@ -1,0 +1,36 @@
+== n+1 query problem
+     18,939 | Mycelial | SQLite and the N+1 (no) problem | 510s
+     16,097 | SoftWiz Circle | What is N+1 Problem and how to avoid it? Solution to N+1 problem #n+1 #technology #programming | 166s
+        416 | Solution Architect | The N+1 Query Problem: The Silent Killer of Performance | 408s
+      8,293 | Laravel Daily | Eloquent N+1 Query: All You Need to Know | 725s
+        404 | prahack | The N+1 Query Problem Explained (Your ORM Is Lying to You) | 531s
+    118,278 | Ben Awad | GraphQL N+1 Problem | 974s
+        897 | Backend Architect | The N+1 Query Problem in Spring Data JPA (And How to Fix It Fast) | 279s
+     35,941 | Java Techie | Interview Q&A | Hibernate N+1 Problem & Fix - The Bug You Didn’t Know You Had @Javatechie | 871s
+== jwt vs session authentication
+    690,767 | ByteByteGo | Session Vs JWT: The Differences You May Not Know! | 420s
+  1,456,075 | Fireship | Session vs Token Authentication in 100 Seconds | 138s
+        656 | Turtle Code | JWT vs Sessions – Which Authentication Should You Use? | 315s
+      2,761 | SystemBlueprint and Anton Putra | JWT vs. Session: Which is Better? (JWT Explained in 10 Minutes) | 573s
+      9,957 | Nutshell | JWT vs Sessions 🔥 — Why You Should Choose One Over the Other 🎯 | 400s
+    640,789 | SoftsWeb | API Authentication EXPLAINED! 🔐 OAuth vs JWT vs API Keys 🚀 | 582s
+      2,460 | 7urtle JavaScript | JWT vs Session Management In Under 5 Minutes | 299s
+        330 | Akash Ingole | Cookie vs Session vs JWT | Authentication Explained | 194s
+== database indexing explained
+    189,642 | Laiture | Database Indexing for Dumb Developers | 959s
+    272,297 | Hello Interview | DB Indexing in System Design Interviews - B-tree, Geospatial, Inverted Index, and more! | 856s
+    320,935 | CockroachDB | SQL indexing best practices | How to make your database FASTER! | 248s
+     39,488 | developedbyed | SQL Indexes Explained in 20 Minutes | 1171s
+     53,471 | Hussein Nasser | what is a database index? | 313s
+     46,723 | Computer Science Lessons | Database Index Fundamentals | 260s
+    752,118 | kudvenkat | How do SQL Indexes Work | 732s
+      7,783 | PawelCodeStuff | Database Indexes Explained In 6 Minutes | 388s
+== git merge vs rebase
+    769,117 | ByteByteGo | Git MERGE vs REBASE: Everything You Need to Know | 274s
+    209,841 | The Modern Coder | Git Merge vs Rebase: When to Use Each | 579s
+    113,744 | ByteMonk | Git Merge vs Rebase Explained Visually | Which One Should You Use? | 382s
+     54,255 | Boot dev | What is Git Rebase? | 113s
+  1,111,860 | Academind | Git MERGE vs REBASE | 972s
+    252,160 | Philomatics | git rebase - Why, When & How to fix conflicts | 585s
+        866 | Josef Bender | Git Merge vs. Rebase: Which One Should You Use? | 186s
+    927,907 | The Modern Coder | Learn Git Rebase in 6 minutes // explained with live animations! | 403s

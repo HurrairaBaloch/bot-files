@@ -1,0 +1,44 @@
+REVIEW PACK - 2026-10-27 fb_10:30 (facebook only) - prebuilt, pending tech expert review, NOT published
+slot: fb_10:30 (2026-10-27 10:30 PKT)
+topic: AWS vs Azure: which cloud should you learn first?
+type: big VS
+mp4: /workspace/instagram/reels/neon-aws-vs-azure/out/reel.mp4
+sha256: a0c04315cc0423b2066ec818e26e2752a0dbd6dd0f7cdd3ec6a877517d889280
+duration: 49.6s (1080x1920 30fps)
+palette: orange (AWS) / blue (Azure) + lime/yellow accents | music: quiz_pizzicato_96bpm
+opener: red terminal with real aws-cli/2.38.6 error ($ aws vm create -> Found invalid choice 'vm') + shaking "vm" IS AN AZURE WORD tile + AWS=EC2 / AZURE=VM tiles
+gates (out/gates.json):
+  duration_35_55: PASS  49.6s
+  first_frame_check: PASS  tech=['AWS', 'Azure', 'EC2'] broken_output='terminal: $ aws vm create -> aws: [ERROR]: An error occurred (ParamValidation): argument command: Found invalid choice \'vm\' (red, real aws-cli/2.38.6 output) + red tile "vm" IS AN AZURE WORD' lit=21.5% (manifest+pixels; no OCR on box)
+  tech_spelling: PASS  clean
+  empty_frame_check: PASS  samples=99 min_lit=4.11% empty_at=[]
+  early_payoff_6s: PASS  payoff '"vm" IS AN AZURE WORD tile shakes red under the real AWS CLI error; AWS server = EC2 vs AZURE server = VM tiles visible from frame 0' at 1.5s
+  spoken_hook_problem_first: PASS  first spoken sentence='This cloud command failed over one word.' words=7 title_only=False (title goes on the tile; speak the broken result first, <=10 words)
+  viral_ok: PASS  viral_checks.check_caption: clean (5 pool hashtags, 1 CTA, caps/hype ok)
+  qa_pass: PASS  -14.7 LUFS, TP -1.8 dBFS, freezes>=2s=0, black>=0.5s=0
+cover: /workspace/instagram/reels/neon-aws-vs-azure/out/cover.png
+review sheet: /workspace/instagram/reels/neon-aws-vs-azure/evidence/review_sheet.png
+evidence: /workspace/instagram/reels/neon-aws-vs-azure/evidence/EVIDENCE_PACK.json
+YouTube deep dive: https://youtu.be/0YzZpwNnViw ("System Design Interview: 5 Mistakes That Fail You", oEmbed author ByteCode Media; closest architecture/system-design match; no cloud long video exists)
+caption (out/caption_seo.txt):
+-----
+AWS vs Azure: which cloud should you learn first?
+
+Same jobs, different names. Type "aws vm create" and AWS says: Found invalid choice 'vm', because on AWS a server is EC2.
+
+Servers: Amazon EC2 = Azure Virtual Machines
+File storage: Amazon S3 = Azure Blob Storage
+Serverless code: AWS Lambda = Azure Functions
+
+AWS wins if the job posts near you ask for it. Azure wins at companies that already run on Microsoft (sign-in with Microsoft Entra ID). Beginner certs: AWS Certified Cloud Practitioner or Azure Fundamentals (AZ-900).
+
+Learn one first. The ideas carry over to the other.
+
+Send this to a friend who is picking a cloud.
+
+Type 1 for AWS or 2 for Azure: comment below 👇
+
+#coding #programming #developer #softwareengineer #tech
+
+Full deep dive on YouTube: https://youtu.be/0YzZpwNnViw
+-----

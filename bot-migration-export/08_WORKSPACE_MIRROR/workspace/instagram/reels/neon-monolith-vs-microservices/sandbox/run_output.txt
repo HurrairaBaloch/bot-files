@@ -1,0 +1,11 @@
+== MONOLITH: one process serves checkout, login, reports (port 5000)
+GET /checkout -> checkout OK
+GET /reports/crash -> FAILED (RemoteDisconnected)
+GET /checkout -> FAILED (URLError)
+GET /login    -> FAILED (URLError)
+== MICROSERVICES: checkout:5001, login:5002, reports:5003 (separate processes)
+GET reports /reports/crash -> FAILED (RemoteDisconnected)
+GET checkout /checkout -> checkout OK
+GET login    /login    -> login OK
+GET reports  /reports  -> FAILED (URLError)
+Python 3.13.5

@@ -1,0 +1,4 @@
+const order = await findById(id);
+if (order.status === 'pending') {
+  await charge(order);   // ← race
+}

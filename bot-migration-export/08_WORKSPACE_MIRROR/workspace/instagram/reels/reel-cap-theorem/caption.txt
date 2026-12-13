@@ -1,0 +1,15 @@
+CAP theorem in plain terms.
+
+WHAT: Consistency, Availability, Partition tolerance — and why networks force a hard choice.
+
+HOW:
+• Partition hits → nodes can't talk
+• CP → stay consistent, some requests fail/block
+• AP → stay available, reads may disagree until heal
+
+Takeaway: when the network splits, choose CP or AP on purpose — you don't get both.
+
+Follow @bytecodemedia for more backend and system design deep-dives.
+
+#systemdesign #backend #distributedystems #softwareengineer #captheorem
+@bytecodemedia

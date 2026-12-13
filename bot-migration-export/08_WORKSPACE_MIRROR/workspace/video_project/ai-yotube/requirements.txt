@@ -1,0 +1,9 @@
+# Python libraries used by 05_scripts/*.py  (tested with Python 3.12)
+# install:  python -m pip install -r requirements.txt
+yt-dlp>=2026.10.26            # download reference videos (keep updated: sites change)
+faster-whisper==1.2.1         # transcription + word timestamps (runs on CPU)
+edge-tts>=7.3.1               # neural voice-over (older versions get HTTP 403); needs internet
+opencv-python-headless        # scene detection
+scenedetect                   # cut detection on reference videos
+pillow                        # contact sheets
+numpy

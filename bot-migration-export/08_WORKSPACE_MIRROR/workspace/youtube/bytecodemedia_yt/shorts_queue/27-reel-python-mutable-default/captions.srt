@@ -1,0 +1,63 @@
+1
+00:00:00,030 --> 00:00:02,973
+This Python function remembers things it should forget
+
+2
+00:00:03,242 --> 00:00:05,499
+Guess what the second call prints Call one
+
+3
+00:00:05,928 --> 00:00:07,682
+You append one It returns one
+
+4
+00:00:08,099 --> 00:00:09,408
+Looks fine Call two
+
+5
+00:00:09,837 --> 00:00:10,801
+You only append two
+
+6
+00:00:11,243 --> 00:00:13,684
+But it returns one and two Defaults run
+
+7
+00:00:13,697 --> 00:00:16,756
+once at def time Same list reused every
+
+8
+00:00:16,769 --> 00:00:17,134
+call
+
+9
+00:00:17,563 --> 00:00:20,483
+Check defaults after both calls Fix it Default
+
+10
+00:00:20,496 --> 00:00:22,823
+to None Then if items is None make
+
+11
+00:00:22,836 --> 00:00:25,184
+a new list Now each call starts fresh
+
+12
+00:00:25,464 --> 00:00:25,790
+Rule
+
+13
+00:00:26,219 --> 00:00:28,515
+never use a mutable default Use None
+
+14
+00:00:28,919 --> 00:00:31,120
+then a new list Ruff flags it Fresh
+
+15
+00:00:31,134 --> 00:00:33,822
+list every call Send this to a Python
+
+16
+00:00:33,835 --> 00:00:37,115
+friend before their next interview Follow bytecodemedia

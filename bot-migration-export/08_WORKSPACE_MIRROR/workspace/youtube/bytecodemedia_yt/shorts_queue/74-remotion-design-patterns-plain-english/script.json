@@ -1,0 +1,80 @@
+[
+ {
+  "id": "b01",
+  "layout": "split_hook",
+  "text": "Think design patterns are just textbook fluff?"
+ },
+ {
+  "id": "b02",
+  "layout": "count5",
+  "text": "You already ship five of them. Here they are."
+ },
+ {
+  "id": "b03",
+  "layout": "singleton_routes",
+  "text": "Singleton: one shared object, like your app config."
+ },
+ {
+  "id": "b04",
+  "layout": "editor_same",
+  "text": "Every module asks for it and gets the same copy."
+ },
+ {
+  "id": "b05",
+  "layout": "factory_machine",
+  "text": "Factory: ask for a payment, and it builds the right class."
+ },
+ {
+  "id": "b06",
+  "layout": "editor_checkout",
+  "text": "Checkout never needs to know which one it got."
+ },
+ {
+  "id": "b07",
+  "layout": "observer_fanout",
+  "text": "Observer: one order event, and every listener reacts."
+ },
+ {
+  "id": "b08",
+  "layout": "phone_notify",
+  "text": "Same idea as YouTube pinging subscribers when you upload."
+ },
+ {
+  "id": "b09",
+  "layout": "strategy_toggle",
+  "text": "Strategy: swap the algorithm without touching the caller."
+ },
+ {
+  "id": "b10",
+  "layout": "maps_route",
+  "text": "Maps does this: drive, walk, or bike, same app."
+ },
+ {
+  "id": "b11",
+  "layout": "adapter_plug",
+  "text": "Adapter: wrap an old interface so it fits a new one.",
+  "tts": "Adapter: wrap an old interface, so it fits a new one."
+ },
+ {
+  "id": "b12",
+  "layout": "xml_to_json",
+  "text": "Like a travel plug, or wrapping a legacy XML API.",
+  "tts": "Like a travel plug, or wrapping a legacy X M L A P I."
+ },
+ {
+  "id": "b13",
+  "layout": "book_dots",
+  "text": "All five come from the 1994 Gang of Four book.",
+  "tts": "All five come from the nineteen ninety-four Gang of Four book."
+ },
+ {
+  "id": "b14",
+  "layout": "summary_stack",
+  "text": "Singleton, Factory, Observer, Strategy, Adapter."
+ },
+ {
+  "id": "b15",
+  "layout": "poll_quiz",
+  "text": "Learn these five first. Which did you use today? Comment."
+ }
+]

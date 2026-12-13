@@ -1,0 +1,9 @@
+You sent a POST, but your new endpoint received a GET. Why?
+Real server, real fetch: after a 302, the server sees get, with an empty body.
+Like a store that moved: you follow the sign next door, but leave your cart behind.
+On a 301 or 302, browsers and fetch may switch post to get, and drop the body.
+A 307 or 308 must keep the method and the body.
+The fix: moving an endpoint that takes posts? Answer 307 if temporary, 308 if permanent.
+The old codes may switch to get. The newer ones never do.
+Share this with your API team. Which keeps the body: 302, or 307?
+Still using 302 for posts?

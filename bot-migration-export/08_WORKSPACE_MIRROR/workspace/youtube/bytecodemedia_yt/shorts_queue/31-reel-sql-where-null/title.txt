@@ -1,0 +1,1 @@
+SQL Interview Question #7: Why = NULL Finds 0 Rows

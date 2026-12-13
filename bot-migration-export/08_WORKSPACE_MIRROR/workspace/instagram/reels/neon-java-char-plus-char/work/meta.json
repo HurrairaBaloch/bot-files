@@ -1,0 +1,20 @@
+{
+ "slot": "2026-10-26 10:00 PKT ig_10:00 (Instagram only)",
+ "title": "Java 'a' + 'b' prints 195: chars are numbers",
+ "hooks": "5 scored hook variants (score /100: problem-first, concrete output at 0s, <=10 words, curiosity, interview value)\n1. [specific problem callout] \"Java prints 195 when you add two letters.\" + frame0 terminal System.out.println('a' + 'b'); -> 195 \u2014 90  <- PICKED (8 words)\n2. [curiosity gap] \"'a' plus 'b' in Java is not ab.\" \u2014 82 (output not named)\n3. [negative contrast] \"In Java, letters can be numbers. Here's proof.\" \u2014 75\n4. [interview stakes] \"This Java interview question trips up beginners.\" \u2014 66 (no concrete problem)\n5. [outcome preview] \"Join two chars in Java the right way.\" \u2014 55 (tutorial framing)\n",
+ "code": [
+  [
+   "sandbox/demo.sh",
+   "code_demo.sh"
+  ],
+  [
+   "sandbox/CharDemo.java",
+   "CharDemo.java"
+  ],
+  [
+   "sandbox/run_output.txt",
+   "code_run_output.txt"
+  ]
+ ],
+ "notes": "Type: code gotcha (Java, interview). 10-24/10-25 had no gotchas; today's FB is a comparison, so 1 gotcha today. neon_motion v3; orange/cyan/yellow palette, lofi_chill_86bpm music (prev IG 10-25 yellow/pink + quiz_pizzicato). Opener = demo terminal with giant red 195 at frame 0. 11 scenes, 50.6s, longest 5.85s. Code PASS openjdk 17.0.20.1: 'a'+'b' -> 195; 'a'+'b'+\"c\" -> 195c; \"\"+'a'+'b' -> ab; \"c\"+'a'+'b' -> cab. CTA 'x'+'y' = 241 (not revealed). YT https://youtu.be/NS1a8GLcyao (oEmbed author ByteCode Media; closest bug-themed long video, no Java long video exists; differs from previous IG j757KujtgXM and FB t_uXaF6orNk)."
+}

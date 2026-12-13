@@ -1,0 +1,9 @@
+[hook] 0.00-4.53s  You sent put to change one field, and your user lost their name.
+[demo] 4.53-10.34s  Why did the server wipe it? On a real local server, put leaves only the city.
+[analogy] 10.34-19.01s  Put is like handing in a brand new form: every box you leave blank is erased. Patch is a sticky note on one box.
+[how1] 19.01-26.60s  Put means replace. The server stores exactly what you send, so city alone becomes the whole user.
+[how2] 26.60-32.81s  Patch means change part of it. The server merges your field into what is already there.
+[fix] 32.81-38.90s  The fix: for one field, send patch. Use put only when you send the full object.
+[summary] 38.90-43.14s  Put swaps the whole thing. Patch edits just what you send.
+[cta] 43.14-49.12s  Send this to whoever builds your update endpoint. Which would you ship: put, or patch?
+[loop] 49.12-51.61s  Still sending put for one field?

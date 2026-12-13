@@ -1,0 +1,29 @@
+{
+ "engine": "kokoro-onnx (Kokoro-82M v1.0)",
+ "voice": "af_heart",
+ "speed": 0.82,
+ "texts": [
+  "Your API slows down for two seconds, and your own retries finish it off. Why does that happen?",
+  "Here's the mistake: every client retries instantly.",
+  "A thousand requests time out together. Each one retries right away, three times. Now the slow server gets four thousand requests, and never recovers. That's a retry storm.",
+  "The fix is three small changes.",
+  "Wait longer after each failure: one second, then two, then four. Add random jitter, so clients stop retrying in sync. And cap the retries, so a client finally gives up.",
+  "Cheat sheet: back off, add jitter, cap your retries. Save this for your next system design interview. Because two slow seconds should never take your API down."
+ ],
+ "files": [
+  "scene_00.wav",
+  "scene_01.wav",
+  "scene_02.wav",
+  "scene_03.wav",
+  "scene_04.wav",
+  "scene_05.wav"
+ ],
+ "durations": [
+  6.46,
+  3.53,
+  13.04,
+  2.11,
+  13.08,
+  11.3
+ ]
+}

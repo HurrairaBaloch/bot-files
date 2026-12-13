@@ -1,0 +1,27 @@
+{
+  "duration": 45,
+  "fps": 30,
+  "tries": [2.0, 6.4, 10.6],
+  "jerkDur": 0.9,
+  "backEnds": [0, 0],
+  "slumpEnd": 17.0,
+  "inspectEnd": 22.2,
+  "snap": 24.6,
+  "walkFreeEnd": 36.0,
+  "armsUpEnd": 39.4,
+  "ctaStart": 39.4,
+  "bubble": { "s": 12.4, "e": 14.6, "text": "I CAN'T WIN." },
+  "captions": [
+    { "s": 2.4, "e": 4.4, "text": "BLOWN BACK 1 — TOO STRONG.", "gold": ["BLOWN", "1"] },
+    { "s": 6.8, "e": 8.6, "text": "BLOWN BACK 2 — SAME WIND.", "gold": ["BLOWN", "2", "WIND"] },
+    { "s": 11.0, "e": 12.4, "text": "BLOWN BACK 3 — STUCK.", "gold": ["BLOWN", "3"] },
+    { "s": 14.8, "e": 17.0, "text": "HE'S FIGHTING THE WIND.", "gold": ["WIND"] },
+    { "s": 17.2, "e": 19.5, "text": "BUT LOOK CLOSER.", "gold": ["CLOSER"] },
+    { "s": 19.7, "e": 22.2, "text": "THE REED JUST BENDS.", "gold": ["REED"] },
+    { "s": 22.4, "e": 24.5, "text": "SO LEAN IN. STAY LOW.", "gold": ["LEAN", "LOW"] },
+    { "s": 24.7, "e": 27.0, "text": "SMALL STEPS. BREAK THROUGH.", "gold": ["STEPS", "THROUGH"] },
+    { "s": 27.2, "e": 30.6, "text": "THE WIND NEVER STOPPED.", "gold": ["WIND"] },
+    { "s": 30.8, "e": 34.8, "text": "YOU CAN'T STOP THE WIND.", "gold": ["WIND"] },
+    { "s": 35.0, "e": 39.2, "text": "YOU CAN LEAN IN.", "gold": ["LEAN"] }
+  ]
+}

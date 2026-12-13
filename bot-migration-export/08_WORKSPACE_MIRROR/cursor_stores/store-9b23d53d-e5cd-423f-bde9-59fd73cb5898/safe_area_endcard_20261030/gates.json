@@ -1,0 +1,34 @@
+{
+ "duration_35_55": {
+  "pass": true,
+  "info": "46.5s"
+ },
+ "first_frame_check": {
+  "pass": true,
+  "info": "tech=['HTTP'] broken_output='DevTools Network panel: GET /checkout -> HTTP 504 Gateway Timeout, time 8.02 s (red), red timer icon; shakes at 1.5s' lit=99.2% (manifest+pixels; no OCR on box)"
+ },
+ "tech_spelling": {
+  "pass": true,
+  "info": "clean"
+ },
+ "empty_frame_check": {
+  "pass": true,
+  "info": "samples=93 min_lit=98.69% empty_at=[]"
+ },
+ "early_payoff_6s": {
+  "pass": true,
+  "info": "payoff '504 / 8.02 s panel shakes red under '8 seconds to load. Which layer?' visible from frame 0' at 1.5s"
+ },
+ "spoken_hook_problem_first": {
+  "pass": true,
+  "info": "first spoken sentence='Your page takes eight seconds to load.' words=7 title_only=False (title goes on the tile; speak the broken result first, <=10 words)"
+ },
+ "safe_zone_4x5_icons": {
+  "pass": true,
+  "info": "max_outside_px=0 fail_frames=[] overlay=/workspace/scratch/safe_test/remotion-backend-one-map-safetest/out/safe_zone_overlay.png"
+ },
+ "end_card_logo_subscribe": {
+  "pass": true,
+  "info": "props.dur=44.66 video=46.50s end_card_grab=/workspace/scratch/safe_test/remotion-backend-one-map-safetest/out/end_card.png (needs Remotion engine >=2026-10-30 safe build)"
+ }
+}

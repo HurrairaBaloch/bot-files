@@ -1,0 +1,29 @@
+$ gcc first.c && ./a.out
+./sandbox/demo.sh: line 4: 658173 Segmentation fault      bash -c './a.out'
+exit=139
+$ python3 first.py
+Traceback (most recent call last):
+  File "first.py", line 2, in <module>
+    scores.append(5)
+    ^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'append'
+exit=1
+$ rustc main.rs
+warning: unused variable: `moved`
+ --> main.rs:3:9
+  |
+3 |     let moved = name;
+  |         ^^^^^ help: if this is intentional, prefix it with an underscore: `_moved`
+  |
+  = note: `#[warn(unused_variables)]` on by default
+
+error[E0382]: borrow of moved value: `name`
+ --> main.rs:4:20
+  |
+2 |     let name = String::from("Ada");
+exit=141
+gcc (Debian 14.2.0-19) 14.2.0
+Python 3.13.5
+rustc 1.85.1 (4eb161250 2025-03-15) (built from a source tarball)
+$ python3 fixed.py
+[5]

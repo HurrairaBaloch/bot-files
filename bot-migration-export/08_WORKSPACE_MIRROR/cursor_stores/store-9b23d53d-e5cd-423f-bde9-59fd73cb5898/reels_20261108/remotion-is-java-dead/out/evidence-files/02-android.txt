@@ -1,0 +1,4 @@
+Android: Java supported
+New apps: Kotlin-first
+Java APIs still supported
+Kotlin != Java removed

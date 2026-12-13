@@ -1,0 +1,11 @@
+Java prints 195 when you add two letters.
+Run it: 'a' plus 'b' gives 195, not ab.
+Single quotes make a char, and a char is secretly a number.
+Think of a cinema. Every letter has its own seat number.
+Small a is seat 97. Small b is seat 98.
+One: plus between two chars does maths, not text.
+Two: Java turns both into ints. 97 plus 98.
+Three: it reads left to right, so a string after them gives 195c.
+Fix: start with a string. Empty quotes, then 'a', then 'b', prints ab.
+Single quotes are chars. Chars are numbers. Start with a string.
+Save this for your Java interview. What does 'x' plus 'y' print? Comment the number.

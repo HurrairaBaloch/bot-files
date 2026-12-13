@@ -1,0 +1,8 @@
+[
+ {"id":"hook","text":"Your git push just got rejected. A teammate pushed first. Merge, or rebase?"},
+ {"id":"tryit","text":"Git says the remote has work you don't have. Pull it in first. There are two ways."},
+ {"id":"analogy","text":"Think of a shared notebook. Your teammate added a page first. Merge staples both in, plus a note. Rebase rewrites your page after theirs."},
+ {"id":"diagram","text":"Step one, you both start from A. Step two, they push B, you commit C. Step three, merge joins both lines with a merge commit. Rebase replays C on top of B, in one straight line."},
+ {"id":"fix","text":"So run git pull, dash dash rebase. Your commit moves on top, and the push works. Never rebase commits others already pulled."},
+ {"id":"recap","text":"Remember: merge keeps the real history, rebase keeps it straight, and never rebase shared commits."}
+]

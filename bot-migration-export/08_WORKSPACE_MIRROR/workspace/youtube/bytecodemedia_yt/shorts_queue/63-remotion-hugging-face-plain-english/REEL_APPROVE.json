@@ -1,0 +1,10 @@
+{
+ "decision": "APPROVE",
+ "verdict": "APPROVE",
+ "score": 88,
+ "sha256": "4248c71a7ffa758c7b1487761b60eb948023b6f8b1d6981d837b671761824844",
+ "slot": "ig_10:00 2026-11-03",
+ "reviewer": "tech expert",
+ "date": "2026-11-02",
+ "notes": "Rev3 verified: all rev1/rev2 fixes in, frames checked, BLS values per build notes, end card OK."
+}

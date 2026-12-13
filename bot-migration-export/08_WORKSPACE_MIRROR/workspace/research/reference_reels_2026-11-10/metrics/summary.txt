@@ -1,0 +1,11 @@
+video | dur | frame0 meanLuma | new-visual secs (diff>18) per10s | any-change secs % | max hold(s) mpdecimate | bg rgb
+cxb_NTTiQPWZyGo | 51 | 3.5 | 20 (3.9/10s) | 98% | 1.22 | (1, 1, 1)
+cxb_RHZZKfprsdk | 37 | 0.1 | 4 (1.1/10s) | 69% | 1.20 | (1, 1, 1)
+cxb_exnQoXafISc | 43 | 12.1 | 3 (0.7/10s) | 95% | 0.97 | (1, 1, 1)
+cxb_igSntN7qHBs | 57 | 2.6 | 7 (1.2/10s) | 86% | 1.22 | (1, 1, 1)
+cxb_o6jMTKO23KM | 43 | 0.2 | 12 (2.8/10s) | 88% | 1.23 | (1, 1, 1)
+ig_DfUdU6fset_ | 138 | 37.6 | 0 (0.0/10s) | 48% | 2.03 | (30, 29, 43)
+ig_DfaMjLtzbO7 | 30 | 144.5 | 8 (2.7/10s) | 97% | 0.38 | (224, 213, 190)
+ig_DfbpMf_KPQv | 136 | 13.8 | 0 (0.0/10s) | 70% | 1.97 | (5, 6, 10)
+ours72 | 41 | 21.4 | 1 (0.2/10s) | 50% | 0.98 | (8, 17, 22)
+ours73 | 34 | 207.5 | 3 (0.9/10s) | 76% | 0.88 | (234, 247, 238)

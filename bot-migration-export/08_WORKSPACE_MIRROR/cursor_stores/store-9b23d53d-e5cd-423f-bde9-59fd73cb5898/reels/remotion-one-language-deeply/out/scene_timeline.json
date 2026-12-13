@@ -1,0 +1,121 @@
+[
+  {
+    "at": 0,
+    "title": "One language or five?",
+    "lines": [
+      "A  Five shallow starts",
+      "B  One language deeply"
+    ],
+    "note": "Pick the skill, not the collection.",
+    "beats": [
+      "SWITCHING TOOLS?",
+      "FINISH A PROJECT",
+      "BUILD \u2192 DEBUG"
+    ]
+  },
+  {
+    "at": 3.593,
+    "title": "What proves real depth?",
+    "lines": [
+      "A  Remembering syntax",
+      "B  Finishing an app"
+    ],
+    "note": "One language wins when you build.",
+    "beats": [
+      "CHOOSE ONE",
+      "FINISH AN APP",
+      "EXPLAIN IT"
+    ]
+  },
+  {
+    "at": 8.338,
+    "title": "Who finishes the app?",
+    "lines": [
+      "A  Switch every week",
+      "B  Know one tool well"
+    ],
+    "note": "Choose A or B.",
+    "beats": [
+      "A: SWITCH WEEKLY",
+      "B: KNOW ONE WELL",
+      "WHICH ONE FINISHES?",
+      "MAKE YOUR PICK"
+    ]
+  },
+  {
+    "at": 15.771,
+    "title": "What should you practice?",
+    "lines": [
+      "A  Collecting tutorials",
+      "B  Debug \u2022 test \u2022 explain"
+    ],
+    "note": "The winning habit is depth.",
+    "beats": [
+      "FIX ERRORS",
+      "TEST CHANGES",
+      "UNDERSTAND DATA",
+      "NOT JUST SYNTAX",
+      "DEPTH WINS"
+    ]
+  },
+  {
+    "at": 24.142,
+    "title": "Cooking works the same way",
+    "lines": [
+      "A  Five recipe books",
+      "B  Finish one meal"
+    ],
+    "note": "Learn the process, not the shelf.",
+    "beats": [
+      "LEARN TO COOK",
+      "FINISH ONE MEAL",
+      "THEN EXPAND",
+      "NOT FIVE BOOKS"
+    ]
+  },
+  {
+    "at": 29.953,
+    "title": "What is your next step?",
+    "lines": [
+      "A  Another new language",
+      "B  One small project"
+    ],
+    "note": "Build it. Fix it. Explain it.",
+    "beats": [
+      "CHOOSE YOUR GOAL",
+      "BUILD SOMETHING",
+      "FIX ITS BUGS",
+      "EXPLAIN DECISIONS"
+    ]
+  },
+  {
+    "at": 36.895,
+    "title": "What transfers later?",
+    "lines": [
+      "A  Syntax alone",
+      "B  Loops \u2022 data \u2022 debugging"
+    ],
+    "note": "Your problem-solving habits travel.",
+    "beats": [
+      "LOOPS TRANSFER",
+      "DATA STRUCTURES",
+      "DEBUGGING HABITS",
+      "THEN LANGUAGE TWO"
+    ]
+  },
+  {
+    "at": 43.24,
+    "title": "Deep or shallow?",
+    "lines": [
+      "A  Five unfinished starts",
+      "B  One working project"
+    ],
+    "note": "One language wins. Breadth later.",
+    "beats": [
+      "BREADTH LATER",
+      "BUILD FIRST",
+      "ONE LANGUAGE WINS",
+      "DEEP OR SHALLOW?"
+    ]
+  }
+]

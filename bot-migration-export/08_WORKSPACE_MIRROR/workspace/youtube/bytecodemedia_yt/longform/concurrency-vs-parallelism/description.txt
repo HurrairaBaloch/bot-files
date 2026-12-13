@@ -1,0 +1,30 @@
+Concurrency vs parallelism, explained simply. What is the difference? Concurrency means dealing with many tasks at once, by switching between them. Parallelism means doing many tasks at the exact same time, on many CPU cores. In about 5 minutes, you will see both with a simple kitchen example (one cook vs two cooks), a web server, and a photo resize job.
+
+You will learn:
+- What a task and a CPU core are
+- What concurrency is, and how a context switch works
+- What parallelism is, and why it is "up to" 4x faster on 4 cores
+- Why concurrency is best for waiting (I/O, async/await) and parallelism for heavy CPU-bound work
+- Where threads fit, and how race conditions and locks work
+- A short answer for coding interviews
+
+Chapters:
+0:00 Concurrency vs parallelism: the short answer
+0:40 What is a task and a CPU core?
+0:59 One cook, three dishes: what is concurrency?
+1:29 What is parallelism?
+1:54 Context switch: how one core juggles tasks
+2:14 Concurrency for waiting (I/O, async/await)
+2:49 Parallelism for CPU-bound work
+3:29 Can you have both? Where threads fit
+3:56 Race conditions and locks
+4:19 Which one do you need?
+4:32 Interview answer + recap
+
+Watch next:
+How Git works: https://youtu.be/bJT1dtonuAY
+What happens when you type a URL: https://youtu.be/EQ4_VQ7Ktyc
+
+Subscribe for simple programming explanations: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+#coding #programming #developer #softwareengineer #tech

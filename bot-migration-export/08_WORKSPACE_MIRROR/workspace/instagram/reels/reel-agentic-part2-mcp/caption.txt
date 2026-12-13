@@ -1,0 +1,16 @@
+How MCP works — Agentic Part 2.
+
+Last time: an AI agent is an LLM + tools + a goal. But how do those tools actually plug in?
+
+WHAT: MCP (Model Context Protocol) is a standard way for AI apps/agents to talk to tools and data sources — think USB-C for AI tools.
+
+HOW:
+• Host (the agent/app) talks through an MCP Client to an MCP Server.
+• The server exposes tools, resources, or prompts.
+• Host asks → server runs a tool → result comes back into the model context.
+
+Takeaway: Write one MCP server — many agents can use it the same way.
+
+Follow @bytecodemedia for Agentic Part 3.
+
+#mcp #aiagents #llm #backend #softwareengineer

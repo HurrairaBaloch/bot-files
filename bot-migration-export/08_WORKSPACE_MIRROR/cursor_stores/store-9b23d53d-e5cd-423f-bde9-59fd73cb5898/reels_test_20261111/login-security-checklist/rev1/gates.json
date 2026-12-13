@@ -1,0 +1,86 @@
+{
+ "format_1080x1920_60fps": {
+  "pass": true,
+  "info": "1080x1920 60.0fps"
+ },
+ "duration_60_90": {
+  "pass": true,
+  "info": "76.30s"
+ },
+ "safe_zone_x40_940_y285_1635": {
+  "pass": true,
+  "info": "max_outside_px=0 fail_frames=[] samples=164"
+ },
+ "end_card_logo_subscribe": {
+  "pass": true,
+  "info": "content ends 74.42s, video 76.30s, grab out/end_card.png"
+ },
+ "voice_starts_0s": {
+  "pass": true,
+  "info": "first word 'I' at 0.00s"
+ },
+ "voice_wps_2.2_2.8": {
+  "pass": true,
+  "info": "168 words / 73.49s voice span = 2.29 wps"
+ },
+ "items_25_each_2_to_3s": {
+  "pass": true,
+  "info": "n=25 min=2.0 max=2.93"
+ },
+ "layout_change_every_4s": {
+  "pass": true,
+  "info": "longest stretch without a layout/typography change=2.25s from 68.25s (pixel steps in safe box, 4fps)"
+ },
+ "no_hard_cuts_body_scene_0.3": {
+  "pass": true,
+  "info": "body cuts=[] (end-card entry cuts=[])"
+ },
+ "one_typography_system_headline_cap_70_90": {
+  "pass": true,
+  "info": "cap height 76-76px (font 104 Inter Black), second caption tracks=0, samples=84"
+ },
+ "headline_max_2_lines_in_safe_no_overlap": {
+  "pass": true,
+  "info": "max lines=2 inside_safe=True headline/prop overlaps at frames=[]"
+ },
+ "prop_dom_in_safe": {
+  "pass": true,
+  "info": "frames with prop DOM outside safe=[]"
+ },
+ "hero_45pct_by_1s": {
+  "pass": true,
+  "info": "hero (database) width at 1.0s=500px = 46.3% of frame"
+ },
+ "counter_n_of_25_in_safe": {
+  "pass": true,
+  "info": "counter box {'x': 60, 'y': 1470, 'w': 250, 'h': 120}"
+ },
+ "frame0_hook_complete": {
+  "pass": true,
+  "info": "frame 0 headline words=4 lines=2, hero+payoff chip '25 checks before you ship'; see out/frame0_180.png"
+ },
+ "loudness_-14_LUFS": {
+  "pass": true,
+  "info": "I=-14.0 LUFS TP=-1.4 dBFS"
+ },
+ "theme_deltaE_vs_prev_reels": {
+  "pass": true,
+  "info": "bg sampled #F4F0E8; {'career-orchid': {'bg': 26.5, 'accent': 134.3}, 'java-rust': {'bg': 77.2, 'accent': 66.0}}"
+ },
+ "tech_spelling": {
+  "pass": true,
+  "info": "clean"
+ },
+ "no_comment_word_card": {
+  "pass": true,
+  "info": "no \"Comment WORD\" text in headlines/props (only \"injected into a comment\" XSS label)"
+ },
+ "code_text_min_48px": {
+  "pass": true,
+  "info": "monospace sizes used=[48, 50, 52, 56]"
+ },
+ "disclaimer_on_screen": {
+  "pass": true,
+  "info": "hook2 + final list"
+ }
+}

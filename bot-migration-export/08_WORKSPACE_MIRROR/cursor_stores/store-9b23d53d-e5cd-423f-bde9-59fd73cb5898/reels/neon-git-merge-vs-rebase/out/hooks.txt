@@ -1,0 +1,6 @@
+5 scored hook variants (score /100: problem-first, concrete output at 0s, <=10 words, curiosity)
+1. [specific problem callout] "Your git push just got rejected." + frame0 terminal '! [rejected] main -> main (fetch first)' — 90  <- PICKED
+2. [negative contrast] "Stop hitting git pull blindly. Merge or rebase?" — 72
+3. [curiosity gap] "One git flag keeps your history clean." — 70 (no broken output)
+4. [outcome preview] "Push rejected to push OK in one command." — 78
+5. [question] "Merge or rebase: which one does your team use?" — 58 (which-one framing, no concrete output; 2026-10-20 rule)

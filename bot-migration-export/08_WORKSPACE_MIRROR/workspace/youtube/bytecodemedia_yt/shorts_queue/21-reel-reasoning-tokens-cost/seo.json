@@ -1,0 +1,70 @@
+{
+  "slug": "reel-reasoning-tokens-cost",
+  "source_path": "/workspace/instagram/reels/reel-reasoning-tokens-cost/out",
+  "title": "LLM Reasoning Tokens: The Hidden Cost of Thinking Mode",
+  "description": "LLM reasoning tokens explained: thinking mode writes hidden output tokens you pay for, even when the reply is short.\nLearn what reasoning tokens cost and when to lower reasoning effort to cut your AI API bill.\nHidden thinking tokens are billed as output tokens, so a high reasoning effort on simple tasks adds cost and latency with no better answer. Use thinking mode for hard multi-step problems and keep it low for simple lookups.\nWhat reasoning effort do you run in production?\n#shorts #coding #programming #developer #softwareengineer #tech",
+  "tags": [
+    "llm reasoning tokens",
+    "reasoning tokens explained",
+    "thinking mode cost",
+    "ai api cost",
+    "reasoning effort",
+    "llm token cost",
+    "output tokens",
+    "openai api pricing",
+    "claude extended thinking",
+    "ai for developers",
+    "llm",
+    "bytecode media"
+  ],
+  "playlist": "AI for Developers",
+  "related_video": "NS1a8GLcyao",
+  "made_for_kids": false,
+  "title_candidates": [
+    {
+      "title": "LLM Reasoning Tokens: The Hidden Cost of Thinking Mode",
+      "score": 9,
+      "reason": "search phrase first, contrast hook (hidden cost), 54 chars"
+    },
+    {
+      "title": "Reasoning Tokens Explained: Why Your AI Bill Jumps",
+      "score": 8,
+      "reason": "'explained' search form + result hook; runner-up"
+    },
+    {
+      "title": "LLM Thinking Mode Cost: You Pay for Words You Never See",
+      "score": 7,
+      "reason": "open loop, but 'thinking mode cost' less searched"
+    },
+    {
+      "title": "Reasoning Effort High on Every Request? Stop Doing This",
+      "score": 6,
+      "reason": "mistake hook, keyword not first"
+    },
+    {
+      "title": "Why Your AI API Bill Has Tokens You Never Saw",
+      "score": 5,
+      "reason": "curiosity, weak search phrase"
+    }
+  ],
+  "runner_up": "Reasoning Tokens Explained: Why Your AI Bill Jumps",
+  "hashtags": "#shorts #coding #programming #developer #softwareengineer #tech",
+  "extra": false,
+  "draft_source": "hand-written",
+  "spoken_keyword_check": "title keyword in spoken hook within 10s: verify",
+  "uniqueness_check": "no overlap with last 10 uploads (AI cost / LLM architecture choice topics are new)",
+  "category": "Science & Technology",
+  "language": "English",
+  "duration_s": 57.32,
+  "resolution": "1080x1920",
+  "aspect_ratio": "9:16",
+  "has_audio": true,
+  "sha256": "de22fbb4f8345120cc5139a5f8b3def95703b7926d867389d2d99793ccba85db",
+  "thumbnail": "cover.png",
+  "problems": [],
+  "blocked": false,
+  "warnings": [
+    "staged manually; source has no PUBLISHED.json"
+  ],
+  "staged_at": "2026-10-12T17:16:11"
+}

@@ -1,0 +1,21 @@
+Every programming language ranked from easiest to hardest (for a beginner) 🪜
+
+Ever had your first C program just print "Segmentation fault" with no line number? That's not you. Some languages simply ask more of you on day one.
+
+The ladder, ranked by learning difficulty (not a popularity list):
+1. Python, JavaScript: no compile step, a garbage collector frees memory
+2. TypeScript, Go, Java: a compiler checks your types before anything runs
+3. C, C++: you allocate and free memory yourself
+4. Rust: the borrow checker rejects code until ownership is right (error[E0382]: borrow of moved value)
+
+Same kind of bug in Python points at the exact line: AttributeError, line 2.
+
+My take: start with Python, climb the ladder later.
+
+Send this to a friend picking a first language.
+
+What was your first language? Comment one word 👇
+
+#coding #programming #developer #softwareengineer #tech
+
+Full deep dive on YouTube: https://youtu.be/58znTaYTDqE

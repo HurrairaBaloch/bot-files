@@ -1,0 +1,529 @@
+{
+ "title": "Python GIL interview question: why threads don't speed up CPU work",
+ "topic": "Python GIL: why threads don't speed up CPU-bound work",
+ "style": "infographic",
+ "format": "interview_question",
+ "platform": "instagram",
+ "slot": "2026-10-13 ig_10:00",
+ "palette": "languages",
+ "hook_spoken": "Your interviewer asks why four Python threads barely speed up a CPU job. What's blocking them?",
+ "hook_options": [
+  "Your interviewer asks why four Python threads barely speed up a CPU job. What's blocking them?",
+  "Your interviewer asks: four cores free, threaded Python still crawls. What is locking you?",
+  "Interview question for you: why won't Python threads speed up CPU-bound work?",
+  "Your interviewer asks threads or processes for a CPU-heavy Python task. What do you pick?",
+  "Your interviewer asks what the GIL blocks, and how you get real multi-core speed."
+ ],
+ "onscreen_hook": "INTERVIEWER ASKS 4 workers, 1 core busy",
+ "search_phrase": "Python GIL",
+ "cover_title": "ONE LANE ONLY",
+ "cover_kicker": "",
+ "cover": {
+  "nodes": [
+   {
+    "icon": "worker",
+    "col": "cyan"
+   },
+   {
+    "icon": "lock",
+    "col": "amber",
+    "fail": "overload"
+   },
+   {
+    "icon": "cpu",
+    "col": "violet"
+   }
+  ],
+  "fix_icon": "cpu"
+ },
+ "caption": {
+  "line1": "Python GIL interview question: why threads don't speed up CPU-bound code",
+  "cta": "Comment below: how would you answer this one?",
+  "hashtags": [
+   "#coding",
+   "#programming",
+   "#developer",
+   "#softwareengineer",
+   "#tech"
+  ]
+ },
+ "alt_text": "Animated interview-question diagram: four Python threads wait in line for one lock, the global interpreter lock, so only one core is busy and the job takes the same time as one thread (shown in red as the common wrong answer). The right answer in green: a process pool gives each worker its own interpreter and lock, so four cores run and the job is about three times faster. Threads are still fine for waiting work like network calls.",
+ "loop_line": "Processes for CPU work, threads for waiting work. How would you answer?",
+ "sources": [
+  "Python docs glossary, 'global interpreter lock': CPython uses it so only one thread executes Python bytecode at a time; the GIL is released around blocking I/O.",
+  "Python docs 'Python support for free threading' + PEP 703 / PEP 779: optional free-threaded build (3.13 experimental, 3.14 officially supported, not the default); C extensions must support it.",
+  "Measured on the box 2026-10-13, CPython 3.13.5 (GIL enabled), 8 cores, assets/gil_bench.py: 4 CPU-bound jobs serial ~0.95 s, 4 threads ~0.95 s (0.93-1.02x), 4-process pool 0.25-0.35 s (2.7-3.9x)."
+ ],
+ "scenes": [
+  {
+   "narration": "Your interviewer asks why four Python threads barely speed up a CPU job. What's blocking them?",
+   "ig": {
+    "kind": "diagram",
+    "state": "bad",
+    "tag": "INTERVIEWER ASKS",
+    "head": "4 workers, 1 core busy",
+    "head_size": 64,
+    "nodes": [
+     {
+      "id": "t1",
+      "icon": "worker",
+      "x": 180,
+      "y": 600,
+      "label": "T1",
+      "col": "cyan"
+     },
+     {
+      "id": "t2",
+      "icon": "worker",
+      "x": 420,
+      "y": 600,
+      "label": "T2",
+      "col": "cyan"
+     },
+     {
+      "id": "t3",
+      "icon": "worker",
+      "x": 660,
+      "y": 600,
+      "label": "T3",
+      "col": "cyan"
+     },
+     {
+      "id": "t4",
+      "icon": "worker",
+      "x": 900,
+      "y": 600,
+      "label": "T4",
+      "col": "cyan"
+     },
+     {
+      "id": "g",
+      "icon": "lock",
+      "x": 540,
+      "y": 860,
+      "label": "?",
+      "col": "amber",
+      "lab": "right"
+     },
+     {
+      "id": "c",
+      "icon": "cpu",
+      "x": 540,
+      "y": 1110,
+      "label": "CPU job",
+      "col": "violet",
+      "lab": "right",
+      "cue": "CPU"
+     }
+    ],
+    "edges": [
+     {
+      "a": "t1",
+      "b": "g",
+      "flow": 1,
+      "col": "cyan"
+     },
+     {
+      "a": "t2",
+      "b": "g",
+      "flow": 1,
+      "col": "cyan"
+     },
+     {
+      "a": "t3",
+      "b": "g",
+      "flow": 1,
+      "col": "cyan"
+     },
+     {
+      "a": "t4",
+      "b": "g",
+      "flow": 1,
+      "col": "cyan"
+     },
+     {
+      "a": "g",
+      "b": "c",
+      "flow": 0,
+      "col": "red",
+      "burst": "barely"
+     }
+    ],
+    "events": [
+     {
+      "type": "fail",
+      "node": "g",
+      "style": "overload",
+      "cue": "barely"
+     },
+     {
+      "type": "stamp",
+      "x": 300,
+      "y": 1240,
+      "text": "1 AT A TIME",
+      "cue": "blocking"
+     }
+    ]
+   }
+  },
+  {
+   "narration": "The common wrong answer: ignore the lock, more threads means more cores working.",
+   "ig": {
+    "kind": "card",
+    "n": 1,
+    "of": 2,
+    "kicker": "COMMON WRONG ANSWER",
+    "head": "More threads, more cores",
+    "sub": "sounds right, isn't for CPU work",
+    "icon": "warning",
+    "col": "red",
+    "grad": "fire"
+   }
+  },
+  {
+   "narration": "In standard CPython, one global interpreter lock lets only one thread run Python code at a time. So they take turns. On our test box, four threads took the same time as one.",
+   "ig": {
+    "kind": "diagram",
+    "state": "bad",
+    "tag": "01 \u00b7 WRONG ANSWER",
+    "head": "One lock, threads take turns",
+    "nodes": [
+     {
+      "id": "t1",
+      "icon": "worker",
+      "x": 180,
+      "y": 590,
+      "label": "T1",
+      "col": "cyan",
+      "cue": "standard"
+     },
+     {
+      "id": "t2",
+      "icon": "worker",
+      "x": 420,
+      "y": 590,
+      "label": "T2",
+      "col": "gray",
+      "cue": "standard"
+     },
+     {
+      "id": "t3",
+      "icon": "worker",
+      "x": 660,
+      "y": 590,
+      "label": "T3",
+      "col": "gray",
+      "cue": "standard"
+     },
+     {
+      "id": "t4",
+      "icon": "worker",
+      "x": 900,
+      "y": 590,
+      "label": "T4",
+      "col": "gray",
+      "cue": "standard"
+     },
+     {
+      "id": "g",
+      "icon": "lock",
+      "x": 540,
+      "y": 840,
+      "label": "GIL",
+      "sub": "one holder",
+      "col": "amber",
+      "lab": "right",
+      "cue": "global"
+     },
+     {
+      "id": "c1",
+      "icon": "cpu",
+      "x": 300,
+      "y": 1030,
+      "label": "Core 1",
+      "col": "violet",
+      "cue": "only one"
+     },
+     {
+      "id": "c2",
+      "icon": "cpu",
+      "x": 780,
+      "y": 1030,
+      "label": "Cores 2-8",
+      "sub": "idle",
+      "col": "gray",
+      "cue": "only one"
+     }
+    ],
+    "edges": [
+     {
+      "a": "t1",
+      "b": "g",
+      "flow": 1,
+      "col": "cyan"
+     },
+     {
+      "a": "t2",
+      "b": "g",
+      "flow": 0,
+      "col": "gray",
+      "cue": "turns"
+     },
+     {
+      "a": "t3",
+      "b": "g",
+      "flow": 0,
+      "col": "gray",
+      "cue": "turns"
+     },
+     {
+      "a": "t4",
+      "b": "g",
+      "flow": 0,
+      "col": "gray",
+      "cue": "turns"
+     },
+     {
+      "a": "g",
+      "b": "c1",
+      "flow": 1,
+      "col": "red",
+      "cue": "only one"
+     }
+    ],
+    "events": [
+     {
+      "type": "callout",
+      "node": "g",
+      "text": "one runs, rest wait",
+      "col": "amber",
+      "cue": "Python code",
+      "dx": -250,
+      "dy": 0
+     },
+     {
+      "type": "waiting",
+      "nodes": [
+       "t2",
+       "t3",
+       "t4"
+      ],
+      "cue": "take turns",
+      "text": "waiting"
+     },
+     {
+      "type": "xmark",
+      "node": "c2",
+      "cue": "test box"
+     },
+     {
+      "type": "fail",
+      "node": "g",
+      "style": "overload",
+      "cue": "four threads"
+     },
+     {
+      "type": "stamp",
+      "x": 540,
+      "y": 1238,
+      "text": "1.0x SPEEDUP",
+      "cue": "same time"
+     }
+    ]
+   }
+  },
+  {
+   "narration": "The right answer: use processes for CPU work.",
+   "ig": {
+    "kind": "card",
+    "n": 2,
+    "of": 2,
+    "kicker": "THE RIGHT ANSWER",
+    "head": "Processes for CPU work",
+    "sub": "each one brings its own lock",
+    "icon": "cpu",
+    "col": "green",
+    "grad": "fresh"
+   }
+  },
+  {
+   "narration": "Each process gets its own interpreter and its own lock, so all four cores get busy. On the same box, that ran about three times faster. Threads still help waiting work, like network calls.",
+   "ig": {
+    "kind": "diagram",
+    "state": "good",
+    "tag": "02 \u00b7 RIGHT ANSWER",
+    "head": "A process pool fills every core",
+    "nodes": [
+     {
+      "id": "p",
+      "icon": "gear",
+      "x": 540,
+      "y": 590,
+      "label": "Process pool",
+      "col": "green",
+      "lab": "right"
+     },
+     {
+      "id": "c1",
+      "icon": "cpu",
+      "x": 180,
+      "y": 870,
+      "label": "Core 1",
+      "col": "green",
+      "cue": "Each process"
+     },
+     {
+      "id": "c2",
+      "icon": "cpu",
+      "x": 420,
+      "y": 870,
+      "label": "Core 2",
+      "col": "green",
+      "cue": "Each process"
+     },
+     {
+      "id": "c3",
+      "icon": "cpu",
+      "x": 660,
+      "y": 870,
+      "label": "Core 3",
+      "col": "green",
+      "cue": "its own lock"
+     },
+     {
+      "id": "c4",
+      "icon": "cpu",
+      "x": 900,
+      "y": 870,
+      "label": "Core 4",
+      "col": "green",
+      "cue": "its own lock"
+     },
+     {
+      "id": "th",
+      "icon": "worker",
+      "x": 260,
+      "y": 1165,
+      "label": "Thread",
+      "col": "cyan",
+      "cue": "Threads"
+     },
+     {
+      "id": "net",
+      "icon": "globe",
+      "x": 760,
+      "y": 1165,
+      "label": "Network call",
+      "col": "teal",
+      "cue": "network"
+     }
+    ],
+    "edges": [
+     {
+      "a": "p",
+      "b": [
+       "c1",
+       "c2",
+       "c3",
+       "c4"
+      ],
+      "flow_type": "fanout",
+      "flow": 1,
+      "col": "green",
+      "cue": "Each process"
+     },
+     {
+      "a": "th",
+      "b": "net",
+      "flow": 1,
+      "col": "cyan",
+      "cue": "network"
+     }
+    ],
+    "events": [
+     {
+      "type": "chip",
+      "x": 540,
+      "y": 728,
+      "text": "own interpreter + own GIL",
+      "col": "green",
+      "cue": "own interpreter"
+     },
+     {
+      "type": "check",
+      "node": "c1",
+      "cue": "busy"
+     },
+     {
+      "type": "check",
+      "node": "c4",
+      "cue": "busy"
+     },
+     {
+      "type": "check",
+      "node": "c2",
+      "cue": "same box"
+     },
+     {
+      "type": "check",
+      "node": "c3",
+      "cue": "same box"
+     },
+     {
+      "type": "chip",
+      "x": 540,
+      "y": 1045,
+      "text": "~3x faster",
+      "col": "green",
+      "cue": "three times",
+      "solid": true
+     },
+     {
+      "type": "check",
+      "node": "th",
+      "cue": "waiting work"
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Cheat sheet: processes for CPU work, threads for waiting work, and the free threaded build only if your libraries support it. How would you answer?",
+   "ig": {
+    "kind": "recap",
+    "head": "The GIL answer in one page",
+    "sub": "match the tool to the work",
+    "items": [
+     {
+      "n": 1,
+      "bad": "Threads for CPU jobs",
+      "fix": "Process pool",
+      "icon": "cpu",
+      "col": "green",
+      "cue": "processes"
+     },
+     {
+      "n": 2,
+      "bad": "Processes for everything",
+      "fix": "Threads for I/O waits",
+      "icon": "globe",
+      "col": "cyan",
+      "cue": "waiting"
+     },
+     {
+      "n": 3,
+      "bad": "Assume no lock",
+      "fix": "Free-threaded build, if supported",
+      "icon": "unlock",
+      "col": "violet",
+      "cue": "free"
+     }
+    ],
+    "foot": {
+     "text": "threads 1.0x \u00b7 processes ~3x",
+     "col": "amber",
+     "cue": "libraries"
+    }
+   }
+  }
+ ]
+}

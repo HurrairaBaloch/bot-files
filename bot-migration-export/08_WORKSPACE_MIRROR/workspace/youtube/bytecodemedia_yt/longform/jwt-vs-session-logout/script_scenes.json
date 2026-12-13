@@ -1,0 +1,883 @@
+{
+ "title": "JWT vs Session: Why Logout Doesn't Log You Out",
+ "topic": "JWT vs session logout",
+ "category": "system",
+ "scenes": [
+  {
+   "type": "title",
+   "narration": "You clicked logout, but your J W T still works. Watch the server answer two hundred, OK, and find out why logout can't revoke it.",
+   "wb": {
+    "kind": "hook",
+    "robot": false,
+    "lines": [
+     "JWT: LOGGED OUT",
+     "= STILL 200 OK"
+    ],
+    "sub": "real Node + Express demo, real curl output"
+   },
+   "sfx": [
+    {
+     "cue": "OK",
+     "kind": "bad"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "narration": "Real Express app. Log in, log out, it says ok. Now I replay the same token. Two hundred, OK. I am still alice, even though I logged out.",
+   "wb": {
+    "kind": "term",
+    "robot": false,
+    "head": "JWT route: logout, then replay the old token",
+    "head_size": 60,
+    "tab": "bash  -  node server.js",
+    "size": 44,
+    "blocks": [
+     {
+      "t": 0.0,
+      "lines": [
+       [
+        "$ TOKEN=$(curl -s -X POST localhost:3000/jwt/login ...)",
+        "b",
+        true
+       ],
+       [
+        "$ curl -X POST localhost:3000/jwt/logout",
+        "b",
+        true
+       ],
+       [
+        "{\"ok\":true}   HTTP 200",
+        "d"
+       ]
+      ]
+     },
+     {
+      "cue": "says",
+      "lines": [
+       [
+        "$ TOKEN=$(curl -s -X POST localhost:3000/jwt/login ...)",
+        "b"
+       ],
+       [
+        "$ curl -X POST localhost:3000/jwt/logout",
+        "b"
+       ],
+       [
+        "{\"ok\":true}   HTTP 200",
+        "d"
+       ],
+       [
+        "",
+        "d"
+       ],
+       [
+        "$ curl localhost:3000/jwt/me -H \"Authorization: Bearer $TOKEN\"",
+        "y",
+        true
+       ],
+       [
+        "{\"user\":\"alice\"}",
+        "w"
+       ],
+       [
+        "HTTP 200 OK   <- after logout!",
+        "r",
+        false,
+        true
+       ]
+      ]
+     }
+    ],
+    "notes": [
+     {
+      "text": "STILL LOGGED IN",
+      "cue": "still",
+      "x": 1100,
+      "y": 700,
+      "color": "red",
+      "size": 84
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "cue": "Two hundred",
+     "kind": "bad"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "narration": "Same app, but with express session. Log in, log out, then replay the old session cookie. Four oh one. Unauthorized. So why does the session really log you out, and the J W T doesn't?",
+   "wb": {
+    "kind": "term",
+    "robot": false,
+    "head": "Session route: same test",
+    "head_size": 60,
+    "tab": "bash  -  node server.js",
+    "size": 44,
+    "blocks": [
+     {
+      "t": 0.0,
+      "lines": [
+       [
+        "$ curl -c jar -X POST localhost:3000/session/login",
+        "b",
+        true
+       ],
+       [
+        "{\"ok\":true}   HTTP 200",
+        "d"
+       ],
+       [
+        "$ curl -b jar -X POST localhost:3000/session/logout",
+        "b",
+        true
+       ],
+       [
+        "{\"ok\":true}   HTTP 200",
+        "d"
+       ]
+      ]
+     },
+     {
+      "cue": "replay",
+      "lines": [
+       [
+        "$ curl -c jar -X POST localhost:3000/session/login",
+        "b"
+       ],
+       [
+        "{\"ok\":true}   HTTP 200",
+        "d"
+       ],
+       [
+        "$ curl -b jar -X POST localhost:3000/session/logout",
+        "b"
+       ],
+       [
+        "{\"ok\":true}   HTTP 200",
+        "d"
+       ],
+       [
+        "",
+        "d"
+       ],
+       [
+        "$ curl -b old_jar localhost:3000/session/me",
+        "y",
+        true
+       ],
+       [
+        "{\"error\":\"unauthorized\"}",
+        "w"
+       ],
+       [
+        "HTTP 401   <- logged out for real",
+        "g",
+        false,
+        true
+       ]
+      ]
+     }
+    ],
+    "notes": [
+     {
+      "text": "401 = REALLY OUT",
+      "cue": "Unauthorized",
+      "x": 1080,
+      "y": 720,
+      "color": "green",
+      "size": 72
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "cue": "Four",
+     "kind": "good"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "narration": "To be precise, this is about stateless J W Ts. The server checks only two things: the signature, and the expiry time. Nothing about the token is stored on the server. So when you log out, there is nothing on the server to delete.",
+   "wb": {
+    "kind": "bigtext",
+    "kicker": "stateless JWT = checked by signature + exp only",
+    "big": "NOTHING STORED",
+    "big_cue": "Nothing",
+    "color": "red",
+    "sub": "logout has nothing to delete",
+    "sub_cue": "delete",
+    "mood": "sad"
+   },
+   "sfx": [
+    {
+     "cue": "delete",
+     "kind": "bad"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "narration": "Here is every request with a J W T. The token arrives in the authorization header. The server recomputes the signature with its secret. Then it checks that the expiry is still in the future. If both pass, you get two hundred. No database. No lookup. That is why it scales so well.",
+   "wb": {
+    "kind": "flow",
+    "title": "HOW A STATELESS JWT IS CHECKED",
+    "robot": false,
+    "nodes": [
+     {
+      "label": "Bearer token",
+      "cue": "arrives",
+      "glyph": "1"
+     },
+     {
+      "label": "signature OK?",
+      "cue": "recomputes",
+      "glyph": "2"
+     },
+     {
+      "label": "exp in future?",
+      "cue": "expiry",
+      "glyph": "3"
+     },
+     {
+      "label": "200 OK",
+      "cue": "both",
+      "glyph": "4"
+     }
+    ],
+    "circle_last": true,
+    "circle_cue": "No database"
+   },
+   "sfx": []
+  },
+  {
+   "type": "title",
+   "narration": "A session works the other way around. The cookie only holds a random session I D. The real data lives in a store on the server, in memory, Redis, or a database. Every request looks that I D up. Logout calls destroy, the row is gone, and the next lookup finds nothing. Four oh one.",
+   "wb": {
+    "kind": "flow",
+    "title": "HOW A SESSION IS CHECKED",
+    "robot": false,
+    "nodes": [
+     {
+      "label": "cookie: sid=a91f",
+      "cue": "cookie",
+      "glyph": "1"
+     },
+     {
+      "label": "server store lookup",
+      "cue": "looks",
+      "glyph": "2"
+     },
+     {
+      "label": "destroy() deletes row",
+      "cue": "destroy",
+      "glyph": "3"
+     },
+     {
+      "label": "401",
+      "cue": "Four",
+      "glyph": "4"
+     }
+    ],
+    "circle_last": true,
+    "circle_cue": "Four"
+   },
+   "sfx": [
+    {
+     "cue": "Four",
+     "kind": "good"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "narration": "So what does JWT logout actually do? Usually the client deletes its copy of the token. But that only cleans your browser. If an attacker already copied the token, from a log, an X S S bug, or a stolen laptop, their copy is still valid. It works until it expires. A one hour token means one hour of access.",
+   "wb": {
+    "kind": "list",
+    "title": "WHY LOGOUT CAN'T REVOKE A JWT",
+    "robot": [
+     1730,
+     560,
+     0.9
+    ],
+    "items": [
+     {
+      "text": "logout = client deletes ITS copy",
+      "cue": "client",
+      "mark": "cross"
+     },
+     {
+      "text": "attacker's copy is untouched",
+      "cue": "attacker",
+      "mark": "cross"
+     },
+     {
+      "text": "valid until exp",
+      "cue": "expires",
+      "mark": "cross"
+     },
+     {
+      "text": "1 h token = 1 h of access",
+      "cue": "one hour",
+      "mark": "cross",
+      "hi": true
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "cue": "still valid",
+     "kind": "bad"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "narration": "And tokens do get copied. A request logger that prints the authorization header. A cross site scripting bug that reads local storage. A shared computer where someone never closed the tab. A token pasted into a bug report. In every one of these cases, pressing logout in your app does nothing to the copy that already left.",
+   "wb": {
+    "kind": "list",
+    "title": "HOW A TOKEN GETS COPIED",
+    "robot": [
+     1730,
+     560,
+     0.9
+    ],
+    "items": [
+     {
+      "text": "logs that print the auth header",
+      "cue": "logger",
+      "mark": "cross"
+     },
+     {
+      "text": "XSS reading localStorage",
+      "cue": "scripting",
+      "mark": "cross"
+     },
+     {
+      "text": "shared computer, tab left open",
+      "cue": "shared",
+      "mark": "cross"
+     },
+     {
+      "text": "token pasted in a bug report",
+      "cue": "pasted",
+      "mark": "cross",
+      "hi": true
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "cue": "nothing",
+     "kind": "bad"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "narration": "This is not a J W T flaw. The token is doing exactly what it was designed to do: prove itself without a lookup. The bug is expecting a stateless token to support instant logout. If you need revocation, you have to add some state back. Here are three real ways, with their trade offs.",
+   "wb": {
+    "kind": "bigtext",
+    "kicker": "not a flaw: it's the design",
+    "big": "ADD STATE BACK",
+    "big_cue": "add some",
+    "color": "green",
+    "sub": "3 real fixes, each with a trade-off",
+    "sub_cue": "three",
+    "mood": "happy"
+   },
+   "sfx": [
+    {
+     "cue": "three",
+     "kind": "good"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "narration": "Fix one. Short lived access tokens, five to fifteen minutes, plus a refresh token. The refresh token is stored on the server. Each time it is used, you issue a new one and kill the old one. That is rotation. On logout, you revoke the refresh token on the server, so no new access tokens can be minted.",
+   "wb": {
+    "kind": "flow",
+    "title": "FIX 1: SHORT EXPIRY + REFRESH ROTATION",
+    "robot": false,
+    "nodes": [
+     {
+      "label": "access token 15 min",
+      "cue": "Short",
+      "glyph": "1"
+     },
+     {
+      "label": "refresh stored on server",
+      "cue": "stored",
+      "glyph": "2"
+     },
+     {
+      "label": "rotate on every use",
+      "cue": "rotation",
+      "glyph": "3"
+     },
+     {
+      "label": "logout revokes refresh",
+      "cue": "revoke",
+      "glyph": "4"
+     }
+    ],
+    "circle_last": true,
+    "circle_cue": "revoke"
+   },
+   "sfx": [
+    {
+     "cue": "revoke",
+     "kind": "good"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "narration": "The trade off: the current access token still works until it expires. With fifteen minutes, that is at most fifteen minutes of exposure, not hours. And you need a refresh endpoint and a refresh store. For most apps, this is the default you want.",
+   "wb": {
+    "kind": "list",
+    "title": "FIX 1 TRADE-OFFS",
+    "robot": [
+     1730,
+     560,
+     0.9
+    ],
+    "items": [
+     {
+      "text": "no lookup on normal requests",
+      "cue": "trade",
+      "mark": "check"
+     },
+     {
+      "text": "access token lives until exp",
+      "cue": "still works",
+      "mark": "cross"
+     },
+     {
+      "text": "window: max 15 min, not hours",
+      "cue": "fifteen minutes of",
+      "mark": "check"
+     },
+     {
+      "text": "needs refresh endpoint + store",
+      "cue": "refresh endpoint",
+      "mark": "cross"
+     }
+    ]
+   },
+   "sfx": []
+  },
+  {
+   "type": "title",
+   "narration": "One more detail makes rotation powerful: reuse detection. Each refresh token can be used exactly once. If an old refresh token ever shows up again, someone copied it. So the server revokes that whole token family, and both the attacker and the real user must log in again. That turns a silent theft into a loud one.",
+   "wb": {
+    "kind": "flow",
+    "title": "REFRESH REUSE DETECTION",
+    "robot": false,
+    "nodes": [
+     {
+      "label": "refresh used once",
+      "cue": "exactly once",
+      "glyph": "1"
+     },
+     {
+      "label": "old refresh seen again",
+      "cue": "shows up",
+      "glyph": "2"
+     },
+     {
+      "label": "revoke whole family",
+      "cue": "family",
+      "glyph": "3"
+     },
+     {
+      "label": "everyone logs in again",
+      "cue": "both",
+      "glyph": "4"
+     }
+    ],
+    "circle_last": true,
+    "circle_cue": "loud"
+   },
+   "sfx": [
+    {
+     "cue": "revokes",
+     "kind": "good"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "narration": "Fix two. A deny list. Give every token a unique I D, the J T I claim. On logout, add that J T I to a deny list, in Redis, with a time to live equal to the token's expiry. On every request, check the list after verifying the signature.",
+   "wb": {
+    "kind": "snippet",
+    "title": "FIX 2: jti DENYLIST",
+    "robot": false,
+    "size": 48,
+    "code": [
+     "jwt.sign({ sub, jti: randomUUID() }, SECRET,",
+     "         { expiresIn: '15m' })",
+     "",
+     "// logout",
+     "denylist.add(p.jti)  // Redis SET + TTL",
+     "",
+     "// every request",
+     "if (denylist.has(p.jti)) return 401"
+    ],
+    "marks": [
+     {
+      "line": 4,
+      "sub": "denylist.add(p.jti)",
+      "cue": "add that",
+      "color": "green",
+      "label": "revoke THIS token",
+      "label_x": 1150,
+      "label_y": 640
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "cue": "deny",
+     "kind": "good"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "narration": "Here is the fixed route, real run. The token works. I log out, which adds its J T I to the deny list. Now I replay the same token. Four oh one. Logout finally means logout.",
+   "wb": {
+    "kind": "term",
+    "robot": false,
+    "head": "Fixed JWT route: same replay test",
+    "head_size": 60,
+    "tab": "bash  -  node server.js",
+    "size": 44,
+    "blocks": [
+     {
+      "t": 0.0,
+      "lines": [
+       [
+        "$ curl localhost:3000/fixed/me -H \"Authorization: Bearer $T2\"",
+        "b",
+        true
+       ],
+       [
+        "{\"user\":\"alice\"}   HTTP 200",
+        "d"
+       ],
+       [
+        "$ curl -X POST localhost:3000/fixed/logout -H \"... $T2\"",
+        "b",
+        true
+       ],
+       [
+        "{\"ok\":true}   HTTP 200",
+        "d"
+       ]
+      ]
+     },
+     {
+      "cue": "Now I replay",
+      "lines": [
+       [
+        "$ curl localhost:3000/fixed/me -H \"Authorization: Bearer $T2\"",
+        "b"
+       ],
+       [
+        "{\"user\":\"alice\"}   HTTP 200",
+        "d"
+       ],
+       [
+        "$ curl -X POST localhost:3000/fixed/logout -H \"... $T2\"",
+        "b"
+       ],
+       [
+        "{\"ok\":true}   HTTP 200",
+        "d"
+       ],
+       [
+        "",
+        "d"
+       ],
+       [
+        "$ curl localhost:3000/fixed/me -H \"Authorization: Bearer $T2\"",
+        "y",
+        true
+       ],
+       [
+        "{\"error\":\"unauthorized\"}",
+        "w"
+       ],
+       [
+        "HTTP 401   <- same token, now revoked",
+        "g",
+        false,
+        true
+       ]
+      ]
+     }
+    ],
+    "notes": [
+     {
+      "text": "FIXED: 401",
+      "cue": "Four",
+      "x": 1200,
+      "y": 720,
+      "color": "green",
+      "size": 90
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "cue": "Four",
+     "kind": "good"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "narration": "Fix three. A token version on the user record. Put the user's current version inside the token. On every request, compare it with the database. To log out everywhere, after a password change or a stolen phone, just bump the version. Every old token fails at once. In my demo, that also returned four oh one.",
+   "wb": {
+    "kind": "snippet",
+    "title": "FIX 3: tokenVersion PER USER",
+    "robot": false,
+    "size": 48,
+    "code": [
+     "jwt.sign({ sub, ver: user.tokenVersion }, ...)",
+     "",
+     "// every request",
+     "if (p.ver !== user.tokenVersion) return 401",
+     "",
+     "// log out everywhere",
+     "user.tokenVersion++"
+    ],
+    "marks": [
+     {
+      "line": 6,
+      "sub": "user.tokenVersion++",
+      "cue": "bump",
+      "color": "green",
+      "label": "kills ALL old tokens",
+      "label_x": 1150,
+      "label_y": 640
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "cue": "fails",
+     "kind": "good"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "narration": "Now the honest trade offs. The deny list adds one fast lookup per request, but it stays small, because entries expire with the tokens. Token version also needs a user read per request, and it logs out every device, not just one. And both of them bring back state, which is the thing J W T was avoiding.",
+   "wb": {
+    "kind": "list",
+    "title": "DENYLIST vs tokenVersion",
+    "robot": [
+     1730,
+     560,
+     0.9
+    ],
+    "items": [
+     {
+      "text": "denylist: 1 lookup per request",
+      "cue": "deny",
+      "mark": "num"
+     },
+     {
+      "text": "small: entries expire with tokens",
+      "cue": "small",
+      "mark": "check"
+     },
+     {
+      "text": "tokenVersion: logs out ALL devices",
+      "cue": "every device",
+      "mark": "num"
+     },
+     {
+      "text": "both = state is back",
+      "cue": "both",
+      "mark": "cross",
+      "hi": true
+     }
+    ]
+   },
+   "sfx": []
+  },
+  {
+   "type": "title",
+   "narration": "Before you pick, check for these mistakes. A logout endpoint that returns ok but changes nothing on the server, like my first route. Access tokens that live for a day or a week. Refresh tokens that are never stored, so they can't be revoked. And forgetting that a password change should kill old tokens too.",
+   "wb": {
+    "kind": "list",
+    "title": "LOGOUT MISTAKES TO CHECK",
+    "robot": [
+     1730,
+     560,
+     0.9
+    ],
+    "items": [
+     {
+      "text": "logout returns ok, changes nothing",
+      "cue": "endpoint",
+      "mark": "cross"
+     },
+     {
+      "text": "access tokens that live for days",
+      "cue": "day",
+      "mark": "cross"
+     },
+     {
+      "text": "refresh tokens never stored",
+      "cue": "never stored",
+      "mark": "cross"
+     },
+     {
+      "text": "password change keeps old tokens",
+      "cue": "password",
+      "mark": "cross",
+      "hi": true
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "cue": "mistakes",
+     "kind": "bad"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "narration": "So which one should you pick? A normal web app on one domain? Use sessions. Instant logout is built in. Mobile apps, or many services verifying tokens? Short lived J W Ts with refresh rotation. Need to kill one token right now? Add a J T I deny list. Password changed, or log out everywhere? Bump the token version.",
+   "wb": {
+    "kind": "list",
+    "title": "WHEN TO PICK EACH",
+    "robot": false,
+    "size": 54,
+    "items": [
+     {
+      "text": "web app, one domain: sessions",
+      "cue": "normal",
+      "mark": "check"
+     },
+     {
+      "text": "mobile / many services: short JWT + refresh",
+      "cue": "Mobile",
+      "mark": "check"
+     },
+     {
+      "text": "kill one token now: jti denylist",
+      "cue": "kill",
+      "mark": "check"
+     },
+     {
+      "text": "log out everywhere: tokenVersion++",
+      "cue": "Password",
+      "mark": "check",
+      "hi": true
+     }
+    ]
+   },
+   "sfx": []
+  },
+  {
+   "type": "title",
+   "narration": "In an interview, say this. A stateless J W T is verified by signature and expiry, so the server can't revoke it on its own. Logout only deletes the client copy. To revoke, use short expiry with refresh rotation, a J T I deny list, or a per user token version, and accept that each adds some state.",
+   "wb": {
+    "kind": "list",
+    "title": "THE INTERVIEW ANSWER",
+    "robot": [
+     1730,
+     560,
+     0.9
+    ],
+    "items": [
+     {
+      "text": "verified by signature + exp only",
+      "cue": "verified",
+      "mark": "num"
+     },
+     {
+      "text": "logout deletes the client copy",
+      "cue": "Logout",
+      "mark": "num"
+     },
+     {
+      "text": "revoke: refresh / jti / version",
+      "cue": "revoke",
+      "mark": "num"
+     },
+     {
+      "text": "each fix adds some state",
+      "cue": "accept",
+      "mark": "num",
+      "hi": true
+     }
+    ]
+   },
+   "sfx": []
+  },
+  {
+   "type": "title",
+   "narration": "Quick recap. Sessions log out for real, because the server deletes them. Stateless J W Ts stay valid until they expire. Keep access tokens short, rotate refresh tokens, and add a deny list or token version when you need instant logout.",
+   "wb": {
+    "kind": "list",
+    "title": "RECAP",
+    "robot": [
+     1730,
+     560,
+     0.9
+    ],
+    "items": [
+     {
+      "text": "session: server deletes it = 401",
+      "cue": "Sessions",
+      "mark": "check"
+     },
+     {
+      "text": "JWT: valid until exp",
+      "cue": "valid",
+      "mark": "cross"
+     },
+     {
+      "text": "short access + refresh rotation",
+      "cue": "short",
+      "mark": "check"
+     },
+     {
+      "text": "denylist / tokenVersion = instant",
+      "cue": "deny",
+      "mark": "check"
+     }
+    ]
+   },
+   "sfx": []
+  },
+  {
+   "type": "title",
+   "narration": "Go test your own logout right now. Replay an old token, and tell me in the comments what you got. Then watch how one database index made a query three thousand times faster, and subscribe for more real bugs.",
+   "wb": {
+    "kind": "end",
+    "lines": [
+     "REPLAY YOUR",
+     "OLD TOKEN"
+    ],
+    "sub": "200 or 401? comment below",
+    "dots": 4,
+    "dot_gap": 110,
+    "robot": false
+   },
+   "sfx": []
+  }
+ ]
+}

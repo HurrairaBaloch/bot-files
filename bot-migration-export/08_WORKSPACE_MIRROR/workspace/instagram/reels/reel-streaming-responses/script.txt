@@ -1,0 +1,7 @@
+Waiting for the full answer feels broken — blank screen until the whole response arrives.
+Streaming responses — why and how.
+You'll learn what streaming is, and how tokens reach the UI as they are made.
+What: Streaming means the model sends tokens or chunks as they are generated, instead of waiting for the full completion.
+How: the client opens a stream — often server-sent events or chunked HTTP. The model emits tokens. The UI paints each chunk live. You see the first words in about a second, not ten to thirty. You can also cancel mid-stream.
+Takeaway: stream for chat UIs and long answers. Buffer or wait when you need the full JSON before you act.
+Follow Bytecodemedia for more LLM API patterns.

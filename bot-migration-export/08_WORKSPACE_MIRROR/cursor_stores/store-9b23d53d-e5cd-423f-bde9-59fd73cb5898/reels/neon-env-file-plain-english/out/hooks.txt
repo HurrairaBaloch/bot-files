@@ -1,0 +1,6 @@
+5 scored hook variants (score /100: problem-first, concrete output at 0s, <=10 words, curiosity)
+1. [specific problem callout] "Your API key prints undefined in Node.js." + frame0 terminal `$ node app.js` -> `API key: undefined` — 90  <- PICKED (7 words)
+2. [curiosity gap] "The .env file is right there. Node ignores it." — 80 (no broken output in speech)
+3. [stakes] "One missing flag and your app has no API key." — 76 (vaguer)
+4. [negative contrast] "Your .env file is not loaded automatically." — 70 (explains before showing)
+5. [outcome preview] "Load your .env file in Node with one flag." — 58 (tutorial framing)

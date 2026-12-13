@@ -1,0 +1,14 @@
+{
+  "file": "/workspace/stick-channel/short02/final/mindstick_short02_last_strike.mp4",
+  "sha256": "d7daefe1332193588a2de22954578c5769a95fdcab3401e3a16d29a44e1e578d",
+  "score": 88,
+  "decision": "approve",
+  "reviewer": "tech expert",
+  "approved_at": "2026-11-27T22:51:22+05:00",
+  "platform": "youtube",
+  "channel": "MindStick Animated (@mindstickanimated)",
+  "title": "The Last Strike Breaks the Rock #shorts",
+  "post_window": "2026-11-28 11:50-12:00 PKT",
+  "notes": "Post as-is. A rebuild needs a new review. No custom thumbnail or pinned comment (phone verification pending). Future builds: captions on a fixed layer, background at 110%+ before camera push, caption numbers matching the counter, captions on screen at least 1s, export at -1.5 dBTP.",
+  "qc": "/workspace/qc_mindstick_short02/QC_NOTES.md"
+}

@@ -1,0 +1,1 @@
+SSH public-key login: the server challenges you, your laptop signs with the private key, and only the signature crosses the wire. The private key never leaves. Keys or passwords for prod? Related for now: JWT vs Session https://youtu.be/j757KujtgXM (will switch to the SSH long after it goes live).

@@ -1,0 +1,5 @@
+Your Java == check is silently wrong
+Stop using == on Java strings
+Your Java == check fails the interview
+Stop using == on strings. It returns false.
+Your == check is silently breaking your Java code

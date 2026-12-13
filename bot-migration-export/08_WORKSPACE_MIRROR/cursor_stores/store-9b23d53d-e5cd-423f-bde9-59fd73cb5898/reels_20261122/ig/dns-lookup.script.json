@@ -1,0 +1,61 @@
+{
+  "id": "dns-lookup",
+  "title": "How DNS Works",
+  "category": "NETWORKING",
+  "short": "DNS",
+  "theme": "lime",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "gap_s": 0.25,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "*DNS* finds *400 million* names from only *13* root servers.",
+      "speak": "D N S finds 400 million names from only 13 root servers."
+    },
+    {
+      "id": "problem",
+      "text": "Computers don't use names like *google.com*. They need a number, an *IP address*. It's like a *phone number* for a server.",
+      "speak": "Computers don't use names like google dot com. They need a number, an I P address. It's like a phone number for a server."
+    },
+    {
+      "id": "question",
+      "text": "So how do you find one number among 400 million, in *milliseconds*? Let's follow one lookup."
+    },
+    {
+      "id": "cache",
+      "text": "Step one. Your computer checks its *cache*, a memory of recent answers. Visited lately? Done."
+    },
+    {
+      "id": "resolver",
+      "text": "If not, it asks a *resolver*, a helper run by your internet provider, or a public one like *1.1.1.1*.",
+      "speak": "If not, it asks a resolver, a helper run by your internet provider, or a public one like one dot one dot one dot one."
+    },
+    {
+      "id": "walk",
+      "text": "The resolver asks a *root* server: who knows *.com*? Root points to the .com servers. They point to *Google's* own server, which gives the *IP address*.",
+      "speak": "The resolver asks a root server: who knows dot com? Root points to the dot com servers. They point to Google's own server, which gives the I P address."
+    },
+    {
+      "id": "twist",
+      "text": "But wait. *13* servers for the whole planet? Here's the *trick*. They're 13 *names*, with over *2,000* copies worldwide. You reach a *nearby* one. That's *anycast*.",
+      "speak": "But wait. 13 servers for the whole planet? Here's the trick. They're 13 names, with over 2,000 copies worldwide. You reach a nearby one. That's anycast."
+    },
+    {
+      "id": "ttl",
+      "text": "And every answer has a timer, called *TTL*. Until it runs out, the answer is *reused*. So most lookups never reach the *root*.",
+      "speak": "And every answer has a timer, called T T L. Until it runs out, the answer is reused. So most lookups never reach the root."
+    },
+    {
+      "id": "recap",
+      "text": "So, *cache*, *resolver*, *root*, *.com*, then *Google*. Five stops, one *IP address*.",
+      "speak": "So, cache, resolver, root, dot com, then Google. Five stops, one I P address."
+    },
+    {
+      "id": "cta",
+      "text": "Could you explain *DNS* in an interview? *Comment* below, and *follow* for more.",
+      "speak": "Could you explain D N S in an interview? Comment below, and follow for more."
+    }
+  ]
+}

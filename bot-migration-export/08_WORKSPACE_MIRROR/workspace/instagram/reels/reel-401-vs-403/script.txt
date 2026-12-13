@@ -1,0 +1,5 @@
+Four oh one or four oh three? Most devs get this wrong.
+Four oh one means: who are you? Four oh three means: I know you, and the answer is no.
+The rule: missing or expired token, send four oh one. Logged in but not allowed, send four oh three.
+The tell: a fresh login can fix a four oh one. A four oh three needs more permission.
+So, who are you, versus no. Send this to the dev who returns four oh three for everything.

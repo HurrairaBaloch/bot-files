@@ -1,0 +1,727 @@
+[
+{
+"s": 0.0,
+"e": 0.72,
+"t": "You click Buy,"
+},
+{
+"s": 0.72,
+"e": 2.82,
+"t": "and at least eight systems wake up"
+},
+{
+"s": 2.82,
+"e": 3.99,
+"t": "behind that one button."
+},
+{
+"s": 4.23,
+"e": 6.03,
+"t": "Most developers can name two."
+},
+{
+"s": 6.27,
+"e": 7.55,
+"t": "In the next few minutes,"
+},
+{
+"s": 7.55,
+"e": 9.39,
+"t": "we'll build the whole backend as one"
+},
+{
+"s": 9.39,
+"e": 10.73,
+"t": "map, layer by layer,"
+},
+{
+"s": 10.73,
+"e": 12.59,
+"t": "so it finally makes sense."
+},
+{
+"s": 13.69,
+"e": 14.809999999999999,
+"t": "It starts with the client."
+},
+{
+"s": 15.299999999999999,
+"e": 17.259999999999998,
+"t": "That's your browser or your phone app."
+},
+{
+"s": 17.59,
+"e": 19.24,
+"t": "It doesn't hold the shop's data."
+},
+{
+"s": 19.48,
+"e": 21.22,
+"t": "It just sends a request and waits"
+},
+{
+"s": 21.22,
+"e": 21.96,
+"t": "for an answer."
+},
+{
+"s": 22.75,
+"e": 24.03,
+"t": "Think of a customer at a counter."
+},
+{
+"s": 24.490000000000002,
+"e": 25.509999999999998,
+"t": "The customer asks,"
+},
+{
+"s": 25.93,
+"e": 27.15,
+"t": "and the kitchen does the work."
+},
+{
+"s": 27.5,
+"e": 29.299999999999997,
+"t": "Everything else on this map is the"
+},
+{
+"s": 29.299999999999997,
+"e": 29.64,
+"t": "kitchen."
+},
+{
+"s": 30.94,
+"e": 32.56,
+"t": "But the client only knows a name,"
+},
+{
+"s": 32.94,
+"e": 34.08,
+"t": "like shop dot com."
+},
+{
+"s": 34.92,
+"e": 35.78,
+"t": "Computers talk in numbers,"
+},
+{
+"s": 36.2,
+"e": 37.4,
+"t": "called IP addresses."
+},
+{
+"s": 37.92,
+"e": 39.96,
+"t": "DNS, the domain name system,"
+},
+{
+"s": 40.42,
+"e": 41.88,
+"t": "turns the name into an address."
+},
+{
+"s": 42.370000000000005,
+"e": 43.97,
+"t": "It's the phone book of the internet."
+},
+{
+"s": 44.400000000000006,
+"e": 45.96,
+"t": "And the answer gets cached for a"
+},
+{
+"s": 45.96,
+"e": 48.400000000000006,
+"t": "while, so the lookup doesn't happen every"
+},
+{
+"s": 48.400000000000006,
+"e": 49.22,
+"t": "single time."
+},
+{
+"s": 50.46,
+"e": 52.0,
+"t": "Next comes the CDN,"
+},
+{
+"s": 52.38,
+"e": 53.72,
+"t": "a content delivery network."
+},
+{
+"s": 54.160000000000004,
+"e": 56.307,
+"t": "It's a set of servers spread around"
+},
+{
+"s": 56.307,
+"e": 58.404,
+"t": "the world that keep copies of your"
+},
+{
+"s": 58.404,
+"e": 60.801,
+"t": "images, scripts and styles close to your"
+},
+{
+"s": 60.801,
+"e": 61.2,
+"t": "users."
+},
+{
+"s": 61.44,
+"e": 64.12,
+"t": "Someone in Karachi gets the logo from"
+},
+{
+"s": 64.12,
+"e": 65.24,
+"t": "a nearby server,"
+},
+{
+"s": 65.74,
+"e": 67.4,
+"t": "not from a machine on the other"
+},
+{
+"s": 67.4,
+"e": 68.22,
+"t": "side of the planet."
+},
+{
+"s": 68.67,
+"e": 70.75,
+"t": "It's like local shops stocking the same"
+},
+{
+"s": 70.75,
+"e": 73.31,
+"t": "bestseller, so nobody waits for shipping."
+},
+{
+"s": 74.97,
+"e": 77.30999999999999,
+"t": "Requests that need fresh data move on"
+},
+{
+"s": 77.30999999999999,
+"e": 78.27,
+"t": "to the load balancer."
+},
+{
+"s": 78.69,
+"e": 80.92999999999999,
+"t": "One server can only handle so much,"
+},
+{
+"s": 81.22999999999999,
+"e": 82.92999999999999,
+"t": "so you run several copies of your"
+},
+{
+"s": 82.92999999999999,
+"e": 83.16999999999999,
+"t": "app."
+},
+{
+"s": 83.50999999999999,
+"e": 86.22999999999999,
+"t": "The load balancer spreads requests across them,"
+},
+{
+"s": 86.63,
+"e": 87.97,
+"t": "and if one server crashes,"
+},
+{
+"s": 88.47,
+"e": 90.05,
+"t": "it stops sending traffic there."
+},
+{
+"s": 90.41999999999999,
+"e": 92.33999999999999,
+"t": "Picture a host at a busy restaurant,"
+},
+{
+"s": 92.94,
+"e": 94.67999999999999,
+"t": "seating each guest with a free waiter."
+},
+{
+"s": 95.1,
+"e": 96.35,
+"t": "Users never see it,"
+},
+{
+"s": 96.35,
+"e": 98.12199999999999,
+"t": "but it's a big part of why"
+},
+{
+"s": 98.12199999999999,
+"e": 100.205,
+"t": "a site stays up when one machine"
+},
+{
+"s": 100.205,
+"e": 100.57,
+"t": "dies."
+},
+{
+"s": 101.66999999999999,
+"e": 103.04999999999998,
+"t": "Now we reach the API server,"
+},
+{
+"s": 103.04999999999998,
+"e": 105.30999999999999,
+"t": "where your actual code runs."
+},
+{
+"s": 105.72999999999999,
+"e": 107.00999999999999,
+"t": "It checks who you are,"
+},
+{
+"s": 107.21,
+"e": 108.36999999999999,
+"t": "validates the order,"
+},
+{
+"s": 108.80999999999999,
+"e": 110.92999999999999,
+"t": "applies the business rules and decides what"
+},
+{
+"s": 110.92999999999999,
+"e": 112.44999999999999,
+"t": "to read or write."
+},
+{
+"s": 112.88,
+"e": 115.39999999999999,
+"t": "Node, Django, Spring and Go all live"
+},
+{
+"s": 115.39999999999999,
+"e": 115.69999999999999,
+"t": "here."
+},
+{
+"s": 116.01999999999998,
+"e": 116.89999999999999,
+"t": "This is the chef."
+},
+{
+"s": 117.33999999999999,
+"e": 118.57999999999998,
+"t": "It follows the recipe,"
+},
+{
+"s": 119.03999999999999,
+"e": 120.51999999999998,
+"t": "but it doesn't store the ingredients."
+},
+{
+"s": 121.20999999999998,
+"e": 123.90999999999998,
+"t": "A good API server keeps no memory"
+},
+{
+"s": 123.90999999999998,
+"e": 126.52999999999999,
+"t": "between requests, which is why the load"
+},
+{
+"s": 126.52999999999999,
+"e": 128.57,
+"t": "balancer can send you to any copy."
+},
+{
+"s": 129.9,
+"e": 131.82,
+"t": "Asking the database for the same thing"
+},
+{
+"s": 131.82,
+"e": 133.32,
+"t": "again and again is slow,"
+},
+{
+"s": 133.68,
+"e": 134.74,
+"t": "so we add a cache."
+},
+{
+"s": 135.14000000000001,
+"e": 137.20000000000002,
+"t": "Tools like Redis keep hot data in"
+},
+{
+"s": 137.20000000000002,
+"e": 140.0,
+"t": "memory, and memory is far faster than"
+},
+{
+"s": 140.0,
+"e": 140.34,
+"t": "disk."
+},
+{
+"s": 140.76,
+"e": 142.823,
+"t": "It's the chef keeping the most used"
+},
+{
+"s": 142.823,
+"e": 145.126,
+"t": "spices on the counter instead of walking"
+},
+{
+"s": 145.126,
+"e": 146.23000000000002,
+"t": "to the store room."
+},
+{
+"s": 146.47,
+"e": 147.85,
+"t": "The hard part isn't speed."
+},
+{
+"s": 148.34,
+"e": 150.16,
+"t": "It's knowing when cached data is out"
+},
+{
+"s": 150.16,
+"e": 150.5,
+"t": "of date."
+},
+{
+"s": 151.76,
+"e": 153.64,
+"t": "Behind the cache sits the database,"
+},
+{
+"s": 154.14,
+"e": 154.89999999999998,
+"t": "the source of truth."
+},
+{
+"s": 155.25,
+"e": 156.75,
+"t": "Users, orders, payments."
+},
+{
+"s": 157.26,
+"e": 161.018,
+"t": "A relational database like PostgreSQL stores rows"
+},
+{
+"s": 161.018,
+"e": 163.358,
+"t": "in tables and uses transactions,"
+},
+{
+"s": 163.358,
+"e": 165.761,
+"t": "so an order and its payment are"
+},
+{
+"s": 165.761,
+"e": 168.04,
+"t": "saved together, or not at all."
+},
+{
+"s": 168.28,
+"e": 169.73999999999998,
+"t": "That's the bank vault of the map."
+},
+{
+"s": 170.14999999999998,
+"e": 172.15099999999998,
+"t": "Slower to open than the counter,"
+},
+{
+"s": 172.15099999999998,
+"e": 174.1,
+"t": "but built so nothing gets lost."
+},
+{
+"s": 174.33999999999997,
+"e": 175.79399999999998,
+"t": "If this map is helping,"
+},
+{
+"s": 175.79399999999998,
+"e": 177.75,
+"t": "hit like and subscribe for more."
+},
+{
+"s": 178.85,
+"e": 180.57,
+"t": "Some work shouldn't make the user wait."
+},
+{
+"s": 180.98,
+"e": 182.725,
+"t": "Sending the receipt email,"
+},
+{
+"s": 182.725,
+"e": 183.90699999999998,
+"t": "resizing a photo,"
+},
+{
+"s": 183.90699999999998,
+"e": 184.92,
+"t": "updating stock."
+},
+{
+"s": 185.16,
+"e": 188.192,
+"t": "The API server drops a message into"
+},
+{
+"s": 188.192,
+"e": 191.646,
+"t": "a queue, like RabbitMQ or Amazon SQS,"
+},
+{
+"s": 191.646,
+"e": 193.62,
+"t": "and replies right away."
+},
+{
+"s": 193.85999999999999,
+"e": 196.6,
+"t": "Background workers pick up messages and do"
+},
+{
+"s": 196.6,
+"e": 197.01999999999998,
+"t": "the work."
+},
+{
+"s": 197.38,
+"e": 198.98,
+"t": "It's the ticket rail in a kitchen."
+},
+{
+"s": 199.45,
+"e": 200.51,
+"t": "Orders hang there,"
+},
+{
+"s": 200.51,
+"e": 202.15,
+"t": "and cooks take the next one when"
+},
+{
+"s": 202.15,
+"e": 202.60999999999999,
+"t": "they're free."
+},
+{
+"s": 203.89,
+"e": 204.89,
+"t": "Finally, files."
+},
+{
+"s": 205.39,
+"e": 207.79,
+"t": "Photos, videos, PDF invoices."
+},
+{
+"s": 208.26999999999998,
+"e": 209.86999999999998,
+"t": "They don't belong in your database."
+},
+{
+"s": 210.41,
+"e": 212.26899999999998,
+"t": "They go to object storage,"
+},
+{
+"s": 212.26899999999998,
+"e": 213.72099999999998,
+"t": "like Amazon S3,"
+},
+{
+"s": 213.72099999999998,
+"e": 216.16,
+"t": "which launched in 2006."
+},
+{
+"s": 216.39999999999998,
+"e": 217.61999999999998,
+"t": "Each file gets a key,"
+},
+{
+"s": 218.01999999999998,
+"e": 219.35999999999999,
+"t": "and you fetch it by that key."
+},
+{
+"s": 219.76999999999998,
+"e": 221.79,
+"t": "Think of a giant warehouse with numbered"
+},
+{
+"s": 221.79,
+"e": 222.29,
+"t": "shelves."
+},
+{
+"s": 222.66,
+"e": 224.94,
+"t": "The database just remembers the shelf number,"
+},
+{
+"s": 225.38,
+"e": 227.66,
+"t": "and the CDN can hand the file"
+},
+{
+"s": 227.66,
+"e": 228.71999999999997,
+"t": "straight to your users."
+},
+{
+"s": 230.1,
+"e": 231.34,
+"t": "So here's the whole map."
+},
+{
+"s": 231.73999999999998,
+"e": 232.87,
+"t": "The client asks."
+},
+{
+"s": 233.10999999999999,
+"e": 234.57,
+"t": "DNS finds the address."
+},
+{
+"s": 235.01999999999998,
+"e": 237.35999999999999,
+"t": "The CDN serves what it can from"
+},
+{
+"s": 237.35999999999999,
+"e": 237.85,
+"t": "nearby."
+},
+{
+"s": 238.09,
+"e": 240.01,
+"t": "The load balancer spreads the rest."
+},
+{
+"s": 240.38,
+"e": 242.48,
+"t": "The API server runs your logic,"
+},
+{
+"s": 242.94,
+"e": 244.06,
+"t": "checking the cache first,"
+},
+{
+"s": 244.45999999999998,
+"e": 245.16,
+"t": "then the database."
+},
+{
+"s": 245.68,
+"e": 247.12,
+"t": "Slow jobs go to the queue,"
+},
+{
+"s": 247.12,
+"e": 249.42,
+"t": "and files sit in object storage."
+},
+{
+"s": 249.92,
+"e": 251.7,
+"t": "The verdict: you don't need all nine"
+},
+{
+"s": 251.7,
+"e": 252.45999999999998,
+"t": "on day one."
+},
+{
+"s": 252.76999999999998,
+"e": 254.53,
+"t": "A small app is often just an"
+},
+{
+"s": 254.53,
+"e": 256.57,
+"t": "API server and a database."
+},
+{
+"s": 257.1,
+"e": 259.36,
+"t": "Every other box gets added when a"
+},
+{
+"s": 259.36,
+"e": 260.7,
+"t": "real problem shows up."
+},
+{
+"s": 261.86,
+"e": 262.88,
+"t": "If you want to see the chips"
+},
+{
+"s": 262.88,
+"e": 263.94,
+"t": "that run all of this,"
+},
+{
+"s": 264.48,
+"e": 266.12,
+"t": "my CPU, GPU,"
+},
+{
+"s": 266.72,
+"e": 269.26,
+"t": "TPU and NPU video is on screen"
+},
+{
+"s": 269.26,
+"e": 269.58000000000004,
+"t": "now."
+},
+{
+"s": 269.96000000000004,
+"e": 271.42,
+"t": "Which box on this map do you"
+},
+{
+"s": 271.42,
+"e": 271.84000000000003,
+"t": "use least?"
+},
+{
+"s": 272.35,
+"e": 273.27000000000004,
+"t": "Tell me in the comments."
+},
+{
+"s": 273.8,
+"e": 275.86,
+"t": "And subscribe, so you never miss the"
+},
+{
+"s": 275.86,
+"e": 276.36,
+"t": "next map."
+}
+]

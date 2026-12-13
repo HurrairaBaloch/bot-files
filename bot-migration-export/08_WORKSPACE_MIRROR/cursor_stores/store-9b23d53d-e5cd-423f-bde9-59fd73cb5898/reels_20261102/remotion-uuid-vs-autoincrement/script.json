@@ -1,0 +1,34 @@
+[
+ {
+  "id": "hook",
+  "text": "Your user IDs go 1, 2, 3. Is that bad?"
+ },
+ {
+  "id": "auto",
+  "text": "Auto increment just counts up. But two servers can both hand out ID 7."
+ },
+ {
+  "id": "v4",
+  "text": "So teams switch to random UUIDs. Version 4 has 122 random bits, so servers never clash."
+ },
+ {
+  "id": "index",
+  "text": "But random IDs scatter across the index, and the B tree pays."
+ },
+ {
+  "id": "v7",
+  "text": "UUID version 7 fixes this. RFC 9562 puts a 48 bit millisecond time stamp first, then random bits."
+ },
+ {
+  "id": "order",
+  "text": "So new IDs sort by time, and inserts stay at the end."
+ },
+ {
+  "id": "pg",
+  "text": "In Postgres 18, just call UUID V7."
+ },
+ {
+  "id": "verdict",
+  "text": "So remember. One small database? Auto increment. Many servers? UUID version 7."
+ }
+]

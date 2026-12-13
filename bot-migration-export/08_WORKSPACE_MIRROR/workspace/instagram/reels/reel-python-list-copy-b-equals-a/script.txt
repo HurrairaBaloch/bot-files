@@ -1,0 +1,10 @@
+Your b equals a line never copied the list. So why did a change?
+Run it: a prints 1, 2, 3, 4. You only appended to b.
+Like two name tags stuck on one box. Drop something in through either tag, and it's the same box.
+b equals a doesn't copy anything. It gives the same list a second name.
+So append through b changes that one list, and a shows the 4 as well.
+The fix: b equals a dot copy. Now b is a new list, and a stays 1, 2, 3.
+Lists inside lists? Copy is shallow and still shares them. Use copy dot deep copy.
+Equals shares one list. Copy makes a new one.
+Save this for your next Python interview. One word: does b equals a copy?
+Still writing b equals a?

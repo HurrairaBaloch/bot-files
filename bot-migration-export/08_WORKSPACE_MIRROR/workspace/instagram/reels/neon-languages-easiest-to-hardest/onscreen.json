@@ -1,0 +1,15 @@
+{
+ "frame0": ["8 languages, EASY to HARD","PICKED THE WRONG","FIRST LANGUAGE?","bash: first.c","$ gcc first.c && ./a.out","Segmentation fault","CRASH. NO LINE NUMBER.","Python: error names line 2","ranked by learning difficulty"],
+ "frame0_broken_output": "bash terminal: $ gcc first.c && ./a.out -> Segmentation fault (red, real gcc 14.2.0 build, exit 139) + red tile CRASH. NO LINE NUMBER. + green tile Python: error names line 2, under the big hook PICKED THE WRONG FIRST LANGUAGE?",
+ "payoff": {"t": 1.5, "text": "CRASH. NO LINE NUMBER. tile shakes red under the real Segmentation fault output; Python: error names line 2 visible from frame 0"},
+ "all": ["8 languages, EASY to HARD","PICKED THE WRONG","FIRST LANGUAGE?","bash: first.c","$ gcc first.c && ./a.out","Segmentation fault","CRASH. NO LINE NUMBER.","Python: error names line 2","ranked by learning difficulty","objective reasons only",
+ "Run IT","C","$ ./a.out","Python 3.13","$ python3 first.py","File \"first.py\", line 2","AttributeError: 'NoneType'","object has no attribute 'append'","C: no line","Python: line 2","same bug, two languages",
+ "Like DRIVING lessons","AUTOMATIC","Python, JS","MANUAL","C, C++","RACE CAR","Rust","same road, more controls",
+ "Tier 1: EASIEST","Python","JavaScript","no compile step + garbage collector","start here","next tier...","mistakes show a readable error",
+ "Tier 2: TYPES","TypeScript","Go","Java","a compiler checks your types first","more setup, fewer surprises later",
+ "Tier 3: MEMORY","C++","you malloc() and free() memory","forget free() and memory leaks",
+ "Tier 4: OWNERSHIP","error[E0382]: borrow of moved value","strict, but no garbage collector needed",
+ "Start where errors HELP","fixed.py","scores = []","scores.append(5)","print(scores)","$ python3 fixed.py","[5]","1 FIX","2 RUN","3 CLIMB","readable errors = faster learning","then try C or Rust",
+ "The LADDER in 3","EASY: NO COMPILE","MEDIUM: TYPES","HARD: MEMORY + OWNERSHIP","Python JS | TS Go Java | C C++ Rust","difficulty, not \"best language\"",
+ "My VERDICT","START WITH PYTHON","that crash was never your fault","climb the ladder later","send this to a friend picking a first language"]
+}

@@ -1,0 +1,404 @@
+1
+00:00:00,150 --> 00:00:03,050
+Your database is wasting 228 milliseconds to
+
+2
+00:00:03,050 --> 00:00:05,050
+find one email in 10 million rows.
+
+3
+00:00:05,670 --> 00:00:05,910
+Why?
+
+4
+00:00:06,370 --> 00:00:07,680
+And how does one line make it
+
+5
+00:00:07,680 --> 00:00:09,400
+zero point zero eight milliseconds?
+
+6
+00:00:10,180 --> 00:00:10,400
+Watch.
+
+7
+00:00:10,920 --> 00:00:13,115
+This is a real run on Postgres.
+
+8
+00:00:13,115 --> 00:00:15,440
+Seq Scan, a sequential scan, means it
+
+9
+00:00:15,440 --> 00:00:16,600
+read every single row.
+
+10
+00:00:17,160 --> 00:00:18,320
+Now I add one index.
+
+11
+00:00:18,320 --> 00:00:19,520
+Same query.
+
+12
+00:00:20,040 --> 00:00:20,760
+Index Scan.
+
+13
+00:00:21,140 --> 00:00:23,080
+Zero point zero eight milliseconds.
+
+14
+00:00:23,840 --> 00:00:25,660
+Almost three thousand times faster.
+
+15
+00:00:26,620 --> 00:00:28,780
+Without an index, Postgres has no idea
+
+16
+00:00:28,780 --> 00:00:31,020
+where that email lives, so it checks
+
+17
+00:00:31,020 --> 00:00:33,380
+all 10 million rows, one by one.
+
+18
+00:00:33,920 --> 00:00:35,280
+That's a full table scan.
+
+19
+00:00:35,880 --> 00:00:37,540
+And it gets slower every time your
+
+20
+00:00:37,540 --> 00:00:38,180
+table grows.
+
+21
+00:00:38,890 --> 00:00:40,670
+Think of a 1,000 page book.
+
+22
+00:00:41,130 --> 00:00:42,990
+To find one topic, you could read
+
+23
+00:00:42,990 --> 00:00:43,810
+every page.
+
+24
+00:00:44,210 --> 00:00:45,650
+Or you flip to the index at
+
+25
+00:00:45,650 --> 00:00:46,030
+the back.
+
+26
+00:00:46,570 --> 00:00:48,630
+It's sorted, so you jump straight to
+
+27
+00:00:48,630 --> 00:00:49,930
+page 742.
+
+28
+00:00:50,730 --> 00:00:52,770
+A database index is exactly that.
+
+29
+00:00:53,230 --> 00:00:55,290
+Under the hood, Postgres builds a B-tree.
+
+30
+00:00:55,810 --> 00:00:57,090
+It's a sorted tree of keys.
+
+31
+00:00:57,830 --> 00:00:59,570
+The root splits the range, like A
+
+32
+00:00:59,570 --> 00:01:01,030
+to M, and N to Z.
+
+33
+00:01:01,690 --> 00:01:03,870
+Each level narrows it down, until a
+
+34
+00:01:03,870 --> 00:01:05,430
+leaf points to the exact row.
+
+35
+00:01:06,020 --> 00:01:07,260
+Here's why it's so fast.
+
+36
+00:01:07,860 --> 00:01:09,880
+With 10 million rows, the tree is
+
+37
+00:01:09,880 --> 00:01:11,440
+only about four levels deep.
+
+38
+00:01:12,100 --> 00:01:14,560
+So instead of 10 million checks, Postgres
+
+39
+00:01:14,560 --> 00:01:16,040
+reads a handful of pages.
+
+40
+00:01:16,820 --> 00:01:19,700
+That's the jump from 228 milliseconds to
+
+41
+00:01:19,700 --> 00:01:21,120
+zero point zero eight.
+
+42
+00:01:21,650 --> 00:01:22,790
+The fix is one line.
+
+43
+00:01:23,470 --> 00:01:25,550
+Create index, give it a name, on
+
+44
+00:01:25,550 --> 00:01:27,270
+the table, and the column you search
+
+45
+00:01:27,270 --> 00:01:27,710
+by.
+
+46
+00:01:28,470 --> 00:01:30,330
+Index the columns in your WHERE clauses,
+
+47
+00:01:30,730 --> 00:01:32,230
+your joins, and your order by.
+
+48
+00:01:32,810 --> 00:01:33,970
+So how do you know a query
+
+49
+00:01:33,970 --> 00:01:34,890
+needs an index?
+
+50
+00:01:35,470 --> 00:01:37,330
+Put EXPLAIN ANALYZE in front of it.
+
+51
+00:01:37,810 --> 00:01:39,210
+If you see Seq Scan on a
+
+52
+00:01:39,210 --> 00:01:41,550
+big table, with millions of rows removed
+
+53
+00:01:41,550 --> 00:01:43,530
+by filter, that's your red flag.
+
+54
+00:01:44,150 --> 00:01:45,870
+If you see Index Scan, you're good.
+
+55
+00:01:46,650 --> 00:01:47,830
+One more thing beginners miss.
+
+56
+00:01:48,490 --> 00:01:50,450
+Your primary key already has an index,
+
+57
+00:01:50,930 --> 00:01:52,270
+Postgres creates it for you.
+
+58
+00:01:52,910 --> 00:01:54,350
+That's why looking up a user by
+
+59
+00:01:54,350 --> 00:01:56,050
+I D is fast, but looking them
+
+60
+00:01:56,050 --> 00:01:58,150
+up by email is slow, until you
+
+61
+00:01:58,150 --> 00:01:58,830
+add one yourself.
+
+62
+00:01:59,610 --> 00:02:00,890
+But indexes are not free.
+
+63
+00:02:01,550 --> 00:02:03,970
+Every insert, update, and delete now has
+
+64
+00:02:03,970 --> 00:02:06,030
+to update the index too, so writes
+
+65
+00:02:06,030 --> 00:02:06,610
+get slower.
+
+66
+00:02:07,370 --> 00:02:09,310
+On our table, the index alone took
+
+67
+00:02:09,310 --> 00:02:11,210
+387 megabytes.
+
+68
+00:02:11,750 --> 00:02:13,170
+And on a column with only a
+
+69
+00:02:13,170 --> 00:02:16,090
+few values, like true or false, Postgres
+
+70
+00:02:16,090 --> 00:02:17,970
+often skips the index anyway.
+
+71
+00:02:18,370 --> 00:02:19,790
+Now, composite indexes.
+
+72
+00:02:20,470 --> 00:02:22,550
+An index on country, then city, works
+
+73
+00:02:22,550 --> 00:02:24,190
+like a phone book sorted by last
+
+74
+00:02:24,190 --> 00:02:25,410
+name, then first name.
+
+75
+00:02:25,910 --> 00:02:28,070
+It helps queries on country, or country
+
+76
+00:02:28,070 --> 00:02:28,650
+and city.
+
+77
+00:02:29,010 --> 00:02:31,090
+But a query on city alone can't
+
+78
+00:02:31,090 --> 00:02:32,930
+use it well, because the index isn't
+
+79
+00:02:32,930 --> 00:02:33,910
+sorted by city first.
+
+80
+00:02:34,630 --> 00:02:36,170
+Put the column you filter on most,
+
+81
+00:02:36,170 --> 00:02:37,830
+and most precisely, first.
+
+82
+00:02:38,810 --> 00:02:39,430
+Column order matters.
+
+83
+00:02:40,110 --> 00:02:41,430
+In an interview, say this.
+
+84
+00:02:41,990 --> 00:02:43,970
+An index is a sorted data structure,
+
+85
+00:02:44,450 --> 00:02:46,750
+usually a B-tree, that lets the database
+
+86
+00:02:46,750 --> 00:02:49,090
+find rows without scanning the whole table.
+
+87
+00:02:49,710 --> 00:02:51,990
+It makes reads much faster, but costs
+
+88
+00:02:51,990 --> 00:02:53,970
+disk space and slows down writes.
+
+89
+00:02:54,690 --> 00:02:56,830
+Then show EXPLAIN ANALYZE as proof.
+
+90
+00:02:57,400 --> 00:02:57,980
+Quick recap.
+
+91
+00:02:58,440 --> 00:03:00,140
+No index means a full scan.
+
+92
+00:03:00,760 --> 00:03:02,820
+An index is a sorted B-tree, like
+
+93
+00:03:02,820 --> 00:03:03,580
+a book index.
+
+94
+00:03:04,260 --> 00:03:06,120
+Index what you filter and join on,
+
+95
+00:03:06,460 --> 00:03:08,420
+mind the column order, and don't index
+
+96
+00:03:08,420 --> 00:03:08,780
+everything.
+
+97
+00:03:09,480 --> 00:03:10,960
+Which query in your app is doing
+
+98
+00:03:10,960 --> 00:03:12,340
+a full scan right now?
+
+99
+00:03:12,880 --> 00:03:13,540
+Comment it below.
+
+100
+00:03:14,180 --> 00:03:15,780
+Then watch what happens when you type
+
+101
+00:03:15,780 --> 00:03:17,960
+a URL, and subscribe for more.
+

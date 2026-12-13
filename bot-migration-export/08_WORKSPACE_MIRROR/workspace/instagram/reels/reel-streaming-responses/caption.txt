@@ -1,0 +1,15 @@
+Streaming LLM responses — why and how
+
+Streaming means tokens arrive as they are generated — so chat UIs feel live instead of stuck on a blank screen.
+
+WHAT: Send tokens or chunks as the model generates them, instead of waiting for the full completion.
+
+HOW:
+• Client opens a stream (SSE or chunked HTTP)
+• Model emits tokens; UI paints each chunk live
+• First tokens in ~1s instead of 10–30s
+• Cancel mid-stream when the user stops
+
+Takeaway: stream for chat UIs and long answers; buffer/non-stream when you need full JSON before acting.
+
+Follow @bytecodemedia for more.

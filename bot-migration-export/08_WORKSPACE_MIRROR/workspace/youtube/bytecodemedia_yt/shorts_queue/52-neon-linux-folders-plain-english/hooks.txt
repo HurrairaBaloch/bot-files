@@ -1,0 +1,6 @@
+5 scored hook variants (score /100: problem-first, concrete output at 0s, <=10 words, curiosity, beginner-relatable)
+1. [specific problem callout] "Linux has no settings folder. Settings live in /etc." + frame0 bash: cd: /settings: No such file or directory — 88  <- PICKED (5-word first sentence)
+2. [curiosity gap] "Why are Linux folders named bin and etc?" — 79
+3. [outcome preview] "Read any Linux server in 45 seconds." — 74
+4. [negative contrast] "Stop guessing where Linux keeps things." — 71
+5. [title-only] "Linux folders explained." — 50 (no broken output)

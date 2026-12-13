@@ -1,0 +1,31 @@
+{
+  "duration": 26,
+  "fps": 30,
+  "beat": 0.465,
+  "tries": [0.3, 2.625, 4.95],
+  "final": 13.785,
+  "jerkDur": 0.9,
+  "slumpEnd": 9.135,
+  "inspectEnd": 10.53,
+  "sharpenEnd": 12.855,
+  "fallEnd": 14.715,
+  "walkEnd": 16.9,
+  "hopEnd": 17.505,
+  "armsUpEnd": 20.295,
+  "waveEnd": 22.62,
+  "runEnd": 24.6,
+  "ctaStart": 22.62,
+  "gleam": 12.6,
+  "bubble": { "s": 7.2, "e": 9.0, "text": "I'M TOO WEAK." },
+  "captions": [
+    { "s": 0.7, "e": 2.5, "text": "CHOP 1 — BARELY A DENT.", "gold": ["CHOP", "1"] },
+    { "s": 3.03, "e": 4.85, "text": "CHOP 2 — HARDER.", "gold": ["CHOP", "2"] },
+    { "s": 5.35, "e": 7.0, "text": "CHOP 3 — NOTHING.", "gold": ["CHOP", "3"] },
+    { "s": 9.14, "e": 10.5, "text": "LOOK AT THE AXE.", "gold": ["AXE"] },
+    { "s": 10.55, "e": 12.8, "text": "STOP. SHARPEN IT.", "gold": ["SHARPEN"] },
+    { "s": 14.19, "e": 15.9, "text": "CHOP 4 — IT FALLS.", "gold": ["CHOP", "4"] },
+    { "s": 16.0, "e": 17.9, "text": "HE WAS NEVER WEAK.", "gold": [] },
+    { "s": 18.0, "e": 20.1, "text": "HIS AXE WAS DULL.", "gold": ["AXE"] },
+    { "s": 20.2, "e": 22.5, "text": "REST. SHARPEN. SWING AGAIN.", "gold": ["SHARPEN"] }
+  ]
+}

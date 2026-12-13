@@ -1,0 +1,55 @@
+{
+  "id": "cache-stampede",
+  "title": "Cache Stampede",
+  "category": "SYSTEM DESIGN",
+  "short": "CACHE STAMPEDE",
+  "theme": "mint",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "gap_s": 0.25,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "A *cache stampede*: one expired key takes down your *database*."
+    },
+    {
+      "id": "normal",
+      "text": "Your homepage reads one hot key from the *cache*. *10,000* requests a second, and the database sees almost *none* of them.",
+      "speak": "Your homepage reads one hot key from the cache. 10,000 requests a second, and the database sees almost none of them."
+    },
+    {
+      "id": "expire",
+      "text": "Then the key's *TTL* runs out. Rebuilding it takes *200 milliseconds*, and until it's back, every request is a *miss*.",
+      "speak": "Then the key's T T L runs out. Rebuilding it takes 200 milliseconds, and until it's back, every request is a miss."
+    },
+    {
+      "id": "flood",
+      "text": "That's *2,000* requests running the *same* query at once. The database slows, the rebuild stalls, and *more* misses pile on."
+    },
+    {
+      "id": "rehook",
+      "text": "In *2010*, a loop like this took *Facebook* down for about *2.5 hours*. Clients kept deleting a cache key and asking the database again.",
+      "speak": "In 2010, a loop like this took Facebook down for about 2.5 hours. Clients kept deleting a cache key and asking the database again."
+    },
+    {
+      "id": "lock",
+      "text": "Fix one: let *one* request rebuild. The first miss takes a *lock*. The other *1,999* wait, or get the *stale* value."
+    },
+    {
+      "id": "jitter",
+      "text": "Fix two: add *jitter*. Give keys slightly *random* expiry times, so they never all expire *together*."
+    },
+    {
+      "id": "early",
+      "text": "Fix three: refresh *early*. Rebuild a hot key *before* it expires, while the old value is still being served."
+    },
+    {
+      "id": "recap",
+      "text": "*Lock* the rebuild. *Jitter* the expiry. Refresh *early*."
+    },
+    {
+      "id": "cta",
+      "text": "Has a stampede ever hit you? *Comment* below, and *follow* for more."
+    }
+  ]
+}

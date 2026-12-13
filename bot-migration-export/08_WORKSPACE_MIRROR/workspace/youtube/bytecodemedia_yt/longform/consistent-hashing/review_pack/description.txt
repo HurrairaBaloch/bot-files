@@ -1,0 +1,45 @@
+Add one cache server and about 80% of your cached data ends up in the wrong place. In this video you'll see why that happens with the simple "hash mod N" method, and the clever trick big systems use to move only about 20% instead: consistent hashing. It's a classic system design interview question, explained in simple English.
+
+You'll learn what a cache hit and miss are, how hash + mod N picks a server, why adding a server floods your database, how the hash ring works (walk clockwise to the first server), why the basic ring is uneven, how virtual nodes fix it, and where this is used in real life (Amazon Dynamo, Cassandra, NGINX), plus Google's jump consistent hash.
+
+Chapters
+0:00 Add one server, lose 80% of your cache
+0:20 What is a cache?
+0:52 Hash + mod N: the usual way
+1:22 Why adding a server breaks it
+1:36 80% of keys move (1 million key test)
+2:06 Why your database gets flooded
+2:22 Consistent hashing: the hash ring
+2:47 The one rule: walk clockwise
+2:58 Add a server: only 1 in 5 keys move
+3:25 The catch: uneven load
+3:38 The fix: virtual nodes
+4:08 Copies on the ring
+4:22 Is it fast? Binary search
+4:33 Used in Dynamo, Cassandra and NGINX
+5:06 Jump consistent hash (Google, 2014)
+5:22 Recap
+
+Numbers used in this video
+- Mod N, 4 to 5 servers: 80.03% of 1,000,000 keys moved in my test (math: only 1 key in 5 stays). 10 to 11 servers: about 91%. 100 to 101: 99%.
+- 90% cache hits before, about 82% misses after: about 8x the database load (simple math from the numbers above).
+- Basic ring, 5 servers, 1 point each (my test): one server got 52.7% of keys, another 3.9%. With 200 virtual nodes per server: every server between 18.7% and 20.8%.
+- Binary search over 1,000 ring points: about 10 steps (log2 1000 = 9.97).
+- Cassandra 4.0 default num_tokens: 16 (was 256).
+
+Sources
+Karger et al., Consistent Hashing and Random Trees (ACM STOC 1997): https://dl.acm.org/doi/10.1145/258533.258660
+DeCandia et al., Dynamo: Amazon's Highly Available Key-value Store (SOSP 2007): https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf
+Apache Cassandra 4.0 NEWS.txt (num_tokens 256 to 16, CASSANDRA-13701): https://github.com/apache/cassandra/blob/cassandra-4.0.0/NEWS.txt
+NGINX ngx_http_upstream_module, hash ... consistent (ketama): https://nginx.org/en/docs/http/ngx_http_upstream_module.html#hash
+Lamping and Veach, A Fast, Minimal Memory, Consistent Hash Algorithm (2014): https://arxiv.org/abs/1406.2294
+
+Watch next:
+Load Balancers Explained: How Your Request Picks a Server: https://www.youtube.com/watch?v=mZkSLPXnrAw
+Database Indexing Explained (228 ms to 0.08 ms): https://www.youtube.com/watch?v=sdnCkl7NwlM
+
+Subscribe for more system design, explained simply: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+Have you ever seen a cache fall over after adding a server? Tell me in the comments.
+
+#systemdesign #consistenthashing #backend #programming #softwareengineering

@@ -1,0 +1,555 @@
+1
+00:00:00,000 --> 00:00:02,150
+
+Let's start with REST, because this is
+
+2
+00:00:02,150 --> 00:00:02,160
+Let's start with REST, because this is
+ 
+
+3
+00:00:02,160 --> 00:00:05,110
+Let's start with REST, because this is
+the API most people encounter first.
+
+4
+00:00:05,110 --> 00:00:05,120
+the API most people encounter first.
+ 
+
+5
+00:00:05,120 --> 00:00:08,150
+the API most people encounter first.
+REST APIs follow a request and response
+
+6
+00:00:08,150 --> 00:00:08,160
+REST APIs follow a request and response
+ 
+
+7
+00:00:08,160 --> 00:00:10,230
+REST APIs follow a request and response
+model. The client asks for something,
+
+8
+00:00:10,230 --> 00:00:10,240
+model. The client asks for something,
+ 
+
+9
+00:00:10,240 --> 00:00:12,390
+model. The client asks for something,
+the server processes the request, and
+
+10
+00:00:12,390 --> 00:00:12,400
+the server processes the request, and
+ 
+
+11
+00:00:12,400 --> 00:00:14,590
+the server processes the request, and
+then sends back a response. When you
+
+12
+00:00:14,590 --> 00:00:14,600
+then sends back a response. When you
+ 
+
+13
+00:00:14,600 --> 00:00:16,190
+then sends back a response. When you
+open a shopping app and see a list of
+
+14
+00:00:16,190 --> 00:00:16,200
+open a shopping app and see a list of
+ 
+
+15
+00:00:16,200 --> 00:00:18,550
+open a shopping app and see a list of
+products, a REST API is fetching that
+
+16
+00:00:18,550 --> 00:00:18,560
+products, a REST API is fetching that
+ 
+
+17
+00:00:18,560 --> 00:00:20,870
+products, a REST API is fetching that
+data. When you place an order, another
+
+18
+00:00:20,870 --> 00:00:20,880
+data. When you place an order, another
+ 
+
+19
+00:00:20,880 --> 00:00:23,190
+data. When you place an order, another
+REST API creates it on the server. REST
+
+20
+00:00:23,190 --> 00:00:23,200
+REST API creates it on the server. REST
+ 
+
+21
+00:00:23,200 --> 00:00:26,030
+REST API creates it on the server. REST
+works over HTTP, uses simple actions,
+
+22
+00:00:26,030 --> 00:00:26,040
+works over HTTP, uses simple actions,
+ 
+
+23
+00:00:26,040 --> 00:00:28,030
+works over HTTP, uses simple actions,
+and is easy to understand, which is why
+
+24
+00:00:28,030 --> 00:00:28,040
+and is easy to understand, which is why
+ 
+
+25
+00:00:28,040 --> 00:00:29,510
+and is easy to understand, which is why
+it dominates web and mobile
+
+26
+00:00:29,510 --> 00:00:29,520
+it dominates web and mobile
+ 
+
+27
+00:00:29,520 --> 00:00:32,390
+it dominates web and mobile
+applications. Next is GraphQL, which
+
+28
+00:00:32,390 --> 00:00:32,400
+applications. Next is GraphQL, which
+ 
+
+29
+00:00:32,400 --> 00:00:34,750
+applications. Next is GraphQL, which
+solves a problem REST often creates.
+
+30
+00:00:34,750 --> 00:00:34,760
+solves a problem REST often creates.
+ 
+
+31
+00:00:34,760 --> 00:00:36,910
+solves a problem REST often creates.
+With REST, you may receive more data
+
+32
+00:00:36,910 --> 00:00:36,920
+With REST, you may receive more data
+ 
+
+33
+00:00:36,920 --> 00:00:39,310
+With REST, you may receive more data
+than you actually need. GraphQL allows
+
+34
+00:00:39,310 --> 00:00:39,320
+than you actually need. GraphQL allows
+ 
+
+35
+00:00:39,320 --> 00:00:41,190
+than you actually need. GraphQL allows
+the client to request only the exact
+
+36
+00:00:41,190 --> 00:00:41,200
+the client to request only the exact
+ 
+
+37
+00:00:41,200 --> 00:00:43,470
+the client to request only the exact
+fields it wants. Imagine ordering food
+
+38
+00:00:43,470 --> 00:00:43,480
+fields it wants. Imagine ordering food
+ 
+
+39
+00:00:43,480 --> 00:00:45,750
+fields it wants. Imagine ordering food
+and asking only for rice and curry, not
+
+40
+00:00:45,750 --> 00:00:45,760
+and asking only for rice and curry, not
+ 
+
+41
+00:00:45,760 --> 00:00:48,350
+and asking only for rice and curry, not
+the entire meal combo. GraphQL is widely
+
+42
+00:00:48,350 --> 00:00:48,360
+the entire meal combo. GraphQL is widely
+ 
+
+43
+00:00:48,360 --> 00:00:50,190
+the entire meal combo. GraphQL is widely
+used in modern front-end applications
+
+44
+00:00:50,190 --> 00:00:50,200
+used in modern front-end applications
+ 
+
+45
+00:00:50,200 --> 00:00:51,830
+used in modern front-end applications
+where screens are complex and
+
+46
+00:00:51,830 --> 00:00:51,840
+where screens are complex and
+ 
+
+47
+00:00:51,840 --> 00:00:53,670
+where screens are complex and
+performance matters, such as social
+
+48
+00:00:53,670 --> 00:00:53,680
+performance matters, such as social
+ 
+
+49
+00:00:53,680 --> 00:00:55,990
+performance matters, such as social
+media platforms. Now, let's talk about
+
+50
+00:00:55,990 --> 00:00:56,000
+media platforms. Now, let's talk about
+ 
+
+51
+00:00:56,000 --> 00:00:58,590
+media platforms. Now, let's talk about
+SOAP. SOAP is a highly structured and
+
+52
+00:00:58,590 --> 00:00:58,600
+SOAP. SOAP is a highly structured and
+ 
+
+53
+00:00:58,600 --> 00:01:01,750
+SOAP. SOAP is a highly structured and
+strict API protocol. Every request must
+
+54
+00:01:01,750 --> 00:01:01,760
+strict API protocol. Every request must
+ 
+
+55
+00:01:01,760 --> 00:01:03,950
+strict API protocol. Every request must
+follow a predefined format, usually
+
+56
+00:01:03,950 --> 00:01:03,960
+follow a predefined format, usually
+ 
+
+57
+00:01:03,960 --> 00:01:06,670
+follow a predefined format, usually
+written in XML. This makes SOAP harder
+
+58
+00:01:06,670 --> 00:01:06,680
+written in XML. This makes SOAP harder
+ 
+
+59
+00:01:06,680 --> 00:01:09,230
+written in XML. This makes SOAP harder
+to work with, but extremely reliable.
+
+60
+00:01:09,230 --> 00:01:09,240
+to work with, but extremely reliable.
+ 
+
+61
+00:01:09,240 --> 00:01:11,510
+to work with, but extremely reliable.
+That's why SOAP is still used in banks,
+
+62
+00:01:11,510 --> 00:01:11,520
+That's why SOAP is still used in banks,
+ 
+
+63
+00:01:11,520 --> 00:01:13,270
+That's why SOAP is still used in banks,
+insurance systems, and government
+
+64
+00:01:13,270 --> 00:01:13,280
+insurance systems, and government
+ 
+
+65
+00:01:13,280 --> 00:01:15,910
+insurance systems, and government
+services where security, validation, and
+
+66
+00:01:15,910 --> 00:01:15,920
+services where security, validation, and
+ 
+
+67
+00:01:15,920 --> 00:01:17,790
+services where security, validation, and
+consistency are more important than
+
+68
+00:01:17,790 --> 00:01:17,800
+consistency are more important than
+ 
+
+69
+00:01:17,800 --> 00:01:19,990
+consistency are more important than
+flexibility. Webhooks work very
+
+70
+00:01:19,990 --> 00:01:20,000
+flexibility. Webhooks work very
+ 
+
+71
+00:01:20,000 --> 00:01:22,350
+flexibility. Webhooks work very
+differently from most APIs. Instead of
+
+72
+00:01:22,350 --> 00:01:22,360
+differently from most APIs. Instead of
+ 
+
+73
+00:01:22,360 --> 00:01:24,110
+differently from most APIs. Instead of
+your application constantly asking the
+
+74
+00:01:24,110 --> 00:01:24,120
+your application constantly asking the
+ 
+
+75
+00:01:24,120 --> 00:01:26,270
+your application constantly asking the
+server if something happened, webhooks
+
+76
+00:01:26,270 --> 00:01:26,280
+server if something happened, webhooks
+ 
+
+77
+00:01:26,280 --> 00:01:28,190
+server if something happened, webhooks
+allow the server to notify your system
+
+78
+00:01:28,190 --> 00:01:28,200
+allow the server to notify your system
+ 
+
+79
+00:01:28,200 --> 00:01:29,830
+allow the server to notify your system
+automatically. It's like telling
+
+80
+00:01:29,830 --> 00:01:29,840
+automatically. It's like telling
+ 
+
+81
+00:01:29,840 --> 00:01:31,430
+automatically. It's like telling
+someone, "Call me when the payment is
+
+82
+00:01:31,430 --> 00:01:31,440
+someone, "Call me when the payment is
+ 
+
+83
+00:01:31,440 --> 00:01:33,550
+someone, "Call me when the payment is
+done." Webhooks are commonly used for
+
+84
+00:01:33,550 --> 00:01:33,560
+done." Webhooks are commonly used for
+ 
+
+85
+00:01:33,560 --> 00:01:35,950
+done." Webhooks are commonly used for
+payment confirmations, order updates,
+
+86
+00:01:35,950 --> 00:01:35,960
+payment confirmations, order updates,
+ 
+
+87
+00:01:35,960 --> 00:01:38,510
+payment confirmations, order updates,
+and CI/CD pipelines because they enable
+
+88
+00:01:38,510 --> 00:01:38,520
+and CI/CD pipelines because they enable
+ 
+
+89
+00:01:38,520 --> 00:01:40,230
+and CI/CD pipelines because they enable
+real-time reactions without constant
+
+90
+00:01:40,230 --> 00:01:40,240
+real-time reactions without constant
+ 
+
+91
+00:01:40,240 --> 00:01:42,950
+real-time reactions without constant
+polling. WebSockets enable real-time
+
+92
+00:01:42,950 --> 00:01:42,960
+polling. WebSockets enable real-time
+ 
+
+93
+00:01:42,960 --> 00:01:44,950
+polling. WebSockets enable real-time
+two-way communication between the client
+
+94
+00:01:44,950 --> 00:01:44,960
+two-way communication between the client
+ 
+
+95
+00:01:44,960 --> 00:01:46,750
+two-way communication between the client
+and server. Once a connection is
+
+96
+00:01:46,750 --> 00:01:46,760
+and server. Once a connection is
+ 
+
+97
+00:01:46,760 --> 00:01:48,790
+and server. Once a connection is
+established, both sides can send data at
+
+98
+00:01:48,790 --> 00:01:48,800
+established, both sides can send data at
+ 
+
+99
+00:01:48,800 --> 00:01:50,590
+established, both sides can send data at
+any time. This is essential for
+
+100
+00:01:50,590 --> 00:01:50,600
+any time. This is essential for
+ 
+
+101
+00:01:50,600 --> 00:01:53,030
+any time. This is essential for
+applications like chat systems, live
+
+102
+00:01:53,030 --> 00:01:53,040
+applications like chat systems, live
+ 
+
+103
+00:01:53,040 --> 00:01:55,950
+applications like chat systems, live
+trading platforms, multiplayer games, or
+
+104
+00:01:55,950 --> 00:01:55,960
+trading platforms, multiplayer games, or
+ 
+
+105
+00:01:55,960 --> 00:01:57,590
+trading platforms, multiplayer games, or
+collaborative tools where instant
+
+106
+00:01:57,590 --> 00:01:57,600
+collaborative tools where instant
+ 
+
+107
+00:01:57,600 --> 00:02:00,750
+collaborative tools where instant
+updates are required. gRPC is a modern,
+
+108
+00:02:00,750 --> 00:02:00,760
+updates are required. gRPC is a modern,
+ 
+
+109
+00:02:00,760 --> 00:02:03,390
+updates are required. gRPC is a modern,
+high-performance API framework designed
+
+110
+00:02:03,390 --> 00:02:03,400
+high-performance API framework designed
+ 
+
+111
+00:02:03,400 --> 00:02:06,920
+high-performance API framework designed
+for speed and efficiency.
+

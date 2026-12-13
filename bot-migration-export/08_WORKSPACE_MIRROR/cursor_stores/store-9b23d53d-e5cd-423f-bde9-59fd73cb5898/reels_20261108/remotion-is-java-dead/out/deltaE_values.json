@@ -1,0 +1,36 @@
+{
+  "metric": "CIE76",
+  "threshold": 20,
+  "comparisons": [
+    {
+      "other": "port-already-in-use",
+      "bg_dE": 76.44,
+      "primary_accent_dE": 68.02,
+      "secondary_accent_dE": 63.67
+    },
+    {
+      "other": "ai-engineer-path-2026",
+      "bg_dE": 47.77,
+      "primary_accent_dE": 61.73,
+      "secondary_accent_dE": 53.54
+    },
+    {
+      "other": "url-vs-uri-vs-urn",
+      "bg_dE": 74.43,
+      "primary_accent_dE": 75.25,
+      "secondary_accent_dE": 63.71
+    },
+    {
+      "other": "password-already-leaked",
+      "bg_dE": 46.36,
+      "primary_accent_dE": 41.73,
+      "secondary_accent_dE": 80.14
+    },
+    {
+      "other": "one-language-deeply",
+      "bg_dE": 78.19,
+      "primary_accent_dE": 126.04,
+      "secondary_accent_dE": 85.39
+    }
+  ]
+}

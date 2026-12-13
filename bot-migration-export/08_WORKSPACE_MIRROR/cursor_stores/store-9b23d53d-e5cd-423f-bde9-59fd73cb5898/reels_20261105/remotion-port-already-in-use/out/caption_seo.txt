@@ -1,0 +1,14 @@
+"Address already in use"? Don't reboot. One command shows who's holding the port 🐧
+
+sudo ss -ltnp 'sport = :80'
+• -l listening sockets  • -t TCP  • -n numeric ports  • -p the process
+• sudo: without root, ss only shows processes you own
+• Found apache2 on :80? sudo systemctl stop apache2, or run your app on another port
+• No ss? sudo lsof -i :80 does the same
+
+📤 Send this to the friend who reboots every time a port is busy.
+💬 One word: ever hit this? Yes or no?
+
+#linux #programming #coding #developer #devops
+
+Full deep dive on YouTube: https://youtu.be/jYN2qNkGYO0

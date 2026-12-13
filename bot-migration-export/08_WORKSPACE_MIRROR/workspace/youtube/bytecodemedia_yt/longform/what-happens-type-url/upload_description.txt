@@ -1,0 +1,36 @@
+What happens when you type a URL in a browser and press Enter? This is one of the most asked system design interview and networking interview questions, and most answers skip half the journey. Here is the full answer in 9 stops: URL parsing and cache, DNS cache, DNS resolver (root, .com, name server), TCP handshake, TLS handshake, the HTTP request, CDN and load balancer, the response and status codes, and browser rendering (DOM, CSSOM, layout, paint). Plain-English analogies, a running millisecond timer, and the wrong vs right interview answer.
+
+Which stop surprised you most? Answer in one word: DNS, TLS or render.
+
+Chapters
+0:00 What happens when you type a URL (the full answer)
+0:16 The answer that fails interviews
+0:31 The whole journey as a letter
+0:50 Stop 1: The browser reads the URL
+1:13 Stop 2: DNS cache
+1:34 Stop 3: DNS resolver (root, .com, name server)
+2:16 Quick check: TCP or TLS first?
+2:26 Stop 4: TCP handshake
+3:05 Stop 5: TLS handshake (the S in HTTPS)
+3:49 180 ms and no page yet
+3:59 Stop 6: The HTTP request
+4:16 Stop 7: CDN, load balancer, server
+4:52 Stop 8: The response and status codes
+5:12 Stop 9: Rendering (DOM, CSSOM, layout, paint)
+5:51 Bonus: HTTP/3 and QUIC
+6:08 Wrong vs right interview answer
+6:27 The answer in one breath
+6:53 3 tips to nail it
+7:10 Which stop surprised you?
+
+Watch next:
+System design: https://www.youtube.com/watch?v=0YzZpwNnViw
+Related Short: https://youtube.com/shorts/EXup8RlJbHQ
+
+Subscribe for more interview answers: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+Follow ByteCode Media: Instagram https://www.instagram.com/bytecodemedia/ | Facebook https://www.facebook.com/profile.php?id=61594163806336
+
+Timings on screen are an example (about 50 ms round trip); real numbers vary. Sources: RFC 1034, 9293, 8446, 9110, 9000, MDN "How browsers work".
+
+#coding #programming #developer #softwareengineer #tech

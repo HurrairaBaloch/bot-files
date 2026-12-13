@@ -1,0 +1,13 @@
+How does your computer find 1 website out of 400 million names in milliseconds? 🌐
+
+DNS in 5 stops:
+• Cache: visited lately? The answer is already saved
+• Resolver: a helper (your internet provider, or 1.1.1.1) does the asking
+• Root → .com → Google's own server, which gives the IP address
+There are only 13 root server names, but over 2,000 copies worldwide (anycast). And a TTL timer lets everyone reuse answers.
+
+Could you explain DNS in an interview? Comment below 👇
+
+Subscribe for more: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+#Shorts #coding #programming #developer #softwareengineer #tech

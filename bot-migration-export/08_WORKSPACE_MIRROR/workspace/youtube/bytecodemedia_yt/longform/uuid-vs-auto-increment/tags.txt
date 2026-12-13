@@ -1,0 +1,1 @@
+uuid vs auto increment, uuid v7, uuid vs guid, uuid vs int, auto increment id, database primary key, uuid v4 vs v7, ulid, cuid2, rfc 9562, postgres uuid, b-tree index, database design, system design, backend development

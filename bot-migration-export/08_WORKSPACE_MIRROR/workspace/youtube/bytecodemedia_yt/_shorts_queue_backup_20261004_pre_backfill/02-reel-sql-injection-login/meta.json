@@ -1,0 +1,38 @@
+{
+  "slug": "reel-sql-injection-login",
+  "source_path": "/workspace/instagram/reels/reel-sql-injection-login/out",
+  "title": "SQL Injection: This One Quote Logs You In as Admin #shorts",
+  "description": "SQL injection explained: paste the password straight into the SQL string and ' OR '1'='1 logs you in as admin.\nThe one-line fix: placeholders (parameterized queries). The database treats input as data, never as code.\nSend this to whoever wrote your login.\nFollow @bytecodemedia for daily backend & AI explainers\n#shorts #programming #sqlinjection #sql #cybersecurity",
+  "tags": [
+    "sql injection",
+    "sql injection explained",
+    "parameterized queries",
+    "login security",
+    "web security",
+    "cybersecurity",
+    "sql",
+    "python",
+    "owasp",
+    "backend development",
+    "programming",
+    "programming shorts",
+    "bytecode media"
+  ],
+  "playlist": "ByteCode Shorts: Coding Tips & Gotchas",
+  "category": "Science & Technology",
+  "made_for_kids": false,
+  "language": "English",
+  "duration_s": 24.62,
+  "resolution": "1080x1920",
+  "aspect_ratio": "9:16",
+  "has_audio": true,
+  "sha256": "858b815b824b89dc713f42f63130517b683a6f80a7ccde93c53ec79ca57bb6a9",
+  "thumbnail": "cover.png",
+  "problems": [],
+  "blocked": false,
+  "warnings": [
+    "no PUBLISHED.json in source: Facebook-only post per PREBUILT_READY.md (never on Instagram); queued explicitly by user"
+  ],
+  "draft_source": "hand-written",
+  "staged_at": "2026-10-04T13:59:45"
+}

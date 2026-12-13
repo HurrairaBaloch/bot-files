@@ -1,0 +1,13 @@
+[
+ {"id":"hook","text":"Your first Python script crashes with a TypeError.","tts":"Your first Python script crashes with a type error."},
+ {"id":"tryit","text":"Run it: Age plus 25. Python won't add text and a number.","tts":"Run it: age, plus twenty five. Python won't add text and a number."},
+ {"id":"analogy","text":"An error is like a GPS alert. The last line names the problem.","tts":"An error is like a G P S alert. The last line names the problem."},
+ {"id":"e1","text":"Number one, TypeError: mixed types. Wrap the number in str.","tts":"Number one, type error: mixed types. Wrap the number in S T R."},
+ {"id":"e2","text":"Number two, IndexError: three items means the last index is two.","tts":"Number two, index error: three items means the last index is two."},
+ {"id":"q","text":"Which of these hit you first? Hold that thought.","tts":"Which of these hit you first? Hold that thought."},
+ {"id":"e3","text":"Number three, NameError: a typo. Python even suggests total.","tts":"Number three, name error: a typo. Python even suggests total."},
+ {"id":"e4","text":"Number four, ValueError: int of abc. That text isn't a number.","tts":"Number four, value error: int of A B C. That text isn't a number."},
+ {"id":"fix","text":"For input you can't trust, wrap int in try and except.","tts":"For input you can't trust, wrap int in try, and except."},
+ {"id":"recap","text":"Read the last line. Find the error type. Fix that one line.","tts":"Read the last line. Find the error type. Fix that one line."},
+ {"id":"cta","text":"Which error hit you first? Comment one word.","tts":"Which error hit you first? Comment one word."}
+]

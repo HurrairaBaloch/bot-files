@@ -1,0 +1,5 @@
+[{"formula":"negative_contrast","text":"Your SQL column has an index, yet the query still scans every row. Why?"},
+ {"formula":"outcome_preview","text":"Watch your SQL index get ignored because of one function. Why?"},
+ {"formula":"specific_problem","text":"Your query wraps email in lower, and the SQL index stops working. Why?"},
+ {"formula":"curiosity_gap","text":"You added an index, and SQL still read every row. What happened?"},
+ {"formula":"stakes_address","text":"Your login query is slow even with an email index. Why?"}]

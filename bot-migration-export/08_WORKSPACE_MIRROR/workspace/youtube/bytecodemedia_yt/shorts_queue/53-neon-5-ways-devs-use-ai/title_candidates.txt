@@ -1,0 +1,4 @@
+89 | How Developers Use AI for Coding (and Catch Its Bugs) | search keyword first (how developers use ai / ai for coding), curiosity (what bugs?), spoken: "AI wrote this regex. It accepts six digits"
+85 | 5 Ways Developers Use AI Every Day (Plus 1 Check) | list formula, matches the Reel, number in title
+81 | AI for Coding: Why This Regex Passed 6 Digits | keyword + concrete hook, narrower
+72 | How to Use AI as a Developer: 5 Daily Habits | keyword, but too close to the long video title t_uXaF6orNk

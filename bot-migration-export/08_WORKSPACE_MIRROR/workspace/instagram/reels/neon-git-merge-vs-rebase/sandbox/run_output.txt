@@ -1,0 +1,39 @@
+=== 1) $ git push   (teammate pushed first)
+To /tmp/tmp.CANAxwX5Ue/origin.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to '/tmp/tmp.CANAxwX5Ue/origin.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+
+=== 2) $ git pull --no-rebase  (MERGE)
+From /tmp/tmp.CANAxwX5Ue/origin
+ * branch            main       -> FETCH_HEAD
+   bb24e62..f1a8716  main       -> origin/main
+Merge made by the 'ort' strategy.
+ b.txt | 1 +
+ 1 file changed, 1 insertion(+)
+ create mode 100644 b.txt
+$ git log --oneline --graph
+*   Merge branch 'main' of /tmp/tmp.CANAxwX5Ue/origin
+|\  
+| * B: teammate fix
+* | C: my feature
+|/  
+* A: start
+
+=== 3) $ git pull --rebase  (REBASE)
+From /tmp/tmp.CANAxwX5Ue/origin
+ * branch            main       -> FETCH_HEAD
+   bb24e62..f1a8716  main       -> origin/main
+Rebasing (1/1)Successfully rebased and updated refs/heads/main.
+$ git log --oneline --graph
+* C: my feature
+* B: teammate fix
+* A: start
+$ git push
+To /tmp/tmp.CANAxwX5Ue/origin.git
+   f1a8716..32ff1ef  main -> main
+git version 2.47.3

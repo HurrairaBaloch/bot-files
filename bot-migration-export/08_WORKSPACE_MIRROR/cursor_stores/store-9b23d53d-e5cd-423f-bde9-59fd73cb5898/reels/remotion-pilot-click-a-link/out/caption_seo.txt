@@ -1,0 +1,11 @@
+You tap a link and the page just appears. Here is everything that happens in that one second.
+
+Browser > DNS > server > database > back to your screen. Five stops, one tap.
+
+Send this to a friend who thinks the internet is magic.
+
+Which stop surprised you most? Comment one word.
+
+#coding #programming #developer #softwareengineer #tech
+
+Full deep dive on YouTube: https://youtu.be/EQ4_VQ7Ktyc

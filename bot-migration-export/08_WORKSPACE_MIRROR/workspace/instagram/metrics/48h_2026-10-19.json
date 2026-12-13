@@ -1,0 +1,18 @@
+{
+ "reviewed_at": "2026-10-21 11:50 PKT",
+ "source": "FB: Meta Business Suite Insights > Content table only. IG: Reels grid view counts only. No Reel played.",
+ "watch_time_unit": "table value assumed ms (avg play time column shows s)",
+ "fb_median_views_oct16_20": 207,
+ "fb_median_3s_hold_oct16_20": 0.104,
+ "ig_median_grid_views_recent8": 115.5,
+ "reels": [
+  {"platform":"facebook","slot":"fb_10:30","date":"2026-10-19","slug":"reel-sql-primary-key-vs-unique","url":"https://www.facebook.com/reel/2611048502668301","style":"code/ide","views":137,"reach":128,"viewers":126,"views_3s":18,"hold_3s":0.1314,"watch_time_ms":313461,"avg_watch_s":2.29,"avg_play_time_table_s":2,"len_s":54.1,"views_15s":null,"views_1min":null,"completion":null,"reactions":0,"comments":0,"shares":0,"saves":0,"follows":0,"vs_median_views":0.66},
+  {"platform":"facebook","slot":"fb_14:00","date":"2026-10-19","slug":"reel-http-302-post-becomes-get","url":"https://www.facebook.com/reel/1659318809074073","style":"whiteboard","views":207,"reach":194,"viewers":193,"views_3s":12,"hold_3s":0.058,"watch_time_ms":409803,"avg_watch_s":1.98,"avg_play_time_table_s":2,"len_s":54.3,"views_15s":null,"views_1min":null,"completion":null,"reactions":0,"comments":0,"shares":0,"saves":0,"follows":0,"vs_median_views":1.0},
+  {"platform":"instagram","slot":"ig_10:00","date":"2026-10-19","slug":"reel-java-hashmap-mutable-key","url":"https://www.instagram.com/bytecodemedia/reel/DeqdSJRP_G8/","style":"quiz/versus","views":117,"len_s":54.7,"likes":null,"comments":null,"sends":null,"saves":null,"completion":null,"avg_watch_s":null,"skip_rate":null,"vs_median_views":1.01,"note":"Grid count only; insights need a panel that autoplays"}
+ ],
+ "context_fb_table": {"2026-10-20 10:30 COUNT(*)":{"views":226,"3s":20},"2026-10-20 14:00 let vs var":{"views":221,"3s":17},"2026-10-21 10:30 429 (~1h)":{"views":9,"3s":0}},
+ "fb_14_slot_recent": {"2026-10-17":31,"2026-10-18":27,"2026-10-19":207,"2026-10-20":221},
+ "ig_grid_recent": {"Devm1FGB1sa":130,"DetCCRPs5Xg":114,"DeqdSJRP_G8":117,"Den4cRrBSnd":117,"DelTrscPnnm":111,"DeisacmJuJ5":77},
+ "diagnosis": "Average watch ~2s on every FB Reel (~4% of length) and 3s hold ~6-15%: the first 2 seconds lose almost everyone. Worst: 302 whiteboard, 5.8% hold despite median distribution; its frame 0 had status codes but no concrete broken output, and the frame-0 output check passed only because of the digits '302'. PK vs UNIQUE got lower distribution (0.66x) but a better 13.1% hold. IG HashMap at median. Zero engagement on all Oct 17-21 FB Reels.",
+ "fix": "growth.first_frame_output_ok ignores HTTP status codes; MASTER 2026-10-21 48h note: whiteboard openers must show the broken output on frame 0, prefer code/quiz for runnable demos."
+}

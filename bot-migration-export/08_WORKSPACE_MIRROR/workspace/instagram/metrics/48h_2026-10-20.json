@@ -1,0 +1,17 @@
+{
+ "reviewed_at": "2026-10-22 11:45 PKT",
+ "source": "FB: Meta Business Suite Insights > Content table only (no per-post panels). IG: Reels grid view counts only. No Reel played.",
+ "watch_time_unit": "table value inferred as ms (watch time / views matches avg play time column)",
+ "fb_median_views_oct15_20": 208,
+ "fb_median_3s_hold_oct15_20": 0.1043,
+ "ig_median_grid_views_recent6": 115.5,
+ "reels": [
+  {"platform":"facebook","slot":"fb_10:30","date":"2026-10-20","slug":"reel-sql-count-star-vs-column","url":"https://www.facebook.com/reel/1151397540574424","style":"quiz/versus","views":229,"reach":223,"viewers":220,"views_3s":20,"hold_3s":0.0873,"watch_time_ms":387996,"avg_watch_s":1.69,"avg_play_time_table_s":2,"views_15s":null,"views_1min":null,"completion":null,"reactions":0,"comments":0,"shares":0,"saves":0,"follows":0,"vs_median_views":1.10},
+  {"platform":"facebook","slot":"fb_14:00","date":"2026-10-20","slug":"reel-js-var-loop-prints-3","url":"https://www.facebook.com/reel/859727180531064","style":"whiteboard","views":222,"reach":210,"viewers":204,"views_3s":17,"hold_3s":0.0766,"watch_time_ms":376139,"avg_watch_s":1.69,"avg_play_time_table_s":2,"views_15s":null,"views_1min":null,"completion":null,"reactions":0,"comments":0,"shares":0,"saves":0,"follows":0,"vs_median_views":1.07},
+  {"platform":"instagram","slot":"ig_10:00","date":"2026-10-20","slug":"reel-python-list-copy-b-equals-a","url":"https://www.instagram.com/bytecodemedia/reel/DetCCRPs5Xg/","style":"code/ide","views":114,"likes":null,"comments":null,"sends":null,"saves":null,"completion":null,"avg_watch_s":null,"skip_rate":null,"vs_median_views":0.99,"note":"Grid count only; insights need a panel that autoplays"}
+ ],
+ "context_fb_table": {"2026-10-21 10:30 429 Retry-After (~25h)":{"views":96,"3s":16,"hold_3s":0.167,"avg_watch_s":2.6,"reactions":1},"2026-10-22 10:30 every API style (~1h15)":{"views":0},"2026-10-19 14:00 302 (updated)":{"views":208,"3s":12}},
+ "ig_grid_recent": {"DeyLotEuYAf (Kafka, ~1h45)":26,"Devm1FGB1sa":130,"DetCCRPs5Xg":114,"DeqdSJRP_G8":117,"Den4cRrBSnd":117,"DelTrscPnnm":111,"DeisacmJuJ5":78},
+ "diagnosis": "Distribution is fine (both FB Reels ~1.1x median views, IG at median) but the hook still loses almost everyone: avg watch 1.7s on both FB Reels, 3s hold 8.7% (quiz) and 7.7% (whiteboard) vs 10.4% median. The first spoken sentence was 11-13 words ('Your signup report just lost 2 users to one count query.'), so viewers leave before it finishes. Same risk in the new neon template: the Kafka and API Reels opened with a spoken title ('Kafka, explained in plain English.') before any problem. Zero engagement on all Oct 17-20 FB Reels. The 429 Reel (2.6s avg, 16.7% hold) is the best hold yet but lower distribution so far.",
+ "fix": "New hard gate spoken_hook_problem_first in pipeline/gates/checks.py: the first spoken sentence of the hook must be <=10 words and must not be a title ('X explained in plain English' / 'Every X explained'); the title lives on the tile, the voice opens on the broken result. MASTER + neon TEMPLATE.md updated. Backup checks.py.bak_20261022_48h."
+}

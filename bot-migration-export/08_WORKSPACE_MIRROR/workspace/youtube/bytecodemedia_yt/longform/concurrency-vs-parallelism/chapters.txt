@@ -1,0 +1,11 @@
+0:00 Concurrency vs parallelism: the short answer
+0:40 What is a task and a CPU core?
+0:59 One cook, three dishes: what is concurrency?
+1:29 What is parallelism?
+1:54 Context switch: how one core juggles tasks
+2:14 Concurrency for waiting (I/O, async/await)
+2:49 Parallelism for CPU-bound work
+3:29 Can you have both? Where threads fit
+3:56 Race conditions and locks
+4:19 Which one do you need?
+4:32 Interview answer + recap

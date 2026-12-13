@@ -1,0 +1,1 @@
+clean code, coding principles, dry principle, kiss principle, yagni, single responsibility principle, fail fast, software design principles, senior developer, coding best practices, how to write clean code, programming tips, coding for beginners, software engineer

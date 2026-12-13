@@ -1,0 +1,15 @@
+.env file explained in plain English: why process.env.API_KEY prints undefined in Node.js, and the one-line fix.
+A .env file is just a text file of NAME=value lines. Node.js does not load it on its own, so your API key stays undefined.
+Fix: since Node.js 20.6, run node --env-file=.env app.js (on older versions, the dotenv package does the same job).
+Then add .env to .gitignore so your API keys never land on GitHub.
+
+Full video: JWT vs Session, why logout still returns 200 OK: https://youtu.be/j757KujtgXM
+
+Follow ByteCode Media:
+Instagram: https://www.instagram.com/bytecodemedia/
+Facebook: https://www.facebook.com/profile.php?id=61594163806336
+Subscribe: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+#shorts #coding #programming #developer #softwareengineer #tech
+
+Ever leaked an API key? One word in the comments: YES or NO.

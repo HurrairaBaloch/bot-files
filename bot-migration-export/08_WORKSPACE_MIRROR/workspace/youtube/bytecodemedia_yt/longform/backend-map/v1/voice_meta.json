@@ -1,0 +1,32 @@
+{
+ "voice": "af_heart",
+ "speed": 0.86,
+ "files": [
+  "scene_00.wav",
+  "scene_01.wav",
+  "scene_02.wav",
+  "scene_03.wav",
+  "scene_04.wav",
+  "scene_05.wav",
+  "scene_06.wav",
+  "scene_07.wav",
+  "scene_08.wav",
+  "scene_09.wav",
+  "scene_10.wav",
+  "scene_11.wav"
+ ],
+ "durations": [
+  12.59,
+  16.15,
+  18.42,
+  23.01,
+  26.0,
+  27.13,
+  20.76,
+  22.34,
+  23.94,
+  25.11,
+  30.66,
+  11.7
+ ]
+}

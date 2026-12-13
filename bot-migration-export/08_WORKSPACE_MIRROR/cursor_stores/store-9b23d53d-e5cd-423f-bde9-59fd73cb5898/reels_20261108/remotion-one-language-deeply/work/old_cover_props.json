@@ -1,0 +1,25 @@
+{
+  "theme": {
+    "kind": "tinted",
+    "bg": "#F3D4FA",
+    "bgBase": "#F3D4FA",
+    "bgGrid": "transparent",
+    "card": "#FFFFFF",
+    "ink": "#291237",
+    "sub": "#563468",
+    "accent": "#7613AB",
+    "accent2": "#2549A8",
+    "line": "#C294D5",
+    "bad": "#DC2626",
+    "shadow": "0 10px 30px rgba(43,23,0,0.10), 0 2px 6px rgba(43,23,0,0.06)",
+    "id": "career-orchid"
+  },
+  "cover": {
+    "topic": "One language",
+    "icon": "BookOpen",
+    "iconColor": "#7613AB",
+    "h1": "One language wins",
+    "h2": "Depth beats collecting",
+    "small": "ByteCode Media"
+  }
+}

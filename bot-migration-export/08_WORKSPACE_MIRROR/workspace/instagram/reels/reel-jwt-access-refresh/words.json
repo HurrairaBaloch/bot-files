@@ -1,0 +1,627 @@
+[
+  {
+    "word": "Access",
+    "start": 0.0,
+    "end": 0.38
+  },
+  {
+    "word": "tokens",
+    "start": 0.38,
+    "end": 0.9
+  },
+  {
+    "word": "expire",
+    "start": 0.9,
+    "end": 1.24
+  },
+  {
+    "word": "fast",
+    "start": 1.24,
+    "end": 1.68
+  },
+  {
+    "word": "on",
+    "start": 1.68,
+    "end": 1.96
+  },
+  {
+    "word": "purpose.",
+    "start": 1.96,
+    "end": 2.24
+  },
+  {
+    "word": "A",
+    "start": 2.92,
+    "end": 3.02
+  },
+  {
+    "word": "long-lived",
+    "start": 3.02,
+    "end": 3.52
+  },
+  {
+    "word": "token",
+    "start": 3.52,
+    "end": 3.82
+  },
+  {
+    "word": "is",
+    "start": 3.82,
+    "end": 4.26
+  },
+  {
+    "word": "a",
+    "start": 4.26,
+    "end": 4.36
+  },
+  {
+    "word": "stolen",
+    "start": 4.36,
+    "end": 4.76
+  },
+  {
+    "word": "credential",
+    "start": 4.76,
+    "end": 5.02
+  },
+  {
+    "word": "that",
+    "start": 5.02,
+    "end": 5.58
+  },
+  {
+    "word": "lasts",
+    "start": 5.58,
+    "end": 5.84
+  },
+  {
+    "word": "too",
+    "start": 5.84,
+    "end": 6.18
+  },
+  {
+    "word": "long.",
+    "start": 6.18,
+    "end": 6.46
+  },
+  {
+    "word": "A",
+    "start": 7.04,
+    "end": 7.06
+  },
+  {
+    "word": "short-lived",
+    "start": 7.06,
+    "end": 7.58
+  },
+  {
+    "word": "token",
+    "start": 7.58,
+    "end": 8.12
+  },
+  {
+    "word": "alone",
+    "start": 8.12,
+    "end": 8.3
+  },
+  {
+    "word": "forces",
+    "start": 8.3,
+    "end": 8.88
+  },
+  {
+    "word": "users",
+    "start": 8.88,
+    "end": 9.32
+  },
+  {
+    "word": "to",
+    "start": 9.32,
+    "end": 9.6
+  },
+  {
+    "word": "log",
+    "start": 9.6,
+    "end": 9.86
+  },
+  {
+    "word": "in",
+    "start": 9.86,
+    "end": 10.08
+  },
+  {
+    "word": "constantly,",
+    "start": 10.08,
+    "end": 10.42
+  },
+  {
+    "word": "so",
+    "start": 11.02,
+    "end": 11.3
+  },
+  {
+    "word": "we",
+    "start": 11.3,
+    "end": 11.42
+  },
+  {
+    "word": "use",
+    "start": 11.42,
+    "end": 11.58
+  },
+  {
+    "word": "two",
+    "start": 11.58,
+    "end": 11.76
+  },
+  {
+    "word": "tokens.",
+    "start": 11.76,
+    "end": 12.12
+  },
+  {
+    "word": "The",
+    "start": 12.78,
+    "end": 12.88
+  },
+  {
+    "word": "access",
+    "start": 12.88,
+    "end": 13.14
+  },
+  {
+    "word": "token",
+    "start": 13.14,
+    "end": 13.54
+  },
+  {
+    "word": "is",
+    "start": 13.54,
+    "end": 13.86
+  },
+  {
+    "word": "short-lived",
+    "start": 13.86,
+    "end": 14.46
+  },
+  {
+    "word": "and",
+    "start": 14.46,
+    "end": 14.9
+  },
+  {
+    "word": "sent",
+    "start": 14.9,
+    "end": 15.16
+  },
+  {
+    "word": "as",
+    "start": 15.16,
+    "end": 15.58
+  },
+  {
+    "word": "a",
+    "start": 15.58,
+    "end": 15.7
+  },
+  {
+    "word": "Bearer",
+    "start": 15.7,
+    "end": 16.0
+  },
+  {
+    "word": "on",
+    "start": 16.0,
+    "end": 16.36
+  },
+  {
+    "word": "every",
+    "start": 16.36,
+    "end": 16.72
+  },
+  {
+    "word": "API",
+    "start": 16.72,
+    "end": 16.96
+  },
+  {
+    "word": "call.",
+    "start": 16.96,
+    "end": 17.5
+  },
+  {
+    "word": "The",
+    "start": 18.06,
+    "end": 18.14
+  },
+  {
+    "word": "refresh",
+    "start": 18.14,
+    "end": 18.38
+  },
+  {
+    "word": "token",
+    "start": 18.38,
+    "end": 18.96
+  },
+  {
+    "word": "lasts",
+    "start": 18.96,
+    "end": 19.2
+  },
+  {
+    "word": "longer",
+    "start": 19.2,
+    "end": 19.74
+  },
+  {
+    "word": "and",
+    "start": 19.74,
+    "end": 20.22
+  },
+  {
+    "word": "is",
+    "start": 20.22,
+    "end": 20.32
+  },
+  {
+    "word": "used",
+    "start": 20.32,
+    "end": 20.52
+  },
+  {
+    "word": "only",
+    "start": 20.52,
+    "end": 20.92
+  },
+  {
+    "word": "at",
+    "start": 20.92,
+    "end": 21.14
+  },
+  {
+    "word": "the",
+    "start": 21.14,
+    "end": 21.24
+  },
+  {
+    "word": "token",
+    "start": 21.24,
+    "end": 21.58
+  },
+  {
+    "word": "or",
+    "start": 21.58,
+    "end": 21.9
+  },
+  {
+    "word": "refresh",
+    "start": 21.9,
+    "end": 22.24
+  },
+  {
+    "word": "endpoint",
+    "start": 22.24,
+    "end": 22.7
+  },
+  {
+    "word": "to",
+    "start": 22.7,
+    "end": 23.28
+  },
+  {
+    "word": "mint",
+    "start": 23.28,
+    "end": 23.48
+  },
+  {
+    "word": "a",
+    "start": 23.48,
+    "end": 23.74
+  },
+  {
+    "word": "new",
+    "start": 23.74,
+    "end": 23.98
+  },
+  {
+    "word": "access",
+    "start": 23.98,
+    "end": 24.42
+  },
+  {
+    "word": "token.",
+    "start": 24.42,
+    "end": 24.82
+  },
+  {
+    "word": "Flow:",
+    "start": 25.26,
+    "end": 25.54
+  },
+  {
+    "word": "the",
+    "start": 25.92,
+    "end": 26.08
+  },
+  {
+    "word": "client",
+    "start": 26.08,
+    "end": 26.38
+  },
+  {
+    "word": "calls",
+    "start": 26.38,
+    "end": 26.68
+  },
+  {
+    "word": "your",
+    "start": 26.68,
+    "end": 26.92
+  },
+  {
+    "word": "API",
+    "start": 26.92,
+    "end": 27.14
+  },
+  {
+    "word": "with",
+    "start": 27.14,
+    "end": 27.8
+  },
+  {
+    "word": "the",
+    "start": 27.8,
+    "end": 27.94
+  },
+  {
+    "word": "access",
+    "start": 27.94,
+    "end": 28.26
+  },
+  {
+    "word": "token.",
+    "start": 28.26,
+    "end": 28.68
+  },
+  {
+    "word": "When",
+    "start": 29.14,
+    "end": 29.34
+  },
+  {
+    "word": "it",
+    "start": 29.34,
+    "end": 29.44
+  },
+  {
+    "word": "expires",
+    "start": 29.44,
+    "end": 29.72
+  },
+  {
+    "word": "and",
+    "start": 29.72,
+    "end": 30.4
+  },
+  {
+    "word": "you",
+    "start": 30.4,
+    "end": 30.52
+  },
+  {
+    "word": "get",
+    "start": 30.52,
+    "end": 30.66
+  },
+  {
+    "word": "a",
+    "start": 30.66,
+    "end": 30.76
+  },
+  {
+    "word": "401,",
+    "start": 30.76,
+    "end": 31.14
+  },
+  {
+    "word": "the",
+    "start": 31.9,
+    "end": 32.1
+  },
+  {
+    "word": "client",
+    "start": 32.1,
+    "end": 32.38
+  },
+  {
+    "word": "hits",
+    "start": 32.38,
+    "end": 32.68
+  },
+  {
+    "word": "the",
+    "start": 32.68,
+    "end": 32.86
+  },
+  {
+    "word": "auth",
+    "start": 32.86,
+    "end": 33.12
+  },
+  {
+    "word": "server",
+    "start": 33.12,
+    "end": 33.38
+  },
+  {
+    "word": "with",
+    "start": 33.38,
+    "end": 33.68
+  },
+  {
+    "word": "the",
+    "start": 33.68,
+    "end": 33.8
+  },
+  {
+    "word": "refresh",
+    "start": 33.8,
+    "end": 34.02
+  },
+  {
+    "word": "token",
+    "start": 34.02,
+    "end": 34.42
+  },
+  {
+    "word": "and",
+    "start": 34.42,
+    "end": 35.0
+  },
+  {
+    "word": "gets",
+    "start": 35.0,
+    "end": 35.14
+  },
+  {
+    "word": "a",
+    "start": 35.14,
+    "end": 35.26
+  },
+  {
+    "word": "fresh",
+    "start": 35.26,
+    "end": 35.56
+  },
+  {
+    "word": "access",
+    "start": 35.56,
+    "end": 35.82
+  },
+  {
+    "word": "token.",
+    "start": 35.82,
+    "end": 36.4
+  },
+  {
+    "word": "Steal",
+    "start": 36.84,
+    "end": 37.02
+  },
+  {
+    "word": "an",
+    "start": 37.02,
+    "end": 37.2
+  },
+  {
+    "word": "access",
+    "start": 37.2,
+    "end": 37.42
+  },
+  {
+    "word": "token,",
+    "start": 37.42,
+    "end": 37.92
+  },
+  {
+    "word": "the",
+    "start": 38.4,
+    "end": 38.56
+  },
+  {
+    "word": "window",
+    "start": 38.56,
+    "end": 38.74
+  },
+  {
+    "word": "is",
+    "start": 38.74,
+    "end": 39.04
+  },
+  {
+    "word": "minutes.",
+    "start": 39.04,
+    "end": 39.24
+  },
+  {
+    "word": "Store",
+    "start": 40.16,
+    "end": 40.2
+  },
+  {
+    "word": "the",
+    "start": 40.2,
+    "end": 40.34
+  },
+  {
+    "word": "refresh",
+    "start": 40.34,
+    "end": 40.56
+  },
+  {
+    "word": "carefully",
+    "start": 40.56,
+    "end": 41.12
+  },
+  {
+    "word": "and",
+    "start": 41.12,
+    "end": 41.72
+  },
+  {
+    "word": "rotate",
+    "start": 41.72,
+    "end": 41.94
+  },
+  {
+    "word": "it.",
+    "start": 41.94,
+    "end": 42.32
+  },
+  {
+    "word": "Follow",
+    "start": 42.74,
+    "end": 43.06
+  },
+  {
+    "word": "bytecode",
+    "start": 43.06,
+    "end": 43.58
+  },
+  {
+    "word": "media",
+    "start": 43.58,
+    "end": 43.76
+  },
+  {
+    "word": "for",
+    "start": 43.76,
+    "end": 44.16
+  },
+  {
+    "word": "daily",
+    "start": 44.16,
+    "end": 44.36
+  },
+  {
+    "word": "backend",
+    "start": 44.36,
+    "end": 44.78
+  },
+  {
+    "word": "and",
+    "start": 44.78,
+    "end": 45.36
+  },
+  {
+    "word": "AI",
+    "start": 45.36,
+    "end": 45.6
+  },
+  {
+    "word": "lessons.",
+    "start": 45.6,
+    "end": 46.04
+  }
+]

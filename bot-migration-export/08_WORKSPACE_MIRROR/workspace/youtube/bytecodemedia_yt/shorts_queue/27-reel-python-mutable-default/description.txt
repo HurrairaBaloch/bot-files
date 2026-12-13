@@ -1,0 +1,10 @@
+Python mutable default argument: why the second call prints [1, 2] (Interview Question #5)
+Send this to a friend who is learning Python.
+
+Follow ByteCode Media:
+Instagram: https://www.instagram.com/bytecodemedia/
+Facebook: https://www.facebook.com/profile.php?id=61594163806336
+
+#shorts #coding #programming #developer #softwareengineer #tech
+
+Did this trap ever bite you? Comment YES or NO.

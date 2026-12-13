@@ -1,0 +1,455 @@
+{
+  "title": "Jev AI explained: TypeSafe System One setup tutorial",
+  "topic": "Jev AI TypeSafe System One",
+  "category": "ai",
+  "techs": [],
+  "cover_title": "JEV AI SETUP",
+  "cover_kicker": "TypeSafe System One",
+  "sources": [
+    "https://typesafe.ai/blog/introducing-system-one-models-and-jev",
+    "https://docs.typesafe.ai/introduction/quickstart",
+    "https://docs.typesafe.ai/api",
+    "https://docs.typesafe.ai/models",
+    "https://www.langchain.com/blog/building-a-harness-with-jev"
+  ],
+  "scenes": [
+    {
+      "type": "title",
+      "heading": "Jev is not a chat LLM",
+      "headline": "JEV IS NOT A CHAT LLM",
+      "highlight": "NOT",
+      "sub": "TypeSafe System One decisions",
+      "narration": "Stop burning a full chat model on every yes or no inside your agents. Jev is TypeSafe's first System One model. You send a state and typed questions, and you get calibrated decisions back in one round trip."
+    },
+    {
+      "type": "compare",
+      "heading": "System One versus chat LLMs",
+      "left": {
+        "title": "Chat LLMs",
+        "points": [
+          {
+            "text": "Generate free-form text",
+            "cue": "Generate"
+          },
+          {
+            "text": "Parse and validate JSON",
+            "cue": "Parse"
+          },
+          {
+            "text": "Seconds of latency",
+            "cue": "Seconds"
+          }
+        ]
+      },
+      "right": {
+        "title": "Jev System One",
+        "points": [
+          {
+            "text": "Typed answers only",
+            "cue": "Typed"
+          },
+          {
+            "text": "Branch in plain code",
+            "cue": "Branch"
+          },
+          {
+            "text": "Seventy to five hundred ms",
+            "cue": "Seventy"
+          }
+        ]
+      },
+      "narration": "Chat models are built to write text for humans. Jev is built to decide for software. TypeSafe says end-to-end latency is about seventy to five hundred milliseconds, with probabilities and confidence on every answer."
+    },
+    {
+      "type": "bullets",
+      "heading": "What Jev actually is",
+      "items": [
+        {
+          "text": "First System One model",
+          "cue": "First"
+        },
+        {
+          "text": "Choice, score, and noul",
+          "cue": "Choice"
+        },
+        {
+          "text": "Named for Kahneman and Jevons",
+          "cue": "Named"
+        }
+      ],
+      "narration": "Jev is not a smaller chatbot. It is TypeSafe's flagship System One model. Ask choice, with up to two hundred fifty-five labelled options; score on an ordered scale; and noul, a zero to one yes-or-no. The name comes from Kahneman and Jevons."
+    },
+    {
+      "type": "layers",
+      "heading": "Why developers care",
+      "layers": [
+        {
+          "label": "Speed",
+          "desc": "TypeSafe: 70\u2013500 ms",
+          "icon": "api",
+          "cue": "Speed"
+        },
+        {
+          "label": "Cost",
+          "desc": "Input tokens; output free",
+          "icon": "gear",
+          "cue": "Cost"
+        },
+        {
+          "label": "Safety",
+          "desc": "No structural hallucination",
+          "icon": "shield",
+          "cue": "Safety"
+        },
+        {
+          "label": "Fit",
+          "desc": "Routing, gates, guardrails",
+          "icon": "loop",
+          "cue": "Fit"
+        }
+      ],
+      "narration": "Why does this matter? TypeSafe claims Jev is far faster and cheaper than LLMs on classify and route tasks. Pricing is input tokens only; output is free. Official TypeSafe pricing is about four cents per million input tokens. And the fixed answer shape cannot make a type error."
+    },
+    {
+      "type": "flow",
+      "heading": "One request, many answers",
+      "nodes": [
+        {
+          "label": "State",
+          "icon": "file",
+          "cue": "State"
+        },
+        {
+          "label": "Questions",
+          "icon": "code",
+          "cue": "Questions"
+        },
+        {
+          "label": "Jev",
+          "icon": "api",
+          "cue": "Jev"
+        },
+        {
+          "label": "Answers",
+          "icon": "check",
+          "cue": "Answers"
+        }
+      ],
+      "narration": "Every call has the same contract. Send a state\u2014a string or structured data\u2014plus a map of typed questions. Jev evaluates every question in parallel, then returns an answers map your app branches on. Adding questions barely changes latency."
+    },
+    {
+      "type": "code",
+      "heading": "Support ticket request",
+      "filename": "ticket_request.json",
+      "lang": "json",
+      "illustrative": true,
+      "code": [
+        "{ \"model\": \"jev-latest\",",
+        "  \"state\": \"Stripe connect fails\u2026\",",
+        "  \"questions\": {",
+        "    \"department\": {",
+        "      \"type\": \"choice\",",
+        "      \"instructions\": \"Which team?\",",
+        "      \"criteria\": {",
+        "        \"billing\": \"payments\",",
+        "        \"technical\": \"bugs\",",
+        "        \"sales\": \"pricing\"}},",
+        "    \"is_urgent\": {\"type\": \"noul\",",
+        "      \"instructions\": \"Urgent?\"}}}"
+      ],
+      "output": [
+        "\u2192 choice = technical",
+        "\u2192 noul = 1.0"
+      ],
+      "highlight_output": [
+        "technical",
+        "1.0"
+      ],
+      "narration": "Here is a real-shaped support ticket from the official TypeSafe quickstart. The state is an angry Stripe connect message. Questions mix a choice for which team should handle it, and a noul asking if the message is urgent."
+    },
+    {
+      "type": "code",
+      "heading": "Typed answers back",
+      "filename": "ticket_response.json",
+      "lang": "json",
+      "illustrative": true,
+      "code": [
+        "{ \"model\": \"jev-1.13.0\",",
+        "  \"answers\": {",
+        "    \"department\": {",
+        "      \"type\": \"choice\",",
+        "      \"choice\": \"technical\",",
+        "      \"confidence\": 0.78,",
+        "      \"probabilities\": {",
+        "        \"technical\": 0.85,",
+        "        \"billing\": 0.15, \"sales\": 0.0}},",
+        "    \"is_urgent\": {",
+        "      \"type\": \"noul\", \"noul\": 1.0}}}"
+      ],
+      "output": [
+        "\u2192 choice = technical",
+        "\u2192 noul = 1.0"
+      ],
+      "narration": "The sample response resolves to model Jev one point thirteen. Under answers, department is a choice with the winning option, confidence, and a full probability map. is_urgent is a noul between zero and one. Your code reads those fields directly\u2014no schema gymnastics.",
+      "highlight_output": [
+        "technical",
+        "1.0"
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Setup in four steps",
+      "steps": [
+        {
+          "label": "Get TypeSafe access",
+          "desc": "API key from console",
+          "cue": "Get"
+        },
+        {
+          "label": "Export the env var",
+          "desc": "TYPESAFE_API_KEY",
+          "cue": "Export"
+        },
+        {
+          "label": "POST systemone",
+          "desc": "api.typesafe.ai",
+          "cue": "POST"
+        },
+        {
+          "label": "Read answers map",
+          "desc": "Branch in your code",
+          "cue": "Read"
+        }
+      ],
+      "narration": "Setup uses official TypeSafe. Get early access, create a key in the console, and export TYPESAFE_API_KEY on the server. Then POST to api.typesafe.ai slash v one slash systemone. Keep the key out of the browser and out of git."
+    },
+    {
+      "type": "terminal",
+      "heading": "First curl call",
+      "lines": [
+        {
+          "cmd": "export TYPESAFE_API_KEY=..."
+        },
+        {
+          "cmd": "curl -X POST \\"
+        },
+        {
+          "cmd": "  https://api.typesafe.ai/v1/systemone \\"
+        },
+        {
+          "cmd": "  -H \"Authorization: Bearer $TYPESAFE_API_KEY\" \\"
+        },
+        {
+          "cmd": "  -H \"Content-Type: application/json\" \\"
+        },
+        {
+          "cmd": "  -d @ticket.json"
+        },
+        {
+          "out": "{\"answers\":{\"is_urgent\":{\"noul\":1.0}}}",
+          "ok": true
+        }
+      ],
+      "narration": "Here is the first curl. Export TYPESAFE_API_KEY \u2014 that is A P I, not A P T. POST to api.typesafe.ai slash v one slash systemone with model jev-latest, a state, and typed questions. You get an answers object, not a paragraph of prose."
+    },
+    {
+      "type": "code",
+      "heading": "Python SDK call",
+      "filename": "route_ticket.py",
+      "lang": "python",
+      "illustrative": true,
+      "code": [
+        "from typesafe_sdk import (",
+        "  Choice, Noul, TypeSafeClient)",
+        "client = TypeSafeClient()",
+        "r = client.system_one(",
+        "  state=ticket_text,",
+        "  questions={",
+        "    \"department\": Choice(",
+        "      instructions=\"Which team?\",",
+        "      criteria={\"billing\": \"pay\",",
+        "        \"technical\": \"bugs\"}),",
+        "    \"is_urgent\": Noul(",
+        "      instructions=\"Urgent?\")})"
+      ],
+      "output": [
+        "\u2192 technical"
+      ],
+      "highlight_output": [
+        "technical"
+      ],
+      "narration": "Prefer a client? Install typesafe-sdk for Python. TypeSafeClient reads TYPESAFE_API_KEY and defaults to jev-latest. Pass state plus Choice and Noul questions into system_one, then read answers department choice and is_urgent noul as normal attributes."
+    },
+    {
+      "type": "code",
+      "heading": "LangChain TypeSafeClassifier",
+      "filename": "langchain_jev.py",
+      "lang": "python",
+      "illustrative": true,
+      "code": [
+        "from langchain_typesafe import (",
+        "  Noul, TypeSafeClassifier)",
+        "clf = TypeSafeClassifier()",
+        "resp = clf.invoke({",
+        "  \"state\": deploy_alert,",
+        "  \"questions\": {",
+        "    \"urgent\": Noul(",
+        "      instructions=",
+        "        \"Need attention now?\")}})",
+        "urgency = resp.nouls[\"urgent\"].noul"
+      ],
+      "output": [
+        "\u2192 urgency \u2248 0.99"
+      ],
+      "narration": "If you already use LangChain, install langchain-typesafe and use TypeSafeClassifier. Pass state and questions to invoke, then read the nouls map. Same decision surface, wired into an agent node or middleware hook."
+    },
+    {
+      "type": "flow",
+      "heading": "Use case: ticket routing",
+      "nodes": [
+        {
+          "label": "Ticket",
+          "icon": "page",
+          "cue": "Ticket"
+        },
+        {
+          "label": "Jev choice",
+          "icon": "api",
+          "cue": "Jev"
+        },
+        {
+          "label": "Team queue",
+          "icon": "queue",
+          "cue": "Team"
+        },
+        {
+          "label": "Human",
+          "icon": "user",
+          "cue": "Human"
+        }
+      ],
+      "narration": "Use case one: ticket routing. One choice question sends billing, bugs, or sales to the right queue. A noul can flag urgency, and confidence tells you when to auto-route versus ask a human."
+    },
+    {
+      "type": "layers",
+      "heading": "Use case: agent guardrails",
+      "layers": [
+        {
+          "label": "Agent plans tool",
+          "desc": "bash, write, deploy",
+          "icon": "terminal",
+          "cue": "Agent"
+        },
+        {
+          "label": "Jev risk check",
+          "desc": "Before the tool runs",
+          "icon": "shield",
+          "cue": "Jev"
+        },
+        {
+          "label": "Allow or block",
+          "desc": "Your threshold in code",
+          "icon": "lock",
+          "cue": "Allow"
+        }
+      ],
+      "narration": "Use case two: guardrails for AI agents. LangChain documents AutoModeMiddleware, which uses Jev to inspect tool calls for risky actions before they execute. You want that check fast and typed, not another slow chat completion."
+    },
+    {
+      "type": "compare",
+      "heading": "Use case: model routing",
+      "left": {
+        "title": "Cheap model",
+        "points": [
+          {
+            "text": "Lookups and extraction",
+            "cue": "Lookups"
+          },
+          {
+            "text": "Low complexity prompts",
+            "cue": "Low"
+          }
+        ]
+      },
+      "right": {
+        "title": "Frontier model",
+        "points": [
+          {
+            "text": "Architecture decisions",
+            "cue": "Architecture"
+          },
+          {
+            "text": "High-stakes reasoning",
+            "cue": "High"
+          }
+        ]
+      },
+      "narration": "Use case three: model routing. LangChain's ModelRouterMiddleware lets Jev pick a cheap model for simple lookups and a stronger model for high-stakes work. Keep frontier spend for the hard turns."
+    },
+    {
+      "type": "flow",
+      "heading": "Use case: confidence gates",
+      "nodes": [
+        {
+          "label": "Jev answer",
+          "icon": "api",
+          "cue": "confidence"
+        },
+        {
+          "label": "High confidence",
+          "icon": "check",
+          "cue": "auto"
+        },
+        {
+          "label": "Auto-handle",
+          "icon": "gear",
+          "cue": "handle"
+        },
+        {
+          "label": "Ask a human",
+          "icon": "user",
+          "cue": "human"
+        }
+      ],
+      "narration": "Use case four: confidence gates. Choice and Score return confidence with every answer. TypeSafe's pattern is simple: auto-handle high-confidence decisions in code, and send only the uncertain cases to a human or a larger LLM."
+    },
+    {
+      "type": "bullets",
+      "heading": "Limits to remember",
+      "items": [
+        {
+          "text": "Does not generate text",
+          "cue": "Does"
+        },
+        {
+          "text": "Complement, not replacement",
+          "cue": "Complement"
+        },
+        {
+          "text": "Watch input token budgets",
+          "cue": "Watch"
+        }
+      ],
+      "narration": "Know the limits. Jev does not generate text, so it will not draft the reply or rewrite your code. It complements an LLM; it does not replace one. TypeSafe documents sixty-four K tokens for state plus questions, and thirty-two K for state plus the longest question."
+    },
+    {
+      "type": "recap",
+      "heading": "Recap",
+      "items": [
+        {
+          "text": "State plus questions in",
+          "cue": "State"
+        },
+        {
+          "text": "Typed answers and confidence",
+          "cue": "Typed"
+        },
+        {
+          "text": "Route, gate, and guard agents",
+          "cue": "Route"
+        }
+      ],
+      "narration": "Quick recap. Jev takes state and typed questions and returns decisions software can trust, with probabilities and confidence. Use it to route tickets, gate tool calls, pick models, and escalate only when unsure. Official path is api.typesafe.ai with TYPESAFE_API_KEY. Subscribe to ByteCode Media for more AI for developers."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "reel-401-vs-403",
+  "source_path": "/workspace/instagram/reels/reel-401-vs-403/out",
+  "title": "401 vs 403: Most Devs Get This HTTP Error Wrong #shorts",
+  "description": "401 vs 403 explained: 401 Unauthorized means \"who are you?\", 403 Forbidden means \"I know you, and the answer is no.\"\nMissing or expired token: send 401. Logged in but not allowed: send 403.\nA fresh login can fix a 401. A 403 needs more permission. Save this for your next interview.\nFollow @bytecodemedia for daily backend & AI explainers\n#shorts #programming #http #restapi #webdev",
+  "tags": [
+    "401 vs 403",
+    "401 unauthorized",
+    "403 forbidden",
+    "http status codes",
+    "rest api",
+    "api authentication",
+    "authorization",
+    "backend development",
+    "web development",
+    "coding interview",
+    "programming",
+    "programming shorts",
+    "bytecode media"
+  ],
+  "playlist": "System Design & Backend, Explained",
+  "category": "Science & Technology",
+  "made_for_kids": false,
+  "language": "English",
+  "duration_s": 27.64,
+  "resolution": "1080x1920",
+  "aspect_ratio": "9:16",
+  "has_audio": true,
+  "sha256": "48a8a12526db293ba8fe5b2c5b7e1efac8bb3189bd7b4d40f72add48cc4c53c1",
+  "thumbnail": "cover.png",
+  "problems": [],
+  "blocked": false,
+  "warnings": [
+    "no PUBLISHED.json in source: Facebook-only post per PREBUILT_READY.md (never on Instagram); queued explicitly by user"
+  ],
+  "draft_source": "hand-written",
+  "staged_at": "2026-10-04T13:59:45"
+}

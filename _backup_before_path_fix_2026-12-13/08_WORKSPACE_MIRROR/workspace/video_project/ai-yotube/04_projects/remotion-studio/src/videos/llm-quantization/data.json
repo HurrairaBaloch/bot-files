@@ -1,0 +1,1359 @@
+{
+  "id": "llm-quantization",
+  "title": "How LLM Quantization Works",
+  "category": "AI ENGINEERING",
+  "short": "QUANTIZATION",
+  "theme": "cyan",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 2178,
+  "voiceDuration": 70.994,
+  "scenes": [
+    {
+      "id": "hook",
+      "firstWord": 0.35,
+      "lastWord": 3.33,
+      "start": 0.0,
+      "end": 3.74,
+      "startFrame": 0,
+      "endFrame": 112
+    },
+    {
+      "id": "size",
+      "firstWord": 3.92,
+      "lastWord": 14.0,
+      "start": 3.74,
+      "end": 14.502,
+      "startFrame": 112,
+      "endFrame": 435
+    },
+    {
+      "id": "bits",
+      "firstWord": 14.682,
+      "lastWord": 22.302,
+      "start": 14.502,
+      "end": 22.864,
+      "startFrame": 435,
+      "endFrame": 686
+    },
+    {
+      "id": "how",
+      "firstWord": 23.044,
+      "lastWord": 30.892,
+      "start": 22.864,
+      "end": 30.962,
+      "startFrame": 686,
+      "endFrame": 929
+    },
+    {
+      "id": "cost",
+      "firstWord": 31.142,
+      "lastWord": 37.802,
+      "start": 30.962,
+      "end": 38.316,
+      "startFrame": 929,
+      "endFrame": 1149
+    },
+    {
+      "id": "twist",
+      "firstWord": 38.496,
+      "lastWord": 43.816,
+      "start": 38.316,
+      "end": 44.35,
+      "startFrame": 1149,
+      "endFrame": 1330
+    },
+    {
+      "id": "fix",
+      "firstWord": 44.53,
+      "lastWord": 51.41,
+      "start": 44.35,
+      "end": 51.92,
+      "startFrame": 1330,
+      "endFrame": 1558
+    },
+    {
+      "id": "real",
+      "firstWord": 52.1,
+      "lastWord": 60.88,
+      "start": 51.92,
+      "end": 61.386,
+      "startFrame": 1558,
+      "endFrame": 1842
+    },
+    {
+      "id": "recap",
+      "firstWord": 61.566,
+      "lastWord": 66.106,
+      "start": 61.386,
+      "end": 66.724,
+      "startFrame": 1842,
+      "endFrame": 2002
+    },
+    {
+      "id": "cta",
+      "firstWord": 66.904,
+      "lastWord": 70.284,
+      "start": 66.724,
+      "end": 72.594,
+      "startFrame": 2002,
+      "endFrame": 2178
+    }
+  ],
+  "words": [
+    {
+      "text": "Quantization",
+      "key": true,
+      "scene": "hook",
+      "start": 0.35,
+      "end": 0.93
+    },
+    {
+      "text": "shrinks",
+      "key": false,
+      "scene": "hook",
+      "start": 0.93,
+      "end": 1.41
+    },
+    {
+      "text": "AI",
+      "key": false,
+      "scene": "hook",
+      "start": 1.41,
+      "end": 1.73
+    },
+    {
+      "text": "models",
+      "key": false,
+      "scene": "hook",
+      "start": 1.73,
+      "end": 2.25
+    },
+    {
+      "text": "nearly",
+      "key": false,
+      "scene": "hook",
+      "start": 2.25,
+      "end": 2.69
+    },
+    {
+      "text": "four",
+      "key": true,
+      "scene": "hook",
+      "start": 2.69,
+      "end": 3.03
+    },
+    {
+      "text": "times.",
+      "key": true,
+      "scene": "hook",
+      "start": 3.03,
+      "end": 3.33
+    },
+    {
+      "text": "Every",
+      "key": false,
+      "scene": "size",
+      "start": 3.92,
+      "end": 4.22
+    },
+    {
+      "text": "weight",
+      "key": false,
+      "scene": "size",
+      "start": 4.22,
+      "end": 4.52
+    },
+    {
+      "text": "is",
+      "key": false,
+      "scene": "size",
+      "start": 4.52,
+      "end": 4.78
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "size",
+      "start": 4.78,
+      "end": 4.86
+    },
+    {
+      "text": "number.",
+      "key": false,
+      "scene": "size",
+      "start": 4.86,
+      "end": 5.14
+    },
+    {
+      "text": "In",
+      "key": false,
+      "scene": "size",
+      "start": 5.66,
+      "end": 5.72
+    },
+    {
+      "text": "16-bit,",
+      "key": true,
+      "scene": "size",
+      "start": 5.72,
+      "end": 6.36
+    },
+    {
+      "text": "each",
+      "key": false,
+      "scene": "size",
+      "start": 6.72,
+      "end": 6.9
+    },
+    {
+      "text": "one",
+      "key": false,
+      "scene": "size",
+      "start": 6.9,
+      "end": 7.1
+    },
+    {
+      "text": "takes",
+      "key": false,
+      "scene": "size",
+      "start": 7.1,
+      "end": 7.34
+    },
+    {
+      "text": "two",
+      "key": true,
+      "scene": "size",
+      "start": 7.34,
+      "end": 7.58
+    },
+    {
+      "text": "bytes.",
+      "key": true,
+      "scene": "size",
+      "start": 7.58,
+      "end": 8.15
+    },
+    {
+      "text": "Seventy",
+      "key": false,
+      "scene": "size",
+      "start": 8.42,
+      "end": 8.72
+    },
+    {
+      "text": "billion",
+      "key": false,
+      "scene": "size",
+      "start": 8.72,
+      "end": 9.02
+    },
+    {
+      "text": "weights",
+      "key": false,
+      "scene": "size",
+      "start": 9.02,
+      "end": 9.46
+    },
+    {
+      "text": "is",
+      "key": false,
+      "scene": "size",
+      "start": 9.46,
+      "end": 9.78
+    },
+    {
+      "text": "140",
+      "key": true,
+      "scene": "size",
+      "start": 9.78,
+      "end": 10.24
+    },
+    {
+      "text": "gigabytes.",
+      "key": true,
+      "scene": "size",
+      "start": 10.24,
+      "end": 10.9
+    },
+    {
+      "text": "Too",
+      "key": false,
+      "scene": "size",
+      "start": 11.58,
+      "end": 11.74
+    },
+    {
+      "text": "big",
+      "key": false,
+      "scene": "size",
+      "start": 11.74,
+      "end": 11.98
+    },
+    {
+      "text": "for",
+      "key": false,
+      "scene": "size",
+      "start": 11.98,
+      "end": 12.2
+    },
+    {
+      "text": "one",
+      "key": false,
+      "scene": "size",
+      "start": 12.2,
+      "end": 12.46
+    },
+    {
+      "text": "H100,",
+      "key": true,
+      "scene": "size",
+      "start": 12.46,
+      "end": 13.16
+    },
+    {
+      "text": "which",
+      "key": false,
+      "scene": "size",
+      "start": 13.46,
+      "end": 13.62
+    },
+    {
+      "text": "has",
+      "key": false,
+      "scene": "size",
+      "start": 13.62,
+      "end": 13.78
+    },
+    {
+      "text": "80.",
+      "key": true,
+      "scene": "size",
+      "start": 13.78,
+      "end": 14.0
+    },
+    {
+      "text": "Quantization",
+      "key": false,
+      "scene": "bits",
+      "start": 14.682,
+      "end": 15.342
+    },
+    {
+      "text": "stores",
+      "key": false,
+      "scene": "bits",
+      "start": 15.342,
+      "end": 15.762
+    },
+    {
+      "text": "each",
+      "key": false,
+      "scene": "bits",
+      "start": 15.762,
+      "end": 16.182
+    },
+    {
+      "text": "weight",
+      "key": false,
+      "scene": "bits",
+      "start": 16.182,
+      "end": 16.522
+    },
+    {
+      "text": "in",
+      "key": false,
+      "scene": "bits",
+      "start": 16.522,
+      "end": 16.782
+    },
+    {
+      "text": "fewer",
+      "key": true,
+      "scene": "bits",
+      "start": 16.782,
+      "end": 17.022
+    },
+    {
+      "text": "bits.",
+      "key": true,
+      "scene": "bits",
+      "start": 17.022,
+      "end": 17.322
+    },
+    {
+      "text": "8-bit",
+      "key": true,
+      "scene": "bits",
+      "start": 17.822,
+      "end": 18.222
+    },
+    {
+      "text": "halves",
+      "key": false,
+      "scene": "bits",
+      "start": 18.222,
+      "end": 18.462
+    },
+    {
+      "text": "it",
+      "key": false,
+      "scene": "bits",
+      "start": 18.462,
+      "end": 18.582
+    },
+    {
+      "text": "to",
+      "key": false,
+      "scene": "bits",
+      "start": 18.582,
+      "end": 18.662
+    },
+    {
+      "text": "70",
+      "key": true,
+      "scene": "bits",
+      "start": 18.662,
+      "end": 18.922
+    },
+    {
+      "text": "gigs.",
+      "key": false,
+      "scene": "bits",
+      "start": 18.922,
+      "end": 19.222
+    },
+    {
+      "text": "4-bit",
+      "key": true,
+      "scene": "bits",
+      "start": 19.72,
+      "end": 20.05
+    },
+    {
+      "text": "gets",
+      "key": false,
+      "scene": "bits",
+      "start": 20.062,
+      "end": 20.282
+    },
+    {
+      "text": "it",
+      "key": false,
+      "scene": "bits",
+      "start": 20.282,
+      "end": 20.402
+    },
+    {
+      "text": "down",
+      "key": false,
+      "scene": "bits",
+      "start": 20.402,
+      "end": 20.622
+    },
+    {
+      "text": "to",
+      "key": false,
+      "scene": "bits",
+      "start": 20.622,
+      "end": 20.782
+    },
+    {
+      "text": "about",
+      "key": false,
+      "scene": "bits",
+      "start": 20.782,
+      "end": 20.962
+    },
+    {
+      "text": "40,",
+      "key": true,
+      "scene": "bits",
+      "start": 20.962,
+      "end": 21.402
+    },
+    {
+      "text": "scales",
+      "key": false,
+      "scene": "bits",
+      "start": 21.642,
+      "end": 21.922
+    },
+    {
+      "text": "included.",
+      "key": false,
+      "scene": "bits",
+      "start": 21.922,
+      "end": 22.302
+    },
+    {
+      "text": "How?",
+      "key": false,
+      "scene": "how",
+      "start": 23.044,
+      "end": 23.324
+    },
+    {
+      "text": "Take",
+      "key": false,
+      "scene": "how",
+      "start": 23.704,
+      "end": 23.884
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "how",
+      "start": 23.884,
+      "end": 24.004
+    },
+    {
+      "text": "small",
+      "key": false,
+      "scene": "how",
+      "start": 24.004,
+      "end": 24.224
+    },
+    {
+      "text": "group",
+      "key": true,
+      "scene": "how",
+      "start": 24.224,
+      "end": 24.464
+    },
+    {
+      "text": "of",
+      "key": false,
+      "scene": "how",
+      "start": 24.464,
+      "end": 24.624
+    },
+    {
+      "text": "weights",
+      "key": false,
+      "scene": "how",
+      "start": 24.624,
+      "end": 24.884
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "how",
+      "start": 25.22,
+      "end": 25.32
+    },
+    {
+      "text": "find",
+      "key": false,
+      "scene": "how",
+      "start": 25.324,
+      "end": 25.564
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "how",
+      "start": 25.564,
+      "end": 25.704
+    },
+    {
+      "text": "biggest",
+      "key": true,
+      "scene": "how",
+      "start": 25.704,
+      "end": 25.924
+    },
+    {
+      "text": "one.",
+      "key": false,
+      "scene": "how",
+      "start": 25.924,
+      "end": 26.224
+    },
+    {
+      "text": "That",
+      "key": false,
+      "scene": "how",
+      "start": 26.584,
+      "end": 26.744
+    },
+    {
+      "text": "sets",
+      "key": false,
+      "scene": "how",
+      "start": 26.744,
+      "end": 26.884
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "how",
+      "start": 26.884,
+      "end": 27.024
+    },
+    {
+      "text": "scale.",
+      "key": true,
+      "scene": "how",
+      "start": 27.024,
+      "end": 27.244
+    },
+    {
+      "text": "Then",
+      "key": false,
+      "scene": "how",
+      "start": 27.644,
+      "end": 27.884
+    },
+    {
+      "text": "round",
+      "key": false,
+      "scene": "how",
+      "start": 27.884,
+      "end": 28.144
+    },
+    {
+      "text": "every",
+      "key": false,
+      "scene": "how",
+      "start": 28.144,
+      "end": 28.488
+    },
+    {
+      "text": "weight",
+      "key": false,
+      "scene": "how",
+      "start": 28.488,
+      "end": 28.831
+    },
+    {
+      "text": "to",
+      "key": false,
+      "scene": "how",
+      "start": 28.831,
+      "end": 29.175
+    },
+    {
+      "text": "one",
+      "key": false,
+      "scene": "how",
+      "start": 29.02,
+      "end": 29.2
+    },
+    {
+      "text": "of",
+      "key": false,
+      "scene": "how",
+      "start": 29.2,
+      "end": 29.3
+    },
+    {
+      "text": "just",
+      "key": false,
+      "scene": "how",
+      "start": 29.3,
+      "end": 29.56
+    },
+    {
+      "text": "16",
+      "key": true,
+      "scene": "how",
+      "start": 29.56,
+      "end": 30.02
+    },
+    {
+      "text": "levels.",
+      "key": false,
+      "scene": "how",
+      "start": 30.02,
+      "end": 30.55
+    },
+    {
+      "text": "Rounding",
+      "key": false,
+      "scene": "cost",
+      "start": 31.142,
+      "end": 31.602
+    },
+    {
+      "text": "loses",
+      "key": false,
+      "scene": "cost",
+      "start": 31.602,
+      "end": 31.922
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "cost",
+      "start": 31.922,
+      "end": 32.122
+    },
+    {
+      "text": "little",
+      "key": false,
+      "scene": "cost",
+      "start": 32.122,
+      "end": 32.262
+    },
+    {
+      "text": "precision.",
+      "key": true,
+      "scene": "cost",
+      "start": 32.262,
+      "end": 32.702
+    },
+    {
+      "text": "At",
+      "key": false,
+      "scene": "cost",
+      "start": 33.142,
+      "end": 33.302
+    },
+    {
+      "text": "8-bit,",
+      "key": false,
+      "scene": "cost",
+      "start": 33.302,
+      "end": 33.662
+    },
+    {
+      "text": "quality",
+      "key": false,
+      "scene": "cost",
+      "start": 33.982,
+      "end": 34.282
+    },
+    {
+      "text": "barely",
+      "key": false,
+      "scene": "cost",
+      "start": 34.282,
+      "end": 34.582
+    },
+    {
+      "text": "moves.",
+      "key": true,
+      "scene": "cost",
+      "start": 34.582,
+      "end": 34.962
+    },
+    {
+      "text": "At",
+      "key": false,
+      "scene": "cost",
+      "start": 35.522,
+      "end": 35.642
+    },
+    {
+      "text": "4-bit,",
+      "key": false,
+      "scene": "cost",
+      "start": 35.642,
+      "end": 36.082
+    },
+    {
+      "text": "there's",
+      "key": false,
+      "scene": "cost",
+      "start": 36.422,
+      "end": 36.642
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "cost",
+      "start": 36.642,
+      "end": 36.702
+    },
+    {
+      "text": "small",
+      "key": false,
+      "scene": "cost",
+      "start": 36.702,
+      "end": 37.022
+    },
+    {
+      "text": "but",
+      "key": false,
+      "scene": "cost",
+      "start": 37.022,
+      "end": 37.222
+    },
+    {
+      "text": "real",
+      "key": false,
+      "scene": "cost",
+      "start": 37.222,
+      "end": 37.502
+    },
+    {
+      "text": "drop.",
+      "key": true,
+      "scene": "cost",
+      "start": 37.502,
+      "end": 37.802
+    },
+    {
+      "text": "But",
+      "key": false,
+      "scene": "twist",
+      "start": 38.496,
+      "end": 38.716
+    },
+    {
+      "text": "here's",
+      "key": false,
+      "scene": "twist",
+      "start": 38.716,
+      "end": 38.936
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "twist",
+      "start": 38.936,
+      "end": 39.036
+    },
+    {
+      "text": "twist.",
+      "key": true,
+      "scene": "twist",
+      "start": 39.036,
+      "end": 39.256
+    },
+    {
+      "text": "One",
+      "key": false,
+      "scene": "twist",
+      "start": 39.856,
+      "end": 40.056
+    },
+    {
+      "text": "huge",
+      "key": false,
+      "scene": "twist",
+      "start": 40.056,
+      "end": 40.316
+    },
+    {
+      "text": "outlier",
+      "key": true,
+      "scene": "twist",
+      "start": 40.316,
+      "end": 40.776
+    },
+    {
+      "text": "stretches",
+      "key": false,
+      "scene": "twist",
+      "start": 40.776,
+      "end": 41.136
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "twist",
+      "start": 41.136,
+      "end": 41.376
+    },
+    {
+      "text": "scale,",
+      "key": false,
+      "scene": "twist",
+      "start": 41.376,
+      "end": 41.656
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "twist",
+      "start": 42.0,
+      "end": 42.14
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "twist",
+      "start": 42.136,
+      "end": 42.236
+    },
+    {
+      "text": "small",
+      "key": false,
+      "scene": "twist",
+      "start": 42.236,
+      "end": 42.496
+    },
+    {
+      "text": "weights",
+      "key": false,
+      "scene": "twist",
+      "start": 42.496,
+      "end": 42.796
+    },
+    {
+      "text": "all",
+      "key": false,
+      "scene": "twist",
+      "start": 42.796,
+      "end": 43.176
+    },
+    {
+      "text": "round",
+      "key": false,
+      "scene": "twist",
+      "start": 43.176,
+      "end": 43.436
+    },
+    {
+      "text": "to",
+      "key": false,
+      "scene": "twist",
+      "start": 43.436,
+      "end": 43.596
+    },
+    {
+      "text": "zero.",
+      "key": true,
+      "scene": "twist",
+      "start": 43.596,
+      "end": 43.816
+    },
+    {
+      "text": "So",
+      "key": false,
+      "scene": "fix",
+      "start": 44.53,
+      "end": 44.81
+    },
+    {
+      "text": "each",
+      "key": false,
+      "scene": "fix",
+      "start": 44.81,
+      "end": 45.05
+    },
+    {
+      "text": "group",
+      "key": true,
+      "scene": "fix",
+      "start": 45.05,
+      "end": 45.29
+    },
+    {
+      "text": "gets",
+      "key": false,
+      "scene": "fix",
+      "start": 45.29,
+      "end": 45.57
+    },
+    {
+      "text": "its",
+      "key": false,
+      "scene": "fix",
+      "start": 45.57,
+      "end": 45.75
+    },
+    {
+      "text": "own",
+      "key": false,
+      "scene": "fix",
+      "start": 45.75,
+      "end": 45.91
+    },
+    {
+      "text": "scale,",
+      "key": false,
+      "scene": "fix",
+      "start": 45.91,
+      "end": 46.25
+    },
+    {
+      "text": "often",
+      "key": false,
+      "scene": "fix",
+      "start": 46.69,
+      "end": 47.03
+    },
+    {
+      "text": "every",
+      "key": false,
+      "scene": "fix",
+      "start": 47.03,
+      "end": 47.41
+    },
+    {
+      "text": "32",
+      "key": true,
+      "scene": "fix",
+      "start": 47.41,
+      "end": 47.91
+    },
+    {
+      "text": "to",
+      "key": false,
+      "scene": "fix",
+      "start": 47.91,
+      "end": 48.17
+    },
+    {
+      "text": "128",
+      "key": true,
+      "scene": "fix",
+      "start": 48.17,
+      "end": 48.85
+    },
+    {
+      "text": "weights.",
+      "key": false,
+      "scene": "fix",
+      "start": 48.85,
+      "end": 49.23
+    },
+    {
+      "text": "An",
+      "key": false,
+      "scene": "fix",
+      "start": 49.79,
+      "end": 49.93
+    },
+    {
+      "text": "outlier",
+      "key": false,
+      "scene": "fix",
+      "start": 49.93,
+      "end": 50.29
+    },
+    {
+      "text": "only",
+      "key": false,
+      "scene": "fix",
+      "start": 50.29,
+      "end": 50.61
+    },
+    {
+      "text": "hurts",
+      "key": false,
+      "scene": "fix",
+      "start": 50.61,
+      "end": 50.87
+    },
+    {
+      "text": "its",
+      "key": false,
+      "scene": "fix",
+      "start": 50.87,
+      "end": 51.03
+    },
+    {
+      "text": "own",
+      "key": true,
+      "scene": "fix",
+      "start": 51.03,
+      "end": 51.19
+    },
+    {
+      "text": "group.",
+      "key": false,
+      "scene": "fix",
+      "start": 51.19,
+      "end": 51.41
+    },
+    {
+      "text": "llama.cpp",
+      "key": true,
+      "scene": "real",
+      "start": 52.1,
+      "end": 53.24
+    },
+    {
+      "text": "runs",
+      "key": false,
+      "scene": "real",
+      "start": 53.24,
+      "end": 53.72
+    },
+    {
+      "text": "GGUF",
+      "key": true,
+      "scene": "real",
+      "start": 53.72,
+      "end": 54.64
+    },
+    {
+      "text": "files",
+      "key": false,
+      "scene": "real",
+      "start": 54.64,
+      "end": 54.94
+    },
+    {
+      "text": "like",
+      "key": false,
+      "scene": "real",
+      "start": 54.94,
+      "end": 55.22
+    },
+    {
+      "text": "Q4_K_M.",
+      "key": true,
+      "scene": "real",
+      "start": 55.22,
+      "end": 56.36
+    },
+    {
+      "text": "GPTQ",
+      "key": true,
+      "scene": "real",
+      "start": 56.62,
+      "end": 57.6
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "real",
+      "start": 57.92,
+      "end": 58.02
+    },
+    {
+      "text": "AWQ",
+      "key": true,
+      "scene": "real",
+      "start": 58.02,
+      "end": 58.78
+    },
+    {
+      "text": "squeeze",
+      "key": false,
+      "scene": "real",
+      "start": 58.78,
+      "end": 59.12
+    },
+    {
+      "text": "GPU",
+      "key": false,
+      "scene": "real",
+      "start": 59.12,
+      "end": 59.56
+    },
+    {
+      "text": "models",
+      "key": false,
+      "scene": "real",
+      "start": 59.56,
+      "end": 60.06
+    },
+    {
+      "text": "to",
+      "key": false,
+      "scene": "real",
+      "start": 60.06,
+      "end": 60.48
+    },
+    {
+      "text": "4-bit.",
+      "key": false,
+      "scene": "real",
+      "start": 60.48,
+      "end": 60.88
+    },
+    {
+      "text": "Fewer",
+      "key": false,
+      "scene": "recap",
+      "start": 61.566,
+      "end": 61.846
+    },
+    {
+      "text": "bits",
+      "key": true,
+      "scene": "recap",
+      "start": 61.846,
+      "end": 62.046
+    },
+    {
+      "text": "per",
+      "key": false,
+      "scene": "recap",
+      "start": 62.046,
+      "end": 62.206
+    },
+    {
+      "text": "weight.",
+      "key": false,
+      "scene": "recap",
+      "start": 62.206,
+      "end": 62.426
+    },
+    {
+      "text": "A",
+      "key": false,
+      "scene": "recap",
+      "start": 62.826,
+      "end": 62.926
+    },
+    {
+      "text": "scale",
+      "key": true,
+      "scene": "recap",
+      "start": 62.926,
+      "end": 63.146
+    },
+    {
+      "text": "per",
+      "key": false,
+      "scene": "recap",
+      "start": 63.146,
+      "end": 63.326
+    },
+    {
+      "text": "group.",
+      "key": false,
+      "scene": "recap",
+      "start": 63.326,
+      "end": 63.606
+    },
+    {
+      "text": "Round",
+      "key": false,
+      "scene": "recap",
+      "start": 63.926,
+      "end": 64.186
+    },
+    {
+      "text": "to",
+      "key": false,
+      "scene": "recap",
+      "start": 64.186,
+      "end": 64.346
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "recap",
+      "start": 64.346,
+      "end": 64.426
+    },
+    {
+      "text": "nearest",
+      "key": false,
+      "scene": "recap",
+      "start": 64.426,
+      "end": 64.666
+    },
+    {
+      "text": "level.",
+      "key": true,
+      "scene": "recap",
+      "start": 64.666,
+      "end": 65.006
+    },
+    {
+      "text": "Watch",
+      "key": false,
+      "scene": "recap",
+      "start": 65.346,
+      "end": 65.626
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "recap",
+      "start": 65.626,
+      "end": 65.766
+    },
+    {
+      "text": "outliers.",
+      "key": true,
+      "scene": "recap",
+      "start": 65.766,
+      "end": 66.106
+    },
+    {
+      "text": "Which",
+      "key": false,
+      "scene": "cta",
+      "start": 66.904,
+      "end": 67.164
+    },
+    {
+      "text": "model",
+      "key": false,
+      "scene": "cta",
+      "start": 67.164,
+      "end": 67.424
+    },
+    {
+      "text": "do",
+      "key": false,
+      "scene": "cta",
+      "start": 67.424,
+      "end": 67.564
+    },
+    {
+      "text": "you",
+      "key": false,
+      "scene": "cta",
+      "start": 67.564,
+      "end": 67.644
+    },
+    {
+      "text": "run",
+      "key": false,
+      "scene": "cta",
+      "start": 67.644,
+      "end": 67.804
+    },
+    {
+      "text": "locally?",
+      "key": false,
+      "scene": "cta",
+      "start": 67.804,
+      "end": 68.144
+    },
+    {
+      "text": "Comment",
+      "key": true,
+      "scene": "cta",
+      "start": 68.544,
+      "end": 68.804
+    },
+    {
+      "text": "below,",
+      "key": false,
+      "scene": "cta",
+      "start": 68.804,
+      "end": 69.224
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "cta",
+      "start": 69.224,
+      "end": 69.644
+    },
+    {
+      "text": "follow",
+      "key": true,
+      "scene": "cta",
+      "start": 69.644,
+      "end": 69.904
+    },
+    {
+      "text": "for",
+      "key": false,
+      "scene": "cta",
+      "start": 69.904,
+      "end": 70.104
+    },
+    {
+      "text": "more.",
+      "key": false,
+      "scene": "cta",
+      "start": 70.104,
+      "end": 70.284
+    }
+  ]
+}

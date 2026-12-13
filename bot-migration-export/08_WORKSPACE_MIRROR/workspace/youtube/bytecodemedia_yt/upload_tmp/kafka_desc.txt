@@ -1,0 +1,8 @@
+Kafka explained in plain English: what Apache Kafka is, how producers, topics, partitions and consumers work, and why companies use it for event streaming.
+
+Which tool should I explain next? Comment one word.
+
+Subscribe for daily coding explainers: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+Follow: Instagram https://www.instagram.com/bytecodemedia/ | Facebook https://www.facebook.com/profile.php?id=61594163806336
+
+#shorts #coding #programming #developer #softwareengineer #tech

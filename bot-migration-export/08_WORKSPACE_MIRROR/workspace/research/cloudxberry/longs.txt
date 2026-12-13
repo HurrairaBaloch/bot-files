@@ -1,0 +1,40 @@
+yMbUr5op98Y|8400|1283|The Complete JavaScript Ecosystem Explained in 20 Minutes
+3zFOJz9zi0Q|22000|516|JSON vs JSONL vs NDJSON: The Most Confused Topic Finally Makes Sense
+sR2ceadjNUc|5900|908|How GPUs Work? The Full Architecture Explained
+MqMD3Rbvl0Q|29000|346|The 4 Lines Every CLAUDE.md Needs that Make Claude 100x Better
+RXhU9-oQCjY|93000|564|10 Insanely Useful CLI Tools That Make Developers 10x More Productive
+b4IlyJSIlL0|60000|857|10 Backend Design Pattern Laws of Senior Engineers and Architects
+Nxy_UROEkd4|62000|1237|I Wish Someone Explained Programming to Me Like This
+gjCBASA-1as|144000|1151|Reverse Engineer Anything (REA) Explained: The Software Industry Will Never Be the Same
+TR0RU2pmMeA|265000|1536|I Bet Nobody Has Ever Explained the Networking Topics Like This Before
+XFNggsFFZJw|102000|10435|AI Engineer Full Course in 3 Hours [FREE]
+7WQ_wfE7fss|11000|276|I Tested 10 MCP Servers. These Are the Ones Worth Using For Local AI
+XKa-1vTLLsk|58000|658|Stop Watching AI Tutorials. Read These 6 Books to Become a Real AI Engineer
+OnhaOGbLP-o|5800|349|X (Twitter) System Design Architecture Explained for Absolute Beginners
+iDwVm6r33L0|60000|730|From Code to Execution: Python’s Complete Ecosystem Explained in 12 Minutes
+NAEP-qL4VHc|18000|782|The Only SQL Joins Explanation You Will Ever Need
+mZ27vUoOEB0|375000|762|I Bet Nobody Has Ever Explained the Backend Ecosystem Like This Before
+o17zk_xZ51Y|3800|369|Vertical vs Horizontal Scaling: The Most Confused Topic Finally Makes Sense
+ySu-7tNmDkw|18000|789|Don't Attend a JAVA Interview Before Watching This Video
+zzUB2uJBS_s|15000|231|Rust Explained in 4 Minutes: The Basics You Actually Need
+KStTlCaeVIM|20000|282|HTMX Will Finally Make Sense After This Video
+A_5XNd7_3to|48000|397|Transformers Explained: The "God" Architecture Behind LLM's
+9QPGpDduICw|16000|252|Learn Go in 4 Minutes: The Basics You Actually Need
+CoNhUCdWcx4|19000|286|Nobody Explained Linux systemd Like This Before
+vGAUfSr8-j0|28000|344|x86 vs ARM: The Most Confused Topic Finally Makes Sense
+oetQNZp2MLM|8300|360|Why Claude Won? TOP 7 Features That Changed AI Coding
+YgK_J4lWYjU|23000|342|Elasticsearch Will Finally Make Sense After This Video
+TyfdM3EmJuc|98000|269|URL vs URI: The Most Confused Topic Finally Makes Sense
+0LpMnmblOeI|13000|419|Jev Explained: How It Really Works Behind The Scenes?
+hGIqNUXQlBU|31000|497|10 SQL Features That Can Replace 90% of Your Backend Code
+FJaJ66a8OI8|7800|296|OpenCV Will Finally Make Sense After This Video
+De4V2czb-8A|12000|335|You Just Need to Learn These 10 Cloud Computing Topics
+1Dxdwjc1FYc|8800|371|10 Open-Source AI Projects You Need to Try Right Now
+rhwgXj_MTGc|15000|282|OpenTelemetry Finally Makes Sense After This Video
+tNs0NMNSmmM|9200|475|AGI: The Technology That Could Change the World
+74qtRCZxUcY|9000|390|Hexadecimal: The Secret Language of Programmers
+Y01eR7tUgnc|20000|314|5 DSA Patterns That Solve 90% of Coding Problems
+y9lS_MM-z5o|18000|228|PyTorch Will Finally Make Sense After This Video
+2snYdgNcxIg|27000|570|7 Database Laws of Senior Backend Developer
+NrqScxAqz44|126000|338|Auto Increment vs UUID: The Most Confused Topic Finally Makes Sense
+WBgVAhV_jfc|10000|275|Windows vs Linux Commands: The Most Confused Topic Finally Makes Sense

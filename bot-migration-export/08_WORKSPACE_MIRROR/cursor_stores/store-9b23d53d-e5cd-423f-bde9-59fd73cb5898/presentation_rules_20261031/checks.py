@@ -1,0 +1,50 @@
+"""Default Reel gates. usage: python3 checks.py REEL_DIR
+REEL_DIR needs out/reel.mp4, onscreen.json {frame0:[...], payoff:{t:sec,text:..}, all:[...]}, script.json, out/caption_seo.txt"""
+import sys,re,json,subprocess,numpy as np
+sys.path.insert(0,__file__.rsplit('/',1)[0]); from tech_terms import TECH,MIS
+D=sys.argv[1]; V=D+'/out/reel.mp4'; M=json.load(open(D+'/onscreen.json')); R={}
+def frames(vf): 
+    raw=subprocess.run(['ffmpeg','-loglevel','error','-i',V,'-vf',vf+',format=gray','-f','rawvideo','-'],capture_output=True).stdout
+    return np.frombuffer(raw,np.uint8).reshape(-1,1920,1080)
+dur=float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',V],capture_output=True,text=True).stdout)
+R['duration_35_55']=(35<=dur<=55, f'{dur:.1f}s')
+f0=frames('select=eq(n\\,0)')[0]; lit0=(f0[400:1600]>40).mean(); t0=' '.join(M['frame0']).lower()
+named=[v for k,v in TECH.items() if re.search(r'(?<![a-z])'+re.escape(k)+r'(?![a-z])',t0)]
+broken=M.get('frame0_broken_output','')
+R['first_frame_check']=(bool(named) and bool(broken) and lit0>=0.04, f'tech={named} broken_output={broken!r} lit={lit0*100:.1f}% (manifest+pixels; no OCR on box)')
+txt=' '.join([json.dumps(M)]+[open(D+p).read() for p in ['/script.json','/out/caption_seo.txt']]).lower()
+bad=[f'{k}->{v}' for k,v in MIS.items() if re.search(r'(?<![a-z])'+re.escape(k)+r'(?![a-z])',txt)]
+R['tech_spelling']=(not bad, bad or 'clean')
+fr=frames('fps=2'); p=[(f[400:1600]>40).mean() for f in fr]; e=[i/2 for i,x in enumerate(p) if x<0.02]
+R['empty_frame_check']=(not e, f'samples={len(p)} min_lit={min(p)*100:.2f}% empty_at={e}')
+pt=M.get('payoff',{}).get('t',99); R['early_payoff_6s']=(pt<=6, f"payoff '{M.get('payoff',{}).get('text')}' at {pt}s")
+# 48h review 2026-10-22: FB avg watch ~1.7s on every Reel, so the first spoken sentence must BE the problem, short.
+_h=next((x.get('text','') for x in json.load(open(D+'/script.json')) if x.get('id')=='hook'),'')
+_s1=re.split(r'(?<=[.?!])\s+',_h.strip())[0] if _h.strip() else ''
+_w=len(re.findall(r"[A-Za-z0-9'()*]+",_s1)); _title=bool(re.search(r'explained(\s+in\s+plain\s+english)?[.!]?$|^every\s+\w+(\s+\w+)?\s+explained',_s1,re.I))
+R['spoken_hook_problem_first']=(bool(_s1) and _w<=10 and not _title, f'first spoken sentence={_s1!r} words={_w} title_only={_title} (title goes on the tile; speak the broken result first, <=10 words)')
+# Waqas 2026-10-30 14:21 PKT: safe area + end card gates (grabs saved to out/ for the review pack)
+_sz=subprocess.run(['python3',__file__.rsplit('/',1)[0]+'/safe_zone.py',V,D+'/out'],capture_output=True,text=True); _j=json.loads((_sz.stdout.strip().splitlines() or ['{}'])[-1] or '{}')
+R['safe_zone_4x5_icons']=(bool(_j.get('pass')), f"max_outside_px={_j.get('max_outside_px')} fail_frames={_j.get('fail_frames')} overlay={_j.get('overlay')}")
+import os as _os; _pp=D+'/work/props.json'; _pr=json.load(open(_pp)) if _os.path.exists(_pp) else {}
+R['end_card_logo_subscribe']=(bool(_pr) and _pr.get('endCard',True) is not False and dur>=_pr.get('dur',99)+1.5, f"props.dur={_pr.get('dur')} video={dur:.2f}s end_card_grab={_j.get('end_card')} (needs Remotion engine >=2026-10-30 safe build)")
+# SOFT gates (Waqas via tech expert 2026-10-31 02:47 PKT presentation rules): WARN only, never block ALL_GATES. Reviewer checks them.
+W={}
+if _pr:
+    _tc=[re.sub(r'[*]','',c[1]) for c in _pr.get('topCaptions',[])]; _wc=[len(c.split()) for c in _tc]
+    W['soft_top_caption_4_7_words']=(bool(_tc) and all(4<=n<=7 for n in _wc), f'top captions word counts={_wc}' if _tc else 'no topCaptions in props (new Reels should use one 4-7 word top caption)')
+    _cam=_pr.get('cam',[]); _moves=sum(1 for a,b in zip(_cam,_cam[1:]) if abs(a[1]-b[1])>1 or abs(a[2]-b[2])>1 or abs(a[3]-b[3])>1e-3)
+    W['soft_no_camera_pan']=(bool(_pr.get('staticCam')) or _moves==0, f'staticCam={_pr.get("staticCam",False)} camera moves={_moves}')
+    _ar=_pr.get('arrows',[]); _ats=sorted(a.get('at',0) for a in _ar); _flows=0; _last=-99
+    for a in _ats:
+        if a-_last>3: _flows+=1
+        _last=a
+    W['soft_arrow_flow_max_1']=(_flows<=1, f'arrows={len(_ar)} flows(clustered by >3s gap)={_flows}')
+    _kinds=sorted({b.get('type') for b in _pr.get('blocks',[])})
+    W['soft_patterns_2_4']=(2<=len(_kinds)+(1 if _ar else 0)<=4, f'pattern kinds={_kinds} + arrow_flow={bool(_ar)}')
+for k,(g,i) in W.items(): print(f"{k}: {'PASS' if g else 'WARN'}  {i}")
+ok=all(v[0] for v in R.values())
+for k,(g,i) in R.items(): print(f"{k}: {'PASS' if g else 'FAIL'}  {i}")
+print('ALL_GATES:', 'PASS' if ok else 'FAIL'); json.dump({k:{'pass':bool(v[0]),'info':str(v[1])} for k,v in R.items()},open(D+'/out/gates.json','w'),indent=1)
+if _pr: json.dump({k:{'pass':bool(v[0]),'info':str(v[1])} for k,v in W.items()},open(D+'/out/soft_gates.json','w'),indent=1)
+sys.exit(0 if ok else 1)

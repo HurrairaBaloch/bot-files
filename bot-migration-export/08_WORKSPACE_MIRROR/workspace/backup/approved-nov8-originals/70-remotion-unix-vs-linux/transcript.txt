@@ -1,0 +1,7 @@
+Linux is just free Unix, right? Wrong.
+Unix started at Bell Labs in 1969. It became a whole family of systems.
+Linux is a kernel Linus Torvalds started in 1991. It shares ideas with Unix, not the code.
+UNIX in all caps is a trademark. Only Open Group certified systems may use it.
+Most Linux distros are Unix-like, but not certified UNIX.
+Android runs the Linux kernel. macOS is Darwin based, not Linux.
+Same command feel, different lineage. Got it? Yes or no?

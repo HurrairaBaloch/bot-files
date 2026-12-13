@@ -1,0 +1,5 @@
+People mix up Docker images and containers all the time.
+An image is the packaged blueprint — your app, dependencies, and config. Immutable.
+A container is a running instance of that image — an isolated process plus a writable layer on top.
+One image can power many containers at once.
+Takeaway: the image is the recipe; the container is the meal running.

@@ -1,0 +1,31 @@
+[
+  {
+    "id": "hook",
+    "text": "Java is dead? The evidence says no."
+  },
+  {
+    "id": "rank",
+    "text": "Java ranks third in the November 2026 TIOBE index. That measures popularity, not job openings.",
+    "tts": "Java ranks third in the November twenty twenty six tie oh bee index. That measures popularity, not job openings."
+  },
+  {
+    "id": "android",
+    "text": "Android still supports Java. Kotlin is recommended for new Android development, but Java remains supported."
+  },
+  {
+    "id": "spring",
+    "text": "Spring builds Java backend applications. Banks use Java too. Deutsche Bank documents its Java engineering work."
+  },
+  {
+    "id": "minecraft",
+    "text": "Minecraft Java Edition still exists. That is the edition name, not a claim about every Minecraft version."
+  },
+  {
+    "id": "meaning",
+    "text": "A language can be older without being obsolete. Existing systems need maintenance, and teams choose tools for their requirements."
+  },
+  {
+    "id": "verdict",
+    "text": "Do not pick a language from a meme. Check the ecosystem. Java is not dead. Dead or alive?"
+  }
+]

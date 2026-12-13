@@ -1,0 +1,6 @@
+[  0.00-  5.72] AI fine-tune files, which format streams one record at a time, pick O or B.
+[  6.32- 12.02] A giant JSON array looks neat, but you must load the whole file before you read one row.
+[ 12.76- 18.56] JSON-L, also called NDJSON, puts one JSON object on each line.
+[ 19.10- 23.66] You can stream it, append to it, and skip a bad line without breaking the rest.
+[ 24.26- 27.46] That is why fine-tune datasets prefer JSON-L.
+[ 27.46- 31.34] Array or JSON-L for your next dump? Comment.

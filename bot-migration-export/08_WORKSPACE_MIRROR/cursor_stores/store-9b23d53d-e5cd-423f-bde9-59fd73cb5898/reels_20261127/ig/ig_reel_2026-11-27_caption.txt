@@ -1,0 +1,12 @@
+How does JPEG make your photo about 10× smaller? 📸
+
+JPEG in 4 steps:
+• Color: keep 1 color per 4 pixels (eyes see brightness best)
+• Blocks: cut the picture into 8×8 blocks
+• Patterns: turn each block into a mix of 64 patterns (the DCT)
+• Zero: round busy patterns to zero, then pack tight
+12 MP raw = 36 MB. Typical JPEG (10:1) ≈ 3.6 MB.
+
+Could you explain JPEG in an interview? Comment below 👇 and follow for more.
+
+#jpeg #howitworks #computerscience #programming #coding #softwareengineering #interviewprep #techexplained #developer #bytecodemedia

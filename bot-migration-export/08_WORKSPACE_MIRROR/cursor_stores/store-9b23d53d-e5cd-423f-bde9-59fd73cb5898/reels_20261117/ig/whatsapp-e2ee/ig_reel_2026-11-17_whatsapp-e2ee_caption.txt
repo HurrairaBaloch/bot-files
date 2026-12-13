@@ -1,0 +1,11 @@
+WhatsApp khud bhi aap ke messages nahi parh sakta. Lekin kyun? 🔐
+
+• Har phone do keys banata hai: public key sab ke liye, private key kabhi phone se bahar nahi jati
+• Dono phones ek hi secret banate hain, jo network pe kabhi jata hi nahi
+• Har message ke baad key badal jati hai (Signal Protocol, 2016 se har personal chat pe on)
+
+Twist: metadata (kis se, kab) phir bhi WhatsApp ko pata hota hai. Aur Google Drive/iCloud backup end-to-end encrypted nahi, jab tak aap khud on na karo: Settings › Chats › Chat backup.
+
+Aap ka backup encrypted hai? Comment mein batao 👇
+
+#whatsapp #encryption #endtoendencryption #signalprotocol #cybersecurity #privacy #techinurdu #softwareengineering #programming #bytecodemedia

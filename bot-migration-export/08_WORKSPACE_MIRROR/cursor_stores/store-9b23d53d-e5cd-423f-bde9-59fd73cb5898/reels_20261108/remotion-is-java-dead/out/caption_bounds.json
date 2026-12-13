@@ -1,0 +1,10 @@
+{
+ "pass": true,
+ "top_min_y": 302,
+ "bottom_max_y": 1588,
+ "worst_bottom_t": 19.8,
+ "worst_top_t": 29.9,
+ "frames": 531,
+ "thr": 14,
+ "grab": "/workspace/instagram/reels/remotion-is-java-dead/out/caption_box_grab.png"
+}

@@ -1,0 +1,4 @@
+Microsoft Learn, "Azure for AWS professionals" + "Compute services on Azure and AWS" + "Storage on Azure and AWS" (https://learn.microsoft.com/en-us/azure/architecture/aws-professional/): Amazon EC2 <-> Azure Virtual Machines; Amazon S3 <-> Azure Blob Storage; AWS Lambda <-> Azure Functions; AWS IAM <-> Microsoft Entra ID; "Not every ... matched service has exact feature-for-feature parity".
+Beginner certifications: AWS Certified Cloud Practitioner (aws.amazon.com/certification/certified-cloud-practitioner); Microsoft Certified: Azure Fundamentals, exam AZ-900 (learn.microsoft.com/credentials/certifications/azure-fundamentals).
+No market-share or salary numbers used; no winner crowned.
+Local check: aws-cli/2.38.6 `aws vm create` -> "aws: [ERROR]: An error occurred (ParamValidation): argument command: Found invalid choice 'vm'" (sandbox/run_output.txt).

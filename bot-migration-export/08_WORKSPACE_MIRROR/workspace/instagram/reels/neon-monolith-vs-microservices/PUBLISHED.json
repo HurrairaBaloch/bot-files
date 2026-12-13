@@ -1,0 +1,11 @@
+{
+  "platform": "facebook",
+  "slot": "fb_10:30",
+  "url": "https://www.facebook.com/reel/3025465994466893",
+  "published_at": "2026-10-24 10:30:00 PKT",
+  "cover": "custom out/cover.png",
+  "caption_verified": true,
+  "ig_share": false,
+  "sha256": "2db76ebacaf55d3451a3c14bb4d9e3103e3c1b7cb59a8b9602c262e1c2300a39",
+  "reel": "reels/neon-monolith-vs-microservices"
+}

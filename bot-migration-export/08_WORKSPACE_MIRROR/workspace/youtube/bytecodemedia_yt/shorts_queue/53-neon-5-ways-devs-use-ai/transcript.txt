@@ -1,0 +1,11 @@
+AI wrote this regex. It accepts six digits.
+Run it: 123456 passes. Add ^ and $, and it fails.
+AI is a fast intern. Great drafts, but you check the work.
+One: explain an error. Then reproduce the fix yourself.
+Two: write tests. Check each test can actually fail.
+Quick vote: type 1 if you use AI daily, 2 if not yet.
+Three: read unfamiliar code. Then run it with real input.
+Four: draft docs. Check every command in them runs.
+Five: regex and SQL. Test them on edge cases first.
+Ask AI. Check the answer. Run it before you ship.
+So, type 1 if you use AI daily, or 2 if not yet.

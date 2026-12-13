@@ -1,0 +1,166 @@
+{
+ "themeId": "code-graphite",
+ "date": "2026-11-04",
+ "staticCam": true,
+ "hook": {
+  "big": [
+   ""
+  ],
+  "win": {
+   "title": "",
+   "lines": []
+  },
+  "out": -5,
+  "back": 9999,
+  "shake": 9999
+ },
+ "titles": [
+  [
+   0,
+   "",
+   ""
+  ]
+ ],
+ "cam": [
+  [
+   0,
+   450,
+   500,
+   1
+  ]
+ ],
+ "nodes": [],
+ "arrows": [],
+ "fitEnd": false,
+ "topCaptions": [
+  [
+   0,
+   "Nobody uses *password*? Wrong"
+  ],
+  [
+   "@Have I",
+   "Seen *52 million+* times"
+  ],
+  [
+   "@So is",
+   "Never type it *anywhere*"
+  ],
+  [
+   "@The safe",
+   "Send only *5 characters*"
+  ],
+  [
+   "@The site",
+   "Compare the rest *locally*"
+  ],
+  [
+   "@If it",
+   "Matched? *Change it* now"
+  ],
+  [
+   "@Leaked passwords",
+   "Check yours? *Yes or no?*"
+  ]
+ ],
+ "blocks": [
+  {
+   "type": "strike",
+   "at": -0.6,
+   "wrong": "Nobody uses \"password\"",
+   "right": "Seen 52M+ times",
+   "icon": "KeyRound",
+   "swapAt": "@Think again.",
+   "note": "Have I Been Pwned",
+   "lineAt": 0.2,
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "bignum",
+   "at": "@Have I",
+   "value": 52,
+   "unit": "times in data breaches",
+   "suffix": "M+",
+   "countDur": 4.6,
+   "top": 515,
+   "height": 950,
+   "from": 0
+  },
+  {
+   "type": "checklist",
+   "at": "@If it",
+   "items": [
+    "Change it everywhere",
+    "Use a password manager",
+    "Turn on two-factor"
+   ],
+   "counterLabel": "IF IT MATCHES",
+   "step": 1.2,
+   "start": "@change",
+   "top": 515,
+   "height": 950
+  }
+ ],
+ "motions": [
+  {
+   "type": "springwords",
+   "at": "@So is",
+   "words": [
+    "Never type it",
+    "into a",
+    "random site"
+   ],
+   "accent": [
+    0
+   ],
+   "step": 0.8,
+   "sub": "to \"check\" a password",
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "typing",
+   "at": "@The safe",
+   "title": "your device",
+   "startAt": 0.8,
+   "cps": 22,
+   "cmds": [
+    "sha1(\"password\")",
+    "5BAA61E4C9B93F3F06…",
+    "send: 5BAA6"
+   ],
+   "out": [
+    "only 5 chars leave"
+   ],
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "dotwave",
+   "at": "@The site",
+   "label": "1,977 hash endings for 5BAA6",
+   "top": 515,
+   "height": 950,
+   "match": {
+    "at": 3.9,
+    "text": "1E4C9…FD8 → match"
+   }
+  },
+  {
+   "type": "springwords",
+   "at": "@Leaked passwords",
+   "words": [
+    "Leaked = tried first",
+    "Check yours?",
+    "Yes or no?"
+   ],
+   "accent": [
+    0,
+    2
+   ],
+   "step": 1.85,
+   "top": 515,
+   "height": 950
+  }
+ ]
+}

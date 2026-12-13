@@ -1,0 +1,14 @@
+You rebase a shared branch and force-push,
+and your teammate's next pull shows your commits twice.
+What did you break?
+Rebase replays your commits on top of main.
+Every commit gets a brand new hash.
+You force-push the rewritten branch under your teammate.
+Their plain git pull stops. Divergent branches need a reconcile choice.
+A merge pull keeps both. The log shows feat one twice.
+Pro Git rule: never rebase a branch others already pulled.
+Rebase only your own local commits nobody else has pulled.
+Shared branches? Merge them. Merge keeps history intact.
+Send this to the teammate who force-pushes.
+Rebase only your own commits, merge shared branches.
+So, before you force-push a shared branch again:

@@ -1,0 +1,6 @@
+5 scored hook variants (score /100: problem-first, concrete output at 0s, <=10 words, curiosity, beginner-relatable for FB)
+1. [specific problem callout] "AI wrote this regex. It accepts six digits." + frame0 AI chat /\d{5}/ -> .test("123456") true + 6 DIGITS PASSED — 88  <- PICKED (8 words incl. both sentences; first sentence 4)
+2. [stakes] "Your AI code passed. It was still wrong." — 80
+3. [curiosity gap] "5 ways devs use AI, and the one check." — 74
+4. [negative contrast] "Don't trust AI code. Test it." — 70
+5. [title-only] "How developers use AI every day." — 52 (no broken output)

@@ -1,0 +1,104 @@
+{
+  "topic": "NGINX explained in plain English (reverse proxy)",
+  "mistake": "app only listens on port 3000, curl to 443 refused",
+  "variants": [
+    {
+      "formula": "specific_problem",
+      "text": "Users open your site and get connection refused, but there's a catch you won't expect.",
+      "score": 44,
+      "band": "WEAK",
+      "parts": {
+        "specificity": 34,
+        "address": 96,
+        "stakes": 22,
+        "curiosity": 41,
+        "brevity": 100
+      },
+      "fails": [],
+      "eligible": true
+    },
+    {
+      "formula": "negative_contrast",
+      "text": "Your app works on port 3000, not on your domain, but there's a catch you won't expect.",
+      "score": 47,
+      "band": "WEAK",
+      "parts": {
+        "specificity": 56,
+        "address": 100,
+        "stakes": 22,
+        "curiosity": 41,
+        "brevity": 100
+      },
+      "fails": [],
+      "eligible": true
+    },
+    {
+      "formula": "curiosity_gap",
+      "text": "Every big site hides its app behind NGINX, but there's a catch you won't expect.",
+      "score": 39,
+      "band": "WEAK",
+      "parts": {
+        "specificity": 40,
+        "address": 46,
+        "stakes": 22,
+        "curiosity": 41,
+        "brevity": 100
+      },
+      "fails": [
+        "no 'you' in first 6 words"
+      ],
+      "eligible": false
+    },
+    {
+      "formula": "outcome_preview",
+      "text": "Eight lines of NGINX config put your app online, but there's a catch you won't expect.",
+      "score": 41,
+      "band": "WEAK",
+      "parts": {
+        "specificity": 40,
+        "address": 66,
+        "stakes": 22,
+        "curiosity": 41,
+        "brevity": 100
+      },
+      "fails": [
+        "no 'you' in first 6 words"
+      ],
+      "eligible": false
+    },
+    {
+      "formula": "stakes_address",
+      "text": "No reverse proxy means no HTTPS for your users, but there's a catch you won't expect.",
+      "score": 41,
+      "band": "WEAK",
+      "parts": {
+        "specificity": 40,
+        "address": 66,
+        "stakes": 22,
+        "curiosity": 41,
+        "brevity": 100
+      },
+      "fails": [
+        "no 'you' in first 6 words"
+      ],
+      "eligible": false
+    }
+  ],
+  "picked": {
+    "formula": "negative_contrast",
+    "text": "Your app works on port 3000, not on your domain, but there's a catch you won't expect.",
+    "score": 47,
+    "band": "WEAK",
+    "parts": {
+      "specificity": 56,
+      "address": 100,
+      "stakes": 22,
+      "curiosity": 41,
+      "brevity": 100
+    },
+    "fails": [],
+    "eligible": true
+  },
+  "note": "auto-picked highest hook_score among variants that pass filler+curiosity; do not ask Waqas",
+  "source": "custom topic variants (growth.py hooks --custom)"
+}

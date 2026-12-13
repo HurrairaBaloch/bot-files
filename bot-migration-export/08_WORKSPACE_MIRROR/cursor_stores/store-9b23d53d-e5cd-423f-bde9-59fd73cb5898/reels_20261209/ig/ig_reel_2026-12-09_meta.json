@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-09",
+  "platform": "instagram",
+  "account": "@bytecodemedia",
+  "language": "en",
+  "topic": "how-2fa-codes-work",
+  "title": "How 2FA Codes Work",
+  "category": "HOW IT WORKS",
+  "theme": "lime",
+  "accent": "#C6FF3D",
+  "theme_note": "lime: differs from Dec 8 magenta, Dec 7 cyan, Dec 6 mint, Dec 5 purple, Dec 4 orange (last lime Dec 2)",
+  "topic_check": "Not in done list (HTTPS, DNS, ZIP, short links, QR, password hashing, GPS, JPEG, packet routing, cookies, WiFi, DB index, load balancer, CDN, JWT, GC (Dec 6), browser caching (Dec 7), hash map (Dec 8), Git). No TOTP/2FA/authenticator entry in PUBLISHED.json, used_topics.json (local + store), calendar-v2-progress.json or out/ig_reel_* metas.",
+  "hook": "Interviewer asked: a new code every 30 seconds with no internet. How?",
+  "hook_number": "New 6-digit code every 30 seconds (RFC 6238 default time step X = 30 s)",
+  "hook_timing": {
+    "voice_at_s": 0.0,
+    "payoff_number_spoken_s": 1.954,
+    "payoff_on_screen": "'NEW CODE EVERY / 30 seconds / WITH no internet' card + moving phone/server board (ring timer) from frame 0",
+    "hook_audio_end_s": 3.382,
+    "hook_hold_end_s": 3.582
+  },
+  "voice": {
+    "engine": "edge-tts 7.3.1 (venv)",
+    "voice": "en-US-AndrewNeural",
+    "rate": "+8%"
+  },
+  "acronyms_spoken": "TTS text 'Q R code' (whisper hears 'QR code'), 'two F A' for 2FA (whisper hears '2FA'/'two FA'), '12:00:10' spoken 'twelve oh oh ten'. HMAC-SHA1 only on screen (not spoken).",
+  "steps_on_screen": [
+    "01 · STEP 1 A shared secret",
+    "02 · STEP 2 The clock",
+    "03 · STEP 3 Mix them",
+    "04 · STEP 4 A grace window"
+  ],
+  "recap_spoken_steps": 4,
+  "analogy": "Two friends who know the same secret recipe = app and server sharing one secret key (AnalogyCard, step 1)",
+  "devices": [
+    "StampSlam ('SAME CODE', step 3)",
+    "InterviewSayThis (recap, template)"
+  ],
+  "example_data": "RFC 6238 test key '12345678901234567890' (base32 GEZDGNBVGY3TQOJQ...). 2026-12-09 12:00:10 UTC = unix 1796817610 -> window 59,893,920 -> 785982; window 59,893,921 -> 202497; window 59,893,919 -> 522304 (HMAC-SHA1, 6 digits; implementation checked against RFC 6238 test vector T=59 -> 94287082). Hash output shown = first bytes of HMAC for window 59,893,920 (2613ac071d32b2f8...).",
+  "nov27_upgrades_applied": [
+    "Interviewer-asked hook, voice at frame 0 (lead silence cut, pause after 'asked' squeezed), payoff '30 seconds' spoken at 1.95 s, card + moving phone/server board on frame 0",
+    "Real-life analogy drawn early in step 1 (two friends, one secret recipe)",
+    "SFX on every visual change (pop/whoosh/click/tick/buzz/chime), ducked music bed under voice (ReelShell)",
+    "Word-synced keyword captions, 2-3 word chunks, 0 lone chunks; each chunk's first word pops together with the second (capStart); number+unit merged ('30 seconds', '6 digits', '30 second', '1 million', '2FA code(s)', 'Four steps')",
+    "Continuous Camera pan/zoom across one board (5 rows) for steps 1-4",
+    "Persistent INTERVIEW PREP badge; 'Save this for your next interview' before recap (4-step strip in the lower half)",
+    "Cliffhanger edge case (stolen, already-used code: can they log in?) + 'Could you explain 2FA codes?' CTA, final frame held 1.5 s",
+    "Dark lime theme with glowing accents"
+  ],
+  "banner_check": {
+    "result": "PASS (16 banner groups checked before render vs board state + narration; fixed pre-render: twist header no longer says '5 s fast' before 'off', step 4 windows relabelled BEFORE/NOW/AFTER so they don't clash with the twist's WINDOW 1/2, problem header 'STEP 2 OF 2' renamed so it can't be read as a section number)",
+    "script": "inline (see report); timings from src/videos/totp-codes/data.json"
+  },
+  "sources": [
+    {
+      "claim": "TOTP: T = floor(unix time / 30), default 30 s step, at most one time step of drift recommended, verifier must not accept the same OTP twice",
+      "url": "https://datatracker.ietf.org/doc/html/rfc6238"
+    },
+    {
+      "claim": "HOTP: HMAC-SHA-1 + dynamic truncation -> 6-digit code (10^6 = 1 million values)",
+      "url": "https://datatracker.ietf.org/doc/html/rfc4226"
+    },
+    {
+      "claim": "Overview: authenticator apps, shared secret via QR code, works offline",
+      "url": "https://en.wikipedia.org/wiki/Time-based_one-time_password"
+    }
+  ],
+  "sources_checked": "all 3 URLs returned HTTP 200 without redirect on 2026-12-08",
+  "caption_word_count": 81,
+  "caption_word_count_excl_hashtags": 71,
+  "duration_s": 97.5,
+  "frames": 2924,
+  "fps": 30,
+  "resolution": "1080x1920",
+  "loudness": "I=-14.0 LUFS, TP=-1.5 dBTP (check_loudness PASS)",
+  "sha256": "7f2eeef3cdbc378a272a913d600954694184c1a35f659b8c22e70e4a8f817c40",
+  "script": "/workspace/video_project/ai-yotube/05_scripts/totp-codes.script.json",
+  "scenes_dir": "/workspace/video_project/ai-yotube/04_projects/remotion-studio/src/videos/totp-codes",
+  "shared_change": "ReelUpgrades.tsx KeywordCaptions: optional per-word capStart (display-only, backward compatible; backup ReelUpgrades.tsx.bak_20261208_capstart)"
+}

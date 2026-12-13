@@ -1,0 +1,17 @@
+Every API style explained in plain English: REST vs GraphQL vs gRPC vs WebSocket, and when to use each one.
+Your screen needs 2 fields but GET /users/1 sends 40. That is over-fetching, a classic REST trade-off with fixed endpoints.
+REST: simple URLs plus HTTP methods, great for public APIs.
+GraphQL: the client asks for exactly the fields it needs.
+gRPC: compact binary (Protocol Buffers) messages for fast service-to-service calls.
+WebSocket: one open connection for live updates like chat.
+
+Full video: What happens when you type a URL (DNS, TCP, TLS, HTTP): https://youtu.be/EQ4_VQ7Ktyc
+
+Follow ByteCode Media:
+Instagram: https://www.instagram.com/bytecodemedia/
+Facebook: https://www.facebook.com/profile.php?id=61594163806336
+Subscribe: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+#shorts #coding #programming #developer #softwareengineer #tech
+
+One word in the comments: REST, GraphQL, gRPC or WebSocket?

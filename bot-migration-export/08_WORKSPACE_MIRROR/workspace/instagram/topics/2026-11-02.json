@@ -1,0 +1,34 @@
+{
+ "date": "2026-11-02",
+ "status": "APPROVED",
+ "proposed_at": "2026-11-01 18:10 PKT",
+ "proposed_to": "tech expert",
+ "slots": {
+  "ig_10:00": {
+   "type": "Big VS",
+   "bank_rank": 11,
+   "title": "Auto-increment ID or UUID: which one should your table use?",
+   "line": "Running scenario of a users table: 1,2,3 IDs are guessable in URLs and clash when two databases merge; random UUIDv4 fixes that but scatters the index; UUIDv7 (RFC 9562) is the time-ordered middle ground. Facts from RFC 9562 and Postgres/MySQL docs only.",
+   "dup_check": "clear (checked 303 past Reel/Short items + rotation-log); no UUID/auto-increment Reel or Short. Flag: 10-19 FB PRIMARY KEY vs UNIQUE gotcha is a different question. Tech expert saved #11 for IG on 10-31.",
+   "approved": true,
+   "approved_by": "tech expert",
+   "approved_at": "2026-11-01 18:07 PKT"
+  },
+  "fb_10:30": {
+   "type": "Consumer tech / beginner pick",
+   "bank_rank": 29,
+   "title": "Buying a laptop for coding? Check these 3 specs first",
+   "line": "RAM, SSD and CPU for a beginner coder, with an easy 'Type 1 (8GB) or 2 (16GB)' pick; minimums only from official docs (e.g. Android Studio and Visual Studio system requirements), no brand pushing or price claims.",
+   "dup_check": "clear (checked 303 past Reel/Short items + rotation-log); no laptop/RAM/SSD/hardware Reel or Short. Nearest is 10-31 FB CPU vs GPU vs TPU vs NPU (chip types, not buying advice).",
+   "approved": true,
+   "approved_by": "tech expert",
+   "approved_at": "2026-11-01 18:07 PKT"
+  }
+ },
+ "skipped": {
+  "5": "close variant of 10-29 hired-faster Reel",
+  "10": "Linux core tech repeats 10-28 IG Linux folders + 10-31 FB re-post",
+  "12-28": "not FB-suited (Hugging Face, CLI tools, AI roadmap, URL vs URI, design patterns, SSH, Python run, books, LangChain, JSONL, langs 2026/use cases too close to 10-29 ranking, CLAUDE.md, dev tools, paying jobs, Java); #12 Hugging Face is next IG candidate",
+  "backup_fb": "#35 Is your password already leaked? (security, but FB had VPN on 11-01)"
+ }
+}

@@ -1,0 +1,20 @@
+391529|821|Bits & Bytes Unpacked|CPU vs GPU vs TPU vs NPU: What's the difference?|Y1cqqWku_FM
+39885|427|Cloud X Berry|Every Processing Unit Explained in 7 Minutes (CPU, GPU, TPU, NPU, DPU, QPU)|f7WkFZmURPo
+227274|1104|pouria|GPU vs TPU: How AI Chips Actually Work|B1TPuDeKVFM
+230827|518|Codist  and Programio|Every Processing Unit Explained in 8 Minutes!|U8EgZ0eCLjs
+56049|308|ByteByteGo|CPU vs GPU vs TPU|MUWAbpg1xLo
+2563954|505|Fireship|CPU vs GPU vs TPU vs DPU vs QPU|r5NQecwZs1A
+82473|146|Eye on Tech|NPU vs. CPU vs. GPU vs. TPU: AI Hardware Compared|d3SqH0UBLEY
+983|550|Arihant Online Academy|CPU vs GPU vs TPU vs NPU vs LPU vs DPU vs APU | The Expanded AI Hardware Stack|RY4rYBFCNbA
+NA|601|Tech Illustration|CPU vs GPU vs TPU vs NPU: How They Actually Work|mrMscGpfHnU
+940|852|Microlearn|CPU vs GPU vs TPU vs NPU: AI Chips Explained in 14 Minutes|8FTnUtPSEMg
+20243|411|ML Guy|Why GPUs Weren’t Enough for AI|vgrBYtPMfw0
+255|379|TechColleague|CPU vs GPU vs TPU vs NPU: Everything You Need to Know!|NWH0yfnxQmc
+3823|342|Learn with Whiteboard|CPU vs GPU vs TPU vs NPU vs LPU vs DPU Explained in 6 Minutes | Types of AI Processors|Xzo_zAOouQY
+6|1223|TechDailyAI|CPU vs GPU vs TPU vs NPU: Which Chip Powers AI?|UEOArlKClxU
+337|355|The AI Associate|CPU vs GPU vs TPU vs NPU: What’s the difference?|3XO7I_v5Rt8
+450|480|SimplyLearnHow|CPU vs GPU vs NPU vs TPU — Why AI Needs Different Chips (4K)|TawWTqYr-nE
+3259|177|Shriram Vasudevan|TPU vs NPU Explained in 2 Minutes | Which AI Chip Is Right for You?|ixnV3V9ZFXY
+2132553|959|CNBC|How Nvidia GPUs Compare To Google’s And Amazon’s AI Chips|RBmOgQi4Fr0
+120196|812|Techno Tim|What Is an NPU Actually Good For?|8NFV6duMKQA
+585333|639|ByteMonk|Google's New TPU Quietly Ends the GPU Era?|iseM_Sb-ruo

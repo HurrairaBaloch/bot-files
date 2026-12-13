@@ -1,0 +1,9 @@
+Your left join returns 1 row instead of 3.
+Why did the where clause delete your users? Run it, and only Ana comes back.
+Think of a class roster matched to homework. Keep only done rows, and kids with no homework vanish.
+The left join keeps everyone first. Users with no matching paid order get nulls.
+Then where checks each row. Null equals paid is never true, so those rows drop, like an inner join.
+The fix: move the filter into the on clause. Now all 3 users stay, with nulls where nothing matched.
+Filter in where, and unmatched rows disappear. Filter in on, and they stay.
+Tag the teammate whose report is missing customers. Which clause gets the filter: where, or on?
+Still filtering your left join in where?

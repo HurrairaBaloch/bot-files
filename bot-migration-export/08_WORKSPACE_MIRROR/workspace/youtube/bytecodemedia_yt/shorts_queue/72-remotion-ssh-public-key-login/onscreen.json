@@ -1,0 +1,20 @@
+{
+  "formatId": "terminal",
+  "frame0": [
+    "Public-key login sends no password",
+    "0 passwords sent",
+    "ssh ada@prod",
+    "debug1: Offering public key ed25519",
+    "SIGN SESSION DATA + SESSION ID",
+    "SEND SIGNATURE, NOT PRIVATE KEY",
+    "SERVER VERIFIES WITH PUBLIC KEY"
+  ],
+  "all": [
+    "Client signs session data including session identifier",
+    "authorized_keys",
+    "password auth: password",
+    "publickey auth: signature",
+    "RFC 4252, section 7",
+    "Private key stays home"
+  ]
+}

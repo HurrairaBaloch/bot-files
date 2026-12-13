@@ -1,0 +1,59 @@
+{
+  "slug": "reel-python-mutable-default",
+  "source_path": "/workspace/instagram/reels/reel-python-mutable-default/out",
+  "title": "Interview Question #5: Python Mutable Default Argument",
+  "alt_titles": [
+    "Python Mutable Default Argument: Why Call 2 Prints [1, 2]",
+    "Python Mutable Default Argument Interview Trap"
+  ],
+  "spoken_keyword_check": "AUDIO RISK: first 5s say 'This Python function remembers things it should forget\u2026' \u2014 search phrase 'mutable default argument' is NOT spoken in first 5s (Python is). Flag for tech expert.",
+  "description": "Python mutable default argument: why the second call prints [1, 2] (Interview Question #5)\nSend this to a friend who is learning Python.\n\nFollow ByteCode Media:\nInstagram: https://www.instagram.com/bytecodemedia/\nFacebook: https://www.facebook.com/profile.php?id=61594163806336\n\n#shorts #coding #programming #developer #softwareengineer #tech\n\nDid you know? Comment YES or NO.",
+  "pinned_comment": "Did you know? Comment YES or NO.",
+  "series_number": 5,
+  "tags": [
+    "python mutable default argument",
+    "mutable default argument",
+    "python interview questions",
+    "python default argument",
+    "python list default parameter",
+    "Interview Question #5: Python Mutable Default Argument",
+    "python gotchas",
+    "python beginner mistakes",
+    "coding interview",
+    "software engineering",
+    "programming shorts",
+    "python tutorial",
+    "backend development",
+    "bytecode media",
+    "learn python"
+  ],
+  "playlist": "Interview Questions",
+  "related_video": "0YzZpwNnViw",
+  "made_for_kids": false,
+  "category": "Science & Technology",
+  "language": "English",
+  "duration_s": 45.74,
+  "resolution": "1080x1920",
+  "aspect_ratio": "9:16",
+  "has_audio": true,
+  "sha256": "b48ec4ff5dd93aca3414459498c4b4dc7157aed69b94a7b3a02e149f3869da8e",
+  "thumbnail": "cover.png",
+  "problems": [],
+  "blocked": false,
+  "warnings": [
+    "length 45.74s > 45s low priority (current memory allows 35-55s)",
+    "spoken search phrase missing in first 5s of actual audio timeline"
+  ],
+  "draft_source": "seo-reviewed 2026-10-15 for tech-expert REVIEW_PACK",
+  "staged_at": "2026-10-15T15:01:40",
+  "hashtags": "#shorts #coding #programming #developer #softwareengineer #tech",
+  "length_priority": "low (>45s; target 20-35s)",
+  "search_phrases": [
+    "python mutable default argument",
+    "mutable default argument python",
+    "python default argument list"
+  ],
+  "planned_publish_at": "2026-10-15T15:00:00+05:00",
+  "seo_reviewed_at": "2026-10-15T15:04:32",
+  "seo_notes": "Improved capitalization; locked hashtags kept; IG+FB links in description; vidIQ not verified (no Studio/search keyword UI this run)."
+}

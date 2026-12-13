@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:03,700
+Your first C program crashed with no explanation.
+
+2
+00:00:03,700 --> 00:00:08,570
+Run it: C says segmentation fault. Python names the line.
+
+3
+00:00:08,570 --> 00:00:13,250
+Like driving: automatic first, manual next, race car last.
+
+4
+00:00:13,250 --> 00:00:18,870
+Easiest: Python and JavaScript. No compile, memory cleans itself.
+
+5
+00:00:18,870 --> 00:00:24,040
+Next: TypeScript, Go, Java. A compiler checks your types first.
+
+6
+00:00:24,040 --> 00:00:29,260
+Harder: C and C++. You allocate and free memory yourself.
+
+7
+00:00:29,260 --> 00:00:34,790
+Hardest: Rust. Its borrow checker blocks code until ownership is right.
+
+8
+00:00:34,790 --> 00:00:39,580
+So start where errors name the line. Fix it, run it, climb.
+
+9
+00:00:39,580 --> 00:00:45,030
+Easy: no compile. Medium: types. Hard: memory and ownership.
+
+10
+00:00:45,030 --> 00:00:49,690
+Verdict: start with Python. That crash was never your fault.

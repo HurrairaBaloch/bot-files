@@ -1,0 +1,44 @@
+{
+  "title": "LLM Structured Outputs: Stop Parsing AI Replies With Regex #shorts",
+  "description": "Structured outputs for LLMs: stop parsing AI replies with regex or hoping json.loads works.\nJSON mode only promises valid JSON; structured outputs follow your JSON schema (OpenAI json_schema strict, Gemini schema, Claude output format), and Pydantic validates the reply into a typed object.\nOpenAI docs, Structured outputs: https://platform.openai.com/docs/guides/structured-outputs\nShare this with the dev still writing regex for AI replies.\n#shorts #llm #structuredoutputs #pydantic #aiengineering",
+  "tags": [
+    "structured outputs",
+    "llm structured output",
+    "openai structured outputs",
+    "json mode vs structured outputs",
+    "json schema llm",
+    "pydantic",
+    "pydantic llm",
+    "parse llm output",
+    "llm json output",
+    "gemini structured output",
+    "claude structured outputs",
+    "ai engineering",
+    "python",
+    "openai api",
+    "structured ouputs"
+  ],
+  "playlist": "AI for Developers: LLMs, RAG & Agents",
+  "slug": "reel-structured-outputs",
+  "source_path": "/workspace/instagram/reels/reel-structured-outputs",
+  "aliases": [
+    "reel-structured-outputs"
+  ],
+  "category": "Science & Technology",
+  "made_for_kids": false,
+  "language": "English",
+  "duration_s": 55.84,
+  "resolution": "1080x1920",
+  "aspect_ratio": "9:16",
+  "has_audio": true,
+  "sha256": "4c99636f98ade0a28a15fab436479c9d69847a24a50f156c34accbe5acf12ef6",
+  "thumbnail": "cover.png",
+  "problems": [],
+  "blocked": false,
+  "extra": true,
+  "warnings": [
+    "EXTRA same-day upload requested by user 2026-10-08 (12:30 / 15:00 PKT); does not count toward the 2/day routine limit"
+  ],
+  "draft_source": "hand-written",
+  "staged_at": "2026-10-08T11:57:24"
+}

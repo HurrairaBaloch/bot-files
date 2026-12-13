@@ -1,0 +1,13 @@
+How does WiFi send a video through thin air? 📶
+
+A 2.4 GHz wave wiggles 2.4 billion times a second. Here's how:
+1. The router changes the wave's height and timing to send ones and zeros.
+2. Waves ride a channel: 2.4 GHz goes far, 5 GHz is faster.
+3. Devices take turns: listen first, then talk.
+4. A key from your WiFi password scrambles every message.
+
+Edge case: what if your neighbor's WiFi uses the same channel? Comment how you'd fix it 👇
+
+Save this for your next interview.
+
+#bytecodemedia #coding #programming #developer #softwareengineer #tech #computerscience #networking #wifi #interviewprep

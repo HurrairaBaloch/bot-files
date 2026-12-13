@@ -1,0 +1,53 @@
+{
+ "slug": "neon-java-char-plus-char",
+ "n": 48,
+ "source_path": "/workspace/instagram/reels/neon-java-char-plus-char/out",
+ "source_published": "IG 2026-10-26 10:00 PKT slot (fb-in publish due today; confirm live before upload)",
+ "title": "Why Java Prints 195 for 'a' + 'b' (char vs String)",
+ "alt_titles": [
+  "Java 'a' + 'b' = 195? char vs String Explained",
+  "Java char Is Secretly a Number ('a' + 'b' = 195)",
+  "Java Interview Trick: What Does 'a' + 'b' Print?",
+  "Java char vs String: The 195 Bug Explained"
+ ],
+ "description": "Why does Java print 195 when you add 'a' + 'b'?\nSingle quotes make a char, and a char is really a number under the hood. 'a' is 97 and 'b' is 98, so + does maths and you get 195. Java reads left to right, so 'a' + 'b' + \"c\" prints 195c.\nFix: start with a String.\nSystem.out.println(\"\" + 'a' + 'b'); // ab\nOr just use \"ab\" in double quotes.\n\nFull video: 5 Bugs AI Coding Agents Ship to Production: https://youtu.be/NS1a8GLcyao\n\nFollow ByteCode Media:\nInstagram: https://www.instagram.com/bytecodemedia/\nFacebook: https://www.facebook.com/profile.php?id=61594163806336\nSubscribe: https://www.youtube.com/@bytecodemedia?sub_confirmation=1\n\n#shorts #coding #programming #developer #softwareengineer #tech\n\nYour turn: what does 'x' + 'y' print in Java? Comment the number.\n",
+ "pinned_comment": "Your turn: what does 'x' + 'y' print in Java? Comment the number.",
+ "tags": [
+  "java char",
+  "java char vs string",
+  "java char to int",
+  "java string concatenation",
+  "java char addition",
+  "java ascii value",
+  "java tricky questions",
+  "java interview questions",
+  "java programming",
+  "learn java",
+  "java for beginners",
+  "java tutorial",
+  "coding interview",
+  "programming",
+  "software engineer"
+ ],
+ "playlist": "Interview Questions",
+ "related_video": "NS1a8GLcyao",
+ "made_for_kids": false,
+ "altered_content": "No",
+ "category": "Science & Technology",
+ "language": "English",
+ "duration_s": 50.63,
+ "resolution": "1080x1920",
+ "sha256": "71052a261798a6fda1649d16d4969951b50bb948e676f915d0d9a852b29098b2",
+ "approved_reel": {
+  "verdict": "APPROVE",
+  "score": 87,
+  "approved_sha": "71052a261798a6fda1649d16d4969951b50bb948e676f915d0d9a852b29098b2",
+  "slot": "ig_10:00 2026-10-26"
+ },
+ "thumbnail": "cover.png",
+ "hashtags": "#shorts #coding #programming #developer #softwareengineer #tech",
+ "planned_publish": "2026-10-28 15:00 PKT",
+ "staged_at": "2026-10-26T09:15:00",
+ "draft_source": "ByteCode YouTube SEO pack 2026-10-26 (awaiting tech expert APPROVE)",
+ "vidiq": "not checked this run (no browser step); verify title/tags on vidIQ search results page before upload"
+}

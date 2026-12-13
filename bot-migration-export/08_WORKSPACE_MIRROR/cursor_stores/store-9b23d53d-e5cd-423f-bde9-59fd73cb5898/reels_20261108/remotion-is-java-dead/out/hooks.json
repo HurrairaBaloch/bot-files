@@ -1,0 +1,70 @@
+{
+  "audit": "Advisory retrospective hook alternatives; rendered hook is problem-first. This is not a claim of pre-render automatic selection.",
+  "variants": [
+    {
+      "text": "Java is dead? The evidence says no.",
+      "score": 27,
+      "band": "WEAK",
+      "parts": {
+        "specificity": 40,
+        "address": 26,
+        "stakes": 22,
+        "curiosity": 24,
+        "brevity": 37
+      },
+      "rendered": true
+    },
+    {
+      "text": "Why does Java still show up in real systems?",
+      "score": 38,
+      "band": "WEAK",
+      "parts": {
+        "specificity": 40,
+        "address": 26,
+        "stakes": 22,
+        "curiosity": 59,
+        "brevity": 100
+      },
+      "rendered": false
+    },
+    {
+      "text": "Is Java obsolete, or are the memes misleading you?",
+      "score": 39,
+      "band": "WEAK",
+      "parts": {
+        "specificity": 40,
+        "address": 46,
+        "stakes": 22,
+        "curiosity": 42,
+        "brevity": 100
+      },
+      "rendered": false
+    },
+    {
+      "text": "Before you dismiss Java, check what still uses it.",
+      "score": 42,
+      "band": "WEAK",
+      "parts": {
+        "specificity": 40,
+        "address": 76,
+        "stakes": 22,
+        "curiosity": 41,
+        "brevity": 100
+      },
+      "rendered": false
+    },
+    {
+      "text": "Would you call Java dead after checking these examples?",
+      "score": 42,
+      "band": "WEAK",
+      "parts": {
+        "specificity": 40,
+        "address": 76,
+        "stakes": 22,
+        "curiosity": 42,
+        "brevity": 100
+      },
+      "rendered": false
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+[
+ {
+  "id": "hook",
+  "n": "Mira logs into the ShopLane staging box from a cafe, with no password. So SSH sent it secretly? Wrong. Nothing secret leaves her laptop. The server only gets a signature, and that is enough to let her in."
+ },
+ {
+  "id": "agenda",
+  "n": "By the end of this video, you will know three things. One: what the key pair is, and where each half lives. Two: how the server checks Mira without ever seeing her secret. Three: what SSH encrypts, and what it still cannot hide."
+ },
+ {
+  "id": "myth",
+  "n": "First, the myth. With password login, your password really does travel to the server. The SSH standard says the password sits in the packet as plain text, but the whole packet is encrypted by the transport layer. So the person next to Mira at the cafe cannot read it. But the server still receives it, and a fake server would receive it too. Key login removes that risk, because there is no shared secret to send at all."
+ },
+ {
+  "id": "keygen",
+  "n": "Mira makes her key pair once, with ssh-keygen -t ed25519. Newer versions pick Ed25519 even with no arguments. She gets two files. id_ed25519 is the private key. It stays on her laptop, locked with a passphrase. id_ed25519.pub is the public key, one short line that starts with ssh-ed25519. An Ed25519 public key is just 32 bytes, and every signature is 64 bytes. Anyone can see the public half. It can check a signature, but it can never make one."
+ },
+ {
+  "id": "authkeys",
+  "n": "Next, the server has to know her public key. Mira runs ssh-copy-id, or an admin pastes that one line into the authorized_keys file, inside the .ssh folder of her user on the staging box. One line per key. Permissions matter here. If that file, the .ssh folder, or her home folder can be written by other users, sshd refuses to use it. So keep .ssh at 700, and the file at 600. Now the server holds a lock that only her key can open."
+ },
+ {
+  "id": "challenge",
+  "n": "Now the login itself. Mira's laptop says: I am mira, and I want to use this public key. The server finds that key in authorized_keys and says, okay, prove it. So the laptop signs a message with the private key. That message includes the session identifier, a unique value for this one connection, plus her user name and the key. Only the signature travels to the server. The server checks it with the public key it already has. It matches, so she is in. The private key never moved. And because every connection has a new session identifier, a signature copied from yesterday is useless today."
+ },
+ {
+  "id": "session",
+  "n": "But where did that session identifier come from? Rewind to the first second of the connection, before any login. The laptop and the server run a key exchange, in the Diffie-Hellman style. Each side picks a random secret, and they swap only public values. Both end up with the same shared secret, and it never crossed the wire. From it they derive six keys: an IV, an encryption key and an integrity key for each direction. The hash of the exchange becomes the session identifier. The server also signs that hash with its host key, so the laptop knows it reached the real staging box. From here on, every byte is encrypted, even her user name. If SSH finally clicked for you, hit like and subscribe."
+ },
+ {
+  "id": "nothide",
+  "n": "So what can someone on the cafe Wi-Fi still see? Her laptop's IP address, the server's address, and port 22. The version banner each side sends first, like SSH-2.0-OpenSSH. And the size and timing of packets. OpenSSH now sends keystrokes at fixed intervals, with fake packets, to blur the rhythm of her typing, but traffic patterns are never fully hidden. One more trap. The first time Mira connects, ssh shows the server fingerprint and asks yes or no. If she says yes to a fake server, encryption cannot save her. Check the fingerprint once, and known_hosts remembers it."
+ },
+ {
+  "id": "agent",
+  "n": "Last piece, the passphrase. Typing it for every connection gets old, so ssh-agent keeps the unlocked key in memory. Mira runs ssh-add once, types her passphrase, and the agent signs each login for her. Add -t 1h, and the key drops out of the agent after one hour. Agent forwarding, ssh -A, lets a remote box ask her agent for signatures. The key itself still never leaves, but anyone with root on that box can use her agent while she is connected. So forward it only to machines you trust."
+ },
+ {
+  "id": "recap",
+  "n": "Quick recap. The private key stays on the laptop, locked by a passphrase. The public key sits in authorized_keys. Login is a signature over this one session, checked with the public key. The key exchange builds the session keys, and the host key proves the server. IP, port and timing stay visible. And ssh-agent signs for you, without handing out the key."
+ },
+ {
+  "id": "outro",
+  "n": "So next time ssh lets you straight in, you know the truth. No password crossed the wire, only proof. If you want the next deep dive, subscribe, so you never miss one."
+ }
+]

@@ -1,0 +1,1 @@
+End screen (last 20s: 4:16.6 to 4:36.6; end card visuals fade in at ~4:24.6). Left box "WATCH NEXT" = video 58znTaYTDqE (CPU vs GPU vs TPU vs NPU). Right box "SUBSCRIBE" = subscribe element. Boxes drawn at 120-900 x 300-800 and 1020-1800 x 300-800 (1920x1080).

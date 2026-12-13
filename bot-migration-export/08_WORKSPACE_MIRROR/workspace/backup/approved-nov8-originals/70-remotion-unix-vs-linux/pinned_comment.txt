@@ -1,0 +1,1 @@
+Unix started at Bell Labs in 1969. Linux is a 1991 kernel that is Unix-like, not certified UNIX. Android runs the Linux kernel; macOS is Darwin, not Linux. Got it? Yes or no? Linux folders explained: https://youtu.be/jYN2qNkGYO0

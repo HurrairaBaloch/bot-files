@@ -1,0 +1,8 @@
+BROKEN TypeError: can only concatenate str (not "int") to str
+BROKEN IndexError: list index out of range
+BROKEN NameError: name 'totl' is not defined
+BROKEN ValueError: invalid literal for int() with base 10: 'abc'
+FIXED  TypeError -> Age: 25
+FIXED  IndexError -> 3
+FIXED  NameError -> 10
+FIXED  ValueError -> not a number

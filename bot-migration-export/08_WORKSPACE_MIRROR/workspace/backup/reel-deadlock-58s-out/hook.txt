@@ -1,0 +1,8 @@
+TOPIC: Deadlock interview question: two threads, two locks, forever   SCORE: B4 T4 E5 S5 F5 = 23
+HOOK A [interview question + cost] spoken: "Your interviewer asks: two threads, two locks, and the app freezes forever. How do you prevent deadlock?" | screen: "DEADLOCK?" | 22/20
+HOOK B [four conditions] spoken: "Interview question for you: what four conditions cause a deadlock, and which one is easiest to break?" | screen: "4 CONDITIONS" | 18/20
+HOOK C [spot the bug] spoken: "Your interviewer asks why taking lock A then B in one place and B then A in another hangs the app. Spot the bug?" | screen: "SPOT THE BUG" | 19/20
+HOOK D [how-to] spoken: "Your interviewer asks how lock ordering stops a deadlock. What's your answer?" | screen: "WHY ORDER MATTERS" | 17/20
+HOOK E [symptom] spoken: "Interview question: your app shows zero CPU and zero progress. What is it waiting for?" | screen: "ZERO PROGRESS" | 18/20
+CHOSEN: A — reason: calendar hook_chosen=1: concrete failure (app freezes forever) + open question; keyword 'deadlock' spoken in segment 2 (~5 s)
+OPEN LOOP: how to prevent? -> wait cycle -> wrong: wait longer -> right: one global lock order (demo) -> plan B try-lock timeout

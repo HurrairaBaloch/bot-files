@@ -1,0 +1,1 @@
+Left Join vs Inner Join: 1 WHERE Line Deleted 2 Users

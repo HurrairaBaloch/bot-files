@@ -1,0 +1,19 @@
+Linux folders finally make sense: what /etc, /bin, /home and /var actually hold 🗺️
+
+Ever typed cd /settings and got "No such file or directory"? Linux just uses short names. Think of / as a city map:
+
+/bin = the tool shed (commands like ls, cp, mv)
+/etc = city hall (system settings as text files)
+/home = housing (one folder per user)
+/var = the records office (logs live in /var/log)
+/tmp = scratch paper (temporary files, don't keep stuff there)
+
+Lost on a server? Settings in /etc, errors in /var/log. Folder roles come from the Filesystem Hierarchy Standard (FHS 3.0).
+
+Send this to a friend who is new to Linux.
+
+Which folder confused you most? Comment one word 👇
+
+#coding #programming #developer #softwareengineer #tech
+
+Full deep dive on YouTube: https://youtu.be/EQ4_VQ7Ktyc

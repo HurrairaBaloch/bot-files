@@ -1,0 +1,8 @@
+You type google.com and hit enter. Five things happen in under a second.
+First: DNS lookup. The name becomes an IP address.
+Second: TCP handshake. Send SYN, get SYNACK, reply ACK.
+Third: TLS. Check the certificate, then agree on encryption keys.
+Fourth: browser sends HTTP GET. Server replies with HTML.
+Fifth: parse the HTML, fetch CSS and JavaScript, paint the page.
+Interview tip: HTTP three skips TCP. QUIC runs over UDP instead.
+Five steps, under a second. Save this for your next systems interview.

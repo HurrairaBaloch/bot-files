@@ -1,0 +1,14 @@
+SQL interview question #19: why does COUNT(*) say 5 but COUNT(email) say 3 on the same table?
+COUNT(*) counts every row, even when a column is empty. COUNT(column) counts only non-NULL values, so the 2 rows with a NULL email are skipped. Fix: count users with COUNT(*), and COUNT(*) - COUNT(email) gives the 2 missing emails.
+Code from the video (SQLite, 5 users, 2 NULL emails): COUNT(*) returns 5; COUNT(email) returns 3.
+
+Speed up slow SQL queries with an index: https://youtu.be/sdnCkl7NwlM
+
+Follow ByteCode Media:
+Instagram: https://www.instagram.com/bytecodemedia/
+Facebook: https://www.facebook.com/profile.php?id=61594163806336
+Subscribe: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+#shorts #coding #programming #developer #softwareengineer #tech
+
+One word in the comments: star or column?

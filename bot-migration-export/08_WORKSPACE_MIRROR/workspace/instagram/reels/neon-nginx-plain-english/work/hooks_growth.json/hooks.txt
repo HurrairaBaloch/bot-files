@@ -1,0 +1,21 @@
+topic: NGINX explained in plain English (reverse proxy)
+mistake: app only listens on port 3000, curl to 443 refused
+picked_formula: negative_contrast
+picked_score: 47 WEAK
+picked: Your app works on port 3000, not on your domain, but there's a catch you won't expect.
+source: custom topic variants (growth.py hooks --custom)
+
+all_variants:
+1. [specific_problem] score=44 WEAK (ok)
+   Users open your site and get connection refused, but there's a catch you won't expect.
+2. [negative_contrast] score=47 WEAK (PICKED)
+   Your app works on port 3000, not on your domain, but there's a catch you won't expect.
+3. [curiosity_gap] score=39 WEAK (FAIL)
+   Every big site hides its app behind NGINX, but there's a catch you won't expect.
+   fails: no 'you' in first 6 words
+4. [outcome_preview] score=41 WEAK (FAIL)
+   Eight lines of NGINX config put your app online, but there's a catch you won't expect.
+   fails: no 'you' in first 6 words
+5. [stakes_address] score=41 WEAK (FAIL)
+   No reverse proxy means no HTTPS for your users, but there's a catch you won't expect.
+   fails: no 'you' in first 6 words

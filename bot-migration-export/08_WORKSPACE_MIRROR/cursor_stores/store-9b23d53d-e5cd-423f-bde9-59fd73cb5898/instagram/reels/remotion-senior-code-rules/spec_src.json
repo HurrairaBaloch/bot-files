@@ -1,0 +1,254 @@
+{
+ "theme": {
+  "bg": "#F2FBF7",
+  "bgGrid": "rgba(10,90,60,0.08)",
+  "card": "#FFFFFF",
+  "ink": "#0F2A20",
+  "sub": "#456B5C",
+  "accent": "#047857",
+  "accent2": "#2563EB",
+  "line": "#A9CDBE",
+  "bad": "#DC2626",
+  "shadow": "0 10px 30px rgba(15,42,32,0.10), 0 2px 6px rgba(15,42,32,0.06)"
+ },
+ "staticCam": true,
+ "hook": {
+  "big": [
+   ""
+  ],
+  "win": {
+   "title": "",
+   "lines": []
+  },
+  "out": -5,
+  "back": 9999,
+  "shake": 9999
+ },
+ "titles": [
+  [
+   0,
+   "",
+   ""
+  ]
+ ],
+ "cam": [
+  [
+   0,
+   450,
+   500,
+   1
+  ]
+ ],
+ "nodes": [],
+ "arrows": [],
+ "fitEnd": false,
+ "topCaptions": [
+  [
+   0,
+   "Why can't anyone change your *Python*?"
+  ],
+  [
+   "@More comments",
+   "Five rules *senior devs* follow"
+  ],
+  [
+   "@One. Don't",
+   "1. *DRY*: write it once"
+  ],
+  [
+   "@Two. Keep",
+   "2. *KISS*: keep it simple"
+  ],
+  [
+   "@Three. You",
+   "3. *YAGNI*: skip the extras"
+  ],
+  [
+   "@Four. One",
+   "4. *One job* per function"
+  ],
+  [
+   "@Five. Fail",
+   "5. *Fail fast* at the door"
+  ],
+  [
+   "@Follow these",
+   "Five rules, *easy* changes"
+  ]
+ ],
+ "blocks": [
+  {
+   "type": "strike",
+   "at": 0,
+   "off": "@senior developers-0.2",
+   "wrong": "Comments",
+   "right": "Better rules",
+   "icon": "MessageSquareText",
+   "swapAt": 1.6,
+   "note": "SnackDash: 1 change, 9 files",
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "rail",
+   "at": "@senior developers",
+   "off": "@One. Don't-0.3",
+   "step": 0.45,
+   "items": [
+    {
+     "title": "DRY",
+     "sub": "write it once",
+     "icon": "Copy"
+    },
+    {
+     "title": "KISS",
+     "sub": "keep it simple",
+     "icon": "Feather"
+    },
+    {
+     "title": "YAGNI",
+     "sub": "skip the extras",
+     "icon": "Scissors"
+    },
+    {
+     "title": "One job",
+     "sub": "per function",
+     "icon": "Target"
+    },
+    {
+     "title": "Fail fast",
+     "sub": "check at the door",
+     "icon": "ShieldAlert"
+    }
+   ],
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "code",
+   "at": "@One. Don't",
+   "off": "@Two. Keep-0.3",
+   "title": "snackdash/tax.py",
+   "key": 0,
+   "swapAt": "@Write it",
+   "bad": [
+    "cart = price * 1.17",
+    "invoice = price * 1.17",
+    "refund = price * 1.17",
+    "# 3 copies, 3 bugs"
+   ],
+   "good": [
+    "TAX = 1.17",
+    "cart = price * TAX",
+    "invoice = price * TAX",
+    "refund = price * TAX"
+   ],
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "code",
+   "at": "@Two. Keep",
+   "off": "@Three. You-0.3",
+   "title": "snackdash/fee.py",
+   "key": 1,
+   "swapAt": "@nobody can read",
+   "bad": [
+    "def fee(km, pro):",
+    "  return (2 if pro else 4) \\",
+    "    if km > 5 else \\",
+    "    (0 if pro else 1)"
+   ],
+   "good": [
+    "def fee(km, pro):",
+    "  if km <= 5:",
+    "    return 0 if pro else 1",
+    "  return 2 if pro else 4"
+   ],
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "code",
+   "at": "@Three. You",
+   "off": "@Four. One-0.3",
+   "title": "snackdash/pay.py",
+   "key": 0,
+   "swapAt": "@plugin system",
+   "bad": [
+    "class PluginLoader:",
+    "  def scan(self): ...",
+    "  def register(self): ...",
+    "def pay(card): ..."
+   ],
+   "good": [
+    "def pay(card):",
+    "  return gateway.charge(card)",
+    "",
+    "# add plugins when needed"
+   ],
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "code",
+   "at": "@Four. One",
+   "off": "@Five. Fail-0.3",
+   "title": "snackdash/orders.py",
+   "key": 2,
+   "swapAt": "@Split the",
+   "bad": [
+    "def save_order(o):",
+    "  db.insert(o)",
+    "  mail.send(o.user)",
+    "  log.write(o)"
+   ],
+   "good": [
+    "def save_order(o):",
+    "  db.insert(o)",
+    "notify(o)  # own job",
+    "audit(o)   # own job"
+   ],
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "code",
+   "at": "@Five. Fail",
+   "off": "@Follow these-0.3",
+   "title": "snackdash/ship.py",
+   "key": 1,
+   "swapAt": "@at the door",
+   "bad": [
+    "def ship(order):",
+    "  addr = order.addr",
+    "  label = make(addr)",
+    "  # crashes 3 calls later"
+   ],
+   "good": [
+    "def ship(order):",
+    "  if not order.addr:",
+    "    raise ValueError(\"addr\")",
+    "  label = make(order.addr)"
+   ],
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "checklist",
+   "at": "@Follow these",
+   "off": 9999,
+   "step": 0.4,
+   "items": [
+    "DRY",
+    "KISS",
+    "YAGNI",
+    "One job",
+    "Fail fast"
+   ],
+   "counterLabel": "RULES",
+   "top": 515,
+   "height": 950
+  }
+ ]
+}

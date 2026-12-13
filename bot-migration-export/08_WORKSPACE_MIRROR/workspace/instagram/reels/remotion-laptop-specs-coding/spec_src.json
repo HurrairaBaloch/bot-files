@@ -1,0 +1,210 @@
+{
+ "themeId": "hardware-copper",
+ "date": "2026-11-02",
+ "staticCam": true,
+ "hook": {
+  "big": [
+   ""
+  ],
+  "win": {
+   "title": "",
+   "lines": []
+  },
+  "out": -5,
+  "back": 9999,
+  "shake": 9999
+ },
+ "titles": [
+  [
+   0,
+   "",
+   ""
+  ]
+ ],
+ "cam": [
+  [
+   0,
+   450,
+   500,
+   1
+  ]
+ ],
+ "nodes": [],
+ "arrows": [],
+ "fitEnd": false,
+ "topCaptions": [
+  [
+   0,
+   "Why does your *laptop freeze*?"
+  ],
+  [
+   "@No. Three",
+   "*3 specs* matter first"
+  ],
+  [
+   "@RAM first",
+   "RAM: *8 GB* minimum"
+  ],
+  [
+   "@Storage next",
+   "Storage: get an *SSD*"
+  ],
+  [
+   "@For the",
+   "CPU: *4+ cores*, 64 bit"
+  ],
+  [
+   "@So here's",
+   "Pick: *8 GB* or *16 GB*"
+  ],
+  [
+   "@So remember",
+   "RAM, SSD, cores. *1 or 2?*"
+  ]
+ ],
+ "blocks": [
+  {
+   "type": "strike",
+   "tpl": "stamp",
+   "at": -0.6,
+   "ask": "Coding laptop freezing?",
+   "wrong": "Pricier = faster",
+   "right": "Check 3 specs",
+   "swapAt": "@Was it",
+   "note": "RAM \u00b7 SSD \u00b7 CPU",
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "checklist",
+   "at": "@No. Three",
+   "step": 0.9,
+   "items": [
+    "RAM",
+    "Storage (SSD)",
+    "Processor"
+   ],
+   "counterLabel": "SPECS",
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "table",
+   "at": "@So here's",
+   "cols": [
+    "Type",
+    "RAM",
+    "For"
+   ],
+   "rows": [
+    [
+     "1",
+     "8 GB",
+     "Web, Python"
+    ],
+    [
+     "2",
+     "16 GB",
+     "Apps, emulators"
+    ]
+   ],
+   "key": 1,
+   "keyAt": 4.2,
+   "top": 515,
+   "height": 950,
+   "rowAt": [
+    2.16,
+    6.16
+   ],
+   "key2": 2,
+   "key2At": 8.0
+  },
+  {
+   "type": "equation",
+   "at": "@So remember",
+   "a": "RAM + SSD",
+   "b": "Cores",
+   "result": "Type 1 or 2?",
+   "aIcon": "MemoryStick",
+   "bIcon": "Cpu",
+   "rIcon": "Laptop",
+   "revealAt": "@Are you",
+   "top": 515,
+   "height": 950,
+   "bigR": true,
+   "pulse": 1.2
+  }
+ ],
+ "motions": [
+  {
+   "type": "ramfill",
+   "at": "@RAM first",
+   "cap": 8,
+   "cap2": 16,
+   "capAt": 5.9,
+   "label": "RAM in use",
+   "apps": [
+    {
+     "name": "IDE",
+     "gb": 2,
+     "at": 0.6
+    },
+    {
+     "name": "Browser",
+     "gb": 3,
+     "at": 1.6
+    },
+    {
+     "name": "Build",
+     "gb": 2,
+     "at": 2.6
+    },
+    {
+     "name": "Emulator",
+     "gb": 3,
+     "at": 4.4
+    },
+    {
+     "name": "Docker",
+     "gb": 2,
+     "at": 8.0
+    }
+   ],
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "race",
+   "at": "@Storage next",
+   "label": "Open a project",
+   "startAt": 0.4,
+   "lanes": [
+    {
+     "name": "SSD",
+     "secs": 0.9,
+     "c": "accent"
+    },
+    {
+     "name": "HDD",
+     "secs": 4.5,
+     "c": "accent2"
+    }
+   ],
+   "note": "32 GB free for one tool",
+   "noteAt": 3.98,
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "cores",
+   "at": "@For the",
+   "n": 4,
+   "step": 1.0,
+   "startAt": 0.4,
+   "label": "cores",
+   "sub": "64-bit, quad-core or better",
+   "top": 515,
+   "height": 950
+  }
+ ]
+}

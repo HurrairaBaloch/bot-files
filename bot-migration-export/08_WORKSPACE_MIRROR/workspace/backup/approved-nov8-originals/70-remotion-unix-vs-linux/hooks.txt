@@ -1,0 +1,6 @@
+5 scored hook variants (score /100: problem-first, concrete output at 0s, <=10 words, curiosity, beginner-relatable)
+1. [number reveal] "Linux is just free Unix, right?" + frame0 count-up 1969→1991 "LINUX KERNEL SHIPS" — 92  <- PICKED (6-word first sentence, number reveal, no struck card)
+2. [split compare] "Unix and Linux: same family or not?" — 80
+3. [curiosity gap] "Why do Unix and Linux feel the same?" — 76
+4. [guess-the-output] "Guess: is macOS Linux? Check uname -s." — 74
+5. [title-only] "Unix vs Linux explained." — 48 (no broken idea on frame 0)

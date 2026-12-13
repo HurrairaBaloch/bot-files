@@ -1,0 +1,18 @@
+Chapters, so you can jump straight to the part you care about:
+
+0:00 Seven numbered pieces
+0:12 The whole machine in one picture
+0:34 You press Enter, and nothing is waiting
+1:10 Your words get chopped into tokens
+2:55 Tokens turn into numbers with meaning
+4:05 Every word looks at the others
+5:27 The surprise: one list of probabilities
+6:07 Pick one word, then loop again
+6:47 Why it forgets your mom's name
+7:42 Same prompt, different birthday message
+8:38 Where the guesses come from
+9:21 Teaching a text continuer some manners
+10:03 Why it confidently makes things up
+11:02 Connecting the dots
+
+Which part surprised you most: tokens, the loop, or why it makes things up?

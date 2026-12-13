@@ -1,0 +1,11 @@
+video | mean bbox height of non-bg content inside y285-1635 (% of safe height) | mean ink % of safe area
+cxb_NTTiQPWZyGo | 51% | 25.7%
+cxb_RHZZKfprsdk | 64% | 16.0%
+cxb_exnQoXafISc | 34% | 10.5%
+cxb_igSntN7qHBs | 68% | 15.7%
+cxb_o6jMTKO23KM | 61% | 22.2%
+ig_DfUdU6fset_ | 82% | 11.5%
+ig_DfaMjLtzbO7 | 98% | 70.7%
+ig_DfbpMf_KPQv | 62% | 9.0%
+ours72 | 90% | 13.0%
+ours73 | 92% | 21.7%

@@ -1,0 +1,438 @@
+{
+ "title": "Reasoning tokens: what thinking mode really costs you",
+ "topic": "Reasoning / thinking tokens: what 'thinking' costs you",
+ "style": "infographic",
+ "platform": "instagram",
+ "slot": "2026-10-12 ig_10:00 (LATE)",
+ "palette": "ai",
+ "hook_spoken": "You turn on thinking mode, and your AI bill climbs while the answer looks the same. What are you paying for?",
+ "hook_options": [
+  "You turn on thinking mode, and your AI bill climbs while the answer looks the same. What are you paying for?",
+  "Your AI takes ages to answer a simple question. Where did that time, and money, go?",
+  "You set reasoning effort to high for every request. Do your simple tasks really need it?",
+  "Your API bill shows output tokens you never saw in the reply. Where did they come from?",
+  "You pay for words your AI never shows you. How many is it writing behind the scenes?"
+ ],
+ "onscreen_hook": "HIDDEN TOKENS Short reply, big invoice",
+ "search_phrase": "reasoning tokens",
+ "cover_title": "THE HIDDEN INVOICE",
+ "cover_kicker": "",
+ "cover": {
+  "nodes": [
+   {
+    "icon": "user",
+    "col": "cyan"
+   },
+   {
+    "icon": "brain",
+    "col": "violet",
+    "fail": "overload"
+   },
+   {
+    "icon": "card",
+    "col": "amber"
+   }
+  ],
+  "fix_icon": "router"
+ },
+ "caption": {
+  "line1": "Reasoning tokens explained: what LLM thinking mode really costs you",
+  "cta": "Share this with whoever pays your team's AI bill.",
+  "hashtags": [
+   "#programming",
+   "#webdeveloper",
+   "#softwaredeveloper",
+   "#100daysofcode",
+   "#coder"
+  ]
+ },
+ "alt_text": "Animated diagram: a simple question goes to a model with high reasoning effort; hidden reasoning tokens are billed as output tokens (red). A usage check shows 1186 output tokens, 1024 of them reasoning, 162 visible. The fix in green routes easy prompts to low effort and hard ones to high effort, and watches reasoning tokens in usage.",
+ "loop_line": "Low effort for simple tasks, high for hard ones. Now look at that bill again.",
+ "sources": [
+  "OpenAI reasoning guide (developers.openai.com/api/docs/guides/reasoning, checked 2026-10-12): reasoning tokens are not visible but occupy context and are billed as output tokens; usage example output_tokens 1186, output_tokens_details.reasoning_tokens 1024; reasoning.effort controls reasoning; max_output_tokens caps reasoning + visible output.",
+  "OpenAI Help 'Understanding and counting tokens': reasoning tokens count toward output usage and are billed as output tokens.",
+  "Code card run and asserted: assets/usage_setup.py + shown lines -> '1186 1024 162'."
+ ],
+ "scenes": [
+  {
+   "narration": "You turn on thinking mode, and your AI bill climbs while the answer looks the same. What are you paying for?",
+   "ig": {
+    "kind": "diagram",
+    "state": "bad",
+    "tag": "HIDDEN TOKENS",
+    "head": "Short reply, big invoice",
+    "head_size": 64,
+    "nodes": [
+     {
+      "id": "u",
+      "icon": "user",
+      "x": 200,
+      "y": 640,
+      "label": "You",
+      "col": "cyan"
+     },
+     {
+      "id": "m",
+      "icon": "brain",
+      "x": 540,
+      "y": 640,
+      "label": "Thinking: high",
+      "col": "violet",
+      "cue": "thinking mode"
+     },
+     {
+      "id": "a",
+      "icon": "doc",
+      "x": 880,
+      "y": 640,
+      "label": "Same answer",
+      "col": "blue",
+      "cue": "answer"
+     },
+     {
+      "id": "b",
+      "icon": "card",
+      "x": 540,
+      "y": 1030,
+      "label": "Your AI bill",
+      "col": "amber",
+      "lab": "right",
+      "cue": "bill"
+     }
+    ],
+    "edges": [
+     {
+      "a": "u",
+      "b": "m",
+      "flow": 1,
+      "col": "cyan"
+     },
+     {
+      "a": "m",
+      "b": "a",
+      "flow": 1,
+      "col": "blue"
+     },
+     {
+      "a": "m",
+      "b": "b",
+      "flow": 0,
+      "col": "red",
+      "burst": "climbs"
+     }
+    ],
+    "events": [
+     {
+      "type": "chip",
+      "x": 540,
+      "y": 480,
+      "text": "effort: high",
+      "col": "amber",
+      "cue": "turn on",
+      "mono": true
+     },
+     {
+      "type": "fail",
+      "node": "b",
+      "style": "overload",
+      "cue": "climbs"
+     },
+     {
+      "type": "stamp",
+      "x": 620,
+      "y": 1230,
+      "text": "PAYING FOR?",
+      "cue": "paying"
+     }
+    ]
+   }
+  },
+  {
+   "narration": "The mistake: high reasoning effort on every single request.",
+   "ig": {
+    "kind": "card",
+    "n": 1,
+    "of": 2,
+    "kicker": "THE WRONG WAY",
+    "head": "High effort everywhere",
+    "sub": "hidden thoughts, billed as output",
+    "icon": "warning",
+    "col": "red",
+    "grad": "fire"
+   }
+  },
+  {
+   "narration": "Reasoning models think before they answer. Those thinking tokens never appear in the reply, but they are billed as output tokens. In this docs example, only one hundred sixty two tokens were the answer you read.",
+   "ig": {
+    "kind": "diagram",
+    "state": "bad",
+    "tag": "01 · THE WRONG WAY",
+    "head": "Tokens you never see",
+    "nodes": [
+     {
+      "id": "q",
+      "icon": "user",
+      "x": 200,
+      "y": 600,
+      "label": "Simple question",
+      "col": "cyan",
+      "cue": "Reasoning models"
+     },
+     {
+      "id": "r",
+      "icon": "brain",
+      "x": 540,
+      "y": 600,
+      "label": "Reasoning",
+      "sub": "hidden",
+      "col": "violet",
+      "cue": "think"
+     },
+     {
+      "id": "v",
+      "icon": "doc",
+      "x": 880,
+      "y": 600,
+      "label": "Visible reply",
+      "col": "blue",
+      "cue": "reply"
+     }
+    ],
+    "edges": [
+     {
+      "a": "q",
+      "b": "r",
+      "flow": 1,
+      "col": "cyan"
+     },
+     {
+      "a": "r",
+      "b": "v",
+      "flow": 0,
+      "col": "red",
+      "packet": "token",
+      "cue": "never appear",
+      "seq": [
+       [
+        "never appear",
+        0.8,
+        "red"
+       ]
+      ]
+     }
+    ],
+    "events": [
+     {
+      "type": "chip",
+      "x": 540,
+      "y": 470,
+      "text": "billed as output",
+      "col": "red",
+      "cue": "Those thinking"
+     },
+     {
+      "type": "xmark",
+      "node": "r",
+      "cue": "never appear"
+     },
+     {
+      "type": "fail",
+      "node": "r",
+      "style": "overload",
+      "cue": "billed"
+     },
+     {
+      "type": "code",
+      "y": 860,
+      "title": "usage.py",
+      "lines": [
+       "out = usage[\"output_tokens\"]",
+       "u = usage[\"output_tokens_details\"]",
+       "hid = u[\"reasoning_tokens\"]",
+       "print(out, hid, out - hid)"
+      ],
+      "output": [
+       "1186 1024 162"
+      ],
+      "cue": "docs example",
+      "out_cue": "one hundred",
+      "check": {
+       "lang": "python",
+       "setup": "assets/usage_setup.py"
+      }
+     },
+     {
+      "type": "stamp",
+      "x": 640,
+      "y": 1240,
+      "text": "1024 HIDDEN",
+      "cue": "you read"
+     }
+    ]
+   }
+  },
+  {
+   "narration": "The fix: route each request by how hard it is.",
+   "ig": {
+    "kind": "card",
+    "n": 2,
+    "of": 2,
+    "kicker": "THE FIX",
+    "head": "Route by difficulty",
+    "sub": "think hard only where it pays",
+    "icon": "router",
+    "col": "green",
+    "grad": "fresh"
+   }
+  },
+  {
+   "narration": "Simple prompts get low effort, or no thinking at all. Hard problems get high effort. Then cap output tokens, and watch reasoning tokens in your usage logs.",
+   "ig": {
+    "kind": "diagram",
+    "state": "good",
+    "tag": "02 · THE FIX",
+    "head": "Effort that fits the task",
+    "nodes": [
+     {
+      "id": "rt",
+      "icon": "router",
+      "x": 540,
+      "y": 580,
+      "label": "Router",
+      "col": "green",
+      "lab": "right"
+     },
+     {
+      "id": "lo",
+      "icon": "token",
+      "x": 250,
+      "y": 880,
+      "label": "Easy: low",
+      "sub": "few hidden tokens",
+      "col": "cyan",
+      "cue": "Simple prompts"
+     },
+     {
+      "id": "hi",
+      "icon": "brain",
+      "x": 830,
+      "y": 880,
+      "label": "Hard: high",
+      "sub": "thinking pays off",
+      "col": "violet",
+      "cue": "Hard problems"
+     },
+     {
+      "id": "ch",
+      "icon": "chart",
+      "x": 540,
+      "y": 1150,
+      "label": "Usage logs",
+      "sub": "reasoning_tokens",
+      "col": "amber",
+      "lab": "right",
+      "cue": "watch"
+     }
+    ],
+    "edges": [
+     {
+      "a": "rt",
+      "b": "lo",
+      "flow": 1,
+      "col": "green"
+     },
+     {
+      "a": "rt",
+      "b": "hi",
+      "flow": 1,
+      "col": "green"
+     },
+     {
+      "a": "lo",
+      "b": "ch",
+      "flow": 0,
+      "col": "green",
+      "cue": "watch"
+     },
+     {
+      "a": "hi",
+      "b": "ch",
+      "flow": 0,
+      "col": "green",
+      "cue": "watch"
+     }
+    ],
+    "events": [
+     {
+      "type": "check",
+      "node": "lo",
+      "cue": "low effort"
+     },
+     {
+      "type": "check",
+      "node": "hi",
+      "cue": "high effort"
+     },
+     {
+      "type": "chip",
+      "x": 540,
+      "y": 450,
+      "text": "max_output_tokens",
+      "col": "green",
+      "cue": "cap",
+      "mono": true
+     },
+     {
+      "type": "check",
+      "node": "ch",
+      "cue": "usage logs"
+     },
+     {
+      "type": "check",
+      "node": "rt",
+      "cue": "no thinking"
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Cheat sheet: route by difficulty, read your reasoning tokens, and set an output cap. Low effort for simple tasks, high for hard ones. Now look at that bill again.",
+   "ig": {
+    "kind": "recap",
+    "head": "Thinking tokens in one page",
+    "sub": "pay for thought only where it helps",
+    "items": [
+     {
+      "n": 1,
+      "bad": "High effort everywhere",
+      "fix": "Route by difficulty",
+      "icon": "router",
+      "col": "green",
+      "cue": "route"
+     },
+     {
+      "n": 2,
+      "bad": "Hidden tokens ignored",
+      "fix": "Read reasoning_tokens",
+      "icon": "chart",
+      "col": "amber",
+      "cue": "read"
+     },
+     {
+      "n": 3,
+      "bad": "No output cap",
+      "fix": "Set max_output_tokens",
+      "icon": "gear",
+      "col": "violet",
+      "cue": "cap"
+     }
+    ],
+    "foot": {
+     "text": "1186 output · 162 visible",
+     "col": "cyan",
+     "cue": "Low effort"
+    }
+   }
+  }
+ ]
+}

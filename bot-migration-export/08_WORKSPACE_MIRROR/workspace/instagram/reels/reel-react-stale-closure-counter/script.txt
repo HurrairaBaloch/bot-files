@@ -1,0 +1,6 @@
+This React counter should go up every second. It gets stuck at one.
+Here's the trap. Empty dependency array. An interval that reads count. It stays at one.
+Why? The effect closed over count. It was zero on mount. Every tick writes one. Stuck.
+Fix it. Use a functional update. Add cleanup with clearInterval. Now it counts up.
+Rule: never read state inside an interval. Use functional setState. Cleanup. Asked in interviews.
+Send this to a React friend before their next interview. Follow bytecodemedia.

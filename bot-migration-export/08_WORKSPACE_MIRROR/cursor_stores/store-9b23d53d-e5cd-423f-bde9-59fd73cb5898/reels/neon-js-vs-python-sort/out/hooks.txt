@@ -1,0 +1,6 @@
+5 scored hook variants (score /100: problem-first, concrete output at 0s, <=10 words, curiosity)
+1. [specific problem callout] "JavaScript sorts one, ten, two as one, ten, two." + frame0 split windows node [1, 10, 2] vs python3 [1, 2, 10] — 90  <- PICKED (9 words)
+2. [negative contrast] "Same list, two languages, two different answers." — 78 (no tech named in speech)
+3. [curiosity gap] "JavaScript thinks 10 comes before 2." — 82
+4. [outcome preview] "One tiny function fixes JavaScript's sort." — 64 (no broken output)
+5. [question] "Python or JavaScript: which sorts numbers right?" — 58 (which-one framing; 2026-10-20 rule)

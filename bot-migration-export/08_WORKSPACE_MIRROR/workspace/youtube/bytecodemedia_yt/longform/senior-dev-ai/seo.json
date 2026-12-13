@@ -1,0 +1,148 @@
+{
+  "title": "How Senior Developers Use AI in 2026: 7 Rules",
+  "title_chars": 45,
+  "title_alternates_kept": [
+    "How to Use AI for Coding Like a Senior Dev (7 Rules)",
+    "AI Coding Best Practices: 7 Rules From Senior Devs"
+  ],
+  "titles_considered": [
+    "How Senior Developers Use AI in 2026: 7 Rules",
+    "7 Rules Senior Developers Follow When Coding With AI",
+    "AI Coding Best Practices: 7 Rules From Senior Devs",
+    "How Senior Devs Actually Use AI (7 Rules, Real Code)",
+    "Senior Developer AI Workflow: 7 Rules for 2026",
+    "Stop Using AI Like a Junior: 7 Senior Dev Rules",
+    "How to Use AI for Coding Like a Senior Dev (7 Rules)",
+    "7 AI Coding Rules Senior Developers Never Break",
+    "AI Wrote This Bug: 7 Rules Senior Developers Use",
+    "Senior Developers vs AI Code: 7 Rules (2026)"
+  ],
+  "target_queries": [
+    "how senior developers use ai",
+    "ai coding best practices",
+    "how to use ai for coding"
+  ],
+  "description": "How senior developers use AI for coding in 2026: 7 rules with real code. Review AI drafts, write tests first, never paste secrets.\nAI coding best practices for Python devs: better prompts, pytest, redacting logs, reading legacy code, and checking the docs.\nResource (OWASP LLM02, sensitive data in prompts): https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/blob/main/2_0_vulns/LLM02_SensitiveInformationDisclosure.md\n\nChapters:\n00:00 The AI bug that skips page 1\n00:28 Rule 1: Review AI code like a PR\n01:09 Rule 2: Context, not wishes\n01:52 Rule 3: Tests before code\n02:27 Rule 4: No secrets in prompts\n03:11 Rule 5: Let AI read legacy code\n03:49 Rule 6: Verify with tools, not vibes\n04:49 Rule 7: When to skip AI\n05:13 Recap: all 7 rules\n05:25 Which rule do you break?\n\nWhat's covered: how to use AI for coding the way senior developers do. Reviewing an AI-written pagination bug, junior vs senior prompts, tests-first with pytest, redacting API keys and emails before you paste, using AI to explain legacy code, catching an invented requests argument, the real urllib3 Retry fix, package hallucinations (slopsquatting), and when not to use AI at all.\nWho it's for: junior and mid-level developers who already use ChatGPT, Claude, Copilot or Cursor and want fewer AI bugs in production. Examples are Python, but the rules apply to any stack.\n\nSources:\nPackage hallucinations study (USENIX Security 2025): https://arxiv.org/abs/2406.10279\nurllib3 Retry: https://urllib3.readthedocs.io/en/stable/reference/urllib3.util.html\nrequests adapters: https://requests.readthedocs.io/en/latest/user/advanced/#transport-adapters\n\nWhich rule do you break the most? Comment the number (1-7).\n\n#AI #programming #python #softwareengineering #coding",
+  "tags": [
+    "how senior developers use ai",
+    "ai coding best practices",
+    "how to use ai for coding",
+    "ai for developers",
+    "senior developer",
+    "ai coding assistant",
+    "prompt engineering for developers",
+    "code review",
+    "pytest",
+    "python",
+    "LLM security",
+    "OWASP LLM top 10",
+    "slopsquatting",
+    "AI generated code",
+    "ByteCode Media"
+  ],
+  "tags_char_count": 270,
+  "hashtags": [
+    "#AI",
+    "#programming",
+    "#python",
+    "#softwareengineering",
+    "#coding"
+  ],
+  "chapters": [
+    {
+      "timestamp": "00:00",
+      "title": "The AI bug that skips page 1",
+      "seconds": 0.0,
+      "length_s": 28.4
+    },
+    {
+      "timestamp": "00:28",
+      "title": "Rule 1: Review AI code like a PR",
+      "seconds": 28.39,
+      "length_s": 40.7
+    },
+    {
+      "timestamp": "01:09",
+      "title": "Rule 2: Context, not wishes",
+      "seconds": 69.12,
+      "length_s": 43.3
+    },
+    {
+      "timestamp": "01:52",
+      "title": "Rule 3: Tests before code",
+      "seconds": 112.42,
+      "length_s": 34.7
+    },
+    {
+      "timestamp": "02:27",
+      "title": "Rule 4: No secrets in prompts",
+      "seconds": 147.12,
+      "length_s": 44.9
+    },
+    {
+      "timestamp": "03:11",
+      "title": "Rule 5: Let AI read legacy code",
+      "seconds": 191.99,
+      "length_s": 37.0
+    },
+    {
+      "timestamp": "03:49",
+      "title": "Rule 6: Verify with tools, not vibes",
+      "seconds": 229.01,
+      "length_s": 60.3
+    },
+    {
+      "timestamp": "04:49",
+      "title": "Rule 7: When to skip AI",
+      "seconds": 289.29,
+      "length_s": 23.8
+    },
+    {
+      "timestamp": "05:13",
+      "title": "Recap: all 7 rules",
+      "seconds": 313.08,
+      "length_s": 12.7
+    },
+    {
+      "timestamp": "05:25",
+      "title": "Which rule do you break?",
+      "seconds": 325.78,
+      "length_s": 17.4
+    }
+  ],
+  "cta": "Which rule do you break the most? Comment the number (1-7).",
+  "pinned_comment": "Quick check: the AI draft used start = page * size. What's the one-line fix so page 1 starts at id 1? (Answer at 00:32.) And which of the 7 rules do you break most? Reply with the number.",
+  "thumbnails": {
+    "A": {
+      "file": "thumbnail_A.png",
+      "text": "YOU'RE USING AI WRONG",
+      "visual": "shocked man, hands on head (Pexels 13581712, JJY Media) + laptop with circled off-by-one bug + red X",
+      "note": "recommended first"
+    },
+    "B": {
+      "file": "thumbnail_B.png",
+      "text": "AI WROTE THIS BUG",
+      "visual": "shocked man at monitor (Pexels 5621971, Gustavo Fring) + laptop with circled bug, red X, arrow",
+      "note": "A/B test alternate"
+    },
+    "dark_backups": [
+      "thumbnail_A_dark.png",
+      "thumbnail_B_dark.png"
+    ]
+  },
+  "end_screen": {
+    "from": "05:25",
+    "to": "05:43",
+    "layout": "right-side 'WATCH NEXT' frame (x 1150-1830, y 230-612 on 1920x1080) for a video element (suggest the Jev AI explainer); subscribe element fits bottom-right"
+  },
+  "playlist": "AI for Developers: LLMs, RAG & Agents",
+  "category": "Science & Technology",
+  "language": "English",
+  "made_for_kids": false,
+  "altered_synthetic_content": false,
+  "shorts_to_cut": [
+    "Hook + rule 3 payoff (00:00-00:15 + pytest fail/pass)",
+    "Rule 2 junior vs senior prompt",
+    "Rule 6 invented 'retries' argument + real fix"
+  ]
+}

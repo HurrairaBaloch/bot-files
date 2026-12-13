@@ -1,0 +1,165 @@
+{
+  "formatId": "quiz",
+  "themeId": "db-green",
+  "date": "2026-11-09",
+  "staticCam": true,
+  "hook": {
+    "big": [
+      ""
+    ],
+    "win": {
+      "title": "",
+      "lines": []
+    },
+    "out": -5,
+    "back": 9999,
+    "shake": 9999
+  },
+  "titles": [
+    [
+      0,
+      "",
+      ""
+    ]
+  ],
+  "cam": [
+    [
+      0,
+      450,
+      500,
+      1
+    ]
+  ],
+  "nodes": [],
+  "arrows": [],
+  "fitEnd": false,
+  "topCaptions": [
+    [
+      0,
+      "Which format *streams* rows?"
+    ],
+    [
+      "@A giant",
+      "Whole *array* must load"
+    ],
+    [
+      "@JSONL,",
+      "One object *per* line"
+    ],
+    [
+      "@You can",
+      "Stream, append, *skip* bad"
+    ],
+    [
+      "@That is",
+      "AI datasets often use *JSONL*"
+    ]
+  ],
+  "blocks": [
+    {
+      "type": "quiz",
+      "at": -0.5,
+      "kicker": "GUESS  \u00b7  BEFORE IT ANSWERS",
+      "promptLabel": "AI fine-tune datasets",
+      "cmd": "train.jsonl   vs   train.json",
+      "question": [],
+      "options": [
+        {
+          "letter": "A",
+          "title": "One big JSON array",
+          "sub": "[ {...}, {...}, ... ]",
+          "tone": "a"
+        },
+        {
+          "letter": "B",
+          "title": "JSONL / NDJSON",
+          "sub": "one object per line",
+          "tone": "b"
+        }
+      ],
+      "revealAt": "@JSONL,",
+      "correct": "B",
+      "holdHint": "Pick one before it answers.",
+      "revealHint": "B \u2014 one object per line.",
+      "top": 470,
+      "height": 1140
+    },
+    {
+      "type": "checklist",
+      "at": "@skip a bad",
+      "items": [
+        "One JSON object per line",
+        "Stream without full load",
+        "Append new rows safely",
+        "Bad line does not break file"
+      ],
+      "step": 1.55,
+      "counterLabel": "JSONL wins",
+      "top": 515,
+      "height": 1000,
+      "start": 0.3
+    },
+    {
+      "type": "termfull",
+      "at": "@You can",
+      "title": "train.jsonl \u2014 stream records",
+      "prompt": "$ ",
+      "cmd": "cat train.jsonl",
+      "prefill": false,
+      "cps": 28,
+      "lines": [
+        {
+          "at": 0.7,
+          "left": "{\"prompt\":\"Hi\"}",
+          "tone": "green"
+        },
+        {
+          "at": 1.1,
+          "left": "{\"prompt\":\"Bye\"}",
+          "tone": "green"
+        },
+        {
+          "at": 1.5,
+          "left": "{\"prompt\":\"Next\"}",
+          "tone": "green"
+        }
+      ],
+      "top": 515,
+      "height": 950
+    }
+  ],
+  "motions": [
+    {
+      "type": "typing",
+      "at": "@puts one",
+      "title": "datasets/train.jsonl",
+      "prompt": "$ ",
+      "cmd": "head -n 2 train.jsonl",
+      "out": [
+        "{\"prompt\":\"Hi\"}",
+        "{\"prompt\":\"Bye\"}"
+      ],
+      "cps": 14,
+      "startAt": 0.15,
+      "top": 515,
+      "height": 950
+    },
+    {
+      "type": "springwords",
+      "at": "@Array or",
+      "words": [
+        "Array",
+        "or",
+        "JSONL?"
+      ],
+      "accent": [
+        2
+      ],
+      "step": 0.45,
+      "sub": "comment your pick",
+      "top": 515,
+      "height": 900,
+      "size": 100
+    }
+  ]
+}

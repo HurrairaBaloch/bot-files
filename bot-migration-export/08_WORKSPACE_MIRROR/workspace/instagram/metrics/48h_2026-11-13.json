@@ -1,0 +1,5 @@
+{"review_date":"2026-11-15","reels":[
+{"platform":"facebook","date":"2026-11-13","topic":"write-ahead-log","url":"https://www.facebook.com/reel/1070954335986012/","views":210,"reach":null,"views_3s":23,"hold_3s_pct":11.0,"avg_watch_s":2.0,"total_watch_time_raw":419681,"median_views_ref":73.5,"x_median":2.86,"crosspost_candidate":true,"note":"strong views but weak 3s hold/avg watch: hook/cover pulls clicks, first 3s loses people"},
+{"platform":"instagram","date":"2026-11-13","topic":"lru-cache","url":"https://www.instagram.com/bytecodemedia/reel/Dfq1I6EusXO/","views":331,"median_views_ref":134,"x_median":2.47,"crosspost_candidate":true,"note":"IG grid only; completion/sends/saves unavailable without playing"}],
+"crosspost_status_change":"none (no cross-posts in last 1-3 days)",
+"notes":"Medians reused from Nov 14 review. IG Nov 14 merkle 183, Nov 15 hyperloglog 157 (fresh)."}

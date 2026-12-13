@@ -1,0 +1,35 @@
+1
+00:00:00,000 --> 00:00:05,260
+Your Java ID check passed tests, then failed at 128. Why?
+
+2
+00:00:05,730 --> 00:00:10,490
+Run it: 127 prints true. 128 prints false.
+
+3
+00:00:11,300 --> 00:00:19,820
+Like a hotel that keeps small rooms ready. Ask twice, same room. Ask for 128, a new room each time.
+
+4
+00:00:20,570 --> 00:00:25,990
+Integer is an object. Double equals asks: same object? Not same value.
+
+5
+00:00:26,860 --> 00:00:34,380
+Java caches Integers up to 127, so 128 makes two new objects: false.
+
+6
+00:00:35,250 --> 00:00:40,430
+The fix: dot equals compares values. Now 128 prints true.
+
+7
+00:00:41,190 --> 00:00:45,210
+Double equals checks the object. Dot equals checks the value.
+
+8
+00:00:45,990 --> 00:00:50,170
+Send this to a Java dev. One word: equals, or double equals?
+
+9
+00:00:51,040 --> 00:00:53,440
+Still comparing Integers with double equals?

@@ -1,0 +1,14 @@
+Your interviewer asks: two threads, two locks, and the app freezes forever.
+How do you prevent deadlock?
+Thread one holds lock X, and waits for lock Y.
+Thread two holds lock Y, and waits for lock X.
+Neither one lets go. That wait cycle is a deadlock.
+The common wrong answer: just wait longer, or add another lock.
+Waiting longer changes nothing. The cycle never breaks.
+The right answer: one global lock order. Always X, then Y.
+Run it in Python. Crossed order: still stuck after two seconds.
+Give both threads the same order, and both finish.
+Can't fix the order? Acquire with a timeout, then back off and retry.
+Recap: crossed order freezes. One global order finishes.
+Comment how you would answer it.
+Same lock order every time. How would you answer?

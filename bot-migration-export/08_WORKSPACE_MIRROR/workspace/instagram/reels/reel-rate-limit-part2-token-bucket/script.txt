@@ -1,0 +1,9 @@
+Token bucket — here's what it actually is.
+Part 1: why rate limiting exists. Part 2: the token bucket.
+You'll learn how a bucket of tokens allows short bursts while capping average rate.
+Imagine a bucket that holds tokens. Each request spends one token.
+Tokens refill at a steady rate — say ten per second.
+When the bucket is empty, the request gets a 429 — rejected.
+Unlike a hard window, short bursts are fine as long as the average stays under the cap.
+Steady refill. Burst when you need it. Cap the average.
+Follow Bytecodemedia for more backend deep-dives.

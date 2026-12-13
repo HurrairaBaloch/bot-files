@@ -1,0 +1,10 @@
+You should never run git reset on a pushed commit.
+Why does it wreck your team's shared history?
+It's like a shared notebook: tearing out a page confuses everyone. Writing a correction doesn't.
+A commit is a saved snapshot. Reset moves your branch back, so the bad one vanishes.
+But teammates already have it. Git rejects your push, and forcing it rewrites the shared history.
+In a sandbox: the reset push is rejected, the revert push is accepted.
+The fix: git revert adds a new commit that undoes the bad one. History stays.
+Reset rewrites the past. Revert adds an undo on top.
+Send this to a friend who pushed a mistake. One word: reset or revert?
+So, still want to reset that pushed commit?

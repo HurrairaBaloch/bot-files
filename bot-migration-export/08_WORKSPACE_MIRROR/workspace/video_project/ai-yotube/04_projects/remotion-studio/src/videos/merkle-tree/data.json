@@ -1,0 +1,1196 @@
+{
+  "id": "merkle-tree",
+  "title": "How a Merkle Tree Works",
+  "category": "DISTRIBUTED SYSTEMS",
+  "short": "MERKLE TREE",
+  "theme": "mint",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 1706,
+  "voiceDuration": 55.256,
+  "scenes": [
+    {
+      "id": "hook",
+      "firstWord": 0.35,
+      "lastWord": 2.89,
+      "start": 0.0,
+      "end": 3.492,
+      "startFrame": 0,
+      "endFrame": 105
+    },
+    {
+      "id": "build",
+      "firstWord": 3.672,
+      "lastWord": 10.972,
+      "start": 3.492,
+      "end": 11.494,
+      "startFrame": 105,
+      "endFrame": 345
+    },
+    {
+      "id": "change",
+      "firstWord": 11.674,
+      "lastWord": 17.674,
+      "start": 11.494,
+      "end": 18.152,
+      "startFrame": 345,
+      "endFrame": 545
+    },
+    {
+      "id": "compare",
+      "firstWord": 18.332,
+      "lastWord": 23.672,
+      "start": 18.152,
+      "end": 24.21,
+      "startFrame": 545,
+      "endFrame": 726
+    },
+    {
+      "id": "find",
+      "firstWord": 24.39,
+      "lastWord": 29.69,
+      "start": 24.21,
+      "end": 30.196,
+      "startFrame": 726,
+      "endFrame": 906
+    },
+    {
+      "id": "twist",
+      "firstWord": 30.376,
+      "lastWord": 36.976,
+      "start": 30.196,
+      "end": 37.55,
+      "startFrame": 906,
+      "endFrame": 1126
+    },
+    {
+      "id": "real",
+      "firstWord": 37.73,
+      "lastWord": 46.17,
+      "start": 37.55,
+      "end": 46.704,
+      "startFrame": 1126,
+      "endFrame": 1401
+    },
+    {
+      "id": "recap",
+      "firstWord": 46.884,
+      "lastWord": 51.024,
+      "start": 46.704,
+      "end": 51.514,
+      "startFrame": 1401,
+      "endFrame": 1545
+    },
+    {
+      "id": "cta",
+      "firstWord": 51.694,
+      "lastWord": 54.534,
+      "start": 51.514,
+      "end": 56.856,
+      "startFrame": 1545,
+      "endFrame": 1706
+    }
+  ],
+  "words": [
+    {
+      "text": "Merkle",
+      "key": true,
+      "scene": "hook",
+      "start": 0.35,
+      "end": 0.71
+    },
+    {
+      "text": "trees",
+      "key": true,
+      "scene": "hook",
+      "start": 0.71,
+      "end": 1.01
+    },
+    {
+      "text": "check",
+      "key": false,
+      "scene": "hook",
+      "start": 1.01,
+      "end": 1.33
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "hook",
+      "start": 1.33,
+      "end": 1.45
+    },
+    {
+      "text": "million",
+      "key": false,
+      "scene": "hook",
+      "start": 1.45,
+      "end": 1.75
+    },
+    {
+      "text": "files",
+      "key": false,
+      "scene": "hook",
+      "start": 1.75,
+      "end": 2.17
+    },
+    {
+      "text": "with",
+      "key": false,
+      "scene": "hook",
+      "start": 2.17,
+      "end": 2.45
+    },
+    {
+      "text": "one",
+      "key": true,
+      "scene": "hook",
+      "start": 2.45,
+      "end": 2.63
+    },
+    {
+      "text": "hash.",
+      "key": false,
+      "scene": "hook",
+      "start": 2.63,
+      "end": 2.89
+    },
+    {
+      "text": "Hash",
+      "key": false,
+      "scene": "build",
+      "start": 3.672,
+      "end": 3.972
+    },
+    {
+      "text": "every",
+      "key": false,
+      "scene": "build",
+      "start": 3.972,
+      "end": 4.312
+    },
+    {
+      "text": "block",
+      "key": true,
+      "scene": "build",
+      "start": 4.312,
+      "end": 4.572
+    },
+    {
+      "text": "of",
+      "key": false,
+      "scene": "build",
+      "start": 4.572,
+      "end": 4.712
+    },
+    {
+      "text": "data.",
+      "key": false,
+      "scene": "build",
+      "start": 4.712,
+      "end": 4.952
+    },
+    {
+      "text": "Then",
+      "key": false,
+      "scene": "build",
+      "start": 5.312,
+      "end": 5.552
+    },
+    {
+      "text": "hash",
+      "key": false,
+      "scene": "build",
+      "start": 5.552,
+      "end": 5.872
+    },
+    {
+      "text": "each",
+      "key": false,
+      "scene": "build",
+      "start": 5.872,
+      "end": 6.132
+    },
+    {
+      "text": "pair",
+      "key": true,
+      "scene": "build",
+      "start": 6.132,
+      "end": 6.432
+    },
+    {
+      "text": "of",
+      "key": false,
+      "scene": "build",
+      "start": 6.432,
+      "end": 6.552
+    },
+    {
+      "text": "hashes",
+      "key": false,
+      "scene": "build",
+      "start": 6.552,
+      "end": 6.912
+    },
+    {
+      "text": "together,",
+      "key": false,
+      "scene": "build",
+      "start": 6.912,
+      "end": 7.232
+    },
+    {
+      "text": "again",
+      "key": false,
+      "scene": "build",
+      "start": 7.632,
+      "end": 8.032
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "build",
+      "start": 8.032,
+      "end": 8.372
+    },
+    {
+      "text": "again,",
+      "key": false,
+      "scene": "build",
+      "start": 8.372,
+      "end": 8.672
+    },
+    {
+      "text": "until",
+      "key": false,
+      "scene": "build",
+      "start": 9.012,
+      "end": 9.292
+    },
+    {
+      "text": "one",
+      "key": false,
+      "scene": "build",
+      "start": 9.292,
+      "end": 9.592
+    },
+    {
+      "text": "hash",
+      "key": false,
+      "scene": "build",
+      "start": 9.592,
+      "end": 9.872
+    },
+    {
+      "text": "is",
+      "key": false,
+      "scene": "build",
+      "start": 9.872,
+      "end": 10.012
+    },
+    {
+      "text": "left:",
+      "key": false,
+      "scene": "build",
+      "start": 10.012,
+      "end": 10.332
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "build",
+      "start": 10.672,
+      "end": 10.792
+    },
+    {
+      "text": "root.",
+      "key": true,
+      "scene": "build",
+      "start": 10.792,
+      "end": 10.972
+    },
+    {
+      "text": "Change",
+      "key": false,
+      "scene": "change",
+      "start": 11.674,
+      "end": 11.854
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "change",
+      "start": 11.854,
+      "end": 12.034
+    },
+    {
+      "text": "single",
+      "key": false,
+      "scene": "change",
+      "start": 12.034,
+      "end": 12.334
+    },
+    {
+      "text": "byte",
+      "key": true,
+      "scene": "change",
+      "start": 12.334,
+      "end": 12.634
+    },
+    {
+      "text": "in",
+      "key": false,
+      "scene": "change",
+      "start": 12.634,
+      "end": 12.894
+    },
+    {
+      "text": "one",
+      "key": false,
+      "scene": "change",
+      "start": 12.894,
+      "end": 13.094
+    },
+    {
+      "text": "block.",
+      "key": false,
+      "scene": "change",
+      "start": 13.094,
+      "end": 13.414
+    },
+    {
+      "text": "Its",
+      "key": false,
+      "scene": "change",
+      "start": 13.954,
+      "end": 14.134
+    },
+    {
+      "text": "hash",
+      "key": false,
+      "scene": "change",
+      "start": 14.134,
+      "end": 14.254
+    },
+    {
+      "text": "changes,",
+      "key": false,
+      "scene": "change",
+      "start": 14.254,
+      "end": 14.674
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "change",
+      "start": 15.054,
+      "end": 15.214
+    },
+    {
+      "text": "so",
+      "key": false,
+      "scene": "change",
+      "start": 15.214,
+      "end": 15.394
+    },
+    {
+      "text": "does",
+      "key": false,
+      "scene": "change",
+      "start": 15.394,
+      "end": 15.614
+    },
+    {
+      "text": "every",
+      "key": false,
+      "scene": "change",
+      "start": 15.614,
+      "end": 16.034
+    },
+    {
+      "text": "hash",
+      "key": false,
+      "scene": "change",
+      "start": 16.034,
+      "end": 16.294
+    },
+    {
+      "text": "above",
+      "key": true,
+      "scene": "change",
+      "start": 16.294,
+      "end": 16.534
+    },
+    {
+      "text": "it,",
+      "key": false,
+      "scene": "change",
+      "start": 16.534,
+      "end": 16.754
+    },
+    {
+      "text": "right",
+      "key": false,
+      "scene": "change",
+      "start": 16.954,
+      "end": 17.134
+    },
+    {
+      "text": "up",
+      "key": false,
+      "scene": "change",
+      "start": 17.134,
+      "end": 17.254
+    },
+    {
+      "text": "to",
+      "key": false,
+      "scene": "change",
+      "start": 17.254,
+      "end": 17.394
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "change",
+      "start": 17.394,
+      "end": 17.474
+    },
+    {
+      "text": "root.",
+      "key": true,
+      "scene": "change",
+      "start": 17.474,
+      "end": 17.674
+    },
+    {
+      "text": "So",
+      "key": false,
+      "scene": "compare",
+      "start": 18.332,
+      "end": 18.632
+    },
+    {
+      "text": "two",
+      "key": false,
+      "scene": "compare",
+      "start": 18.632,
+      "end": 18.812
+    },
+    {
+      "text": "servers",
+      "key": false,
+      "scene": "compare",
+      "start": 18.812,
+      "end": 19.172
+    },
+    {
+      "text": "just",
+      "key": false,
+      "scene": "compare",
+      "start": 19.452,
+      "end": 19.592
+    },
+    {
+      "text": "compare",
+      "key": false,
+      "scene": "compare",
+      "start": 19.592,
+      "end": 19.912
+    },
+    {
+      "text": "roots.",
+      "key": true,
+      "scene": "compare",
+      "start": 19.912,
+      "end": 20.192
+    },
+    {
+      "text": "Same",
+      "key": false,
+      "scene": "compare",
+      "start": 20.752,
+      "end": 20.932
+    },
+    {
+      "text": "root?",
+      "key": false,
+      "scene": "compare",
+      "start": 20.932,
+      "end": 21.152
+    },
+    {
+      "text": "Every",
+      "key": false,
+      "scene": "compare",
+      "start": 21.572,
+      "end": 21.812
+    },
+    {
+      "text": "block",
+      "key": false,
+      "scene": "compare",
+      "start": 21.812,
+      "end": 22.032
+    },
+    {
+      "text": "matches.",
+      "key": true,
+      "scene": "compare",
+      "start": 22.032,
+      "end": 22.412
+    },
+    {
+      "text": "Done",
+      "key": false,
+      "scene": "compare",
+      "start": 22.952,
+      "end": 23.132
+    },
+    {
+      "text": "in",
+      "key": false,
+      "scene": "compare",
+      "start": 23.132,
+      "end": 23.272
+    },
+    {
+      "text": "one",
+      "key": false,
+      "scene": "compare",
+      "start": 23.272,
+      "end": 23.432
+    },
+    {
+      "text": "check.",
+      "key": false,
+      "scene": "compare",
+      "start": 23.432,
+      "end": 23.672
+    },
+    {
+      "text": "Different",
+      "key": false,
+      "scene": "find",
+      "start": 24.39,
+      "end": 24.67
+    },
+    {
+      "text": "root?",
+      "key": false,
+      "scene": "find",
+      "start": 24.67,
+      "end": 25.29
+    },
+    {
+      "text": "Walk",
+      "key": false,
+      "scene": "find",
+      "start": 25.29,
+      "end": 25.51
+    },
+    {
+      "text": "down",
+      "key": true,
+      "scene": "find",
+      "start": 25.51,
+      "end": 25.73
+    },
+    {
+      "text": "only",
+      "key": false,
+      "scene": "find",
+      "start": 25.73,
+      "end": 26.09
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "find",
+      "start": 26.09,
+      "end": 26.23
+    },
+    {
+      "text": "branches",
+      "key": false,
+      "scene": "find",
+      "start": 26.23,
+      "end": 26.59
+    },
+    {
+      "text": "that",
+      "key": false,
+      "scene": "find",
+      "start": 26.59,
+      "end": 26.83
+    },
+    {
+      "text": "disagree.",
+      "key": true,
+      "scene": "find",
+      "start": 26.83,
+      "end": 27.15
+    },
+    {
+      "text": "A",
+      "key": false,
+      "scene": "find",
+      "start": 27.63,
+      "end": 27.75
+    },
+    {
+      "text": "million",
+      "key": false,
+      "scene": "find",
+      "start": 27.75,
+      "end": 27.97
+    },
+    {
+      "text": "blocks",
+      "key": false,
+      "scene": "find",
+      "start": 27.97,
+      "end": 28.31
+    },
+    {
+      "text": "is",
+      "key": false,
+      "scene": "find",
+      "start": 28.31,
+      "end": 28.63
+    },
+    {
+      "text": "just",
+      "key": false,
+      "scene": "find",
+      "start": 28.63,
+      "end": 28.85
+    },
+    {
+      "text": "twenty",
+      "key": true,
+      "scene": "find",
+      "start": 28.85,
+      "end": 29.19
+    },
+    {
+      "text": "levels",
+      "key": false,
+      "scene": "find",
+      "start": 29.19,
+      "end": 29.43
+    },
+    {
+      "text": "deep.",
+      "key": false,
+      "scene": "find",
+      "start": 29.43,
+      "end": 29.69
+    },
+    {
+      "text": "But",
+      "key": false,
+      "scene": "twist",
+      "start": 30.376,
+      "end": 30.596
+    },
+    {
+      "text": "here's",
+      "key": false,
+      "scene": "twist",
+      "start": 30.596,
+      "end": 30.816
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "twist",
+      "start": 30.816,
+      "end": 30.916
+    },
+    {
+      "text": "twist.",
+      "key": true,
+      "scene": "twist",
+      "start": 30.916,
+      "end": 31.156
+    },
+    {
+      "text": "To",
+      "key": false,
+      "scene": "twist",
+      "start": 31.696,
+      "end": 31.816
+    },
+    {
+      "text": "prove",
+      "key": false,
+      "scene": "twist",
+      "start": 31.816,
+      "end": 32.076
+    },
+    {
+      "text": "one",
+      "key": false,
+      "scene": "twist",
+      "start": 32.076,
+      "end": 32.296
+    },
+    {
+      "text": "item",
+      "key": false,
+      "scene": "twist",
+      "start": 32.296,
+      "end": 32.536
+    },
+    {
+      "text": "is",
+      "key": false,
+      "scene": "twist",
+      "start": 32.536,
+      "end": 32.776
+    },
+    {
+      "text": "inside",
+      "key": true,
+      "scene": "twist",
+      "start": 32.776,
+      "end": 33.016
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "twist",
+      "start": 33.016,
+      "end": 33.336
+    },
+    {
+      "text": "tree,",
+      "key": false,
+      "scene": "twist",
+      "start": 33.336,
+      "end": 33.516
+    },
+    {
+      "text": "you",
+      "key": false,
+      "scene": "twist",
+      "start": 33.916,
+      "end": 34.016
+    },
+    {
+      "text": "don't",
+      "key": false,
+      "scene": "twist",
+      "start": 34.016,
+      "end": 34.296
+    },
+    {
+      "text": "need",
+      "key": false,
+      "scene": "twist",
+      "start": 34.296,
+      "end": 34.416
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "twist",
+      "start": 34.416,
+      "end": 34.616
+    },
+    {
+      "text": "other",
+      "key": false,
+      "scene": "twist",
+      "start": 34.616,
+      "end": 34.756
+    },
+    {
+      "text": "million.",
+      "key": false,
+      "scene": "twist",
+      "start": 34.756,
+      "end": 35.096
+    },
+    {
+      "text": "Just",
+      "key": false,
+      "scene": "twist",
+      "start": 35.536,
+      "end": 35.716
+    },
+    {
+      "text": "twenty",
+      "key": true,
+      "scene": "twist",
+      "start": 35.716,
+      "end": 36.076
+    },
+    {
+      "text": "hashes",
+      "key": false,
+      "scene": "twist",
+      "start": 36.076,
+      "end": 36.436
+    },
+    {
+      "text": "on",
+      "key": false,
+      "scene": "twist",
+      "start": 36.436,
+      "end": 36.596
+    },
+    {
+      "text": "its",
+      "key": false,
+      "scene": "twist",
+      "start": 36.596,
+      "end": 36.716
+    },
+    {
+      "text": "path.",
+      "key": false,
+      "scene": "twist",
+      "start": 36.716,
+      "end": 36.976
+    },
+    {
+      "text": "Git",
+      "key": true,
+      "scene": "real",
+      "start": 37.73,
+      "end": 37.97
+    },
+    {
+      "text": "names",
+      "key": false,
+      "scene": "real",
+      "start": 37.97,
+      "end": 38.23
+    },
+    {
+      "text": "every",
+      "key": false,
+      "scene": "real",
+      "start": 38.23,
+      "end": 38.69
+    },
+    {
+      "text": "file",
+      "key": false,
+      "scene": "real",
+      "start": 38.69,
+      "end": 39.07
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "real",
+      "start": 39.07,
+      "end": 39.27
+    },
+    {
+      "text": "folder",
+      "key": false,
+      "scene": "real",
+      "start": 39.27,
+      "end": 39.59
+    },
+    {
+      "text": "by",
+      "key": false,
+      "scene": "real",
+      "start": 39.59,
+      "end": 39.83
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "real",
+      "start": 39.83,
+      "end": 39.95
+    },
+    {
+      "text": "hash.",
+      "key": false,
+      "scene": "real",
+      "start": 39.95,
+      "end": 40.23
+    },
+    {
+      "text": "Bitcoin",
+      "key": true,
+      "scene": "real",
+      "start": 40.65,
+      "end": 40.95
+    },
+    {
+      "text": "puts",
+      "key": false,
+      "scene": "real",
+      "start": 40.95,
+      "end": 41.27
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "real",
+      "start": 41.27,
+      "end": 41.41
+    },
+    {
+      "text": "Merkle",
+      "key": true,
+      "scene": "real",
+      "start": 41.41,
+      "end": 41.65
+    },
+    {
+      "text": "root",
+      "key": true,
+      "scene": "real",
+      "start": 41.65,
+      "end": 42.01
+    },
+    {
+      "text": "in",
+      "key": false,
+      "scene": "real",
+      "start": 42.01,
+      "end": 42.37
+    },
+    {
+      "text": "every",
+      "key": false,
+      "scene": "real",
+      "start": 42.37,
+      "end": 42.73
+    },
+    {
+      "text": "block.",
+      "key": false,
+      "scene": "real",
+      "start": 42.73,
+      "end": 43.05
+    },
+    {
+      "text": "Cassandra",
+      "key": true,
+      "scene": "real",
+      "start": 43.43,
+      "end": 43.95
+    },
+    {
+      "text": "uses",
+      "key": false,
+      "scene": "real",
+      "start": 43.95,
+      "end": 44.23
+    },
+    {
+      "text": "Merkle",
+      "key": false,
+      "scene": "real",
+      "start": 44.23,
+      "end": 44.61
+    },
+    {
+      "text": "trees",
+      "key": false,
+      "scene": "real",
+      "start": 44.61,
+      "end": 45.03
+    },
+    {
+      "text": "to",
+      "key": false,
+      "scene": "real",
+      "start": 45.03,
+      "end": 45.37
+    },
+    {
+      "text": "repair",
+      "key": true,
+      "scene": "real",
+      "start": 45.37,
+      "end": 45.69
+    },
+    {
+      "text": "replicas.",
+      "key": false,
+      "scene": "real",
+      "start": 45.69,
+      "end": 46.17
+    },
+    {
+      "text": "Hash",
+      "key": true,
+      "scene": "recap",
+      "start": 46.884,
+      "end": 47.124
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "recap",
+      "start": 47.124,
+      "end": 47.284
+    },
+    {
+      "text": "blocks.",
+      "key": false,
+      "scene": "recap",
+      "start": 47.284,
+      "end": 47.544
+    },
+    {
+      "text": "Pair",
+      "key": true,
+      "scene": "recap",
+      "start": 48.044,
+      "end": 48.204
+    },
+    {
+      "text": "them",
+      "key": false,
+      "scene": "recap",
+      "start": 48.204,
+      "end": 48.344
+    },
+    {
+      "text": "up.",
+      "key": false,
+      "scene": "recap",
+      "start": 48.344,
+      "end": 48.504
+    },
+    {
+      "text": "Compare",
+      "key": false,
+      "scene": "recap",
+      "start": 48.884,
+      "end": 49.124
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "recap",
+      "start": 49.124,
+      "end": 49.264
+    },
+    {
+      "text": "roots.",
+      "key": true,
+      "scene": "recap",
+      "start": 49.264,
+      "end": 49.504
+    },
+    {
+      "text": "Walk",
+      "key": false,
+      "scene": "recap",
+      "start": 50.024,
+      "end": 50.224
+    },
+    {
+      "text": "down",
+      "key": false,
+      "scene": "recap",
+      "start": 50.224,
+      "end": 50.444
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "recap",
+      "start": 50.444,
+      "end": 50.564
+    },
+    {
+      "text": "mismatch.",
+      "key": true,
+      "scene": "recap",
+      "start": 50.564,
+      "end": 51.024
+    },
+    {
+      "text": "Where",
+      "key": false,
+      "scene": "cta",
+      "start": 51.694,
+      "end": 51.894
+    },
+    {
+      "text": "would",
+      "key": false,
+      "scene": "cta",
+      "start": 51.894,
+      "end": 52.014
+    },
+    {
+      "text": "you",
+      "key": false,
+      "scene": "cta",
+      "start": 52.014,
+      "end": 52.094
+    },
+    {
+      "text": "use",
+      "key": false,
+      "scene": "cta",
+      "start": 52.094,
+      "end": 52.294
+    },
+    {
+      "text": "one?",
+      "key": false,
+      "scene": "cta",
+      "start": 52.294,
+      "end": 52.474
+    },
+    {
+      "text": "Comment",
+      "key": true,
+      "scene": "cta",
+      "start": 52.854,
+      "end": 53.074
+    },
+    {
+      "text": "below,",
+      "key": false,
+      "scene": "cta",
+      "start": 53.074,
+      "end": 53.454
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "cta",
+      "start": 53.454,
+      "end": 53.894
+    },
+    {
+      "text": "follow",
+      "key": true,
+      "scene": "cta",
+      "start": 53.894,
+      "end": 54.154
+    },
+    {
+      "text": "for",
+      "key": false,
+      "scene": "cta",
+      "start": 54.154,
+      "end": 54.354
+    },
+    {
+      "text": "more.",
+      "key": false,
+      "scene": "cta",
+      "start": 54.354,
+      "end": 54.534
+    }
+  ]
+}

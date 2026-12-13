@@ -1,0 +1,43 @@
+1
+00:00:00,000 --> 00:00:04,379
+Your SQL filter uses equals NULL and returns zero rows.
+
+2
+00:00:05,219 --> 00:00:06,980
+Why did every matching row vanish?
+
+3
+00:00:07,830 --> 00:00:11,349
+This is the classic SQL where null interview trap.
+
+4
+00:00:12,109 --> 00:00:18,050
+Picture unlabeled boxes. You match a label that does not exist, so nothing comes back.
+
+5
+00:00:18,769 --> 00:00:23,370
+Step one: NULL means unknown, not a value you can compare with equals.
+
+6
+00:00:24,250 --> 00:00:28,289
+Step two: equals NULL is never true, so every row is skipped.
+
+7
+00:00:29,089 --> 00:00:33,890
+Run it. Equals NULL returns zero. IS NULL finds the missing emails.
+
+8
+00:00:34,770 --> 00:00:38,729
+The fix: write IS NULL when you mean missing, not equals NULL.
+
+9
+00:00:39,469 --> 00:00:44,030
+Recap: equals NULL finds nothing. IS NULL finds the missing rows.
+
+10
+00:00:44,920 --> 00:00:49,460
+Send this to a friend learning SQL. One word: equals or is?
+
+11
+00:00:50,200 --> 00:00:52,600
+Now try that equals NULL filter again.

@@ -1,0 +1,17 @@
+Why your API key prints undefined in Node.js (.env in plain English) 🔑
+
+Real talk: a .env file is just a text file of name=value lines. Node.js doesn't open it for you, so process.env.API_KEY stays undefined.
+
+Since Node 20.6 you can load it with one flag:
+node --env-file=.env app.js
+(on older versions, the dotenv package does the same job)
+
+Then add .env to .gitignore so your keys never land on GitHub.
+
+Send this to a friend who still hardcodes API keys.
+
+Ever leaked a key? Comment YES or NO 👇
+
+#coding #programming #developer #softwareengineer #tech
+
+Full deep dive on YouTube: https://youtu.be/j757KujtgXM

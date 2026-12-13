@@ -1,0 +1,24 @@
+{
+ "frame0": [
+  "Just prompt the AI harder?",
+  "session start",
+  "forgets your repo",
+  "CLAUDE.md"
+ ],
+ "frame0_broken_output": "Guess-the-output code card on frame 0: BAD session with no rules file \u2192 '> forgets your repo'; swaps to CLAUDE.md GOOD by ~3.0s",
+ "payoff": {
+  "t": 3.0,
+  "text": "loads project rules"
+ },
+ "all": [
+  "Just prompt harder?",
+  "forgets your repo",
+  "loads project rules",
+  "Every session starts fresh",
+  "Write CLAUDE.md once",
+  "Or use AGENTS.md",
+  "Commands, layout, don'ts",
+  "Concrete rules stick",
+  "Write it once"
+ ]
+}

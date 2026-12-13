@@ -1,0 +1,34 @@
+{
+ "duration_35_55": {
+  "pass": true,
+  "info": "48.1s"
+ },
+ "first_frame_check": {
+  "pass": true,
+  "info": "tech=['Python'] broken_output='python3 REPL: >>> print(\\'Age: \\' + 25) -> TypeError: can only concatenate str (not \"int\") to str (red), tile SCRIPT CRASHED' lit=25.5% (manifest+pixels; no OCR on box)"
+ },
+ "tech_spelling": {
+  "pass": true,
+  "info": "clean"
+ },
+ "empty_frame_check": {
+  "pass": true,
+  "info": "samples=96 min_lit=4.50% empty_at=[]"
+ },
+ "early_payoff_6s": {
+  "pass": true,
+  "info": "payoff 'SCRIPT CRASHED tile shakes red under the real TypeError; the 4 error names are on screen from frame 0' at 1.5s"
+ },
+ "spoken_hook_problem_first": {
+  "pass": true,
+  "info": "first spoken sentence='Your first Python script crashes with a TypeError.' words=8 title_only=False (title goes on the tile; speak the broken result first, <=10 words)"
+ },
+ "viral_ok": {
+  "pass": true,
+  "info": "viral_checks.check_caption: clean (5 pool hashtags, 1 CTA, caps/hype ok)"
+ },
+ "qa_pass": {
+  "pass": true,
+  "info": "-14.7 LUFS, TP -1.5 dBFS, freezes>=2s=0, black>=0.5s=0"
+ }
+}

@@ -1,0 +1,77 @@
+{
+  "language": "en",
+  "prob": 1,
+  "duration": 75.3501875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.16,
+      "text": "Claude! I don't want one wrong command to wipe out my app's data, so please use separate databases"
+    },
+    {
+      "start": 6.16,
+      "end": 11.84,
+      "text": "for testing and production. Show a clear banner whenever I'm in production. Restrict bulk deletes"
+    },
+    {
+      "start": 11.84,
+      "end": 17.68,
+      "text": "to authorized users. Give each environment its own credentials. Cap how many records can be deleted"
+    },
+    {
+      "start": 17.68,
+      "end": 22.56,
+      "text": "at once. Get my approval before running destructive commands on production. Turn on"
+    },
+    {
+      "start": 22.56,
+      "end": 27.92,
+      "text": "deletion protection for my databases. Enforce delete permissions and limits on the server."
+    },
+    {
+      "start": 27.92,
+      "end": 31.2,
+      "text": "Show exactly how many records a bulk action will affect."
+    },
+    {
+      "start": 31.2,
+      "end": 37.04,
+      "text": "Require typed confirmation for high-impact deletes. Add a trash folder so users can restore deleted"
+    },
+    {
+      "start": 37.04,
+      "end": 43.76,
+      "text": "items. Turn on versioning for my file storage. Test every database migration on a staging copy first."
+    },
+    {
+      "start": 43.76,
+      "end": 48.96,
+      "text": "Backup my database and uploaded files automatically. Turn on point-and-time recovery."
+    },
+    {
+      "start": 48.96,
+      "end": 53.92,
+      "text": "Keep one backup that my production credentials can't delete. Alert me if a backup fails"
+    },
+    {
+      "start": 53.92,
+      "end": 59.84,
+      "text": "or data is deleted in bulk. Log every deletion with who did it and when. Test to restore in a"
+    },
+    {
+      "start": 59.84,
+      "end": 64.88,
+      "text": "separate environment. Make sure the app works with the restored data. And most importantly,"
+    },
+    {
+      "start": 64.88,
+      "end": 69.84,
+      "text": "tell me how much data I could lose, how long recovery would take, and what it would cost."
+    },
+    {
+      "start": 69.84,
+      "end": 75.2,
+      "text": "Then wait for my approval. Comment data and grab the full checklist from the link in my bio."
+    }
+  ]
+}

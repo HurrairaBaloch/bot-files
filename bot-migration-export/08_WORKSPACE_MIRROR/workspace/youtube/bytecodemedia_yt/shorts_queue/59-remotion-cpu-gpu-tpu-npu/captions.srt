@@ -1,0 +1,72 @@
+1
+00:00:00,150 --> 00:00:02,730
+Your AI feature is running on the wrong chip.
+
+2
+00:00:03,340 --> 00:00:05,780
+Your devices have up to four kinds of chip.
+
+3
+00:00:06,440 --> 00:00:07,660
+Here is what each one does.
+
+4
+00:00:08,270 --> 00:00:10,850
+The CPU has a few powerful cores.
+
+5
+00:00:11,470 --> 00:00:14,170
+It runs a few dozen tasks at once, each
+
+6
+00:00:14,170 --> 00:00:15,470
+one as fast as possible.
+
+7
+00:00:16,180 --> 00:00:19,920
+The GPU runs thousands of small tasks in parallel.
+
+8
+00:00:20,620 --> 00:00:23,340
+That's why it's great for graphics and training AI.
+
+9
+00:00:24,120 --> 00:00:27,520
+A TPU is Google's custom chip for machine learning,
+
+10
+00:00:27,920 --> 00:00:29,520
+built for huge matrix math.
+
+11
+00:00:30,120 --> 00:00:32,720
+An NPU is built for AI right on your
+
+12
+00:00:32,720 --> 00:00:36,100
+phone or laptop, at low power, so your battery
+
+13
+00:00:36,100 --> 00:00:36,520
+lasts.
+
+14
+00:00:37,220 --> 00:00:38,880
+So: general work, CPU.
+
+15
+00:00:39,840 --> 00:00:41,240
+Thousands at once, GPU.
+
+16
+00:00:42,040 --> 00:00:44,000
+Google scale training, TPU.
+
+17
+00:00:44,880 --> 00:00:46,480
+AI on your device, NPU.
+
+18
+00:00:47,200 --> 00:00:48,020
+Pick the right chip.
+

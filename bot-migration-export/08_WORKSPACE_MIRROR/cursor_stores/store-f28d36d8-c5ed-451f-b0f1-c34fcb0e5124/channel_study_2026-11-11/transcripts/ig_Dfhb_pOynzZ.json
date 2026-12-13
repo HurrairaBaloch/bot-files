@@ -1,0 +1,112 @@
+{
+  "language": "en",
+  "prob": 1,
+  "duration": 93.7868125,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.92,
+      "text": "Five things to remember if you want to build reliable apps."
+    },
+    {
+      "start": 3.92,
+      "end": 6.56,
+      "text": "Number one is structuring your data."
+    },
+    {
+      "start": 6.56,
+      "end": 10.24,
+      "text": "Imagine someone cancels their subscription, but your app keeps charging them because their"
+    },
+    {
+      "start": 10.24,
+      "end": 13.2,
+      "text": "billing information and account status disagree."
+    },
+    {
+      "start": 13.2,
+      "end": 17.92,
+      "text": "Make sure your database links users, subscriptions, and payments, and use transactions to keep"
+    },
+    {
+      "start": 17.92,
+      "end": 20.44,
+      "text": "related database changes together."
+    },
+    {
+      "start": 20.44,
+      "end": 23.04,
+      "text": "Number two is working with APIs."
+    },
+    {
+      "start": 23.04,
+      "end": 27.84,
+      "text": "If an API stops responding to your app's requests, does your whole app freeze?"
+    },
+    {
+      "start": 27.84,
+      "end": 31.0,
+      "text": "One unavailable service shouldn't take everything down."
+    },
+    {
+      "start": 31.0,
+      "end": 36.0,
+      "text": "Set a timeout so requests don't wait forever, handle the error, and keep unaffected features"
+    },
+    {
+      "start": 36.0,
+      "end": 37.0,
+      "text": "working."
+    },
+    {
+      "start": 37.0,
+      "end": 39.08,
+      "text": "Number three is access control."
+    },
+    {
+      "start": 39.08,
+      "end": 42.04,
+      "text": "A login screen alone doesn't protect your data."
+    },
+    {
+      "start": 42.04,
+      "end": 46.84,
+      "text": "If someone changes a document's ID in a request, can they open someone else's document?"
+    },
+    {
+      "start": 46.84,
+      "end": 50.36,
+      "text": "Your server must check permissions on every request."
+    },
+    {
+      "start": 50.36,
+      "end": 53.12,
+      "text": "Hiding a button doesn't protect what's behind it."
+    },
+    {
+      "start": 53.12,
+      "end": 54.92,
+      "text": "Number four is debugging."
+    },
+    {
+      "start": 54.92,
+      "end": 59.34,
+      "text": "When a customer says it's not working, you need a specific explanation."
+    },
+    {
+      "start": 84.92,
+      "end": 86.4,
+      "text": "with database changes."
+    },
+    {
+      "start": 86.4,
+      "end": 90.12,
+      "text": "Putting the old code back won't necessarily restore the old data."
+    },
+    {
+      "start": 90.12,
+      "end": 92.88,
+      "text": "Grab the checklist from the link in my bio and follow for more."
+    }
+  ]
+}

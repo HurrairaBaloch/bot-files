@@ -1,0 +1,1417 @@
+{
+  "id": "token-bucket",
+  "title": "How a Token Bucket Works",
+  "category": "SYSTEM DESIGN",
+  "short": "TOKEN BUCKET",
+  "theme": "cyan",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 1955,
+  "voiceDuration": 63.556,
+  "scenes": [
+    {
+      "id": "hook",
+      "firstWord": 0.35,
+      "lastWord": 6.31,
+      "start": 0.0,
+      "end": 6.9,
+      "startFrame": 0,
+      "endFrame": 207
+    },
+    {
+      "id": "harsh",
+      "firstWord": 7.08,
+      "lastWord": 12.2,
+      "start": 6.9,
+      "end": 12.766,
+      "startFrame": 207,
+      "endFrame": 383
+    },
+    {
+      "id": "idea",
+      "firstWord": 12.946,
+      "lastWord": 17.326,
+      "start": 12.766,
+      "end": 17.768,
+      "startFrame": 383,
+      "endFrame": 533
+    },
+    {
+      "id": "refill",
+      "firstWord": 17.948,
+      "lastWord": 23.428,
+      "start": 17.768,
+      "end": 23.97,
+      "startFrame": 533,
+      "endFrame": 719
+    },
+    {
+      "id": "burst",
+      "firstWord": 24.15,
+      "lastWord": 30.01,
+      "start": 23.97,
+      "end": 30.484,
+      "startFrame": 719,
+      "endFrame": 915
+    },
+    {
+      "id": "empty",
+      "firstWord": 30.664,
+      "lastWord": 36.144,
+      "start": 30.484,
+      "end": 36.614,
+      "startFrame": 915,
+      "endFrame": 1098
+    },
+    {
+      "id": "twist",
+      "firstWord": 36.794,
+      "lastWord": 42.374,
+      "start": 36.614,
+      "end": 43.008,
+      "startFrame": 1098,
+      "endFrame": 1290
+    },
+    {
+      "id": "peruser",
+      "firstWord": 43.188,
+      "lastWord": 47.388,
+      "start": 43.008,
+      "end": 47.866,
+      "startFrame": 1290,
+      "endFrame": 1436
+    },
+    {
+      "id": "real",
+      "firstWord": 48.046,
+      "lastWord": 53.246,
+      "start": 47.866,
+      "end": 53.804,
+      "startFrame": 1436,
+      "endFrame": 1614
+    },
+    {
+      "id": "recap",
+      "firstWord": 53.984,
+      "lastWord": 59.144,
+      "start": 53.804,
+      "end": 59.622,
+      "startFrame": 1614,
+      "endFrame": 1789
+    },
+    {
+      "id": "cta",
+      "firstWord": 59.802,
+      "lastWord": 62.842,
+      "start": 59.622,
+      "end": 65.156,
+      "startFrame": 1789,
+      "endFrame": 1955
+    }
+  ],
+  "words": [
+    {
+      "text": "One",
+      "key": false,
+      "scene": "hook",
+      "start": 0.35,
+      "end": 0.63
+    },
+    {
+      "text": "user",
+      "key": false,
+      "scene": "hook",
+      "start": 0.63,
+      "end": 0.91
+    },
+    {
+      "text": "sent",
+      "key": false,
+      "scene": "hook",
+      "start": 0.91,
+      "end": 1.21
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "hook",
+      "start": 1.21,
+      "end": 1.39
+    },
+    {
+      "text": "thousand",
+      "key": true,
+      "scene": "hook",
+      "start": 1.39,
+      "end": 1.77
+    },
+    {
+      "text": "requests",
+      "key": false,
+      "scene": "hook",
+      "start": 1.77,
+      "end": 2.23
+    },
+    {
+      "text": "in",
+      "key": false,
+      "scene": "hook",
+      "start": 2.23,
+      "end": 2.53
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "hook",
+      "start": 2.53,
+      "end": 2.65
+    },
+    {
+      "text": "second.",
+      "key": false,
+      "scene": "hook",
+      "start": 2.65,
+      "end": 2.89
+    },
+    {
+      "text": "Your",
+      "key": false,
+      "scene": "hook",
+      "start": 3.39,
+      "end": 3.51
+    },
+    {
+      "text": "API",
+      "key": false,
+      "scene": "hook",
+      "start": 3.51,
+      "end": 3.99
+    },
+    {
+      "text": "is",
+      "key": false,
+      "scene": "hook",
+      "start": 3.99,
+      "end": 4.31
+    },
+    {
+      "text": "down.",
+      "key": true,
+      "scene": "hook",
+      "start": 4.31,
+      "end": 4.55
+    },
+    {
+      "text": "How",
+      "key": false,
+      "scene": "hook",
+      "start": 5.01,
+      "end": 5.13
+    },
+    {
+      "text": "do",
+      "key": false,
+      "scene": "hook",
+      "start": 5.13,
+      "end": 5.21
+    },
+    {
+      "text": "you",
+      "key": false,
+      "scene": "hook",
+      "start": 5.21,
+      "end": 5.29
+    },
+    {
+      "text": "stop",
+      "key": false,
+      "scene": "hook",
+      "start": 5.29,
+      "end": 5.49
+    },
+    {
+      "text": "them,",
+      "key": true,
+      "scene": "hook",
+      "start": 5.49,
+      "end": 5.73
+    },
+    {
+      "text": "not",
+      "key": false,
+      "scene": "hook",
+      "start": 5.99,
+      "end": 6.07
+    },
+    {
+      "text": "everyone?",
+      "key": true,
+      "scene": "hook",
+      "start": 6.07,
+      "end": 6.31
+    },
+    {
+      "text": "A",
+      "key": false,
+      "scene": "harsh",
+      "start": 7.08,
+      "end": 7.28
+    },
+    {
+      "text": "hard",
+      "key": false,
+      "scene": "harsh",
+      "start": 7.28,
+      "end": 7.48
+    },
+    {
+      "text": "cap",
+      "key": false,
+      "scene": "harsh",
+      "start": 7.48,
+      "end": 7.68
+    },
+    {
+      "text": "is",
+      "key": false,
+      "scene": "harsh",
+      "start": 7.68,
+      "end": 7.84
+    },
+    {
+      "text": "harsh.",
+      "key": true,
+      "scene": "harsh",
+      "start": 7.84,
+      "end": 8.12
+    },
+    {
+      "text": "Twenty",
+      "key": false,
+      "scene": "harsh",
+      "start": 8.12,
+      "end": 8.86
+    },
+    {
+      "text": "requests,",
+      "key": false,
+      "scene": "harsh",
+      "start": 8.86,
+      "end": 9.3
+    },
+    {
+      "text": "then",
+      "key": false,
+      "scene": "harsh",
+      "start": 9.76,
+      "end": 9.88
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "harsh",
+      "start": 9.88,
+      "end": 9.96
+    },
+    {
+      "text": "wall.",
+      "key": true,
+      "scene": "harsh",
+      "start": 9.96,
+      "end": 10.18
+    },
+    {
+      "text": "Even",
+      "key": false,
+      "scene": "harsh",
+      "start": 10.6,
+      "end": 10.78
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "harsh",
+      "start": 10.78,
+      "end": 10.94
+    },
+    {
+      "text": "burst",
+      "key": false,
+      "scene": "harsh",
+      "start": 10.94,
+      "end": 11.14
+    },
+    {
+      "text": "of",
+      "key": false,
+      "scene": "harsh",
+      "start": 11.14,
+      "end": 11.34
+    },
+    {
+      "text": "photos",
+      "key": false,
+      "scene": "harsh",
+      "start": 11.34,
+      "end": 11.6
+    },
+    {
+      "text": "gets",
+      "key": false,
+      "scene": "harsh",
+      "start": 11.6,
+      "end": 11.88
+    },
+    {
+      "text": "blocked.",
+      "key": true,
+      "scene": "harsh",
+      "start": 11.88,
+      "end": 12.2
+    },
+    {
+      "text": "The",
+      "key": false,
+      "scene": "idea",
+      "start": 12.946,
+      "end": 13.166
+    },
+    {
+      "text": "fix",
+      "key": false,
+      "scene": "idea",
+      "start": 13.166,
+      "end": 13.346
+    },
+    {
+      "text": "is",
+      "key": false,
+      "scene": "idea",
+      "start": 13.346,
+      "end": 13.506
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "idea",
+      "start": 13.506,
+      "end": 13.626
+    },
+    {
+      "text": "token",
+      "key": true,
+      "scene": "idea",
+      "start": 13.626,
+      "end": 13.786
+    },
+    {
+      "text": "bucket.",
+      "key": true,
+      "scene": "idea",
+      "start": 13.786,
+      "end": 14.086
+    },
+    {
+      "text": "A",
+      "key": false,
+      "scene": "idea",
+      "start": 14.566,
+      "end": 14.686
+    },
+    {
+      "text": "bucket",
+      "key": false,
+      "scene": "idea",
+      "start": 14.686,
+      "end": 14.886
+    },
+    {
+      "text": "holds",
+      "key": false,
+      "scene": "idea",
+      "start": 14.886,
+      "end": 15.146
+    },
+    {
+      "text": "tokens.",
+      "key": true,
+      "scene": "idea",
+      "start": 15.146,
+      "end": 15.506
+    },
+    {
+      "text": "Each",
+      "key": false,
+      "scene": "idea",
+      "start": 16.086,
+      "end": 16.266
+    },
+    {
+      "text": "request",
+      "key": false,
+      "scene": "idea",
+      "start": 16.266,
+      "end": 16.646
+    },
+    {
+      "text": "spends",
+      "key": false,
+      "scene": "idea",
+      "start": 16.646,
+      "end": 17.006
+    },
+    {
+      "text": "one.",
+      "key": true,
+      "scene": "idea",
+      "start": 17.006,
+      "end": 17.326
+    },
+    {
+      "text": "Tokens",
+      "key": false,
+      "scene": "refill",
+      "start": 17.948,
+      "end": 18.388
+    },
+    {
+      "text": "refill",
+      "key": true,
+      "scene": "refill",
+      "start": 18.388,
+      "end": 18.708
+    },
+    {
+      "text": "at",
+      "key": false,
+      "scene": "refill",
+      "start": 18.708,
+      "end": 18.988
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "refill",
+      "start": 18.988,
+      "end": 19.068
+    },
+    {
+      "text": "steady",
+      "key": false,
+      "scene": "refill",
+      "start": 19.068,
+      "end": 19.288
+    },
+    {
+      "text": "rate,",
+      "key": false,
+      "scene": "refill",
+      "start": 19.288,
+      "end": 19.648
+    },
+    {
+      "text": "say",
+      "key": false,
+      "scene": "refill",
+      "start": 19.948,
+      "end": 20.108
+    },
+    {
+      "text": "ten",
+      "key": true,
+      "scene": "refill",
+      "start": 20.108,
+      "end": 20.368
+    },
+    {
+      "text": "per",
+      "key": false,
+      "scene": "refill",
+      "start": 20.368,
+      "end": 20.508
+    },
+    {
+      "text": "second.",
+      "key": false,
+      "scene": "refill",
+      "start": 20.508,
+      "end": 20.828
+    },
+    {
+      "text": "When",
+      "key": false,
+      "scene": "refill",
+      "start": 21.248,
+      "end": 21.388
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "refill",
+      "start": 21.388,
+      "end": 21.508
+    },
+    {
+      "text": "bucket",
+      "key": false,
+      "scene": "refill",
+      "start": 21.508,
+      "end": 21.708
+    },
+    {
+      "text": "is",
+      "key": false,
+      "scene": "refill",
+      "start": 21.708,
+      "end": 21.908
+    },
+    {
+      "text": "full,",
+      "key": false,
+      "scene": "refill",
+      "start": 21.908,
+      "end": 22.188
+    },
+    {
+      "text": "new",
+      "key": false,
+      "scene": "refill",
+      "start": 22.568,
+      "end": 22.788
+    },
+    {
+      "text": "tokens",
+      "key": false,
+      "scene": "refill",
+      "start": 22.788,
+      "end": 23.088
+    },
+    {
+      "text": "spill.",
+      "key": true,
+      "scene": "refill",
+      "start": 23.088,
+      "end": 23.428
+    },
+    {
+      "text": "That's",
+      "key": false,
+      "scene": "burst",
+      "start": 24.15,
+      "end": 24.45
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "burst",
+      "start": 24.45,
+      "end": 24.55
+    },
+    {
+      "text": "trick.",
+      "key": false,
+      "scene": "burst",
+      "start": 24.55,
+      "end": 24.75
+    },
+    {
+      "text": "A",
+      "key": false,
+      "scene": "burst",
+      "start": 25.17,
+      "end": 25.31
+    },
+    {
+      "text": "bucket",
+      "key": false,
+      "scene": "burst",
+      "start": 25.31,
+      "end": 25.53
+    },
+    {
+      "text": "of",
+      "key": false,
+      "scene": "burst",
+      "start": 25.53,
+      "end": 25.71
+    },
+    {
+      "text": "twenty",
+      "key": true,
+      "scene": "burst",
+      "start": 25.71,
+      "end": 26.01
+    },
+    {
+      "text": "lets",
+      "key": false,
+      "scene": "burst",
+      "start": 26.01,
+      "end": 26.23
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "burst",
+      "start": 26.23,
+      "end": 26.37
+    },
+    {
+      "text": "user",
+      "key": false,
+      "scene": "burst",
+      "start": 26.37,
+      "end": 26.67
+    },
+    {
+      "text": "burst",
+      "key": true,
+      "scene": "burst",
+      "start": 26.67,
+      "end": 27.03
+    },
+    {
+      "text": "twenty",
+      "key": false,
+      "scene": "burst",
+      "start": 27.03,
+      "end": 27.49
+    },
+    {
+      "text": "requests,",
+      "key": false,
+      "scene": "burst",
+      "start": 27.49,
+      "end": 27.91
+    },
+    {
+      "text": "then",
+      "key": false,
+      "scene": "burst",
+      "start": 28.45,
+      "end": 28.59
+    },
+    {
+      "text": "they",
+      "key": false,
+      "scene": "burst",
+      "start": 28.59,
+      "end": 28.71
+    },
+    {
+      "text": "wait",
+      "key": false,
+      "scene": "burst",
+      "start": 28.71,
+      "end": 28.95
+    },
+    {
+      "text": "for",
+      "key": false,
+      "scene": "burst",
+      "start": 28.95,
+      "end": 29.15
+    },
+    {
+      "text": "tokens",
+      "key": false,
+      "scene": "burst",
+      "start": 29.15,
+      "end": 29.45
+    },
+    {
+      "text": "to",
+      "key": false,
+      "scene": "burst",
+      "start": 29.45,
+      "end": 29.71
+    },
+    {
+      "text": "return.",
+      "key": true,
+      "scene": "burst",
+      "start": 29.71,
+      "end": 30.01
+    },
+    {
+      "text": "When",
+      "key": false,
+      "scene": "empty",
+      "start": 30.664,
+      "end": 30.884
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "empty",
+      "start": 30.884,
+      "end": 30.984
+    },
+    {
+      "text": "bucket",
+      "key": false,
+      "scene": "empty",
+      "start": 30.984,
+      "end": 31.224
+    },
+    {
+      "text": "is",
+      "key": false,
+      "scene": "empty",
+      "start": 31.224,
+      "end": 31.424
+    },
+    {
+      "text": "empty,",
+      "key": true,
+      "scene": "empty",
+      "start": 31.424,
+      "end": 31.684
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "empty",
+      "start": 32.044,
+      "end": 32.164
+    },
+    {
+      "text": "API",
+      "key": false,
+      "scene": "empty",
+      "start": 32.164,
+      "end": 32.564
+    },
+    {
+      "text": "says",
+      "key": false,
+      "scene": "empty",
+      "start": 32.564,
+      "end": 32.924
+    },
+    {
+      "text": "slow",
+      "key": true,
+      "scene": "empty",
+      "start": 32.924,
+      "end": 33.204
+    },
+    {
+      "text": "down.",
+      "key": true,
+      "scene": "empty",
+      "start": 33.204,
+      "end": 33.524
+    },
+    {
+      "text": "That's",
+      "key": false,
+      "scene": "empty",
+      "start": 33.944,
+      "end": 34.204
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "empty",
+      "start": 34.204,
+      "end": 34.224
+    },
+    {
+      "text": "four",
+      "key": true,
+      "scene": "empty",
+      "start": 34.224,
+      "end": 34.564
+    },
+    {
+      "text": "two",
+      "key": true,
+      "scene": "empty",
+      "start": 34.564,
+      "end": 34.904
+    },
+    {
+      "text": "nine,",
+      "key": true,
+      "scene": "empty",
+      "start": 34.904,
+      "end": 35.244
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "empty",
+      "start": 35.244,
+      "end": 35.364
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "empty",
+      "start": 35.364,
+      "end": 35.444
+    },
+    {
+      "text": "server",
+      "key": false,
+      "scene": "empty",
+      "start": 35.444,
+      "end": 35.664
+    },
+    {
+      "text": "stays",
+      "key": true,
+      "scene": "empty",
+      "start": 35.664,
+      "end": 35.884
+    },
+    {
+      "text": "up.",
+      "key": true,
+      "scene": "empty",
+      "start": 35.884,
+      "end": 36.144
+    },
+    {
+      "text": "But",
+      "key": false,
+      "scene": "twist",
+      "start": 36.794,
+      "end": 37.014
+    },
+    {
+      "text": "here's",
+      "key": false,
+      "scene": "twist",
+      "start": 37.014,
+      "end": 37.234
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "twist",
+      "start": 37.234,
+      "end": 37.334
+    },
+    {
+      "text": "twist.",
+      "key": true,
+      "scene": "twist",
+      "start": 37.334,
+      "end": 37.594
+    },
+    {
+      "text": "One",
+      "key": false,
+      "scene": "twist",
+      "start": 38.154,
+      "end": 38.294
+    },
+    {
+      "text": "global",
+      "key": true,
+      "scene": "twist",
+      "start": 38.294,
+      "end": 38.534
+    },
+    {
+      "text": "bucket",
+      "key": false,
+      "scene": "twist",
+      "start": 38.534,
+      "end": 38.894
+    },
+    {
+      "text": "is",
+      "key": false,
+      "scene": "twist",
+      "start": 38.894,
+      "end": 39.194
+    },
+    {
+      "text": "not",
+      "key": false,
+      "scene": "twist",
+      "start": 39.194,
+      "end": 39.394
+    },
+    {
+      "text": "enough.",
+      "key": false,
+      "scene": "twist",
+      "start": 39.394,
+      "end": 39.654
+    },
+    {
+      "text": "A",
+      "key": false,
+      "scene": "twist",
+      "start": 40.154,
+      "end": 40.274
+    },
+    {
+      "text": "noisy",
+      "key": false,
+      "scene": "twist",
+      "start": 40.274,
+      "end": 40.514
+    },
+    {
+      "text": "user",
+      "key": false,
+      "scene": "twist",
+      "start": 40.514,
+      "end": 40.834
+    },
+    {
+      "text": "empties",
+      "key": false,
+      "scene": "twist",
+      "start": 40.834,
+      "end": 41.274
+    },
+    {
+      "text": "it,",
+      "key": false,
+      "scene": "twist",
+      "start": 41.274,
+      "end": 41.414
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "twist",
+      "start": 41.414,
+      "end": 41.754
+    },
+    {
+      "text": "everyone",
+      "key": true,
+      "scene": "twist",
+      "start": 41.754,
+      "end": 42.054
+    },
+    {
+      "text": "pays.",
+      "key": false,
+      "scene": "twist",
+      "start": 42.054,
+      "end": 42.374
+    },
+    {
+      "text": "So",
+      "key": false,
+      "scene": "peruser",
+      "start": 43.188,
+      "end": 43.408
+    },
+    {
+      "text": "you",
+      "key": false,
+      "scene": "peruser",
+      "start": 43.408,
+      "end": 43.528
+    },
+    {
+      "text": "give",
+      "key": false,
+      "scene": "peruser",
+      "start": 43.528,
+      "end": 43.668
+    },
+    {
+      "text": "each",
+      "key": true,
+      "scene": "peruser",
+      "start": 43.668,
+      "end": 43.848
+    },
+    {
+      "text": "user",
+      "key": false,
+      "scene": "peruser",
+      "start": 43.848,
+      "end": 44.088
+    },
+    {
+      "text": "their",
+      "key": false,
+      "scene": "peruser",
+      "start": 44.088,
+      "end": 44.268
+    },
+    {
+      "text": "own",
+      "key": false,
+      "scene": "peruser",
+      "start": 44.268,
+      "end": 44.408
+    },
+    {
+      "text": "bucket.",
+      "key": false,
+      "scene": "peruser",
+      "start": 44.408,
+      "end": 44.668
+    },
+    {
+      "text": "One",
+      "key": false,
+      "scene": "peruser",
+      "start": 45.168,
+      "end": 45.348
+    },
+    {
+      "text": "person",
+      "key": false,
+      "scene": "peruser",
+      "start": 45.348,
+      "end": 45.668
+    },
+    {
+      "text": "hits",
+      "key": false,
+      "scene": "peruser",
+      "start": 45.668,
+      "end": 45.868
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "peruser",
+      "start": 45.868,
+      "end": 46.028
+    },
+    {
+      "text": "limit.",
+      "key": false,
+      "scene": "peruser",
+      "start": 46.028,
+      "end": 46.208
+    },
+    {
+      "text": "The",
+      "key": false,
+      "scene": "peruser",
+      "start": 46.708,
+      "end": 46.808
+    },
+    {
+      "text": "rest",
+      "key": false,
+      "scene": "peruser",
+      "start": 46.808,
+      "end": 46.988
+    },
+    {
+      "text": "keep",
+      "key": false,
+      "scene": "peruser",
+      "start": 46.988,
+      "end": 47.128
+    },
+    {
+      "text": "going.",
+      "key": true,
+      "scene": "peruser",
+      "start": 47.128,
+      "end": 47.388
+    },
+    {
+      "text": "Amazon",
+      "key": true,
+      "scene": "real",
+      "start": 48.046,
+      "end": 48.446
+    },
+    {
+      "text": "API",
+      "key": true,
+      "scene": "real",
+      "start": 48.446,
+      "end": 48.926
+    },
+    {
+      "text": "Gateway,",
+      "key": true,
+      "scene": "real",
+      "start": 48.926,
+      "end": 49.646
+    },
+    {
+      "text": "Envoy,",
+      "key": true,
+      "scene": "real",
+      "start": 50.026,
+      "end": 50.466
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "real",
+      "start": 50.766,
+      "end": 50.866
+    },
+    {
+      "text": "Google's",
+      "key": false,
+      "scene": "real",
+      "start": 50.866,
+      "end": 51.246
+    },
+    {
+      "text": "Guava",
+      "key": true,
+      "scene": "real",
+      "start": 51.246,
+      "end": 51.526
+    },
+    {
+      "text": "library",
+      "key": false,
+      "scene": "real",
+      "start": 51.526,
+      "end": 52.026
+    },
+    {
+      "text": "all",
+      "key": false,
+      "scene": "real",
+      "start": 52.026,
+      "end": 52.386
+    },
+    {
+      "text": "use",
+      "key": false,
+      "scene": "real",
+      "start": 52.386,
+      "end": 52.646
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "real",
+      "start": 52.646,
+      "end": 52.746
+    },
+    {
+      "text": "token",
+      "key": false,
+      "scene": "real",
+      "start": 52.746,
+      "end": 52.966
+    },
+    {
+      "text": "bucket.",
+      "key": false,
+      "scene": "real",
+      "start": 52.966,
+      "end": 53.246
+    },
+    {
+      "text": "Give",
+      "key": false,
+      "scene": "recap",
+      "start": 53.984,
+      "end": 54.244
+    },
+    {
+      "text": "each",
+      "key": false,
+      "scene": "recap",
+      "start": 54.244,
+      "end": 54.504
+    },
+    {
+      "text": "user",
+      "key": false,
+      "scene": "recap",
+      "start": 54.504,
+      "end": 54.764
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "recap",
+      "start": 54.764,
+      "end": 54.924
+    },
+    {
+      "text": "bucket.",
+      "key": true,
+      "scene": "recap",
+      "start": 54.924,
+      "end": 55.104
+    },
+    {
+      "text": "Spend",
+      "key": false,
+      "scene": "recap",
+      "start": 55.524,
+      "end": 55.824
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "recap",
+      "start": 55.824,
+      "end": 55.924
+    },
+    {
+      "text": "token",
+      "key": true,
+      "scene": "recap",
+      "start": 55.924,
+      "end": 56.144
+    },
+    {
+      "text": "per",
+      "key": false,
+      "scene": "recap",
+      "start": 56.144,
+      "end": 56.364
+    },
+    {
+      "text": "request.",
+      "key": false,
+      "scene": "recap",
+      "start": 56.364,
+      "end": 56.764
+    },
+    {
+      "text": "Refill",
+      "key": true,
+      "scene": "recap",
+      "start": 57.184,
+      "end": 57.624
+    },
+    {
+      "text": "at",
+      "key": false,
+      "scene": "recap",
+      "start": 57.624,
+      "end": 57.704
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "recap",
+      "start": 57.704,
+      "end": 57.764
+    },
+    {
+      "text": "rate.",
+      "key": false,
+      "scene": "recap",
+      "start": 57.764,
+      "end": 57.964
+    },
+    {
+      "text": "Reject",
+      "key": true,
+      "scene": "recap",
+      "start": 58.344,
+      "end": 58.724
+    },
+    {
+      "text": "when",
+      "key": false,
+      "scene": "recap",
+      "start": 58.724,
+      "end": 58.884
+    },
+    {
+      "text": "empty.",
+      "key": false,
+      "scene": "recap",
+      "start": 58.884,
+      "end": 59.144
+    },
+    {
+      "text": "Where",
+      "key": false,
+      "scene": "cta",
+      "start": 59.802,
+      "end": 60.022
+    },
+    {
+      "text": "would",
+      "key": false,
+      "scene": "cta",
+      "start": 60.022,
+      "end": 60.122
+    },
+    {
+      "text": "you",
+      "key": false,
+      "scene": "cta",
+      "start": 60.122,
+      "end": 60.202
+    },
+    {
+      "text": "put",
+      "key": false,
+      "scene": "cta",
+      "start": 60.202,
+      "end": 60.322
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "cta",
+      "start": 60.322,
+      "end": 60.442
+    },
+    {
+      "text": "limit?",
+      "key": false,
+      "scene": "cta",
+      "start": 60.442,
+      "end": 60.662
+    },
+    {
+      "text": "Comment",
+      "key": true,
+      "scene": "cta",
+      "start": 61.082,
+      "end": 61.362
+    },
+    {
+      "text": "below,",
+      "key": false,
+      "scene": "cta",
+      "start": 61.362,
+      "end": 61.742
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "cta",
+      "start": 61.742,
+      "end": 62.202
+    },
+    {
+      "text": "follow",
+      "key": true,
+      "scene": "cta",
+      "start": 62.202,
+      "end": 62.442
+    },
+    {
+      "text": "for",
+      "key": false,
+      "scene": "cta",
+      "start": 62.442,
+      "end": 62.662
+    },
+    {
+      "text": "more.",
+      "key": false,
+      "scene": "cta",
+      "start": 62.662,
+      "end": 62.842
+    }
+  ]
+}

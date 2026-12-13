@@ -1,0 +1,122 @@
+{
+  "title": "Jev AI Tutorial: TypeSafe System One Setup Explained",
+  "description": "Jev AI is TypeSafe's System One model \u2014 not a chat LLM. Learn what it is, why it exists, and how to set it up.\nState + typed questions in \u2192 calibrated choice/score/noul decisions out. Official api.typesafe.ai path, Python SDK, and LangChain TypeSafeClassifier.\n\nChapters:\n0:00 Jev is not a chat LLM\n0:13 System One versus chat LLMs\n0:28 What Jev actually is\n0:44 Why developers care\n1:03 One request, many answers\n1:20 Support ticket request\n1:34 Typed answers back\n1:52 Setup in four steps\n2:09 First curl call\n2:26 Python SDK call\n2:44 LangChain TypeSafeClassifier\n2:58 Use case: ticket routing\n3:11 Use case: agent guardrails\n3:27 Use case: model routing\n3:40 Use case: confidence gates\n3:56 Limits to remember\n4:15 Recap\n\nSources:\nhttps://typesafe.ai/blog/introducing-system-one-models-and-jev\nhttps://docs.typesafe.ai/introduction/quickstart\nhttps://docs.typesafe.ai/api\nhttps://docs.typesafe.ai/models\nhttps://www.langchain.com/blog/building-a-harness-with-jev\n\nSubscribe @bytecodemedia\n\n#JevAI #TypeSafe #SystemOne #AIAgents #LangChain",
+  "tags": [
+    "Jev AI",
+    "TypeSafe",
+    "TypeSafe AI",
+    "System One",
+    "System One model",
+    "Jev tutorial",
+    "AI for developers",
+    "LLM alternative",
+    "structured decisions",
+    "agent guardrails",
+    "model routing",
+    "LangChain",
+    "TypeSafeClassifier",
+    "api.typesafe.ai",
+    "noul",
+    "calibrated AI",
+    "AI agents",
+    "backend AI",
+    "ByteCode Media",
+    "jev-latest",
+    "TYPESAFE_API_KEY",
+    "ticket routing",
+    "tool call safety",
+    "AI classification"
+  ],
+  "tags_char_count": 332,
+  "playlist": "AI for Developers: LLMs, RAG & Agents",
+  "category": "Science & Technology",
+  "language": "English",
+  "made_for_kids": false,
+  "chapters": [
+    {
+      "timestamp": "0:00",
+      "title": "Jev is not a chat LLM",
+      "seconds": 0.0
+    },
+    {
+      "timestamp": "0:13",
+      "title": "System One versus chat LLMs",
+      "seconds": 13.49
+    },
+    {
+      "timestamp": "0:28",
+      "title": "What Jev actually is",
+      "seconds": 27.81
+    },
+    {
+      "timestamp": "0:44",
+      "title": "Why developers care",
+      "seconds": 44.37
+    },
+    {
+      "timestamp": "1:03",
+      "title": "One request, many answers",
+      "seconds": 63.12
+    },
+    {
+      "timestamp": "1:20",
+      "title": "Support ticket request",
+      "seconds": 79.87
+    },
+    {
+      "timestamp": "1:34",
+      "title": "Typed answers back",
+      "seconds": 93.55
+    },
+    {
+      "timestamp": "1:52",
+      "title": "Setup in four steps",
+      "seconds": 112.26
+    },
+    {
+      "timestamp": "2:09",
+      "title": "First curl call",
+      "seconds": 128.55
+    },
+    {
+      "timestamp": "2:26",
+      "title": "Python SDK call",
+      "seconds": 146.11
+    },
+    {
+      "timestamp": "2:44",
+      "title": "LangChain TypeSafeClassifier",
+      "seconds": 163.73
+    },
+    {
+      "timestamp": "2:58",
+      "title": "Use case: ticket routing",
+      "seconds": 178.1
+    },
+    {
+      "timestamp": "3:11",
+      "title": "Use case: agent guardrails",
+      "seconds": 191.07
+    },
+    {
+      "timestamp": "3:27",
+      "title": "Use case: model routing",
+      "seconds": 206.97
+    },
+    {
+      "timestamp": "3:40",
+      "title": "Use case: confidence gates",
+      "seconds": 220.02
+    },
+    {
+      "timestamp": "3:56",
+      "title": "Limits to remember",
+      "seconds": 236.34
+    },
+    {
+      "timestamp": "4:15",
+      "title": "Recap",
+      "seconds": 254.85
+    }
+  ]
+}

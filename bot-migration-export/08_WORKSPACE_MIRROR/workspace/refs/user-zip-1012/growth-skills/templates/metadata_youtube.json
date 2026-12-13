@@ -1,0 +1,21 @@
+{
+  "platform": "youtube_short | youtube_long",
+  "topic_score": {"demand": 0, "fit": 0, "edge": 0},
+  "title_candidates": ["", "", "", "", ""],
+  "title": "",
+  "title_reason": "",
+  "description": "Line 1 hook + keyword.\nLine 2 what they learn.\n\n2-4 natural sentences.\n\n00:00 Intro (long videos only)\n\nNext: <link>\n\n#Topic #Tech #Shorts",
+  "hashtags": ["#Shorts", "#Docker", "#DevOps"],
+  "tags": ["exact title phrase", "variation 1", "variation 2", "topic for beginners", "misspelling", "sub niche", "channel name"],
+  "chapters": [],
+  "thumbnail": {"text_3_to_5_words": "", "concept": "A logo+text | B before/after | C big stat", "variants": 3},
+  "pinned_comment": "",
+  "playlist": "",
+  "category": "Science & Technology",
+  "language": "en",
+  "made_for_kids": false,
+  "altered_or_synthetic_disclosure": false,
+  "publish_time_local": "",
+  "hook_variants_tested": ["", "", ""],
+  "uniqueness_check": "what is different about this video vs the last 10 (idea, example, style)?"
+}

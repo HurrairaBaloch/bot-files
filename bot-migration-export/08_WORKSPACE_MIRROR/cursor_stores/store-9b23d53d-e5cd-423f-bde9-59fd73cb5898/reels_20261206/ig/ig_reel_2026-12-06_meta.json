@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-06",
+  "platform": "instagram",
+  "account": "@bytecodemedia",
+  "language": "en",
+  "topic": "how-garbage-collection-works",
+  "title": "How Garbage Collection Works",
+  "category": "HOW IT WORKS",
+  "theme": "mint",
+  "accent": "#3DFFA2",
+  "hook": "Interviewer asked: how does Java's garbage collection pause for under 1 millisecond?",
+  "hook_number": "<1 ms (ZGC sub-millisecond max pause, OpenJDK)",
+  "voice": {
+    "engine": "edge-tts 7.3.1 (venv)",
+    "voice": "en-US-AndrewNeural",
+    "rate": "+8%"
+  },
+  "acronyms_spoken": "none spoken (GC/ZGC/ms appear only on screen; voice says 'garbage collection' and '1 millisecond')",
+  "steps_on_screen": [
+    "01 Can't reach = garbage",
+    "02 Mark from the roots",
+    "03 Sweep the rest",
+    "04 Young and old"
+  ],
+  "recap_spoken_steps": 4,
+  "analogy": "Restaurant waiter clears a table only when it's empty (AnalogyCard preset waiter, step 1)",
+  "devices": [
+    "StampSlam ('FREED', step 3)",
+    "InterviewSayThis (recap, template)"
+  ],
+  "nov27_upgrades_applied": [
+    "Interviewer-asked hook, voice at frame 0, no lead silence, no pause after 'asked', payoff '1 millisecond' at 3.08 s, '<1 ms' card + moving heap board on frame 0",
+    "Real-life analogy drawn early in step 1 (waiter)",
+    "SFX on every visual change (pop/whoosh/click/buzz/chime/tick), ducked music under voice",
+    "Word-synced keyword captions, 2-3 word chunks, number+unit merged ('1 millisecond')",
+    "Continuous Camera pan/zoom across one board; motion every <=2 s",
+    "Persistent INTERVIEW PREP badge; 'Save this for your next interview' before recap",
+    "Cliffhanger edge case (list that never removes objects -> name the bug) + 'Could you explain garbage collection?' CTA",
+    "Dark mint theme with glowing accents"
+  ],
+  "sources": [
+    {
+      "claim": "ZGC sub-millisecond max pause times",
+      "url": "https://openjdk.org/projects/zgc/"
+    },
+    {
+      "claim": "Young objects tend to die young; G1 pauses range from milliseconds to seconds; ZGC works while app threads run",
+      "url": "https://openjdk.org/jeps/439"
+    },
+    {
+      "claim": "Weak generational hypothesis: most objects die young; young vs old generations",
+      "url": "https://docs.oracle.com/en/java/javase/26/gctuning/garbage-collector-implementation.html"
+    },
+    {
+      "claim": "Roots, reachability, mark-and-sweep, stop-the-world, cycles collected",
+      "url": "https://en.wikipedia.org/wiki/Tracing_garbage_collection"
+    }
+  ],
+  "sources_note": "All 4 URLs returned HTTP 200 without redirect on 2026-12-05 PKT. Oracle JDK 21 URLs redirected and were dropped.",
+  "composition": "GarbageCollection",
+  "cover_composition": "GarbageCollectionCover",
+  "script": "/workspace/video_project/ai-yotube/05_scripts/garbage-collection.script.json",
+  "timing_fix": "/workspace/video_project/ai-yotube/05_scripts/_gc_fix.py (+ _gc_step2_patch.py: step 2 re-aligned from a re-transcribed slice)",
+  "render_script": "/workspace/video_project/ai-yotube/05_scripts/_gc_render_chunks.sh",
+  "chunk_check": "/workspace/video_project/ai-yotube/05_scripts/_gc_chunks.py (123 chunks, 0 flagged, max 3 words)",
+  "scene_source": "/workspace/video_project/ai-yotube/04_projects/remotion-studio/src/videos/garbage-collection/",
+  "duration_s": 108.0,
+  "frames": 3238,
+  "fps": 30,
+  "resolution": "1080x1920",
+  "word_count_script": 323,
+  "caption_words": 74,
+  "caption_words_note": "74 words incl. 10 hashtags (plus 2 emoji)",
+  "caption_hashtags": 10,
+  "cover": "/workspace/video_project/out/ig_reel_2026-12-06_cover.png",
+  "caption": "/workspace/video_project/out/ig_reel_2026-12-06_caption.txt",
+  "contact_sheet": "/workspace/video_project/out/ig_contact_sheet_2026-12-06.png",
+  "built_at": "2026-12-05 PKT",
+  "status": "built for review: not posted, no APPROVE.json",
+  "sha256": "aaa366cacbdf14cc4981904d4858d41e3ff03917ea38b4fce8305f33bcd6ed01",
+  "loudness": {
+    "integrated_lufs": -14.0,
+    "true_peak_dbtp": -1.8,
+    "finalize": "finalize_video.py --tp=-2.0, check_loudness.py PASS"
+  },
+  "render": "one chunked render (7 x <=500-frame muted chunks + one WAV, concurrency 3, timeout 240 s), muxed, then finalize. No extra render passes.",
+  "known_issues": "Frame 0: top bar/INTERVIEW PREP badge fade in over the first frames (ReelShell default); first caption word pops in dim for a frame. Hook '<1 ms' is ZGC's figure (said as 'Java's'); voice says 'Modern Java collectors' in step 4. Save scene (~2.1 s) uses the template SaveForInterview with an empty lower half."
+}

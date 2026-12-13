@@ -1,0 +1,3 @@
+SQL Interview Question #7: Why = NULL Finds 0 Rows
+SQL Null Values: Why = NULL Finds 0 Rows (Use IS NULL)
+SQL Interview Question #7: = NULL vs IS NULL

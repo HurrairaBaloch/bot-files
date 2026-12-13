@@ -1,0 +1,126 @@
+{
+ "title": "What Happens When You Type a URL? (Interview Answer)",
+ "alternates": [
+  "What Happens When You Type a URL? 9 Steps in 600ms",
+  "Type a URL, Press Enter: The Senior Interview Answer"
+ ],
+ "keyword": "what happens when you type a url",
+ "description": "What happens when you type a URL and press Enter? This is one of the most asked web and backend interview questions, and most answers skip half the journey. Here is the full answer in 9 stops: URL parsing and cache, DNS cache, DNS resolver (root, .com, name server), TCP handshake, TLS handshake, the HTTP request, CDN and load balancer, the response and status codes, and browser rendering (DOM, CSSOM, layout, paint). Plain-English analogies, a running millisecond timer, and the wrong vs right interview answer.\n\nWhich stop surprised you most? Answer in one word: DNS, TLS or render.\n\nChapters\n0:00 What happens when you type a URL (the full answer)\n0:16 The answer that fails interviews\n0:31 The whole journey as a letter\n0:50 Stop 1: The browser reads the URL\n1:13 Stop 2: DNS cache\n1:34 Stop 3: DNS resolver (root, .com, name server)\n2:16 Quick check: TCP or TLS first?\n2:26 Stop 4: TCP handshake\n3:05 Stop 5: TLS handshake (the S in HTTPS)\n3:49 180 ms and no page yet\n3:59 Stop 6: The HTTP request\n4:16 Stop 7: CDN, load balancer, server\n4:52 Stop 8: The response and status codes\n5:12 Stop 9: Rendering (DOM, CSSOM, layout, paint)\n5:51 Bonus: HTTP/3 and QUIC\n6:08 Wrong vs right interview answer\n6:27 The answer in one breath\n6:53 3 tips to nail it\n7:10 Which stop surprised you?\n\nWatch next:\nSystem design: https://www.youtube.com/watch?v=0YzZpwNnViw\nRelated Short: https://youtube.com/shorts/EXup8RlJbHQ\n\nSubscribe for more interview answers: https://www.youtube.com/@bytecodemedia?sub_confirmation=1\n\nFollow ByteCode Media: Instagram https://www.instagram.com/bytecodemedia/ | Facebook https://www.facebook.com/profile.php?id=61594163806336\n\nTimings on screen are an example (about 50 ms round trip); real numbers vary. Sources: RFC 1034, 9293, 8446, 9110, 9000, MDN \"How browsers work\".\n\n#coding #programming #developer #softwareengineer #tech",
+ "chapters": [
+  {
+   "t": "0:00",
+   "label": "What happens when you type a URL (the full answer)"
+  },
+  {
+   "t": "0:16",
+   "label": "The answer that fails interviews"
+  },
+  {
+   "t": "0:31",
+   "label": "The whole journey as a letter"
+  },
+  {
+   "t": "0:50",
+   "label": "Stop 1: The browser reads the URL"
+  },
+  {
+   "t": "1:13",
+   "label": "Stop 2: DNS cache"
+  },
+  {
+   "t": "1:34",
+   "label": "Stop 3: DNS resolver (root, .com, name server)"
+  },
+  {
+   "t": "2:16",
+   "label": "Quick check: TCP or TLS first?"
+  },
+  {
+   "t": "2:26",
+   "label": "Stop 4: TCP handshake"
+  },
+  {
+   "t": "3:05",
+   "label": "Stop 5: TLS handshake (the S in HTTPS)"
+  },
+  {
+   "t": "3:49",
+   "label": "180 ms and no page yet"
+  },
+  {
+   "t": "3:59",
+   "label": "Stop 6: The HTTP request"
+  },
+  {
+   "t": "4:16",
+   "label": "Stop 7: CDN, load balancer, server"
+  },
+  {
+   "t": "4:52",
+   "label": "Stop 8: The response and status codes"
+  },
+  {
+   "t": "5:12",
+   "label": "Stop 9: Rendering (DOM, CSSOM, layout, paint)"
+  },
+  {
+   "t": "5:51",
+   "label": "Bonus: HTTP/3 and QUIC"
+  },
+  {
+   "t": "6:08",
+   "label": "Wrong vs right interview answer"
+  },
+  {
+   "t": "6:27",
+   "label": "The answer in one breath"
+  },
+  {
+   "t": "6:53",
+   "label": "3 tips to nail it"
+  },
+  {
+   "t": "7:10",
+   "label": "Which stop surprised you?"
+  }
+ ],
+ "tags": [
+  "What Happens When You Type a URL? (Interview Answer)",
+  "what happens when you type a url",
+  "what happens when you type a url in browser",
+  "what happens when you type google.com",
+  "web interview questions",
+  "system design interview",
+  "how dns works",
+  "tcp handshake",
+  "tls handshake",
+  "how https works",
+  "http request response",
+  "how browsers render a page",
+  "backend interview questions",
+  "networking basics for developers"
+ ],
+ "hashtags": "#coding #programming #developer #softwareengineer #tech",
+ "comment_question": "Which stop surprised you most? Answer in one word: DNS, TLS or render.",
+ "pinned_comment": null,
+ "made_for_kids": false,
+ "category": "Education",
+ "playlist": [
+  "Interview Questions"
+ ],
+ "related_short": "https://youtube.com/shorts/EXup8RlJbHQ",
+ "watch_next": [
+  "0YzZpwNnViw"
+ ],
+ "end_screen": {
+  "video": "0YzZpwNnViw",
+  "subscribe": true,
+  "from": "7:10"
+ },
+ "thumbnail_variants": [
+  "thumb_A.png",
+  "thumb_B.png",
+  "thumb_C.png"
+ ],
+ "captions": "captions.srt"
+}

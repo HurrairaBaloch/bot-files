@@ -1,0 +1,46 @@
+# Topic flavors — pick one via --genre or auto from topic keywords
+defaults:
+  aspect_ratio: "9:16"
+  clip_seconds: 10
+  cast_size: 6
+
+genres:
+  what_if:
+    arc: [hook, setup, rule_reveal, escalation, consequence, payoff]
+    mood: curious, playful, uncanny
+    palette_hint: bright readable sets with one strange prop
+  thriller:
+    arc: [hook, unease, threat, chase_or_trap, twist, landing]
+    mood: tense, cool shadows, sharp cuts
+    palette_hint: night streets, warehouses, dim interiors — only when topic fits
+  comedy:
+    arc: [hook, setup, joke_escalation, bigger_fail, bigger_fail_2, punchline]
+    mood: buoyant, exaggerated expressions
+    palette_hint: warm daylight, colorful rooms
+  mystery:
+    arc: [hook, clue, red_herring, discovery, confrontation, reveal]
+    mood: investigative, quiet push-ins
+    palette_hint: libraries, alleys, foggy parks
+  sci_fi:
+    arc: [hook, invention, misuse, glitch, cascade, moral_or_twist]
+    mood: sleek props, clean light
+    palette_hint: labs, transit hubs, neon accents — still stylized 3D, not photoreal people
+  true_twist:
+    arc: [hook, mocker, escalation, you_see, proof, payoff]
+    mood: RicksClips-like true/odd fact energy
+    palette_hint: period or modern sets matching the claim
+
+keyword_map:
+  kidnap: thriller
+  crime: thriller
+  rain: what_if
+  umbrella: what_if
+  button: what_if
+  alien: sci_fi
+  robot: sci_fi
+  laugh: comedy
+  joke: comedy
+  detective: mystery
+  secret: mystery
+  ancient: true_twist
+  empire: true_twist

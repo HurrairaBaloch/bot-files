@@ -1,0 +1,9 @@
+Sliding window vs fixed window — here's the difference.
+Part 2 was the token bucket. Part 3: two common window counters.
+You'll learn why fixed windows allow burst spikes at the edges and how sliding windows smooth that out.
+Fixed window: the count resets every N seconds.
+Near the boundary, two windows can stack — and you get a burst.
+Sliding window: look back over the last N seconds continuously.
+That smooths the cap — no edge spike.
+Fixed is simple but spiky at edges. Sliding is smoother and fairer.
+Follow Bytecodemedia for more backend deep-dives.

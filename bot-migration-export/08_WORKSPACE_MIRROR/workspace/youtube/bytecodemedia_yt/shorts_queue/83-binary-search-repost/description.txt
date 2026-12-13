@@ -1,0 +1,15 @@
+How do you find 1 name in 1 billion names in only 30 steps? Binary search, explained simply (narration in Urdu/Hindi).
+
+• Keep the list sorted and look at the middle name
+• Is your name before or after it? Throw away half the list
+• Double 2 thirty times = 1,073,741,824, so 30 steps are enough
+
+Twist: Java's binary search had a (low + high) / 2 overflow bug that hid for about 9 years. The fix: low + (high - low) / 2
+
+Roman Urdu: 1 arab naamon mein ek naam sirf 30 steps mein kaise milta hai? Binary search ka trick.
+
+100,000 items: how many steps? Tell me in the comments.
+
+Subscribe: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+#Shorts #binarysearch #algorithms #dsa #java #coding #programming #techinurdu #bytecodemedia

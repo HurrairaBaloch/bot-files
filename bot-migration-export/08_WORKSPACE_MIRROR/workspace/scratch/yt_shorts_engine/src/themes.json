@@ -1,0 +1,262 @@
+{
+ "_note": "Topic theme library (Waqas via tech expert 2026-10-31 19:40 PKT). Every NEW Reel picks a themeId; never reuse the previous 3 Reels' or the same-day other slot's theme. bg may be a CSS gradient; bgBase is its mean colour (used for luminance/pill/gate).",
+ "security-navy": {
+  "kind": "dark",
+  "cats": [
+   "security",
+   "vpn",
+   "auth",
+   "encryption",
+   "privacy"
+  ],
+  "bg": "#0B1530",
+  "bgBase": "#0B1530",
+  "bgGrid": "rgba(120,160,255,0.10)",
+  "card": "#15234A",
+  "ink": "#EAF0FF",
+  "sub": "#9FB0D8",
+  "accent": "#38E1C6",
+  "accent2": "#5B8CFF",
+  "line": "#34477A",
+  "bad": "#FF5C6C",
+  "shadow": "0 10px 30px rgba(0,0,0,0.45), 0 2px 6px rgba(0,0,0,0.30)"
+ },
+ "network-teal": {
+  "kind": "dark",
+  "cats": [
+   "networking",
+   "dns",
+   "http",
+   "internet",
+   "protocols"
+  ],
+  "bg": "#062A2E",
+  "bgBase": "#062A2E",
+  "bgGrid": "rgba(80,220,210,0.10)",
+  "card": "#0D3D42",
+  "ink": "#E6FFFB",
+  "sub": "#8CC7C1",
+  "accent": "#FFC857",
+  "accent2": "#2DD4BF",
+  "line": "#1F5E62",
+  "bad": "#FF6B6B",
+  "shadow": "0 10px 30px rgba(0,0,0,0.45), 0 2px 6px rgba(0,0,0,0.30)"
+ },
+ "ai-purple": {
+  "kind": "gradient",
+  "cats": [
+   "ai",
+   "llm",
+   "ml",
+   "agents",
+   "prompting"
+  ],
+  "bg": "linear-gradient(165deg,#2A0F5C 0%,#1A0B3D 55%,#120829 100%)",
+  "bgBase": "#1E0C45",
+  "bgGrid": "rgba(200,160,255,0.10)",
+  "card": "#2E1666",
+  "ink": "#F5EEFF",
+  "sub": "#C4B0EC",
+  "accent": "#F472D0",
+  "accent2": "#A78BFA",
+  "line": "#4B2C8F",
+  "bad": "#FF6B81",
+  "shadow": "0 10px 30px rgba(0,0,0,0.50), 0 2px 6px rgba(0,0,0,0.30)"
+ },
+ "db-green": {
+  "kind": "light",
+  "cats": [
+   "databases",
+   "sql",
+   "postgres",
+   "indexes",
+   "data"
+  ],
+  "bg": "#EAF7EE",
+  "bgBase": "#EAF7EE",
+  "bgGrid": "rgba(20,110,60,0.09)",
+  "card": "#FFFFFF",
+  "ink": "#0C2A18",
+  "sub": "#4D6B58",
+  "accent": "#15803D",
+  "accent2": "#B45309",
+  "line": "#A7D3B5",
+  "bad": "#DC2626",
+  "shadow": "0 10px 30px rgba(12,42,24,0.10), 0 2px 6px rgba(12,42,24,0.06)"
+ },
+ "career-amber": {
+  "kind": "tinted",
+  "cats": [
+   "career",
+   "jobs",
+   "interviews",
+   "salary",
+   "seniority"
+  ],
+  "bg": "#FFF1DC",
+  "bgBase": "#FFF1DC",
+  "bgGrid": "rgba(150,80,0,0.09)",
+  "card": "#FFFFFF",
+  "ink": "#2B1700",
+  "sub": "#7A5A33",
+  "accent": "#D97706",
+  "accent2": "#9D174D",
+  "line": "#E9C899",
+  "bad": "#DC2626",
+  "shadow": "0 10px 30px rgba(43,23,0,0.10), 0 2px 6px rgba(43,23,0,0.06)"
+ },
+ "cloud-sky": {
+  "kind": "gradient",
+  "cats": [
+   "cloud",
+   "devops",
+   "docker",
+   "kubernetes",
+   "ci"
+  ],
+  "bg": "linear-gradient(180deg,#DFF1FF 0%,#F4FAFF 100%)",
+  "bgBase": "#E9F5FF",
+  "bgGrid": "rgba(0,90,170,0.08)",
+  "card": "#FFFFFF",
+  "ink": "#0A2540",
+  "sub": "#4F6B86",
+  "accent": "#0284C7",
+  "accent2": "#EA580C",
+  "line": "#A9CBE6",
+  "bad": "#DC2626",
+  "shadow": "0 10px 30px rgba(10,37,64,0.10), 0 2px 6px rgba(10,37,64,0.06)"
+ },
+ "code-graphite": {
+  "kind": "dark",
+  "cats": [
+   "languages",
+   "coding",
+   "clean code",
+   "python",
+   "javascript"
+  ],
+  "bg": "#16181D",
+  "bgBase": "#16181D",
+  "bgGrid": "rgba(255,255,255,0.06)",
+  "card": "#22262E",
+  "ink": "#F2F4F8",
+  "sub": "#A3AAB8",
+  "accent": "#FACC15",
+  "accent2": "#4ADE80",
+  "line": "#3A404C",
+  "bad": "#F87171",
+  "shadow": "0 10px 30px rgba(0,0,0,0.50), 0 2px 6px rgba(0,0,0,0.30)"
+ },
+ "hardware-copper": {
+  "kind": "dark",
+  "cats": [
+   "hardware",
+   "cpu",
+   "gpu",
+   "memory",
+   "os"
+  ],
+  "bg": "#2A1610",
+  "bgBase": "#2A1610",
+  "bgGrid": "rgba(255,170,120,0.09)",
+  "card": "#3B2118",
+  "ink": "#FFF1E8",
+  "sub": "#D4A893",
+  "accent": "#FB923C",
+  "accent2": "#38BDF8",
+  "line": "#5E3727",
+  "bad": "#F43F5E",
+  "shadow": "0 10px 30px rgba(0,0,0,0.50), 0 2px 6px rgba(0,0,0,0.30)"
+ },
+ "web-coral": {
+  "kind": "tinted",
+  "cats": [
+   "web",
+   "frontend",
+   "browser",
+   "css",
+   "apis"
+  ],
+  "bg": "#FFE9E4",
+  "bgBase": "#FFE9E4",
+  "bgGrid": "rgba(170,40,20,0.08)",
+  "card": "#FFFFFF",
+  "ink": "#2E0F0A",
+  "sub": "#80524A",
+  "accent": "#E11D48",
+  "accent2": "#0F766E",
+  "line": "#F2BDB2",
+  "bad": "#B91C1C",
+  "shadow": "0 10px 30px rgba(46,15,10,0.10), 0 2px 6px rgba(46,15,10,0.06)"
+ },
+ "systems-slate": {
+  "kind": "light",
+  "cats": [
+   "system design",
+   "architecture",
+   "scaling",
+   "linux",
+   "cs basics"
+  ],
+  "bg": "#EEF0F4",
+  "bgBase": "#EEF0F4",
+  "bgGrid": "rgba(30,40,60,0.08)",
+  "card": "#FFFFFF",
+  "ink": "#111827",
+  "sub": "#596273",
+  "accent": "#7C3AED",
+  "accent2": "#0891B2",
+  "line": "#C3C8D2",
+  "bad": "#DC2626",
+  "shadow": "0 10px 30px rgba(17,24,39,0.10), 0 2px 6px rgba(17,24,39,0.06)"
+ },
+ "career-moss": {
+  "kind": "dark",
+  "cats": [
+   "career",
+   "roadmap",
+   "learning path",
+   "skills"
+  ],
+  "bg": "#123B10",
+  "bgBase": "#123B10",
+  "bgGrid": "rgba(190,240,150,0.06)",
+  "card": "#1C4E19",
+  "ink": "#F0FDE8",
+  "sub": "#A9C79C",
+  "accent": "#A3E635",
+  "accent2": "#7DD3FC",
+  "line": "#2E6B29",
+  "bad": "#FF6B6B",
+  "shadow": "0 10px 30px rgba(0,0,0,0.45), 0 2px 6px rgba(0,0,0,0.30)"
+ },
+ "terminal-green": {
+  "kind": "tinted",
+  "cats": [
+   "linux",
+   "terminal",
+   "shell",
+   "cli",
+   "ports"
+  ],
+  "bg": "#CDEBC8",
+  "bgBase": "#CDEBC8",
+  "bgGrid": "rgba(20,70,25,0.07)",
+  "card": "#FFFFFF",
+  "ink": "#10240F",
+  "sub": "#4A6447",
+  "accent": "#166534",
+  "accent2": "#0E7490",
+  "line": "#A9D3A2",
+  "bad": "#DC2626",
+  "shadow": "0 10px 30px rgba(16,36,15,0.12), 0 2px 6px rgba(16,36,15,0.06)",
+  "code": {
+   "card": "#13201A",
+   "ink": "#E8F5EC",
+   "sub": "#93B5A0",
+   "accent": "#4ADE80",
+   "accent2": "#67E8F9",
+   "shadow": "0 14px 36px rgba(19,32,26,0.35), 0 2px 6px rgba(19,32,26,0.2)"
+  }
+ }
+}

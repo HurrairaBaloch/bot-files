@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-02",
+  "platform": "instagram",
+  "slot": "IG daily Reel, 9:45-10:30 PKT window",
+  "youtube_short_repost": false,
+  "youtube_note": "Not handed to ByteCode YouTube (Nov 28 rule: no same-day Short repost of the IG Reel). Instagram only, no Facebook.",
+  "language": "en",
+  "topic": "how-a-load-balancer-works",
+  "title": "How a load balancer works",
+  "topic_pick_note": "TOPIC_BANK.md has no entry Waqas explicitly picked for Dec 2. Load balancer was the first candidate and the default pick. The only earlier use is the Oct 10 IG Reel 'reels/reel-sessions-load-balancer', which was about sticky sessions vs a shared session store, and a never-published Oct FB plan about readiness health checks. 'How a load balancer works' as a whole concept has not been posted. Git and git merge/rebase were skipped. English only.",
+  "theme": "lime",
+  "accent": "#C6FF3D",
+  "theme_note": "Not cyan #5EE7FF (Dec 1), mint #3DFFA2 (Nov 30), orange #FF7A1A (Nov 29) or purple #B07CFF (Nov 28). Lime was last used Nov 27. brand.ts, themes and the outro are untouched.",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "tts": "edge-tts 7.3.1 (venv /workspace/video_project/.venv)",
+  "devices": [
+    "LoadBalancerBoard",
+    "InterviewSayThis"
+  ],
+  "device_notes": "LoadBalancerBoard (styles.tsx) is step 3: ROUND ROBIN, where the pointer follows the spoken 'one, two, three, four, back to one', then LEAST CONNECTIONS, which picks S2 because it has the fewest open requests. InterviewSayThis is the 4-step 'say this in the interview' recap. Other visuals are custom (one-server overload, supermarket lanes, one-address diagram, request log, health-check board), not a third named device. No StampSlam, and LevelMetric is not used.",
+  "kit_used": [
+    "ReelShell",
+    "HookStage-style hook (two-line title + number card)",
+    "AnalogyCard(preset=queue)",
+    "Camera",
+    "PushIn",
+    "SaveForInterview",
+    "CliffhangerCard",
+    "Headline",
+    "CtaScene"
+  ],
+  "number_hook": {
+    "on_screen": "INTERVIEWER ASKED: / How a load balancer works / 1 million REQUESTS 4 servers / S1-S4 250,000 / 1,000,000 ÷ 4 = 250,000 requests each",
+    "spoken": "Interviewer asked how 4 servers share 1 million requests.",
+    "fact": "Plain arithmetic: 1,000,000 requests split evenly by round robin over 4 servers = 250,000 each. 1 million is an example load, not a claim about a named company.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Load_balancing_(computing)",
+      "https://nginx.org/en/docs/http/load_balancing.html"
+    ]
+  },
+  "nov27_upgrades_applied": [
+    "1 hook: 'Interviewer asked how 4 servers share 1 million requests.' Voice starts at 0.00 s (lead silence of 0.567 s cut by 05_scripts/_lb_fix.py). The first 0.2 s of the final mp4 has a mean of -13.1 dB, and silencedetect at -40 dB finds no silence in the first 6 s. It is an indirect question, so there is no pause after 'asked' ('asked' 0.50 s, 'how' 0.74 s). '4 servers' is spoken at 0.98 s and the payoff '1 million' at 1.88-2.40 s ('1' inside 2 s). Hook audio ends at 3.06 s and the hold ends at 3.26 s (frame 98). Frame 0 already shows the title, the '1 million REQUESTS 4 servers' card and live traffic dots flowing from the load balancer to S1-S4, plus a push-in, a light sweep and a blinking caret.",
+    "2 analogy: AnalogyCard preset 'queue' (REAL-LIFE ANALOGY: SUPERMARKET) at the start of step 1: 'A helper sends each shopper to a free lane' ≈ 'A load balancer does that for requests'. Below it, a board compares '1 CASHIER' (long red line) with '4 LANES + HELPER' (dots routed into lanes).",
+    "3 sound: 62 sfx() cues (pop, whoosh, click, buzz, chime, tick) on visual changes, plus ReelShell scene whooshes. ReelShell's looped, ducked music bed is used with the MUSIC constants unchanged (0.13 under voice, 0.19 in gaps).",
+    "4 captions: ReelShell KeywordCaptions show 1-3 words that pop in as spoken; unspoken words are hidden, and *keywords* and numbers are lime. '4 servers', '1 million requests', '250,000 each', '250,000 requests' and 'The 3 servers' each stay in one chunk. In data.json the recap words 'balancer,' and 'server,' got display-only commas so that 'load balancer' and 'round robin' stay in one chunk.",
+    "5 flow: problem and puzzle share ONE Camera board. Steps 1-4 plus the catch sit on ONE tall Camera board with 900 px pans and small zoom nudges (≤1.015). warnMotionGaps(60f) reports 0 gaps for LoadBalancer. Traffic dots, pointers and heartbeat pulses keep moving between word cues.",
+    "6 INTERVIEW PREP badge (ReelShell default, top-bar row, left half) plus a 'Save this for your next interview' scene right before the recap.",
+    "7 ending: CliffhangerCard edge case 'What if a user's login lives only on server 2? Comment how you'd fix it', with an S2 LOGIN SAVED → next request sent to S3 'WHO ARE YOU?' board (moving dot, pulsing). Then the unchanged CtaScene ('Could you explain a load balancer?').",
+    "8 dark lime theme (#080A06 bg, #C6FF3D glow accent). Red and amber are used only for errors and always sit on dark plates."
+  ],
+  "nits_handled": {
+    "hook_under_4s": "Hook scene runs 0-3.26 s. The hold ends 0.2 s after the hook audio ends (silencedetect). The hook line has no commas.",
+    "payoff_within_3s": "'1 million' is spoken at 1.88-2.40 s. '1 million' and '4 servers' are on screen from frame 0.",
+    "captions": "Chunks are 1-3 words (simulated from data.json with the same chunker). Lone-word phrases are glued by the chunker, unspoken words are hidden, and every number+unit stays in one chunk. Big on-screen numbers show their unit from the first frame they appear ('1 million' + 'REQUESTS', '250,000 REQUESTS EACH', '1,000,000 REQUESTS').",
+    "badges": "QuickFade 3-frame dips between scenes. The kickers are THE PROBLEM, THE PUZZLE, STEP 1-4, THE CATCH and YOUR TURN; none repeats the HOW IT WORKS pill. INTERVIEW PREP stays in the left half. Puzzle tiles are numbered 01-04 in order. The step 2 chip was shortened to 'HITS IT FIRST' and moved left of the load balancer so it doesn't cross the right edge.",
+    "early_cards": "Every step board is ghosted in before its pan. The analogy card is in at the start of step 1. The step 3 LoadBalancerBoard mounts 30 frames before step 3. Save text appears 8 frames before 'save', recap rows are in within about 0.1-0.5 s (Sequence -14 f), the CliffhangerCard is up at edge-scene frame 0 and the CTA starts 20 frames early.",
+    "recap_full_brightness": "All 4 recap rows are at full brightness from early in the recap and stay held for the rest of it (about 11 s).",
+    "counters": "The problem request counter starts at 412,000 (a real mid-load value) and climbs to 1,000,000. The load bar starts at 62%. No counter starts at 0.",
+    "red_text": "Every red or amber label sits on a rgba(0,0,0,0.78) plate.",
+    "LevelMetric": "not used",
+    "caption_words": "IG caption has 87 words (list numbers counted) + 10 hashtags, under ~90.",
+    "recap_count": "Spoken 'Four steps' = 4 recap rows = STEP 1-4 kickers = 4 puzzle tiles (HELPER AT THE DOOR, ONE ADDRESS, PICK A SERVER, HEALTH CHECKS) = 4 recap dots = 4 caption list items.",
+    "orders_match": "The order helper at the door / one address / picks a server (round robin or least connections) / health checks is the same in steps 1-4, the recap and the IG caption. The spoken round robin sequence 'one, two, three, four, back to one' matches the highlighted S1, S2, S3, S4, S1.",
+    "named_companies": "none in voice, video or caption",
+    "cover_matches_video": "Cover reads INTERVIEWER ASKED: / How a load / balancer works / 1 million REQUESTS 4 servers / TRAFFIC · LIVE LOAD BALANCER 4 SERVERS / S1-S4 250,000 / 1,000,000 ÷ 4 = 250,000 requests each, the same wording as the hook frame.",
+    "end_card": "CtaScene unchanged: Save/Share/Follow and @bytecodemedia at about y 1000-1270 (above the bottom 20%). Idle motion on the edge screen (bouncing arrow, pulsing ?, moving dot) and the CTA screen (typing caret, sweep)."
+  },
+  "duration_s": 107.2,
+  "frames": 3215,
+  "word_count_script": 313,
+  "length_note": "Longer than the db-index Reel (95.9 s) because the full template is kept: 4 steps, mid-video catch, save and edge beats. Nothing trimmed.",
+  "facts": {
+    "what_it_is": "A load balancer spreads incoming requests across a group of servers so no single server is overloaded. Clients talk to one address (Wikipedia: Load balancing (computing)).",
+    "round_robin": "Requests go to servers in turn. nginx uses round robin by default (nginx docs).",
+    "least_connections": "The next request goes to the server with the fewest active connections (nginx docs: least_conn). Spoken as 'fewest open requests'. The on-screen counts 6/2/5/4 are examples.",
+    "one_in_four": "If 1 of 4 servers is dead and plain round robin keeps sending to it, 1 in 4 requests lands on the dead server. This is simple arithmetic and the 'before health checks' case.",
+    "health_checks": "The balancer checks each server on an interval, stops sending traffic to a server that fails and adds it back once it passes. 'Every few seconds' is typical: HAProxy's check interval 'inter' defaults to 2000 ms. Intervals can be configured (AWS ALB target-group health checks have their own interval settings).",
+    "edge_answer_not_spoken": "Keep sessions in a shared store (a cache or database) so any server can read them, or use sticky sessions (nginx docs: Session persistence).",
+    "example_values": "S1-S4, shop.example.com, request IDs and all counts on screen are illustrative."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Load_balancing_(computing)",
+    "https://en.wikipedia.org/wiki/Round-robin_scheduling",
+    "https://nginx.org/en/docs/http/load_balancing.html",
+    "https://docs.haproxy.org/2.8/configuration.html",
+    "https://docs.aws.amazon.com/elasticloadbalancing/latest/application/target-group-health-checks.html"
+  ],
+  "sources_checked": "All 5 returned HTTP 200 from the box with no redirect on 2026-12-01 PKT. There are no named-company claims in the script.",
+  "composition": "LoadBalancer",
+  "cover_composition": "LoadBalancerCover",
+  "script": "/workspace/video_project/ai-yotube/05_scripts/load-balancer.script.json",
+  "timing_fix": "/workspace/video_project/ai-yotube/05_scripts/_lb_fix.py",
+  "render_script": "/workspace/video_project/ai-yotube/05_scripts/_lb_render_chunks.sh",
+  "scene_source": "/workspace/video_project/ai-yotube/04_projects/remotion-studio/src/videos/load-balancer/",
+  "contact_sheet": "/workspace/video_project/out/ig_contact_sheet_2026-12-02.png",
+  "cover": "/workspace/video_project/out/ig_reel_2026-12-02_cover.png",
+  "caption": "/workspace/video_project/out/ig_reel_2026-12-02_caption.txt",
+  "built_at": "2026-12-01 PKT",
+  "status": "built for review: not posted, no APPROVE.json",
+  "sha256": "10bc7e7737227ca9a8fddd24ef1ee4f6b420e92bd78aa223154dedbf3eab20e6",
+  "loudness": {
+    "integrated_lufs": -14.1,
+    "true_peak_dbtp": -2.9,
+    "finalize": "finalize_video.py --tp=-3.0 (the first pass at --tp=-2.0 measured TP -1.1, a FAIL, so it was redone). check_loudness.py PASS"
+  },
+  "known_issues": "Frame 0 shows the hook board but not the top bar or the INTERVIEW PREP badge, which fade in during the first frames as in earlier Reels (ReelShell default). The Reel is 107.2 s, about 11 s longer than Dec 1. Least-connections counts are illustrative. Camera pans can briefly show the edge of the previous step's board for about 20 frames (same as the wifi and db-index Reels)."
+}

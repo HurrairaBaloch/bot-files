@@ -1,0 +1,47 @@
+[
+ {
+  "frame": 60,
+  "seg": "hook",
+  "t": 1,
+  "lines": 2,
+  "words": 4,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 662.34375,
+   "h": 232.078125
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 560,
+  "minFont": 36,
+  "minFontText": "alice@mail.com",
+  "listMin": 999,
+  "hero": {
+   "x": 300,
+   "y": 630,
+   "w": 560,
+   "h": 627.1875
+  },
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": {
+   "x": 120,
+   "y": 1358,
+   "w": 740,
+   "h": 92
+  },
+  "headlineTracks": 1,
+  "captionTracks": 0
+ }
+]

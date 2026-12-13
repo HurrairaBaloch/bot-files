@@ -1,0 +1,198 @@
+{
+ "themeId": "ai-purple",
+ "staticCam": true,
+ "hook": {
+  "big": [
+   ""
+  ],
+  "win": {
+   "title": "",
+   "lines": []
+  },
+  "out": -5,
+  "back": 9999,
+  "shake": 9999
+ },
+ "titles": [
+  [
+   0,
+   "",
+   ""
+  ]
+ ],
+ "cam": [
+  [
+   0,
+   450,
+   500,
+   1
+  ]
+ ],
+ "nodes": [],
+ "arrows": [],
+ "fitEnd": false,
+ "topCaptions": [
+  [
+   0,
+   "Why do these lines *differ*?"
+  ],
+  [
+   "@Stack versus",
+   "Stack versus queue in *30s*"
+  ],
+  [
+   "@A stack piles",
+   "A *stack* piles up on top"
+  ],
+  [
+   "@That is your",
+   "Undo pops the *newest* first"
+  ],
+  [
+   "@A queue lines",
+   "A *queue* lines up in order"
+  ],
+  [
+   "@Real systems",
+   "Millions of *jobs* per second"
+  ],
+  [
+   "@And they spread",
+   "Queues spread across the *world*"
+  ],
+  [
+   "@So remember",
+   "*LIFO* stack, *FIFO* queue"
+  ]
+ ],
+ "blocks": [
+  {
+   "type": "strike",
+   "at": -0.6,
+   "wrong": "Same JS array",
+   "right": "Stack vs Queue",
+   "icon": "Layers",
+   "swapAt": "@Why?",
+   "note": "push/pop \u2260 push/shift",
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "code",
+   "at": "@That is your",
+   "title": "undo.js",
+   "key": 1,
+   "hlAt": 0.5,
+   "swapAt": "@comes off",
+   "bad": [
+    "history.push(edit)",
+    "history.shift()"
+   ],
+   "good": [
+    "history.push(edit)",
+    "history.pop()"
+   ],
+   "badOut": "> undid your OLDEST edit",
+   "goodOut": "> undid your newest edit",
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "table",
+   "at": "@Queue means",
+   "cols": [
+    "Stack",
+    "Queue"
+   ],
+   "rows": [
+    [
+     "LIFO",
+     "FIFO"
+    ],
+    [
+     "pop()",
+     "shift()"
+    ]
+   ],
+   "key": 1,
+   "keyAt": 1.0,
+   "top": 515,
+   "height": 950
+  }
+ ],
+ "motions": [
+  {
+   "type": "springwords",
+   "at": "@Stack versus",
+   "words": [
+    "STACK",
+    "VS",
+    "QUEUE"
+   ],
+   "accent": [
+    0,
+    2
+   ],
+   "sub": "in 30 seconds",
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "stack",
+   "at": "@A stack piles",
+   "items": [
+    "edit 1",
+    "edit 2",
+    "edit 3",
+    "edit 4"
+   ],
+   "step": 0.5,
+   "popAt": "@pop from",
+   "pops": 1,
+   "label": "last in, first out",
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "queue",
+   "at": "@A queue lines",
+   "items": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "step": 0.5,
+   "deqAt": "@front leaves",
+   "deq": 1,
+   "label": "first in, first out",
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "dotwave",
+   "at": "@Real systems",
+   "label": "millions of jobs / sec",
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "sphere",
+   "at": "@And they spread",
+   "label": "queues on every continent",
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "shine",
+   "at": "@So remember",
+   "word": "LIFO",
+   "items": [
+    "= stack"
+   ],
+   "step": 0.5,
+   "top": 515,
+   "height": 950
+  }
+ ]
+}

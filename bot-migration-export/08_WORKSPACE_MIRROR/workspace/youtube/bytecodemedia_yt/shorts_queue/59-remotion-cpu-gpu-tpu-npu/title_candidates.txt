@@ -1,0 +1,4 @@
+90 | CPU vs GPU vs TPU vs NPU: Your AI Is on the Wrong Chip | 4-way VS keyword first (top search term on the long video is tpu gpu), curiosity matching the hook Fan at 100%. Wrong chip.; differs from the long video title
+86 | CPU vs GPU vs TPU vs NPU Explained in 50 Seconds | keyword first, no curiosity
+82 | Why Your Laptop Fan Hits 100% Running AI | pain hook, keyword missing
+76 | What Is an NPU? (And Why Your Phone Has One) | narrow single chip

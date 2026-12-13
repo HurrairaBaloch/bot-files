@@ -1,0 +1,9 @@
+Your app retried a 429 instantly and failed again. Why?
+Run it: four calls in a row. 200, then three 429s.
+Like a ticket counter serving one person a second. Push in early? Come back in a second.
+429 means Too Many Requests. This API allows one call per second.
+The reply says Retry-After: one second. Retry sooner, and it's 429 again.
+The fix: sleep for Retry-After, then retry. Now every call gets 200.
+Retry now, you get 429, but wait first, and you get 200.
+Save this for your next API interview. One word: retry, or wait?
+Still retrying 429s instantly?

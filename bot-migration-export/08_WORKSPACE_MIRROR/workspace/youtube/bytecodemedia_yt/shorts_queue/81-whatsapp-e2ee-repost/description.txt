@@ -1,0 +1,13 @@
+How can WhatsApp not read your messages? End-to-end encryption with the Signal Protocol, explained in Urdu/Hindi (tech terms in English).
+
+• Each phone makes two keys: a public key for everyone, a private key that never leaves the phone
+• Both phones derive the same shared secret, which never crosses the network
+• The key changes after every message (Signal Protocol, on for all personal chats since 2016)
+
+Twist: metadata (who, when) is still visible to WhatsApp, and Google Drive/iCloud backups are not end-to-end encrypted unless you turn it on: Settings → Chats → Chat backup.
+
+Roman Urdu: WhatsApp khud bhi aap ke messages nahi parh sakta, lekin backup ko encrypted karna aap ki zimmedari hai.
+
+Subscribe: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+#Shorts #whatsapp #encryption #endtoendencryption #signalprotocol #cybersecurity #privacy #techinurdu #softwareengineering #bytecodemedia

@@ -1,0 +1,57 @@
+{
+  "language": "en",
+  "prob": 1,
+  "duration": 63.0435625,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.56,
+      "text": "Claude, I don't want hackers getting into my VibeCoded app, so please set up proper authentication,"
+    },
+    {
+      "start": 6.56,
+      "end": 14.96,
+      "text": "hide API keys, secure my database, enforce HTTPS, hash passwords, validate my form's server side,"
+    },
+    {
+      "start": 14.96,
+      "end": 21.28,
+      "text": "protect against XSS, log and monitor suspicious activity, lock down my admin routes, use"
+    },
+    {
+      "start": 21.28,
+      "end": 26.56,
+      "text": "parameterized queries, check my environment variables, add rate limiting, restrict my"
+    },
+    {
+      "start": 26.56,
+      "end": 32.88,
+      "text": "core's settings, add security headers, secure my session cookies, add CSRF protection, make"
+    },
+    {
+      "start": 32.88,
+      "end": 39.28,
+      "text": "password reset links expire, restrict file upload types and sizes, verify prices and payments,"
+    },
+    {
+      "start": 39.28,
+      "end": 45.12,
+      "text": "disable production debug mode, update vulnerable dependencies, remove unused packages,"
+    },
+    {
+      "start": 45.12,
+      "end": 51.04,
+      "text": "check for exposed files, scan my Git history for leaked secrets, revoke and replace compromised"
+    },
+    {
+      "start": 51.84,
+      "end": 56.24,
+      "text": "keys, run a thorough security review. And finally, test the protections and give me a"
+    },
+    {
+      "start": 56.24,
+      "end": 62.16,
+      "text": "report of findings and fixes. Comment Vibe and I'll send you the complete pre-launched security toolkit."
+    }
+  ]
+}
