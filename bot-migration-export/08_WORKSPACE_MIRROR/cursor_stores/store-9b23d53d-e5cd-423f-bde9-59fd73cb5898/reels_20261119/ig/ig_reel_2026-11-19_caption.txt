@@ -1,0 +1,12 @@
+1 arab names mein ek naam sirf 30 steps mein kaise milta hai? 🔍
+
+Binary search ka trick:
+• List sorted ho, beech wala naam dekho
+• Aap ka naam pehle hai ya baad mein? Aadhi list gayab
+• 2 ko 30 baar double karo = 1,073,741,824, is liye 30 steps
+
+Twist: Java ki binary search mein (low + high) / 2 wala bug lagbhag 9 saal chhupa raha. Fix: low + (high - low) / 2
+
+1 lakh items, kitne steps? Comment mein batao 👇
+
+#binarysearch #algorithms #dsa #java #git #coding #programming #softwareengineering #techinurdu #bytecodemedia

@@ -1,0 +1,27 @@
+{
+  "id": "wifi",
+  "title": "How WiFi Works",
+  "category": "HOW IT WORKS",
+  "short": "WIFI",
+  "theme": "mint",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "gap_s": 0.25,
+  "scenes": [
+    { "id": "hook", "text": "Interviewer asked how *2.4 billion* wiggles a second become your *WiFi*.",
+      "speak": "Interviewer asked how 2.4 billion wiggles a second become your WiFi." },
+    { "id": "problem", "text": "Your phone has no cable. Yet a video still streams to it. So the data must fly through the *air*, as *radio waves*. They are like light, but your eyes *can't see* them." },
+    { "id": "question", "text": "So how do *ones and zeros* ride on a wave, and reach only *your* phone? Let's build it." },
+    { "id": "step1", "text": "Step one. Think of a *flashlight* at night. Blink it on and off, and a friend can read your message. Your WiFi *router* does the same with radio waves. It changes the wave's *height* and *timing*, and each pattern means a few *ones and zeros*." },
+    { "id": "step2", "text": "Step two. The waves travel on a *channel*, like a lane on a road. *2.4 GHz* goes far and through walls, but it's crowded. *5 GHz* is faster, but it can't reach as far.",
+      "speak": "Step two. The waves travel on a channel, like a lane on a road. 2.4 gigahertz goes far and through walls, but it's crowded. 5 gigahertz is faster, but it can't reach as far." },
+    { "id": "step3", "text": "Step three. Many devices share one channel, so they take *turns*. Each one *listens* first. If the air is quiet, it talks. If not, it *waits* a random moment. Every message also carries an *address*, so your phone keeps only its own." },
+    { "id": "twist", "text": "But wait. Radio waves go through *walls*. Your neighbor's laptop can *hear* every message you send." },
+    { "id": "step4", "text": "Step four. *Lock* it with your WiFi *password*. It helps make a secret *key*, and every message is *scrambled* with it. Your neighbor only hears *noise*. And that's how *2.4 billion* wiggles a second become your *WiFi*." },
+    { "id": "save", "text": "*Save* this for your next *interview*." },
+    { "id": "recap", "text": "So, the router turns data into *waves*, sends them on a *channel*, devices take *turns*, and a *key* scrambles it. Four steps, and that's WiFi." },
+    { "id": "edge", "text": "Now the edge case. What if your neighbor's WiFi uses the *same channel*? *Comment* how you'd fix it." },
+    { "id": "cta", "text": "Could you explain *WiFi* in an interview? *Comment* below, and *follow* for more." }
+  ]
+}

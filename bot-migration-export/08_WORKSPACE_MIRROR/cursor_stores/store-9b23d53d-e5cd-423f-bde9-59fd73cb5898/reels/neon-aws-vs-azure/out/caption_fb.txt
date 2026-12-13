@@ -1,0 +1,19 @@
+AWS vs Azure: which cloud should you learn first?
+
+Same jobs, different names. Type "aws vm create" and AWS says: Found invalid choice 'vm', because on AWS a server is EC2.
+
+Servers: Amazon EC2 = Azure Virtual Machines
+File storage: Amazon S3 = Azure Blob Storage
+Serverless code: AWS Lambda = Azure Functions
+
+AWS wins if the job posts near you ask for it. Azure wins at companies that already run on Microsoft (sign-in with Microsoft Entra ID). Beginner certs: AWS Certified Cloud Practitioner or Azure Fundamentals (AZ-900).
+
+Learn one first. The ideas carry over to the other.
+
+Send this to a friend who is picking a cloud.
+
+Type 1 for AWS or 2 for Azure: comment below 👇
+
+#coding #programming #developer #softwareengineer #tech
+
+Full deep dive on YouTube: https://youtu.be/0YzZpwNnViw

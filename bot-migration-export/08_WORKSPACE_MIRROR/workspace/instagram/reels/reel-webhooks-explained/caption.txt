@@ -1,0 +1,15 @@
+Webhooks explained simply — here's how push events work.
+
+WHAT: A webhook is a callback URL your server gives another service. When an event happens, THEY push an HTTP POST to YOU — you don't keep asking.
+
+HOW:
+• Provider (Stripe / GitHub) fires an event.
+• POSTs JSON to your HTTPS endpoint.
+• Your app handles it — update DB, send email, trigger a job.
+
+Takeaway: Webhooks = push events. Polling = keep asking. Prefer webhooks when the other side supports them.
+
+Follow @bytecodemedia for more API deep-dives.
+
+#webhooks #api #backend #systemdesign #techtips
+@bytecodemedia

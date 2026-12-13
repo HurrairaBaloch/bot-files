@@ -1,0 +1,16 @@
+Few-shot vs zero-shot prompting.
+
+WHAT: Zero-shot = ask with no examples. Few-shot = include a few input→output examples so the model copies the pattern.
+
+HOW:
+• Zero-shot: one clear ask
+• Few-shot: 2–3 examples, then your ask
+• Few-shot for format / niche style / consistency
+• Zero-shot for simple, well-known tasks
+
+Takeaway: start zero-shot; switch to few-shot when format or style drifts.
+
+Follow @bytecodemedia for more prompt engineering.
+
+#ai #promptengineering #llm #largelanguagemodels #openai
+@bytecodemedia

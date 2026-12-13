@@ -1,0 +1,12 @@
+0:00 Where is the app's folder? (wrong guess)
+0:20 Everything starts at /
+0:42 Stop 1: where programs live (which nginx)
+1:13 Why /bin is a shortcut on Ubuntu (usr merge)
+1:33 Stop 2: config lives in /etc
+1:59 One app, split up by type
+2:15 /var/log and the real bug
+2:50 Why /var/log fills disks, journalctl, /tmp
+3:15 Stop 3: /home and /root
+3:36 /proc: a virtual folder from the kernel
+4:08 /dev: device files
+4:30 Recap table

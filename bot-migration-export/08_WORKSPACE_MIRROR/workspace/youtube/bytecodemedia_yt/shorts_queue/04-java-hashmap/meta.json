@@ -1,0 +1,41 @@
+{
+  "slug": "java-hashmap",
+  "source_path": "/workspace/instagram/reels/_fb_backfill/java-hashmap",
+  "aliases": [
+    "reel-java-hashmap-internals"
+  ],
+  "title": "Java HashMap Internals: What map.put Really Does #shorts",
+  "description": "Java HashMap internals: what map.put really does.\nSave this for your next Java interview.\nFollow @bytecodemedia for daily backend & AI explainers\n#shorts #programming #java #datastructures #codinginterview",
+  "tags": [
+    "java hashmap",
+    "hashmap internals",
+    "map.put",
+    "java",
+    "data structures",
+    "java interview",
+    "coding interview",
+    "programming",
+    "programming shorts",
+    "bytecode media"
+  ],
+  "playlist": "Coding Interview Prep",
+  "category": "Science & Technology",
+  "made_for_kids": false,
+  "language": "English",
+  "duration_s": 57.71,
+  "resolution": "720x1280",
+  "aspect_ratio": "9:16",
+  "has_audio": true,
+  "sha256": "4bd5e3e2a3781f60e22c38404280313edc4881e8a89cda1561f688948b0fb1c1",
+  "thumbnail": "cover.png",
+  "problems": [],
+  "blocked": false,
+  "warnings": [
+    "no PUBLISHED.json in source: Facebook-only backfill Reel (posted 2026-09-27, 154 FB views at staging); queued explicitly by user",
+    "source is the Business Suite 'Download HD' copy at 720x1280 (not 1080x1920); fine for Shorts",
+    "no cover.png in source: cover.png is the 2.5s hook frame upscaled to 1080x1920 (custom Shorts thumbnails can't be set until channel phone verification / from desktop Studio anyway)",
+    "description/title drafted from the FB caption only (caption's own follow line replaced by the standard one); content checked against a frame contact sheet"
+  ],
+  "draft_source": "hand-written",
+  "staged_at": "2026-10-04T14:17:20"
+}

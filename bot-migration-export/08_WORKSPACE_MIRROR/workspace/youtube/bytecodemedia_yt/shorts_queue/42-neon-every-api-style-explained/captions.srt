@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:08,371
+Every API style, explained in plain English. Your screen needs two fields, but the API sends you forty.
+
+2
+00:00:08,371 --> 00:00:13,414
+That's a classic REST problem. Fixed endpoints send fixed responses.
+
+3
+00:00:13,414 --> 00:00:20,484
+Think of ordering food. REST is a set menu. GraphQL lets you order exactly what you want.
+
+4
+00:00:20,484 --> 00:00:37,346
+REST uses URLs and HTTP methods. GraphQL lets the client ask for exact fields. gRPC sends compact binary messages between services. WebSocket keeps a connection open for live updates.
+
+5
+00:00:37,346 --> 00:00:47,211
+Public API? Use REST. Flexible front end? GraphQL. Fast service calls? gRPC. Live chat? WebSocket.
+
+6
+00:00:47,211 --> 00:00:54,500
+Remember: REST is simple, GraphQL is exact, gRPC is fast, and WebSocket is live.

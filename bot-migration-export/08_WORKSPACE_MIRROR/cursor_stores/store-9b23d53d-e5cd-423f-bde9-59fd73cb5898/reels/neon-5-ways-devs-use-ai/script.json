@@ -1,0 +1,57 @@
+[
+ {
+  "id": "hook",
+  "text": "AI wrote this regex. It accepts six digits.",
+  "tts": "A I wrote this regex. It accepts six digits."
+ },
+ {
+  "id": "tryit",
+  "text": "Run it: 123456 passes. Add ^ and $, and it fails.",
+  "tts": "Run it. Six digits pass. Add start and end anchors, and it fails."
+ },
+ {
+  "id": "analogy",
+  "text": "AI is a fast intern. Great drafts, but you check the work.",
+  "tts": "A I is a fast intern. Great drafts, but you check the work."
+ },
+ {
+  "id": "d1",
+  "text": "One: explain an error. Then reproduce the fix yourself.",
+  "tts": "One: explain an error. Then reproduce the fix yourself."
+ },
+ {
+  "id": "d2",
+  "text": "Two: write tests. Check each test can actually fail.",
+  "tts": "Two: write tests. Check each test can actually fail."
+ },
+ {
+  "id": "q",
+  "text": "Quick vote: type 1 if you use AI daily, 2 if not yet.",
+  "tts": "Quick vote. Type one if you use A I daily, two if not yet."
+ },
+ {
+  "id": "d3",
+  "text": "Three: read unfamiliar code. Then run it with real input.",
+  "tts": "Three: read unfamiliar code. Then run it with real input."
+ },
+ {
+  "id": "d4",
+  "text": "Four: draft docs. Check every command in them runs.",
+  "tts": "Four: draft docs. Check every command in them runs."
+ },
+ {
+  "id": "d5",
+  "text": "Five: regex and SQL. Test them on edge cases first.",
+  "tts": "Five: regex and S Q L. Test them on edge cases first."
+ },
+ {
+  "id": "recap",
+  "text": "Ask AI. Check the answer. Run it before you ship.",
+  "tts": "Ask A I. Check the answer. Run it before you ship."
+ },
+ {
+  "id": "cta",
+  "text": "So, type 1 if you use AI daily, or 2 if not yet.",
+  "tts": "So, type one if you use A I daily, or two if not yet."
+ }
+]

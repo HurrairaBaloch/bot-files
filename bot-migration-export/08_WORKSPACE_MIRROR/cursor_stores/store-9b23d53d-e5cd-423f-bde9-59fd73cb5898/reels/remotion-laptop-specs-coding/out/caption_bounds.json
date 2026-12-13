@@ -1,0 +1,10 @@
+{
+ "pass": true,
+ "top_min_y": 336,
+ "bottom_max_y": 1596,
+ "worst_bottom_t": 0.1,
+ "worst_top_t": 9.7,
+ "frames": 467,
+ "thr": 14,
+ "grab": "/workspace/instagram/reels/remotion-laptop-specs-coding/out/caption_box_grab.png"
+}

@@ -1,0 +1,33 @@
+[  0.00–  7.36] Claude, I don't want my vibe-coded app to feel slow and lose users, so please add skeleton loading screens.
+[  7.36– 10.24] Serve images in WebP or AVIF.
+[ 10.24– 12.44] Prevent duplicate API calls.
+[ 12.44– 15.00] Debounce search and autocomplete inputs.
+[ 15.00– 16.96] Paginate API results.
+[ 16.96– 19.28] Serve static files through a CDN.
+[ 19.28– 22.16] Move slow tasks to a background job queue.
+[ 22.16– 24.08] Fix N plus 1 queries.
+[ 24.08– 26.56] Enable brought-in ZIP compression.
+[ 26.56– 29.36] Cache frequently accessed data with Redis.
+[ 29.36– 31.44] Remove unused dependencies.
+[ 31.44– 34.04] Set timeouts for external API calls.
+[ 34.04– 36.88] Stream AI responses token by token.
+[ 36.88– 39.64] Update the UI before the server responds.
+[ 39.64– 42.00] Lazy load images below the screen.
+[ 42.00– 44.52] Run independent requests in parallel.
+[ 44.52– 47.08] Add database indexes for common queries.
+[ 47.08– 50.04] Trace slow backend requests with open telemetry.
+[ 50.04– 52.32] Place servers close to the database.
+[ 52.32– 55.24] Render pages on the server or at build time.
+[ 55.24– 57.88] Load third-party scripts after the page.
+[ 57.88– 59.88] Split JavaScript by page.
+[ 59.88– 61.88] Virtualize long lists.
+[ 61.88– 64.04] Select only the columns you need.
+[ 64.04– 65.96] Use database connection pooling.
+[ 65.96– 68.36] Prevent unnecessary re-renders.
+[ 68.36– 70.84] Enable browser caching for static files.
+[ 70.84– 74.00] Load balanced traffic across multiple app instances.
+[ 74.00– 76.64] Self-host fonts and limit font weights.
+[ 76.64– 79.76] Track real user speed with a performance monitoring tool.
+[ 79.76– 82.28] Test on slow phones and networks.
+[ 82.28– 83.88] Comment app and I'll send you
+[ 83.88– 85.80] the complete app performance toolkit.

@@ -1,0 +1,21 @@
+from PIL import Image,ImageDraw,ImageFont,ImageFilter
+G='/usr/share/fonts/truetype/sand-box/google/';IN=G+'Inter/Inter-VariableFont_opsz,wght.ttf'
+bg=Image.open('cover_bg.png').convert('RGB').resize((1080,1920),Image.LANCZOS).filter(ImageFilter.GaussianBlur(3))
+ov=Image.new('RGBA',(1080,1920),(0,0,0,0));d=ImageDraw.Draw(ov);d.rectangle((0,0,1080,1920),fill=(0,0,0,110))
+x0,y0,x1=60,560,1020
+sh=Image.new('RGBA',(1080,1920),(0,0,0,0));ImageDraw.Draw(sh).rounded_rectangle((x0+10,y0+20,x1+10,y0+330),30,fill=(0,0,0,170))
+ov=Image.alpha_composite(sh.filter(ImageFilter.GaussianBlur(18)),ov);d=ImageDraw.Draw(ov)
+d.rounded_rectangle((x0,y0,x1,y0+300),26,fill=(53,54,58,255))
+for k,c in enumerate([(255,95,86),(255,189,46),(39,201,63)]): d.ellipse((x0+30+k*42,y0+30,x0+56+k*42,y0+56),fill=c)
+d.rounded_rectangle((x0+190,y0+16,x0+560,y0+74),14,fill=(32,33,36,255))
+d.text((x0+215,y0+28),"Example Domain",font=ImageFont.truetype(IN,30),fill=(230,230,230))
+d.rectangle((x0,y0+80,x1,y0+300),fill=(32,33,36,255))
+d.rounded_rectangle((x0+30,y0+110,x1-30,y0+200),45,fill=(60,64,67,255))
+d.ellipse((x0+62,y0+137,x0+98,y0+173),outline=(180,180,180),width=4)
+d.text((x0+120,y0+128),"example.com",font=ImageFont.truetype(IN,48),fill=(240,240,240))
+d.rectangle((x0,y0+206,x0+700,y0+214),fill=(66,133,244,255))
+d.text((x0+40,y0+235),"Loaded in 0.065 s",font=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf',38),fill=(255,196,0))
+A=ImageFont.truetype(G+'Anton/Anton-Regular.ttf',210)
+d.text((540,1110),"9 STOPS,",font=A,fill=(255,255,255),anchor='mm',stroke_width=6,stroke_fill=(0,0,0))
+d.text((540,1330),"65ms",font=A,fill=(255,196,0),anchor='mm',stroke_width=6,stroke_fill=(0,0,0))
+Image.alpha_composite(bg.convert('RGBA'),ov).convert('RGB').save('../cover.png')

@@ -1,0 +1,15 @@
+How does an app count a billion unique users in 12 KB? 🔢
+
+HyperLogLog trades exact counts for tiny memory:
+• Hash each user, count the leading zeros. 20 zeros ≈ a million users
+• Split hashes into 16,384 buckets and keep the longest run in each
+• 6 bits per bucket = 12 KB, with about 0.81% error
+Counters merge by max per bucket, so nobody is counted twice.
+
+Redis has PFADD and PFCOUNT. BigQuery's APPROX_COUNT_DISTINCT uses HyperLogLog++.
+
+What would you count with it? Comment below 👇
+
+Subscribe: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+#Shorts #hyperloglog #systemdesign #redis #bigdata #datastructures #softwareengineering #backend #programming #coding

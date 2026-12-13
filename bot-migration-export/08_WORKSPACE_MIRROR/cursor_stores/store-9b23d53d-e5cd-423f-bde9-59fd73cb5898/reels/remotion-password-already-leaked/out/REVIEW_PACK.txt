@@ -1,0 +1,38 @@
+REVIEW PACK rev2 remotion-password-already-leaked (FB 10:30 #35 NEW Reel) for 2026-11-04, Remotion engine 1080x1920 60fps
+mp4: /workspace/instagram/reels/remotion-password-already-leaked/out/reel.mp4
+sha256: 0b75319115db8d4db22e9159501aaede396ec89d4380d8b72e1950758beddf80
+duration: 41.800000s incl. end card (logo + SUBSCRIBE + bell). LUFS -14.0x, TP -1.4x. voice af_heart 0.85, Inter, static camera, music bed bcm_upbeat_loop_112bpm
+theme: code-graphite  (same-day deltaE web-coral vs code-graphite: bg 86.4, min accent 60.1)
+motions: ['dotwave', 'springwords', 'typing']  patterns: ['bignum', 'checklist', 'strike']
+hard gates: ALL PASS {"duration_35_55": {"pass": true, "info": "41.8s"}, "first_frame_check": {"pass": true, "info": "tech=['password'] broken_output='\\'Nobody uses \"password\"\\' struck out at frame 0, swapped to \\'Seen 52M+ times\\'; Have I Been Pwned' lit=18.5% (manifest+pixels; no OCR on box)"}, "tech_spelling": {"pass": true, "info": "clean"}, "empty_frame_check": {"pass": true, "info": "samples=83 min_lit=2.04% empty_at=[]"}, "early_payoff_6s": {"pass": true, "info": "payoff 'Seen 52M+ times' at 3.4s"}, "spoken_hook_problem_first": {"pass": true, "info": "first spoken sentence='Think nobody still uses the password, password?' words=7 title_only=False (title goes on the tile; speak the broken result first, <=10 words)"}, "safe_zone_4x5_icons": {"pass": true, "info": "max_outside_px=0 fail_frames=[] overlay=/workspace/instagram/reels/remotion-password-already-leaked/out/safe_zone_overlay.png"}, "end_card_logo_subscribe": {"pass": true, "info": "props.dur=39.89 video=41.80s end_card_grab=/workspace/instagram/reels/remotion-password-already-leaked/out/end_card.png (needs Remotion engine >=2026-10-30 safe build)"}, "caption_box_in_safe": {"pass": true, "info": "top caption min y=335 (>=285), bottom caption box max y=1589 (<=1635) incl glow/scale, grab=/workspace/instagram/reels/remotion-password-already-leaked/out/caption_box_grab.png"}, "bottom_caption_no_unspoken_preview": {"pass": true, "info": "chunks=23 preview_fail=0 "}}
+soft gates: {"soft_top_caption_4_7_words": {"pass": true, "info": "top captions word counts=[4, 4, 4, 4, 4, 4, 5]"}, "soft_no_camera_pan": {"pass": true, "info": "staticCam=True camera moves=0"}, "soft_arrow_flow_max_1": {"pass": true, "info": "arrows=0 flows(clustered by >3s gap)=0"}, "soft_patterns_2_4": {"pass": true, "info": "pattern kinds=['bignum', 'checklist', 'strike'] + arrow_flow=False"}, "soft_theme_differs_prev3": {"pass": false, "info": "theme=code-graphite reels/remotion-uuid-vs-autoincrement: bg dE=13.3<20.0; reels/remotion-laptop-specs-coding: bg dE=14.8<20.0"}, "soft_motions_2_3": {"pass": true, "info": "toolkit motions=['dotwave', 'springwords', 'typing']"}, "soft_motion_set_differs_prev": {"pass": true, "info": "motions=['dotwave', 'springwords', 'typing'] differ from ['reels/remotion-uuid-vs-autoincrement']"}, "soft_dynamic_top_caption": {"pass": true, "info": "topCaptions=7 word_timings=96"}, "soft_max_hold_3s": {"pass": true, "info": "longest static stretch=2.75s from 7.50s"}}
+safe-zone grab: /workspace/instagram/reels/remotion-password-already-leaked/out/safe_zone_overlay.png
+end card grab: /workspace/instagram/reels/remotion-password-already-leaked/out/end_card.png
+caption-box grab: /workspace/instagram/reels/remotion-password-already-leaked/out/caption_box_grab.png
+contact sheet: /workspace/instagram/reels/remotion-password-already-leaked/out/contact_sheet.png   cover: /workspace/instagram/reels/remotion-password-already-leaked/out/cover.png
+top captions: 0 Nobody uses *password*? Wrong | @Have I Seen *52 million+* times | @So is Never type it *anywhere* | @The safe Send only *5 characters* | @The site Compare the rest *locally* | @If it Matched? *Change it* now | @Leaked passwords Check yours? *Yes or no?*
+script: Think nobody still uses the password, password? Think again. Have I Been Pwned has seen it in data breaches over 52 million times. So is yours leaked? Never type it into a random site to find out. The safe check: your device hashes it with SHA-1 and sends only the first 5 characters. The site sends back every leaked hash with that start, and your device compares the rest locally. If it matches, change it everywhere, use a password manager, and turn on two-factor. Leaked passwords get tried first. Will you check yours? Yes or no?
+SOURCES: Have I Been Pwned Pwned Passwords range API, read live 2026-11-03 ~18:30 PKT: GET https://api.pwnedpasswords.com/range/5BAA6 returned 1,977 suffixes; SHA-1('password') = 5BAA61E4C9B93F3F0682250B6CF8331B7EE68FD8, count 52,372,427 (shown as '52 million+'). k-anonymity design (only first 5 hash chars sent): https://haveibeenpwned.com/API/v3#PwnedPasswords
+
+CAPTION:
+Think nobody still uses "password"? Have I Been Pwned has seen it in data breaches over 52 million times 🔑
+
+The safe way to check yours:
+• Your device hashes it with SHA-1
+• It sends only the first 5 characters of the hash
+• The site returns every leaked hash with that start, and your device compares the rest locally
+(This is how Have I Been Pwned's Pwned Passwords check works. Never type a password into a random site.)
+
+If it matches: change it everywhere, use a password manager, turn on two-factor.
+
+📤 Send this to a friend who reuses one password everywhere.
+💬 One word: checked? Yes or no?
+
+#cybersecurity #passwordsecurity #infosec #tech #coding
+
+Full deep dive on YouTube: https://youtu.be/j757KujtgXM
+
+YouTube link oEmbed 200 checked 2026-11-03 PKT (author ByteCode Media).
+APPROVE.json: not written (tech expert only). Not published.
+
+REV2 (tech expert REVISE 2026-11-03): engine Reel.tsx bottom captions now hide unspoken words (opacity 0, pop in when spoken); new hard gate bottom_caption_no_unspoken_preview (gates/caption_preview.py) PASS here, FAILS on rev1 mp4 (out/reel_rev1.mp4). Grabs: /workspace/instagram/reels/remotion-password-already-leaked/out/caption_grab_0024.png

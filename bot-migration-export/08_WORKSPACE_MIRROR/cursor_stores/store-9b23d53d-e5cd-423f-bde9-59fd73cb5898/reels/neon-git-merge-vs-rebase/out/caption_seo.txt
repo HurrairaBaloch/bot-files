@@ -1,0 +1,14 @@
+Git push rejected? Merge or rebase: which one do you run?
+
+Your teammate pushed first, so git push says "! [rejected] main -> main (fetch first)". You have to pull their work in first, and there are two ways.
+
+git pull --no-rebase (merge) keeps both lines and adds one merge commit.
+git pull --rebase replays your commit on top of theirs, so history stays one straight line. Then git push goes through.
+
+Rule: never rebase commits other people already pulled.
+
+Which one does your team use: merge or rebase? Tell us in one word 👇
+
+#coding #programming #developer #softwareengineer #git
+
+Full deep dive on YouTube: https://youtu.be/t_uXaF6orNk

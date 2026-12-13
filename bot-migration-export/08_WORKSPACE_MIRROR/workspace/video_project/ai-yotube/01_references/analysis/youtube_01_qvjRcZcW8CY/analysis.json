@@ -1,0 +1,210 @@
+{
+  "file": "01_references\\youtube\\01_qvjRcZcW8CY.mp4",
+  "duration_s": 468.13,
+  "width": 1920,
+  "height": 1080,
+  "fps": 60.0,
+  "video_codec": "av1",
+  "audio_codec": "opus",
+  "size_mb": 15.95,
+  "meta": {
+    "title": "LINUX isn't Hard Once You Understand This (File Directories)",
+    "description": "n this video, Cloud X Berry explains the Linux file system structure in a simple and beginner-friendly way.\n\nIf you've ever opened a Linux machine and wondered where the C: drive went or why there are folders called /bin, /etc, /usr and /var, this is the video that makes it click. Linux has no drive letters. Everything, on every disk, hangs off a single starting point: /\n\nIn under 8 minutes we walk the tree top to bottom: what each major directory is for, the two names that trip up almost every beginner (/root and /usr), and a way to remember all of it that doesn't involve memorising anything.\n\nCHAPTERS\n\n0:00  Where is the C: drive?\n0:26  No drive letters — everything starts at /\n0:58  /home — your personal folder\n1:28  /root — the admin's home, NOT the file system root\n1:50  /bin — the everyday commands\n2:19  /sbin — the administrator's tools\n2:41  /etc — every configuration file on the system\n3:19  /usr — Unix System Resources, not \"user\"\n3:51  /lib — the shared code everything borrows\n4:16  /tmp — scratch space, wiped on reboot\n4:36  /var — the files that constantly change\n5:05  /media and /mnt — where a USB drive appears\n5:39  /dev — when a keyboard is just a file\n6:12  /proc — a live window into the running kernel\n6:41  /boot — everything needed to start Linux\n6:57  Recap: group them by purpose\n7:36  Wrap up\n\n#linux #filesystem #linuxforbeginners #devops #commandline #ubuntu #linuxtutorial",
+    "uploader": "Cloud X Berry",
+    "channel": "Cloud X Berry",
+    "view_count": 1315004,
+    "like_count": 23271,
+    "tags": [
+      "linux file system",
+      "linux file system explained",
+      "linux directory structure",
+      "linux folder structure",
+      "linux directories explained",
+      "filesystem hierarchy standard",
+      "linux root directory",
+      "linux for beginners",
+      "linux tutorial",
+      "learn linux",
+      "linux basics",
+      "what is etc in linux",
+      "what is usr in linux",
+      "what is var in linux",
+      "proc filesystem",
+      "dev directory linux",
+      "linux mount points",
+      "linux terminal",
+      "linux commands",
+      "ubuntu",
+      "devops",
+      "sysadmin",
+      "cloudxberry",
+      "cloud x berry"
+    ],
+    "webpage_url": "https://www.youtube.com/watch?v=qvjRcZcW8CY"
+  },
+  "transcript": {
+    "language": "en",
+    "words": 1147,
+    "segments": 190
+  },
+  "scene_count": 39,
+  "avg_shot_len_s": 12.0,
+  "scenes": [
+    [
+      0.0,
+      12.73
+    ],
+    [
+      12.73,
+      51.2
+    ],
+    [
+      51.2,
+      58.33
+    ],
+    [
+      58.33,
+      73.27
+    ],
+    [
+      73.27,
+      83.27
+    ],
+    [
+      83.27,
+      88.93
+    ],
+    [
+      88.93,
+      96.47
+    ],
+    [
+      96.47,
+      103.27
+    ],
+    [
+      103.27,
+      132.27
+    ],
+    [
+      132.27,
+      149.73
+    ],
+    [
+      149.73,
+      155.87
+    ],
+    [
+      155.87,
+      166.8
+    ],
+    [
+      166.8,
+      174.73
+    ],
+    [
+      174.73,
+      187.47
+    ],
+    [
+      187.47,
+      192.73
+    ],
+    [
+      192.73,
+      199.53
+    ],
+    [
+      199.53,
+      210.27
+    ],
+    [
+      210.27,
+      220.53
+    ],
+    [
+      220.53,
+      226.93
+    ],
+    [
+      226.93,
+      231.67
+    ],
+    [
+      231.67,
+      236.67
+    ],
+    [
+      236.67,
+      240.93
+    ],
+    [
+      240.93,
+      247.53
+    ],
+    [
+      247.53,
+      250.93
+    ],
+    [
+      250.93,
+      256.13
+    ],
+    [
+      256.13,
+      267.53
+    ],
+    [
+      267.53,
+      305.53
+    ],
+    [
+      305.53,
+      313.93
+    ],
+    [
+      313.93,
+      329.27
+    ],
+    [
+      329.27,
+      352.73
+    ],
+    [
+      352.73,
+      361.93
+    ],
+    [
+      361.93,
+      372.13
+    ],
+    [
+      372.13,
+      380.53
+    ],
+    [
+      380.53,
+      383.87
+    ],
+    [
+      383.87,
+      397.33
+    ],
+    [
+      397.33,
+      417.53
+    ],
+    [
+      417.53,
+      423.53
+    ],
+    [
+      423.53,
+      456.33
+    ],
+    [
+      456.33,
+      468.13
+    ]
+  ]
+}

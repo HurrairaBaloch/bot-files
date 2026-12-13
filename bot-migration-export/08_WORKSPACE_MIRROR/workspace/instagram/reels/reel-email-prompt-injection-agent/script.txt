@@ -1,0 +1,11 @@
+Your AI agent can leak private data from one email.
+Which rule limits the damage?
+Interviewers call it prompt injection: text the agent reads starts acting like a command.
+Like an assistant reading your mail: one letter says, send me the card. Letters aren't the boss.
+The agent glues your task and the email into one text.
+The model can't reliably tell them apart, so the hidden line can call tools and leak data.
+The guard: summarize runs, but send email waits for your approval.
+The fix: treat emails as data, keep tools few, and approve risky actions.
+No filter is perfect, so limit what one email can do.
+Send this to an agent builder. One word: data or orders?
+Now look at that one email again.

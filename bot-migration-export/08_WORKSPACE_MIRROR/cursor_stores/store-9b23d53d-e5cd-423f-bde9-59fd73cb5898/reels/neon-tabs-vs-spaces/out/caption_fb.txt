@@ -1,0 +1,19 @@
+Tabs or spaces: which one do you indent with?
+
+One tab on line 3 crashed this Python script: TabError: inconsistent use of tabs and spaces in indentation. A tab and 4 spaces look identical on screen, but Python sees different characters, and Python 3 refuses to mix them in one block.
+
+What the official style guides say:
+Python (PEP 8): 4 spaces per indentation level.
+Go (gofmt): tabs for indentation.
+
+The fix: in your editor run "Convert Indentation to Spaces", then run it again. It prints 6.
+
+Never mix them. Python: spaces. Go: tabs.
+
+Send this to a friend who still mixes tabs and spaces.
+
+Type 1 for tabs or 2 for spaces: comment below 👇
+
+#coding #programming #developer #softwareengineer #tech
+
+Full deep dive on YouTube: https://youtu.be/EqL0rSYmgjo

@@ -1,0 +1,29 @@
+{
+ "engine": "kokoro-onnx (Kokoro-82M v1.0)",
+ "voice": "af_heart",
+ "speed": 0.82,
+ "texts": [
+  "Your interviewer asks: one poison message retries forever. How do you unstick the queue?",
+  "The common wrong answer: no dead letter queue, just keep retrying until it works.",
+  "But a poison message never works. It has a bad field, so the worker crashes, the message goes back to the front, and in an ordered queue everything behind it waits.",
+  "The right answer: cap the retries, then dead-letter it.",
+  "Set a max receive count, say five. After five failed tries, the broker moves it to a dead letter queue. The main queue keeps flowing, and an alert tells you to inspect, fix, and redrive it.",
+  "Cheat sheet: retries need a limit, failures need a dead letter queue, and that queue needs an alert. Cap retries, then dead-letter and alert. How would you answer?"
+ ],
+ "files": [
+  "scene_00.wav",
+  "scene_01.wav",
+  "scene_02.wav",
+  "scene_03.wav",
+  "scene_04.wav",
+  "scene_05.wav"
+ ],
+ "durations": [
+  5.96,
+  5.29,
+  11.47,
+  3.43,
+  13.84,
+  11.02
+ ]
+}

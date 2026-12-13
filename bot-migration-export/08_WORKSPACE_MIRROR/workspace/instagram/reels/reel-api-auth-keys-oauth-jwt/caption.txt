@@ -1,0 +1,15 @@
+API authentication: keys vs OAuth vs JWT (API set ends).
+
+WHAT: three different ways an API knows who (or what) is calling.
+
+HOW:
+• API key — shared secret in a header (simple service access)
+• OAuth — user delegates access without giving you their password
+• JWT — signed token for your own stateless sessions
+
+Takeaway: pick keys for services, OAuth for delegated login, JWT for your app's sessions.
+
+Follow @bytecodemedia for more backend and AI deep-dives.
+
+#APIs #backend #authentication #softwareengineer #webdev
+@bytecodemedia

@@ -1,0 +1,41 @@
+
+$ cat 00-verdict.txt
+Java is NOT dead.
+Android / Spring / Minecraft
+TIOBE #3 / Nov 2026
+
+$ cat 01-tiobe.txt
+Java: #3
+November 2026
+TIOBE popularity index
+NOT a job-openings count
+
+$ cat 02-android.txt
+Android: Java supported
+New apps: Kotlin-first
+Java APIs still supported
+Kotlin != Java removed
+
+$ cat 03-spring-bank.txt
+Spring: Java backends
+Deutsche Bank: Java
+Java 21 + Spring Boot
+Private Bank systems
+
+$ cat 04-minecraft.txt
+Minecraft: Java Edition
+PC / Mac / Linux
+A distinct edition
+Not all Minecraft = Java
+
+$ cat 05-context.txt
+Older != obsolete
+Systems need maintenance
+Requirements first
+Ecosystems matter
+
+$ cat 06-verdict.txt
+Do not pick from a meme.
+Check the ecosystem.
+Java is NOT dead.
+Dead or alive?

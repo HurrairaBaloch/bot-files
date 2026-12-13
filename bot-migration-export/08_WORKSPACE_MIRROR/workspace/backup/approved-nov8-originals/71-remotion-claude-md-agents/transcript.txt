@@ -1,0 +1,7 @@
+Just prompt harder. The AI agent will remember your repo. Wrong.
+Every Claude Code session starts with a fresh context window.
+Put the rules in a CLAUDE.md file at the project root. Claude reads it at session start.
+No CLAUDE.md? Claude Code can load AGENTS.md instead.
+Write build commands, folder layout, and hard don'ts. Keep it short and concrete.
+Example: always use pnpm, run pnpm test before commit, never push straight to main.
+Stop re-explaining the repo. Write CLAUDE.md once. Which rule first? Comment it.

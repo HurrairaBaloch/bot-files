@@ -1,0 +1,6 @@
+Same text. Java says false.
+Java == lied to me
+== SAYS EQUAL STRINGS DIFFER
+Same string. == says false.
+"hi" == "hi" is false in Java?
+Your Java == check is silently wrong

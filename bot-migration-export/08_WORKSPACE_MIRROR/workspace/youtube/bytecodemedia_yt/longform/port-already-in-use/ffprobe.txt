@@ -1,0 +1,15 @@
+codec_name=h264
+width=1920
+height=1080
+r_frame_rate=60/1
+duration=335.000000
+bit_rate=1237734
+codec_name=aac
+sample_rate=48000
+channels=1
+r_frame_rate=0/0
+duration=335.018000
+bit_rate=165213
+duration=335.018000
+size=59275989
+bit_rate=1415469

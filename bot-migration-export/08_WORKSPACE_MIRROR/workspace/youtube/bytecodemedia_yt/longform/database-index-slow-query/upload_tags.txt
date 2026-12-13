@@ -1,0 +1,1 @@
+database indexing explained,database index,sql index,b-tree,postgresql,postgres index,explain analyze,slow sql query,create index,composite index,database performance,sql interview questions,seq scan vs index scan

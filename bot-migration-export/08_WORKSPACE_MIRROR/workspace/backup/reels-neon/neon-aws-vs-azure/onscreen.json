@@ -1,0 +1,16 @@
+{
+ "frame0": ["AWS vs AZURE","terminal","$ aws vm create","aws: [ERROR]: An error occurred","(ParamValidation): argument","command: Found invalid choice 'vm'","\"vm\" IS AN AZURE WORD","AWS","server = EC2","AZURE","server = VM","same job, different name"],
+ "frame0_broken_output": "terminal: $ aws vm create -> aws: [ERROR]: An error occurred (ParamValidation): argument command: Found invalid choice 'vm' (red, real aws-cli/2.38.6 output) + red tile \"vm\" IS AN AZURE WORD",
+ "payoff": {"t": 1.5, "text": "\"vm\" IS AN AZURE WORD tile shakes red under the real AWS CLI error; AWS server = EC2 vs AZURE server = VM tiles visible from frame 0"},
+ "all": ["AWS vs AZURE","$ aws vm create","aws: [ERROR]: An error occurred","(ParamValidation): argument","command: Found invalid choice 'vm'","\"vm\" IS AN AZURE WORD","AWS","server = EC2","AZURE","server = VM","same job, different name","which cloud first?",
+ "Same job 2 NAMES","AWS console","Azure portal","search: server","EC2","Elastic Compute Cloud","Virtual","machines","Azure VMs","BOTH = A SERVER YOU RENT","Linux or Windows, billed per second",
+ "Like 2 PHONE brands","BRAND A","BRAND B","calls","photos","apps","different names, same jobs","learn one phone, you can use the other",
+ "Job 1: SERVERS","SERVERS","Virtual Machines","next: storage","next: serverless","a computer in the cloud","you pick CPU, RAM, OS",
+ "Job 2: STORAGE","STORAGE","S3","Blob Storage","files: images, backups, videos","pay for what you store",
+ "Quick VOTE","WHICH CLOUD FIRST?","1","2","Azure","type 1 or 2 below","1 = AWS   2 = Azure",
+ "Job 3: SERVERLESS","SERVERLESS","Lambda","Functions","your code runs, no server to manage","runs on events, pay per run",
+ "Each one WINS","AWS WINS IF","AZURE WINS IF","LOCAL JOBS","ask for AWS","MICROSOFT","shops & Microsoft 365","1st CERT","Cloud Practitioner","AZ-900 Fundamentals","Azure sign-in = Microsoft Entra ID","NO WRONG PICK",
+ "Learn ONE first","chat","Which cloud do I learn first?","Pick one. Learn servers,","storage, serverless.","The ideas carry over.","SKILLS TRANSFER","2nd cloud = mostly new names",
+ "AWS vs Azure in 3","SERVERS: EC2 / VMs","STORAGE: S3 / BLOB","LAMBDA / FUNCTIONS","same ideas, different names","start with either one",
+ "Your PICK?","send this to a friend picking a cloud"]
+}

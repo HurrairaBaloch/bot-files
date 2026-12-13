@@ -1,0 +1,26 @@
+{
+  "_note": "PATTERN ONLY (2026-11-27 upgrades). Copy to <id>.script.json and replace every <...>. Keep the full length: do not cut steps to make room for save/edge. Scene ids below are what 08_docs/REEL_UPGRADES_2026-11-27.md refers to.",
+  "id": "<id>",
+  "title": "How <X> Works",
+  "category": "HOW IT WORKS",
+  "short": "<X>",
+  "theme": "<accent: not the previous Reel's>",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "gap_s": 0.25,
+  "scenes": [
+    { "id": "hook", "text": "Interviewer asked: how does <X> do <*big number*> <thing>?" },
+    { "id": "problem", "text": "<why the big number is surprising, with the checkable math>" },
+    { "id": "question", "text": "So how does <X> pull that off? Let's build it." },
+    { "id": "step1", "text": "Step one. Think of a *<waiter / bouncer / kitchen>*. <one-line analogy>. That's exactly what <X> does: <real step 1>." },
+    { "id": "step2", "text": "Step two. <...>" },
+    { "id": "step3", "text": "Step three. <...>" },
+    { "id": "twist", "text": "But wait. <the catch>." },
+    { "id": "step4", "text": "Step four. <the fix>. That's your <*big number*>." },
+    { "id": "save", "text": "*Save* this for your next *interview*." },
+    { "id": "recap", "text": "So, <step 1>, <step 2>, <step 3>, and <step 4>. Four steps, <payoff>." },
+    { "id": "edge", "text": "Now the edge case. What if <*edge case*>? *Comment* how you'd fix it." },
+    { "id": "cta", "text": "Could you explain *<X>* in an interview? *Comment* below, and *follow* for more." }
+  ]
+}

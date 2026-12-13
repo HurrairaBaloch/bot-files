@@ -1,0 +1,10 @@
+Your page takes eight seconds to load. Which layer is slow?
+Here is every layer a request passes through, in one map.
+First, DNS turns the site name into an address.
+A load balancer spreads users across many servers.
+The app server runs your code.
+Before it asks the database, it checks the cache, a fast memory shelf.
+The database keeps everything for good.
+Slow jobs, like sending emails, wait in a queue and run later.
+Big files, like images, live in file storage, usually behind a CDN.
+So when a page is slow, don't guess. Walk the map, box by box, and you will find the slow layer. Start at the top.

@@ -1,0 +1,6 @@
+[blackdetect @ 0x7f05a00030c0] black_start:23.033333 black_end:23.4 black_duration:0.366667
+[blackdetect @ 0x7f05a00030c0] black_start:103.1 black_end:103.633333 black_duration:0.533333
+[blackdetect @ 0x7f05a00030c0] black_start:126.3 black_end:126.8 black_duration:0.5
+[blackdetect @ 0x7f05a00030c0] black_start:149.566667 black_end:150.033333 black_duration:0.466667
+[blackdetect @ 0x7f05a00030c0] black_start:182.7 black_end:183.066667 black_duration:0.366667
+[blackdetect @ 0x7f05a00030c0] black_start:272.7 black_end:273 black_duration:0.3

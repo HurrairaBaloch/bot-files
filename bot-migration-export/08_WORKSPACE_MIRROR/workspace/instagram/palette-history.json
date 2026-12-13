@@ -1,0 +1,179 @@
+{
+  "recent": [
+    "slate_amber",
+    "plum_lilac",
+    "wine_coral",
+    "forest_mint",
+    "charcoal_violet",
+    "midnight_cyan",
+    "graphite_orange",
+    "ink_emerald",
+    "deep_rose",
+    "slate_amber",
+    "neon_green",
+    "neon_violet"
+  ],
+  "last": "neon_violet",
+  "by_platform": {
+    "instagram": [
+      {
+        "slot": "2026-10-17 10:00 PKT ig_10:00",
+        "reel_folder": "reels/reel-http-404-410-400",
+        "style": "quiz",
+        "video_palette": "versus/redteal",
+        "cover_theme": "ink_emerald",
+        "differs_from": "previous IG Reel 2026-10-16 reel-sql-where-null = whiteboard/grid",
+        "status": "prebuilt, NOT published"
+      },
+      {
+        "slot": "2026-10-18 10:00 PKT ig_10:00",
+        "reel_folder": "reels/reel-js-settimeout-zero-runs-last",
+        "style": "code",
+        "video_palette": "ide/dark",
+        "cover_theme": "graphite_orange",
+        "differs_from": "previous IG Reel 2026-10-17 reel-http-404-410-400 = versus/redteal, cover ink_emerald",
+        "status": "prebuilt, NOT published"
+      },
+      {
+        "slot": "2026-10-19 10:00 PKT ig_10:00",
+        "reel_folder": "reels/reel-java-hashmap-mutable-key",
+        "style": "quiz",
+        "video_palette": "versus/redteal",
+        "cover_theme": "plum_lilac",
+        "differs_from": "previous IG Reel 2026-10-18 reel-js-settimeout-zero-runs-last = ide/dark, cover graphite_orange",
+        "status": "prebuilt, NOT published"
+      },
+      {
+        "slot": "2026-10-20 10:00 PKT ig_10:00",
+        "reel_folder": "reels/reel-python-list-copy-b-equals-a",
+        "style": "code",
+        "video_palette": "ide/dark",
+        "cover_theme": "charcoal_violet",
+        "differs_from": "previous IG Reel 2026-10-19 reel-java-hashmap-mutable-key = versus/redteal, cover plum_lilac",
+        "status": "prebuilt, NOT published"
+      },
+      {
+        "slot": "2026-10-21 10:00 PKT ig_10:00",
+        "reel_folder": "reels/reel-java-integer-cache-128",
+        "style": "quiz",
+        "video_palette": "versus/redteal",
+        "cover_theme": "ink_emerald",
+        "differs_from": "previous IG Reel 2026-10-20 reel-python-list-copy-b-equals-a = ide/dark, cover charcoal_violet",
+        "status": "prebuilt, NOT published"
+      },
+      {
+        "slot": "2026-10-24 10:00 PKT ig_10:00",
+        "reel_folder": "reels/neon-nginx-plain-english",
+        "style": "neon_motion",
+        "video_palette": "neon green+orange",
+        "music": "electro_drive_124bpm",
+        "cover_theme": "neon_green",
+        "differs_from": "previous IG Reel 2026-10-23 neon-python-round-2-5-bankers = neon cyan/pink, marimba_bounce",
+        "status": "prebuilt, NOT published"
+      }
+    ],
+    "facebook": [
+      {
+        "slot": "2026-10-17 10:30 PKT fb_10:30",
+        "reel_folder": "reels/reel-email-prompt-injection-agent",
+        "style": "quiz",
+        "video_palette": "versus/redteal",
+        "cover_theme": "deep_rose",
+        "differs_from": "previous FB Reel 2026-10-16 reel-java-string-equals = whiteboard/grid",
+        "status": "prebuilt, NOT published"
+      },
+      {
+        "slot": "2026-10-17 14:00 PKT fb_14:00",
+        "reel_folder": "reels/reel-git-reset-vs-revert-pushed",
+        "style": "whiteboard",
+        "video_palette": "whiteboard/grid",
+        "cover_theme": "plum_lilac",
+        "differs_from": "previous FB Reel = same-day fb_10:30 versus/redteal",
+        "status": "prebuilt, NOT published"
+      },
+      {
+        "slot": "2026-10-18 10:30 PKT fb_10:30",
+        "reel_folder": "reels/reel-sql-left-join-where-inner",
+        "style": "quiz",
+        "video_palette": "versus/redteal",
+        "cover_theme": "slate_amber",
+        "differs_from": "previous FB Reel 2026-10-17 fb_14:00 reel-git-reset-vs-revert-pushed = whiteboard/grid, cover plum_lilac",
+        "status": "prebuilt, NOT published"
+      },
+      {
+        "slot": "2026-10-18 14:00 PKT fb_14:00",
+        "reel_folder": "reels/reel-http-put-vs-patch-one-field",
+        "style": "whiteboard",
+        "video_palette": "whiteboard/grid",
+        "cover_theme": "obsidian_lime",
+        "differs_from": "previous FB Reel = same-day fb_10:30 versus/redteal, cover slate_amber",
+        "status": "prebuilt, NOT published"
+      },
+      {
+        "slot": "2026-10-19 10:30 PKT fb_10:30",
+        "reel_folder": "reels/reel-sql-primary-key-vs-unique",
+        "style": "code",
+        "video_palette": "ide/dark",
+        "cover_theme": "wine_coral",
+        "differs_from": "previous FB Reel 2026-10-18 fb_14:00 reel-http-put-vs-patch-one-field = whiteboard/grid, cover obsidian_lime",
+        "status": "prebuilt, NOT published"
+      },
+      {
+        "slot": "2026-10-19 14:00 PKT fb_14:00",
+        "reel_folder": "reels/reel-http-302-post-becomes-get",
+        "style": "whiteboard",
+        "video_palette": "whiteboard/grid",
+        "cover_theme": "forest_mint",
+        "differs_from": "previous FB Reel = same-day fb_10:30 ide/dark, cover wine_coral",
+        "status": "prebuilt, NOT published"
+      },
+      {
+        "slot": "2026-10-20 10:30 PKT fb_10:30",
+        "reel_folder": "reels/reel-sql-count-star-vs-column",
+        "style": "quiz",
+        "video_palette": "versus/redteal",
+        "cover_theme": "midnight_cyan",
+        "differs_from": "previous FB Reel 2026-10-19 fb_14:00 reel-http-302-post-becomes-get = whiteboard/grid, cover forest_mint",
+        "status": "prebuilt, NOT published"
+      },
+      {
+        "slot": "2026-10-20 14:00 PKT fb_14:00",
+        "reel_folder": "reels/reel-js-var-loop-prints-3",
+        "style": "whiteboard",
+        "video_palette": "whiteboard/grid",
+        "cover_theme": "graphite_orange",
+        "differs_from": "previous FB Reel = same-day fb_10:30 versus/redteal, cover midnight_cyan",
+        "status": "prebuilt, NOT published"
+      },
+      {
+        "slot": "2026-10-21 10:30 PKT fb_10:30",
+        "reel_folder": "reels/reel-http-429-retry-after",
+        "style": "code",
+        "video_palette": "ide/dark",
+        "cover_theme": "deep_rose",
+        "differs_from": "previous FB Reel 2026-10-20 fb_14:00 reel-js-var-loop-prints-3 = whiteboard/grid, cover graphite_orange",
+        "status": "prebuilt, NOT published"
+      },
+      {
+        "slot": "2026-10-21 14:00 PKT fb_14:00",
+        "reel_folder": "reels/reel-sql-index-function-on-column",
+        "style": "whiteboard",
+        "video_palette": "whiteboard/grid",
+        "cover_theme": "slate_amber",
+        "differs_from": "previous FB Reel = same-day fb_10:30 ide/dark, cover deep_rose",
+        "status": "prebuilt, NOT published"
+      },
+      {
+        "slot": "2026-10-24 10:30 PKT fb_10:30",
+        "reel_folder": "reels/neon-monolith-vs-microservices",
+        "style": "neon_motion",
+        "video_palette": "neon violet+lime",
+        "music": "bcm_upbeat_loop_112bpm",
+        "cover_theme": "neon_violet",
+        "differs_from": "previous FB Reel 2026-10-23 neon-js-vs-python-sort = neon yellow/cyan, lofi_chill",
+        "status": "prebuilt, NOT published"
+      }
+    ]
+  },
+  "note_2026-10-24": "neon_motion Reels from 2026-10-22 were not logged here before; 10-22 IG Kafka violet/synth_pulse, FB Every API style quiz_pizzicato; 10-23 IG cyan/pink marimba_bounce, FB yellow/cyan lofi_chill (see rotation-log.md)"
+}

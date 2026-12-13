@@ -1,0 +1,285 @@
+{
+ "themeId": "terminal-green",
+ "date": "2026-11-05",
+ "staticCam": true,
+ "hook": {
+  "big": [
+   ""
+  ],
+  "win": {
+   "title": "",
+   "lines": []
+  },
+  "out": -5,
+  "back": 9999,
+  "shake": 9999
+ },
+ "titles": [
+  [
+   0,
+   "",
+   ""
+  ]
+ ],
+ "cam": [
+  [
+   0,
+   450,
+   500,
+   1
+  ]
+ ],
+ "nodes": [],
+ "arrows": [],
+ "fitEnd": false,
+ "topCaptions": [
+  [
+   0,
+   "*Address already in use*? Don't reboot"
+  ],
+  [
+   "@Another",
+   "Something is already *listening*"
+  ],
+  [
+   "@Run",
+   "One command: *ss -ltnp*"
+  ],
+  [
+   "@L means",
+   "Four flags, *four jobs*"
+  ],
+  [
+   "@Why sudo",
+   "Root sees *every* process"
+  ],
+  [
+   "@There it",
+   "*apache2* is holding :80"
+  ],
+  [
+   "@Fix it",
+   "Stop it or *change port*"
+  ],
+  [
+   "@No ss?",
+   "No ss? Use *lsof*"
+  ],
+  [
+   "@Port in",
+   "Find the listener *first*"
+  ]
+ ],
+ "blocks": [
+  {
+   "type": "strike",
+   "tpl": "card",
+   "at": -0.6,
+   "wrong": "Reboot the Linux server",
+   "right": "Find who holds :80",
+   "icon": "Terminal",
+   "swapAt": "@Don't",
+   "note": "\"Address already in use\" (errno EADDRINUSE)",
+   "lineAt": 0.2,
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "table",
+   "at": "@filtered",
+   "cols": [
+    "Flag",
+    "Means"
+   ],
+   "rows": [
+    [
+     "-l",
+     "listening only"
+    ],
+    [
+     "-t",
+     "TCP sockets"
+    ],
+    [
+     "-n",
+     "numeric ports"
+    ],
+    [
+     "-p",
+     "show the process"
+    ]
+   ],
+   "key": 0,
+   "keyAt": 0.2,
+   "rowAt": [
+    2.22,
+    3.72,
+    5.57,
+    6.87
+   ],
+   "hlRows": [
+    [
+     1,
+     2.32
+    ],
+    [
+     2,
+     3.72
+    ],
+    [
+     3,
+     5.57
+    ],
+    [
+     4,
+     6.87
+    ]
+   ],
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "code",
+   "at": "@Fix it",
+   "title": "fix",
+   "bad": [
+    "sudo reboot"
+   ],
+   "good": [
+    "sudo systemctl stop apache2",
+    "# or run your app on :8080"
+   ],
+   "key": 0,
+   "hlAt": "@stop that",
+   "swapAt": "@with sudo",
+   "badOut": "> kills everything",
+   "goodOut": "> :80 is free",
+   "top": 515,
+   "height": 950
+  }
+ ],
+ "motions": [
+  {
+   "type": "springwords",
+   "at": "@Another",
+   "words": [
+    "Something",
+    "is already",
+    "listening"
+   ],
+   "accent": [
+    2
+   ],
+   "step": 0.8,
+   "sub": "on the port you want",
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "typing",
+   "at": "@Run",
+   "title": "bash",
+   "cmds": [
+    "sudo ss -ltnp 'sport = :80'"
+   ],
+   "cps": 16,
+   "startAt": 0.3,
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "springwords",
+   "at": "@Why sudo",
+   "words": [
+    "No root =",
+    "only your",
+    "processes"
+   ],
+   "accent": [
+    0
+   ],
+   "step": 1.0,
+   "sub": "other users' stay hidden",
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "typing",
+   "at": "@There it",
+   "title": "bash",
+   "cmds": [
+    "sudo ss -ltnp 'sport = :80'"
+   ],
+   "out": [
+    "LISTEN 0 511 *:80",
+    "users:((\"apache2\",",
+    "  pid=812,fd=4))"
+   ],
+   "cps": 80,
+   "startAt": 0.0,
+   "hl": [],
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "typing",
+   "at": "@No ss?",
+   "title": "bash",
+   "cmds": [
+    "sudo lsof -i :80"
+   ],
+   "out": [
+    "apache2 812 root ...",
+    "TCP *:http (LISTEN)"
+   ],
+   "cps": 18,
+   "startAt": 0.3,
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "springwords",
+   "at": "@or move",
+   "words": [
+    "Or move",
+    "your app",
+    "to :8080"
+   ],
+   "accent": [
+    2
+   ],
+   "step": 0.4,
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "springwords",
+   "at": "@Port in",
+   "words": [
+    "Port in use?",
+    "Find who's",
+    "listening"
+   ],
+   "accent": [
+    0
+   ],
+   "step": 1.0,
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "springwords",
+   "at": "@Ever hit",
+   "words": [
+    "Ever hit it?",
+    "Yes or no?"
+   ],
+   "accent": [
+    1
+   ],
+   "step": 0.6,
+   "top": 515,
+   "height": 950
+  }
+ ]
+}

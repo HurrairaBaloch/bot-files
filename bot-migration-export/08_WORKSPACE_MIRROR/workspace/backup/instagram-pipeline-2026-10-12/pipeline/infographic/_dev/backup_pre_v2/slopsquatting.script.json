@@ -1,0 +1,445 @@
+{
+  "title": "Slopsquatting: your AI suggests a package that doesn't exist",
+  "topic": "AI-hallucinated packages (slopsquatting)",
+  "style": "infographic",
+  "platform": "facebook",
+  "slot": "2026-10-10 fb_12:00",
+  "hook_spoken": "Your AI assistant suggests a package that doesn't exist, and an attacker may have already registered that name. Would you notice?",
+  "hook_options": [
+    "Your AI assistant suggests a package that doesn't exist, and an attacker may have already registered that name. Would you notice?",
+    "You paste the install command your AI suggested. What if that package was published by an attacker last week?",
+    "Your coding assistant invents a package name. Someone else registers it first. Who do you think that is?",
+    "You trust your AI's package suggestions without checking them. Here is how attackers take advantage of that.",
+    "You run npm install on a name your AI made up. What lands on your machine?"
+  ],
+  "onscreen_hook": "AI SUPPLY CHAIN Invented. Then weaponized.",
+  "search_phrase": "slopsquatting",
+  "cover_title": "Install a trap?",
+  "cover_kicker": "",
+  "cover": {
+    "nodes": [
+      {
+        "icon": "bot",
+        "col": "violet"
+      },
+      {
+        "icon": "package",
+        "col": "amber"
+      },
+      {
+        "icon": "laptop",
+        "col": "cyan",
+        "fail": "melt"
+      }
+    ],
+    "fix_icon": "shield"
+  },
+  "caption": {
+    "line1": "Slopsquatting explained: when AI coding tools suggest packages that don't exist",
+    "cta": "Share this with a dev who trusts every AI suggestion.",
+    "hashtags": [
+      "#cybersecurity",
+      "#supplychainsecurity",
+      "#npm",
+      "#pypi",
+      "#aicoding"
+    ]
+  },
+  "alt_text": "Animated diagram: an AI assistant suggests a package name that doesn't exist, an attacker registers it, and installing it runs their code on your laptop (red); then the fix in green: look the package up, check age, downloads and repo, and pin it in a lockfile.",
+  "loop_line": "Because next time, the package your AI suggests might not exist.",
+  "sources": [
+    "Spracklen et al., 'We Have a Package for You! A Comprehensive Analysis of Package Hallucinations by Code Generating LLMs', USENIX Security 2025 (arXiv 2406.10279): 16 models, 576,000 code samples, 2.23 M package suggestions, 440,445 (19.7%) hallucinated, 205,474 unique non-existent names. Verified 2026-10-09.",
+    "Term 'slopsquatting' coined by Seth Larson (Python Software Foundation security developer-in-residence), 2025.",
+    "npm docs, scripts: preinstall/install/postinstall lifecycle scripts run on npm install by default; --ignore-scripts disables them."
+  ],
+  "scenes": [
+    {
+      "narration": "Your AI assistant suggests a package that doesn't exist, and an attacker may have already registered that name. Would you notice?",
+      "ig": {
+        "kind": "diagram",
+        "state": "bad",
+        "tag": "AI SUPPLY CHAIN",
+        "head": "Invented. Then weaponized.",
+        "nodes": [
+          {
+            "id": "ai",
+            "icon": "bot",
+            "x": 250,
+            "y": 600,
+            "label": "AI assistant",
+            "col": "violet"
+          },
+          {
+            "id": "dev",
+            "icon": "laptop",
+            "x": 830,
+            "y": 600,
+            "label": "Your laptop",
+            "col": "cyan"
+          },
+          {
+            "id": "reg",
+            "icon": "package",
+            "x": 540,
+            "y": 900,
+            "label": "Package registry",
+            "sub": "npm / PyPI",
+            "col": "amber",
+            "lab": "right"
+          },
+          {
+            "id": "atk",
+            "icon": "skull",
+            "x": 250,
+            "y": 1150,
+            "label": "Attacker",
+            "col": "red",
+            "lab": "right"
+          }
+        ],
+        "edges": [
+          {
+            "a": "ai",
+            "b": "dev",
+            "flow": 0,
+            "col": "violet",
+            "seq": [
+              [
+                "suggests",
+                1.0,
+                "violet"
+              ]
+            ]
+          },
+          {
+            "a": "atk",
+            "b": "reg",
+            "flow": 0,
+            "col": "red",
+            "cue": "attacker",
+            "seq": [
+              [
+                "registered",
+                1.0,
+                "red"
+              ]
+            ]
+          },
+          {
+            "a": "dev",
+            "b": "reg",
+            "flow": 0,
+            "col": "cyan",
+            "cue": "notice"
+          }
+        ],
+        "events": [
+          {
+            "type": "chip",
+            "x": 540,
+            "y": 470,
+            "text": "npm install ???",
+            "col": "violet",
+            "cue": "package",
+            "mono": true
+          },
+          {
+            "type": "callout",
+            "node": "reg",
+            "text": "name already taken",
+            "col": "red",
+            "cue": "that name",
+            "dx": 0,
+            "dy": -170
+          },
+          {
+            "type": "stamp",
+            "x": 800,
+            "y": 1180,
+            "text": "TRAP",
+            "cue": "notice"
+          }
+        ],
+        "head_size": 64
+      }
+    },
+    {
+      "narration": "The mistake: installing it without checking the name.",
+      "ig": {
+        "kind": "card",
+        "n": 1,
+        "of": 2,
+        "kicker": "THE WRONG WAY",
+        "head": "Install whatever the AI suggests",
+        "sub": "no lookup, straight to the terminal",
+        "icon": "package",
+        "col": "red",
+        "grad": "fire"
+      }
+    },
+    {
+      "narration": "In one study of sixteen code models, about one in five suggested packages didn't exist. Attackers can register those names first. You install it, and its install script runs on your machine. That's called slopsquatting.",
+      "ig": {
+        "kind": "diagram",
+        "state": "bad",
+        "tag": "01 · THE WRONG WAY",
+        "head": "The install runs their code",
+        "nodes": [
+          {
+            "id": "ai",
+            "icon": "bot",
+            "x": 250,
+            "y": 600,
+            "label": "AI assistant",
+            "col": "violet"
+          },
+          {
+            "id": "dev",
+            "icon": "laptop",
+            "x": 830,
+            "y": 600,
+            "label": "Your laptop",
+            "col": "cyan",
+            "cue": "you install"
+          },
+          {
+            "id": "reg",
+            "icon": "package",
+            "x": 540,
+            "y": 900,
+            "label": "Package registry",
+            "col": "amber",
+            "lab": "right"
+          },
+          {
+            "id": "atk",
+            "icon": "skull",
+            "x": 250,
+            "y": 1150,
+            "label": "Attacker",
+            "col": "red",
+            "lab": "right",
+            "cue": "attackers"
+          }
+        ],
+        "edges": [
+          {
+            "a": "atk",
+            "b": "reg",
+            "flow": 0,
+            "col": "red",
+            "cue": "attackers",
+            "seq": [
+              [
+                "register",
+                1.0,
+                "red"
+              ]
+            ]
+          },
+          {
+            "a": "dev",
+            "b": "reg",
+            "flow": 0,
+            "col": "cyan",
+            "cue": "you install",
+            "seq": [
+              [
+                "you install",
+                0.9,
+                "cyan"
+              ]
+            ]
+          },
+          {
+            "a": "reg",
+            "b": "dev",
+            "flow": 0,
+            "col": "red",
+            "cue": "install script",
+            "seq": [
+              [
+                "install script",
+                0.9,
+                "red"
+              ]
+            ]
+          }
+        ],
+        "events": [
+          {
+            "type": "math",
+            "x": 540,
+            "y": 470,
+            "text": "440,445 / 2.23M suggestions ≈ 19.7%",
+            "cue": "one in five",
+            "size": 28
+          },
+          {
+            "type": "callout",
+            "node": "ai",
+            "text": "≈ 1 in 5 invented",
+            "col": "violet",
+            "cue": "didn't exist",
+            "dx": 0,
+            "dy": 170
+          },
+          {
+            "type": "fail",
+            "node": "dev",
+            "style": "melt",
+            "cue": "runs on"
+          },
+          {
+            "type": "stamp",
+            "x": 600,
+            "y": 1235,
+            "text": "SLOPSQUATTING",
+            "cue": "slopsquatting"
+          }
+        ]
+      }
+    },
+    {
+      "narration": "The fix: verify before you install.",
+      "ig": {
+        "kind": "card",
+        "n": 2,
+        "of": 2,
+        "kicker": "THE FIX",
+        "head": "Verify before you install",
+        "sub": "look it up, then lock it",
+        "icon": "shield",
+        "col": "green",
+        "grad": "fresh"
+      }
+    },
+    {
+      "narration": "Look it up first. When was it published, how many downloads, is there a real repo? Then pin it in your lockfile.",
+      "ig": {
+        "kind": "diagram",
+        "state": "good",
+        "tag": "02 · THE FIX",
+        "head": "Check it, then lock it",
+        "nodes": [
+          {
+            "id": "ai",
+            "icon": "bot",
+            "x": 200,
+            "y": 590,
+            "label": "AI suggests",
+            "col": "violet"
+          },
+          {
+            "id": "chk",
+            "icon": "shield",
+            "x": 540,
+            "y": 590,
+            "label": "You check",
+            "col": "green"
+          },
+          {
+            "id": "dev",
+            "icon": "laptop",
+            "x": 880,
+            "y": 590,
+            "label": "Install",
+            "col": "cyan",
+            "cue": "pin it"
+          }
+        ],
+        "edges": [
+          {
+            "a": "ai",
+            "b": "chk",
+            "flow": 2,
+            "col": "violet"
+          },
+          {
+            "a": "chk",
+            "b": "dev",
+            "flow": 2,
+            "col": "green",
+            "cue": "pin it"
+          }
+        ],
+        "events": [
+          {
+            "type": "steps",
+            "x": 150,
+            "y": 820,
+            "col": "green",
+            "title": "before you install",
+            "lines": [
+              "1. When was it published?",
+              "2. How many downloads?",
+              "3. A real source repo?",
+              "4. Pin it in the lockfile"
+            ],
+            "cues": [
+              "when was",
+              "how many",
+              "real repo",
+              "pin it"
+            ],
+            "cue": "look it"
+          },
+          {
+            "type": "check",
+            "node": "chk",
+            "cue": "real repo"
+          },
+          {
+            "type": "check",
+            "node": "dev",
+            "cue": "lockfile"
+          }
+        ]
+      }
+    },
+    {
+      "narration": "Cheat sheet: look it up, check its age, pin it. Share this with a dev who trusts every AI suggestion. Because next time, the package your AI suggests might not exist.",
+      "ig": {
+        "kind": "recap",
+        "head": "Before you install",
+        "sub": "AI-suggested packages",
+        "items": [
+          {
+            "n": 1,
+            "bad": "Trust the AI's package name",
+            "fix": "Look it up on the registry",
+            "icon": "package",
+            "col": "amber",
+            "cue": "look it"
+          },
+          {
+            "n": 2,
+            "bad": "Brand new, zero downloads",
+            "fix": "Check age, downloads, repo",
+            "icon": "chart",
+            "col": "cyan",
+            "cue": "check its"
+          },
+          {
+            "n": 3,
+            "bad": "Unpinned installs",
+            "fix": "Pin versions in a lockfile",
+            "icon": "lock",
+            "col": "green",
+            "cue": "pin it"
+          }
+        ],
+        "foot": {
+          "text": "Does that package even exist?",
+          "col": "violet",
+          "cue": "next time"
+        },
+        "cta": {
+          "text": "Share with a dev who trusts AI",
+          "col": "violet",
+          "cue": "share this"
+        }
+      }
+    }
+  ]
+}

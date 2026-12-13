@@ -1,0 +1,564 @@
+1
+00:00:00,380 --> 00:00:00,870
+You click Buy,
+
+2
+00:00:00,720 --> 00:00:02,969
+and at least eight systems wake up
+
+3
+00:00:02,819 --> 00:00:03,989
+behind that one button.
+
+4
+00:00:04,230 --> 00:00:06,040
+Most developers can name two.
+
+5
+00:00:06,269 --> 00:00:07,380
+In the next few minutes,
+
+6
+00:00:07,570 --> 00:00:09,540
+we'll build the whole backend as one
+
+7
+00:00:09,390 --> 00:00:10,900
+map, layer by layer,
+
+8
+00:00:10,750 --> 00:00:12,560
+so it finally makes sense.
+
+9
+00:00:13,689 --> 00:00:15,000
+It starts with the client.
+
+10
+00:00:15,299 --> 00:00:17,409
+That's your browser or your phone app.
+
+11
+00:00:17,589 --> 00:00:19,179
+It doesn't hold the shop's data.
+
+12
+00:00:19,480 --> 00:00:21,484
+It just sends a request and waits
+
+13
+00:00:21,335 --> 00:00:22,299
+for an answer.
+
+14
+00:00:22,390 --> 00:00:24,399
+Think of a customer at a counter.
+
+15
+00:00:24,490 --> 00:00:25,640
+The customer asks,
+
+16
+00:00:25,929 --> 00:00:27,299
+and the kitchen does the work.
+
+17
+00:00:27,500 --> 00:00:29,449
+Everything else on this map is the
+
+18
+00:00:29,299 --> 00:00:29,769
+kitchen.
+
+19
+00:00:30,940 --> 00:00:32,710
+But the client only knows a name,
+
+20
+00:00:32,899 --> 00:00:34,250
+like shop dot com.
+
+21
+00:00:34,460 --> 00:00:36,424
+Computers talk in numbers,
+
+22
+00:00:36,274 --> 00:00:37,829
+called IP addresses.
+
+23
+00:00:37,920 --> 00:00:40,109
+DNS, the domain name system,
+
+24
+00:00:40,400 --> 00:00:42,030
+turns the name into an address.
+
+25
+00:00:42,370 --> 00:00:44,119
+It's the phone book of the internet.
+
+26
+00:00:44,400 --> 00:00:46,109
+And the answer gets cached for a
+
+27
+00:00:45,960 --> 00:00:48,570
+while, so the lookup doesn't happen every
+
+28
+00:00:48,420 --> 00:00:49,350
+single time.
+
+29
+00:00:50,460 --> 00:00:52,170
+Next comes the CDN,
+
+30
+00:00:52,460 --> 00:00:53,869
+a content delivery network.
+
+31
+00:00:54,160 --> 00:00:56,070
+It's a set of servers spread around
+
+32
+00:00:55,920 --> 00:00:57,770
+the world that keep copies of your
+
+33
+00:00:57,620 --> 00:01:00,770
+images, scripts and styles close to your
+
+34
+00:01:00,620 --> 00:01:01,070
+users.
+
+35
+00:01:01,439 --> 00:01:04,270
+Someone in Karachi gets the logo from
+
+36
+00:01:04,120 --> 00:01:05,390
+a nearby server,
+
+37
+00:01:05,739 --> 00:01:07,550
+not from a machine on the other
+
+38
+00:01:07,400 --> 00:01:08,370
+side of the planet.
+
+39
+00:01:08,670 --> 00:01:10,900
+It's like local shops stocking the same
+
+40
+00:01:10,750 --> 00:01:13,420
+bestseller, so nobody waits for shipping.
+
+41
+00:01:14,569 --> 00:01:17,459
+Requests that need fresh data move on
+
+42
+00:01:17,309 --> 00:01:18,420
+to the load balancer.
+
+43
+00:01:18,689 --> 00:01:21,079
+One server can only handle so much,
+
+44
+00:01:21,209 --> 00:01:23,079
+so you run several copies of your
+
+45
+00:01:22,929 --> 00:01:23,319
+app.
+
+46
+00:01:23,509 --> 00:01:26,359
+The load balancer spreads requests across them,
+
+47
+00:01:26,549 --> 00:01:28,099
+and if one server crashes,
+
+48
+00:01:28,449 --> 00:01:30,200
+it stops sending traffic there.
+
+49
+00:01:30,419 --> 00:01:32,509
+Picture a host at a busy restaurant,
+
+50
+00:01:32,919 --> 00:01:34,829
+seating each guest with a free waiter.
+
+51
+00:01:35,099 --> 00:01:36,609
+Users never see it,
+
+52
+00:01:36,679 --> 00:01:38,189
+but it's a big part of why
+
+53
+00:01:38,039 --> 00:01:40,030
+a site stays up when one machine
+
+54
+00:01:39,879 --> 00:01:40,430
+dies.
+
+55
+00:01:41,669 --> 00:01:43,659
+Now we reach the API server,
+
+56
+00:01:43,869 --> 00:01:45,439
+where your actual code runs.
+
+57
+00:01:45,729 --> 00:01:47,159
+It checks who you are,
+
+58
+00:01:47,209 --> 00:01:48,519
+validates the order,
+
+59
+00:01:48,789 --> 00:01:51,559
+applies the business rules and decides what
+
+60
+00:01:51,409 --> 00:01:52,599
+to read or write.
+
+61
+00:01:52,879 --> 00:01:55,569
+Node, Django, Spring and Go all live
+
+62
+00:01:55,419 --> 00:01:55,849
+here.
+
+63
+00:01:56,019 --> 00:01:57,049
+This is the chef.
+
+64
+00:01:57,339 --> 00:01:58,729
+It follows the recipe,
+
+65
+00:01:59,079 --> 00:02:00,729
+but it doesn't store the ingredients.
+
+66
+00:02:01,209 --> 00:02:04,059
+A good API server keeps no memory
+
+67
+00:02:03,909 --> 00:02:06,679
+between requests, which is why the load
+
+68
+00:02:06,529 --> 00:02:08,699
+balancer can send you to any copy.
+
+69
+00:02:09,900 --> 00:02:11,990
+Asking the database for the same thing
+
+70
+00:02:11,840 --> 00:02:13,330
+again and again is slow,
+
+71
+00:02:13,680 --> 00:02:14,830
+so we add a cache.
+
+72
+00:02:15,140 --> 00:02:17,350
+Tools like Redis keep hot data in
+
+73
+00:02:17,200 --> 00:02:20,150
+memory, and memory is far faster than
+
+74
+00:02:20,000 --> 00:02:20,469
+disk.
+
+75
+00:02:20,759 --> 00:02:22,790
+It's the chef keeping the most used
+
+76
+00:02:22,640 --> 00:02:25,370
+spices on the counter instead of walking
+
+77
+00:02:25,219 --> 00:02:26,270
+to the store room.
+
+78
+00:02:26,469 --> 00:02:27,980
+The hard part isn't speed.
+
+79
+00:02:28,340 --> 00:02:30,310
+It's knowing when cached data is out
+
+80
+00:02:30,159 --> 00:02:30,650
+of date.
+
+81
+00:02:31,759 --> 00:02:33,789
+Behind the cache sits the database,
+
+82
+00:02:34,139 --> 00:02:35,049
+the source of truth.
+
+83
+00:02:35,250 --> 00:02:36,900
+Users, orders, payments.
+
+84
+00:02:37,259 --> 00:02:41,490
+A relational database like PostgreSQL stores rows
+
+85
+00:02:41,340 --> 00:02:43,530
+in tables and uses transactions,
+
+86
+00:02:44,079 --> 00:02:45,849
+so an order and its payment are
+
+87
+00:02:45,699 --> 00:02:48,129
+saved together, or not at all.
+
+88
+00:02:48,280 --> 00:02:49,889
+That's the bank vault of the map.
+
+89
+00:02:50,149 --> 00:02:51,960
+Slower to open than the counter,
+
+90
+00:02:52,289 --> 00:02:54,020
+but built so nothing gets lost.
+
+91
+00:02:55,199 --> 00:02:57,069
+Some work shouldn't make the user wait.
+
+92
+00:02:57,329 --> 00:02:58,759
+Sending the receipt email,
+
+93
+00:02:59,109 --> 00:03:00,180
+resizing a photo,
+
+94
+00:03:00,329 --> 00:03:01,219
+updating stock.
+
+95
+00:03:01,509 --> 00:03:04,692
+The API server drops a message into
+
+96
+00:03:04,542 --> 00:03:08,145
+a queue, like RabbitMQ or Amazon SQS,
+
+97
+00:03:07,995 --> 00:03:10,120
+and replies right away.
+
+98
+00:03:11,030 --> 00:03:13,079
+Background workers pick up messages and do
+
+99
+00:03:12,929 --> 00:03:13,560
+the work.
+
+100
+00:03:13,729 --> 00:03:15,500
+It's the ticket rail in a kitchen.
+
+101
+00:03:15,799 --> 00:03:17,009
+Orders hang there,
+
+102
+00:03:17,179 --> 00:03:18,650
+and cooks take the next one when
+
+103
+00:03:18,500 --> 00:03:19,289
+they're free.
+
+104
+00:03:20,239 --> 00:03:21,389
+Finally, files.
+
+105
+00:03:21,739 --> 00:03:24,349
+Photos, videos, PDF invoices.
+
+106
+00:03:24,619 --> 00:03:26,369
+They don't belong in your database.
+
+107
+00:03:26,759 --> 00:03:28,369
+They go to object storage,
+
+108
+00:03:28,739 --> 00:03:30,209
+like Amazon S3,
+
+109
+00:03:30,619 --> 00:03:32,429
+which launched in 2006.
+
+110
+00:03:32,749 --> 00:03:34,119
+Each file gets a key,
+
+111
+00:03:34,369 --> 00:03:35,839
+and you fetch it by that key.
+
+112
+00:03:36,119 --> 00:03:38,289
+Think of a giant warehouse with numbered
+
+113
+00:03:38,139 --> 00:03:38,789
+shelves.
+
+114
+00:03:39,009 --> 00:03:41,439
+The database just remembers the shelf number,
+
+115
+00:03:41,729 --> 00:03:44,159
+and the CDN can hand the file
+
+116
+00:03:44,009 --> 00:03:45,199
+straight to your users.
+
+117
+00:03:46,449 --> 00:03:47,840
+So here's the whole map.
+
+118
+00:03:48,089 --> 00:03:49,370
+The client asks.
+
+119
+00:03:49,459 --> 00:03:51,049
+DNS finds the address.
+
+120
+00:03:51,369 --> 00:03:53,799
+The CDN serves what it can from
+
+121
+00:03:53,649 --> 00:03:54,060
+nearby.
+
+122
+00:03:54,439 --> 00:03:56,469
+The load balancer spreads the rest.
+
+123
+00:03:56,729 --> 00:03:58,979
+The API server runs your logic,
+
+124
+00:03:59,369 --> 00:04:00,560
+checking the cache first,
+
+125
+00:04:00,810 --> 00:04:01,939
+then the database.
+
+126
+00:04:02,030 --> 00:04:03,620
+Slow jobs go to the queue,
+
+127
+00:04:03,969 --> 00:04:05,939
+and files sit in object storage.
+
+128
+00:04:06,370 --> 00:04:08,199
+The verdict: you don't need all nine
+
+129
+00:04:08,049 --> 00:04:09,030
+on day one.
+
+130
+00:04:09,120 --> 00:04:11,435
+A small app is often just an
+
+131
+00:04:11,284 --> 00:04:13,359
+API server and a database.
+
+132
+00:04:13,449 --> 00:04:15,859
+Every other box gets added when a
+
+133
+00:04:15,709 --> 00:04:17,259
+real problem shows up.
+
+134
+00:04:18,210 --> 00:04:20,660
+If you want to see the chips
+
+135
+00:04:20,510 --> 00:04:22,386
+that run all of this,
+
+136
+00:04:22,236 --> 00:04:23,408
+my CPU, GPU,
+
+137
+00:04:23,258 --> 00:04:25,836
+TPU and NPU video is on screen
+
+138
+00:04:25,687 --> 00:04:26,220
+now.
+
+139
+00:04:26,310 --> 00:04:27,920
+Which box on this map do you
+
+140
+00:04:27,770 --> 00:04:28,340
+use least?
+
+141
+00:04:28,700 --> 00:04:29,689
+Tell me in the comments.
+

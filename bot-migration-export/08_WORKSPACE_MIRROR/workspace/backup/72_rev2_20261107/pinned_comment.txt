@@ -1,0 +1,1 @@
+SSH public-key login: your laptop signs session data including the session identifier with its private key. The server verifies the signature using the public key in authorized_keys. The private key never leaves. Keys or passwords for prod? Related: JWT vs Session https://youtu.be/j757KujtgXM

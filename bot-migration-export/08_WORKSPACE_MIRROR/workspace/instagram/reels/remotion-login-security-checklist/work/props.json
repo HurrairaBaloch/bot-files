@@ -1,0 +1,1716 @@
+{
+"formatId": "recipeA-checklist",
+"themeId": "login-paper-redgreen",
+"theme": {
+"id": "login-paper-redgreen",
+"kind": "light",
+"bg": "#F4F1EA",
+"bgBase": "#F4F1EA",
+"bgGrid": "transparent",
+"card": "#FFFFFF",
+"ink": "#14161B",
+"sub": "#5B5F68",
+"accent": "#0E9F6E",
+"accent2": "#0E9F6E",
+"bad": "#E5383B",
+"line": "#D9D3C7",
+"shadow": "0 14px 34px rgba(20,22,27,0.10), 0 2px 6px rgba(20,22,27,0.06)"
+},
+"segments": [
+{
+"id": "hook",
+"at": 0.0,
+"end": 2.984,
+"head": [
+[
+"Don't",
+false,
+0.0
+],
+[
+"leak",
+true,
+0.0
+],
+[
+"the",
+false,
+0.0
+],
+[
+"database",
+false,
+0.0
+]
+],
+"prop": "hook",
+"text": "Don't let a vibe-coded login leak the database."
+},
+{
+"id": "i01",
+"at": 2.984,
+"end": 5.788,
+"head": [
+[
+"Hash",
+false,
+3.0
+],
+[
+"with",
+false,
+3.78
+],
+[
+"Argon2",
+true,
+4.02
+],
+[
+"or",
+false,
+4.72
+],
+[
+"bcrypt",
+false,
+5.04
+]
+],
+"prop": "hash",
+"text": "Hash passwords with Argon2 or bcrypt."
+},
+{
+"id": "i02",
+"at": 5.788,
+"end": 8.238,
+"head": [
+[
+"Unique",
+false,
+6.19
+],
+[
+"salt",
+true,
+6.95
+],
+[
+"per",
+false,
+7.25
+],
+[
+"user",
+false,
+7.53
+]
+],
+"prop": "salt",
+"text": "Use a unique random salt per user."
+},
+{
+"id": "i03",
+"at": 8.238,
+"end": 11.193,
+"head": [
+[
+"HTTPS",
+true,
+8.25
+],
+[
+"everywhere",
+false,
+8.82
+]
+],
+"prop": "https",
+"text": "HTTPS everywhere, no exceptions."
+},
+{
+"id": "i04",
+"at": 11.193,
+"end": 13.402,
+"head": [
+[
+"HSTS",
+true,
+11.2
+],
+[
+"blocks",
+false,
+12.11
+],
+[
+"downgrades",
+false,
+12.33
+]
+],
+"prop": "hsts",
+"text": "HSTS blocks downgrades."
+},
+{
+"id": "i05",
+"at": 13.402,
+"end": 16.312,
+"head": [
+[
+"HttpOnly",
+true,
+13.41
+],
+[
+"session",
+false,
+15.14
+],
+[
+"cookies",
+false,
+15.42
+]
+],
+"prop": "httponly",
+"text": "HttpOnly on session cookies."
+},
+{
+"id": "i06",
+"at": 16.312,
+"end": 18.658,
+"head": [
+[
+"Add",
+false,
+16.32
+],
+[
+"the",
+false,
+16.53
+],
+[
+"Secure",
+true,
+16.69
+],
+[
+"flag",
+false,
+17.01
+]
+],
+"prop": "secure",
+"text": "Add the Secure flag to every cookie."
+},
+{
+"id": "i07",
+"at": 18.658,
+"end": 20.848,
+"head": [
+[
+"SameSite:",
+true,
+18.68
+],
+[
+"Lax",
+false,
+19.78
+],
+[
+"or",
+false,
+19.86
+],
+[
+"Strict",
+false,
+20.1
+]
+],
+"prop": "samesite",
+"text": "SameSite: Lax or Strict."
+},
+{
+"id": "i08",
+"at": 20.848,
+"end": 23.238,
+"head": [
+[
+"Rotate",
+false,
+20.86
+],
+[
+"sessions",
+true,
+21.41
+],
+[
+"on",
+false,
+21.73
+],
+[
+"login",
+false,
+22.49
+]
+],
+"prop": "rotate_sid",
+"text": "Rotate sessions on every login."
+},
+{
+"id": "i09",
+"at": 23.238,
+"end": 25.758,
+"head": [
+[
+"Expire",
+false,
+23.25
+],
+[
+"idle",
+true,
+23.7
+],
+[
+"sessions",
+false,
+24.1
+]
+],
+"prop": "idle",
+"text": "Expire idle sessions automatically."
+},
+{
+"id": "i10",
+"at": 25.758,
+"end": 28.37,
+"head": [
+[
+"Authorize",
+true,
+25.77
+],
+[
+"on",
+false,
+26.28
+],
+[
+"the",
+false,
+26.44
+],
+[
+"server",
+false,
+26.58
+]
+],
+"prop": "authz",
+"text": "Authorize on the server, every request."
+},
+{
+"id": "i11",
+"at": 28.37,
+"end": 30.37,
+"head": [
+[
+"User",
+false,
+28.83
+],
+[
+"owns",
+true,
+29.07
+],
+[
+"that",
+false,
+29.35
+],
+[
+"record?",
+false,
+29.61
+]
+],
+"prop": "idor",
+"text": "Check the user owns that record."
+},
+{
+"id": "i12",
+"at": 30.37,
+"end": 32.818,
+"head": [
+[
+"Parameterized",
+true,
+30.59
+],
+[
+"queries",
+false,
+31.39
+]
+],
+"prop": "sql",
+"text": "Use parameterized queries, always."
+},
+{
+"id": "i13",
+"at": 32.818,
+"end": 35.159,
+"head": [
+[
+"Validate",
+true,
+32.83
+],
+[
+"every",
+false,
+33.3
+],
+[
+"input",
+false,
+33.74
+]
+],
+"prop": "validate",
+"text": "Validate every input on the server."
+},
+{
+"id": "i14",
+"at": 35.159,
+"end": 38.009,
+"head": [
+[
+"Least",
+true,
+36.04
+],
+[
+"privilege",
+true,
+36.32
+],
+[
+"database",
+false,
+36.86
+],
+[
+"user",
+false,
+37.28
+]
+],
+"prop": "leastpriv",
+"text": "Give the app a least privilege database user."
+},
+{
+"id": "i15",
+"at": 38.009,
+"end": 40.646,
+"head": [
+[
+"Rate",
+true,
+38.02
+],
+[
+"limit",
+true,
+38.25
+],
+[
+"login",
+false,
+38.59
+],
+[
+"attempts",
+false,
+39.13
+]
+],
+"prop": "ratelimit",
+"text": "Rate limit login attempts per IP."
+},
+{
+"id": "i16",
+"at": 40.646,
+"end": 43.199,
+"head": [
+[
+"Backoff",
+true,
+40.89
+],
+[
+"after",
+false,
+41.47
+],
+[
+"failures",
+false,
+42.25
+]
+],
+"prop": "backoff",
+"text": "Add backoff after repeated failures."
+},
+{
+"id": "i17",
+"at": 43.199,
+"end": 45.199,
+"head": [
+[
+"Keep",
+false,
+43.21
+],
+[
+"errors",
+false,
+43.82
+],
+[
+"generic",
+true,
+44.22
+]
+],
+"prop": "generic",
+"text": "Keep login errors generic."
+},
+{
+"id": "i18",
+"at": 45.199,
+"end": 47.811,
+"head": [
+[
+"CSRF",
+true,
+45.22
+],
+[
+"tokens",
+false,
+46.18
+],
+[
+"on",
+false,
+46.54
+],
+[
+"every",
+false,
+46.84
+],
+[
+"form",
+false,
+47.12
+]
+],
+"prop": "csrf",
+"text": "CSRF tokens on every form."
+},
+{
+"id": "i19",
+"at": 47.811,
+"end": 50.701,
+"head": [
+[
+"MFA",
+true,
+47.83
+],
+[
+"via",
+false,
+49.03
+],
+[
+"an",
+false,
+49.25
+],
+[
+"authenticator",
+false,
+49.47
+]
+],
+"prop": "mfa",
+"text": "MFA via an authenticator app."
+},
+{
+"id": "i20",
+"at": 50.701,
+"end": 52.847,
+"head": [
+[
+"Reset",
+false,
+50.96
+],
+[
+"tokens:",
+false,
+51.4
+],
+[
+"single",
+true,
+51.76
+],
+[
+"use",
+true,
+52.16
+]
+],
+"prop": "reset",
+"text": "Make reset tokens single use."
+},
+{
+"id": "i21",
+"at": 52.847,
+"end": 55.4,
+"head": [
+[
+"Secrets",
+true,
+52.86
+],
+[
+"out",
+false,
+53.63
+],
+[
+"of",
+false,
+53.81
+],
+[
+"the",
+false,
+53.89
+],
+[
+"repo",
+false,
+53.97
+]
+],
+"prop": "secrets",
+"text": "Secrets stay out of the repo and the client."
+},
+{
+"id": "i22",
+"at": 55.4,
+"end": 57.724,
+"head": [
+[
+"Rotate",
+true,
+55.41
+],
+[
+"any",
+false,
+55.86
+],
+[
+"key",
+false,
+56.06
+],
+[
+"that",
+false,
+56.24
+],
+[
+"leaks",
+false,
+56.42
+]
+],
+"prop": "rotatekey",
+"text": "Rotate any key that leaks, right away."
+},
+{
+"id": "i23",
+"at": 57.724,
+"end": 60.244,
+"head": [
+[
+"Content",
+true,
+57.74
+],
+[
+"Security",
+true,
+58.12
+],
+[
+"Policy",
+true,
+58.58
+]
+],
+"prop": "csp",
+"text": "Content Security Policy, always."
+},
+{
+"id": "i24",
+"at": 60.244,
+"end": 62.904,
+"head": [
+[
+"Update",
+true,
+60.25
+],
+[
+"dependencies",
+false,
+60.6
+]
+],
+"prop": "deps",
+"text": "Update dependencies and run an audit."
+},
+{
+"id": "i25",
+"at": 62.904,
+"end": 65.76,
+"head": [
+[
+"Failed",
+false,
+63.22
+],
+[
+"logins,",
+false,
+63.52
+],
+[
+"never",
+false,
+64.6
+],
+[
+"passwords",
+true,
+64.7
+]
+],
+"prop": "logs",
+"text": "Log failed logins, never passwords."
+},
+{
+"id": "outro",
+"at": 65.76,
+"end": 72.01,
+"head": [
+[
+"That's",
+false,
+65.77
+],
+[
+"all",
+false,
+66.04
+],
+[
+"25",
+true,
+66.18
+]
+],
+"prop": "list",
+"text": "That's all twenty-five. Not a pentest, just a pre-ship checklist. Save it for your next launch."
+}
+],
+"words": [
+[
+0.01,
+0.28,
+"Don't",
+0
+],
+[
+0.28,
+0.38,
+"let",
+0
+],
+[
+0.38,
+0.5,
+"a",
+0
+],
+[
+0.5,
+0.7,
+"vibe-coded",
+0
+],
+[
+1.38,
+1.82,
+"login",
+0
+],
+[
+1.82,
+2.06,
+"leak",
+0
+],
+[
+2.06,
+2.28,
+"the",
+0
+],
+[
+2.28,
+2.64,
+"database.",
+0
+],
+[
+3.0,
+3.3,
+"Hash",
+1
+],
+[
+3.3,
+3.78,
+"passwords",
+1
+],
+[
+3.78,
+4.02,
+"with",
+1
+],
+[
+4.02,
+4.72,
+"Argon2",
+1
+],
+[
+4.72,
+5.04,
+"or",
+1
+],
+[
+5.04,
+5.24,
+"bcrypt.",
+1
+],
+[
+5.81,
+6.01,
+"Use",
+2
+],
+[
+6.01,
+6.19,
+"a",
+2
+],
+[
+6.19,
+6.51,
+"unique",
+2
+],
+[
+6.51,
+6.95,
+"random",
+2
+],
+[
+6.95,
+7.25,
+"salt",
+2
+],
+[
+7.25,
+7.53,
+"per",
+2
+],
+[
+7.53,
+7.83,
+"user.",
+2
+],
+[
+8.25,
+8.82,
+"HTTPS",
+3
+],
+[
+8.82,
+9.58,
+"everywhere,",
+3
+],
+[
+10.02,
+10.16,
+"no",
+3
+],
+[
+10.16,
+10.7,
+"exceptions.",
+3
+],
+[
+11.2,
+12.11,
+"HSTS",
+4
+],
+[
+12.11,
+12.33,
+"blocks",
+4
+],
+[
+12.33,
+12.99,
+"downgrades.",
+4
+],
+[
+13.41,
+13.6,
+"HttpOnly",
+5
+],
+[
+14.86,
+15.14,
+"on",
+5
+],
+[
+15.14,
+15.42,
+"session",
+5
+],
+[
+15.42,
+15.86,
+"cookies.",
+5
+],
+[
+16.32,
+16.53,
+"Add",
+6
+],
+[
+16.53,
+16.69,
+"the",
+6
+],
+[
+16.69,
+17.01,
+"Secure",
+6
+],
+[
+17.01,
+17.41,
+"flag",
+6
+],
+[
+17.41,
+17.67,
+"to",
+6
+],
+[
+17.67,
+17.93,
+"every",
+6
+],
+[
+17.93,
+18.25,
+"cookie.",
+6
+],
+[
+18.68,
+18.86,
+"SameSite:",
+7
+],
+[
+19.78,
+19.86,
+"Lax",
+7
+],
+[
+19.86,
+20.1,
+"or",
+7
+],
+[
+20.1,
+20.42,
+"Strict.",
+7
+],
+[
+20.86,
+21.41,
+"Rotate",
+8
+],
+[
+21.41,
+21.73,
+"sessions",
+8
+],
+[
+21.73,
+22.15,
+"on",
+8
+],
+[
+22.15,
+22.49,
+"every",
+8
+],
+[
+22.49,
+22.83,
+"login.",
+8
+],
+[
+23.25,
+23.7,
+"Expire",
+9
+],
+[
+23.7,
+24.1,
+"idle",
+9
+],
+[
+24.1,
+24.64,
+"sessions",
+9
+],
+[
+24.64,
+25.18,
+"automatically.",
+9
+],
+[
+25.77,
+26.28,
+"Authorize",
+10
+],
+[
+26.28,
+26.44,
+"on",
+10
+],
+[
+26.44,
+26.58,
+"the",
+10
+],
+[
+26.58,
+26.92,
+"server,",
+10
+],
+[
+26.92,
+27.48,
+"every",
+10
+],
+[
+27.48,
+27.92,
+"request.",
+10
+],
+[
+28.38,
+28.61,
+"Check",
+11
+],
+[
+28.61,
+28.83,
+"the",
+11
+],
+[
+28.83,
+29.07,
+"user",
+11
+],
+[
+29.07,
+29.35,
+"owns",
+11
+],
+[
+29.35,
+29.61,
+"that",
+11
+],
+[
+29.61,
+29.95,
+"record.",
+11
+],
+[
+30.38,
+30.59,
+"Use",
+12
+],
+[
+30.59,
+31.39,
+"parameterized",
+12
+],
+[
+31.39,
+31.79,
+"queries,",
+12
+],
+[
+31.79,
+32.37,
+"always.",
+12
+],
+[
+32.83,
+33.3,
+"Validate",
+13
+],
+[
+33.3,
+33.74,
+"every",
+13
+],
+[
+33.74,
+34.12,
+"input",
+13
+],
+[
+34.12,
+34.36,
+"on",
+13
+],
+[
+34.36,
+34.5,
+"the",
+13
+],
+[
+34.5,
+34.74,
+"server.",
+13
+],
+[
+35.17,
+35.36,
+"Give",
+14
+],
+[
+35.36,
+35.52,
+"the",
+14
+],
+[
+35.52,
+35.78,
+"app",
+14
+],
+[
+35.78,
+36.04,
+"a",
+14
+],
+[
+36.04,
+36.32,
+"least",
+14
+],
+[
+36.32,
+36.52,
+"privilege",
+14
+],
+[
+36.86,
+37.28,
+"database",
+14
+],
+[
+37.28,
+37.6,
+"user.",
+14
+],
+[
+38.02,
+38.25,
+"Rate",
+15
+],
+[
+38.25,
+38.59,
+"limit",
+15
+],
+[
+38.59,
+38.79,
+"login",
+15
+],
+[
+39.13,
+39.49,
+"attempts",
+15
+],
+[
+39.49,
+39.79,
+"per",
+15
+],
+[
+39.79,
+40.15,
+"IP.",
+15
+],
+[
+40.66,
+40.89,
+"Add",
+16
+],
+[
+40.89,
+41.09,
+"backoff",
+16
+],
+[
+41.47,
+41.87,
+"after",
+16
+],
+[
+41.87,
+42.25,
+"repeated",
+16
+],
+[
+42.25,
+42.71,
+"failures.",
+16
+],
+[
+43.21,
+43.46,
+"Keep",
+17
+],
+[
+43.46,
+43.82,
+"login",
+17
+],
+[
+43.82,
+44.22,
+"errors",
+17
+],
+[
+44.22,
+44.76,
+"generic.",
+17
+],
+[
+45.22,
+46.18,
+"CSRF",
+18
+],
+[
+46.18,
+46.54,
+"tokens",
+18
+],
+[
+46.54,
+46.84,
+"on",
+18
+],
+[
+46.84,
+47.12,
+"every",
+18
+],
+[
+47.12,
+47.48,
+"form.",
+18
+],
+[
+47.83,
+48.01,
+"MFA",
+19
+],
+[
+49.03,
+49.25,
+"via",
+19
+],
+[
+49.25,
+49.47,
+"an",
+19
+],
+[
+49.47,
+50.09,
+"authenticator",
+19
+],
+[
+50.09,
+50.37,
+"app.",
+19
+],
+[
+50.71,
+50.96,
+"Make",
+20
+],
+[
+50.96,
+51.4,
+"reset",
+20
+],
+[
+51.4,
+51.76,
+"tokens",
+20
+],
+[
+51.76,
+52.16,
+"single",
+20
+],
+[
+52.16,
+52.5,
+"use.",
+20
+],
+[
+52.86,
+53.27,
+"Secrets",
+21
+],
+[
+53.27,
+53.63,
+"stay",
+21
+],
+[
+53.63,
+53.81,
+"out",
+21
+],
+[
+53.81,
+53.89,
+"of",
+21
+],
+[
+53.89,
+53.97,
+"the",
+21
+],
+[
+53.97,
+54.29,
+"repo",
+21
+],
+[
+54.29,
+54.59,
+"and",
+21
+],
+[
+54.59,
+54.69,
+"the",
+21
+],
+[
+54.69,
+55.01,
+"client.",
+21
+],
+[
+55.41,
+55.86,
+"Rotate",
+22
+],
+[
+55.86,
+56.06,
+"any",
+22
+],
+[
+56.06,
+56.24,
+"key",
+22
+],
+[
+56.24,
+56.42,
+"that",
+22
+],
+[
+56.42,
+56.7,
+"leaks,",
+22
+],
+[
+56.7,
+57.08,
+"right",
+22
+],
+[
+57.08,
+57.32,
+"away.",
+22
+],
+[
+57.74,
+58.12,
+"Content",
+23
+],
+[
+58.12,
+58.58,
+"Security",
+23
+],
+[
+58.58,
+59.16,
+"Policy,",
+23
+],
+[
+59.16,
+59.82,
+"always.",
+23
+],
+[
+60.25,
+60.6,
+"Update",
+24
+],
+[
+60.6,
+61.22,
+"dependencies",
+24
+],
+[
+61.7,
+61.88,
+"and",
+24
+],
+[
+61.88,
+62.04,
+"run",
+24
+],
+[
+62.04,
+62.22,
+"an",
+24
+],
+[
+62.22,
+62.46,
+"audit.",
+24
+],
+[
+62.92,
+63.22,
+"Log",
+25
+],
+[
+63.22,
+63.52,
+"failed",
+25
+],
+[
+63.52,
+64.18,
+"logins,",
+25
+],
+[
+64.6,
+64.7,
+"never",
+25
+],
+[
+64.7,
+65.24,
+"passwords.",
+25
+],
+[
+65.77,
+66.04,
+"That's",
+26
+],
+[
+66.04,
+66.18,
+"all",
+26
+],
+[
+66.18,
+66.38,
+"twenty-five.",
+26
+],
+[
+67.36,
+67.64,
+"Not",
+26
+],
+[
+67.64,
+67.76,
+"a",
+26
+],
+[
+67.76,
+67.96,
+"pentest,",
+26
+],
+[
+68.46,
+68.6,
+"just",
+26
+],
+[
+68.6,
+68.8,
+"a",
+26
+],
+[
+68.8,
+69.0,
+"pre-ship",
+26
+],
+[
+69.22,
+69.68,
+"checklist.",
+26
+],
+[
+70.36,
+70.58,
+"Save",
+26
+],
+[
+70.58,
+70.74,
+"it",
+26
+],
+[
+70.74,
+70.88,
+"for",
+26
+],
+[
+70.88,
+71.0,
+"your",
+26
+],
+[
+71.0,
+71.24,
+"next",
+26
+],
+[
+71.24,
+71.58,
+"launch.",
+26
+]
+],
+"dur": 72.51,
+"audio": "remotion-login-security-checklist.wav",
+"nItems": 25,
+"note": "Not a pentest. A pre-ship checklist.",
+"endCard": true,
+"date": "2026-11-11-test"
+}

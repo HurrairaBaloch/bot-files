@@ -1,0 +1,9 @@
+Caching strategies — here's what they actually are.
+Most apps add Redis and still hit the database wrong.
+Three strategies: cache-aside, write-through, write-back.
+A cache sits between your app and the database — who writes where, and when.
+Cache-aside: read the cache; on a miss, load the database and fill the cache. Writes go to the database, then update the cache.
+Write-through: write cache and database together. Always fresh — slower writes.
+Write-back: write the cache first; flush to the database later. Fast writes — risky if the cache dies.
+Aside for most APIs, through for consistency, back for write-heavy bursts.
+Follow Bytecodemedia for more backend deep-dives.

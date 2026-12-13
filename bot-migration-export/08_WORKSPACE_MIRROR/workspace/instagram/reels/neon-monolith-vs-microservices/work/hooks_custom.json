@@ -1,0 +1,5 @@
+[{"formula":"specific_problem","text":"One crash in reports took checkout down too."},
+ {"formula":"negative_contrast","text":"Microservices did not make your app simpler."},
+ {"formula":"curiosity_gap","text":"Same bug, two designs, only one stays online."},
+ {"formula":"outcome_preview","text":"Know when to split your monolith into services."},
+ {"formula":"stakes_address","text":"Your whole app dies when one feature crashes."}]

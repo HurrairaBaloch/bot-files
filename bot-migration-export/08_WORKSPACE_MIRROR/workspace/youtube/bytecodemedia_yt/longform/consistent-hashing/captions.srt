@@ -1,0 +1,699 @@
+1
+00:00:00,350 --> 00:00:02,530
+You run four cache servers.
+
+2
+00:00:02,550 --> 00:00:04,380
+Traffic grows, so you add a fifth one.
+
+3
+00:00:04,550 --> 00:00:05,560
+Sounds safe, right?
+
+4
+00:00:05,710 --> 00:00:06,820
+But the moment it joins,
+
+5
+00:00:06,990 --> 00:00:09,230
+about 80 percent of your cached data is now
+
+6
+00:00:09,250 --> 00:00:10,240
+in the wrong place.
+
+7
+00:00:10,510 --> 00:00:13,170
+Your database gets hit by almost every request at
+
+8
+00:00:13,190 --> 00:00:15,480
+once. Today you'll see why this happens,
+
+9
+00:00:15,690 --> 00:00:18,070
+and the clever trick that moves only 20 percent
+
+10
+00:00:18,090 --> 00:00:20,280
+instead. It's called consistent hashing.
+
+11
+00:00:20,738 --> 00:00:22,188
+First, a quick reminder.
+
+12
+00:00:22,478 --> 00:00:24,408
+A cache is a fast store in memory,
+
+13
+00:00:24,538 --> 00:00:26,098
+like Redis or Memcached.
+
+14
+00:00:26,118 --> 00:00:27,548
+It sits in front of your database.
+
+15
+00:00:27,918 --> 00:00:29,288
+When a user asks for data,
+
+16
+00:00:29,478 --> 00:00:30,708
+you check the cache first.
+
+17
+00:00:30,978 --> 00:00:32,048
+If the data is there,
+
+18
+00:00:32,198 --> 00:00:32,868
+that's a hit,
+
+19
+00:00:33,018 --> 00:00:34,568
+and the answer comes back fast.
+
+20
+00:00:34,818 --> 00:00:35,708
+If it's not there,
+
+21
+00:00:35,818 --> 00:00:36,588
+that's a miss,
+
+22
+00:00:36,698 --> 00:00:38,348
+and you have to ask the slow database.
+
+23
+00:00:39,014 --> 00:00:41,084
+One cache server can only hold so much.
+
+24
+00:00:41,654 --> 00:00:43,414
+So big apps use several cache servers,
+
+25
+00:00:43,434 --> 00:00:45,244
+and split the data between them.
+
+26
+00:00:45,454 --> 00:00:47,854
+Now, every time you save or read a key,
+
+27
+00:00:47,874 --> 00:00:49,244
+like user 42,
+
+28
+00:00:49,594 --> 00:00:50,774
+you must answer one question.
+
+29
+00:00:50,794 --> 00:00:52,484
+Which server holds this key?
+
+30
+00:00:53,018 --> 00:00:54,888
+The usual answer starts with a hash.
+
+31
+00:00:55,158 --> 00:00:57,848
+A hash function turns any text into a number.
+
+32
+00:00:58,358 --> 00:01:00,368
+The same text always gives the same number.
+
+33
+00:01:00,638 --> 00:01:02,538
+Different texts give numbers that look random.
+
+34
+00:01:02,558 --> 00:01:04,288
+So the keys spread out nicely.
+
+35
+00:01:04,790 --> 00:01:06,950
+Then you take that number mod the number of
+
+36
+00:01:06,970 --> 00:01:10,020
+servers. Mod just means the remainder after you divide.
+
+37
+00:01:10,290 --> 00:01:13,000
+Say the hash of user 42 is 27.
+
+38
+00:01:13,230 --> 00:01:14,240
+With four servers,
+
+39
+00:01:14,630 --> 00:01:16,880
+27 divided by 4 is 6,
+
+40
+00:01:16,970 --> 00:01:18,200
+with a remainder of 3.
+
+41
+00:01:18,450 --> 00:01:20,800
+So user 42 lives on server 3.
+
+42
+00:01:20,890 --> 00:01:21,880
+Simple and fast.
+
+43
+00:01:22,370 --> 00:01:23,600
+Now you add a fifth server.
+
+44
+00:01:23,990 --> 00:01:26,680
+Your formula changes from mod 4 to mod 5.
+
+45
+00:01:26,910 --> 00:01:28,720
+And 27 mod 5 is 2.
+
+46
+00:01:28,970 --> 00:01:30,440
+Same key, different server.
+
+47
+00:01:30,790 --> 00:01:32,820
+The data is still sitting on server 3,
+
+48
+00:01:33,010 --> 00:01:34,610
+but your app now looks on server 2.
+
+49
+00:01:34,630 --> 00:01:36,080
+That's a miss.
+
+50
+00:01:36,230 --> 00:01:38,020
+This doesn't happen to a few keys.
+
+51
+00:01:38,330 --> 00:01:39,580
+It happens to most of them.
+
+52
+00:01:39,790 --> 00:01:42,380
+A key stays put only when both remainders match.
+
+53
+00:01:42,670 --> 00:01:44,530
+Going from four servers to five,
+
+54
+00:01:44,550 --> 00:01:46,390
+that's just one key in five.
+
+55
+00:01:46,410 --> 00:01:47,940
+So four in five keys move.
+
+56
+00:01:48,150 --> 00:01:50,040
+I tested it with one million keys,
+
+57
+00:01:50,290 --> 00:01:52,560
+and 80.03 percent of them moved.
+
+58
+00:01:53,066 --> 00:01:54,616
+And it gets worse as you grow.
+
+59
+00:01:54,686 --> 00:01:56,436
+Going from 10 servers to 11?
+
+60
+00:01:56,666 --> 00:01:58,696
+About 91 percent of keys move.
+
+61
+00:01:58,946 --> 00:02:00,956
+From 100 servers to 101?
+
+62
+00:02:01,926 --> 00:02:03,656
+99 percent. The bigger your system,
+
+63
+00:02:03,886 --> 00:02:05,876
+the more damage one small change does.
+
+64
+00:02:06,422 --> 00:02:07,312
+Here's why that hurts.
+
+65
+00:02:07,762 --> 00:02:10,132
+Say your cache answers nine out of ten requests,
+
+66
+00:02:10,422 --> 00:02:12,842
+so your database only sees one in ten.
+
+67
+00:02:12,862 --> 00:02:13,672
+After the change,
+
+68
+00:02:13,842 --> 00:02:15,592
+about eight in ten requests miss.
+
+69
+00:02:16,002 --> 00:02:17,832
+That's eight times the load on your database.
+
+70
+00:02:18,322 --> 00:02:19,252
+It slows down,
+
+71
+00:02:19,422 --> 00:02:20,412
+requests time out,
+
+72
+00:02:20,542 --> 00:02:22,102
+and the server you added to help just took
+
+73
+00:02:22,122 --> 00:02:22,612
+you down.
+
+74
+00:02:23,162 --> 00:02:26,422
+In 1997, a team at MIT published a better
+
+75
+00:02:26,442 --> 00:02:28,552
+way. They called it consistent hashing.
+
+76
+00:02:28,782 --> 00:02:29,852
+The big idea is this.
+
+77
+00:02:30,162 --> 00:02:31,972
+Stop dividing by the number of servers.
+
+78
+00:02:32,342 --> 00:02:34,272
+Instead, put everything on a circle.
+
+79
+00:02:34,862 --> 00:02:37,462
+Take all the possible hash numbers and bend them
+
+80
+00:02:37,482 --> 00:02:38,252
+into a ring,
+
+81
+00:02:38,302 --> 00:02:40,712
+so the biggest number wraps back around to zero.
+
+82
+00:02:40,942 --> 00:02:42,422
+Now hash each server's name,
+
+83
+00:02:42,442 --> 00:02:44,382
+and place that server on the ring at its
+
+84
+00:02:44,402 --> 00:02:45,662
+spot. Four servers,
+
+85
+00:02:45,682 --> 00:02:47,052
+four points on the ring.
+
+86
+00:02:47,546 --> 00:02:48,976
+To find where a key lives,
+
+87
+00:02:49,146 --> 00:02:50,746
+hash the key and put it on the same
+
+88
+00:02:50,766 --> 00:02:52,296
+ring. Then walk clockwise.
+
+89
+00:02:52,806 --> 00:02:54,616
+The first server you meet owns that key.
+
+90
+00:02:54,806 --> 00:02:55,716
+That's the whole rule.
+
+91
+00:02:55,986 --> 00:02:58,136
+No division by the number of servers anywhere.
+
+92
+00:02:58,934 --> 00:03:00,144
+Now add the fifth server.
+
+93
+00:03:00,474 --> 00:03:02,044
+It lands at one spot on the ring.
+
+94
+00:03:02,294 --> 00:03:04,454
+Only the keys between it and the server before
+
+95
+00:03:04,474 --> 00:03:05,224
+it change owner.
+
+96
+00:03:05,574 --> 00:03:07,724
+Every other key stays exactly where it was.
+
+97
+00:03:08,074 --> 00:03:10,944
+On average, only about one key in five moves.
+
+98
+00:03:11,334 --> 00:03:13,184
+That's just the new server's fair share,
+
+99
+00:03:13,394 --> 00:03:15,164
+the smallest amount that has to move.
+
+100
+00:03:15,746 --> 00:03:17,016
+It works the other way too.
+
+101
+00:03:17,306 --> 00:03:18,236
+If a server dies,
+
+102
+00:03:18,566 --> 00:03:19,646
+only its keys move,
+
+103
+00:03:19,666 --> 00:03:21,316
+to the next server clockwise.
+
+104
+00:03:21,706 --> 00:03:23,256
+Every other key stays put,
+
+105
+00:03:23,466 --> 00:03:25,196
+and the cache keeps most of its hits.
+
+106
+00:03:25,862 --> 00:03:26,732
+But there's a catch.
+
+107
+00:03:27,142 --> 00:03:29,032
+With only five points on a huge ring,
+
+108
+00:03:29,242 --> 00:03:30,692
+the gaps between them are random.
+
+109
+00:03:30,982 --> 00:03:32,412
+In my test with five servers,
+
+110
+00:03:32,682 --> 00:03:35,332
+one server got 53 percent of all the keys.
+
+111
+00:03:35,782 --> 00:03:37,042
+Another got only 4 percent.
+
+112
+00:03:37,062 --> 00:03:38,552
+That's not balanced at all.
+
+113
+00:03:39,074 --> 00:03:40,724
+The fix is virtual nodes.
+
+114
+00:03:41,094 --> 00:03:42,924
+Instead of placing each server once,
+
+115
+00:03:43,094 --> 00:03:44,604
+you place it many times,
+
+116
+00:03:44,814 --> 00:03:46,854
+using names like S1 dash 1,
+
+117
+00:03:46,874 --> 00:03:48,234
+S1 dash 2,
+
+118
+00:03:48,254 --> 00:03:49,024
+and so on.
+
+119
+00:03:49,154 --> 00:03:50,684
+With 200 points per server,
+
+120
+00:03:51,014 --> 00:03:53,374
+every server in my test got between 19 and
+
+121
+00:03:53,394 --> 00:03:56,204
+21 percent. Very close to a perfect 20.
+
+122
+00:03:56,654 --> 00:03:58,424
+Virtual nodes give you two more wins.
+
+123
+00:03:58,834 --> 00:04:00,504
+A bigger machine can get more points,
+
+124
+00:04:00,714 --> 00:04:01,724
+so it takes more data.
+
+125
+00:04:02,034 --> 00:04:03,124
+And when a server dies,
+
+126
+00:04:03,494 --> 00:04:05,584
+its keys spread across many servers,
+
+127
+00:04:05,914 --> 00:04:07,764
+not just one unlucky neighbor.
+
+128
+00:04:08,402 --> 00:04:10,232
+The ring also makes copies easy.
+
+129
+00:04:10,482 --> 00:04:11,592
+To survive a crash,
+
+130
+00:04:11,882 --> 00:04:13,062
+store each key on its owner,
+
+131
+00:04:13,082 --> 00:04:15,422
+and also on the next two servers clockwise.
+
+132
+00:04:15,442 --> 00:04:18,112
+Amazon's Dynamo does exactly this.
+
+133
+00:04:18,302 --> 00:04:19,812
+So if one server dies,
+
+134
+00:04:20,082 --> 00:04:22,332
+the data is already waiting on the next one.
+
+135
+00:04:22,766 --> 00:04:24,596
+Is the lookup slow with so many points?
+
+136
+00:04:25,046 --> 00:04:27,226
+No. You keep the points in a sorted list,
+
+137
+00:04:27,246 --> 00:04:29,706
+and use binary search to find the next one
+
+138
+00:04:29,726 --> 00:04:31,876
+clockwise. With 1,000 points,
+
+139
+00:04:32,166 --> 00:04:33,416
+that's only about 10 steps.
+
+140
+00:04:34,106 --> 00:04:35,176
+This isn't just theory.
+
+141
+00:04:35,466 --> 00:04:39,806
+Amazon's Dynamo paper from 2007 uses consistent hashing with
+
+142
+00:04:39,826 --> 00:04:42,656
+virtual nodes. Cassandra uses the same idea.
+
+143
+00:04:42,946 --> 00:04:44,456
+In Cassandra 4.0,
+
+144
+00:04:44,686 --> 00:04:46,976
+each node gets 16 tokens by default,
+
+145
+00:04:47,126 --> 00:04:48,476
+down from 256.
+
+146
+00:04:49,186 --> 00:04:51,296
+Many cache client libraries use it too.
+
+147
+00:04:51,854 --> 00:04:53,464
+Load balancers use it as well.
+
+148
+00:04:53,734 --> 00:04:55,564
+In NGINX, you can write hash,
+
+149
+00:04:55,694 --> 00:04:56,304
+then a key,
+
+150
+00:04:56,574 --> 00:04:57,584
+then the word consistent.
+
+151
+00:04:57,914 --> 00:05:00,134
+Now requests for the same key keep going to
+
+152
+00:05:00,154 --> 00:05:00,964
+the same server,
+
+153
+00:05:01,074 --> 00:05:02,874
+even when you add or remove one.
+
+154
+00:05:02,894 --> 00:05:05,624
+NGINX uses a version called ketama for this.
+
+155
+00:05:06,266 --> 00:05:07,496
+And in 2014,
+
+156
+00:05:07,906 --> 00:05:10,716
+two engineers at Google published jump consistent hash.
+
+157
+00:05:11,066 --> 00:05:12,616
+It's about five lines of code.
+
+158
+00:05:12,866 --> 00:05:14,496
+It needs no memory for a ring,
+
+159
+00:05:14,606 --> 00:05:16,156
+and it spreads keys more evenly.
+
+160
+00:05:16,586 --> 00:05:18,706
+The catch is that servers must be numbered in
+
+161
+00:05:18,726 --> 00:05:21,346
+order, so it fits storage shards better than web
+
+162
+00:05:21,366 --> 00:05:21,876
+caches.
+
+163
+00:05:22,574 --> 00:05:23,804
+So here's the short version.
+
+164
+00:05:24,174 --> 00:05:25,104
+Mod N is simple,
+
+165
+00:05:25,314 --> 00:05:27,854
+but changing N moves almost every key.
+
+166
+00:05:27,874 --> 00:05:30,784
+Consistent hashing puts keys and servers on a ring,
+
+167
+00:05:30,994 --> 00:05:32,544
+so only a fair share moves.
+
+168
+00:05:32,714 --> 00:05:34,874
+Virtual nodes fix the uneven gaps.
+
+169
+00:05:34,894 --> 00:05:37,034
+And jump hash does it with no ring at
+
+170
+00:05:37,054 --> 00:05:37,364
+all.
+
+171
+00:05:37,898 --> 00:05:39,678
+Have you ever seen a cache fall over after
+
+172
+00:05:39,698 --> 00:05:40,448
+adding a server?
+
+173
+00:05:40,698 --> 00:05:41,568
+Tell me in the comments.
+
+174
+00:05:41,818 --> 00:05:43,658
+And subscribe for more system design,
+
+175
+00:05:43,678 --> 00:05:44,828
+explained simply.

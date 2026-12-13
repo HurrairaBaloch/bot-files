@@ -1,0 +1,17 @@
+{
+  "platform": "instagram",
+  "date": "2026-12-09",
+  "share_clicked_at": "2026-12-09T10:30:17+05:00",
+  "sha256": "7f2eeef3cdbc378a272a913d600954694184c1a35f659b8c22e70e4a8f817c40",
+  "topic": "How 2FA codes work (TOTP)",
+  "language": "English",
+  "url": null,
+  "cover_confirmed": true,
+  "cover_note": "Custom cover JPEG (ig_reel_2026-12-09_cover.jpg) uploaded via 'Select from computer'; selected cover thumbnail and preview showed the custom cover ('How 2FA codes work', lime '30 seconds' box) before Next.",
+  "fb_share_off": true,
+  "fb_share_note": "No Facebook/Threads share toggle was present in the dialog; nothing cross-posted.",
+  "caption_verified_live": false,
+  "confirmation": "Instagram showed 'Shared reel' / 'Your reel has been shared.'",
+  "note": "Session B's network log showed two configure_to_clips requests (both 200) although Share was clicked only once; possible internal retry or duplicate. Not checked on the grid per rules.",
+  "youtube_short_handoff": "none — no same-day Short per Waqas Nov 28"
+}

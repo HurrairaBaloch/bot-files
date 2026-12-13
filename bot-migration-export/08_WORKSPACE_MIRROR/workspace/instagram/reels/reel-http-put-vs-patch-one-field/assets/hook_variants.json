@@ -1,0 +1,7 @@
+[
+ {"formula": "negative_contrast", "text": "You sent put to change one field, and your user lost their name. Why did the server wipe it?"},
+ {"formula": "outcome_preview", "text": "Watch your put request erase every field except the one you sent. Then see the safer method."},
+ {"formula": "specific_problem", "text": "Your put with just the city wiped the user's name. Why does put replace the whole thing?"},
+ {"formula": "curiosity_gap", "text": "You changed 1 field with put, and 1 other field vanished. Which method should you have used?"},
+ {"formula": "stakes_address", "text": "Your app updated one city and deleted a customer's name. Was it put or patch that did it?"}
+]

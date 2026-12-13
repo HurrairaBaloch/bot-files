@@ -1,0 +1,260 @@
+{
+  "builder": "build_reel_v4",
+  "style": "whiteboard",
+  "platform": "facebook",
+  "title": "Deadlock interview question: two threads, two locks, forever",
+  "format": "whiteboard",
+  "variant": "grid",
+  "voice": {
+    "engine": "kokoro-onnx (Kokoro-82M v1.0)",
+    "voice": "af_heart",
+    "speed": 0.82
+  },
+  "music": "marimba_bounce_100bpm",
+  "sfx_set": "paper",
+  "cover_style": "whiteboard_grid",
+  "font_pair": "marker_board",
+  "duration": 58.86,
+  "timeline": {
+    "voice_end": 58.46,
+    "total": 58.86,
+    "first_word": 0.0
+  },
+  "segments": [
+    {
+      "id": "hook",
+      "start": 0.0,
+      "end": 5.06,
+      "voice_s": 4.66
+    },
+    {
+      "id": "q",
+      "start": 5.06,
+      "end": 7.23,
+      "voice_s": 1.62
+    },
+    {
+      "id": "t1",
+      "start": 7.23,
+      "end": 11.2,
+      "voice_s": 3.42
+    },
+    {
+      "id": "t2",
+      "start": 11.2,
+      "end": 15.24,
+      "voice_s": 3.49
+    },
+    {
+      "id": "cycle",
+      "start": 15.24,
+      "end": 19.48,
+      "voice_s": 3.69
+    },
+    {
+      "id": "wrong",
+      "start": 19.48,
+      "end": 24.32,
+      "voice_s": 4.29
+    },
+    {
+      "id": "why",
+      "start": 24.32,
+      "end": 28.7,
+      "voice_s": 3.83
+    },
+    {
+      "id": "right",
+      "start": 28.7,
+      "end": 33.56,
+      "voice_s": 4.31
+    },
+    {
+      "id": "demo",
+      "start": 33.56,
+      "end": 38.51,
+      "voice_s": 4.4
+    },
+    {
+      "id": "demo2",
+      "start": 38.51,
+      "end": 42.18,
+      "voice_s": 3.12
+    },
+    {
+      "id": "backup",
+      "start": 42.18,
+      "end": 47.49,
+      "voice_s": 4.76
+    },
+    {
+      "id": "recap",
+      "start": 47.49,
+      "end": 52.32,
+      "voice_s": 4.28
+    },
+    {
+      "id": "cta",
+      "start": 52.32,
+      "end": 54.76,
+      "voice_s": 1.89
+    },
+    {
+      "id": "loop",
+      "start": 54.76,
+      "end": 58.46,
+      "voice_s": 3.2
+    }
+  ],
+  "planned_worst_beat_gap": 2.64,
+  "hashtags": [
+    "#coding",
+    "#softwareengineer",
+    "#computerscience",
+    "#learntocode",
+    "#programmer"
+  ],
+  "pacing_pass": true,
+  "sync_pass": true,
+  "safe_zone_pass": true,
+  "mean_luma_qa_frames": {
+    "00_hook_a_start": 242.2,
+    "00_hook_b_mid": 241.5,
+    "00_hook_c_end": 239.3,
+    "01_q_a_start": 246.6,
+    "01_q_b_mid": 241.0,
+    "01_q_c_end": 239.4,
+    "02_t1_a_start": 243.4,
+    "02_t1_b_mid": 239.4,
+    "02_t1_c_end": 236.5,
+    "03_t2_a_start": 243.3,
+    "03_t2_b_mid": 239.2,
+    "03_t2_c_end": 236.2,
+    "04_cycle_a_start": 246.4,
+    "04_cycle_b_mid": 239.0,
+    "04_cycle_c_end": 235.9,
+    "05_wrong_a_start": 245.8,
+    "05_wrong_b_mid": 238.0,
+    "05_wrong_c_end": 235.3,
+    "06_why_a_start": 242.7,
+    "06_why_b_mid": 240.8,
+    "06_why_c_end": 237.8,
+    "07_right_a_start": 246.2,
+    "07_right_b_mid": 236.1,
+    "07_right_c_end": 233.3,
+    "08_demo_a_start": 246.7,
+    "08_demo_b_mid": 245.2,
+    "08_demo_c_end": 244.4,
+    "09_demo2_a_start": 246.1,
+    "09_demo2_b_mid": 244.7,
+    "09_demo2_c_end": 245.2,
+    "10_backup_a_start": 245.6,
+    "10_backup_b_mid": 244.4,
+    "10_backup_c_end": 241.1,
+    "11_recap_a_start": 245.8,
+    "11_recap_b_mid": 244.4,
+    "11_recap_c_end": 242.9,
+    "12_cta_a_start": 240.9,
+    "12_cta_b_mid": 241.2,
+    "12_cta_c_end": 239.9,
+    "13_loop_a_start": 246.2,
+    "13_loop_b_mid": 239.7,
+    "13_loop_c_end": 240.4,
+    "contact_sheet": 203.7,
+    "frame0": 242.9,
+    "zz_last_frame": 244.2
+  },
+  "contact_sheet_frames": [
+    "frame0",
+    "00_hook_c_end",
+    "01_q_c_end",
+    "02_t1_c_end",
+    "03_t2_c_end",
+    "04_cycle_c_end",
+    "05_wrong_c_end",
+    "06_why_c_end",
+    "07_right_c_end"
+  ],
+  "checks": {
+    "duration_s": 58.86,
+    "duration_ok": true,
+    "video": {
+      "codec_name": "h264",
+      "width": 1080,
+      "height": 1920,
+      "r_frame_rate": "30/1"
+    },
+    "audio": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "spec_ok": true,
+    "safe_zone": "PASS",
+    "cover_ok": true,
+    "cover_check": {
+      "result": "PASS",
+      "violations": [],
+      "title_width_frac": 0.807,
+      "rule": "text inside 4:5 crop (y 345..1575, x 70..1010), title >= 50% of the width",
+      "text_top": 832,
+      "text_bottom": 1521,
+      "crop_4x5": [
+        285,
+        1635
+      ],
+      "crop_3x4": [
+        240,
+        1680
+      ],
+      "margin": 60
+    },
+    "voice": {
+      "engine": "kokoro-onnx (Kokoro-82M v1.0)",
+      "voice": "af_heart",
+      "speed": 0.82
+    },
+    "voice_ok": true,
+    "hook_visible_by_1s": true,
+    "hook_texts": [
+      "DEADLOCK?"
+    ],
+    "sync": "PASS",
+    "sync_max_abs_offset_s": 0.05,
+    "captions": true,
+    "code_checks": "PASS",
+    "legacy_pacing_check": "PASS",
+    "hashtags": [
+      "#coding",
+      "#softwareengineer",
+      "#computerscience",
+      "#learntocode",
+      "#programmer"
+    ],
+    "viral": {
+      "ok": true,
+      "fails": [],
+      "warns": [],
+      "hook_score": {
+        "score": 47,
+        "band": "WEAK",
+        "parts": {
+          "specificity": 40,
+          "address": 96,
+          "stakes": 22,
+          "curiosity": 59,
+          "brevity": 100
+        }
+      },
+      "hook_words": 17,
+      "cover_words": 2
+    },
+    "viral_ok": true
+  },
+  "qa_pass": true,
+  "sample_only": false,
+  "slot": "2026-10-14 10:30 PKT fb_10:30 \u2014 FACEBOOK ONLY (prebuilt, not published)",
+  "build_seconds": 31.9
+}

@@ -1,0 +1,1 @@
+5 patterns you already ship: Singleton (one config), Factory (builds the right class), Observer (event -> listeners), Strategy (swap logic), Adapter (old API fits new). Which one did you use today? Full backend map: https://youtu.be/_VLi0aG-BO4

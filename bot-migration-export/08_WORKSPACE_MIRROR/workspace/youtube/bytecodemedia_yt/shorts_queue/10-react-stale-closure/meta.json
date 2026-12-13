@@ -1,0 +1,47 @@
+{
+  "slug": "react-stale-closure",
+  "source_path": "/workspace/instagram/reels/_fb_backfill/react-stale-closure",
+  "aliases": [
+    "reel-react-stale-closure-counter"
+  ],
+  "title": "React Stale Closure: Counter Stuck at 1 in setInterval #shorts",
+  "description": "React stale closure explained: a useEffect with an empty dependency array runs setInterval, reads count = 0 forever, and the state is not updating past 1.\nThe fix: a functional setState update, setCount(c => c + 1), plus clearInterval cleanup returned from useEffect. A classic React hooks interview question.\nReact docs, updating state based on the previous state: https://react.dev/reference/react/useState#updating-state-based-on-the-previous-state\nShare this with a React friend before their next interview.\n#shorts #react #reactjs #javascript",
+  "tags": [
+    "react stale closure",
+    "stale closure",
+    "react state not updating",
+    "react setinterval",
+    "setinterval react hooks",
+    "useeffect setinterval",
+    "react functional update",
+    "functional setstate",
+    "usestate",
+    "useeffect",
+    "react hooks",
+    "reactjs",
+    "react js",
+    "clearinterval",
+    "javascript closures"
+  ],
+  "playlist": "ByteCode Shorts: Coding Tips & Gotchas",
+  "category": "Science & Technology",
+  "made_for_kids": false,
+  "language": "English",
+  "duration_s": 32.62,
+  "resolution": "720x1280",
+  "aspect_ratio": "9:16",
+  "has_audio": true,
+  "sha256": "d1492275272d9348cd335dd4487bb5af07d9ade45b3d8be45625b63ffc4ea782",
+  "thumbnail": "cover.png",
+  "problems": [],
+  "blocked": false,
+  "warnings": [
+    "no PUBLISHED.json in source: Facebook-only backfill Reel (posted 2026-09-29, 68 FB views at staging); queued explicitly by user",
+    "source is the Business Suite 'Download HD' copy at 720x1280 (not 1080x1920); fine for Shorts",
+    "no cover.png in source: cover.png is the 2.5s hook frame upscaled to 1080x1920 (custom Shorts thumbnails can't be set until channel phone verification / from desktop Studio anyway)",
+    "description/title drafted from the FB caption only (caption's own follow line replaced by the standard one); content checked against a frame contact sheet",
+    "identical mp4 (same sha256) exists at reels/_archive/WRONG-dup-of-react-stale-closure/ whose meta.json mislabels it as 'Claude Opus 5.5 vs GPT-6 Sol'; frames confirm this file IS the React stale-closure video; _archive is ignored"
+  ],
+  "draft_source": "hand-written",
+  "staged_at": "2026-10-04T14:17:21"
+}

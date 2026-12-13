@@ -1,0 +1,57 @@
+{
+  "id": "gps",
+  "title": "How GPS Works",
+  "category": "HOW IT WORKS",
+  "short": "GPS",
+  "theme": "cyan",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "gap_s": 0.25,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "*GPS* finds you from *20,000 km* away.",
+      "speak": "GPS finds you from 20,000 kilometers away."
+    },
+    {
+      "id": "problem",
+      "text": "And your phone never sends anything up. It only *listens*. No internet needed."
+    },
+    {
+      "id": "question",
+      "text": "So how can just *listening* tell your phone where you *are*? Let's build it."
+    },
+    {
+      "id": "time",
+      "text": "Step one. Each satellite carries *atomic clocks*. Again and again, it sends the exact *time*, and where it is."
+    },
+    {
+      "id": "delay",
+      "text": "Step two. The signal reaches your phone a little *late*. About *0.07 seconds*. Late time, times the speed of *light*, gives the *distance*.",
+      "speak": "Step two. The signal reaches your phone a little late. About zero point zero seven seconds. Late time, times the speed of light, gives the distance."
+    },
+    {
+      "id": "spheres",
+      "text": "Step three. One distance puts you on a giant *sphere* around that satellite. Three spheres meet at one *spot*. That's called *trilateration*."
+    },
+    {
+      "id": "twist",
+      "text": "But wait. Your phone's clock is *cheap*. In one *microsecond*, a millionth of a second, light moves *300 meters*. So a tiny clock error puts you on the wrong street.",
+      "speak": "But wait. Your phone's clock is cheap. In one microsecond, a millionth of a second, light moves 300 meters. So a tiny clock error puts you on the wrong street."
+    },
+    {
+      "id": "fourth",
+      "text": "Step four. So your phone listens to a *fourth* satellite. That extra one solves the *clock error* too. Under open sky, phones land within about *5 meters*.",
+      "speak": "Step four. So your phone listens to a fourth satellite. That extra one solves the clock error too. Under open sky, phones land within about 5 meters."
+    },
+    {
+      "id": "recap",
+      "text": "So, satellites send the *time*, you measure the *delay*, three spheres find the *spot*, and a *fourth* fixes the clock. Four steps, one blue dot."
+    },
+    {
+      "id": "cta",
+      "text": "Could you explain *GPS* in an interview? *Comment* below, and *follow* for more."
+    }
+  ]
+}

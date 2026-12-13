@@ -1,0 +1,58 @@
+{
+  "id": "tail-latency",
+  "title": "Tail Latency and Hedged Requests",
+  "category": "SYSTEM DESIGN",
+  "short": "TAIL LATENCY",
+  "theme": "cyan",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "gap_s": 0.25,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "*Tail latency* can make *63%* of your pages slow.",
+      "speak": "Tail latency can make 63 percent of your pages slow."
+    },
+    {
+      "id": "server",
+      "text": "Say one server answers in *10 milliseconds*. But one request in a *hundred* takes a full *second*. That's its *p99*.",
+      "speak": "Say one server answers in 10 milliseconds. But one request in a hundred takes a full second. That's its P 99."
+    },
+    {
+      "id": "fanout",
+      "text": "Now one page asks *100* servers at once, and has to wait for the *slowest* one."
+    },
+    {
+      "id": "math",
+      "text": "Chance all hundred are fast? Only about *37%*. So *63%* of pages wait a full *second*.",
+      "speak": "Chance all hundred are fast? Only about 37 percent. So 63 percent of pages wait a full second."
+    },
+    {
+      "id": "rehook",
+      "text": "So you buy faster servers? *No*. Google's fix sends *more* requests, not fewer."
+    },
+    {
+      "id": "hedge",
+      "text": "It's called a *hedged request*. If a reply is late, send a *copy* to another server, and use whichever answers *first*."
+    },
+    {
+      "id": "proof",
+      "text": "In a Google *Bigtable* test, hedging after *10 milliseconds* cut the slowest reads from *1,800 milliseconds* to *74*.",
+      "speak": "In a Google Bigtable test, hedging after 10 milliseconds cut the slowest reads from 1,800 milliseconds to 74."
+    },
+    {
+      "id": "cost",
+      "text": "The cost? Just *2%* more requests.",
+      "speak": "The cost? Just 2 percent more requests."
+    },
+    {
+      "id": "recap",
+      "text": "*Fan-out* multiplies the tail. Watch *p99*, not the average. *Hedge* the slow ones.",
+      "speak": "Fan-out multiplies the tail. Watch P 99, not the average. Hedge the slow ones."
+    },
+    {
+      "id": "cta",
+      "text": "Where would you hedge? *Comment* below, and *follow* for more."
+    }
+  ]
+}

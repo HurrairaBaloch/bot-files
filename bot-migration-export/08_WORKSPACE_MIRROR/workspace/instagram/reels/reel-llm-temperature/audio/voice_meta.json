@@ -1,0 +1,29 @@
+{
+ "engine": "kokoro-onnx (Kokoro-82M v1.0)",
+ "voice": "af_heart",
+ "speed": 0.82,
+ "texts": [
+  "Same prompt, different answer? Blame one setting: temperature.",
+  "The model scores every next token, divides the scores by the temperature, turns them into probabilities, then samples one.",
+  "Same words, same scores. At zero point two, blue wins almost every time. At one point five, green and red get real chances.",
+  "Low temperature stays focused, great for code. High temperature spreads the odds, good for brainstorming, but it can drift.",
+  "Even zero isn't a promise. Anthropic's docs say results won't be fully deterministic, so validate outputs.",
+  "Recap. Temperature reshapes the odds, low for code and high for ideas, and even zero isn't guaranteed."
+ ],
+ "files": [
+  "scene_00.wav",
+  "scene_01.wav",
+  "scene_02.wav",
+  "scene_03.wav",
+  "scene_04.wav",
+  "scene_05.wav"
+ ],
+ "durations": [
+  3.85,
+  8.5,
+  9.79,
+  8.39,
+  8.21,
+  8.04
+ ]
+}

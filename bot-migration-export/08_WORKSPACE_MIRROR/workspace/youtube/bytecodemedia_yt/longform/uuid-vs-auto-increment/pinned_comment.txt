@@ -1,0 +1,1 @@
+What do your tables use today: auto-increment, UUID v4, UUID v7 or ULID? And which database topic should I break down next?

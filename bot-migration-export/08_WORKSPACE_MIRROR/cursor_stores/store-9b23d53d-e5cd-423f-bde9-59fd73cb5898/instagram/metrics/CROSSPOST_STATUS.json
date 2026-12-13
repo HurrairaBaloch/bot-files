@@ -1,0 +1,17 @@
+{
+ "instagram": "active",
+ "facebook": "paused",
+ "updated": "2026-11-03 18:20 PKT",
+ "facebook_pause": {
+  "reason": "Oct 31 Linux re-post at 0.46x (< 0.5x health stop) and 2/2 window",
+  "paused_at": "2026-11-03",
+  "resume_earliest": "2026-11-08",
+  "resume_condition": "Linux re-post out of 7-day window AND last 3 new FB Reels >= FB median",
+  "set_by": "tech expert (Nov 4 verdict)"
+ },
+ "fb_top_candidate": {
+  "slug": "remotion-uuid-vs-autoincrement",
+  "sha": "3514602b3c1d2a7ce16b1b04397628107dfa2f9f477478a9de8d1753855b6f1d",
+  "note": "re-propose as an EXTRA post at a separate time (not 10:30) with fresh 48h+ numbers once FB resumes"
+ }
+}

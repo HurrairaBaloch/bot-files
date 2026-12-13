@@ -1,0 +1,1 @@
+Your user IDs go 1, 2, 3. Is that bad? Which ID does your app use: auto-increment, UUID v4 or UUID v7? Comment one word. Why indexes matter: https://youtu.be/sdnCkl7NwlM

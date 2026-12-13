@@ -1,0 +1,60 @@
+1
+00:00:00,150 --> 00:00:02,350
+You turned on a VPN, and ads still know
+
+2
+00:00:02,350 --> 00:00:03,330
+you. Why?
+
+3
+00:00:04,020 --> 00:00:06,120
+A VPN does not make you anonymous.
+
+4
+00:00:06,760 --> 00:00:08,100
+Here is what it really does.
+
+5
+00:00:08,680 --> 00:00:11,560
+It wraps your traffic in an encrypted tunnel, from
+
+6
+00:00:11,560 --> 00:00:13,480
+your phone to the VPN server.
+
+7
+00:00:14,150 --> 00:00:17,990
+Your Wi-Fi and internet provider see scrambled data going
+
+8
+00:00:17,990 --> 00:00:20,680
+to one server, not the sites you visit.
+
+9
+00:00:21,030 --> 00:00:24,770
+Websites see the VPN server's IP address, not your
+
+10
+00:00:24,770 --> 00:00:25,930
+home IP address.
+
+11
+00:00:26,560 --> 00:00:29,820
+But it can't hide your logins, your cookies, or
+
+12
+00:00:29,820 --> 00:00:33,640
+your browser fingerprint. And the VPN company can see
+
+13
+00:00:33,640 --> 00:00:34,680
+where your traffic goes.
+
+14
+00:00:35,420 --> 00:00:37,780
+So a VPN hides your address, not you.
+
+15
+00:00:38,280 --> 00:00:39,760
+That's why ads still know you.
+

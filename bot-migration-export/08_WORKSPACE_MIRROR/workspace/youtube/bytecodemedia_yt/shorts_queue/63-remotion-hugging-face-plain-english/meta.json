@@ -1,0 +1,63 @@
+{
+ "slug": "remotion-hugging-face-plain-english",
+ "n": 63,
+ "source_path": "/workspace/instagram/reels/remotion-hugging-face-plain-english/out",
+ "source_published": "IG 2026-11-03 10:00 PKT (fb-in slot ig_10:00), https://www.instagram.com/bytecodemedia/reel/DfRFJ8Ry1b-/",
+ "title": "Hugging Face Explained: Stop Training AI Models From Scratch",
+ "alt_titles": [
+  "Need an AI Model? Don't Train One From Scratch",
+  "What Is Hugging Face? Explained in Plain English",
+  "Use Any AI Model in 3 Lines of Python (Hugging Face)"
+ ],
+ "description": "Hugging Face explained: need an AI model? Don't train one from scratch. Grab one from Hugging Face, the GitHub of AI models.\nThe Hub has 3 shelves: models, datasets to train them, and Spaces (live demo apps). It lists 3.2 million+ models (huggingface.co, read 2 Nov 2026).\nBefore you use one, read its model card: what it does, what data trained it, and its license.\nThen 3 steps in Python with transformers: import pipeline, pick a task, pass your text. It answers: POSITIVE.\nRemember: Hub, card, pipeline.\n\nWatch next: How ChatGPT Actually Works (It Finally Makes Sense): https://youtu.be/52Esovl-QW4\n\nFollow: Instagram https://www.instagram.com/bytecodemedia/ | Facebook https://www.facebook.com/profile.php?id=61594163806336\nSubscribe: https://www.youtube.com/@bytecodemedia?sub_confirmation=1\n\n#shorts #coding #programming #developer #softwareengineer #tech\n\nWhich AI model will you try first? Comment one word.\n",
+ "pinned_comment": "Need an AI model? Don't train one from scratch. Which model will you try first on Hugging Face? Comment one word. How ChatGPT actually works: https://youtu.be/52Esovl-QW4",
+ "comment_question": "Which AI model will you try first? Comment one word.",
+ "tags": [
+  "hugging face",
+  "hugging face tutorial",
+  "what is hugging face",
+  "hugging face transformers",
+  "transformers python",
+  "ai models",
+  "machine learning",
+  "python ai",
+  "open source ai",
+  "llm",
+  "model card",
+  "huggingface pipeline",
+  "ai for beginners",
+  "artificial intelligence",
+  "python tutorial"
+ ],
+ "playlist": "AI for Developers: LLMs, RAG & Agents",
+ "related_video": "52Esovl-QW4",
+ "related_video_title": "How ChatGPT Actually Works (It Finally Makes Sense)",
+ "related_reason": "Public long video (oEmbed title confirmed 2026-11-03 12:55 PKT). AI/LLM software topic per the locked rule (AI/LLM software Shorts go to 52Esovl-QW4), and tech expert's 2026-11-02 exception asked for an AI/LLM Short to feed it soon (reach is its biggest problem). The IG caption also links 52Esovl-QW4.",
+ "made_for_kids": false,
+ "altered_content": "No",
+ "category": "Science & Technology",
+ "language": "English",
+ "duration_s": 41.1,
+ "resolution": "1080x1920",
+ "fps": 60,
+ "sha256": "4248c71a7ffa758c7b1487761b60eb948023b6f8b1d6981d837b671761824844",
+ "approved_reel": {
+  "verdict": "APPROVE",
+  "score": 88,
+  "approved_sha": "4248c71a7ffa758c7b1487761b60eb948023b6f8b1d6981d837b671761824844",
+  "slot": "2026-11-03 ig_10:00"
+ },
+ "thumbnail": "cover.png",
+ "hashtags": "#shorts #coding #programming #developer #softwareengineer #tech",
+ "planned_publish": "2026-11-05 11:00 PKT",
+ "studio_dialog_time": "set picker to (GMT+0500) and enter 11:00; read the zone label before saving",
+ "vidiq_keywords_to_check": [
+  "hugging face",
+  "hugging face tutorial",
+  "what is hugging face",
+  "hugging face transformers",
+  "ai models"
+ ],
+ "vidiq": "check on YouTube search results pages during upload",
+ "draft_source": "ByteCode YouTube SEO pack 2026-11-03 (as-is repost of tech expert-approved fb-in Reel; metadata only)"
+}

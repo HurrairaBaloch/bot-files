@@ -1,0 +1,1 @@
+"password" has shown up in data breaches 52,372,427 times (Have I Been Pwned, verified 3 Nov 2026). The safe check sends only the first 5 characters of its SHA-1 hash. Will you check yours? Yes or no? Comment one word. How logins stay secure: https://youtu.be/j757KujtgXM

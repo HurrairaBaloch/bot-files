@@ -1,0 +1,172 @@
+[
+ {
+  "id": "hook",
+  "text": "Don't let a vibe-coded login leak the database.",
+  "head": "Don't *leak* the database",
+  "prop": "hook",
+  "tts": "Don't let a vibe coded login leak the database."
+ },
+ {
+  "id": "i01",
+  "text": "Hash passwords with Argon2 or bcrypt.",
+  "head": "Hash with *Argon2* or bcrypt",
+  "prop": "hash",
+  "tts": "Hash passwords with Argon two or B crypt."
+ },
+ {
+  "id": "i02",
+  "text": "Use a unique random salt per user.",
+  "head": "Unique *salt* per user",
+  "prop": "salt"
+ },
+ {
+  "id": "i03",
+  "text": "HTTPS everywhere, no exceptions.",
+  "head": "*HTTPS* everywhere",
+  "prop": "https"
+ },
+ {
+  "id": "i04",
+  "text": "HSTS blocks downgrades.",
+  "head": "*HSTS* blocks downgrades",
+  "prop": "hsts",
+  "tts": "H S T S blocks downgrades."
+ },
+ {
+  "id": "i05",
+  "text": "HttpOnly on session cookies.",
+  "head": "*HttpOnly* session cookies",
+  "prop": "httponly",
+  "tts": "H T T P only on session cookies."
+ },
+ {
+  "id": "i06",
+  "text": "Add the Secure flag to every cookie.",
+  "head": "Add the *Secure* flag",
+  "prop": "secure"
+ },
+ {
+  "id": "i07",
+  "text": "SameSite: Lax or Strict.",
+  "head": "*SameSite*: Lax or Strict",
+  "prop": "samesite",
+  "tts": "Same Site, Lax or Strict."
+ },
+ {
+  "id": "i08",
+  "text": "Rotate sessions on every login.",
+  "head": "Rotate *sessions* on login",
+  "prop": "rotate_sid"
+ },
+ {
+  "id": "i09",
+  "text": "Expire idle sessions automatically.",
+  "head": "Expire *idle* sessions",
+  "prop": "idle"
+ },
+ {
+  "id": "i10",
+  "text": "Authorize on the server, every request.",
+  "head": "*Authorize* on the server",
+  "prop": "authz"
+ },
+ {
+  "id": "i11",
+  "text": "Check the user owns that record.",
+  "head": "User *owns* that record?",
+  "prop": "idor"
+ },
+ {
+  "id": "i12",
+  "text": "Use parameterized queries, always.",
+  "head": "*Parameterized* queries",
+  "prop": "sql"
+ },
+ {
+  "id": "i13",
+  "text": "Validate every input on the server.",
+  "head": "*Validate* every input",
+  "prop": "validate"
+ },
+ {
+  "id": "i14",
+  "text": "Give the app a least privilege database user.",
+  "head": "*Least privilege* database user",
+  "prop": "leastpriv"
+ },
+ {
+  "id": "i15",
+  "text": "Rate limit login attempts per IP.",
+  "head": "*Rate limit* login attempts",
+  "prop": "ratelimit",
+  "tts": "Rate limit login attempts per I P."
+ },
+ {
+  "id": "i16",
+  "text": "Add backoff after repeated failures.",
+  "head": "*Backoff* after failures",
+  "prop": "backoff"
+ },
+ {
+  "id": "i17",
+  "text": "Keep login errors generic.",
+  "head": "Keep errors *generic*",
+  "prop": "generic"
+ },
+ {
+  "id": "i18",
+  "text": "CSRF tokens on every form.",
+  "head": "*CSRF* tokens on every form",
+  "prop": "csrf",
+  "tts": "C S R F tokens on every form."
+ },
+ {
+  "id": "i19",
+  "text": "MFA via an authenticator app.",
+  "head": "*MFA* via an authenticator",
+  "prop": "mfa",
+  "tts": "M F A, via an authenticator app."
+ },
+ {
+  "id": "i20",
+  "text": "Make reset tokens single use.",
+  "head": "Reset tokens: *single use*",
+  "prop": "reset"
+ },
+ {
+  "id": "i21",
+  "text": "Secrets stay out of the repo and the client.",
+  "head": "*Secrets* out of the repo",
+  "prop": "secrets"
+ },
+ {
+  "id": "i22",
+  "text": "Rotate any key that leaks, right away.",
+  "head": "*Rotate* any key that leaks",
+  "prop": "rotatekey"
+ },
+ {
+  "id": "i23",
+  "text": "Content Security Policy, always.",
+  "head": "*Content Security Policy*",
+  "prop": "csp"
+ },
+ {
+  "id": "i24",
+  "text": "Update dependencies and run an audit.",
+  "head": "*Update* dependencies",
+  "prop": "deps"
+ },
+ {
+  "id": "i25",
+  "text": "Log failed logins, never passwords.",
+  "head": "Failed logins, never *passwords*",
+  "prop": "logs"
+ },
+ {
+  "id": "outro",
+  "text": "That's all twenty-five. Not a pentest, just a pre-ship checklist. Save it for your next launch.",
+  "head": "That's all *25*",
+  "prop": "list"
+ }
+]

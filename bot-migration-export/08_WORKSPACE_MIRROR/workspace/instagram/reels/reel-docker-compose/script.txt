@@ -1,0 +1,5 @@
+Tired of starting five containers by hand every time?
+Multi-service apps need app, database, and cache — separate docker runs get messy fast.
+One compose.yaml lists services, networks, and volumes together.
+docker compose up starts the whole stack. docker compose down tears it down cleanly.
+One file. One command. The whole app stack.

@@ -1,0 +1,29 @@
+{
+ "reviewed_at": "2026-11-01 11:50 PKT",
+ "source": "FB: Meta Business Suite Insights > Content table only (default Last 28 days; rows matched by caption). IG: Reels grid view counts only. No Reel played or opened. Screenshots not saved (browser tool cannot write files).",
+ "watch_time_unit": "table value inferred as ms (watch_time/views matches avg play column)",
+ "fb_median_views_last6_oct24_29": 54.5,
+ "fb_median_3s_hold_last6_oct24_29": 0.18,
+ "ig_median_grid_views_last10_oct20_29": 129.5,
+ "reels": [
+  {"platform":"facebook","slot":"fb_10:30","date":"2026-10-30","slug":"remotion-junior-mid-senior","url":"https://www.facebook.com/reel/1124018263338538",
+   "views":16,"reach":11,"viewers":11,"views_3s":2,"hold_3s":0.125,"watch_time_ms":62943,"avg_watch_s":3.93,"avg_play_time_table_s":6,
+   "views_15s":null,"views_1min":null,"completion":null,"interactions":0,"comments":0,"shares":0,"saves":0,"sends":0,"follows":0,"vs_median_views":0.29,
+   "note":"15 at ~25h, 16 at 48h. Career/role listicle on FB; distribution dead."},
+  {"platform":"facebook","slot":"fb_extra_14:00","date":"2026-10-30","slug":"remotion-pilot-click-a-link","url":"https://www.facebook.com/reel/1101856189145747",
+   "views":184,"reach":177,"viewers":174,"views_3s":15,"hold_3s":0.082,"watch_time_ms":278725,"avg_watch_s":1.51,"avg_play_time_table_s":2,
+   "views_15s":null,"views_1min":null,"completion":null,"interactions":0,"comments":0,"shares":0,"saves":0,"sends":0,"follows":0,"vs_median_views":3.38,
+   "note":"Flat since ~22h (184). Broad everyday topic got reach; hook lost 92% before 3s (pre-presentation-rules opener)."},
+  {"platform":"instagram","slot":"ig_10:00","date":"2026-10-30","slug":"remotion-backend-one-map","url":"https://www.instagram.com/reel/DfGx_psBOQi/",
+   "views":129,"completion":null,"sends":null,"saves":null,"avg_watch_s":null,"hold_3s":null,"skip_rate":null,"vs_median_views":1.0,
+   "note":"Grid count only (128 at ~26h). At median; IG baseline ~130 holds, only Linux folders broke out (465)."}
+ ],
+ "context": {
+  "fb_2026-10-31_cpu_gpu_tpu_npu_10:30_~25h":{"views":65,"reach":56,"viewers":57,"views_3s":9,"hold_3s":0.138,"watch_time_ms":154027,"avg_watch_s":2.37},
+  "fb_2026-10-31_linux_folders_REPOST_14:00_~22h":{"views":25,"reach":23,"viewers":23,"views_3s":6,"hold_3s":0.24,"watch_time_ms":124758,"avg_watch_s":4.99},
+  "fb_2026-11-01_vpn_10:30_~1h":{"views":2,"viewers":0},
+  "ig_grid":{"DfL7m6cPLq6_senior_rules_nov1_~2h":105,"DfJWx69BOpL_cs_map_oct31_~26h":132,"DfBoZFypsXb_linux_oct28":465}
+ },
+ "diagnosis": "Slot test answered: the 14:00 FB Linux-folders re-post got 25 views at ~22h vs 65 for the same day's 10:30 CPU/GPU Reel, so the afternoon slot is not what lifted click-a-link (184); the broad everyday topic was. An IG hit (465) re-posted to FB did not transfer. FB 3s hold stays weak (8-14% on fresh Remotion openers vs 18% median): the hook is the main retention leak; IG is flat at ~130 baseline.",
+ "fix": "MASTER 48h note 2026-11-01: keep FB at 10:30 (no slot proposal); stop FB re-posts of IG Reels; keep the Oct 31 FB everyday-topic rule; next review checks whether Nov 1+ builds with the question+strike frame-0 hook lift FB 3s hold above 18%."
+}

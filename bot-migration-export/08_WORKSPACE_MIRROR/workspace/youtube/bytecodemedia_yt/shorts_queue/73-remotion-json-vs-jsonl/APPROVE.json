@@ -1,0 +1,75 @@
+{
+  "verdict": "APPROVE",
+  "decision": "APPROVE",
+  "score": 88,
+  "sha256": "c2815b4f16d67a96e42bd19828eca27ef888d5e4f3e34e6f03ebe3d52663f455",
+  "file": "73-remotion-json-vs-jsonl/reel.mp4",
+  "slot": "yt_short 2026-11-09 15:00 PKT",
+  "formatId": "quiz",
+  "themeId": "db-green",
+  "reviewer": "tech expert",
+  "reviewed_at": "2026-11-07 13:25 PKT",
+  "revision": 2,
+  "supersedes": {
+    "file": "REVIEW_TECH_EXPERT.json",
+    "rev1_sha256": "1dad2c2f5d76e8e4333aedacc523484f2d1ef28836bc0c1a9acad210f853e31f",
+    "rev1_decision": "REVISE",
+    "rev1_score": 76
+  },
+  "checks": {
+    "sha_verified": true,
+    "sha_root_and_out_match": true,
+    "fps": "60/1, 1080x1920, 2064 frames, video 34.400s (container 34.50s), AAC 48kHz",
+    "icon_tile_banned": "pass — no Cover.tsx centered icon-tile hero",
+    "format_match": "pass — F5 unanswered A/B quiz hook, no leftover floating accent word",
+    "same_day_pair": "pass — quiz + #72 terminal (not editor+terminal)",
+    "frame0_180px": "pass — 'Which format streams rows?' is one line; question, train.jsonl vs train.json, and A/B cards read at 180px and look nothing like #72",
+    "max_hold": "0.88s official crop=1080:1350:0:285,scale=360,mpdecimate=hi=64*12:lo=64*5:frac=0.33 (max gap 25.150→26.033). Holds PASS.",
+    "top_caption": "pass — hook 'Which format streams rows?' (4 words) is one line; reveal 'One object per line' appears in full (not a lone 'One') with 'per' lit; 'Stream, append, skip bad' and 'AI datasets often use JSONL' are one line each",
+    "captions_when_spoken": "pass — key terms lit; no leftover orange 'streams' between the command bar and A/B",
+    "safe_area": "pass — no mid-word wrap; no overlapping queue cards",
+    "motion_shows_concept": "pass — A struck / B YES at reveal; head -n 2 shows {\"prompt\":\"Hi\"} and {\"prompt\":\"Bye\"} each on one line; cat train.jsonl then lists Hi / Bye / Next as a clean vertical stream",
+    "end_card": "pass — animated ByteCode logo + SUBSCRIBE → SUBSCRIBED",
+    "facts": "pass — JSONL / NDJSON = one JSON object per line; a JSON array typically must load as a whole; stream / append / skip a bad line; common shape for fine-tune and eval dumps",
+    "description": "pass — no IG/FB Follow line; Related 52Esovl-QW4",
+    "related": "pass — 52Esovl-QW4 How ChatGPT Actually Works; playlist AI for Developers: LLMs, RAG & Agents"
+  },
+  "rev1_fixes": [
+    {
+      "at": "0:00 caption wrap",
+      "status": "fixed",
+      "note": "'Which format streams rows?' now sits on one line (sized to fit)."
+    },
+    {
+      "at": "leftover floating 'streams'",
+      "status": "fixed",
+      "note": "Gone for the whole quiz; accent lives only inside the top caption."
+    },
+    {
+      "at": "0:13 lone 'One'",
+      "status": "fixed",
+      "note": "Reveal caption is the full phrase 'One object per line' immediately."
+    },
+    {
+      "at": "0:16–0:19 mid-word JSONL wrap",
+      "status": "fixed",
+      "note": "head -n 2 train.jsonl prints two complete one-line objects: {\"prompt\":\"Hi\"} and {\"prompt\":\"Bye\"}."
+    },
+    {
+      "at": "0:19–0:21 overlapping queue",
+      "status": "fixed",
+      "note": "Replaced with a dark terminal `cat train.jsonl` vertical list of three one-line objects (Hi / Bye / Next). No clipped cards."
+    },
+    {
+      "at": "0:28 caption wrap",
+      "status": "fixed",
+      "note": "Now 'AI datasets often use JSONL' (5 words) on one line, with JSONL lit."
+    }
+  ],
+  "minor_notes_no_reupload_needed": [
+    "Unanswered A/B still holds until ~0:13 (soft rev1 note). Official mpdecimate max gap is 0.88s, so it is not a frozen hold — just a long unanswered beat. Acceptable for F5.",
+    "The cat train.jsonl window has empty black below the three rows; readable and no overlap.",
+    "Optional precision (unchanged): JSON Lines allows any JSON value, not only objects; 'object' is fine for fine-tune rows."
+  ],
+  "notes": "APPROVE 88. SHA verified c2815b4f16d67a96e42bd19828eca27ef888d5e4f3e34e6f03ebe3d52663f455 on both reel.mp4 and out/reel.mp4. 60fps 1080x1920, 34.400s video. All six rev1 REVIEW_TECH_EXPERT fixes landed. Official hold 0.88s PASS. Distinct from same-day #72 terminal at 180px. Slot yt_short 2026-11-09 15:00 PKT."
+}

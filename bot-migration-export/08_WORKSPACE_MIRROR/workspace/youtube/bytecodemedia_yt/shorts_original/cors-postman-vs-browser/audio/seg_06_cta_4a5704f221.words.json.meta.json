@@ -1,0 +1,69 @@
+{
+ "words": [
+  [
+   0.0,
+   0.24,
+   "Four"
+  ],
+  [
+   0.24,
+   0.6,
+   "steps:"
+  ],
+  [
+   1.22,
+   1.22,
+   "origin,"
+  ],
+  [
+   1.22,
+   1.84,
+   "preflight,"
+  ],
+  [
+   1.84,
+   2.26,
+   "headers,"
+  ],
+  [
+   2.26,
+   2.6,
+   "check."
+  ],
+  [
+   3.06,
+   3.34,
+   "Save"
+  ],
+  [
+   3.34,
+   3.56,
+   "this"
+  ],
+  [
+   3.56,
+   3.78,
+   "for"
+  ],
+  [
+   3.78,
+   3.88,
+   "your"
+  ],
+  [
+   3.88,
+   4.14,
+   "next"
+  ],
+  [
+   4.14,
+   4.5,
+   "interview."
+  ]
+ ],
+ "heard": "Four steps, origin per flight headers check. Save this for your next interview.",
+ "dur": 4.714666666666667,
+ "voice": "af_heart",
+ "speed": 1.0,
+ "match": 0.9166666666666666
+}

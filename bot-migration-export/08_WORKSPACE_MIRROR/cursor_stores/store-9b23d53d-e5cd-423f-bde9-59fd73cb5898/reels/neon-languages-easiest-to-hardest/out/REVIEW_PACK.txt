@@ -1,0 +1,57 @@
+REVIEW PACK - 2026-10-29 ig_10:00 (instagram only) - prebuilt, pending tech expert review, NOT published
+slot: ig_10:00 (2026-10-29 10:00 PKT)
+topic: Every programming language ranked from easiest to hardest (learning difficulty for a beginner)
+type: Top-N / ranking (bank rank 3)
+mp4: /workspace/instagram/reels/neon-languages-easiest-to-hardest/out/reel.mp4
+sha256: 3376dabefade5f2bcf7b442f9ccd99ce3e45f883f50092309513e859925e042a
+duration: 49.67s (1080x1920 30fps)
+palette: violet lead + green/cyan/orange/pink tier colours | music: electro_drive_124bpm
+opener: topic-tile + statement: big PICKED THE WRONG FIRST LANGUAGE? + real gcc terminal 'Segmentation fault' + shaking CRASH. NO LINE NUMBER. + green 'Python: error names line 2' at frame 0
+gates (out/gates.json, pipeline/gates/run_all.sh + gates_extra.py): ALL PASS
+  duration_35_55: PASS  49.7s
+  first_frame_check: PASS  tech=['Python'] broken_output='bash terminal: $ gcc first.c && ./a.out -> Segmentation fault (red, real gcc 14.2.0 build, exit 139) + red tile CRASH. NO LINE NUMBER. + green tile Python: error names line 2, under the big hook PICKED THE WRONG FIRST LANGUAGE?' lit=29.7% (manifest+pixels; no OCR on box)
+  tech_spelling: PASS  clean
+  empty_frame_check: PASS  samples=99 min_lit=4.61% empty_at=[]
+  early_payoff_6s: PASS  payoff 'CRASH. NO LINE NUMBER. tile shakes red under the real Segmentation fault output; Python: error names line 2 visible from frame 0' at 1.5s
+  spoken_hook_problem_first: PASS  first spoken sentence='Your first C program crashed with no explanation.' words=8 title_only=False (title goes on the tile; speak the broken result first, <=10 words)
+  viral_ok: PASS  viral_checks.check_caption: clean (5 pool hashtags, 1 CTA, caps/hype ok)
+  qa_pass: PASS  -14.6 LUFS, TP -1.5 dBFS, freezes>=2s=0, black>=0.5s=0
+cover: /workspace/instagram/reels/neon-languages-easiest-to-hardest/out/cover.png
+review sheet: /workspace/instagram/reels/neon-languages-easiest-to-hardest/evidence/review_sheet.png
+evidence: /workspace/instagram/reels/neon-languages-easiest-to-hardest/evidence/EVIDENCE_PACK.json (frames 0/1/2/3/6s + every 4s + last, ffprobe, ebur128, black/freeze, scene cuts, transcript, hooks, code run, sources)
+YouTube deep dive: https://youtu.be/58znTaYTDqE (oEmbed ByteCode Media 'CPU vs GPU vs TPU vs NPU: Finally Know What Each Chip Does'; WEAK match: no programming-language long video exists; closest beginner-fundamentals comparison explainer; differs from both 10-28 links)
+ending: spoken verdict that takes a side and loops to frame 0; NO on-screen 1/2 tile, no question card; one-word question in caption only
+caption (out/caption_seo.txt):
+-----
+Every programming language ranked from easiest to hardest (for a beginner) 🪜
+
+Ever had your first C program just print "Segmentation fault" with no line number? That's not you. Some languages simply ask more of you on day one.
+
+The ladder, ranked by learning difficulty (not a popularity list):
+1. Python, JavaScript: no compile step, a garbage collector frees memory
+2. TypeScript, Go, Java: a compiler checks your types before anything runs
+3. C, C++: you allocate and free memory yourself
+4. Rust: the borrow checker rejects code until ownership is right (error[E0382]: borrow of moved value)
+
+Same kind of bug in Python points at the exact line: AttributeError, line 2.
+
+My take: start with Python, climb the ladder later.
+
+Send this to a friend picking a first language.
+
+What was your first language? Comment one word 👇
+
+#coding #programming #developer #softwareengineer #tech
+
+Full deep dive on YouTube: https://youtu.be/58znTaYTDqE
+-----
+5 scored hook variants (score /100: problem-first, concrete output at 0s, <=10 words, curiosity, beginner-relatable)
+1. [specific problem callout] "Your first C program crashed with no explanation." + frame0 PICKED THE WRONG FIRST LANGUAGE? + real gcc build -> Segmentation fault + CRASH. NO LINE NUMBER. — 88  <- PICKED (8 words)
+2. [stakes] "Picked the wrong first language? Here's the ladder." — 80
+3. [curiosity gap] "Why Rust feels harder than Python on day one." — 76
+4. [negative contrast] "Don't start with C. Here's why." — 68 (sounds like a 'bad language' claim)
+5. [title-only] "Every programming language, ranked." — 50 (no broken output; spoken title)
+Sources / verification (2026-10-29):
+- Code run on the box (sandbox/demo.sh -> sandbox/run_output.txt): gcc 14.2.0 first.c (NULL pointer write) -> "Segmentation fault", exit 139; Python 3.13.5 first.py -> Traceback ... File "first.py", line 2 ... AttributeError: 'NoneType' object has no attribute 'append'; rustc 1.85.1 main.rs (use after move) -> error[E0382]: borrow of moved value: `name`; fixed.py -> [5].
+- Tier reasons are language properties, not opinions: Python/JavaScript are interpreted/JIT with garbage collection (no separate compile step for the learner); TypeScript (tsc type-checks), Go and Java are statically typed and compiled before running, both garbage collected; C uses malloc()/free() and C++ new/delete (manual memory); Rust has no garbage collector and enforces ownership/borrowing at compile time (The Rust Programming Language book, ch. 4 "Understanding Ownership").
+- No popularity, salary or "most used" claims on screen or in the caption, so no TIOBE / Stack Overflow citation needed. Framed as learning difficulty for a beginner; no "best language" claim.

@@ -1,0 +1,539 @@
+1
+00:00:00,300 --> 00:00:01,700
+You run npm run dev,
+
+2
+00:00:01,700 --> 00:00:03,810
+and boom. Address already in use,
+
+3
+00:00:04,190 --> 00:00:06,380
+port 3000. Restart the laptop?
+
+4
+00:00:06,680 --> 00:00:08,780
+Wrong. Something still owns that port,
+
+5
+00:00:08,780 --> 00:00:10,570
+and one command tells you who.
+
+6
+00:00:11,070 --> 00:00:13,469
+In the next six minutes: One: what a port
+
+7
+00:00:13,469 --> 00:00:15,960
+really is. Two: how to find the process holding
+
+8
+00:00:15,960 --> 00:00:17,940
+it on Mac, Linux and Windows.
+
+9
+00:00:18,330 --> 00:00:20,032
+Three: how to free it safely,
+
+10
+00:00:20,032 --> 00:00:20,930
+Docker included.
+
+11
+00:00:21,430 --> 00:00:23,310
+Think of a port as a door number on
+
+12
+00:00:23,310 --> 00:00:25,740
+one building. The IP address is the building,
+
+13
+00:00:26,160 --> 00:00:27,360
+and the port is the door.
+
+14
+00:00:27,520 --> 00:00:30,600
+Your dev server asks the operating system to listen
+
+15
+00:00:30,600 --> 00:00:34,094
+on door 3000. Here is the rule behind this
+
+16
+00:00:34,094 --> 00:00:36,900
+whole error: only one listening socket can own a
+
+17
+00:00:36,900 --> 00:00:38,400
+port on the same address.
+
+18
+00:00:38,560 --> 00:00:41,806
+When a second process asks for door 3000,
+
+19
+00:00:41,806 --> 00:00:43,083
+the system says no,
+
+20
+00:00:43,083 --> 00:00:44,999
+and Node reports EADDRINUSE,
+
+21
+00:00:44,999 --> 00:00:47,637
+address in use. The Node docs call it one
+
+22
+00:00:47,637 --> 00:00:50,250
+of the most common errors raised when listening.
+
+23
+00:00:50,750 --> 00:00:52,050
+So who is behind the door?
+
+24
+00:00:52,390 --> 00:00:53,510
+Usually, it is you.
+
+25
+00:00:53,830 --> 00:00:56,350
+An old copy of the same server is still
+
+26
+00:00:56,350 --> 00:00:57,950
+running in another terminal tab.
+
+27
+00:00:58,340 --> 00:00:59,540
+Or you closed the terminal,
+
+28
+00:00:59,940 --> 00:01:01,580
+but a background watcher kept running.
+
+29
+00:01:01,910 --> 00:01:03,090
+People call it a zombie,
+
+30
+00:01:03,450 --> 00:01:05,642
+but it is really an orphan that is still
+
+31
+00:01:05,642 --> 00:01:09,170
+alive. Or a Docker container is publishing port 3000.
+
+32
+00:01:09,600 --> 00:01:11,360
+Or another app simply got there first.
+
+33
+00:01:11,770 --> 00:01:13,390
+A restart kills all of these,
+
+34
+00:01:13,590 --> 00:01:15,170
+but it also kills your whole session.
+
+35
+00:01:15,600 --> 00:01:17,440
+Let's find the exact process instead.
+
+36
+00:01:18,140 --> 00:01:19,364
+On Mac or Linux,
+
+37
+00:01:19,364 --> 00:01:22,220
+run lsof -i :3000.
+
+38
+00:01:22,380 --> 00:01:24,131
+lsof lists open files,
+
+39
+00:01:24,131 --> 00:01:26,955
+and on Unix a network socket counts as a
+
+40
+00:01:26,955 --> 00:01:29,252
+file. The output shows the command,
+
+41
+00:01:29,252 --> 00:01:30,894
+here node, and its PID,
+
+42
+00:01:30,894 --> 00:01:35,215
+the process id. Add -sTCP:LISTEN to see only the
+
+43
+00:01:35,215 --> 00:01:39,270
+listener. On Linux you can also run ss -ltnp.
+
+44
+00:01:39,430 --> 00:01:40,990
+-l for listening sockets,
+
+45
+00:01:40,990 --> 00:01:44,830
+-t for TCP, -n for numeric ports,
+
+46
+00:01:45,250 --> 00:01:46,830
+and -p to show the process.
+
+47
+00:01:47,210 --> 00:01:49,250
+If the process belongs to another user,
+
+48
+00:01:49,730 --> 00:01:52,530
+add sudo, or the process column stays empty.
+
+49
+00:01:53,240 --> 00:01:55,910
+On Windows, run netstat -ano,
+
+50
+00:01:55,910 --> 00:01:59,450
+and pipe it into findstr :3000.
+
+51
+00:01:59,610 --> 00:02:02,130
+-a shows all connections and listening ports,
+
+52
+00:02:02,950 --> 00:02:04,570
+-n keeps the numbers numeric,
+
+53
+00:02:05,050 --> 00:02:07,970
+and -o adds the owning process id in the
+
+54
+00:02:07,970 --> 00:02:10,380
+last column. Look for the line that says LISTENING.
+
+55
+00:02:10,780 --> 00:02:13,620
+Then run tasklist with a filter on that PID,
+
+56
+00:02:13,620 --> 00:02:15,840
+and Windows tells you the program name.
+
+57
+00:02:16,560 --> 00:02:17,900
+Here, it is node.exe.
+
+58
+00:02:18,500 --> 00:02:19,622
+Now free the door,
+
+59
+00:02:19,622 --> 00:02:21,540
+politely first. On Mac and Linux,
+
+60
+00:02:22,040 --> 00:02:22,980
+run kill and the PID.
+
+61
+00:02:23,570 --> 00:02:25,170
+By default, that sends SIGTERM,
+
+62
+00:02:25,730 --> 00:02:27,610
+which asks the process to shut down,
+
+63
+00:02:27,610 --> 00:02:30,450
+so it can close files and finish requests.
+
+64
+00:02:30,610 --> 00:02:31,470
+Give it a second,
+
+65
+00:02:31,470 --> 00:02:33,690
+then check again. Only if it ignores you,
+
+66
+00:02:33,690 --> 00:02:36,340
+use kill -9. That sends SIGKILL,
+
+67
+00:02:36,680 --> 00:02:37,660
+which cannot be caught,
+
+68
+00:02:38,020 --> 00:02:40,160
+so the process gets no chance to clean up.
+
+69
+00:02:40,430 --> 00:02:44,070
+On Windows, taskkill /PID with the number ends it,
+
+70
+00:02:44,370 --> 00:02:45,770
+and /F forces it.
+
+71
+00:02:45,950 --> 00:02:46,990
+Before you kill anything,
+
+72
+00:02:47,430 --> 00:02:48,270
+read the command name.
+
+73
+00:02:48,560 --> 00:02:50,800
+If it is a database or a system service,
+
+74
+00:02:51,140 --> 00:02:52,600
+stop it the proper way instead.
+
+75
+00:02:53,310 --> 00:02:54,790
+Sometimes you stop the server,
+
+76
+00:02:55,110 --> 00:02:57,770
+start it again, and the error still flashes for
+
+77
+00:02:57,770 --> 00:02:59,370
+a moment. That can be TIME_WAIT.
+
+78
+00:02:59,780 --> 00:03:01,940
+After a TCP connection closes,
+
+79
+00:03:02,560 --> 00:03:04,780
+the side that closed first keeps a small record
+
+80
+00:03:04,780 --> 00:03:05,660
+of it for a while,
+
+81
+00:03:06,240 --> 00:03:08,660
+so late packets cannot land in a new connection.
+
+82
+00:03:09,110 --> 00:03:12,450
+Servers set a socket option called SO_REUSEADDR,
+
+83
+00:03:12,650 --> 00:03:15,390
+so they can bind again while old connections sit
+
+84
+00:03:15,390 --> 00:03:18,180
+in TIME_WAIT. Node already does this on Mac and
+
+85
+00:03:18,180 --> 00:03:21,150
+Linux, through libuv. But here is what it does
+
+86
+00:03:21,150 --> 00:03:24,220
+not do. The Linux socket manual says a socket
+
+87
+00:03:24,220 --> 00:03:27,260
+may bind, except when there is an active listening
+
+88
+00:03:27,260 --> 00:03:28,820
+socket bound to the address.
+
+89
+00:03:29,230 --> 00:03:32,270
+So SO_REUSEADDR never steals a port from a server
+
+90
+00:03:32,270 --> 00:03:33,390
+that is still running.
+
+91
+00:03:33,760 --> 00:03:34,960
+If this saved you a reboot,
+
+92
+00:03:35,280 --> 00:03:36,320
+hit like and subscribe.
+
+93
+00:03:37,080 --> 00:03:37,920
+Or skip the fight,
+
+94
+00:03:37,920 --> 00:03:39,060
+and use another door.
+
+95
+00:03:39,390 --> 00:03:41,790
+Many tools read a PORT environment variable.
+
+96
+00:03:42,160 --> 00:03:43,120
+On Mac or Linux,
+
+97
+00:03:43,700 --> 00:03:46,440
+run PORT=3001 npm run dev.
+
+98
+00:03:46,810 --> 00:03:49,630
+In PowerShell, set $env:PORT first.
+
+99
+00:03:50,000 --> 00:03:51,100
+In your own Node code,
+
+100
+00:03:51,620 --> 00:03:55,120
+read process.env.PORT, and fall back to 3000.
+
+101
+00:03:55,640 --> 00:03:57,180
+Next.js reads PORT too.
+
+102
+00:03:57,500 --> 00:04:01,150
+Vite ignores PORT. It uses its own --port flag,
+
+103
+00:04:01,690 --> 00:04:03,950
+and by default it simply tries the next free
+
+104
+00:04:03,950 --> 00:04:04,170
+port.
+
+105
+00:04:04,860 --> 00:04:06,200
+Docker adds one more twist.
+
+106
+00:04:06,630 --> 00:04:10,350
+When you run docker run -p 3000:3000,
+
+107
+00:04:11,170 --> 00:04:13,070
+the first number is the port on your machine,
+
+108
+00:04:13,570 --> 00:04:16,210
+and the second is the port inside the container.
+
+109
+00:04:16,590 --> 00:04:18,430
+The host side is the one that clashes.
+
+110
+00:04:18,920 --> 00:04:21,080
+If something already holds 3000,
+
+111
+00:04:21,540 --> 00:04:23,320
+Docker refuses to start the container,
+
+112
+00:04:23,860 --> 00:04:25,440
+with port is already allocated,
+
+113
+00:04:25,880 --> 00:04:27,400
+or address already in use.
+
+114
+00:04:27,940 --> 00:04:29,340
+And if a container holds the port,
+
+115
+00:04:29,840 --> 00:04:31,840
+lsof may only show Docker itself,
+
+116
+00:04:32,280 --> 00:04:34,270
+not your app. Run docker ps,
+
+117
+00:04:34,750 --> 00:04:35,710
+read the PORTS column,
+
+118
+00:04:35,990 --> 00:04:36,950
+and stop that container.
+
+119
+00:04:37,350 --> 00:04:38,770
+Or map a different host port,
+
+120
+00:04:39,170 --> 00:04:43,740
+like 3001:3000. The app inside still listens on 3000.
+
+121
+00:04:44,800 --> 00:04:46,383
+Quick recap. One port,
+
+122
+00:04:46,383 --> 00:04:47,890
+one listener per address.
+
+123
+00:04:48,050 --> 00:04:50,750
+Find it with lsof or ss on Mac and
+
+124
+00:04:50,750 --> 00:04:53,490
+Linux, or netstat and tasklist on Windows.
+
+125
+00:04:53,980 --> 00:04:54,700
+Free it with kill,
+
+126
+00:04:55,160 --> 00:04:57,480
+then kill -9 only if it ignores you,
+
+127
+00:04:57,720 --> 00:04:59,040
+or taskkill on Windows.
+
+128
+00:04:59,460 --> 00:05:02,520
+Docker? Check docker ps and the host side of
+
+129
+00:05:02,520 --> 00:05:05,010
+-p. Or just pick another port with PORT.
+
+130
+00:05:05,400 --> 00:05:07,290
+You never need to restart the laptop.
+
+131
+00:05:07,790 --> 00:05:10,127
+So next time you see address already in use,
+
+132
+00:05:10,127 --> 00:05:12,048
+don't reboot. Find the PID,
+
+133
+00:05:12,048 --> 00:05:14,540
+end it politely, and get back to coding.
+
+134
+00:05:14,700 --> 00:05:16,487
+If you want the next deep dive,
+
+135
+00:05:16,487 --> 00:05:18,320
+subscribe, so you never miss one.

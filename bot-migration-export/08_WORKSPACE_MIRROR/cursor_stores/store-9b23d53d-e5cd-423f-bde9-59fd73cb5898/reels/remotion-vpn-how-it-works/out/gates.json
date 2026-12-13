@@ -1,0 +1,34 @@
+{
+ "duration_35_55": {
+  "pass": true,
+  "info": "42.7s"
+ },
+ "first_frame_check": {
+  "pass": true,
+  "info": "tech=['VPN'] broken_output=\"'Anonymous' card (red eye-off icon) struck out in red at ~1s -> 'Hidden IP'; 'Ads still know it's you'\" lit=99.0% (manifest+pixels; no OCR on box)"
+ },
+ "tech_spelling": {
+  "pass": true,
+  "info": "clean"
+ },
+ "empty_frame_check": {
+  "pass": true,
+  "info": "samples=85 min_lit=96.96% empty_at=[]"
+ },
+ "early_payoff_6s": {
+  "pass": true,
+  "info": "payoff 'Anonymous struck out -> Hidden IP' at 1.6s"
+ },
+ "spoken_hook_problem_first": {
+  "pass": true,
+  "info": "first spoken sentence='You turned on a VPN, and ads still know you.' words=10 title_only=False (title goes on the tile; speak the broken result first, <=10 words)"
+ },
+ "safe_zone_4x5_icons": {
+  "pass": true,
+  "info": "max_outside_px=0 fail_frames=[] overlay=/workspace/instagram/reels/remotion-vpn-how-it-works/out/safe_zone_overlay.png"
+ },
+ "end_card_logo_subscribe": {
+  "pass": true,
+  "info": "props.dur=40.87 video=42.70s end_card_grab=/workspace/instagram/reels/remotion-vpn-how-it-works/out/end_card.png (needs Remotion engine >=2026-10-30 safe build)"
+ }
+}

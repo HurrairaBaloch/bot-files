@@ -1,0 +1,27 @@
+5 system design mistakes that fail interviews and take real apps down, each shown as a broken architecture diagram, then fixed.
+System design interview prep: caching and read replicas, cache stampede, queues, idempotency keys, rate limiting, and single points of failure.
+Free reference (Google SRE book, the four golden signals): https://sre.google/sre-book/monitoring-distributed-systems/
+
+Chapters:
+00:00 Why apps go down on launch day
+00:18 Mistake 1: One database for everything
+01:06 Mistake 2: Cache stampede
+01:52 Mistake 3: Synchronous calls everywhere
+02:35 Mistake 4: Retries without idempotency
+03:22 Mistake 5: Single point of failure
+04:08 Bonus: Don't scale too early
+04:22 System design cheat sheet
+04:41 Which mistake bit you?
+
+What's covered: why one database becomes the wall under launch-day traffic, cache-aside with Redis and read replicas (and replica lag), cache stampedes and how a rebuild lock, stale data and TTL jitter stop them, moving slow side work to a queue with retries and a dead-letter queue, idempotency keys so a retry can't charge a card twice, token-bucket rate limiting with 429 + Retry-After, and running two of everything with health checks, failover and the four golden signals.
+Who it's for: junior and mid-level backend developers preparing for a system design interview, or anyone whose app has to survive real traffic. All numbers in the scenarios are worked examples, not benchmarks.
+
+Sources:
+Cache-aside pattern: https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside
+Stripe idempotent requests: https://docs.stripe.com/api/idempotent_requests
+HTTP 429 Too Many Requests (RFC 6585): https://www.rfc-editor.org/rfc/rfc6585
+Exponential backoff and jitter (AWS): https://aws.amazon.com/blogs/architecture/exponential-backoff-and-jitter/
+
+Which of the 5 mistakes has bitten you in production? Comment the number (1-5).
+
+#systemdesign #softwareengineering #backend #programming #coding

@@ -1,0 +1,62 @@
+{
+  "id": "hash-map",
+  "title": "How a Hash Map Works",
+  "category": "HOW IT WORKS",
+  "short": "Hash map",
+  "theme": "magenta",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "gap_s": 0.25,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Interviewer asked: how does a hash map search *1 million* keys in one step?"
+    },
+    {
+      "id": "problem",
+      "text": "Say you keep a million names in a plain list. To find one, you check them one by one. That can take a million checks. Way too *slow*."
+    },
+    {
+      "id": "question",
+      "text": "So how does a hash map jump straight to the answer? Let's build it."
+    },
+    {
+      "id": "step1",
+      "text": "Step one. Think of a wall of *lockers*, each with a *number* on it. A hash map works the same way. It is a row of *buckets*, numbered from zero up. Here we have *16 buckets*."
+    },
+    {
+      "id": "step2",
+      "text": "Step two. The *hash function*. It turns any key into a big number. The word cat becomes *98262*. Divide that by 16, and the *remainder* is six. So cat goes into *bucket 6*."
+    },
+    {
+      "id": "step3",
+      "text": "Step three. *Find* it. You ask for cat. The map hashes cat again, gets the same number, and jumps right to *bucket 6*. No searching. Just *1 step*, on average."
+    },
+    {
+      "id": "twist",
+      "text": "But wait. What if two keys land in the *same bucket*? The word ape also lands in *bucket 6*. Is cat lost?"
+    },
+    {
+      "id": "step4",
+      "text": "Step four. *Collisions*. The bucket keeps a short *list*. Cat and ape sit side by side, and the map checks only that list. In Java, when the map gets *75% full*, it doubles to *32 buckets*. So every list stays *short*.",
+      "speak": "Step four. Collisions. The bucket keeps a short list. Cat and ape sit side by side, and the map checks only that list. In Java, when the map gets 75 percent full, it doubles to 32 buckets. So every list stays short."
+    },
+    {
+      "id": "save",
+      "text": "*Save* this for your next *interview*."
+    },
+    {
+      "id": "recap",
+      "text": "So, a hash map is a row of *buckets*. A *hash function* turns each key into a bucket number. To find a key, the map jumps straight to that *bucket*. And *collisions* share a short list, while the map grows as it fills. Four steps, and that's a hash map."
+    },
+    {
+      "id": "edge",
+      "text": "Now the edge case. What if every key gives the *same hash*? How fast is your map then? *Comment* your answer."
+    },
+    {
+      "id": "cta",
+      "text": "Could you explain a *hash map* in an interview? *Comment* below, and *follow* for more."
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Your search went from instant to 41 seconds. Which of the 6 still confuses you: Big O, recursion, hash table, trees, stack vs heap or concurrency? Comment one word.

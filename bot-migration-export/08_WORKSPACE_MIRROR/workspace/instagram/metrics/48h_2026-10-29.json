@@ -1,0 +1,26 @@
+{
+ "reviewed_at": "2026-10-31 11:50 PKT",
+ "source": "FB: Meta Business Suite Insights > Content table only (rows matched by caption; table dates ~9h behind PKT). IG: Reels grid view counts only. No Reel played or opened.",
+ "watch_time_unit": "table value inferred as ms (watch_time/views matches avg play column)",
+ "fb_median_views_last6_oct24_29": 54.5,
+ "fb_median_3s_hold_recent5": 0.17,
+ "ig_median_grid_views_recent10": 129.5,
+ "reels": [
+  {"platform":"facebook","slot":"fb_10:30","date":"2026-10-29","slug":"neon-skills-hired-faster","url":"https://www.facebook.com/reel/1811570400082940",
+   "views":21,"reach":20,"viewers":20,"views_3s":4,"hold_3s":0.190,"watch_time_ms":60952,"avg_watch_s":2.90,"avg_play_time_table_s":3,
+   "views_15s":null,"views_1min":null,"completion":null,"interactions":0,"comments":0,"shares":0,"saves":0,"sends":0,"follows":0,"vs_median_views":0.39,
+   "note":"Unchanged since ~25h (21). 15s/1-min views not offered by Meta. Hold above median; distribution is the problem."},
+  {"platform":"instagram","slot":"ig_10:00","date":"2026-10-29","slug":"neon-languages-easiest-to-hardest","url":"https://www.instagram.com/bytecodemedia/reel/DfENMALhMKA/",
+   "views":112,"completion":null,"sends":null,"saves":null,"avg_watch_s":null,"hold_3s":null,"skip_rate":null,"vs_median_views":0.86,
+   "note":"Grid count only (111 at ~26h). Opened on a side C segfault gotcha, not the ranked list (built before the Oct 30 list-preview rule)."}
+ ],
+ "context": {
+  "fb_2026-10-30_junior_mid_senior_10:30_~25h":{"views":15,"viewers":10,"views_3s":2,"hold_3s":0.13,"watch_time_ms":62112,"avg_watch_s":4.1,"interactions":0},
+  "fb_2026-10-30_click_a_link_EXTRA_13:55_~22h":{"views":184,"reach":177,"viewers":174,"views_3s":15,"hold_3s":0.082,"watch_time_ms":278725,"avg_watch_s":1.5,"interactions":0},
+  "fb_2026-10-31_cpu_gpu_tpu_npu_10:30_~1h":{"views":16,"viewers":6,"views_3s":2},
+  "ig_grid":{"DfJWx69BOpL_oct31_~2h":35,"DfGx_psBOQi_oct30_~26h":128,"DfBoZFypsXb_linux_oct28":464},
+  "meta_notice":"Facebook Reach removed from Oct 31 2026; Viewers is the primary metric."
+ },
+ "diagnosis": "FB 10:30 Reels have collapsed: 21, 15, 16 views on the last three days (0.3-0.4x median) with normal or better 3s hold, while the Remotion pilot posted at 13:55 on Oct 30 got 184 views (~12x the same-day 10:30 Reel) despite a weak 8% hold. Topic breadth (everyone clicks links) and/or the afternoon slot drive FB reach, not retention. IG languages ranking 112 (0.86x): the side C-crash hook didn't preview the ranked list; already covered by the Oct 30 list-preview rule.",
+ "fix": "MASTER override 2026-10-31: FB topic picks must be things every phone user does/sees (click a link, Wi-Fi, passwords, Linux folders) over career/role listicles; FB hook must name the everyday action at frame 0. Today's 14:00 Linux folders FB re-post is the slot test; if it beats 10:30 again, propose moving the FB slot to ~14:00 (needs Waqas's OK, schedule is his call). Pilot click-a-link hold 8%: Remotion opener needs the Oct 31 presentation hook (question + strike) which new builds already have."
+}

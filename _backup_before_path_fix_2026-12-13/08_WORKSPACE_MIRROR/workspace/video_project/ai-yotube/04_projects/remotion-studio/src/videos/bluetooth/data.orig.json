@@ -1,0 +1,2231 @@
+{
+  "id": "bluetooth",
+  "title": "How Bluetooth Works",
+  "category": "HOW IT WORKS",
+  "short": "bluetooth",
+  "theme": "purple",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 3049,
+  "voiceDuration": 100.046,
+  "scenes": [
+    {
+      "id": "hook",
+      "firstWord": 0.35,
+      "lastWord": 4.17,
+      "start": 0.0,
+      "end": 4.62,
+      "startFrame": 0,
+      "endFrame": 139
+    },
+    {
+      "id": "problem",
+      "firstWord": 4.8,
+      "lastWord": 14.68,
+      "start": 4.62,
+      "end": 15.238,
+      "startFrame": 139,
+      "endFrame": 457
+    },
+    {
+      "id": "question",
+      "firstWord": 15.418,
+      "lastWord": 18.538,
+      "start": 15.238,
+      "end": 18.968,
+      "startFrame": 457,
+      "endFrame": 569
+    },
+    {
+      "id": "step1",
+      "firstWord": 19.148,
+      "lastWord": 30.048,
+      "start": 18.968,
+      "end": 30.546,
+      "startFrame": 569,
+      "endFrame": 916
+    },
+    {
+      "id": "step2",
+      "firstWord": 30.726,
+      "lastWord": 41.326,
+      "start": 30.546,
+      "end": 41.788,
+      "startFrame": 916,
+      "endFrame": 1254
+    },
+    {
+      "id": "twist",
+      "firstWord": 41.968,
+      "lastWord": 47.768,
+      "start": 41.788,
+      "end": 48.23,
+      "startFrame": 1254,
+      "endFrame": 1447
+    },
+    {
+      "id": "step3",
+      "firstWord": 48.41,
+      "lastWord": 62.09,
+      "start": 48.23,
+      "end": 62.616,
+      "startFrame": 1447,
+      "endFrame": 1878
+    },
+    {
+      "id": "step4",
+      "firstWord": 62.796,
+      "lastWord": 74.976,
+      "start": 62.616,
+      "end": 75.49,
+      "startFrame": 1878,
+      "endFrame": 2265
+    },
+    {
+      "id": "save",
+      "firstWord": 75.67,
+      "lastWord": 77.03,
+      "start": 75.49,
+      "end": 77.612,
+      "startFrame": 2265,
+      "endFrame": 2328
+    },
+    {
+      "id": "recap",
+      "firstWord": 77.792,
+      "lastWord": 87.292,
+      "start": 77.612,
+      "end": 88.038,
+      "startFrame": 2328,
+      "endFrame": 2641
+    },
+    {
+      "id": "edge",
+      "firstWord": 88.218,
+      "lastWord": 94.398,
+      "start": 88.038,
+      "end": 94.96,
+      "startFrame": 2641,
+      "endFrame": 2849
+    },
+    {
+      "id": "cta",
+      "firstWord": 95.14,
+      "lastWord": 99.32,
+      "start": 94.96,
+      "end": 101.646,
+      "startFrame": 2849,
+      "endFrame": 3049
+    }
+  ],
+  "words": [
+    {
+      "text": "Your",
+      "key": false,
+      "scene": "hook",
+      "start": 0.35,
+      "end": 0.67
+    },
+    {
+      "text": "earbuds",
+      "key": false,
+      "scene": "hook",
+      "start": 0.67,
+      "end": 0.95
+    },
+    {
+      "text": "jump",
+      "key": false,
+      "scene": "hook",
+      "start": 0.95,
+      "end": 1.27
+    },
+    {
+      "text": "channels",
+      "key": false,
+      "scene": "hook",
+      "start": 1.27,
+      "end": 1.63
+    },
+    {
+      "text": "1,600",
+      "key": true,
+      "scene": "hook",
+      "start": 1.63,
+      "end": 2.75
+    },
+    {
+      "text": "times",
+      "key": true,
+      "scene": "hook",
+      "start": 2.75,
+      "end": 3.03
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "hook",
+      "start": 3.03,
+      "end": 3.23
+    },
+    {
+      "text": "second.",
+      "key": false,
+      "scene": "hook",
+      "start": 3.23,
+      "end": 3.45
+    },
+    {
+      "text": "How?",
+      "key": false,
+      "scene": "hook",
+      "start": 3.97,
+      "end": 4.17
+    },
+    {
+      "text": "You",
+      "key": false,
+      "scene": "problem",
+      "start": 4.8,
+      "end": 5.12
+    },
+    {
+      "text": "open",
+      "key": false,
+      "scene": "problem",
+      "start": 5.12,
+      "end": 5.34
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "problem",
+      "start": 5.34,
+      "end": 5.48
+    },
+    {
+      "text": "case.",
+      "key": false,
+      "scene": "problem",
+      "start": 5.48,
+      "end": 5.7
+    },
+    {
+      "text": "Pop.",
+      "key": true,
+      "scene": "problem",
+      "start": 6.26,
+      "end": 6.5
+    },
+    {
+      "text": "Your",
+      "key": false,
+      "scene": "problem",
+      "start": 7.0,
+      "end": 7.1
+    },
+    {
+      "text": "phone",
+      "key": false,
+      "scene": "problem",
+      "start": 7.1,
+      "end": 7.32
+    },
+    {
+      "text": "shows",
+      "key": false,
+      "scene": "problem",
+      "start": 7.32,
+      "end": 7.58
+    },
+    {
+      "text": "your",
+      "key": false,
+      "scene": "problem",
+      "start": 7.58,
+      "end": 7.76
+    },
+    {
+      "text": "earbuds.",
+      "key": false,
+      "scene": "problem",
+      "start": 7.76,
+      "end": 8.06
+    },
+    {
+      "text": "Music",
+      "key": false,
+      "scene": "problem",
+      "start": 8.68,
+      "end": 8.9
+    },
+    {
+      "text": "plays.",
+      "key": false,
+      "scene": "problem",
+      "start": 8.9,
+      "end": 9.2
+    },
+    {
+      "text": "But",
+      "key": false,
+      "scene": "problem",
+      "start": 9.74,
+      "end": 9.9
+    },
+    {
+      "text": "there",
+      "key": false,
+      "scene": "problem",
+      "start": 9.9,
+      "end": 10.02
+    },
+    {
+      "text": "are",
+      "key": false,
+      "scene": "problem",
+      "start": 10.02,
+      "end": 10.12
+    },
+    {
+      "text": "no",
+      "key": false,
+      "scene": "problem",
+      "start": 10.12,
+      "end": 10.26
+    },
+    {
+      "text": "wires,",
+      "key": false,
+      "scene": "problem",
+      "start": 10.26,
+      "end": 10.56
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "problem",
+      "start": 10.92,
+      "end": 11.02
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "problem",
+      "start": 11.02,
+      "end": 11.1
+    },
+    {
+      "text": "room",
+      "key": false,
+      "scene": "problem",
+      "start": 11.1,
+      "end": 11.3
+    },
+    {
+      "text": "is",
+      "key": false,
+      "scene": "problem",
+      "start": 11.3,
+      "end": 11.48
+    },
+    {
+      "text": "full",
+      "key": false,
+      "scene": "problem",
+      "start": 11.48,
+      "end": 11.7
+    },
+    {
+      "text": "of",
+      "key": false,
+      "scene": "problem",
+      "start": 11.7,
+      "end": 11.86
+    },
+    {
+      "text": "other",
+      "key": false,
+      "scene": "problem",
+      "start": 11.86,
+      "end": 12.0
+    },
+    {
+      "text": "phones.",
+      "key": true,
+      "scene": "problem",
+      "start": 12.0,
+      "end": 12.36
+    },
+    {
+      "text": "So",
+      "key": false,
+      "scene": "problem",
+      "start": 12.94,
+      "end": 13.1
+    },
+    {
+      "text": "how",
+      "key": false,
+      "scene": "problem",
+      "start": 13.1,
+      "end": 13.24
+    },
+    {
+      "text": "do",
+      "key": false,
+      "scene": "problem",
+      "start": 13.24,
+      "end": 13.3
+    },
+    {
+      "text": "yours",
+      "key": false,
+      "scene": "problem",
+      "start": 13.3,
+      "end": 13.44
+    },
+    {
+      "text": "find",
+      "key": false,
+      "scene": "problem",
+      "start": 13.44,
+      "end": 13.66
+    },
+    {
+      "text": "each",
+      "key": false,
+      "scene": "problem",
+      "start": 13.66,
+      "end": 13.86
+    },
+    {
+      "text": "other",
+      "key": false,
+      "scene": "problem",
+      "start": 13.86,
+      "end": 14.06
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "problem",
+      "start": 14.06,
+      "end": 14.2
+    },
+    {
+      "text": "stay",
+      "key": true,
+      "scene": "problem",
+      "start": 14.2,
+      "end": 14.42
+    },
+    {
+      "text": "together?",
+      "key": false,
+      "scene": "problem",
+      "start": 14.42,
+      "end": 14.68
+    },
+    {
+      "text": "So",
+      "key": false,
+      "scene": "question",
+      "start": 15.418,
+      "end": 15.758
+    },
+    {
+      "text": "how",
+      "key": false,
+      "scene": "question",
+      "start": 15.758,
+      "end": 15.938
+    },
+    {
+      "text": "does",
+      "key": false,
+      "scene": "question",
+      "start": 15.938,
+      "end": 16.038
+    },
+    {
+      "text": "Bluetooth",
+      "key": false,
+      "scene": "question",
+      "start": 16.038,
+      "end": 16.338
+    },
+    {
+      "text": "connect",
+      "key": false,
+      "scene": "question",
+      "start": 16.338,
+      "end": 16.778
+    },
+    {
+      "text": "with",
+      "key": false,
+      "scene": "question",
+      "start": 16.778,
+      "end": 16.978
+    },
+    {
+      "text": "no",
+      "key": false,
+      "scene": "question",
+      "start": 16.978,
+      "end": 17.118
+    },
+    {
+      "text": "wires?",
+      "key": false,
+      "scene": "question",
+      "start": 17.118,
+      "end": 17.378
+    },
+    {
+      "text": "Let's",
+      "key": false,
+      "scene": "question",
+      "start": 17.858,
+      "end": 18.218
+    },
+    {
+      "text": "build",
+      "key": false,
+      "scene": "question",
+      "start": 18.218,
+      "end": 18.378
+    },
+    {
+      "text": "it.",
+      "key": false,
+      "scene": "question",
+      "start": 18.378,
+      "end": 18.538
+    },
+    {
+      "text": "Step",
+      "key": false,
+      "scene": "step1",
+      "start": 19.148,
+      "end": 19.528
+    },
+    {
+      "text": "one.",
+      "key": false,
+      "scene": "step1",
+      "start": 19.528,
+      "end": 20.248
+    },
+    {
+      "text": "Ask",
+      "key": true,
+      "scene": "step1",
+      "start": 20.248,
+      "end": 20.448
+    },
+    {
+      "text": "who",
+      "key": false,
+      "scene": "step1",
+      "start": 20.448,
+      "end": 20.608
+    },
+    {
+      "text": "is",
+      "key": false,
+      "scene": "step1",
+      "start": 20.608,
+      "end": 20.708
+    },
+    {
+      "text": "near.",
+      "key": false,
+      "scene": "step1",
+      "start": 20.708,
+      "end": 20.908
+    },
+    {
+      "text": "Think",
+      "key": false,
+      "scene": "step1",
+      "start": 21.388,
+      "end": 21.548
+    },
+    {
+      "text": "of",
+      "key": false,
+      "scene": "step1",
+      "start": 21.548,
+      "end": 21.648
+    },
+    {
+      "text": "calling",
+      "key": false,
+      "scene": "step1",
+      "start": 21.648,
+      "end": 21.968
+    },
+    {
+      "text": "out",
+      "key": false,
+      "scene": "step1",
+      "start": 21.968,
+      "end": 22.188
+    },
+    {
+      "text": "in",
+      "key": false,
+      "scene": "step1",
+      "start": 22.188,
+      "end": 22.288
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "step1",
+      "start": 22.288,
+      "end": 22.368
+    },
+    {
+      "text": "dark",
+      "key": false,
+      "scene": "step1",
+      "start": 22.368,
+      "end": 22.568
+    },
+    {
+      "text": "room,",
+      "key": false,
+      "scene": "step1",
+      "start": 22.568,
+      "end": 22.808
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "step1",
+      "start": 23.088,
+      "end": 23.188
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "step1",
+      "start": 23.188,
+      "end": 23.268
+    },
+    {
+      "text": "friend",
+      "key": false,
+      "scene": "step1",
+      "start": 23.268,
+      "end": 23.468
+    },
+    {
+      "text": "calls",
+      "key": true,
+      "scene": "step1",
+      "start": 23.468,
+      "end": 23.728
+    },
+    {
+      "text": "back",
+      "key": true,
+      "scene": "step1",
+      "start": 23.728,
+      "end": 23.968
+    },
+    {
+      "text": "their",
+      "key": false,
+      "scene": "step1",
+      "start": 23.968,
+      "end": 24.148
+    },
+    {
+      "text": "name.",
+      "key": false,
+      "scene": "step1",
+      "start": 24.148,
+      "end": 24.348
+    },
+    {
+      "text": "Your",
+      "key": false,
+      "scene": "step1",
+      "start": 24.828,
+      "end": 24.948
+    },
+    {
+      "text": "phone",
+      "key": false,
+      "scene": "step1",
+      "start": 24.948,
+      "end": 25.168
+    },
+    {
+      "text": "sends",
+      "key": false,
+      "scene": "step1",
+      "start": 25.168,
+      "end": 25.388
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "step1",
+      "start": 25.388,
+      "end": 25.548
+    },
+    {
+      "text": "search",
+      "key": true,
+      "scene": "step1",
+      "start": 25.548,
+      "end": 25.748
+    },
+    {
+      "text": "signal.",
+      "key": false,
+      "scene": "step1",
+      "start": 25.748,
+      "end": 26.088
+    },
+    {
+      "text": "Earbuds",
+      "key": false,
+      "scene": "step1",
+      "start": 26.548,
+      "end": 26.908
+    },
+    {
+      "text": "in",
+      "key": false,
+      "scene": "step1",
+      "start": 26.908,
+      "end": 27.068
+    },
+    {
+      "text": "pairing",
+      "key": true,
+      "scene": "step1",
+      "start": 27.068,
+      "end": 27.328
+    },
+    {
+      "text": "mode",
+      "key": true,
+      "scene": "step1",
+      "start": 27.328,
+      "end": 27.628
+    },
+    {
+      "text": "answer",
+      "key": false,
+      "scene": "step1",
+      "start": 27.628,
+      "end": 27.908
+    },
+    {
+      "text": "with",
+      "key": false,
+      "scene": "step1",
+      "start": 27.908,
+      "end": 28.108
+    },
+    {
+      "text": "their",
+      "key": false,
+      "scene": "step1",
+      "start": 28.108,
+      "end": 28.228
+    },
+    {
+      "text": "name.",
+      "key": false,
+      "scene": "step1",
+      "start": 28.228,
+      "end": 28.408
+    },
+    {
+      "text": "Your",
+      "key": false,
+      "scene": "step1",
+      "start": 28.868,
+      "end": 28.988
+    },
+    {
+      "text": "phone",
+      "key": false,
+      "scene": "step1",
+      "start": 28.988,
+      "end": 29.188
+    },
+    {
+      "text": "shows",
+      "key": true,
+      "scene": "step1",
+      "start": 29.188,
+      "end": 29.408
+    },
+    {
+      "text": "them",
+      "key": false,
+      "scene": "step1",
+      "start": 29.408,
+      "end": 29.628
+    },
+    {
+      "text": "in",
+      "key": false,
+      "scene": "step1",
+      "start": 29.628,
+      "end": 29.708
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "step1",
+      "start": 29.708,
+      "end": 29.788
+    },
+    {
+      "text": "list.",
+      "key": false,
+      "scene": "step1",
+      "start": 29.788,
+      "end": 30.048
+    },
+    {
+      "text": "Step",
+      "key": false,
+      "scene": "step2",
+      "start": 30.726,
+      "end": 31.126
+    },
+    {
+      "text": "two.",
+      "key": false,
+      "scene": "step2",
+      "start": 31.126,
+      "end": 31.866
+    },
+    {
+      "text": "A",
+      "key": false,
+      "scene": "step2",
+      "start": 31.866,
+      "end": 31.986
+    },
+    {
+      "text": "secret",
+      "key": false,
+      "scene": "step2",
+      "start": 31.986,
+      "end": 32.246
+    },
+    {
+      "text": "handshake.",
+      "key": true,
+      "scene": "step2",
+      "start": 32.246,
+      "end": 32.846
+    },
+    {
+      "text": "When",
+      "key": false,
+      "scene": "step2",
+      "start": 33.366,
+      "end": 33.466
+    },
+    {
+      "text": "you",
+      "key": false,
+      "scene": "step2",
+      "start": 33.466,
+      "end": 33.586
+    },
+    {
+      "text": "tap",
+      "key": false,
+      "scene": "step2",
+      "start": 33.586,
+      "end": 33.746
+    },
+    {
+      "text": "connect,",
+      "key": false,
+      "scene": "step2",
+      "start": 33.746,
+      "end": 34.066
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "step2",
+      "start": 34.386,
+      "end": 34.486
+    },
+    {
+      "text": "two",
+      "key": false,
+      "scene": "step2",
+      "start": 34.486,
+      "end": 34.666
+    },
+    {
+      "text": "devices",
+      "key": false,
+      "scene": "step2",
+      "start": 34.666,
+      "end": 35.066
+    },
+    {
+      "text": "make",
+      "key": false,
+      "scene": "step2",
+      "start": 35.066,
+      "end": 35.346
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "step2",
+      "start": 35.346,
+      "end": 35.466
+    },
+    {
+      "text": "shared",
+      "key": false,
+      "scene": "step2",
+      "start": 35.466,
+      "end": 35.706
+    },
+    {
+      "text": "secret",
+      "key": true,
+      "scene": "step2",
+      "start": 35.706,
+      "end": 36.026
+    },
+    {
+      "text": "key.",
+      "key": true,
+      "scene": "step2",
+      "start": 36.026,
+      "end": 36.306
+    },
+    {
+      "text": "This",
+      "key": false,
+      "scene": "step2",
+      "start": 36.766,
+      "end": 36.946
+    },
+    {
+      "text": "is",
+      "key": false,
+      "scene": "step2",
+      "start": 36.946,
+      "end": 37.066
+    },
+    {
+      "text": "called",
+      "key": false,
+      "scene": "step2",
+      "start": 37.066,
+      "end": 37.306
+    },
+    {
+      "text": "pairing.",
+      "key": true,
+      "scene": "step2",
+      "start": 37.306,
+      "end": 37.646
+    },
+    {
+      "text": "Both",
+      "key": false,
+      "scene": "step2",
+      "start": 38.166,
+      "end": 38.346
+    },
+    {
+      "text": "of",
+      "key": false,
+      "scene": "step2",
+      "start": 38.346,
+      "end": 38.466
+    },
+    {
+      "text": "them",
+      "key": false,
+      "scene": "step2",
+      "start": 38.466,
+      "end": 38.586
+    },
+    {
+      "text": "save",
+      "key": true,
+      "scene": "step2",
+      "start": 38.586,
+      "end": 38.806
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "step2",
+      "start": 38.806,
+      "end": 38.926
+    },
+    {
+      "text": "key.",
+      "key": false,
+      "scene": "step2",
+      "start": 38.926,
+      "end": 39.146
+    },
+    {
+      "text": "Next",
+      "key": false,
+      "scene": "step2",
+      "start": 39.626,
+      "end": 39.846
+    },
+    {
+      "text": "time,",
+      "key": false,
+      "scene": "step2",
+      "start": 39.846,
+      "end": 40.146
+    },
+    {
+      "text": "they",
+      "key": false,
+      "scene": "step2",
+      "start": 40.406,
+      "end": 40.506
+    },
+    {
+      "text": "reconnect",
+      "key": true,
+      "scene": "step2",
+      "start": 40.506,
+      "end": 40.786
+    },
+    {
+      "text": "on",
+      "key": false,
+      "scene": "step2",
+      "start": 40.786,
+      "end": 41.026
+    },
+    {
+      "text": "their",
+      "key": false,
+      "scene": "step2",
+      "start": 41.026,
+      "end": 41.166
+    },
+    {
+      "text": "own.",
+      "key": false,
+      "scene": "step2",
+      "start": 41.166,
+      "end": 41.326
+    },
+    {
+      "text": "But",
+      "key": false,
+      "scene": "twist",
+      "start": 41.968,
+      "end": 42.288
+    },
+    {
+      "text": "wait.",
+      "key": false,
+      "scene": "twist",
+      "start": 42.288,
+      "end": 42.468
+    },
+    {
+      "text": "Wi-Fi",
+      "key": true,
+      "scene": "twist",
+      "start": 42.908,
+      "end": 43.428
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "twist",
+      "start": 43.428,
+      "end": 43.688
+    },
+    {
+      "text": "even",
+      "key": false,
+      "scene": "twist",
+      "start": 43.688,
+      "end": 43.848
+    },
+    {
+      "text": "microwave",
+      "key": true,
+      "scene": "twist",
+      "start": 43.848,
+      "end": 44.348
+    },
+    {
+      "text": "ovens",
+      "key": true,
+      "scene": "twist",
+      "start": 44.348,
+      "end": 44.888
+    },
+    {
+      "text": "use",
+      "key": false,
+      "scene": "twist",
+      "start": 44.888,
+      "end": 44.948
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "twist",
+      "start": 44.948,
+      "end": 45.108
+    },
+    {
+      "text": "same",
+      "key": false,
+      "scene": "twist",
+      "start": 45.108,
+      "end": 45.328
+    },
+    {
+      "text": "radio",
+      "key": false,
+      "scene": "twist",
+      "start": 45.328,
+      "end": 45.728
+    },
+    {
+      "text": "band.",
+      "key": false,
+      "scene": "twist",
+      "start": 45.728,
+      "end": 45.968
+    },
+    {
+      "text": "So",
+      "key": false,
+      "scene": "twist",
+      "start": 46.408,
+      "end": 46.688
+    },
+    {
+      "text": "why",
+      "key": false,
+      "scene": "twist",
+      "start": 46.688,
+      "end": 46.848
+    },
+    {
+      "text": "doesn't",
+      "key": false,
+      "scene": "twist",
+      "start": 46.848,
+      "end": 47.108
+    },
+    {
+      "text": "your",
+      "key": false,
+      "scene": "twist",
+      "start": 47.108,
+      "end": 47.168
+    },
+    {
+      "text": "music",
+      "key": false,
+      "scene": "twist",
+      "start": 47.168,
+      "end": 47.388
+    },
+    {
+      "text": "cut",
+      "key": true,
+      "scene": "twist",
+      "start": 47.388,
+      "end": 47.628
+    },
+    {
+      "text": "out?",
+      "key": true,
+      "scene": "twist",
+      "start": 47.628,
+      "end": 47.768
+    },
+    {
+      "text": "Step",
+      "key": false,
+      "scene": "step3",
+      "start": 48.41,
+      "end": 48.81
+    },
+    {
+      "text": "three.",
+      "key": false,
+      "scene": "step3",
+      "start": 48.81,
+      "end": 49.55
+    },
+    {
+      "text": "Hop",
+      "key": true,
+      "scene": "step3",
+      "start": 49.55,
+      "end": 49.73
+    },
+    {
+      "text": "channels.",
+      "key": false,
+      "scene": "step3",
+      "start": 49.73,
+      "end": 50.11
+    },
+    {
+      "text": "Bluetooth",
+      "key": false,
+      "scene": "step3",
+      "start": 50.69,
+      "end": 50.99
+    },
+    {
+      "text": "splits",
+      "key": false,
+      "scene": "step3",
+      "start": 50.99,
+      "end": 51.45
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "step3",
+      "start": 51.45,
+      "end": 51.67
+    },
+    {
+      "text": "band",
+      "key": false,
+      "scene": "step3",
+      "start": 51.67,
+      "end": 51.89
+    },
+    {
+      "text": "into",
+      "key": false,
+      "scene": "step3",
+      "start": 51.89,
+      "end": 52.09
+    },
+    {
+      "text": "79",
+      "key": true,
+      "scene": "step3",
+      "start": 52.09,
+      "end": 52.59
+    },
+    {
+      "text": "channels.",
+      "key": true,
+      "scene": "step3",
+      "start": 52.59,
+      "end": 53.05
+    },
+    {
+      "text": "Your",
+      "key": false,
+      "scene": "step3",
+      "start": 53.67,
+      "end": 53.77
+    },
+    {
+      "text": "phone",
+      "key": false,
+      "scene": "step3",
+      "start": 53.77,
+      "end": 54.05
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "step3",
+      "start": 54.05,
+      "end": 54.21
+    },
+    {
+      "text": "earbuds",
+      "key": false,
+      "scene": "step3",
+      "start": 54.21,
+      "end": 54.49
+    },
+    {
+      "text": "jump",
+      "key": false,
+      "scene": "step3",
+      "start": 54.49,
+      "end": 54.79
+    },
+    {
+      "text": "to",
+      "key": false,
+      "scene": "step3",
+      "start": 54.79,
+      "end": 54.95
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "step3",
+      "start": 54.95,
+      "end": 55.03
+    },
+    {
+      "text": "new",
+      "key": false,
+      "scene": "step3",
+      "start": 55.03,
+      "end": 55.21
+    },
+    {
+      "text": "channel",
+      "key": false,
+      "scene": "step3",
+      "start": 55.21,
+      "end": 55.55
+    },
+    {
+      "text": "1,600",
+      "key": true,
+      "scene": "step3",
+      "start": 55.55,
+      "end": 56.01
+    },
+    {
+      "text": "times",
+      "key": true,
+      "scene": "step3",
+      "start": 56.01,
+      "end": 56.59
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "step3",
+      "start": 56.59,
+      "end": 56.79
+    },
+    {
+      "text": "second.",
+      "key": false,
+      "scene": "step3",
+      "start": 56.79,
+      "end": 57.09
+    },
+    {
+      "text": "Both",
+      "key": false,
+      "scene": "step3",
+      "start": 57.59,
+      "end": 57.75
+    },
+    {
+      "text": "follow",
+      "key": false,
+      "scene": "step3",
+      "start": 57.75,
+      "end": 58.07
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "step3",
+      "start": 58.07,
+      "end": 58.23
+    },
+    {
+      "text": "same",
+      "key": false,
+      "scene": "step3",
+      "start": 58.23,
+      "end": 58.43
+    },
+    {
+      "text": "hop",
+      "key": true,
+      "scene": "step3",
+      "start": 58.43,
+      "end": 58.67
+    },
+    {
+      "text": "pattern,",
+      "key": true,
+      "scene": "step3",
+      "start": 58.67,
+      "end": 59.07
+    },
+    {
+      "text": "so",
+      "key": false,
+      "scene": "step3",
+      "start": 59.33,
+      "end": 59.45
+    },
+    {
+      "text": "they",
+      "key": false,
+      "scene": "step3",
+      "start": 59.45,
+      "end": 59.57
+    },
+    {
+      "text": "always",
+      "key": false,
+      "scene": "step3",
+      "start": 59.57,
+      "end": 59.89
+    },
+    {
+      "text": "land",
+      "key": false,
+      "scene": "step3",
+      "start": 59.89,
+      "end": 60.15
+    },
+    {
+      "text": "together.",
+      "key": false,
+      "scene": "step3",
+      "start": 60.15,
+      "end": 60.47
+    },
+    {
+      "text": "Busy",
+      "key": false,
+      "scene": "step3",
+      "start": 60.99,
+      "end": 61.27
+    },
+    {
+      "text": "channels",
+      "key": false,
+      "scene": "step3",
+      "start": 61.27,
+      "end": 61.57
+    },
+    {
+      "text": "get",
+      "key": false,
+      "scene": "step3",
+      "start": 61.57,
+      "end": 61.83
+    },
+    {
+      "text": "skipped.",
+      "key": true,
+      "scene": "step3",
+      "start": 61.83,
+      "end": 62.09
+    },
+    {
+      "text": "Step",
+      "key": false,
+      "scene": "step4",
+      "start": 62.796,
+      "end": 63.216
+    },
+    {
+      "text": "four.",
+      "key": false,
+      "scene": "step4",
+      "start": 63.216,
+      "end": 64.016
+    },
+    {
+      "text": "Small",
+      "key": false,
+      "scene": "step4",
+      "start": 64.016,
+      "end": 64.276
+    },
+    {
+      "text": "packets.",
+      "key": true,
+      "scene": "step4",
+      "start": 64.276,
+      "end": 64.776
+    },
+    {
+      "text": "Your",
+      "key": false,
+      "scene": "step4",
+      "start": 65.216,
+      "end": 65.356
+    },
+    {
+      "text": "music",
+      "key": false,
+      "scene": "step4",
+      "start": 65.356,
+      "end": 65.636
+    },
+    {
+      "text": "is",
+      "key": false,
+      "scene": "step4",
+      "start": 65.636,
+      "end": 65.896
+    },
+    {
+      "text": "cut",
+      "key": false,
+      "scene": "step4",
+      "start": 65.896,
+      "end": 66.116
+    },
+    {
+      "text": "into",
+      "key": false,
+      "scene": "step4",
+      "start": 66.116,
+      "end": 66.276
+    },
+    {
+      "text": "tiny",
+      "key": false,
+      "scene": "step4",
+      "start": 66.276,
+      "end": 66.556
+    },
+    {
+      "text": "pieces",
+      "key": false,
+      "scene": "step4",
+      "start": 66.556,
+      "end": 66.976
+    },
+    {
+      "text": "called",
+      "key": false,
+      "scene": "step4",
+      "start": 66.976,
+      "end": 67.236
+    },
+    {
+      "text": "packets.",
+      "key": false,
+      "scene": "step4",
+      "start": 67.236,
+      "end": 67.596
+    },
+    {
+      "text": "Each",
+      "key": false,
+      "scene": "step4",
+      "start": 68.276,
+      "end": 68.416
+    },
+    {
+      "text": "one",
+      "key": false,
+      "scene": "step4",
+      "start": 68.416,
+      "end": 68.596
+    },
+    {
+      "text": "carries",
+      "key": false,
+      "scene": "step4",
+      "start": 68.596,
+      "end": 68.896
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "step4",
+      "start": 68.896,
+      "end": 69.096
+    },
+    {
+      "text": "check",
+      "key": true,
+      "scene": "step4",
+      "start": 69.096,
+      "end": 69.196
+    },
+    {
+      "text": "code.",
+      "key": false,
+      "scene": "step4",
+      "start": 69.196,
+      "end": 69.476
+    },
+    {
+      "text": "If",
+      "key": false,
+      "scene": "step4",
+      "start": 69.976,
+      "end": 70.096
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "step4",
+      "start": 70.096,
+      "end": 70.196
+    },
+    {
+      "text": "packet",
+      "key": false,
+      "scene": "step4",
+      "start": 70.196,
+      "end": 70.456
+    },
+    {
+      "text": "arrives",
+      "key": false,
+      "scene": "step4",
+      "start": 70.456,
+      "end": 70.696
+    },
+    {
+      "text": "broken,",
+      "key": true,
+      "scene": "step4",
+      "start": 70.696,
+      "end": 71.176
+    },
+    {
+      "text": "it",
+      "key": false,
+      "scene": "step4",
+      "start": 71.496,
+      "end": 71.576
+    },
+    {
+      "text": "is",
+      "key": false,
+      "scene": "step4",
+      "start": 71.576,
+      "end": 71.696
+    },
+    {
+      "text": "sent",
+      "key": false,
+      "scene": "step4",
+      "start": 71.696,
+      "end": 71.896
+    },
+    {
+      "text": "again",
+      "key": true,
+      "scene": "step4",
+      "start": 71.896,
+      "end": 72.096
+    },
+    {
+      "text": "on",
+      "key": false,
+      "scene": "step4",
+      "start": 72.096,
+      "end": 72.236
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "step4",
+      "start": 72.236,
+      "end": 72.316
+    },
+    {
+      "text": "next",
+      "key": false,
+      "scene": "step4",
+      "start": 72.316,
+      "end": 72.476
+    },
+    {
+      "text": "hop.",
+      "key": false,
+      "scene": "step4",
+      "start": 72.476,
+      "end": 72.756
+    },
+    {
+      "text": "Most",
+      "key": false,
+      "scene": "step4",
+      "start": 73.216,
+      "end": 73.416
+    },
+    {
+      "text": "of",
+      "key": false,
+      "scene": "step4",
+      "start": 73.416,
+      "end": 73.536
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "step4",
+      "start": 73.536,
+      "end": 73.596
+    },
+    {
+      "text": "time,",
+      "key": false,
+      "scene": "step4",
+      "start": 73.596,
+      "end": 73.856
+    },
+    {
+      "text": "you",
+      "key": false,
+      "scene": "step4",
+      "start": 74.196,
+      "end": 74.316
+    },
+    {
+      "text": "never",
+      "key": false,
+      "scene": "step4",
+      "start": 74.316,
+      "end": 74.516
+    },
+    {
+      "text": "hear",
+      "key": false,
+      "scene": "step4",
+      "start": 74.516,
+      "end": 74.696
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "step4",
+      "start": 74.696,
+      "end": 74.776
+    },
+    {
+      "text": "gap.",
+      "key": true,
+      "scene": "step4",
+      "start": 74.776,
+      "end": 74.976
+    },
+    {
+      "text": "Save",
+      "key": true,
+      "scene": "save",
+      "start": 75.67,
+      "end": 76.07
+    },
+    {
+      "text": "this",
+      "key": false,
+      "scene": "save",
+      "start": 76.07,
+      "end": 76.23
+    },
+    {
+      "text": "for",
+      "key": false,
+      "scene": "save",
+      "start": 76.23,
+      "end": 76.39
+    },
+    {
+      "text": "your",
+      "key": false,
+      "scene": "save",
+      "start": 76.39,
+      "end": 76.49
+    },
+    {
+      "text": "next",
+      "key": false,
+      "scene": "save",
+      "start": 76.49,
+      "end": 76.69
+    },
+    {
+      "text": "interview.",
+      "key": true,
+      "scene": "save",
+      "start": 76.69,
+      "end": 77.03
+    },
+    {
+      "text": "So,",
+      "key": false,
+      "scene": "recap",
+      "start": 77.792,
+      "end": 78.252
+    },
+    {
+      "text": "your",
+      "key": false,
+      "scene": "recap",
+      "start": 78.472,
+      "end": 78.552
+    },
+    {
+      "text": "phone",
+      "key": false,
+      "scene": "recap",
+      "start": 78.552,
+      "end": 78.772
+    },
+    {
+      "text": "asks",
+      "key": true,
+      "scene": "recap",
+      "start": 78.772,
+      "end": 79.032
+    },
+    {
+      "text": "who",
+      "key": false,
+      "scene": "recap",
+      "start": 79.032,
+      "end": 79.172
+    },
+    {
+      "text": "is",
+      "key": false,
+      "scene": "recap",
+      "start": 79.172,
+      "end": 79.272
+    },
+    {
+      "text": "near.",
+      "key": false,
+      "scene": "recap",
+      "start": 79.272,
+      "end": 79.452
+    },
+    {
+      "text": "A",
+      "key": false,
+      "scene": "recap",
+      "start": 79.952,
+      "end": 80.092
+    },
+    {
+      "text": "saved",
+      "key": false,
+      "scene": "recap",
+      "start": 80.092,
+      "end": 80.352
+    },
+    {
+      "text": "secret",
+      "key": true,
+      "scene": "recap",
+      "start": 80.352,
+      "end": 80.632
+    },
+    {
+      "text": "key",
+      "key": true,
+      "scene": "recap",
+      "start": 80.632,
+      "end": 80.892
+    },
+    {
+      "text": "pairs",
+      "key": false,
+      "scene": "recap",
+      "start": 80.892,
+      "end": 81.132
+    },
+    {
+      "text": "them.",
+      "key": false,
+      "scene": "recap",
+      "start": 81.132,
+      "end": 81.392
+    },
+    {
+      "text": "They",
+      "key": false,
+      "scene": "recap",
+      "start": 81.812,
+      "end": 81.932
+    },
+    {
+      "text": "hop",
+      "key": true,
+      "scene": "recap",
+      "start": 81.932,
+      "end": 82.132
+    },
+    {
+      "text": "across",
+      "key": false,
+      "scene": "recap",
+      "start": 82.132,
+      "end": 82.392
+    },
+    {
+      "text": "79",
+      "key": false,
+      "scene": "recap",
+      "start": 82.392,
+      "end": 82.952
+    },
+    {
+      "text": "channels.",
+      "key": false,
+      "scene": "recap",
+      "start": 82.952,
+      "end": 83.452
+    },
+    {
+      "text": "And",
+      "key": false,
+      "scene": "recap",
+      "start": 84.052,
+      "end": 84.172
+    },
+    {
+      "text": "broken",
+      "key": false,
+      "scene": "recap",
+      "start": 84.172,
+      "end": 84.432
+    },
+    {
+      "text": "packets",
+      "key": true,
+      "scene": "recap",
+      "start": 84.432,
+      "end": 84.852
+    },
+    {
+      "text": "are",
+      "key": false,
+      "scene": "recap",
+      "start": 84.852,
+      "end": 85.052
+    },
+    {
+      "text": "sent",
+      "key": false,
+      "scene": "recap",
+      "start": 85.052,
+      "end": 85.232
+    },
+    {
+      "text": "again.",
+      "key": false,
+      "scene": "recap",
+      "start": 85.232,
+      "end": 85.472
+    },
+    {
+      "text": "Four",
+      "key": false,
+      "scene": "recap",
+      "start": 85.472,
+      "end": 86.092
+    },
+    {
+      "text": "steps,",
+      "key": false,
+      "scene": "recap",
+      "start": 86.092,
+      "end": 86.372
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "recap",
+      "start": 86.732,
+      "end": 86.832
+    },
+    {
+      "text": "that's",
+      "key": false,
+      "scene": "recap",
+      "start": 86.832,
+      "end": 87.032
+    },
+    {
+      "text": "Bluetooth.",
+      "key": false,
+      "scene": "recap",
+      "start": 87.032,
+      "end": 87.292
+    },
+    {
+      "text": "Now",
+      "key": false,
+      "scene": "edge",
+      "start": 88.218,
+      "end": 88.558
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "edge",
+      "start": 88.558,
+      "end": 88.678
+    },
+    {
+      "text": "edge",
+      "key": false,
+      "scene": "edge",
+      "start": 88.678,
+      "end": 88.878
+    },
+    {
+      "text": "case.",
+      "key": false,
+      "scene": "edge",
+      "start": 88.878,
+      "end": 89.118
+    },
+    {
+      "text": "You",
+      "key": false,
+      "scene": "edge",
+      "start": 89.738,
+      "end": 89.858
+    },
+    {
+      "text": "leave",
+      "key": false,
+      "scene": "edge",
+      "start": 89.858,
+      "end": 90.018
+    },
+    {
+      "text": "your",
+      "key": false,
+      "scene": "edge",
+      "start": 90.018,
+      "end": 90.138
+    },
+    {
+      "text": "phone",
+      "key": false,
+      "scene": "edge",
+      "start": 90.138,
+      "end": 90.358
+    },
+    {
+      "text": "in",
+      "key": false,
+      "scene": "edge",
+      "start": 90.358,
+      "end": 90.478
+    },
+    {
+      "text": "another",
+      "key": true,
+      "scene": "edge",
+      "start": 90.478,
+      "end": 90.698
+    },
+    {
+      "text": "room,",
+      "key": true,
+      "scene": "edge",
+      "start": 90.698,
+      "end": 91.038
+    },
+    {
+      "text": "behind",
+      "key": false,
+      "scene": "edge",
+      "start": 91.298,
+      "end": 91.498
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "edge",
+      "start": 91.498,
+      "end": 91.678
+    },
+    {
+      "text": "wall.",
+      "key": true,
+      "scene": "edge",
+      "start": 91.678,
+      "end": 91.958
+    },
+    {
+      "text": "Will",
+      "key": false,
+      "scene": "edge",
+      "start": 92.318,
+      "end": 92.478
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "edge",
+      "start": 92.478,
+      "end": 92.578
+    },
+    {
+      "text": "music",
+      "key": false,
+      "scene": "edge",
+      "start": 92.578,
+      "end": 92.798
+    },
+    {
+      "text": "keep",
+      "key": false,
+      "scene": "edge",
+      "start": 92.798,
+      "end": 93.018
+    },
+    {
+      "text": "playing?",
+      "key": true,
+      "scene": "edge",
+      "start": 93.018,
+      "end": 93.278
+    },
+    {
+      "text": "Comment",
+      "key": true,
+      "scene": "edge",
+      "start": 93.678,
+      "end": 93.958
+    },
+    {
+      "text": "your",
+      "key": false,
+      "scene": "edge",
+      "start": 93.958,
+      "end": 94.158
+    },
+    {
+      "text": "answer.",
+      "key": false,
+      "scene": "edge",
+      "start": 94.158,
+      "end": 94.398
+    },
+    {
+      "text": "Guess",
+      "key": false,
+      "scene": "cta",
+      "start": 95.14,
+      "end": 95.48
+    },
+    {
+      "text": "how",
+      "key": false,
+      "scene": "cta",
+      "start": 95.48,
+      "end": 95.66
+    },
+    {
+      "text": "many",
+      "key": false,
+      "scene": "cta",
+      "start": 95.66,
+      "end": 95.78
+    },
+    {
+      "text": "Bluetooth",
+      "key": true,
+      "scene": "cta",
+      "start": 95.78,
+      "end": 96.14
+    },
+    {
+      "text": "devices",
+      "key": false,
+      "scene": "cta",
+      "start": 96.14,
+      "end": 96.62
+    },
+    {
+      "text": "you",
+      "key": false,
+      "scene": "cta",
+      "start": 96.62,
+      "end": 96.84
+    },
+    {
+      "text": "own?",
+      "key": false,
+      "scene": "cta",
+      "start": 96.84,
+      "end": 97.06
+    },
+    {
+      "text": "Comment",
+      "key": true,
+      "scene": "cta",
+      "start": 97.42,
+      "end": 97.74
+    },
+    {
+      "text": "your",
+      "key": false,
+      "scene": "cta",
+      "start": 97.74,
+      "end": 97.94
+    },
+    {
+      "text": "number,",
+      "key": false,
+      "scene": "cta",
+      "start": 97.94,
+      "end": 98.16
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "cta",
+      "start": 98.16,
+      "end": 98.64
+    },
+    {
+      "text": "follow",
+      "key": true,
+      "scene": "cta",
+      "start": 98.64,
+      "end": 98.96
+    },
+    {
+      "text": "for",
+      "key": false,
+      "scene": "cta",
+      "start": 98.96,
+      "end": 99.16
+    },
+    {
+      "text": "more.",
+      "key": false,
+      "scene": "cta",
+      "start": 99.16,
+      "end": 99.32
+    }
+  ]
+}

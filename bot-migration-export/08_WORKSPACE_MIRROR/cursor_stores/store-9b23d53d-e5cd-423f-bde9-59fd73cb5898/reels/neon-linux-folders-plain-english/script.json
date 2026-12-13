@@ -1,0 +1,13 @@
+[
+ {"id":"hook","text":"Linux has no settings folder. Settings live in /etc.","tts":"Linux has no settings folder. Settings live in slash E T C."},
+ {"id":"tryit","text":"Type ls / and you get short names: bin, etc, home, var.","tts":"Type L S slash, and you get short names. Bin, E T C, home, var."},
+ {"id":"analogy","text":"Think of it as a city map. Each folder is one building.","tts":"Think of it as a city map. Each folder is one building."},
+ {"id":"d1","text":"One: /bin is the tool shed. Commands like ls and cp.","tts":"One: slash bin is the tool shed. Commands like L S and C P."},
+ {"id":"d2","text":"Two: /etc is city hall. System settings, as text files.","tts":"Two: slash E T C is city hall. System settings, as text files."},
+ {"id":"d3","text":"Three: /home is housing. Each user gets a folder.","tts":"Three: slash home is housing. Each user gets a folder."},
+ {"id":"d4","text":"Four: /var is the records office. Logs grow in /var/log.","tts":"Four: slash var is the records office. Logs grow in var log."},
+ {"id":"d5","text":"And /tmp is scratch paper. Don't keep anything there.","tts":"And slash temp is scratch paper. Don't keep anything there."},
+ {"id":"fix","text":"Lost? Settings in /etc. Errors in /var/log.","tts":"Lost? Settings in E T C. Errors in var log."},
+ {"id":"recap","text":"Tools in bin. Settings in etc. Logs in var.","tts":"Tools in bin. Settings in E T C. Logs in var."},
+ {"id":"cta","text":"Which folder confused you most? Comment one word.","tts":"Which folder confused you most? Comment one word."}
+]

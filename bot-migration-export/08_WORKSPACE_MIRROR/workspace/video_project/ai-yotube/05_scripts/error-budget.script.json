@@ -1,0 +1,53 @@
+{
+  "id": "error-budget",
+  "title": "Error Budgets: 99.9% vs 99.99%",
+  "category": "SRE",
+  "short": "ERROR BUDGET",
+  "theme": "orange",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "gap_s": 0.25,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "*99.9%* uptime? *43 minutes* down a month.",
+      "speak": "99.9 percent uptime? 43 minutes down a month."
+    },
+    {
+      "id": "math",
+      "text": "A month has *43,200* minutes. A tenth of a percent of that is *43*. That's your *error budget*: the downtime you're *allowed*."
+    },
+    {
+      "id": "nines",
+      "text": "Add one more nine, *99.99%*, and it shrinks to about *4 minutes*. Five nines? *26 seconds*.",
+      "speak": "Add one more nine, 99.99 percent, and it shrinks to about 4 minutes. Five nines? 26 seconds."
+    },
+    {
+      "id": "rehook",
+      "text": "So aim for *100%*? *No*. Google's SRE book calls 100% the *wrong* target for basically everything.",
+      "speak": "So aim for 100 percent? No. Google's S R E book calls 100 percent the wrong target for basically everything."
+    },
+    {
+      "id": "spend",
+      "text": "The budget is there to *spend*: on deploys, experiments and risky changes. While it's *full*, you ship fast."
+    },
+    {
+      "id": "freeze",
+      "text": "But when outages burn it to *zero*, releases *freeze*, except urgent fixes, until you're back within your *SLO*.",
+      "speak": "But when outages burn it to zero, releases freeze, except urgent fixes, until you're back within your S L O."
+    },
+    {
+      "id": "chain",
+      "text": "And the catch: depend on *three* services at *99.9%*, and your best case is about *99.7%*. That's *130 minutes* a month.",
+      "speak": "And the catch: depend on three services at 99.9 percent, and your best case is about 99.7 percent. That's 130 minutes a month."
+    },
+    {
+      "id": "recap",
+      "text": "*Count* the minutes. *Spend* the budget. *Freeze* when it's gone."
+    },
+    {
+      "id": "cta",
+      "text": "How many nines does your app need? *Comment* below, and *follow* for more."
+    }
+  ]
+}

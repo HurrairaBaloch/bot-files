@@ -1,0 +1,18 @@
+Linux file system explained in plain English: there is no settings folder, so where does everything live?
+Type cd /settings and bash answers: No such file or directory. Linux just uses short folder names, one job each. Think of / as a city map:
+/bin = the tool shed (commands like ls, cp and mv)
+/etc = city hall (system settings, stored as text files)
+/home = housing (one folder per user)
+/var = the records office (logs live in /var/log)
+/tmp = scratch paper (temporary files, do not keep anything there)
+Lost on a Linux server? Settings are in /etc. Errors are in /var/log.
+Folder roles come from the Filesystem Hierarchy Standard (FHS 3.0), the Linux directory structure most distros follow.
+
+Watch next: Docker Container vs Virtual Machine: Why VMs Boot Slow: https://youtube.com/shorts/tog0huZnOUw
+
+Follow: Instagram https://www.instagram.com/bytecodemedia/ | Facebook https://www.facebook.com/profile.php?id=61594163806336
+Subscribe: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+#shorts #coding #programming #developer #softwareengineer #tech
+
+Which folder confused you most? Comment one word.

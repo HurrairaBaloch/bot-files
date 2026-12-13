@@ -1,0 +1,7 @@
+Your LLM bill stays high even when you reuse the same prompt every turn — that is a wrong assumption.
+Prompt caching — how it saves money.
+You'll learn what prompt caching is, and how to structure prompts so the cache actually hits.
+What: providers cache the shared PREFIX of your prompt. Identical static bytes at the start mean a cache hit on later calls — cheaper and faster input. You still send dynamic user messages each turn.
+How: put the static system prompt and tool schemas FIRST. Put dynamic user messages LAST. Keep that prefix byte-identical — reorder or mutate it, and you get a silent cache miss. Append-only remainder.
+Takeaway: static prefix. Append-only remainder. That's the cache that cuts token cost.
+Follow Bytecodemedia for more backend and AI deep-dives.

@@ -1,0 +1,6 @@
+Every API style, explained in plain English. Your screen needs two fields, but the API sends you forty.
+That's a classic REST problem. Fixed endpoints send fixed responses.
+Think of ordering food. REST is a set menu. GraphQL lets you order exactly what you want.
+REST uses URLs and HTTP methods. GraphQL lets the client ask for exact fields. gRPC sends compact binary messages between services. WebSocket keeps a connection open for live updates.
+Public API? Use REST. Flexible front end? GraphQL. Fast service calls? gRPC. Live chat? WebSocket.
+Remember: REST is simple, GraphQL is exact, gRPC is fast, and WebSocket is live.

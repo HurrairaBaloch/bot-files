@@ -1,0 +1,9 @@
+How does a hash map search 1 million keys in one step? 🤔
+
+A hash map is a row of numbered buckets. A hash function turns each key into a bucket number, so a lookup jumps straight there. Two keys in one bucket share a short list, and the map grows as it fills.
+
+Edge case: what if every key gives the same hash? How fast is your map then? Comment your answer 👇
+
+Save this for your next interview.
+
+#bytecodemedia #coding #programming #developer #softwareengineer #datastructures #hashmap #codinginterview #computerscience #tech

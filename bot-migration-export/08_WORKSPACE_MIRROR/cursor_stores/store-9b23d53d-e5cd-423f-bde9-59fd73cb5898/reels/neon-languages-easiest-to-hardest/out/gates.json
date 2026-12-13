@@ -1,0 +1,34 @@
+{
+ "duration_35_55": {
+  "pass": true,
+  "info": "49.7s"
+ },
+ "first_frame_check": {
+  "pass": true,
+  "info": "tech=['Python'] broken_output='bash terminal: $ gcc first.c && ./a.out -> Segmentation fault (red, real gcc 14.2.0 build, exit 139) + red tile CRASH. NO LINE NUMBER. + green tile Python: error names line 2, under the big hook PICKED THE WRONG FIRST LANGUAGE?' lit=29.7% (manifest+pixels; no OCR on box)"
+ },
+ "tech_spelling": {
+  "pass": true,
+  "info": "clean"
+ },
+ "empty_frame_check": {
+  "pass": true,
+  "info": "samples=99 min_lit=4.61% empty_at=[]"
+ },
+ "early_payoff_6s": {
+  "pass": true,
+  "info": "payoff 'CRASH. NO LINE NUMBER. tile shakes red under the real Segmentation fault output; Python: error names line 2 visible from frame 0' at 1.5s"
+ },
+ "spoken_hook_problem_first": {
+  "pass": true,
+  "info": "first spoken sentence='Your first C program crashed with no explanation.' words=8 title_only=False (title goes on the tile; speak the broken result first, <=10 words)"
+ },
+ "viral_ok": {
+  "pass": true,
+  "info": "viral_checks.check_caption: clean (5 pool hashtags, 1 CTA, caps/hype ok)"
+ },
+ "qa_pass": {
+  "pass": true,
+  "info": "-14.6 LUFS, TP -1.5 dBFS, freezes>=2s=0, black>=0.5s=0"
+ }
+}

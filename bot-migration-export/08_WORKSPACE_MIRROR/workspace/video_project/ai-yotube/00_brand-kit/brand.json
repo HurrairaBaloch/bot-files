@@ -1,0 +1,23 @@
+{
+  "_note": "PLACEHOLDER brand inferred from the reference videos. Replace name/handle/colors with your real brand, then mirror the changes in 04_projects/remotion-studio/src/brand.ts.",
+  "name": "ByteCode Media",
+  "handle": "@bytecodemedia",
+  "colors": {
+    "background": "#060A0D",
+    "background2": "#0B1318",
+    "text": "#F3F7F5",
+    "muted": "#7F918D",
+    "accent": "#3DFFA2",
+    "cyan": "#5EE7FF",
+    "amber": "#FFC857",
+    "red": "#FF5C6C"
+  },
+  "themes": "mint (default), cyan, lime, orange, purple, magenta (#FF4FD8, added 2026-11-14), paper (light). Defined in remotion-studio/src/brand.ts; chosen per video via the script JSON 'theme' field. The colors block above = the mint theme.",
+  "fonts": {
+    "sans": "Inter (700, 800)",
+    "mono": "JetBrains Mono (500, 700)",
+    "serifAccent": "Instrument Serif Italic"
+  },
+  "files": "fonts/ contains the .woff2 files used by the Remotion template",
+  "safeZones9x16": { "topPx": 230, "bottomPx": 420 }
+}

@@ -1,0 +1,13 @@
+Interviewer asked: how does a tiny 4 KB cookie keep you logged in? 🍪
+
+Cookies in 4 steps:
+• Ticket: when you log in, the server makes a session ID
+• Set-Cookie: the server sends it in a header on the reply
+• Send back: your browser sends it on every request to that site
+• Lock: HttpOnly, Secure and SameSite flags protect it
+
+Edge case: what if someone steals your cookie anyway? Comment how you'd fix it 👇
+
+Could you explain cookies in an interview? Follow for more.
+
+#webdevelopment #howitworks #computerscience #programming #coding #softwareengineering #interviewprep #techexplained #developer #bytecodemedia

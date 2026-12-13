@@ -1,0 +1,13 @@
+How do your browser and a website agree on a secret key, when everyone on the Wi-Fi can listen? 🔒
+
+HTTPS in 3 simple steps:
+• Check the ID: the server shows a certificate, signed by someone your browser trusts
+• Mix a shared key: the paint-mixing trick (Diffie-Hellman). Listeners see the mixes but can't unmix them
+• Lock everything with that key, using fast AES
+A 128-bit key has about 340 trillion trillion trillion options.
+
+Could you explain this in an interview? Comment below 👇
+
+Subscribe for more: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+#Shorts #coding #programming #developer #softwareengineer #tech

@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-25",
+  "slot": "ig_10:00",
+  "language": "en",
+  "language_note": "English only. Simple words, short sentences, every term explained.",
+  "voice": "en-US-AndrewNeural +8%",
+  "topic": "how-qr-codes-work",
+  "title": "How QR codes work: up to 30% can be torn off and it still scans (bits -> finder patterns -> backup data / Reed-Solomon -> scan and fix; twist: levels L/M/Q/H = 7/15/25/30%, logo in the middle)",
+  "category": "HOW IT WORKS",
+  "theme": "mint",
+  "accent": "#3DFFA2",
+  "previous_reel": {
+    "date": "2026-11-24",
+    "topic": "how-url-shorteners-work",
+    "theme": "orange",
+    "accent": "#FF7A1A"
+  },
+  "theme_rotation_note": "Recent IG themes: Nov 21 cyan, Nov 22 lime, Nov 23 purple, Nov 24 orange -> mint (not used in the last 4 days).",
+  "template": "Nov 21 HTTPS / Nov 22 DNS / Nov 23 ZIP / Nov 24 short links structure: 'How X works' title, real big-number hook on frame 0, numbered steps (4, matching the recap), one device, InterviewSayThis recap, 'Could you explain X?' CTA",
+  "devices": [
+    "StampSlam",
+    "InterviewSayThis"
+  ],
+  "device_notes": "StampSlam 'STILL SCANS ✓' slams on the torn QR code on the word 'scans' (hook payoff); InterviewSayThis = 4-step recap.",
+  "kit_used": [
+    "Headline",
+    "CtaScene"
+  ],
+  "duration_s": 74.8,
+  "frames": 2241,
+  "word_count_script": 210,
+  "facts": {
+    "hook_30_percent": "QR error correction Level H restores approx. 30% of codewords (L 7%, M 15%, Q 25%, H 30%): DENSO WAVE, https://www.qrcode.com/en/about/error_correction.html (table image errorCorrectionTable.png). Said 'up to 30%'.",
+    "reed_solomon": "Error correction is done by adding Reed-Solomon code to the data: same DENSO WAVE page.",
+    "finder_patterns": "Three position detection (finder) patterns in three corners let the code be read from any direction (360°): https://www.qrcode.com/en/about/ and https://www.qrcode.com/en/history/ ; Wikipedia notes damage to a finder pattern stops standard scanners even below the correction limit: https://en.wikipedia.org/wiki/QR_code -> 'never cover the corners'.",
+    "quick_response": "'QR' stands for Quick Response; DENSO WAVE released it in 1994: https://www.qrcode.com/en/history/",
+    "logo_in_middle": "Level H is used for artistic codes where a logo covers the centre (Wikipedia, https://en.wikipedia.org/wiki/QR_code). Phrased generally: 'some codes fit a logo in the middle'.",
+    "dark_is_one": "Dark module = binary 1, light = 0 (ISO/IEC 18004 convention; module tutorial https://www.thonky.com/qr-code-tutorial/module-placement-matrix). Bits shown 01101001 = 'i' (ASCII 105), the first letter of the encoded link.",
+    "on_screen_code": "The QR code on screen is real: segno version 4, level H, data 'instagram.com/bytecodemedia' (33x33 modules). The torn version (about 19% of the symbol removed, finders intact) and the logo version (11x11 centre cleared) were decoded with zxing-cpp both as generated and from frames of the final MP4 (t=0s, 1s, 51s). Generator: /workspace/video_project/qr_work/qr4.py.",
+    "backup_blocks": "Row 3 shows 9 data + 16 backup blocks = one block of a version 4-H code (4 blocks x (9 data + 16 EC) = 100 codewords).",
+    "versions": "Version 1 = 21x21 to version 40 = 177x177 modules: https://www.qrcode.com/en/about/version.html (background only, not stated)."
+  },
+  "sources": [
+    "https://www.qrcode.com/en/about/error_correction.html",
+    "https://www.qrcode.com/en/about/",
+    "https://www.qrcode.com/en/history/",
+    "https://www.qrcode.com/en/about/version.html",
+    "https://en.wikipedia.org/wiki/QR_code",
+    "https://www.thonky.com/qr-code-tutorial/module-placement-matrix"
+  ],
+  "sources_checked": "All 6 returned HTTP 200 with no redirect from the box on 2026-11-24 (~18:40 PKT). ISO page (iso.org) returned 403 and was dropped.",
+  "youtube_short_repost": true,
+  "youtube_short_repost_note": "This IG Reel is also the YouTube Short repost for 2026-11-25 (Facebook is stopped; no FB Reel built).",
+  "composition": "QrCode",
+  "cover_composition": "QrCodeCover",
+  "script": "/workspace/video_project/ai-yotube/05_scripts/qr-code.script.json",
+  "timing_fix": "/workspace/video_project/ai-yotube/05_scripts/_qr_fix.py (snaps whisper word edges out of real silences; fixes '30 percent', 'M', 'fix/Four'; hook hold ends 0.2 s after the hook audio ends at 3.73 s -> hook 3.93 s)",
+  "scene_source": "/workspace/video_project/ai-yotube/04_projects/remotion-studio/src/videos/qr-code/",
+  "built_at": "2026-11-24 18:52 PKT",
+  "status": "awaiting tech expert review",
+  "sha256": "274533b1c6ecae2bb2d90f4adcbc315e615c344a72a4685284513b42ac31d92f",
+  "loudness": {
+    "integrated_lufs": -14.1,
+    "true_peak_dbtp": -2.0,
+    "finalize": "finalize_video.py --tp=-2.0"
+  }
+}

@@ -1,0 +1,4 @@
+90 | CI/CD Explained: How Code Ships Without Pressing Deploy | keyword first, curiosity (who ships it?), spoken: "nobody pressed deploy / a robot checked it"
+85 | CI/CD in Plain English: The Robot That Tests Every Push | matches series name, concrete
+82 | What Is CI/CD? A Red X Stopped This Deploy | question keyword + hook
+74 | GitHub Actions CI/CD for Beginners in 45 Seconds | tool keyword, less curiosity

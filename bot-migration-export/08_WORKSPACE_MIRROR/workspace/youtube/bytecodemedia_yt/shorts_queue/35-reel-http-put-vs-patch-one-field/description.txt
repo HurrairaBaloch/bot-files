@@ -1,0 +1,13 @@
+HTTP interview question #14: why does a PUT with one field wipe the rest of the resource?
+PUT replaces the whole resource with exactly what you send, so city alone becomes the whole user and the name disappears. PATCH merges your field into what is already there. Fix: for one field, send PATCH; use PUT only when you send the full object.
+Code from the video (Python http.server): start {"name":"Ana","city":"Rome"}; PUT {"city":"Oslo"} → {"city":"Oslo"}; PATCH {"city":"Oslo"} → {"name":"Ana","city":"Oslo"}.
+
+What happens when you type a URL: https://youtu.be/EQ4_VQ7Ktyc
+
+Follow ByteCode Media:
+Instagram: https://www.instagram.com/bytecodemedia/
+Facebook: https://www.facebook.com/profile.php?id=61594163806336
+
+#shorts #coding #programming #developer #softwareengineer #tech
+
+One word in the comments: PUT or PATCH?

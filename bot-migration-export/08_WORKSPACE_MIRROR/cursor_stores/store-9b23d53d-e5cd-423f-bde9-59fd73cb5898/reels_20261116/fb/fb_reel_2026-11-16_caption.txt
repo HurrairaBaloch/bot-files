@@ -1,0 +1,13 @@
+Why doesn't an LLM slow down with every word? ⚡
+
+The KV cache stores each token's keys and values:
+• Each new token looks back at all earlier tokens
+• No cache: recompute them every step
+• With it, each new token adds one row
+The catch is memory: about 0.5 MB per token on Llama 2 7B, 2 GB for one 4,096-token chat.
+
+Llama 2 70B shares KV heads for an 8x smaller cache. vLLM pages it to cut waste.
+
+Did you know this one? Comment below 👇
+
+#kvcache #llm #aiengineering #machinelearning #transformers #vllm #gpu #inference #softwareengineering #bytecodemedia

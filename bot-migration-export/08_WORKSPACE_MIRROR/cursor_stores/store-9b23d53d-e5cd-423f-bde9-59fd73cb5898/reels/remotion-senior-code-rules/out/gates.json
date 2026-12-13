@@ -1,0 +1,34 @@
+{
+ "duration_35_55": {
+  "pass": true,
+  "info": "44.1s"
+ },
+ "first_frame_check": {
+  "pass": true,
+  "info": "tech=['Python'] broken_output=\"'Comments' card (red icon) struck out in red at ~1s (the wrong fix); SnackDash: 1 change, 9 files\" lit=98.9% (manifest+pixels; no OCR on box)"
+ },
+ "tech_spelling": {
+  "pass": true,
+  "info": "clean"
+ },
+ "empty_frame_check": {
+  "pass": true,
+  "info": "samples=88 min_lit=98.45% empty_at=[]"
+ },
+ "early_payoff_6s": {
+  "pass": true,
+  "info": "payoff 'Comments struck out -> Better rules' at 1.6s"
+ },
+ "spoken_hook_problem_first": {
+  "pass": true,
+  "info": "first spoken sentence='Your code works, but nobody can change it.' words=8 title_only=False (title goes on the tile; speak the broken result first, <=10 words)"
+ },
+ "safe_zone_4x5_icons": {
+  "pass": true,
+  "info": "max_outside_px=0 fail_frames=[] overlay=/workspace/instagram/reels/remotion-senior-code-rules/out/safe_zone_overlay.png"
+ },
+ "end_card_logo_subscribe": {
+  "pass": true,
+  "info": "props.dur=42.27 video=44.10s end_card_grab=/workspace/instagram/reels/remotion-senior-code-rules/out/end_card.png (needs Remotion engine >=2026-10-30 safe build)"
+ }
+}

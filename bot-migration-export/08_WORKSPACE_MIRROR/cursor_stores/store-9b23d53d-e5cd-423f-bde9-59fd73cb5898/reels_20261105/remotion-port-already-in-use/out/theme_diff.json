@@ -1,0 +1,44 @@
+{
+ "pass": false,
+ "me": {
+  "dir": "reels/remotion-port-already-in-use",
+  "id": "terminal-green",
+  "bg": "#CDEBC8",
+  "bg_sampled": "#CCEAC7",
+  "accent": "#166534",
+  "accent2": "#0E7490"
+ },
+ "compared": [
+  {
+   "when": "2026-11-02 ig_10:00",
+   "other": "reels/remotion-uuid-vs-autoincrement",
+   "other_id": "network-teal",
+   "bg_dE": 78.0,
+   "min_accent_dE": 46.7,
+   "same_day": false,
+   "issues": []
+  },
+  {
+   "when": "2026-11-02 fb_10:30",
+   "other": "reels/remotion-laptop-specs-coding",
+   "other_id": "hardware-copper",
+   "bg_dE": 84.5,
+   "min_accent_dE": 31.8,
+   "same_day": false,
+   "issues": []
+  },
+  {
+   "when": "2026-11-01 ig_10:00",
+   "other": "reels/remotion-senior-code-rules",
+   "other_id": null,
+   "bg_dE": 19.6,
+   "min_accent_dE": 13.2,
+   "same_day": false,
+   "issues": [
+    "bg dE=19.6<20.0",
+    "accent dE=13.2<20.0"
+   ]
+  }
+ ],
+ "info": "reels/remotion-senior-code-rules: bg dE=19.6<20.0, accent dE=13.2<20.0"
+}

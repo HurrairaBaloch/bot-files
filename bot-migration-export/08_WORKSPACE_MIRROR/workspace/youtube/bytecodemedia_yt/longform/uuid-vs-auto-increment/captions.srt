@@ -1,0 +1,507 @@
+1
+00:00:00,300 --> 00:00:02,940
+Your orders table needs an id.
+
+2
+00:00:02,940 --> 00:00:03,819
+Auto-increment?
+
+3
+00:00:03,819 --> 00:00:05,100
+One, two, three?
+
+4
+00:00:05,100 --> 00:00:06,360
+Safe, right?
+
+5
+00:00:06,360 --> 00:00:06,940
+Wrong.
+
+6
+00:00:06,940 --> 00:00:09,120
+Those numbers leak your sales, and they clash
+
+7
+00:00:09,120 --> 00:00:11,300
+the day two databases merge.
+
+8
+00:00:11,400 --> 00:00:14,170
+By the end you'll know three things.
+
+9
+00:00:14,170 --> 00:00:17,004
+One: why counting ids leak and clash.
+
+10
+00:00:17,004 --> 00:00:19,900
+Two: why random UUIDs slow your index.
+
+11
+00:00:19,900 --> 00:00:22,630
+Three: which id to pick today.
+
+12
+00:00:22,730 --> 00:00:25,948
+Meet ShopLane, a small online store, and its
+
+13
+00:00:25,948 --> 00:00:26,920
+orders table.
+
+14
+00:00:26,920 --> 00:00:29,713
+Every new order takes the next number.
+
+15
+00:00:29,713 --> 00:00:32,567
+On Monday a customer places order 1040.
+
+16
+00:00:32,567 --> 00:00:35,481
+On the next Monday they order again and
+
+17
+00:00:35,481 --> 00:00:36,635
+get order 1900.
+
+18
+00:00:36,635 --> 00:00:39,853
+Subtract, and anyone can tell you sold about
+
+19
+00:00:39,853 --> 00:00:41,432
+860 orders that week.
+
+20
+00:00:41,432 --> 00:00:44,164
+Your competitor can do this math too.
+
+21
+00:00:44,164 --> 00:00:47,018
+Worse, the order link ends in 1040, so
+
+22
+00:00:47,018 --> 00:00:49,750
+a curious user tries 1041, then 1042.
+
+23
+00:00:49,750 --> 00:00:53,029
+If one endpoint forgets an access check, that
+
+24
+00:00:53,029 --> 00:00:55,190
+is someone else's order.
+
+25
+00:00:55,290 --> 00:00:57,950
+Now ShopLane buys a rival store.
+
+26
+00:00:57,950 --> 00:01:00,630
+Both databases started counting at one, so both
+
+27
+00:01:00,630 --> 00:01:02,450
+have an order 500.
+
+28
+00:01:02,450 --> 00:01:06,150
+Merge the tables, and the primary keys collide.
+
+29
+00:01:06,150 --> 00:01:07,810
+Shards have the same problem.
+
+30
+00:01:07,810 --> 00:01:09,930
+Two servers counting on their own will hand
+
+31
+00:01:09,930 --> 00:01:13,590
+out the same number, unless something coordinates them.
+
+32
+00:01:13,590 --> 00:01:17,530
+RFC 9562 calls that kind of coordination a
+
+33
+00:01:17,530 --> 00:01:18,340
+burden.
+
+34
+00:01:18,440 --> 00:01:20,240
+So we want an id that nobody has
+
+35
+00:01:20,240 --> 00:01:21,600
+to coordinate.
+
+36
+00:01:21,600 --> 00:01:24,860
+That is a UUID, a 128-bit value, usually
+
+37
+00:01:24,860 --> 00:01:28,300
+written as 36 characters of hex and dashes.
+
+38
+00:01:28,300 --> 00:01:29,140
+And GUID?
+
+39
+00:01:29,140 --> 00:01:31,000
+It is the same thing.
+
+40
+00:01:31,000 --> 00:01:36,080
+RFC 9562, the current UUID standard, says UUIDs
+
+41
+00:01:36,080 --> 00:01:38,580
+are also known as GUIDs.
+
+42
+00:01:38,580 --> 00:01:40,740
+GUID is simply the name you see in
+
+43
+00:01:40,740 --> 00:01:42,250
+Microsoft tools.
+
+44
+00:01:42,350 --> 00:01:45,530
+The classic pick is UUID version 4.
+
+45
+00:01:45,530 --> 00:01:48,250
+It has 122 random bits.
+
+46
+00:01:48,250 --> 00:01:51,430
+Every server makes its own ids, collisions are
+
+47
+00:01:51,430 --> 00:01:53,970
+so unlikely that you can ignore them, and
+
+48
+00:01:53,970 --> 00:01:56,430
+an id tells nobody how many orders came
+
+49
+00:01:56,430 --> 00:01:57,770
+before it.
+
+50
+00:01:57,770 --> 00:01:59,990
+Switch the orders table to a version 4
+
+51
+00:01:59,990 --> 00:02:02,350
+default, and the leak and the merge clash
+
+52
+00:02:02,350 --> 00:02:03,670
+are both gone.
+
+53
+00:02:03,770 --> 00:02:05,230
+But there is a catch.
+
+54
+00:02:05,230 --> 00:02:07,510
+Your primary key lives in a B-tree index,
+
+55
+00:02:07,510 --> 00:02:10,030
+kept in sorted order.
+
+56
+00:02:10,030 --> 00:02:12,730
+Random ids land on random pages.
+
+57
+00:02:12,730 --> 00:02:14,630
+A full page has to split in two,
+
+58
+00:02:14,630 --> 00:02:16,870
+and the very next insert hits some other
+
+59
+00:02:16,870 --> 00:02:18,470
+page far away.
+
+60
+00:02:18,470 --> 00:02:23,190
+RFC 9562 itself says version 4 has poor
+
+61
+00:02:23,190 --> 00:02:26,710
+database index locality, and the effect on B-trees
+
+62
+00:02:26,710 --> 00:02:28,450
+can be dramatic.
+
+63
+00:02:28,450 --> 00:02:31,390
+Your database keeps pulling cold pages into memory
+
+64
+00:02:31,390 --> 00:02:33,830
+instead of writing to one hot page at
+
+65
+00:02:33,830 --> 00:02:34,670
+the end.
+
+66
+00:02:34,770 --> 00:02:38,370
+The fix is UUID version 7, defined in
+
+67
+00:02:38,370 --> 00:02:40,250
+the same RFC.
+
+68
+00:02:40,250 --> 00:02:42,730
+The first 48 bits are a Unix timestamp
+
+69
+00:02:42,730 --> 00:02:44,190
+in milliseconds.
+
+70
+00:02:44,190 --> 00:02:45,570
+The remaining bits are mostly random.
+
+71
+00:02:45,570 --> 00:02:49,550
+So new ids sort in time order, and
+
+72
+00:02:49,550 --> 00:02:51,550
+every insert lands near the end of the
+
+73
+00:02:51,550 --> 00:02:54,370
+index, just like auto-increment did.
+
+74
+00:02:54,370 --> 00:02:58,050
+No coordination, and no counter to subtract.
+
+75
+00:02:58,050 --> 00:03:00,970
+The RFC says this locality difference can be
+
+76
+00:03:00,970 --> 00:03:02,890
+one order of magnitude or more.
+
+77
+00:03:02,890 --> 00:03:08,890
+Postgres 18 even ships a built-in uuidv7 function.
+
+78
+00:03:09,010 --> 00:03:10,423
+One honest trade-off.
+
+79
+00:03:10,423 --> 00:03:12,911
+A version 7 id reveals when the row
+
+80
+00:03:12,911 --> 00:03:13,759
+was created.
+
+81
+00:03:13,759 --> 00:03:15,964
+For orders that is usually fine.
+
+82
+00:03:15,964 --> 00:03:18,564
+But the RFC is clear: never treat any
+
+83
+00:03:18,564 --> 00:03:21,108
+UUID as a secret or an access token.
+
+84
+00:03:21,108 --> 00:03:22,748
+Always check permissions.
+
+85
+00:03:22,748 --> 00:03:25,348
+And if a link must never reveal time,
+
+86
+00:03:25,348 --> 00:03:28,175
+show the public a separate random id, and
+
+87
+00:03:28,175 --> 00:03:30,606
+keep version 7 as the internal key.
+
+88
+00:03:30,606 --> 00:03:33,150
+If this is clearing up your ids, hit
+
+89
+00:03:33,150 --> 00:03:34,850
+like and subscribe.
+
+90
+00:03:34,950 --> 00:03:36,870
+There is one more cost to know.
+
+91
+00:03:36,870 --> 00:03:39,770
+In Postgres, a bigint takes 8 bytes, and
+
+92
+00:03:39,770 --> 00:03:42,050
+a uuid takes 16.
+
+93
+00:03:42,050 --> 00:03:44,290
+Every index on that key, and every foreign
+
+94
+00:03:44,290 --> 00:03:46,730
+key that points at it, carries those extra
+
+95
+00:03:46,730 --> 00:03:47,670
+bytes.
+
+96
+00:03:47,670 --> 00:03:50,290
+So store it in the native uuid type,
+
+97
+00:03:50,290 --> 00:03:52,910
+never as a 36 character string.
+
+98
+00:03:52,910 --> 00:03:55,610
+In MySQL, convert it to 16 binary bytes
+
+99
+00:03:55,610 --> 00:03:57,510
+with UUID_TO_BIN.
+
+100
+00:03:57,610 --> 00:03:58,717
+What about ULID?
+
+101
+00:03:58,717 --> 00:04:00,932
+Same idea, from a community spec.
+
+102
+00:04:00,932 --> 00:04:03,811
+48 bits of millisecond time, plus 80 random
+
+103
+00:04:03,811 --> 00:04:06,413
+bits, 128 bits in total, written as 26
+
+104
+00:04:06,413 --> 00:04:09,292
+characters in Crockford base 32, so it even
+
+105
+00:04:09,292 --> 00:04:10,677
+sorts as plain text.
+
+106
+00:04:10,677 --> 00:04:12,393
+CUID2 goes the other way.
+
+107
+00:04:12,393 --> 00:04:15,549
+It hashes everything, so the id reveals nothing,
+
+108
+00:04:15,549 --> 00:04:17,819
+not even the time, and it is not
+
+109
+00:04:17,819 --> 00:04:18,816
+meant to sort.
+
+110
+00:04:18,816 --> 00:04:21,307
+Use it for public ids, not for index
+
+111
+00:04:21,307 --> 00:04:22,150
+speed.
+
+112
+00:04:22,990 --> 00:04:23,421
+Quick recap.
+
+113
+00:04:23,421 --> 00:04:25,750
+Auto-increment is fast and ordered, but it leaks
+
+114
+00:04:25,750 --> 00:04:28,490
+your count and clashes on merge.
+
+115
+00:04:28,490 --> 00:04:30,290
+Version 4 fixes both, but it scatters your
+
+116
+00:04:30,290 --> 00:04:30,630
+index.
+
+117
+00:04:30,630 --> 00:04:33,450
+Version 7 keeps the order and drops the
+
+118
+00:04:33,450 --> 00:04:34,230
+leak.
+
+119
+00:04:34,230 --> 00:04:37,010
+ULID is the same idea as text.
+
+120
+00:04:37,010 --> 00:04:40,150
+CUID2 hides everything, but it will not sort.
+
+121
+00:04:40,150 --> 00:04:43,530
+For ShopLane's orders table, the answer is UUID
+
+122
+00:04:43,530 --> 00:04:44,850
+version 7.
+
+123
+00:04:44,950 --> 00:04:47,070
+So next time you create a table, don't
+
+124
+00:04:47,070 --> 00:04:48,890
+count and don't scatter.
+
+125
+00:04:48,890 --> 00:04:50,650
+Pick a time-ordered id.
+
+126
+00:04:50,650 --> 00:04:52,750
+If you want the next deep dive, subscribe,
+
+127
+00:04:52,750 --> 00:04:58,750
+so you never miss one.

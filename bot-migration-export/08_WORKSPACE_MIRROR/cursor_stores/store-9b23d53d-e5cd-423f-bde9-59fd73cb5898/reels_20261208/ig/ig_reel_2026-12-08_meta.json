@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-08",
+  "platform": "instagram",
+  "account": "@bytecodemedia",
+  "language": "en",
+  "topic": "how-a-hash-map-works",
+  "title": "How a Hash Map Works",
+  "category": "HOW IT WORKS",
+  "theme": "magenta",
+  "accent": "#FF4FD8",
+  "theme_note": "magenta: differs from Dec 7 cyan, Dec 6 mint, Dec 5 purple, Dec 4 orange, Dec 2 lime (last magenta Nov 25)",
+  "topic_check": "Not in done list (HTTPS, DNS, ZIP, short links, QR, password hashing, GPS, JPEG, packet routing, cookies, WiFi, DB index, load balancer, CDN, JWT, GC, browser caching, Git). Only related past Reel: 2026-10-19 'Why mutating a HashMap key loses your entry' (different angle, old quiz format). Rate limiting skipped (token bucket already taught), OAuth skipped (api-auth-keys-oauth-jwt already used).",
+  "hook": "Interviewer asked: how does a hash map search 1 million keys in one step?",
+  "hook_number": "1 million keys, found in 1 step (average O(1) lookup; Wikipedia Hash table, Java HashMap docs 'constant-time performance')",
+  "hook_timing": {
+    "voice_at_s": 0.0,
+    "payoff_number_spoken_s": 1.749,
+    "payoff_caption_s": 2.009,
+    "payoff_on_screen": "'1 million / KEYS, FOUND IN / 1 step' card + moving hash->bucket board from frame 0",
+    "hook_audio_end_s": 3.193,
+    "hook_hold_end_s": 3.393
+  },
+  "voice": {
+    "engine": "edge-tts 7.3.1 (venv)",
+    "voice": "en-US-AndrewNeural",
+    "rate": "+8%"
+  },
+  "acronyms_spoken": "No acronyms. TTS text '75 percent' for 75%. Whisper re-listen: hook 'search 1 million keys in one step', '98262' read digit by digit ('nine, eight, two, six, two'), 'In Java ... 75% full ... 32 buckets', recap 'Four steps' heard as 'For steps' (homophone).",
+  "steps_on_screen": [
+    "01 · STEP 1 A row of buckets",
+    "02 · STEP 2 The hash function",
+    "03 · STEP 3 Find it in 1 jump",
+    "04 · STEP 4 Handle collisions"
+  ],
+  "recap_spoken_steps": 4,
+  "analogy": "Wall of numbered lockers = row of numbered buckets (AnalogyCard with locker icon, step 1, 'LOCKER = BUCKET')",
+  "devices": [
+    "StampSlam ('1 STEP', step 3)",
+    "InterviewSayThis (recap, template)"
+  ],
+  "example_data": "Java String.hashCode: 'cat' = 98262, 'ape' = 96790; 98262 % 16 = 6, 96790 % 16 = 6 (verified in Python). Bucket index taught as plain remainder; real Java HashMap also XORs high bits (not claimed on screen).",
+  "nov27_upgrades_applied": [
+    "Interviewer-asked hook, voice at frame 0 (lead silence cut, pause after 'asked' squeezed), payoff '1 million' spoken at 1.75 s, card + moving hash board on frame 0",
+    "Real-life analogy drawn early in step 1 (wall of numbered lockers)",
+    "SFX on every visual change (pop/whoosh/click/tick/buzz/chime), ducked music bed under voice (ReelShell)",
+    "Word-synced keyword captions, 2-3 word chunks; number+unit merged ('1 million', '16 buckets', 'bucket 6', '1 step', '75% full', '32 buckets', 'Four steps')",
+    "Continuous Camera pan/zoom across one board (5 rows); warnMotionGaps reports no gap > 2 s",
+    "Persistent INTERVIEW PREP badge; 'Save this for your next interview' before recap (with 4-step strip in the lower half)",
+    "Cliffhanger edge case (every key gives the same hash -> how fast is your map?) + 'Could you explain a hash map?' CTA, final frame held 1.5 s",
+    "Dark magenta theme with glowing accents"
+  ],
+  "banner_check": {
+    "result": "PASS (17 banner groups / 30+ labels checked before render; fixed pre-render: step 1 grid now visible from scene start with 'numbered lockers' label instead of an empty board, step 2 '98262 % 16 =' row hidden until 'Divide', step 4 'LISTS STAY SHORT' moved into the header chip (no overlap with the grid), step 3 FOUND chip waits for the jump dot to land)",
+    "table": [
+      "scene    label                                                                    start     end  board/narration",
+      "hook     NO SEARCH chip + cat->HASH->6 loop, '1 million / 1 step' card             0.00    3.39  from frame 0; dot flies to bucket 6 every 1.5 s",
+      "problem  'storing names' -> 'list ready'                                           3.39    7.14  list rows pop in; 'list' spoken",
+      "problem  'checking 1 by 1' + counter N checks                                      7.14   11.58  counter starts at 1 when 'check' spoken, 1,000,000 at 'million checks'",
+      "problem  WAY TOO SLOW (dark plate)                                                10.50   11.58  counter already 1,000,000",
+      "question 01-04 cards, 4 STEPS                                                     11.58   15.43  4 STEPS at 'build'",
+      "step1    'numbered lockers' -> 'N buckets' -> '16 buckets'                        15.43   25.52  N = lit cells; 16 at '16 buckets'",
+      "step2    'hashing key' -> 'number ready' -> 'cat -> bucket 6'                     25.52   37.82  98262 shown at '98262'; bucket 6 lit + cat at 'bucket 6'",
+      "step2    '98262 % 16 =' row, '6' + remainder chip                                 32.62   37.82  row at 'Divide', 6 at 'remainder'",
+      "step3    get(cat) -> 'same number: 98262' -> 'jump to bucket 6' -> 'no searching'   37.82   48.39  dot jumps at 'jumps'; FOUND: meow when dot lands",
+      "step3    StampSlam 1 STEP (bottom-right of board, off header chip)                46.58   48.39  '1 step' spoken",
+      "twist    'adding a key' -> 'two keys, one bucket?' -> SAME BUCKET: 6 (red)        48.39   55.14  ape hashed '96790 % 16 = 6' before red state",
+      "twist    IS CAT LOST?                                                             54.07   55.14  'lost' spoken",
+      "step4    'collision' -> 'short list' -> 'checks 2 keys, not 1 million'            55.14   69.36  cat+ape chain visible before 'only'",
+      "step4    '16 buckets' -> 'N of 16 filled' -> '12 of 16 = 75% full'                55.14   66.47  fill counts lit cells; 12 lit at '75% full'",
+      "step4    '32 buckets' -> 'lists stay short'                                       66.47   69.36  grid redraws 8x4 at '32 buckets'; 12 keys spread",
+      "recap    marks 1-4 + 'Four steps'                                                 71.48   85.53  marks at buckets/hash/jumps/collisions",
+      "edge     IF ALL KEYS -> BUCKET 6 (red chain), HOW FAST NOW?                       85.53   91.78  chain grows at 'hash'; red tag at 'fast'",
+      "RESULT PASS"
+    ],
+    "script": "/workspace/video_project/ai-yotube/05_scripts/_hm_banner_check.py"
+  },
+  "sources": [
+    {
+      "claim": "Hash table: array of buckets, hash function -> index, collisions (separate chaining), average O(1) lookup",
+      "url": "https://en.wikipedia.org/wiki/Hash_table"
+    },
+    {
+      "claim": "Java HashMap: default initial capacity 16, default load factor 0.75, rehash to ~twice the buckets when entries exceed capacity x load factor; constant-time get/put",
+      "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/HashMap.html"
+    },
+    {
+      "claim": "String.hashCode formula s[0]*31^(n-1) + ... (gives 98262 for 'cat')",
+      "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/String.html"
+    }
+  ],
+  "sources_note": "All 3 URLs returned HTTP 200 with no redirect on 2026-12-07 PKT; HashMap page text checked for '(16)', '(0.75)', 'approximately twice the number of buckets'. Only named product: Java (docs above). No company claims.",
+  "composition": "HashMap",
+  "cover_composition": "HashMapCover",
+  "script": "/workspace/video_project/ai-yotube/05_scripts/hash-map.script.json",
+  "timing_fix": "/workspace/video_project/ai-yotube/05_scripts/_hm_fix.py + _hm_patch.py",
+  "render_script": "/workspace/video_project/ai-yotube/05_scripts/_hm_render_chunks.sh",
+  "chunk_check": "/workspace/video_project/ai-yotube/05_scripts/_hm_chunks.py (122 chunks, max 3 words, no lone-word chunks; 2 flags: '98262.' hash value and 'by 16,' divisor, no unit)",
+  "scene_source": "/workspace/video_project/ai-yotube/04_projects/remotion-studio/src/videos/hash-map/",
+  "duration_s": 99.6,
+  "frames": 2986,
+  "fps": 30,
+  "resolution": "1080x1920",
+  "word_count_script": 310,
+  "caption_words": 88,
+  "caption_words_note": "88 words incl. 10 hashtags (plus 2 emoji)",
+  "caption_hashtags": 10,
+  "cover": "/workspace/video_project/out/ig_reel_2026-12-08_cover.png",
+  "cover_wording": "How a hash map works · 1 million · KEYS, FOUND IN · 1 step · HASH MAP · 16 BUCKETS · NO SEARCH (identical to hook frame)",
+  "caption": "/workspace/video_project/out/ig_reel_2026-12-08_caption.txt",
+  "contact_sheet": "/workspace/video_project/out/ig_reel_2026-12-08_contact.png",
+  "built_at": "2026-12-07 PKT",
+  "status": "built for review: not posted, no APPROVE.json",
+  "sha256": "f90b0aa12aea41b4dd694c4f11632ce29c861a2f04bb59bcdad246170064598d",
+  "loudness": {
+    "integrated_lufs": -14.0,
+    "true_peak_dbtp": -1.8,
+    "finalize": "finalize_video.py --tp=-2.0, check_loudness.py PASS"
+  },
+  "render": "one chunked render (6 x <=500-frame muted chunks + one WAV, concurrency 3, timeout 240 s), muxed, then finalize. No extra render passes.",
+  "self_check": "tsc: no errors in new files (only pre-existing consistent-hashing-long TS6133). Stills: 27 pre-render + 5 after fixes, no overlaps/safe-zone issues. Rendered-frame karaoke check: every number token ('1 million','16 buckets','98262','16','bucket 6' x3,'1 step','75% full','32 buckets') shows number+unit together on its first frame. End card Save/Share/Follow + handle at ~72% height (above bottom 20%).",
+  "known_issues": "Frame 0: top bar/INTERVIEW PREP badge fade in over the first frames and the first caption word pops in dim (ReelShell default, same as Dec 6/7). Karaoke shows the first word of a chunk alone for ~0.2-0.4 s (e.g. 'to' before 'bucket 6'; template behaviour). '75% full' caption + board chip pop when 'full' starts (~0.9 s after '75 percent' begins) so the number never shows without its unit. Step 2 shows '6' at 'remainder', ~0.3 s before 'six' is spoken. '98262' is voiced digit by digit. 'When the map gets 75% full it doubles' simplifies Java's rule (rehash when entries exceed 0.75 x capacity, i.e. the 13th key). Edge-case keys (dog, owl, fox, bee) in bucket 6 are a hypothetical 'what if' (labelled IF ALL KEYS)."
+}

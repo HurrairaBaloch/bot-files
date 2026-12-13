@@ -1,0 +1,23 @@
+{
+  "approved": true,
+  "decision": "APPROVED | REVISE | BLOCK",
+  "reviewer": "tech expert",
+  "file": "/workspace/stick-channel/shortNN/final/mindstick_shortNN_<slug>.mp4",
+  "sha256": "<64-char hex sha256>",
+  "score": 88,
+  "title": "<Title> #shorts",
+  "post_window": "YYYY-MM-DD 12:00 PKT",
+  "reviewed_at": "YYYY-MM-DDTHH:MM:SS+05:00",
+  "qc": {
+    "duration_s": 26.0,
+    "lufs": -14.0,
+    "true_peak_dbtp": -1.8,
+    "black": "none",
+    "frame0_hook": "pass",
+    "figure_white_no_yellow": "pass",
+    "lower_third_used": "pass"
+  },
+  "nits_next_time": [
+    "<optional nit>"
+  ]
+}

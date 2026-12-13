@@ -1,0 +1,5 @@
+[{"formula":"negative_contrast","text":"Your table has 5 users, yet your count query says 3. Where did 2 go?"},
+ {"formula":"outcome_preview","text":"Watch your user count drop from 5 to 3 when you change one word. Why?"},
+ {"formula":"specific_problem","text":"Your count of emails says 3, but you have 5 users. Why?"},
+ {"formula":"curiosity_gap","text":"You counted your users twice in SQL and got two different numbers. Which is right?"},
+ {"formula":"stakes_address","text":"Your signup report just lost 2 users to one count query. Why?"}]

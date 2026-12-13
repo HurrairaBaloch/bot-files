@@ -1,0 +1,8 @@
+Your AI agent forgets everything after every chat. This trending open-source repo fixes that.
+Between sessions, the agent starts from zero. No users, no lessons, no context.
+The repo is vectorize-io slash hindsight. The repo says: agent memory that learns, not just chat history.
+It plugs into your agent loop with three calls. Retain stores. Recall searches. Reflect reasons.
+Here's the Python from the README. Retain Alice works at Google. Recall what does Alice do.
+The repo says MIT license. Over thirty nine thousand GitHub stars. Trending today — four thousand new stars.
+Agents that remember across sessions. Retain. Recall. Reflect.
+Send this to a friend building AI agents. Follow bytecodemedia.

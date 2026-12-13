@@ -1,0 +1,7 @@
+How does your phone pay from 4 cm without showing the shop your card number?
+
+Four steps: a tiny NFC radio that works within about 4 cm, a token instead of your card number, a new one-time code on every tap, and your bank checks it and says yes. Save this for your next interview.
+
+Edge case: a thief stands close to you in a crowd with a reader. Can they charge your card? Comment your answer.
+
+#bytecodemedia #taptopay #contactless #nfc #howitworks #tech #cybersecurity #fintech #techexplained #learntech

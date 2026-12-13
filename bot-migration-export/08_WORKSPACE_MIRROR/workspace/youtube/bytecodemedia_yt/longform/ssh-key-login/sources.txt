@@ -1,0 +1,10 @@
+RFC 4252, SSH Authentication Protocol (publickey method section 7, password method section 8): https://www.rfc-editor.org/rfc/rfc4252
+RFC 4253, SSH Transport Layer Protocol (identification string 4.2, key exchange output 7.2, Diffie-Hellman exchange hash 8): https://www.rfc-editor.org/rfc/rfc4253
+RFC 8709, Ed25519 and Ed448 public key algorithms for SSH: https://www.rfc-editor.org/rfc/rfc8709
+OpenSSH ssh-keygen(1): https://man.openbsd.org/ssh-keygen.1
+OpenSSH sshd(8), AUTHORIZED_KEYS FILE FORMAT and FILES: https://man.openbsd.org/sshd.8
+OpenSSH ssh(1), host keys and known_hosts: https://man.openbsd.org/ssh.1
+OpenSSH ssh-agent(1): https://man.openbsd.org/ssh-agent.1
+OpenSSH ssh-add(1), -t life: https://man.openbsd.org/ssh-add.1
+OpenSSH ssh_config(5), ForwardAgent and ObscureKeystrokeTiming: https://man.openbsd.org/ssh_config.5
+ssh-copy-id(1): https://man7.org/linux/man-pages/man1/ssh-copy-id.1.html

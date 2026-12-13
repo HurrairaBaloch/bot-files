@@ -1,0 +1,9 @@
+Last time we said an agent is an LLM plus tools plus a goal. But how do those tools actually plug in?
+MCP — here's how it works.
+You'll see the standard that lets agents talk to tools and data sources.
+MCP is the Model Context Protocol — think USB-C for AI tools.
+Your host app talks through an MCP client to an MCP server.
+The server exposes tools, resources, or prompts.
+Host asks — server runs a tool — result comes back into the model context.
+Write one MCP server — many agents can use it the same way.
+Follow Bytecodemedia for Agentic Part 3.

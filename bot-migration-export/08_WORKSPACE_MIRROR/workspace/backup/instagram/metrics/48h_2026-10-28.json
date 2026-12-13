@@ -1,0 +1,26 @@
+{
+ "reviewed_at": "2026-10-30 11:50 PKT",
+ "source": "FB: Meta Business Suite Insights > Content table only (rows matched by caption + date). IG: Reels grid view counts only. No Reel played or opened.",
+ "watch_time_unit": "table value inferred as ms (watch_time/views matches avg play column)",
+ "fb_median_views_last6_oct23_28": 56.0,
+ "fb_median_3s_hold_prev": 0.146,
+ "ig_median_grid_views_recent10": 129.5,
+ "reels": [
+  {"platform":"facebook","slot":"fb_10:30","date":"2026-10-28","slug":"neon-5-ways-devs-use-ai","url":"https://www.facebook.com/reel/122129742591472126",
+   "views":47,"reach":46,"viewers":47,"views_3s":8,"hold_3s":0.170,"watch_time_ms":78649,"avg_watch_s":1.67,"avg_play_time_table_s":2,
+   "views_15s":null,"views_1min":null,"completion":null,"interactions":0,"comments":0,"shares":0,"saves":0,"sends":0,"follows":0,"vs_median_views":0.84,
+   "note":"15s/1-min views no longer available per Meta. Flat since ~25h (47). Lowest FB avg watch of recent Reels: hook was a side regex gotcha, title '5 ways devs use AI' only appeared at frame-0 bottom."},
+  {"platform":"instagram","slot":"ig_10:00","date":"2026-10-28","slug":"neon-linux-folders-plain-english","url":"https://www.instagram.com/bytecodemedia/reel/DfBoZFypsXb/",
+   "views":461,"completion":null,"sends":null,"saves":null,"avg_watch_s":null,"hold_3s":null,"skip_rate":null,"vs_median_views":3.56,
+   "note":"Grid count only (448 at ~26h). Best IG Reel in recent 14."}
+ ],
+ "context": {
+  "fb_2026-10-29_skills_hired_faster_~25h":{"views":21,"reach":20,"viewers":20,"views_3s":4,"hold_3s":0.19,"watch_time_ms":60952,"avg_watch_s":2.9,"interactions":0},
+  "fb_2026-10-30_junior_~1h":{"views":0},
+  "ig_2026-10-29_languages_easiest_hardest_DfENMALhMKA_~26h":111,
+  "ig_2026-10-30_DfGx_psBOQi_~2h":75,
+  "fb_trend":"Oct 24-29 FB views 82, 63, 202, 40, 47, 21; zero shares/comments on every row; only Tabs vs spaces (broad debate) broke out."
+ },
+ "diagnosis": "FB 5 ways devs use AI: 0.84x median views, 17% 3s hold (above 14.6% median) but 1.67s avg watch, worst recent. People held the regex hook then left: the hook was a side code gotcha that didn't preview the promised list, so once it resolved there was no reason to stay. IG Linux folders confirmed as a breakout at 461 (3.56x), the tour format. FB distribution is weak across topics; only broad everyone-has-a-side debates (Tabs vs spaces 202) travel.",
+ "fix": "MASTER override 2026-10-30: for list/Top-N/tour Reels the hook and frame 0 must preview the list itself (e.g. 'Item 1 of 5' visible, counter chip on screen the whole time), not a standalone gotcha; the side example can sit inside item 1. Keep FB topics as broad debates/tours. Suggestion for Waqas: re-post the IG Linux folders winner to FB on a future day (needs his OK, platforms normally get different videos)."
+}

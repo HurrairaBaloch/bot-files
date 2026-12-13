@@ -1,0 +1,10 @@
+{
+ "pass": true,
+ "top_min_y": 337,
+ "bottom_max_y": 1596,
+ "worst_bottom_t": 0.1,
+ "worst_top_t": 1.1,
+ "frames": 466,
+ "thr": 14,
+ "grab": "/workspace/instagram/reels/remotion-fastest-growing-tech-jobs/out/caption_box_grab.png"
+}

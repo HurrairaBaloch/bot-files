@@ -1,0 +1,25 @@
+{
+  "id": "load-balancer",
+  "title": "How a Load Balancer Works",
+  "category": "HOW IT WORKS",
+  "short": "LOAD BALANCER",
+  "theme": "lime",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "gap_s": 0.25,
+  "scenes": [
+    { "id": "hook", "text": "Interviewer asked how *4 servers* share *1 million requests*." },
+    { "id": "problem", "text": "One server can only answer so many requests at a time. Now it gets *1 million requests*. It gets *slow*, then it *crashes*, and users see *errors*." },
+    { "id": "question", "text": "So how do *4 servers* split the work, *250,000* each? Let's build it." },
+    { "id": "step1", "text": "Step one. Think of a *supermarket*. With one *cashier*, the line is long. Open *4 lanes*, and a helper at the door sends each shopper to a free lane. A *load balancer* is that helper, for *requests*." },
+    { "id": "step2", "text": "Step two. Users only know *one address*. The load balancer sits at that address. Every request reaches it *first*. Then it *forwards* the request to a server behind it. Users never see the *servers*." },
+    { "id": "step3", "text": "Step three. How does it pick a server? The simplest way is *round robin*. It takes turns. Server one, then two, then three, then four, then back to one. Each server gets *250,000 requests*. Another way is *least connections*. It picks the server with the *fewest* open requests." },
+    { "id": "twist", "text": "But wait. What if one server *crashes*? Round robin still sends it every *fourth* request. *One in four* requests *fail*." },
+    { "id": "step4", "text": "Step four. *Health checks*. Every few *seconds*, the load balancer checks each server. If one stops *answering*, it is taken *out*. The *3 servers* left share the load. When it is healthy again, it goes *back in*. And that's how *4 servers* share *1 million requests*." },
+    { "id": "save", "text": "*Save* this for your next *interview*." },
+    { "id": "recap", "text": "So, a load balancer is the *helper* at the door, it sits at *one address*, it *picks* a server with round robin or least connections, and *health checks* take broken servers out. Four steps, and that's a load balancer." },
+    { "id": "edge", "text": "Now the edge case. What if a user's *login* lives only on *server 2*? *Comment* how you'd fix it." },
+    { "id": "cta", "text": "Could you explain a *load balancer* in an interview? *Comment* below, and *follow* for more." }
+  ]
+}

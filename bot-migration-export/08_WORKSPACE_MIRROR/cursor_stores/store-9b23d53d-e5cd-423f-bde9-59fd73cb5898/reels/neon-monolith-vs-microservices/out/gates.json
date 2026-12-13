@@ -1,0 +1,34 @@
+{
+ "duration_35_55": {
+  "pass": true,
+  "info": "49.2s"
+ },
+ "first_frame_check": {
+  "pass": true,
+  "info": "tech=['microservices', 'monolith'] broken_output='monolith window: reports: CRASH -> checkout: DOWN, login: DOWN (microservices window: checkout: OK, login: OK)' lit=16.7% (manifest+pixels; no OCR on box)"
+ },
+ "tech_spelling": {
+  "pass": true,
+  "info": "clean"
+ },
+ "empty_frame_check": {
+  "pass": true,
+  "info": "samples=98 min_lit=2.05% empty_at=[]"
+ },
+ "early_payoff_6s": {
+  "pass": true,
+  "info": "payoff 'ALL DOWN! tile shakes red under the monolith window; STILL UP pops green at 2.2s' at 1.5s"
+ },
+ "spoken_hook_problem_first": {
+  "pass": true,
+  "info": "first spoken sentence='One crash in reports took checkout down too.' words=8 title_only=False (title goes on the tile; speak the broken result first, <=10 words)"
+ },
+ "viral_ok": {
+  "pass": true,
+  "info": "viral_checks.check_caption: clean (5 pool hashtags, 1 CTA, caps/hype ok)"
+ },
+ "qa_pass": {
+  "pass": true,
+  "info": "-14.5 LUFS, TP -1.7 dBFS, freezes>=2s=0, black>=0.5s=0"
+ }
+}

@@ -1,0 +1,16 @@
+0:00 Add one server, lose 80% of your cache
+0:20 What is a cache?
+0:52 Hash + mod N: the usual way
+1:22 Why adding a server breaks it
+1:36 80% of keys move (1 million key test)
+2:06 Why your database gets flooded
+2:22 Consistent hashing: the hash ring
+2:47 The one rule: walk clockwise
+2:58 Add a server: only 1 in 5 keys move
+3:25 The catch: uneven load
+3:38 The fix: virtual nodes
+4:08 Copies on the ring
+4:22 Is it fast? Binary search
+4:33 Used in Dynamo, Cassandra and NGINX
+5:06 Jump consistent hash (Google, 2014)
+5:22 Recap

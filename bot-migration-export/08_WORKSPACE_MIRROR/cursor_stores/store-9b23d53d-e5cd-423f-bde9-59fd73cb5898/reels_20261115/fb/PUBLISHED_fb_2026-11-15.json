@@ -1,0 +1,16 @@
+{
+  "platform": "facebook",
+  "slot": "fb_10:30",
+  "date": "2026-11-15",
+  "video": "/workspace/video_project/out/fb_reel_2026-11-15.mp4",
+  "sha256": "c3ebf6f467eb5820249938cc6bdd412c813de1207b607bbe0ecba279bf28cce2",
+  "topic": "speculative-decoding",
+  "url": "https://www.facebook.com/reel/1323881303153197/",
+  "cover": "/workspace/video_project/out/fb_reel_2026-11-15_cover.png",
+  "caption_verified": true,
+  "ig_share": false,
+  "crop": "9:16",
+  "published_at": "2026-11-15 10:30:01 PKT",
+  "store": "/cursor/stores/store-9b23d53d-e5cd-423f-bde9-59fd73cb5898/reels_20261115/fb/",
+  "score": 87
+}

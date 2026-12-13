@@ -1,0 +1,45 @@
+{
+  "video": "/workspace/instagram/reels/proto-neon-js-float-0-1-plus-0-2/out_v3/reel.mp4",
+  "duration_sec": 50.13,
+  "audio_checks_on": "/workspace/instagram/reels/proto-neon-js-float-0-1-plus-0-2/out_v3/reel.mp4",
+  "checks": {
+    "speech_onset": {
+      "value": 0.0,
+      "limit": 0.2,
+      "pass": true
+    },
+    "frame0_content": {
+      "value": 47.3,
+      "limit": ">= 8 luma std",
+      "pass": true
+    },
+    "motion_first_1s": {
+      "value": 9.78,
+      "limit": ">= 1.2",
+      "pass": true
+    },
+    "max_static_gap": {
+      "value": 2.8,
+      "starts_at": 11.0,
+      "limit": 3.0,
+      "pass": true
+    },
+    "dead_air": {
+      "value": 0.0,
+      "at": null,
+      "limit": 0.8,
+      "pass": true
+    },
+    "tail_silence": {
+      "value": 0.0,
+      "limit": 0.8,
+      "pass": true
+    },
+    "rec_limit": {
+      "value": 50.13,
+      "limit": "< 180",
+      "pass": true
+    }
+  },
+  "pass": true
+}

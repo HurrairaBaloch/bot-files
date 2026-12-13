@@ -1,0 +1,859 @@
+1
+00:00:00,150 --> 00:00:02,350
+What happens when you type a URL and
+
+2
+00:00:02,390 --> 00:00:03,090
+press enter?
+
+3
+00:00:03,570 --> 00:00:05,230
+It's one of the most asked web interview
+
+4
+00:00:05,270 --> 00:00:07,770
+questions, and most answers skip half the
+
+5
+00:00:07,810 --> 00:00:08,310
+journey.
+
+6
+00:00:08,870 --> 00:00:11,630
+Here's the full answer: nine stops, in order,
+
+7
+00:00:11,670 --> 00:00:13,310
+in well under one second.
+
+8
+00:00:13,690 --> 00:00:15,570
+By the end, you'll answer it like a
+
+9
+00:00:15,610 --> 00:00:16,530
+senior engineer.
+
+10
+00:00:17,030 --> 00:00:19,330
+First, the answer that fails interviews.
+
+11
+00:00:19,870 --> 00:00:22,070
+The browser sends a request to the server,
+
+12
+00:00:22,110 --> 00:00:24,050
+and the server sends back the page.
+
+13
+00:00:24,470 --> 00:00:25,410
+That's not wrong.
+
+14
+00:00:25,870 --> 00:00:27,230
+It's just way too thin.
+
+15
+00:00:27,730 --> 00:00:29,270
+Interviewers want the steps in between,
+
+16
+00:00:29,310 --> 00:00:30,850
+and why each one exists.
+
+17
+00:00:31,370 --> 00:00:32,750
+Think of it like sending a letter to
+
+18
+00:00:32,790 --> 00:00:34,690
+a friend whose address you don't know yet.
+
+19
+00:00:35,130 --> 00:00:36,410
+First you look up the address.
+
+20
+00:00:36,750 --> 00:00:38,610
+Then you call ahead to check they're home.
+
+21
+00:00:38,850 --> 00:00:40,530
+Then you agree on a secret code, so
+
+22
+00:00:40,570 --> 00:00:42,050
+nobody else can read it.
+
+23
+00:00:42,290 --> 00:00:43,950
+Then you send the letter, they write back,
+
+24
+00:00:43,990 --> 00:00:44,970
+and you open it.
+
+25
+00:00:45,010 --> 00:00:50,450
+That's DNS, TCP, TLS, HTTP, and rendering.
+
+26
+00:00:50,650 --> 00:00:51,100
+Stop one.
+
+27
+00:00:50,650 --> 00:00:53,290
+The browser reads what you typed.
+
+28
+00:00:53,670 --> 00:00:55,330
+Is it a web address, or a search?
+
+29
+00:00:55,810 --> 00:00:57,670
+If it's an address, the browser splits it
+
+30
+00:00:57,710 --> 00:01:00,850
+into parts: the scheme, like https, the
+
+31
+00:01:00,890 --> 00:01:03,390
+host name, like example dot com, and the
+
+32
+00:01:03,430 --> 00:01:05,090
+path, like slash login.
+
+33
+00:01:05,550 --> 00:01:07,330
+It also checks whether it already has a
+
+34
+00:01:07,370 --> 00:01:09,390
+saved copy of this page that it's allowed
+
+35
+00:01:09,430 --> 00:01:10,170
+to reuse.
+
+36
+00:01:10,570 --> 00:01:12,330
+If it does, it can skip the network
+
+37
+00:01:12,370 --> 00:01:13,010
+completely.
+
+38
+00:01:13,470 --> 00:01:14,230
+Stop two.
+
+39
+00:01:14,550 --> 00:01:16,550
+The browser needs an IP address, because
+
+40
+00:01:16,590 --> 00:01:18,790
+computers find each other by numbers, not
+
+41
+00:01:18,830 --> 00:01:19,490
+names.
+
+42
+00:01:19,930 --> 00:01:21,130
+Names are for humans.
+
+43
+00:01:21,270 --> 00:01:24,030
+So it checks its caches first: the browser's
+
+44
+00:01:24,070 --> 00:01:26,590
+own DNS cache, then the operating system's
+
+45
+00:01:26,630 --> 00:01:29,110
+cache, which also reads the hosts file.
+
+46
+00:01:29,650 --> 00:01:31,730
+A cache hit takes almost no time.
+
+47
+00:01:32,150 --> 00:01:33,490
+A miss means we have to go and
+
+48
+00:01:33,530 --> 00:01:34,050
+ask.
+
+49
+00:01:34,410 --> 00:01:36,530
+Stop three, the DNS resolver.
+
+50
+00:01:36,890 --> 00:01:39,090
+It's usually run by your internet provider,
+
+51
+00:01:39,110 --> 00:01:41,370
+or a public one, like Cloudflare's one dot
+
+52
+00:01:41,410 --> 00:01:42,930
+one dot one dot one.
+
+53
+00:01:43,210 --> 00:01:45,090
+If it doesn't have the answer cached, it
+
+54
+00:01:45,130 --> 00:01:45,970
+walks the tree.
+
+55
+00:01:46,410 --> 00:01:48,810
+It asks a root server, which says: ask
+
+56
+00:01:48,850 --> 00:01:50,150
+the dot com servers.
+
+57
+00:01:50,630 --> 00:01:53,390
+The dot com servers say: ask example dot
+
+58
+00:01:53,430 --> 00:01:54,930
+com's own name servers.
+
+59
+00:01:55,250 --> 00:01:57,670
+And those finally return the IP address.
+
+60
+00:01:58,100 --> 00:02:00,540
+The answer comes with a TTL, a time
+
+61
+00:02:00,580 --> 00:02:03,020
+to live, so the resolver and your device
+
+62
+00:02:03,060 --> 00:02:04,600
+can cache it for a while.
+
+63
+00:02:05,160 --> 00:02:07,080
+That's why your next visit skips all of
+
+64
+00:02:07,120 --> 00:02:07,560
+this.
+
+65
+00:02:08,000 --> 00:02:09,800
+Think of it like asking for directions:
+
+66
+00:02:10,240 --> 00:02:12,660
+the root knows which country, dot com knows
+
+67
+00:02:12,700 --> 00:02:14,920
+the city, and the name server knows the
+
+68
+00:02:14,960 --> 00:02:15,820
+exact house.
+
+69
+00:02:16,240 --> 00:02:16,960
+Quick check.
+
+70
+00:02:17,100 --> 00:02:18,380
+Pause and answer this.
+
+71
+00:02:18,660 --> 00:02:21,240
+Which comes first, the TCP handshake or
+
+72
+00:02:21,280 --> 00:02:22,440
+the TLS handshake?
+
+73
+00:02:22,480 --> 00:02:23,060
+...
+
+74
+00:02:23,100 --> 00:02:24,100
+It's TCP.
+
+75
+00:02:24,620 --> 00:02:26,320
+You need a connection before you can secure
+
+76
+00:02:26,360 --> 00:02:26,800
+it.
+
+77
+00:02:27,030 --> 00:02:29,050
+Stop four, the TCP handshake.
+
+78
+00:02:29,550 --> 00:02:31,430
+Now the browser knows the IP, so it
+
+79
+00:02:31,470 --> 00:02:33,410
+opens a connection to the server, on port
+
+80
+00:02:33,450 --> 00:02:35,210
+four four three for https.
+
+81
+00:02:36,090 --> 00:02:37,370
+It takes three messages.
+
+82
+00:02:38,110 --> 00:02:39,590
+SYN: hey, can we talk?
+
+83
+00:02:39,950 --> 00:02:41,650
+SYN ACK: yes, I hear you.
+
+84
+00:02:41,970 --> 00:02:43,450
+ACK: great, let's go.
+
+85
+00:02:43,750 --> 00:02:45,690
+That costs one full round trip before any
+
+86
+00:02:45,730 --> 00:02:46,590
+page data moves.
+
+87
+00:02:46,630 --> 00:02:49,290
+If the server is fifty milliseconds away,
+
+88
+00:02:49,410 --> 00:02:50,850
+that's fifty milliseconds gone.
+
+89
+00:02:51,210 --> 00:02:51,990
+Why bother?
+
+90
+00:02:52,330 --> 00:02:54,950
+TCP promises that your data arrives complete
+
+91
+00:02:54,990 --> 00:02:57,590
+and in order, and anything lost gets sent
+
+92
+00:02:57,630 --> 00:02:58,110
+again.
+
+93
+00:02:58,610 --> 00:03:00,110
+It's like a phone call where you both
+
+94
+00:03:00,150 --> 00:03:02,870
+say hello before talking, instead of shouting
+
+95
+00:03:02,910 --> 00:03:05,050
+a message and hoping someone heard.
+
+96
+00:03:05,430 --> 00:03:07,530
+Stop five, the TLS handshake.
+
+97
+00:03:07,930 --> 00:03:09,710
+This is the S in https.
+
+98
+00:03:10,390 --> 00:03:12,670
+The browser says hello and lists the encryption
+
+99
+00:03:12,710 --> 00:03:13,570
+it supports.
+
+100
+00:03:14,090 --> 00:03:16,210
+The server replies with its choice and its
+
+101
+00:03:16,250 --> 00:03:16,510
+certificate.
+
+102
+00:03:17,250 --> 00:03:19,390
+That certificate proves the site really
+
+103
+00:03:19,430 --> 00:03:21,970
+is example dot com, because it's signed
+
+104
+00:03:22,010 --> 00:03:24,370
+by a certificate authority your device already
+
+105
+00:03:24,410 --> 00:03:25,010
+trusts.
+
+106
+00:03:25,530 --> 00:03:28,050
+Then both sides create the same secret keys,
+
+107
+00:03:28,090 --> 00:03:30,210
+without ever sending those keys over the
+
+108
+00:03:30,250 --> 00:03:30,730
+network.
+
+109
+00:03:31,140 --> 00:03:34,180
+With TLS one point three, the modern version,
+
+110
+00:03:34,260 --> 00:03:36,120
+this takes just one round trip.
+
+111
+00:03:36,520 --> 00:03:39,320
+The older TLS one point two needed two.
+
+112
+00:03:39,740 --> 00:03:42,100
+Think of it as checking someone's ID, then
+
+113
+00:03:42,140 --> 00:03:44,580
+agreeing on a secret language only you two
+
+114
+00:03:44,620 --> 00:03:44,880
+speak.
+
+115
+00:03:44,920 --> 00:03:47,860
+Anyone listening on the coffee shop wifi
+
+116
+00:03:47,900 --> 00:03:49,220
+just hears noise.
+
+117
+00:03:49,740 --> 00:03:50,680
+Look at the timer.
+
+118
+00:03:51,100 --> 00:03:52,760
+About a hundred and eighty milliseconds,
+
+119
+00:03:53,120 --> 00:03:55,060
+and we still haven't asked for the page.
+
+120
+00:03:55,540 --> 00:03:57,860
+That's why fast websites fight over every
+
+121
+00:03:57,900 --> 00:03:59,080
+single round trip.
+
+122
+00:03:59,420 --> 00:04:01,720
+Stop six, the HTTP request.
+
+123
+00:04:02,360 --> 00:04:04,580
+Finally, the browser asks for the page.
+
+124
+00:04:05,000 --> 00:04:07,400
+It sends a method, like GET, the path,
+
+125
+00:04:07,720 --> 00:04:10,160
+slash login, and headers: the host name,
+
+126
+00:04:10,200 --> 00:04:12,060
+the formats it accepts, and any cookies
+
+127
+00:04:12,100 --> 00:04:13,340
+it has for this site.
+
+128
+00:04:14,100 --> 00:04:15,460
+Cookies are how the server knows you're
+
+129
+00:04:15,500 --> 00:04:16,580
+already logged in.
+
+130
+00:04:16,860 --> 00:04:18,640
+Stop seven, the server side.
+
+131
+00:04:19,040 --> 00:04:20,900
+Big sites don't run on one server.
+
+132
+00:04:21,200 --> 00:04:24,620
+Your request often hits a CDN first: a
+
+133
+00:04:24,660 --> 00:04:26,060
+server near you that might answer straight
+
+134
+00:04:26,100 --> 00:04:27,060
+from its cache.
+
+135
+00:04:27,500 --> 00:04:30,120
+If not, it reaches a load balancer, which
+
+136
+00:04:30,160 --> 00:04:32,160
+picks one healthy server out of many.
+
+137
+00:04:32,700 --> 00:04:35,160
+That app server runs the code, maybe reads
+
+138
+00:04:35,200 --> 00:04:37,540
+a cache or a database, and builds the
+
+139
+00:04:37,580 --> 00:04:38,140
+response.
+
+140
+00:04:38,650 --> 00:04:40,570
+A load balancer is like the host at
+
+141
+00:04:40,610 --> 00:04:41,829
+a busy restaurant.
+
+142
+00:04:41,869 --> 00:04:43,050
+You don't pick your waiter.
+
+143
+00:04:43,430 --> 00:04:45,650
+The host sends you to whoever's free, so
+
+144
+00:04:45,690 --> 00:04:47,530
+no single waiter gets crushed.
+
+145
+00:04:48,070 --> 00:04:49,710
+I go deeper on this in my system
+
+146
+00:04:49,750 --> 00:04:51,850
+design video, linked at the end.
+
+147
+00:04:52,180 --> 00:04:53,620
+Stop eight, the response.
+
+148
+00:04:54,160 --> 00:04:56,880
+The server sends back a status code, headers,
+
+149
+00:04:57,040 --> 00:04:57,760
+and the body.
+
+150
+00:04:58,200 --> 00:04:59,172
+Two hundred means OK.
+
+151
+00:04:59,212 --> 00:05:02,160
+Three oh one means the page moved, so
+
+152
+00:05:02,200 --> 00:05:04,040
+the browser follows the new address.
+
+153
+00:05:04,660 --> 00:05:06,805
+Four oh four means not found, and five
+
+154
+00:05:06,845 --> 00:05:08,600
+hundred means the server broke.
+
+155
+00:05:09,120 --> 00:05:11,060
+Headers like cache control tell the browser
+
+156
+00:05:11,100 --> 00:05:12,680
+how long it can keep a copy.
+
+157
+00:05:13,120 --> 00:05:14,820
+Stop nine, rendering.
+
+158
+00:05:15,160 --> 00:05:17,720
+The browser reads the HTML and builds the
+
+159
+00:05:17,760 --> 00:05:20,180
+DOM, a tree of every element on the
+
+160
+00:05:20,220 --> 00:05:20,760
+page.
+
+161
+00:05:21,160 --> 00:05:24,040
+It reads the CSS and builds the CSSOM,
+
+162
+00:05:24,120 --> 00:05:24,700
+the styles.
+
+163
+00:05:25,280 --> 00:05:27,560
+It combines them, works out where everything
+
+164
+00:05:27,600 --> 00:05:30,280
+goes, which is called layout, and then paints
+
+165
+00:05:30,320 --> 00:05:31,680
+the pixels on your screen.
+
+166
+00:05:32,040 --> 00:05:33,900
+While it parses, the browser finds more
+
+167
+00:05:33,940 --> 00:05:37,240
+things to fetch: CSS files, scripts, and
+
+168
+00:05:37,280 --> 00:05:37,860
+images.
+
+169
+00:05:38,380 --> 00:05:40,780
+It reuses the open connection for those,
+
+170
+00:05:40,820 --> 00:05:42,380
+so it skips the handshakes.
+
+171
+00:05:42,720 --> 00:05:45,100
+And a normal script tag, without async or
+
+172
+00:05:45,140 --> 00:05:47,660
+defer, pauses parsing until it downloads
+
+173
+00:05:47,700 --> 00:05:47,960
+and runs.
+
+174
+00:05:48,000 --> 00:05:51,240
+That's a classic reason pages feel slow.
+
+175
+00:05:51,600 --> 00:05:54,020
+Here's a bonus that impresses interviewers.
+
+176
+00:05:54,300 --> 00:05:57,560
+With HTTP three, the browser uses QUIC,
+
+177
+00:05:57,680 --> 00:06:00,400
+which runs over UDP, and does the connection
+
+178
+00:06:00,440 --> 00:06:02,540
+and the encryption handshake together.
+
+179
+00:06:03,060 --> 00:06:04,900
+One round trip instead of two.
+
+180
+00:06:05,240 --> 00:06:07,140
+On a repeat visit, it can even send
+
+181
+00:06:07,180 --> 00:06:08,320
+data right away.
+
+182
+00:06:08,710 --> 00:06:10,070
+So, the interview moment.
+
+183
+00:06:10,370 --> 00:06:12,910
+The wrong answer: the browser sends a request,
+
+184
+00:06:12,950 --> 00:06:14,490
+and gets the page back.
+
+185
+00:06:14,810 --> 00:06:17,890
+The right answer names every stop: URL and
+
+186
+00:06:17,930 --> 00:06:22,510
+cache, DNS, TCP, TLS, the HTTP request,
+
+187
+00:06:22,670 --> 00:06:24,710
+the server, the response, and rendering.
+
+188
+00:06:25,490 --> 00:06:27,610
+Same question, completely different impression.
+
+189
+00:06:28,090 --> 00:06:29,470
+Here it is in one breath.
+
+190
+00:06:29,770 --> 00:06:32,090
+The browser parses the URL and checks its
+
+191
+00:06:32,130 --> 00:06:32,710
+cache.
+
+192
+00:06:33,430 --> 00:06:35,510
+DNS turns the name into an IP address.
+
+193
+00:06:36,070 --> 00:06:37,390
+TCP opens a connection.
+
+194
+00:06:38,130 --> 00:06:40,470
+TLS proves who the server is, and encrypts
+
+195
+00:06:40,510 --> 00:06:41,090
+everything.
+
+196
+00:06:41,570 --> 00:06:44,070
+The browser sends an HTTP request.
+
+197
+00:06:44,570 --> 00:06:47,010
+A CDN or load balancer routes it to
+
+198
+00:06:47,050 --> 00:06:49,330
+a server, which sends back a response.
+
+199
+00:06:49,810 --> 00:06:52,110
+And the browser builds the DOM and paints
+
+200
+00:06:52,150 --> 00:06:52,810
+the page.
+
+201
+00:06:53,230 --> 00:06:54,510
+Three tips to nail it.
+
+202
+00:06:54,890 --> 00:06:56,410
+One, say the steps in order.
+
+203
+00:06:56,750 --> 00:06:59,270
+Two, give one reason for each step, like
+
+204
+00:06:59,310 --> 00:07:02,670
+TCP for reliability, and TLS for trust.
+
+205
+00:07:03,150 --> 00:07:05,650
+Three, finish with a bonus, like caching,
+
+206
+00:07:05,690 --> 00:07:08,010
+CDNs, or HTTP three.
+
+207
+00:07:08,410 --> 00:07:10,250
+That's what makes an answer sound senior.
+
+208
+00:07:10,680 --> 00:07:12,480
+Now you know what really happens in that
+
+209
+00:07:12,520 --> 00:07:13,440
+split second.
+
+210
+00:07:13,960 --> 00:07:16,440
+Comment one word: which stop surprised you
+
+211
+00:07:16,480 --> 00:07:17,040
+most?
+
+212
+00:07:17,380 --> 00:07:19,380
+DNS, TLS, or render?
+
+213
+00:07:19,700 --> 00:07:20,840
+Want the next level?
+
+214
+00:07:21,260 --> 00:07:23,900
+Watch my system design video next, and subscribe
+
+215
+00:07:23,940 --> 00:07:25,920
+for more interview answers like this.

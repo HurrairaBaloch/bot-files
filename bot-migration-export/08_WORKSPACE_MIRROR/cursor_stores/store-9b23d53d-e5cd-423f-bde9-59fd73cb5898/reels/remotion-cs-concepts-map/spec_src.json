@@ -1,0 +1,281 @@
+{
+ "theme": {
+  "bg": "#F6F3FC",
+  "bgGrid": "rgba(80,40,140,0.08)",
+  "card": "#FFFFFF",
+  "ink": "#1A1330",
+  "sub": "#564C6E",
+  "accent": "#7C3AED",
+  "accent2": "#EA580C",
+  "line": "#B7AECB",
+  "bad": "#DC2626",
+  "shadow": "0 10px 30px rgba(26,19,48,0.10), 0 2px 6px rgba(26,19,48,0.06)"
+ },
+ "hook": {
+  "big": [
+   "Instant \u2192 41 s.",
+   "Why?"
+  ],
+  "icon": "Hourglass",
+  "win": {
+   "title": "API \u00b7 GET /search",
+   "lines": [
+    [
+     "ink",
+     "users: 1,000      0.04 s"
+    ],
+    [
+     "bad",
+     "users: 1,000,000  41.2 s"
+    ],
+    [
+     "bad",
+     "for u in users:"
+    ],
+    [
+     "bad",
+     "  for v in users:  # O(n\u00b2)"
+    ]
+   ]
+  },
+  "out": "@Six computer-0.25",
+  "back": "@goes back-0.1",
+  "shake": 1.4
+ },
+ "titles": [
+  [
+   0,
+   "",
+   ""
+  ],
+  [
+   "@Six computer",
+   "6 ideas, ",
+   "one map"
+  ],
+  [
+   "@Big O",
+   "Growth: ",
+   "Big-O"
+  ],
+  [
+   "@Recursion is",
+   "Self-call: ",
+   "Recursion"
+  ],
+  [
+   "@A hash",
+   "One step: ",
+   "Hash table"
+  ],
+  [
+   "@Trees and",
+   "Links: ",
+   "Trees & graphs"
+  ],
+  [
+   "@The stack",
+   "Memory: ",
+   "Stack vs heap"
+  ],
+  [
+   "@Concurrency means",
+   "At once: ",
+   "Concurrency"
+  ],
+  [
+   "@Learn these",
+   "Learn ",
+   "all six"
+  ]
+ ],
+ "cam": [
+  [
+   0,
+   430.0,
+   438.6046511627907,
+   1.1466666666666667
+  ],
+  [
+   "@Six computer",
+   430.0,
+   438.6046511627907,
+   1.1466666666666667
+  ]
+ ],
+ "nodes": [
+  {
+   "label": "",
+   "c": "#B7AECB",
+   "fill": "#EEE9F7",
+   "x": 210.0,
+   "y": 150.0,
+   "w": 420,
+   "h": 300,
+   "at": "@Six computer+0.00"
+  },
+  {
+   "label": "",
+   "c": "#B7AECB",
+   "fill": "#EEE9F7",
+   "x": 650.0,
+   "y": 150.0,
+   "w": 420,
+   "h": 300,
+   "at": "@Six computer+0.12"
+  },
+  {
+   "label": "",
+   "c": "#B7AECB",
+   "fill": "#EEE9F7",
+   "x": 210.0,
+   "y": 470.0,
+   "w": 420,
+   "h": 300,
+   "at": "@Six computer+0.24"
+  },
+  {
+   "label": "",
+   "c": "#B7AECB",
+   "fill": "#EEE9F7",
+   "x": 650.0,
+   "y": 470.0,
+   "w": 420,
+   "h": 300,
+   "at": "@Six computer+0.36"
+  },
+  {
+   "label": "",
+   "c": "#B7AECB",
+   "fill": "#EEE9F7",
+   "x": 210.0,
+   "y": 790.0,
+   "w": 420,
+   "h": 300,
+   "at": "@Six computer+0.48"
+  },
+  {
+   "label": "",
+   "c": "#B7AECB",
+   "fill": "#EEE9F7",
+   "x": 650.0,
+   "y": 790.0,
+   "w": 420,
+   "h": 300,
+   "at": "@Six computer+0.60"
+  },
+  {
+   "label": "Big-O",
+   "sub": "how work grows with data",
+   "icon": "TrendingUp",
+   "c": "#7C3AED",
+   "solid": true,
+   "x": 210.0,
+   "y": 150.0,
+   "w": 420,
+   "h": 300,
+   "at": "@Big O",
+   "on": "@Big O",
+   "off": "@Recursion is"
+  },
+  {
+   "label": "Recursion",
+   "sub": "calls itself, smaller piece",
+   "icon": "Repeat",
+   "c": "#EA580C",
+   "solid": true,
+   "x": 650.0,
+   "y": 150.0,
+   "w": 420,
+   "h": 300,
+   "at": "@Recursion is",
+   "on": "@Recursion is",
+   "off": "@A hash"
+  },
+  {
+   "label": "Hash table",
+   "sub": "find by key in one step",
+   "icon": "KeyRound",
+   "c": "#0284C7",
+   "solid": true,
+   "x": 210.0,
+   "y": 470.0,
+   "w": 420,
+   "h": 300,
+   "at": "@A hash",
+   "on": "@A hash",
+   "off": "@Trees and"
+  },
+  {
+   "label": "Trees & graphs",
+   "sub": "store connections",
+   "icon": "Network",
+   "c": "#059669",
+   "solid": true,
+   "x": 650.0,
+   "y": 470.0,
+   "w": 420,
+   "h": 300,
+   "at": "@Trees and",
+   "on": "@Trees and",
+   "off": "@The stack"
+  },
+  {
+   "label": "Stack vs heap",
+   "sub": "short-lived vs long-lived",
+   "icon": "Layers",
+   "c": "#DB2777",
+   "solid": true,
+   "x": 210.0,
+   "y": 790.0,
+   "w": 420,
+   "h": 300,
+   "at": "@The stack",
+   "on": "@The stack",
+   "off": "@Concurrency means"
+  },
+  {
+   "label": "Concurrency",
+   "sub": "many tasks at once",
+   "icon": "Workflow",
+   "c": "#CA8A04",
+   "solid": true,
+   "x": 650.0,
+   "y": 790.0,
+   "w": 420,
+   "h": 300,
+   "at": "@Concurrency means",
+   "on": "@Concurrency means",
+   "off": "@Learn these"
+  }
+ ],
+ "arrows": [],
+ "nums": [
+  [
+   34.0,
+   34.0
+  ],
+  [
+   474.0,
+   34.0
+  ],
+  [
+   34.0,
+   354.0
+  ],
+  [
+   474.0,
+   354.0
+  ],
+  [
+   34.0,
+   674.0
+  ],
+  [
+   474.0,
+   674.0
+  ]
+ ],
+ "numsAt": "@Six computer+0.2",
+ "fitEnd": false
+}

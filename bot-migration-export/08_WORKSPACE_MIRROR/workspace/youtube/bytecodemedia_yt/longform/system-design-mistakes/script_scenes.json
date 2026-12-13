@@ -1,0 +1,1943 @@
+{
+ "title": "5 System Design Mistakes That Fail Interviews",
+ "topic": "System design",
+ "scenes": [
+  {
+   "chapter": "Why apps go down on launch day",
+   "ig": {
+    "kind": "diagram",
+    "tag": "LAUNCH DAY",
+    "tagcol": "red",
+    "head": "Traffic spike. Then 503.",
+    "grad": "fire",
+    "nodes": [
+     {
+      "id": "u",
+      "icon": "users",
+      "x": 330,
+      "y": 470,
+      "label": "Visitors",
+      "sub": "traffic spike",
+      "col": "cyan",
+      "cue": null,
+      "lab": "below"
+     },
+     {
+      "id": "a",
+      "icon": "server",
+      "x": 900,
+      "y": 470,
+      "label": "App server",
+      "sub": "",
+      "col": "blue",
+      "cue": null,
+      "lab": "below"
+     },
+     {
+      "id": "d",
+      "icon": "db",
+      "x": 1470,
+      "y": 470,
+      "label": "Database",
+      "sub": "Postgres",
+      "col": "amber",
+      "cue": null,
+      "lab": "below"
+     }
+    ],
+    "edges": [
+     {
+      "a": "u",
+      "b": "a",
+      "cue": null,
+      "flow": 2,
+      "col": "cyan",
+      "ramp": [
+       0.3,
+       "down"
+      ],
+      "to": 14
+     },
+     {
+      "a": "a",
+      "b": "d",
+      "cue": null,
+      "flow": 2,
+      "col": "cyan",
+      "ramp": [
+       0.3,
+       "down"
+      ],
+      "to": 16
+     }
+    ],
+    "events": [
+     {
+      "type": "clock",
+      "x": 330,
+      "y": 285,
+      "from": 0.0,
+      "until": "down",
+      "max": 240
+     },
+     {
+      "type": "meter",
+      "node": "d",
+      "label": "DB load",
+      "t0": 0.2,
+      "until": "down"
+     },
+     {
+      "type": "fail",
+      "node": "d",
+      "style": "melt",
+      "cue": "down"
+     },
+     {
+      "type": "callout",
+      "node": "u",
+      "text": "503 Service Unavailable",
+      "col": "red",
+      "cue": "down",
+      "dx": 0,
+      "dy": 230
+     },
+     {
+      "type": "callout",
+      "node": "d",
+      "text": "the real culprit",
+      "col": "red",
+      "cue": "design",
+      "dx": 0,
+      "dy": 235
+     },
+     {
+      "type": "chip",
+      "x": 1470,
+      "y": 250,
+      "text": "MISTAKE 1 OF 5",
+      "col": "amber",
+      "cue": "first"
+     }
+    ]
+   },
+   "narration": "Your app hits the front page, and four minutes later, it's down. No bug. Just one design mistake, and it's the first of five.",
+   "type": "ig"
+  },
+  {
+   "ig": {
+    "kind": "title",
+    "kicker": "SYSTEM DESIGN",
+    "head": "5 mistakes. 5 fixes.",
+    "sub": "Break it on purpose. Watch it fail. Fix it like a senior.",
+    "items": [
+     {
+      "n": 1,
+      "t": "One database",
+      "icon": "db",
+      "col": "amber"
+     },
+     {
+      "n": 2,
+      "t": "Cache stampede",
+      "icon": "cache",
+      "col": "pink"
+     },
+     {
+      "n": 3,
+      "t": "All synchronous",
+      "icon": "clock",
+      "col": "violet"
+     },
+     {
+      "n": 4,
+      "t": "Unsafe retries",
+      "icon": "card",
+      "col": "red",
+      "cue": "four"
+     },
+     {
+      "n": 5,
+      "t": "Single point of failure",
+      "icon": "bell",
+      "col": "teal"
+     }
+    ],
+    "hot": {
+     "n": 4,
+     "cue": "four",
+     "text": "costs real money"
+    }
+   },
+   "narration": "In this video, we break five common designs on purpose, watch each one fail, then fix it the way a system design interviewer wants to hear. Number four costs real money.",
+   "type": "ig"
+  },
+  {
+   "chapter": "Mistake 1: One database for everything",
+   "ig": {
+    "kind": "card",
+    "n": 1,
+    "head": "One database doing every job",
+    "sub": "reads, writes, sessions, reports: all on one box",
+    "icon": "db",
+    "col": "amber"
+   },
+   "narration": "Mistake one. One database doing every single job.",
+   "type": "ig"
+  },
+  {
+   "ig": {
+    "kind": "diagram",
+    "state": "bad",
+    "tag": "MISTAKE 1 · THE WRONG WAY",
+    "head": "Every request hits one database",
+    "nodes": [
+     {
+      "id": "u",
+      "icon": "users",
+      "x": 190,
+      "y": 460,
+      "label": "Visitors",
+      "sub": "",
+      "col": "cyan",
+      "cue": null,
+      "lab": "below"
+     },
+     {
+      "id": "lb",
+      "icon": "lb",
+      "x": 540,
+      "y": 460,
+      "label": "Load balancer",
+      "sub": "",
+      "col": "violet",
+      "cue": "launch",
+      "lab": "below"
+     },
+     {
+      "id": "a1",
+      "icon": "server",
+      "x": 900,
+      "y": 290,
+      "label": "App server 1",
+      "sub": "",
+      "col": "blue",
+      "cue": "three app",
+      "lab": "below"
+     },
+     {
+      "id": "a2",
+      "icon": "server",
+      "x": 900,
+      "y": 460,
+      "label": "App server 2",
+      "sub": "",
+      "col": "blue",
+      "cue": "three app",
+      "lab": "below"
+     },
+     {
+      "id": "a3",
+      "icon": "server",
+      "x": 900,
+      "y": 630,
+      "label": "App server 3",
+      "sub": "",
+      "col": "blue",
+      "cue": "three app",
+      "lab": "below"
+     },
+     {
+      "id": "d",
+      "icon": "db",
+      "x": 1420,
+      "y": 460,
+      "label": "Postgres",
+      "sub": "the only database",
+      "col": "amber",
+      "cue": "one postgres",
+      "lab": "below"
+     }
+    ],
+    "edges": [
+     {
+      "a": "u",
+      "b": "lb",
+      "cue": "launch",
+      "flow": 4,
+      "col": "cyan"
+     },
+     {
+      "a": "lb",
+      "b": "a1",
+      "cue": "three app",
+      "flow": 2,
+      "col": "cyan"
+     },
+     {
+      "a": "lb",
+      "b": "a2",
+      "cue": "three app",
+      "flow": 2,
+      "col": "cyan"
+     },
+     {
+      "a": "lb",
+      "b": "a3",
+      "cue": "three app",
+      "flow": 2,
+      "col": "cyan"
+     },
+     {
+      "a": "a1",
+      "b": "d",
+      "cue": "one postgres",
+      "flow": 2,
+      "col": "cyan",
+      "ramp": [
+       "every page",
+       "wall"
+      ],
+      "to": 7
+     },
+     {
+      "a": "a2",
+      "b": "d",
+      "cue": "one postgres",
+      "flow": 2,
+      "col": "cyan",
+      "ramp": [
+       "every page",
+       "wall"
+      ],
+      "to": 7
+     },
+     {
+      "a": "a3",
+      "b": "d",
+      "cue": "one postgres",
+      "flow": 2,
+      "col": "cyan",
+      "ramp": [
+       "every page",
+       "wall"
+      ],
+      "to": 7
+     }
+    ],
+    "events": [
+     {
+      "type": "callout",
+      "node": "u",
+      "text": "2,000 visitors / s",
+      "col": "cyan",
+      "cue": "two thousand",
+      "dx": 0,
+      "dy": -215
+     },
+     {
+      "type": "callout",
+      "node": "a3",
+      "text": "3 queries per page view",
+      "col": "blue",
+      "cue": "three queries",
+      "dx": 0,
+      "dy": 205
+     },
+     {
+      "type": "callout",
+      "node": "d",
+      "text": "6,000 queries / s",
+      "col": "red",
+      "cue": "six thousand",
+      "dx": 0,
+      "dy": -240
+     },
+     {
+      "type": "chip",
+      "x": 900,
+      "y": 200,
+      "text": "+ more app servers? still stuck",
+      "col": "gray",
+      "cue": "add app"
+     },
+     {
+      "type": "meter",
+      "node": "d",
+      "label": "DB load",
+      "t0": "six thousand",
+      "until": "wall"
+     },
+     {
+      "type": "fail",
+      "node": "d",
+      "style": "melt",
+      "cue": "wall"
+     },
+     {
+      "type": "waiting",
+      "nodes": [
+       "a1",
+       "a2",
+       "a3"
+      ],
+      "cue": "waits"
+     }
+    ]
+   },
+   "narration": "Here's the launch day design. Three app servers, one Postgres database. Every page view runs three queries. At two thousand visitors a second, that's six thousand queries a second, all landing on one machine. You can add app servers all day. The database is the wall, and when it slows down, every server waits on it.",
+   "type": "ig"
+  },
+  {
+   "ig": {
+    "kind": "diagram",
+    "state": "good",
+    "tag": "MISTAKE 1 · THE FIX",
+    "head": "Cache hot reads. Replicate the rest.",
+    "nodes": [
+     {
+      "id": "u",
+      "icon": "users",
+      "x": 170,
+      "y": 440,
+      "label": "Visitors",
+      "sub": "",
+      "col": "cyan",
+      "cue": null,
+      "lab": "below"
+     },
+     {
+      "id": "lb",
+      "icon": "lb",
+      "x": 450,
+      "y": 440,
+      "label": "Load balancer",
+      "sub": "",
+      "col": "violet",
+      "cue": null,
+      "lab": "below"
+     },
+     {
+      "id": "a",
+      "icon": "server",
+      "x": 760,
+      "y": 440,
+      "label": "App servers",
+      "sub": "x3",
+      "col": "blue",
+      "cue": null,
+      "lab": "below"
+     },
+     {
+      "id": "c",
+      "icon": "cache",
+      "x": 1200,
+      "y": 260,
+      "label": "Redis cache",
+      "sub": "hot data in memory",
+      "col": "pink",
+      "cue": "cache like",
+      "lab": "right"
+     },
+     {
+      "id": "r",
+      "icon": "db",
+      "x": 1200,
+      "y": 450,
+      "label": "Read replicas",
+      "sub": "x2, read-only copies",
+      "col": "teal",
+      "cue": "replicas",
+      "lab": "right"
+     },
+     {
+      "id": "p",
+      "icon": "db",
+      "x": 1200,
+      "y": 640,
+      "label": "Primary",
+      "sub": "all writes",
+      "col": "amber",
+      "cue": "writes",
+      "lab": "right"
+     }
+    ],
+    "edges": [
+     {
+      "a": "u",
+      "b": "lb",
+      "cue": null,
+      "flow": 4,
+      "col": "cyan"
+     },
+     {
+      "a": "lb",
+      "b": "a",
+      "cue": null,
+      "flow": 4,
+      "col": "cyan"
+     },
+     {
+      "a": "a",
+      "b": "c",
+      "cue": "cache like",
+      "flow": 6,
+      "col": "green"
+     },
+     {
+      "a": "a",
+      "b": "r",
+      "cue": "replicas",
+      "flow": 3,
+      "col": "teal"
+     },
+     {
+      "a": "a",
+      "b": "p",
+      "cue": "writes",
+      "flow": 1,
+      "col": "amber"
+     },
+     {
+      "a": "p",
+      "b": "r",
+      "cue": "lag",
+      "flow": 2,
+      "col": "amber",
+      "dash": true
+     }
+    ],
+    "events": [
+     {
+      "type": "steps",
+      "x": 1600,
+      "y": 215,
+      "cue": "cache aside",
+      "col": "pink",
+      "lines": [
+       "1. check the cache",
+       "2. miss? query the DB",
+       "3. store the result"
+      ],
+      "cues": [
+       "check the",
+       "miss",
+       "store"
+      ]
+     },
+     {
+      "type": "callout",
+      "node": "r",
+      "text": "replicas can lag",
+      "col": "amber",
+      "cue": "lag",
+      "dx": 440,
+      "dy": 120
+     },
+     {
+      "type": "tip",
+      "text": "Interview tip: say the trade-off out loud (replica lag)",
+      "cue": "interview"
+     }
+    ]
+   },
+   "narration": "The fix: most of that traffic is reads of the same hot data. Put a cache like Redis in front, using cache aside: check the cache, and only on a miss, query the database and store the result. Send the remaining reads to read replicas, and keep writes on the primary. In the interview, say the trade-off out loud: replicas can lag, so a user might not see their own write right away.",
+   "type": "ig"
+  },
+  {
+   "chapter": "Mistake 2: Cache stampede",
+   "ig": {
+    "kind": "card",
+    "n": 2,
+    "head": "A cache with no expiry plan",
+    "sub": "one hot key expires, everyone misses at once",
+    "icon": "cache",
+    "col": "pink"
+   },
+   "narration": "Mistake two. A cache with no plan for expiry.",
+   "type": "ig"
+  },
+  {
+   "ig": {
+    "kind": "diagram",
+    "state": "bad",
+    "tag": "MISTAKE 2 · THE WRONG WAY",
+    "head": "One key expires. 400 queries.",
+    "nodes": [
+     {
+      "id": "u",
+      "icon": "users",
+      "x": 190,
+      "y": 470,
+      "label": "Visitors",
+      "sub": "2,000 reads / s",
+      "col": "cyan",
+      "cue": null,
+      "lab": "below"
+     },
+     {
+      "id": "a",
+      "icon": "server",
+      "x": 560,
+      "y": 470,
+      "label": "App servers",
+      "sub": "",
+      "col": "blue",
+      "cue": null,
+      "lab": "below"
+     },
+     {
+      "id": "c",
+      "icon": "cache",
+      "x": 1000,
+      "y": 330,
+      "label": "Cache",
+      "sub": "key: homepage",
+      "col": "pink",
+      "cue": null,
+      "lab": "below"
+     },
+     {
+      "id": "d",
+      "icon": "db",
+      "x": 1460,
+      "y": 520,
+      "label": "Database",
+      "sub": "",
+      "col": "amber",
+      "cue": null,
+      "lab": "below"
+     }
+    ],
+    "edges": [
+     {
+      "a": "u",
+      "b": "a",
+      "cue": null,
+      "flow": 6,
+      "col": "cyan"
+     },
+     {
+      "a": "a",
+      "b": "c",
+      "cue": null,
+      "flow": 6,
+      "col": "green",
+      "stop": "expires"
+     },
+     {
+      "a": "a",
+      "b": "d",
+      "cue": null,
+      "flow": 0,
+      "col": "red",
+      "burst": "every request",
+      "until": null
+     }
+    ],
+    "events": [
+     {
+      "type": "ttl",
+      "node": "c",
+      "t0": "homepage",
+      "cue": "expires",
+      "secs": 60
+     },
+     {
+      "type": "callout",
+      "node": "c",
+      "text": "rebuild takes 200 ms",
+      "col": "violet",
+      "cue": "rebuilding",
+      "dx": 430,
+      "dy": -10
+     },
+     {
+      "type": "chip",
+      "x": 1000,
+      "y": 205,
+      "text": "EXPIRED · every read misses",
+      "col": "red",
+      "cue": "expires"
+     },
+     {
+      "type": "math",
+      "x": 1000,
+      "y": 700,
+      "text": "2,000 / s  ×  0.2 s  ≈  400 identical queries",
+      "cue": "four hundred"
+     },
+     {
+      "type": "fail",
+      "node": "d",
+      "style": "overload",
+      "cue": "four hundred"
+     },
+     {
+      "type": "stamp",
+      "x": 1460,
+      "y": 290,
+      "text": "CACHE STAMPEDE",
+      "cue": "stampede"
+     }
+    ]
+   },
+   "narration": "Now the cache works, until it doesn't. Your homepage lives under one key with a sixty second expiry. It's read two thousand times a second, and rebuilding it takes two hundred milliseconds. So the moment it expires, every request in that window misses. That's around four hundred identical, expensive queries hitting the database at once. This is a cache stampede.",
+   "type": "ig"
+  },
+  {
+   "ig": {
+    "kind": "diagram",
+    "state": "good",
+    "tag": "MISTAKE 2 · THE FIX",
+    "head": "One rebuild. Everyone else gets stale.",
+    "nodes": [
+     {
+      "id": "u",
+      "icon": "users",
+      "x": 190,
+      "y": 470,
+      "label": "Visitors",
+      "sub": "2,000 reads / s",
+      "col": "cyan",
+      "cue": null,
+      "lab": "below"
+     },
+     {
+      "id": "a",
+      "icon": "server",
+      "x": 560,
+      "y": 470,
+      "label": "App servers",
+      "sub": "",
+      "col": "blue",
+      "cue": null,
+      "lab": "below"
+     },
+     {
+      "id": "c",
+      "icon": "cache",
+      "x": 1000,
+      "y": 290,
+      "label": "Cache",
+      "sub": "last good copy",
+      "col": "pink",
+      "cue": null,
+      "lab": "below"
+     },
+     {
+      "id": "d",
+      "icon": "db",
+      "x": 1460,
+      "y": 520,
+      "label": "Database",
+      "sub": "",
+      "col": "amber",
+      "cue": null,
+      "lab": "below"
+     },
+     {
+      "id": "w",
+      "icon": "edit",
+      "x": 1700,
+      "y": 300,
+      "label": "Content update",
+      "sub": "",
+      "col": "violet",
+      "cue": "changes",
+      "lab": "below"
+     }
+    ],
+    "edges": [
+     {
+      "a": "u",
+      "b": "a",
+      "cue": null,
+      "flow": 6,
+      "col": "cyan"
+     },
+     {
+      "a": "a",
+      "b": "c",
+      "cue": "stale",
+      "flow": 6,
+      "col": "green"
+     },
+     {
+      "a": "a",
+      "b": "d",
+      "cue": "only one",
+      "flow": 1,
+      "col": "green"
+     },
+     {
+      "a": "w",
+      "b": "c",
+      "cue": "changes",
+      "flow": 1,
+      "col": "violet"
+     }
+    ],
+    "events": [
+     {
+      "type": "lockbadge",
+      "edge": 2,
+      "text": "1 rebuild (lock)",
+      "cue": "only one"
+     },
+     {
+      "type": "callout",
+      "node": "c",
+      "text": "everyone else: serve the stale copy",
+      "col": "green",
+      "cue": "stale",
+      "dx": -400,
+      "dy": -60
+     },
+     {
+      "type": "math",
+      "x": 1000,
+      "y": 700,
+      "text": "expiry = 60 s + random 0-10 s jitter",
+      "cue": "jitter"
+     },
+     {
+      "type": "callout",
+      "node": "w",
+      "text": "on write: delete the key",
+      "col": "violet",
+      "cue": "invalidated",
+      "dx": 0,
+      "dy": 175
+     }
+    ]
+   },
+   "narration": "The fix: let only one request rebuild the key, with a short lock, while everyone else gets the last good copy, even if it's a little stale. Add random jitter to expiry times, so keys don't all expire together. And decide how data gets invalidated when it changes, not just when it times out.",
+   "type": "ig"
+  },
+  {
+   "chapter": "Mistake 3: Synchronous calls everywhere",
+   "ig": {
+    "kind": "card",
+    "n": 3,
+    "head": "Making every call synchronous",
+    "sub": "the user waits for work they don't need",
+    "icon": "clock",
+    "col": "violet"
+   },
+   "narration": "Mistake three. Making every single call synchronous.",
+   "type": "ig"
+  },
+  {
+   "ig": {
+    "kind": "diagram",
+    "state": "bad",
+    "tag": "MISTAKE 3 · THE WRONG WAY",
+    "head": "Checkout waits for everything",
+    "nodes": [
+     {
+      "id": "u",
+      "icon": "phone",
+      "x": 150,
+      "y": 330,
+      "label": "Customer",
+      "sub": "",
+      "col": "cyan",
+      "cue": null,
+      "lab": "below"
+     },
+     {
+      "id": "k",
+      "icon": "server",
+      "x": 440,
+      "y": 330,
+      "label": "Checkout",
+      "sub": "",
+      "col": "blue",
+      "cue": null,
+      "lab": "below"
+     },
+     {
+      "id": "p",
+      "icon": "card",
+      "x": 730,
+      "y": 330,
+      "label": "Payment",
+      "sub": "300 ms",
+      "col": "green",
+      "cue": "payment",
+      "lab": "below"
+     },
+     {
+      "id": "e",
+      "icon": "mail",
+      "x": 1020,
+      "y": 330,
+      "label": "Email",
+      "sub": "800 ms",
+      "col": "violet",
+      "cue": "then email",
+      "lab": "below"
+     },
+     {
+      "id": "i",
+      "icon": "doc",
+      "x": 1310,
+      "y": 330,
+      "label": "PDF invoice",
+      "sub": "1,200 ms",
+      "col": "amber",
+      "cue": "pdf",
+      "lab": "below"
+     },
+     {
+      "id": "an",
+      "icon": "chart",
+      "x": 1600,
+      "y": 330,
+      "label": "Analytics",
+      "sub": "200 ms",
+      "col": "teal",
+      "cue": "analytics",
+      "lab": "below"
+     }
+    ],
+    "edges": [
+     {
+      "a": "u",
+      "b": "k",
+      "cue": null,
+      "flow": 2,
+      "col": "cyan"
+     },
+     {
+      "a": "k",
+      "b": "p",
+      "cue": "payment",
+      "flow": 1,
+      "col": "cyan"
+     },
+     {
+      "a": "p",
+      "b": "e",
+      "cue": "then email",
+      "flow": 1,
+      "col": "cyan"
+     },
+     {
+      "a": "e",
+      "b": "i",
+      "cue": "pdf",
+      "flow": 1,
+      "col": "cyan"
+     },
+     {
+      "a": "i",
+      "b": "an",
+      "cue": "analytics",
+      "flow": 1,
+      "col": "cyan"
+     }
+    ],
+    "events": [
+     {
+      "type": "gantt",
+      "x0": 360,
+      "x1": 1700,
+      "y": 545,
+      "total": 2.5,
+      "bars": [
+       [
+        "payment",
+        0.3,
+        "green",
+        "say those"
+       ],
+       [
+        "email",
+        0.8,
+        "violet",
+        "three hundred"
+       ],
+       [
+        "invoice",
+        1.2,
+        "amber",
+        "eight hundred"
+       ],
+       [
+        "analytics",
+        0.2,
+        "teal",
+        "twelve hundred"
+       ]
+      ],
+      "sum_cue": "two and a half",
+      "sum": "user waits 2.5 s"
+     },
+     {
+      "type": "fail",
+      "node": "e",
+      "style": "down",
+      "cue": "is down"
+     },
+     {
+      "type": "check",
+      "node": "p",
+      "cue": "payment worked"
+     },
+     {
+      "type": "callout",
+      "node": "u",
+      "text": "checkout failed",
+      "col": "red",
+      "cue": "whole checkout",
+      "dx": 0,
+      "dy": 150
+     }
+    ]
+   },
+   "narration": "Checkout calls payment, then email, then the PDF invoice, then analytics, one after another. Say those take three hundred, eight hundred, twelve hundred and two hundred milliseconds. The user waits two and a half seconds. Worse, if the email provider is down, the whole checkout fails, even though the payment worked.",
+   "type": "ig"
+  },
+  {
+   "ig": {
+    "kind": "diagram",
+    "state": "good",
+    "tag": "MISTAKE 3 · THE FIX",
+    "head": "Pay now. Everything else: a queue.",
+    "nodes": [
+     {
+      "id": "u",
+      "icon": "phone",
+      "x": 160,
+      "y": 470,
+      "label": "Customer",
+      "sub": "",
+      "col": "cyan",
+      "cue": null,
+      "lab": "below"
+     },
+     {
+      "id": "k",
+      "icon": "server",
+      "x": 450,
+      "y": 470,
+      "label": "Checkout",
+      "sub": "",
+      "col": "blue",
+      "cue": null,
+      "lab": "below"
+     },
+     {
+      "id": "p",
+      "icon": "card",
+      "x": 760,
+      "y": 260,
+      "label": "Payment",
+      "sub": "the only sync call",
+      "col": "green",
+      "cue": "payment on",
+      "lab": "below"
+     },
+     {
+      "id": "q",
+      "icon": "queue",
+      "x": 830,
+      "y": 560,
+      "label": "Queue",
+      "sub": "order.placed",
+      "col": "teal",
+      "cue": "publish",
+      "lab": "below"
+     },
+     {
+      "id": "e",
+      "icon": "mail",
+      "x": 1250,
+      "y": 300,
+      "label": "Email worker",
+      "sub": "",
+      "col": "violet",
+      "cue": "workers",
+      "lab": "below"
+     },
+     {
+      "id": "i",
+      "icon": "doc",
+      "x": 1250,
+      "y": 470,
+      "label": "Invoice worker",
+      "sub": "",
+      "col": "amber",
+      "cue": "workers",
+      "lab": "below"
+     },
+     {
+      "id": "an",
+      "icon": "chart",
+      "x": 1250,
+      "y": 640,
+      "label": "Analytics worker",
+      "sub": "",
+      "col": "teal",
+      "cue": "workers",
+      "lab": "below"
+     },
+     {
+      "id": "dl",
+      "icon": "inbox",
+      "x": 1660,
+      "y": 640,
+      "label": "Dead-letter queue",
+      "sub": "failed after retries",
+      "col": "red",
+      "cue": "dead letter",
+      "lab": "below"
+     }
+    ],
+    "edges": [
+     {
+      "a": "u",
+      "b": "k",
+      "cue": null,
+      "flow": 2,
+      "col": "cyan"
+     },
+     {
+      "a": "k",
+      "b": "p",
+      "cue": "payment on",
+      "flow": 2,
+      "col": "green"
+     },
+     {
+      "a": "k",
+      "b": "q",
+      "cue": "publish",
+      "flow": 3,
+      "col": "teal"
+     },
+     {
+      "a": "q",
+      "b": "e",
+      "cue": "workers",
+      "flow": 2,
+      "col": "violet"
+     },
+     {
+      "a": "q",
+      "b": "i",
+      "cue": "workers",
+      "flow": 2,
+      "col": "amber"
+     },
+     {
+      "a": "q",
+      "b": "an",
+      "cue": "workers",
+      "flow": 2,
+      "col": "teal"
+     },
+     {
+      "a": "an",
+      "b": "dl",
+      "cue": "dead letter",
+      "flow": 1,
+      "col": "red",
+      "dash": true
+     }
+    ],
+    "events": [
+     {
+      "type": "callout",
+      "node": "k",
+      "text": "respond right away",
+      "col": "green",
+      "cue": "respond",
+      "dx": 0,
+      "dy": -190
+     },
+     {
+      "type": "callout",
+      "node": "e",
+      "text": "retries in the background",
+      "col": "violet",
+      "cue": "with retries",
+      "dx": 400,
+      "dy": -10
+     },
+     {
+      "type": "tip",
+      "text": "Interview tip: say which steps must be synchronous, and why",
+      "cue": "the user waits"
+     }
+    ]
+   },
+   "narration": "The fix: keep only the payment on the critical path. Then publish one order placed event to a queue, and respond right away. Workers send the email, build the invoice and record analytics in the background, with retries, and a dead letter queue for messages that keep failing. The user waits for the payment, not for your email provider.",
+   "type": "ig"
+  },
+  {
+   "chapter": "Mistake 4: Retries without idempotency",
+   "ig": {
+    "kind": "card",
+    "n": 4,
+    "head": "Retries with no idempotency key",
+    "sub": "a timeout + a retry = a second charge",
+    "icon": "card",
+    "col": "red"
+   },
+   "narration": "Mistake four. Retries with no idempotency key.",
+   "type": "ig"
+  },
+  {
+   "ig": {
+    "kind": "diagram",
+    "state": "bad",
+    "tag": "MISTAKE 4 · THE WRONG WAY",
+    "head": "Same order. Charged twice.",
+    "nodes": [
+     {
+      "id": "u",
+      "icon": "phone",
+      "x": 260,
+      "y": 460,
+      "label": "Mobile app",
+      "sub": "taps Pay",
+      "col": "cyan",
+      "cue": null,
+      "lab": "below"
+     },
+     {
+      "id": "a",
+      "icon": "server",
+      "x": 860,
+      "y": 460,
+      "label": "Payments API",
+      "sub": "",
+      "col": "blue",
+      "cue": null,
+      "lab": "below"
+     },
+     {
+      "id": "p",
+      "icon": "card",
+      "x": 1460,
+      "y": 460,
+      "label": "Card charged",
+      "sub": "",
+      "col": "green",
+      "cue": null,
+      "lab": "below"
+     }
+    ],
+    "edges": [
+     {
+      "a": "u",
+      "b": "a",
+      "cue": "taps",
+      "flow": 0,
+      "col": "cyan",
+      "seq": [
+       [
+        "taps",
+        1.2,
+        "cyan"
+       ],
+       [
+        "retries",
+        1.2,
+        "red"
+       ]
+      ]
+     },
+     {
+      "a": "a",
+      "b": "p",
+      "cue": "succeeds",
+      "flow": 0,
+      "col": "cyan",
+      "seq": [
+       [
+        "succeeds",
+        1.0,
+        "green"
+       ],
+       [
+        "charges",
+        1.0,
+        "red"
+       ]
+      ]
+     },
+     {
+      "a": "a",
+      "b": "u",
+      "cue": "response",
+      "flow": 0,
+      "col": "cyan",
+      "seq": [
+       [
+        "response",
+        1.4,
+        "amber"
+       ]
+      ],
+      "cut": "times out",
+      "offset": 26
+     },
+     {
+      "a": "u",
+      "b": "a",
+      "cue": "thousands",
+      "flow": 0,
+      "col": "red",
+      "burst": "thousands"
+     }
+    ],
+    "events": [
+     {
+      "type": "callout",
+      "node": "u",
+      "text": "timeout on a bad connection",
+      "col": "amber",
+      "cue": "times out",
+      "dx": 300,
+      "dy": -215
+     },
+     {
+      "type": "callout",
+      "node": "u",
+      "text": "app retries",
+      "col": "red",
+      "cue": "retries",
+      "dx": 0,
+      "dy": 210
+     },
+     {
+      "type": "counter",
+      "node": "p",
+      "prefix": "charges: ",
+      "steps": [
+       [
+        "succeeds",
+        1
+       ],
+       [
+        "charges",
+        2
+       ]
+      ],
+      "dy": -210
+     },
+     {
+      "type": "stamp",
+      "x": 1460,
+      "y": 700,
+      "text": "DOUBLE CHARGE",
+      "cue": "two charges"
+     },
+     {
+      "type": "fail",
+      "node": "a",
+      "style": "overload",
+      "cue": "flatten"
+     }
+    ]
+   },
+   "narration": "The user taps pay. The payment succeeds, but the response times out on a bad mobile connection. The app retries, and your server charges the card again. Same order, two charges. And when thousands of clients retry at once, they can flatten a server that was only slow.",
+   "type": "ig"
+  },
+  {
+   "ig": {
+    "kind": "diagram",
+    "state": "good",
+    "tag": "MISTAKE 4 · THE FIX",
+    "head": "Idempotency keys + rate limits",
+    "nodes": [
+     {
+      "id": "u",
+      "icon": "phone",
+      "x": 170,
+      "y": 470,
+      "label": "Mobile app",
+      "sub": "",
+      "col": "cyan",
+      "cue": null,
+      "lab": "below"
+     },
+     {
+      "id": "g",
+      "icon": "shield",
+      "x": 560,
+      "y": 470,
+      "label": "API gateway",
+      "sub": "token bucket / user",
+      "col": "violet",
+      "cue": "gateway",
+      "lab": "below"
+     },
+     {
+      "id": "a",
+      "icon": "server",
+      "x": 950,
+      "y": 470,
+      "label": "Payments API",
+      "sub": "",
+      "col": "blue",
+      "cue": null,
+      "lab": "below"
+     },
+     {
+      "id": "k",
+      "icon": "key",
+      "x": 1340,
+      "y": 270,
+      "label": "Idempotency store",
+      "sub": "key → saved result",
+      "col": "amber",
+      "cue": "saves",
+      "lab": "right"
+     },
+     {
+      "id": "p",
+      "icon": "card",
+      "x": 1340,
+      "y": 640,
+      "label": "Card charged",
+      "sub": "exactly once",
+      "col": "green",
+      "cue": null,
+      "lab": "right"
+     }
+    ],
+    "edges": [
+     {
+      "a": "u",
+      "b": "g",
+      "cue": null,
+      "flow": 2,
+      "col": "cyan"
+     },
+     {
+      "a": "g",
+      "b": "a",
+      "cue": null,
+      "flow": 2,
+      "col": "cyan"
+     },
+     {
+      "a": "a",
+      "b": "k",
+      "cue": "saves",
+      "flow": 1,
+      "col": "amber"
+     },
+     {
+      "a": "a",
+      "b": "p",
+      "cue": null,
+      "flow": 1,
+      "col": "green",
+      "once": true
+     }
+    ],
+    "events": [
+     {
+      "type": "chip",
+      "x": 365,
+      "y": 330,
+      "text": "Idempotency-Key: order_8412",
+      "col": "amber",
+      "cue": "idempotency key",
+      "mono": true
+     },
+     {
+      "type": "callout",
+      "node": "a",
+      "text": "same key → same response, no 2nd charge",
+      "col": "green",
+      "cue": "a retry",
+      "dx": 0,
+      "dy": 215
+     },
+     {
+      "type": "chip",
+      "x": 1340,
+      "y": 160,
+      "text": "Stripe's API works this way",
+      "col": "gray",
+      "cue": "stripe"
+     },
+     {
+      "type": "callout",
+      "node": "g",
+      "text": "429 Too Many Requests + Retry-After",
+      "col": "red",
+      "cue": "four twenty",
+      "dx": 0,
+      "dy": -205
+     },
+     {
+      "type": "callout",
+      "node": "u",
+      "text": "exponential backoff + jitter",
+      "col": "cyan",
+      "cue": "back off",
+      "dx": 0,
+      "dy": 215
+     }
+    ]
+   },
+   "narration": "The fix: the client sends an idempotency key, one unique ID per order. The server saves the key with the result, so a retry with the same key gets the saved response instead of a second charge. Stripe's API works exactly this way. Then add rate limiting at the gateway, with a token bucket per user, and answer with status four twenty nine and a retry after header. Clients should back off exponentially, with jitter.",
+   "type": "ig"
+  },
+  {
+   "chapter": "Mistake 5: Single point of failure",
+   "ig": {
+    "kind": "card",
+    "n": 5,
+    "head": "One of everything, nobody watching",
+    "sub": "single point of failure + no alerts",
+    "icon": "bell",
+    "col": "teal"
+   },
+   "narration": "Mistake five. One of everything, and nobody watching.",
+   "type": "ig"
+  },
+  {
+   "ig": {
+    "kind": "diagram",
+    "state": "bad",
+    "tag": "MISTAKE 5 · THE WRONG WAY",
+    "head": "One disk fills. Everything stops.",
+    "nodes": [
+     {
+      "id": "u",
+      "icon": "users",
+      "x": 190,
+      "y": 450,
+      "label": "Users",
+      "sub": "",
+      "col": "cyan",
+      "cue": null,
+      "lab": "below"
+     },
+     {
+      "id": "lb",
+      "icon": "lb",
+      "x": 600,
+      "y": 450,
+      "label": "Load balancer",
+      "sub": "x1",
+      "col": "violet",
+      "cue": "one load",
+      "lab": "below"
+     },
+     {
+      "id": "a",
+      "icon": "server",
+      "x": 1010,
+      "y": 450,
+      "label": "App server",
+      "sub": "x1",
+      "col": "blue",
+      "cue": "one app",
+      "lab": "below"
+     },
+     {
+      "id": "d",
+      "icon": "db",
+      "x": 1420,
+      "y": 450,
+      "label": "Database",
+      "sub": "x1",
+      "col": "amber",
+      "cue": "one database",
+      "lab": "below"
+     },
+     {
+      "id": "m",
+      "icon": "bell",
+      "x": 1700,
+      "y": 220,
+      "label": "Alerts",
+      "sub": "none",
+      "col": "gray",
+      "cue": "no alerts",
+      "lab": "below"
+     }
+    ],
+    "edges": [
+     {
+      "a": "u",
+      "b": "lb",
+      "cue": "one load",
+      "flow": 3,
+      "col": "cyan"
+     },
+     {
+      "a": "lb",
+      "b": "a",
+      "cue": "one app",
+      "flow": 3,
+      "col": "cyan"
+     },
+     {
+      "a": "a",
+      "b": "d",
+      "cue": "one database",
+      "flow": 3,
+      "col": "cyan",
+      "stop": "stops"
+     }
+    ],
+    "events": [
+     {
+      "type": "xmark",
+      "node": "m",
+      "cue": "no alerts"
+     },
+     {
+      "type": "clock",
+      "x": 1010,
+      "y": 230,
+      "label": "2:00 AM",
+      "cue": "two a"
+     },
+     {
+      "type": "meter",
+      "node": "a",
+      "label": "disk",
+      "t0": "two a",
+      "until": "stops"
+     },
+     {
+      "type": "fail",
+      "node": "a",
+      "style": "down",
+      "cue": "stops"
+     },
+     {
+      "type": "callout",
+      "node": "u",
+      "text": "users find out first (9:00 AM)",
+      "col": "red",
+      "cue": "find out",
+      "dx": 60,
+      "dy": 220
+     },
+     {
+      "type": "spof",
+      "nodes": [
+       "lb",
+       "a",
+       "d"
+      ],
+      "cue": "single point"
+     }
+    ]
+   },
+   "narration": "One load balancer, one app server, one database, and no alerts. At two a.m., the server's disk fills up and it stops responding. Nothing pages you. You find out at nine, from angry users. A single point of failure means one broken part takes the whole product down.",
+   "type": "ig"
+  },
+  {
+   "ig": {
+    "kind": "diagram",
+    "state": "good",
+    "tag": "MISTAKE 5 · THE FIX",
+    "head": "Two of everything. Watch the signals.",
+    "nodes": [
+     {
+      "id": "u",
+      "icon": "users",
+      "x": 150,
+      "y": 450,
+      "label": "Users",
+      "sub": "",
+      "col": "cyan",
+      "cue": null,
+      "lab": "below"
+     },
+     {
+      "id": "lb",
+      "icon": "lb",
+      "x": 440,
+      "y": 450,
+      "label": "Load balancers",
+      "sub": "x2 + health checks",
+      "col": "violet",
+      "cue": "health",
+      "lab": "below"
+     },
+     {
+      "id": "a1",
+      "icon": "server",
+      "x": 820,
+      "y": 320,
+      "label": "App · zone A",
+      "sub": "",
+      "col": "blue",
+      "cue": "two of",
+      "lab": "below"
+     },
+     {
+      "id": "a2",
+      "icon": "server",
+      "x": 820,
+      "y": 600,
+      "label": "App · zone B",
+      "sub": "",
+      "col": "blue",
+      "cue": "two of",
+      "lab": "below"
+     },
+     {
+      "id": "d1",
+      "icon": "db",
+      "x": 1190,
+      "y": 320,
+      "label": "Primary · A",
+      "sub": "",
+      "col": "amber",
+      "cue": "replicate",
+      "lab": "below"
+     },
+     {
+      "id": "d2",
+      "icon": "db",
+      "x": 1190,
+      "y": 600,
+      "label": "Standby · B",
+      "sub": "auto failover",
+      "col": "amber",
+      "cue": "replicate",
+      "lab": "below"
+     },
+     {
+      "id": "m",
+      "icon": "monitor",
+      "x": 1600,
+      "y": 450,
+      "label": "Monitoring",
+      "sub": "",
+      "col": "green",
+      "cue": "monitor",
+      "lab": "below"
+     }
+    ],
+    "edges": [
+     {
+      "a": "u",
+      "b": "lb",
+      "cue": null,
+      "flow": 3,
+      "col": "cyan"
+     },
+     {
+      "a": "lb",
+      "b": "a1",
+      "cue": "two of",
+      "flow": 2,
+      "col": "cyan"
+     },
+     {
+      "a": "lb",
+      "b": "a2",
+      "cue": "two of",
+      "flow": 2,
+      "col": "cyan"
+     },
+     {
+      "a": "a1",
+      "b": "d1",
+      "cue": "replicate",
+      "flow": 2,
+      "col": "cyan"
+     },
+     {
+      "a": "a2",
+      "b": "d1",
+      "cue": "replicate",
+      "flow": 2,
+      "col": "cyan"
+     },
+     {
+      "a": "d1",
+      "b": "d2",
+      "cue": "failover",
+      "flow": 1,
+      "col": "amber",
+      "dash": true
+     },
+     {
+      "a": "d1",
+      "b": "m",
+      "cue": "monitor",
+      "flow": 1,
+      "col": "green",
+      "dash": true
+     },
+     {
+      "a": "a2",
+      "b": "m",
+      "cue": "monitor",
+      "flow": 1,
+      "col": "green",
+      "dash": true
+     }
+    ],
+    "events": [
+     {
+      "type": "zones",
+      "boxes": [
+       [
+        680,
+        215,
+        1340,
+        420,
+        "Zone A"
+       ],
+       [
+        680,
+        495,
+        1340,
+        700,
+        "Zone B"
+       ]
+      ],
+      "cue": "zones"
+     },
+     {
+      "type": "signals",
+      "x": 1600,
+      "y": 235,
+      "items": [
+       "latency",
+       "traffic",
+       "errors",
+       "saturation"
+      ],
+      "cue": "latency"
+     },
+     {
+      "type": "callout",
+      "node": "m",
+      "text": "disk > 80% → page someone",
+      "col": "red",
+      "cue": "eighty percent",
+      "dx": 0,
+      "dy": 220
+     },
+     {
+      "type": "tip",
+      "text": "Interview tip: name the four golden signals",
+      "cue": "golden"
+     }
+    ]
+   },
+   "narration": "The fix: run at least two of everything that matters, across availability zones, with health checks, so the load balancer stops sending traffic to a dead instance. Replicate the database with automatic failover. Then monitor the four golden signals from Google's SRE book: latency, traffic, errors and saturation. A disk alert at eighty percent would have paged you hours earlier.",
+   "type": "ig"
+  },
+  {
+   "chapter": "Don't scale too early",
+   "ig": {
+    "kind": "panels",
+    "tag": "BONUS MISTAKE",
+    "head": "Don't build it all on day one",
+    "left": {
+     "title": "Day one",
+     "col": "blue",
+     "icon": "server",
+     "cue": "start simple",
+     "lines": [
+      "1 app server + Postgres",
+      "Measure latency + errors",
+      "Ship features"
+     ]
+    },
+    "right": {
+     "title": "When the metrics say so",
+     "col": "violet",
+     "icon": "chart",
+     "cue": "add each",
+     "lines": [
+      "Reads hurt → cache + replicas",
+      "Slow side work → queue",
+      "Retries → idempotency keys",
+      "Uptime matters → two of everything"
+     ]
+    },
+    "foot": {
+     "text": "Scaling too early is its own mistake",
+     "cue": "scaling too"
+    }
+   },
+   "narration": "One warning before the recap. Don't build all of this on day one. Scaling too early is its own mistake. Start simple, measure, and add each fix when the metrics say you need it. That's exactly the reasoning interviewers want to hear.",
+   "type": "ig"
+  },
+  {
+   "chapter": "System design cheat sheet",
+   "ig": {
+    "kind": "recap",
+    "head": "System design cheat sheet",
+    "items": [
+     {
+      "n": 1,
+      "bad": "One database for everything",
+      "fix": "Cache hot reads + read replicas",
+      "icon": "db",
+      "col": "amber",
+      "cue": "cache hot"
+     },
+     {
+      "n": 2,
+      "bad": "Cache stampede",
+      "fix": "Lock, serve stale, add jitter",
+      "icon": "cache",
+      "col": "pink",
+      "cue": "stampedes"
+     },
+     {
+      "n": 3,
+      "bad": "Everything synchronous",
+      "fix": "Slow side work → a queue",
+      "icon": "queue",
+      "col": "violet",
+      "cue": "slow side"
+     },
+     {
+      "n": 4,
+      "bad": "Unsafe retries",
+      "fix": "Idempotency keys + rate limits",
+      "icon": "key",
+      "col": "red",
+      "cue": "idempotency"
+     },
+     {
+      "n": 5,
+      "bad": "Single point of failure",
+      "fix": "Two of everything + golden signals",
+      "icon": "monitor",
+      "col": "teal",
+      "cue": "no single"
+     }
+    ]
+   },
+   "narration": "Here's the cheat sheet. One: cache hot reads and add replicas. Two: stop stampedes with a lock, stale data and jitter. Three: move slow side work to a queue. Four: idempotency keys and rate limits. Five: no single points of failure, and watch the golden signals.",
+   "type": "ig"
+  },
+  {
+   "chapter": "Which mistake bit you?",
+   "tail": 5.5,
+   "ig": {
+    "kind": "end",
+    "head": "Which one bit you?",
+    "sub": "Comment the number",
+    "next": "Watch next: 7 rules for coding with AI"
+   },
+   "narration": "Which of these five has bitten you in production? Tell me the number in the comments. And if you use AI to write your backend code, the next video shows the seven rules senior developers follow. It's right here.",
+   "type": "ig"
+  }
+ ]
+}

@@ -1,0 +1,253 @@
+{
+ "themeId": "code-graphite",
+ "staticCam": true,
+ "hook": {
+  "big": [
+   ""
+  ],
+  "win": {
+   "title": "",
+   "lines": []
+  },
+  "out": -5,
+  "back": 9999,
+  "shake": 9999
+ },
+ "titles": [
+  [
+   0,
+   "",
+   ""
+  ]
+ ],
+ "cam": [
+  [
+   0,
+   450,
+   500,
+   1
+  ]
+ ],
+ "nodes": [],
+ "arrows": [],
+ "fitEnd": false,
+ "topCaptions": [
+  [
+   0,
+   "Why did you lose *a day*?"
+  ],
+  [
+   "@Copying folders",
+   "Stop copying, start *committing*"
+  ],
+  [
+   "@A commit",
+   "A commit is a *snapshot*"
+  ],
+  [
+   "@Each snapshot",
+   "Every snapshot gets an *ID*"
+  ],
+  [
+   "@Broke something",
+   "Go back to *any* snapshot"
+  ],
+  [
+   "@Branches let",
+   "*Branch* it, then merge it"
+  ],
+  [
+   "@Don't commit",
+   "Keep every commit *small*"
+  ],
+  [
+   "@Commit small",
+   "Commit *small* and often"
+  ]
+ ],
+ "blocks": [
+  {
+   "type": "strike",
+   "at": -0.6,
+   "wrong": "Copy folders",
+   "right": "Git commits",
+   "icon": "FolderX",
+   "swapAt": "@Git commits.",
+   "note": "project_final_v2_REAL",
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "code",
+   "at": "@Don't commit",
+   "title": "terminal",
+   "key": 1,
+   "hlAt": "@everything at+0.1",
+   "swapAt": "@Small commits",
+   "bad": [
+    "git add .",
+    "git commit -m \"stuff\"",
+    "# 40 files, 1 commit"
+   ],
+   "good": [
+    "git add login.py",
+    "git commit -m \"fix login\"",
+    "# 1 file, easy undo"
+   ],
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "checklist",
+   "at": "@Commit small",
+   "step": 0.45,
+   "items": [
+    "Small",
+    "Often",
+    "Clear message"
+   ],
+   "counterLabel": "HABITS",
+   "top": 515,
+   "height": 950
+  }
+ ],
+ "motions": [
+  {
+   "type": "typing",
+   "at": "@A commit",
+   "title": "~/app \u2014 zsh",
+   "cmd": "git commit -m \"add login\"",
+   "out": [
+    "[main a1b2c3d] add login",
+    "3 files changed"
+   ],
+   "cps": 16,
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "counter",
+   "at": "@Each snapshot",
+   "value": 40,
+   "label": "character ID",
+   "sub": "a1b2c3d4e5f60718293a4b5c6d7e...",
+   "dur": 1.6,
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "typing",
+   "at": "@Broke something",
+   "title": "~/app \u2014 zsh",
+   "cmd": "git checkout a1b2c3d",
+   "out": [
+    "HEAD is now at a1b2c3d",
+    "your work is back"
+   ],
+   "cps": 16,
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "drawgraph",
+   "at": "@Branches let",
+   "top": 515,
+   "height": 950,
+   "caption": "branch \u2192 merge",
+   "lines": [
+    {
+     "pts": [
+      [
+       0.1,
+       0.95
+      ],
+      [
+       0.1,
+       0.05
+      ]
+     ],
+     "c": "ink",
+     "at": 0,
+     "dur": 1.4
+    },
+    {
+     "pts": [
+      [
+       0.1,
+       0.7
+      ],
+      [
+       0.55,
+       0.55
+      ],
+      [
+       0.85,
+       0.4
+      ],
+      [
+       0.85,
+       0.28
+      ],
+      [
+       0.1,
+       0.05
+      ]
+     ],
+     "c": "accent",
+     "at": 0.8,
+     "dur": 2.2
+    }
+   ],
+   "nodes": [
+    {
+     "x": 0.1,
+     "y": 0.95,
+     "at": 0.1
+    },
+    {
+     "x": 0.1,
+     "y": 0.7,
+     "at": 0.4
+    },
+    {
+     "x": 0.1,
+     "y": 0.05,
+     "at": 2.8
+    },
+    {
+     "x": 0.55,
+     "y": 0.55,
+     "c": "accent",
+     "at": 1.4
+    },
+    {
+     "x": 0.85,
+     "y": 0.4,
+     "c": "accent",
+     "at": 2.0
+    }
+   ],
+   "labels": [
+    {
+     "x": 0.16,
+     "y": 0.95,
+     "text": "main",
+     "at": 0.3
+    },
+    {
+     "x": 0.42,
+     "y": 0.66,
+     "text": "idea",
+     "c": "accent",
+     "at": 1.4
+    },
+    {
+     "x": 0.16,
+     "y": 0.05,
+     "text": "merge",
+     "at": 3.0
+    }
+   ]
+  }
+ ]
+}

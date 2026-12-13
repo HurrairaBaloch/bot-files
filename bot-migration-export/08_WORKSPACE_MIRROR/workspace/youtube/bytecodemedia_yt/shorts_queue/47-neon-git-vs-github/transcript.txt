@@ -1,0 +1,12 @@
+You installed Git, but git push fails.
+New project, first push: Git says no push destination.
+Because Git and GitHub are two different things.
+Git is your phone's camera roll. GitHub is the cloud album.
+Photos save on the phone first. Uploading is a separate step.
+Quick question: which did you learn first, Git or GitHub?
+One: Git tracks every change on your own computer, even offline.
+Two: GitHub is a website that hosts a copy of your repo.
+Three: a remote called origin links them. Push and pull sync.
+Fix: add the remote, rename your branch to main, then push with dash u.
+Git saves history. GitHub shares it. The remote connects them.
+Git or GitHub, which came first for you? Comment one word.

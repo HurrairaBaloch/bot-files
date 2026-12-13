@@ -1,0 +1,15 @@
+Auto-increment vs UUID: which ID should your database use? Your user IDs go 1, 2, 3. Is that bad?
+Auto-increment just counts up, but two servers can both hand out ID 7.
+UUID v4 has 122 random bits, so servers never clash. But random IDs scatter across the B-tree index.
+UUID v7 (RFC 9562) puts a 48-bit millisecond timestamp first, so new IDs sort by time and inserts stay at the end.
+In PostgreSQL 18: SELECT uuidv7();
+Rule of thumb: one small database, auto-increment. Many servers, UUID v7.
+
+Watch next: Database Indexing Explained: 1 Line, 2,960x Faster Query: https://youtu.be/sdnCkl7NwlM
+
+Follow: Instagram https://www.instagram.com/bytecodemedia/ | Facebook https://www.facebook.com/profile.php?id=61594163806336
+Subscribe: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+#shorts #coding #programming #developer #softwareengineer #tech
+
+Which ID does your app use? Comment one word.

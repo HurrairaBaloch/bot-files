@@ -1,0 +1,92 @@
+{
+  "frame0": [
+    "Java is not dead. Check evidence.",
+    "cat 00-verdict.txt",
+    "Java is NOT dead.",
+    "Android / Spring / Minecraft",
+    "TIOBE #3 / Nov 2026"
+  ],
+  "frame0_broken_output": "Java is NOT dead",
+  "payoff": {
+    "t": 0,
+    "text": "Java is NOT dead"
+  },
+  "all": [
+    [
+      "Java is NOT dead",
+      "JAVA / EVIDENCE SESSION",
+      "Java is NOT dead.",
+      "Check the ecosystem."
+    ],
+    [
+      [
+        "cat 00-verdict.txt",
+        [
+          "Java is NOT dead.",
+          "Check the ecosystem."
+        ],
+        "Source-backed notes; actual cat output."
+      ],
+      [
+        "cat 01-tiobe.txt",
+        [
+          "Java: #3",
+          "November 2026",
+          "TIOBE popularity index",
+          "NOT a job-openings count"
+        ],
+        "Source: www.tiobe.com/tiobe-index/"
+      ],
+      [
+        "cat 02-android.txt",
+        [
+          "Android: Java supported",
+          "New apps: Kotlin-first",
+          "Java APIs still supported",
+          "Kotlin != Java removed"
+        ],
+        "Source: developer.android.com/kotlin/first"
+      ],
+      [
+        "cat 03-spring-bank.txt",
+        [
+          "Spring: Java backends",
+          "Deutsche Bank: Java",
+          "Java 21 + Spring Boot",
+          "Private Bank systems"
+        ],
+        "Sources: spring.io / Deutsche Bank careers"
+      ],
+      [
+        "cat 04-minecraft.txt",
+        [
+          "Minecraft: Java Edition",
+          "PC / Mac / Linux",
+          "A distinct edition",
+          "Not all Minecraft = Java"
+        ],
+        "Source: minecraft.net \u2014 edition comparison"
+      ],
+      [
+        "cat 05-context.txt",
+        [
+          "Older != obsolete",
+          "Systems need maintenance",
+          "Requirements first",
+          "Ecosystems matter"
+        ],
+        "Advice, not a market-size or jobs claim."
+      ],
+      [
+        "cat 06-verdict.txt",
+        [
+          "Do not pick from a meme.",
+          "Check the ecosystem.",
+          "Java is NOT dead.",
+          "Dead or alive?"
+        ],
+        "No invented adoption / salary numbers."
+      ]
+    ]
+  ]
+}

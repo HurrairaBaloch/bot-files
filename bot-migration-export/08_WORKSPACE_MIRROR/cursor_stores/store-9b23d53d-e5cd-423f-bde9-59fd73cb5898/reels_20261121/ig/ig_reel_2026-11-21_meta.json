@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-21",
+  "slot": "ig_10:00",
+  "language": "en",
+  "voice": "en-US-AndrewNeural +8%",
+  "topic": "how-https-works",
+  "title": "How HTTPS works: strangers agree on a secret key while everyone listens",
+  "category": "WEB BASICS",
+  "theme": "cyan",
+  "accent": "#5EE7FF",
+  "previous_reel": {"date": "2026-11-20", "topic": "cache-stampede", "theme": "mint", "accent": "#3DFFA2"},
+  "devices": ["InterviewSayThis", "StampSlam"],
+  "duration_s": 77.2,
+  "frames": 2313,
+  "loudness": {"integrated_lufs": -14.0, "true_peak_dbtp": -2.0, "finalize": "finalize_video.py --tp=-2.0"},
+  "sha256": "785b08319c1e8024d2620c33d29d8f96720fb6c10bbcf0151ce350648bbf9f8f",
+  "youtube_short_repost": true,
+  "composition": "HttpsHandshake",
+  "cover_composition": "HttpsHandshakeCover",
+  "script": "/workspace/video_project/ai-yotube/05_scripts/https-handshake.script.json",
+  "built_at": "2026-11-20 18:55 PKT",
+  "status": "awaiting tech expert review"
+}

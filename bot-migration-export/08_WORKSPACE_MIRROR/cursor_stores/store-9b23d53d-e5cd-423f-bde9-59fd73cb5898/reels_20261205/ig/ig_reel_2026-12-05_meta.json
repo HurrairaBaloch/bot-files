@@ -1,0 +1,310 @@
+{
+  "date": "2026-12-05",
+  "platform": "instagram",
+  "slot": "IG daily Reel 10:30 PKT (built Dec 4 evening for Dec 5)",
+  "youtube_short_repost": false,
+  "youtube_note": "Instagram only; no YouTube handoff, no Facebook.",
+  "language": "en",
+  "topic": "how-jwt-login-works",
+  "title": "How JWT login works",
+  "topic_check": "Not in PUBLISHED_*.json, store reels_* folders or the done list. calendar-v2 has an older Oct reel 'JWT expired vs invalid signature' (error-type angle); this is the beginner 'How JWT login works' explainer, a different angle. GC was the alternative.",
+  "theme": "purple",
+  "accent": "#B07CFF",
+  "theme_note": "existing purple theme from brand.ts, unchanged; differs from Dec 4 orange, Dec 2 lime, Dec 1 cyan, Nov 30 mint. Outro unchanged.",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "tts": "edge-tts 7.3.1 (venv /workspace/video_project/.venv)",
+  "number_hook": {
+    "on_screen": "256-bit · SEAL THAT STOPS · fake logins",
+    "spoken": "Interviewer asked: how does a 256-bit seal stop fake logins?",
+    "fact": "HS256 = HMAC-SHA256, whose output (the JWT signature) is 256 bits (RFC 7518 sec 3.2). Without the secret key a valid signature can't be made, so a changed or fake token fails the check.",
+    "number_spoken_at_s": 1.14,
+    "hook_end_s": 3.83
+  },
+  "steps": [
+    "Log in once (hotel key card analogy)",
+    "Three parts: header . payload . signature",
+    "Check the seal on every click (StampSlam REJECTED)",
+    "Tokens expire (exp, refresh token)"
+  ],
+  "twist": "The payload is only Base64, so anyone can read it: never put a password inside a JWT.",
+  "edge_case": "You log out, but your token still works for 15 minutes. Comment how you'd stop it. (Answer, not spoken: short expiry + server-side denylist / token version, or revoke the refresh token.)",
+  "sources": [
+    "https://datatracker.ietf.org/doc/html/rfc7519",
+    "https://datatracker.ietf.org/doc/html/rfc7515",
+    "https://datatracker.ietf.org/doc/html/rfc7518",
+    "https://datatracker.ietf.org/doc/html/rfc6749",
+    "https://www.jwt.io/introduction",
+    "https://developer.mozilla.org/en-US/docs/Glossary/Base64"
+  ],
+  "sources_check": "all 6 return HTTP 200 via curl on 2026-12-04 PKT (jwt.io/introduction redirects to www.jwt.io, so the www URL is listed). No claims about named companies.",
+  "example_values": "50 pages, 15 minutes, user_42, sara@mail.com and the seal hex strings (9f3a…c1, 77b0…e4) are made-up examples. Header/payload strings are the real Base64url of {\"alg\":\"HS256\"} and {\"sub\":\"user_42\"}.",
+  "devices": [
+    "StampSlam (REJECTED, step 3)",
+    "InterviewSayThis (locked recap)"
+  ],
+  "nov27_upgrades_applied": {
+    "hook_interviewer_asked_first_2s": "yes; lead silence cut (0.57 s) and pause after 'asked' squeezed (0.28 s removed), voice at frame 0, '256-bit' starts at 1.14 s",
+    "motion_frame0": "PushIn from frame -12, light sweep on number card, scan line over token, looping packet dot",
+    "analogy_on_screen": "hotel key card (AnalogyCard preset 'key') at the start of step 1",
+    "sfx_every_visual_change": "80 cues: pop/whoosh/click/buzz/tick/chime; ReelShell scene whooshes",
+    "music_low": "ReelShell bed 0.13 under voice, 0.19 in pauses",
+    "keyword_captions": "KeywordCaptions, 133 chunks, max 3 words, 0 lone words, 0 bare numbers (_jwt_chunks.py); number+unit merged: '50 pages', '50 times', '3 parts', '1 letter', '15 minutes', '256-bit'",
+    "continuous_flow": "one Camera board for step1-step4 with pans/zooms, Camera in intro; warnMotionGaps reports 0 gaps > 2 s",
+    "interview_prep_badge": "ReelShell default InterviewPrepBadge (top-bar row, never on right edge)",
+    "save_before_recap": "'Save this for your next interview.' scene before recap",
+    "cliffhanger_plus_cta": "CliffhangerCard edge case, then CtaScene 'Could you explain JWT login?'; final CTA held +45 frames (~4 s after last word)",
+    "dark_bg_glow": "purple dark theme"
+  },
+  "banner_check": {
+    "result": "PASS (checked in code before render, then in rendered frames 0,30,60,205,210,291,1120,1680,1700,1760,1770,1800,1830,2270,2300,2340,2420,3062,3095,3290,3419)",
+    "fix_before_render": "REJECTED StampSlam was persisting into the twist/step 4 -> limited to step 3. Pre-render audit also changed the remade seal to '· · ·' after the 1-letter change (so no matching value shows while the payload is altered).",
+    "labels": [
+      {
+        "label": "SEAL MATCHES (real token row)",
+        "start_s": 0.0,
+        "end_s": 3.83,
+        "board": "real token connected to server",
+        "narration": "hook"
+      },
+      {
+        "label": "FAKE TOKEN lit + REJECTED + SEAL WRONG",
+        "start_s": 2.87,
+        "end_s": 3.83,
+        "board": "fake token row turns red",
+        "narration": "'fake' at 2.87 s"
+      },
+      {
+        "label": "N pages opened (counter 1->50)",
+        "start_s": 6.77,
+        "end_s": 16.2,
+        "board": "pages counter",
+        "narration": "'50 pages' 6.77 s"
+      },
+      {
+        "label": "NO (password row red)",
+        "start_s": 10.6,
+        "end_s": 16.2,
+        "narration": "'No.' 10.6 s"
+      },
+      {
+        "label": "DATABASE LOOKUP",
+        "start_s": 12.07,
+        "end_s": 15.27,
+        "narration": "'database' 12.07 s"
+      },
+      {
+        "label": "SLOW (DB tile + red tag)",
+        "start_s": 15.27,
+        "end_s": 16.23,
+        "narration": "'slow' 15.27 s"
+      },
+      {
+        "label": "step cards 01-04 / 4 STEPS",
+        "start_s": 17.07,
+        "end_s": 19.9,
+        "narration": "'trust'..'build'"
+      },
+      {
+        "label": "server WAITING",
+        "start_s": 29.03,
+        "end_s": 31.23,
+        "board": "request dot travelling",
+        "narration": "'send your email and password'"
+      },
+      {
+        "label": "CHECKED ONCE",
+        "start_s": 31.23,
+        "end_s": 34.93,
+        "board": "server lit",
+        "narration": "'The server checks them once'"
+      },
+      {
+        "label": "TOKEN / JWT chip",
+        "start_s": 32.37,
+        "end_s": 34.93,
+        "board": "token slides back",
+        "narration": "'token, called a JWT'"
+      },
+      {
+        "label": "3 parts",
+        "start_s": 37.27,
+        "end_s": 49.93,
+        "narration": "'3 parts'"
+      },
+      {
+        "label": "SPLIT BY DOTS",
+        "start_s": 38.47,
+        "end_s": 49.93,
+        "narration": "'dots'"
+      },
+      {
+        "label": "ONLY THE SERVER KNOWS",
+        "start_s": 46.57,
+        "end_s": 49.93,
+        "narration": "'only the server knows'"
+      },
+      {
+        "label": "TOKEN SENT WITH THE CLICK",
+        "start_s": 50.8,
+        "end_s": 61.8,
+        "board": "request dot",
+        "narration": "'browser sends'"
+      },
+      {
+        "label": "MAKING THE SEAL AGAIN… / COMPARING…",
+        "start_s": 52.33,
+        "end_s": 55.1,
+        "narration": "'makes the seal again'"
+      },
+      {
+        "label": "✓ SEALS MATCH",
+        "start_s": 55.1,
+        "end_s": 55.8,
+        "board": "both seals 9f3a…c1",
+        "narration": "'match'"
+      },
+      {
+        "label": "✓ SEALS MATCH · YOU'RE IN",
+        "start_s": 55.8,
+        "end_s": 57.93,
+        "narration": "'you're in'"
+      },
+      {
+        "label": "NO DATABASE LOOKUP (DB crossed)",
+        "start_s": 56.57,
+        "end_s": 57.93,
+        "narration": "'No database lookup'"
+      },
+      {
+        "label": "1 LETTER CHANGED (user_42 -> user_43, remade seal '· · ·')",
+        "start_s": 58.57,
+        "end_s": 59.63,
+        "narration": "'1 letter'"
+      },
+      {
+        "label": "✗ SEALS DON'T MATCH (remade seal 77b0…e4)",
+        "start_s": 59.63,
+        "end_s": 61.8,
+        "narration": "'don't match'"
+      },
+      {
+        "label": "REJECTED stamp",
+        "start_s": 60.7,
+        "end_s": 61.77,
+        "narration": "'Rejected'"
+      },
+      {
+        "label": "NOT SECRET",
+        "start_s": 63.43,
+        "end_s": 72.3,
+        "narration": "'not secret'"
+      },
+      {
+        "label": "BASE64 DECODE · NO KEY NEEDED",
+        "start_s": 64.8,
+        "end_s": 72.3,
+        "narration": "'Base64'..'decode'"
+      },
+      {
+        "label": "ANYONE CAN READ",
+        "start_s": 68.83,
+        "end_s": 72.3,
+        "board": "payload decoded",
+        "narration": "'read it'"
+      },
+      {
+        "label": "NEVER PUT INSIDE A JWT: password",
+        "start_s": 69.57,
+        "end_s": 72.3,
+        "narration": "'Never put a password'"
+      },
+      {
+        "label": "exp: 15 minutes / VALID (countdown)",
+        "start_s": 75.6,
+        "end_s": 76.5,
+        "narration": "'15 minutes'"
+      },
+      {
+        "label": "EXPIRED (ring 0:00, red)",
+        "start_s": 76.5,
+        "end_s": 80.4,
+        "narration": "'After that'"
+      },
+      {
+        "label": "SERVER SAYS NO",
+        "start_s": 77.83,
+        "end_s": 80.4,
+        "narration": "'says no'"
+      },
+      {
+        "label": "NEW TOKEN · VALID 15 MIN / → a new JWT",
+        "start_s": 80.4,
+        "end_s": 86.63,
+        "narration": "'get a new one'"
+      },
+      {
+        "label": "NO PASSWORD ASKED",
+        "start_s": 81.07,
+        "end_s": 86.63,
+        "narration": "'without asking for your password'"
+      },
+      {
+        "label": "256-bit seal → FAKES STOPPED",
+        "start_s": 83.43,
+        "end_s": 86.63,
+        "narration": "payoff line"
+      },
+      {
+        "label": "LOGGED IN -> LOGGED OUT",
+        "start_s": 100.93,
+        "end_s": 105.63,
+        "narration": "'log out'"
+      },
+      {
+        "label": "STILL WORKS: 15 minutes / SAYS YES?",
+        "start_s": 101.97,
+        "end_s": 105.63,
+        "narration": "'still works for 15 minutes'"
+      }
+    ]
+  },
+  "nits_handled": {
+    "number_and_unit_one_chunk": "verified in rendered frames 205/210 ('open 50 pages'), 291 ('password 50 times'), 1120 ('has 3 parts'), 1760 ('Change even 1 letter'), 2270 ('like 15 minutes'), 3095 ('for 15 minutes'), frame 0 '256-bit' card.",
+    "counts_labelled": "'50 times?', '3 parts', '1 LETTER CHANGED', 'N pages opened', '256 bits', 'exp: 15 minutes'",
+    "recap_steps": "spoken 'Four steps' = 4 on-screen recap items = 4 numbered steps",
+    "section_labels": "STEP 1..STEP 4 in order, plus THE PROBLEM / THE PUZZLE / THE CATCH unnumbered",
+    "red_on_dark_plate": "all red text uses rgba(0,0,0,0.78) plates (RedTag/Tile status)",
+    "cover_matches_video": "cover = hook frame wording: How JWT login works · 256-bit · SEAL THAT STOPS · fake logins · YOUR LOGIN TOKEN · HS256 SEAL",
+    "end_card": "Save/Share/Follow + handle at y ~1000-1250, above bottom 20%",
+    "caption_blank_lines": "single blank lines only"
+  },
+  "composition": "JwtLogin",
+  "cover_composition": "JwtLoginCover",
+  "script": "/workspace/video_project/ai-yotube/05_scripts/jwt-login.script.json",
+  "timing_fix": "/workspace/video_project/ai-yotube/05_scripts/_jwt_fix.py",
+  "render_script": "/workspace/video_project/ai-yotube/05_scripts/_jwt_render_chunks.sh",
+  "chunk_check": "/workspace/video_project/ai-yotube/05_scripts/_jwt_chunks.py",
+  "scene_source": "/workspace/video_project/ai-yotube/04_projects/remotion-studio/src/videos/jwt-login/",
+  "duration_s": 114.0,
+  "frames": 3420,
+  "fps": 30,
+  "resolution": "1080x1920",
+  "word_count_script": 338,
+  "caption_words": 88,
+  "caption_words_note": "88 words incl. 10 hashtags (plus 2 emoji)",
+  "caption_hashtags": 10,
+  "cover": "/workspace/video_project/out/ig_reel_2026-12-05_cover.png",
+  "caption": "/workspace/video_project/out/ig_reel_2026-12-05_caption.txt",
+  "contact_sheet": "/workspace/video_project/out/ig_contact_sheet_2026-12-05.png",
+  "built_at": "2026-12-04 PKT",
+  "status": "built for review: not posted, no APPROVE.json",
+  "sha256": "08805f440b5305c48ee5d3219e3947ac7161d0d3e1c9eae64aae2136d9ebffff",
+  "loudness": {
+    "integrated_lufs": -14.0,
+    "true_peak_dbtp": -1.8,
+    "finalize": "finalize_video.py --tp=-2.0, check_loudness.py PASS"
+  },
+  "render": "one chunked render (7 x <=500-frame muted chunks + one WAV, concurrency 3, timeout 240 s), muxed to jwt-login_raw.mov, then finalize. No extra passes.",
+  "known_issues": "Step 4 countdown runs 15:00 -> 0:00 in under 1 s (it starts on 15:00 but the 15:00 value is visible only a frame or two). The REJECTED stamp sits over the lower part of the step 3 board for ~1 s (intentional emphasis; the 'SEALS DON'T MATCH' banner is partly covered). Decoded payload card shows exp alongside sub while the example Base64 string encodes only sub. Frame 0 top bar/badge fade in over the first frames (ReelShell default). A caption word can show dim for ~1 frame as it pops in."
+}

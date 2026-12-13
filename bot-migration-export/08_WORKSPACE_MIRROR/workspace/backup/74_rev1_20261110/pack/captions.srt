@@ -1,0 +1,92 @@
+1
+00:00:00,000 --> 00:00:02,390
+Think design patterns are just textbook fluff?
+
+2
+00:00:02,429 --> 00:00:03,799
+You already ship five of them.
+
+3
+00:00:03,929 --> 00:00:04,578
+Here they are.
+
+4
+00:00:04,588 --> 00:00:07,718
+Singleton: one shared object, like your app config.
+
+5
+00:00:07,876 --> 00:00:09,326
+Every module asks for it
+
+6
+00:00:09,336 --> 00:00:10,686
+and gets the same copy.
+
+7
+00:00:10,845 --> 00:00:12,375
+Factory: ask for a payment,
+
+8
+00:00:12,605 --> 00:00:13,895
+and it builds the right class.
+
+9
+00:00:14,012 --> 00:00:16,402
+Checkout never needs to know which one it got.
+
+10
+00:00:16,480 --> 00:00:19,510
+Observer: one order event, and every listener reacts.
+
+11
+00:00:19,715 --> 00:00:23,165
+Same idea as YouTube pinging subscribers when you upload.
+
+12
+00:00:23,227 --> 00:00:26,257
+Strategy: swap the algorithm without touching the caller.
+
+13
+00:00:26,365 --> 00:00:29,227
+Maps does this: drive, walk, or bike, same app.
+
+14
+00:00:29,237 --> 00:00:30,987
+Adapter: wrap an old interface
+
+15
+00:00:31,177 --> 00:00:32,174
+so it fits a new one.
+
+16
+00:00:32,184 --> 00:00:33,254
+Like a travel plug,
+
+17
+00:00:33,344 --> 00:00:35,614
+or wrapping a legacy XML API.
+
+18
+00:00:35,823 --> 00:00:36,993
+All five come from the
+
+19
+00:00:37,003 --> 00:00:39,173
+1994 Gang of Four book.
+
+20
+00:00:39,273 --> 00:00:42,363
+Singleton, Factory, Observer, Strategy, Adapter.
+
+21
+00:00:42,540 --> 00:00:43,850
+Learn these five first.
+
+22
+00:00:43,920 --> 00:00:44,890
+Which did you use today?
+
+23
+00:00:45,100 --> 00:00:45,430
+Comment.
+

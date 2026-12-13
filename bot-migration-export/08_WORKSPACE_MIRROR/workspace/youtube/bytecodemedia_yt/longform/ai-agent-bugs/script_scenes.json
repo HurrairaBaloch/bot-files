@@ -1,0 +1,1793 @@
+{
+ "title": "5 Bugs AI Coding Agents Ship to Production",
+ "topic": "AI code review",
+ "scenes": [
+  {
+   "chapter": "The AI pull request that leaked passwords",
+   "ig": {
+    "kind": "pr",
+    "state": "bad",
+    "tag": "PR #482 · ALL CHECKS PASSED",
+    "head": "Every test green. Then prod.",
+    "pr": {
+     "title": "Add debug logging to login",
+     "num": 482,
+     "file": "auth.py",
+     "accent": "teal",
+     "lines": [
+      [
+       " ",
+       "@app.post(\"/login\")"
+      ],
+      [
+       " ",
+       "def login():"
+      ],
+      [
+       " ",
+       "    body = request.get_json()"
+      ],
+      [
+       "+",
+       "    log.info(\"login request: %s\", body)"
+      ],
+      [
+       " ",
+       "    user = authenticate(body[\"email\"], body[\"password\"])"
+      ]
+     ],
+     "ci": {
+      "text": "3 passed in 0.08s"
+     },
+     "flag": {
+      "line": 3,
+      "cue": 0.0
+     }
+    },
+    "term": {
+     "cmd": "$ python demo.py auth_bad",
+     "out": [
+      [
+       "INFO login request: {'email': 'ana@shop.io', 'password': '<PASSWORD>'}",
+       "red"
+      ]
+     ],
+     "cue": 0.0,
+     "x": 70,
+     "y": 500,
+     "w": 930
+    },
+    "nodes": [
+     {
+      "id": "u",
+      "icon": "users",
+      "x": 1150,
+      "y": 300,
+      "label": "Users",
+      "sub": "logging in",
+      "col": "cyan",
+      "cue": null,
+      "lab": "below"
+     },
+     {
+      "id": "a",
+      "icon": "server",
+      "x": 1440,
+      "y": 300,
+      "label": "Login API",
+      "sub": "",
+      "col": "blue",
+      "cue": null,
+      "lab": "below"
+     },
+     {
+      "id": "l",
+      "icon": "doc",
+      "x": 1730,
+      "y": 300,
+      "label": "Log files",
+      "sub": "",
+      "col": "teal",
+      "cue": null,
+      "lab": "below"
+     },
+     {
+      "id": "v",
+      "icon": "users",
+      "x": 1730,
+      "y": 590,
+      "label": "Log readers",
+      "sub": "see every password",
+      "col": "red",
+      "cue": null,
+      "lab": "below"
+     }
+    ],
+    "edges": [
+     {
+      "a": "u",
+      "b": "a",
+      "cue": null,
+      "flow": 3,
+      "col": "cyan"
+     },
+     {
+      "a": "a",
+      "b": "l",
+      "cue": null,
+      "flow": 3,
+      "col": "cyan"
+     },
+     {
+      "a": "l",
+      "b": "v",
+      "cue": 0.0,
+      "flow": 4,
+      "col": "red"
+     }
+    ],
+    "events": [
+     {
+      "type": "fail",
+      "node": "l",
+      "style": "down",
+      "cue": 0.0
+     },
+     {
+      "type": "stamp",
+      "x": 1420,
+      "y": 735,
+      "text": "PASSWORDS IN LOGS",
+      "cue": "leaked"
+     }
+    ]
+   },
+   "narration": "This pull request passed every test. Your AI agent wrote it. It leaked every user's password in prod.",
+   "type": "ig"
+  },
+  {
+   "ig": {
+    "kind": "title",
+    "kicker": "AI CODE REVIEW",
+    "head": "5 bugs. 5 fixes.",
+    "sub": "Real code. Real output. The review comment a senior leaves.",
+    "items": [
+     {
+      "n": 1,
+      "t": "Fake package",
+      "icon": "package",
+      "col": "amber"
+     },
+     {
+      "n": 2,
+      "t": "Missing auth check",
+      "icon": "lock",
+      "col": "violet"
+     },
+     {
+      "n": 3,
+      "t": "N+1 queries",
+      "icon": "db",
+      "col": "blue"
+     },
+     {
+      "n": 4,
+      "t": "Swallowed errors",
+      "icon": "void",
+      "col": "pink"
+     },
+     {
+      "n": 5,
+      "t": "Passwords in logs",
+      "icon": "doc",
+      "col": "teal",
+      "cue": "five"
+     }
+    ],
+    "hot": {
+     "n": 5,
+     "cue": "five is",
+     "text": "that pull request"
+    }
+   },
+   "narration": "Here are five bugs AI coding agents ship to production: the real code, how each one fails, and the review comment a senior leaves to catch it. Bug five is the one from that pull request.",
+   "type": "ig"
+  },
+  {
+   "chapter": "Bug 1: Hallucinated packages (slopsquatting)",
+   "ig": {
+    "kind": "card",
+    "n": 1,
+    "head": "A package that doesn't exist",
+    "sub": "hallucinated names, and the attackers who claim them",
+    "icon": "package",
+    "col": "amber"
+   },
+   "narration": "Bug one. A package that doesn't exist.",
+   "type": "ig"
+  },
+  {
+   "ig": {
+    "kind": "pr",
+    "state": "bad",
+    "tag": "BUG 1 · THE AI'S PULL REQUEST",
+    "head": "The package that doesn't exist",
+    "pr": {
+     "title": "Add JWT auth",
+     "num": 311,
+     "file": "requirements.txt",
+     "accent": "amber",
+     "lines": [
+      [
+       " ",
+       "flask==3.1.3"
+      ],
+      [
+       "+",
+       "flask-jwt-guard==1.2.0"
+      ]
+     ],
+     "t0": "requirements",
+     "flag": {
+      "line": 1,
+      "cue": "flask jwt guard"
+     },
+     "comment": {
+      "cue": "invent",
+      "text": "This package isn't on PyPI. Where did this name come from?"
+     }
+    },
+    "term": {
+     "cmd": "$ pip install flask-jwt-guard==1.2.0",
+     "out": [
+      [
+       "ERROR: No matching distribution found for flask-jwt-guard==1.2.0",
+       "red"
+      ]
+     ],
+     "cue": "disagrees",
+     "x": 70,
+     "y": 560,
+     "w": 930
+    },
+    "nodes": [
+     {
+      "id": "b",
+      "icon": "bot",
+      "x": 1150,
+      "y": 290,
+      "label": "AI agent",
+      "sub": "",
+      "col": "cyan",
+      "cue": null,
+      "lab": "below"
+     },
+     {
+      "id": "r",
+      "icon": "doc",
+      "x": 1430,
+      "y": 290,
+      "label": "requirements.txt",
+      "sub": "",
+      "col": "amber",
+      "cue": "requirements",
+      "lab": "below"
+     },
+     {
+      "id": "p",
+      "icon": "package",
+      "x": 1710,
+      "y": 290,
+      "label": "PyPI",
+      "sub": "name not found",
+      "col": "gray",
+      "cue": "disagrees",
+      "lab": "below"
+     },
+     {
+      "id": "x",
+      "icon": "user",
+      "x": 1710,
+      "y": 570,
+      "label": "Attacker",
+      "sub": "registers the name",
+      "col": "red",
+      "cue": "attackers register",
+      "lab": "below"
+     },
+     {
+      "id": "s",
+      "icon": "server",
+      "x": 1430,
+      "y": 570,
+      "label": "Your server",
+      "sub": "",
+      "col": "blue",
+      "cue": "next install",
+      "lab": "below"
+     }
+    ],
+    "edges": [
+     {
+      "a": "b",
+      "b": "r",
+      "cue": "requirements",
+      "flow": 3,
+      "col": "amber"
+     },
+     {
+      "a": "r",
+      "b": "p",
+      "cue": "disagrees",
+      "flow": 2,
+      "col": "amber"
+     },
+     {
+      "a": "x",
+      "b": "p",
+      "cue": "attackers register",
+      "flow": 3,
+      "col": "red"
+     },
+     {
+      "a": "p",
+      "b": "s",
+      "cue": "next install",
+      "flow": 4,
+      "col": "red"
+     }
+    ],
+    "events": [
+     {
+      "type": "fail",
+      "node": "s",
+      "style": "melt",
+      "cue": "runs their"
+     },
+     {
+      "type": "math",
+      "x": 1450,
+      "y": 790,
+      "text": "16 models: 5.2%+ / 21.7% made-up packages",
+      "cue": "sixteen"
+     },
+     {
+      "type": "stamp",
+      "x": 1450,
+      "y": 466,
+      "text": "SLOPSQUATTING",
+      "cue": "slopsquatting"
+     }
+    ]
+   },
+   "narration": "You ask the agent for token auth. It adds a package to your requirements: flask jwt guard. It looks real. Pip disagrees: no matching distribution. Models invent package names like this. A study of sixteen code models found that at least five point two percent of the packages commercial models suggested didn't exist, and twenty one point seven percent for open source models. Attackers register those names, so the next install runs their code. That's called slopsquatting.",
+   "type": "ig"
+  },
+  {
+   "ig": {
+    "kind": "pr",
+    "state": "good",
+    "tag": "BUG 1 · THE SENIOR'S FIX",
+    "head": "Verify it exists. Pin it.",
+    "pr": {
+     "title": "Suggested change",
+     "num": 311,
+     "file": "requirements.txt",
+     "accent": "amber",
+     "author": "senior-dev",
+     "lines": [
+      [
+       "-",
+       "flask-jwt-guard==1.2.0"
+      ],
+      [
+       "+",
+       "flask-jwt-extended==4.7.4"
+      ]
+     ],
+     "flag": {
+      "line": 1,
+      "cue": "flask jwt extended"
+     },
+     "comment": {
+      "cue": "review comment",
+      "text": "Does this package exist, and who publishes it? Use the maintained one and pin it with hashes."
+     }
+    },
+    "term": {
+     "cmd": "$ pip index versions flask-jwt-extended",
+     "out": [
+      [
+       "flask-jwt-extended (4.7.4)",
+       "green"
+      ]
+     ],
+     "cue": "look it up",
+     "x": 70,
+     "y": 560,
+     "w": 930
+    },
+    "nodes": [
+     {
+      "id": "r",
+      "icon": "doc",
+      "x": 1150,
+      "y": 290,
+      "label": "requirements",
+      "sub": "",
+      "col": "amber",
+      "cue": null,
+      "lab": "below"
+     },
+     {
+      "id": "c",
+      "icon": "shield",
+      "x": 1430,
+      "y": 290,
+      "label": "Check it",
+      "sub": "PyPI, repo, maintainers",
+      "col": "violet",
+      "cue": "look it up",
+      "lab": "below"
+     },
+     {
+      "id": "p",
+      "icon": "package",
+      "x": 1710,
+      "y": 290,
+      "label": "flask-jwt-extended",
+      "sub": "maintained",
+      "col": "green",
+      "cue": "maintained",
+      "lab": "below"
+     },
+     {
+      "id": "k",
+      "icon": "key",
+      "x": 1710,
+      "y": 570,
+      "label": "Lock file",
+      "sub": "hashes pinned",
+      "col": "amber",
+      "cue": "lock file",
+      "lab": "below"
+     },
+     {
+      "id": "s",
+      "icon": "server",
+      "x": 1430,
+      "y": 570,
+      "label": "Your server",
+      "sub": "",
+      "col": "blue",
+      "cue": "lock file",
+      "lab": "below"
+     }
+    ],
+    "edges": [
+     {
+      "a": "r",
+      "b": "c",
+      "cue": "look it up",
+      "flow": 3,
+      "col": "cyan"
+     },
+     {
+      "a": "c",
+      "b": "p",
+      "cue": "maintained",
+      "flow": 3,
+      "col": "green"
+     },
+     {
+      "a": "p",
+      "b": "s",
+      "cue": "lock file",
+      "flow": 3,
+      "col": "green"
+     },
+     {
+      "a": "k",
+      "b": "s",
+      "cue": "hashes",
+      "flow": 2,
+      "col": "amber"
+     }
+    ],
+    "events": [
+     {
+      "type": "check",
+      "node": "s",
+      "cue": "slip in"
+     }
+    ]
+   },
+   "narration": "The fix: never install a name you haven't checked. Look it up on PyPI, then check the repo, the maintainers and the release history. Here, the real, maintained library is flask jwt extended. Pin it in a lock file with hashes, so a lookalike can't slip in. The senior's review comment: does this package exist, and who publishes it?",
+   "type": "ig"
+  },
+  {
+   "chapter": "Bug 2: Missing authorization check (IDOR)",
+   "ig": {
+    "kind": "card",
+    "n": 2,
+    "head": "An endpoint anyone can read",
+    "sub": "logged in is not the same as allowed",
+    "icon": "lock",
+    "col": "violet"
+   },
+   "narration": "Bug two. An endpoint anyone can read.",
+   "type": "ig"
+  },
+  {
+   "ig": {
+    "kind": "pr",
+    "state": "bad",
+    "tag": "BUG 2 · THE AI'S PULL REQUEST",
+    "head": "Logged in, but not authorized",
+    "pr": {
+     "title": "Add invoice endpoint",
+     "num": 327,
+     "file": "app.py",
+     "accent": "violet",
+     "lines": [
+      [
+       "+",
+       "@app.get(\"/invoices/<int:inv_id>\")"
+      ],
+      [
+       "+",
+       "@login_required"
+      ],
+      [
+       "+",
+       "def get_invoice(inv_id):"
+      ],
+      [
+       "+",
+       "    inv = INVOICES[inv_id]"
+      ],
+      [
+       "+",
+       "    return jsonify(inv)"
+      ]
+     ],
+     "t0": "invoice endpoint",
+     "flag": {
+      "line": 3,
+      "cue": "never checks"
+     },
+     "comment": {
+      "cue": "insecure",
+      "text": "Logged in isn't authorized. Anyone can read any invoice by changing the ID."
+     }
+    },
+    "term": {
+     "cmd": "$ python demo.py app_bad 2",
+     "out": [
+      [
+       "alice GET /invoices/2 -> 200 {\"owner\":\"bob\",\"total\":420}",
+       "red"
+      ]
+     ],
+     "cue": "gets bobs",
+     "x": 70,
+     "y": 668,
+     "w": 930
+    },
+    "nodes": [
+     {
+      "id": "u",
+      "icon": "user",
+      "x": 1150,
+      "y": 290,
+      "label": "Alice",
+      "sub": "logged in",
+      "col": "cyan",
+      "cue": null,
+      "lab": "below"
+     },
+     {
+      "id": "a",
+      "icon": "server",
+      "x": 1430,
+      "y": 290,
+      "label": "Invoice API",
+      "sub": "checks login only",
+      "col": "violet",
+      "cue": null,
+      "lab": "below"
+     },
+     {
+      "id": "d",
+      "icon": "db",
+      "x": 1710,
+      "y": 290,
+      "label": "Invoices",
+      "sub": "",
+      "col": "amber",
+      "cue": null,
+      "lab": "below"
+     },
+     {
+      "id": "i",
+      "icon": "doc",
+      "x": 1430,
+      "y": 570,
+      "label": "Bob's invoice",
+      "sub": "total: 420",
+      "col": "red",
+      "cue": "gets bobs",
+      "lab": "below"
+     }
+    ],
+    "edges": [
+     {
+      "a": "u",
+      "b": "a",
+      "cue": "changes the id",
+      "flow": 3,
+      "col": "cyan"
+     },
+     {
+      "a": "a",
+      "b": "d",
+      "cue": "changes the id",
+      "flow": 3,
+      "col": "cyan"
+     },
+     {
+      "a": "d",
+      "b": "i",
+      "cue": "gets bobs",
+      "flow": 3,
+      "col": "red"
+     },
+     {
+      "a": "i",
+      "b": "u",
+      "cue": "gets bobs",
+      "flow": 3,
+      "col": "red"
+     }
+    ],
+    "events": [
+     {
+      "type": "chip",
+      "x": 1290,
+      "y": 200,
+      "text": "GET /invoices/2",
+      "col": "violet",
+      "cue": "changes the id"
+     },
+     {
+      "type": "stamp",
+      "x": 1640,
+      "y": 520,
+      "text": "IDOR",
+      "cue": "insecure direct"
+     },
+     {
+      "type": "chip",
+      "x": 1450,
+      "y": 790,
+      "text": "OWASP Top 10:2025 · A01 Broken Access Control",
+      "col": "red",
+      "cue": "number one"
+     }
+    ]
+   },
+   "narration": "Next, the agent adds an invoice endpoint. It checks that you're logged in, but never checks that the invoice is yours. So Alice, logged in, changes the ID in the URL from one to two, and gets Bob's invoice. That's an insecure direct object reference. It falls under broken access control, which is number one on the twenty twenty-five OWASP Top Ten.",
+   "type": "ig"
+  },
+  {
+   "ig": {
+    "kind": "pr",
+    "state": "good",
+    "tag": "BUG 2 · THE SENIOR'S FIX",
+    "head": "Check who owns the data",
+    "pr": {
+     "title": "Suggested change",
+     "num": 327,
+     "file": "app.py",
+     "accent": "violet",
+     "author": "senior-dev",
+     "lines": [
+      [
+       "-",
+       "    inv = INVOICES[inv_id]"
+      ],
+      [
+       "+",
+       "    inv = INVOICES.get(inv_id)"
+      ],
+      [
+       "+",
+       "    if not inv or inv[\"owner\"] != g.user:"
+      ],
+      [
+       "+",
+       "        abort(404)"
+      ],
+      [
+       " ",
+       "    return jsonify(inv)"
+      ]
+     ],
+     "flag": {
+      "line": 2,
+      "span": 2,
+      "cue": "owned"
+     },
+     "comment": {
+      "cue": "review comment",
+      "text": "Who is allowed to read this, and where is that checked? Add a test: Alice asks for Bob's invoice."
+     }
+    },
+    "term": {
+     "cmd": "$ python demo.py app_fixed 2 1",
+     "out": [
+      [
+       "alice GET /invoices/2 -> 404",
+       "green"
+      ],
+      [
+       "alice GET /invoices/1 -> 200 {\"owner\":\"alice\",\"total\":120}",
+       "green"
+      ]
+     ],
+     "cue": "four oh four",
+     "x": 70,
+     "y": 668,
+     "w": 930
+    },
+    "nodes": [
+     {
+      "id": "u",
+      "icon": "user",
+      "x": 1150,
+      "y": 290,
+      "label": "Alice",
+      "sub": "logged in",
+      "col": "cyan",
+      "cue": null,
+      "lab": "below"
+     },
+     {
+      "id": "a",
+      "icon": "shield",
+      "x": 1430,
+      "y": 290,
+      "label": "Invoice API",
+      "sub": "owner check",
+      "col": "violet",
+      "cue": "authorization",
+      "lab": "below"
+     },
+     {
+      "id": "d",
+      "icon": "db",
+      "x": 1710,
+      "y": 290,
+      "label": "Invoices",
+      "sub": "",
+      "col": "amber",
+      "cue": null,
+      "lab": "below"
+     },
+     {
+      "id": "i",
+      "icon": "doc",
+      "x": 1430,
+      "y": 570,
+      "label": "Bob's invoice",
+      "sub": "stays private",
+      "col": "green",
+      "cue": "four oh four",
+      "lab": "below"
+     }
+    ],
+    "edges": [
+     {
+      "a": "u",
+      "b": "a",
+      "cue": null,
+      "flow": 3,
+      "col": "cyan"
+     },
+     {
+      "a": "a",
+      "b": "d",
+      "cue": "load the invoice",
+      "flow": 3,
+      "col": "cyan"
+     }
+    ],
+    "events": [
+     {
+      "type": "callout",
+      "node": "u",
+      "text": "404 Not Found",
+      "col": "green",
+      "cue": "four oh four",
+      "dx": 0,
+      "dy": 280
+     },
+     {
+      "type": "check",
+      "node": "i",
+      "cue": "four oh four"
+     }
+    ]
+   },
+   "narration": "The fix: authorization, not just authentication. Load the invoice, and if it isn't owned by the current user, return four oh four, so you don't even confirm it exists. Then add a test that logs in as Alice and asks for Bob's invoice. The review comment: who is allowed to read this, and where is that checked?",
+   "type": "ig"
+  },
+  {
+   "chapter": "Bug 3: N+1 queries",
+   "ig": {
+    "kind": "card",
+    "n": 3,
+    "head": "The query inside a loop",
+    "sub": "one page, a hundred and one queries",
+    "icon": "db",
+    "col": "blue"
+   },
+   "narration": "Bug three. The query inside a loop.",
+   "type": "ig"
+  },
+  {
+   "ig": {
+    "kind": "pr",
+    "state": "bad",
+    "tag": "BUG 3 · THE AI'S PULL REQUEST",
+    "head": "101 queries for one page",
+    "pr": {
+     "title": "Add blog feed",
+     "num": 344,
+     "file": "feed.py",
+     "accent": "blue",
+     "lines": [
+      [
+       "+",
+       "posts = db.execute(POSTS_SQL).fetchall()"
+      ],
+      [
+       "+",
+       "feed = []"
+      ],
+      [
+       "+",
+       "for pid, title, author_id in posts:"
+      ],
+      [
+       "+",
+       "    row = db.execute("
+      ],
+      [
+       "+",
+       "        \"SELECT name FROM users WHERE id=?\","
+      ],
+      [
+       "+",
+       "        (author_id,)).fetchone()"
+      ],
+      [
+       "+",
+       "    feed.append((title, row[0]))"
+      ]
+     ],
+     "t0": "blog feed",
+     "flag": {
+      "line": 3,
+      "span": 3,
+      "cue": "inside the loop"
+     },
+     "comment": {
+      "cue": "n plus",
+      "text": "This runs one query per post. How many queries for 100 rows?"
+     }
+    },
+    "term": {
+     "cmd": "$ python feed.py bad",
+     "out": [
+      [
+       "posts: 100  queries: 101",
+       "red"
+      ]
+     ],
+     "cue": "one hundred and one",
+     "x": 1060,
+     "y": 640,
+     "w": 790
+    },
+    "nodes": [
+     {
+      "id": "a",
+      "icon": "server",
+      "x": 1180,
+      "y": 330,
+      "label": "Feed API",
+      "sub": "",
+      "col": "blue",
+      "cue": null,
+      "lab": "below"
+     },
+     {
+      "id": "d",
+      "icon": "db",
+      "x": 1680,
+      "y": 330,
+      "label": "Database",
+      "sub": "",
+      "col": "amber",
+      "cue": null,
+      "lab": "below"
+     }
+    ],
+    "edges": [
+     {
+      "a": "a",
+      "b": "d",
+      "cue": "inside the loop",
+      "flow": 2,
+      "col": "blue",
+      "ramp": [
+       "one more",
+       "production"
+      ],
+      "to": 12
+     }
+    ],
+    "events": [
+     {
+      "type": "counter",
+      "node": "d",
+      "prefix": "queries: ",
+      "dy": -190,
+      "steps": [
+       [
+        "one more",
+        1
+       ],
+       [
+        "per post",
+        38
+       ],
+       [
+        "author",
+        77
+       ],
+       [
+        "one hundred and one",
+        101
+       ]
+      ]
+     },
+     {
+      "type": "math",
+      "x": 1430,
+      "y": 530,
+      "text": "1 + 100 posts = 101 queries",
+      "cue": "one hundred and one"
+     },
+     {
+      "type": "fail",
+      "node": "d",
+      "style": "overload",
+      "cue": "production"
+     }
+    ]
+   },
+   "narration": "The agent builds a blog feed. It loads a hundred posts, then, inside the loop, runs one more query per post to fetch the author. That's the N plus one problem: one hundred and one queries for a single page. On a tiny test database it feels instant. In production, every page load hammers the database.",
+   "type": "ig"
+  },
+  {
+   "ig": {
+    "kind": "pr",
+    "state": "good",
+    "tag": "BUG 3 · THE SENIOR'S FIX",
+    "head": "One query with a JOIN",
+    "pr": {
+     "title": "Suggested change",
+     "num": 344,
+     "file": "feed.py",
+     "accent": "blue",
+     "author": "senior-dev",
+     "lh": 34,
+     "fs": 22,
+     "step": 0.1,
+     "lines": [
+      [
+       "-",
+       "posts = db.execute(POSTS_SQL).fetchall()"
+      ],
+      [
+       "-",
+       "feed = []"
+      ],
+      [
+       "-",
+       "for pid, title, author_id in posts:"
+      ],
+      [
+       "-",
+       "    row = db.execute("
+      ],
+      [
+       "-",
+       "        \"SELECT name FROM users WHERE id=?\","
+      ],
+      [
+       "-",
+       "        (author_id,)).fetchone()"
+      ],
+      [
+       "-",
+       "    feed.append((title, row[0]))"
+      ],
+      [
+       "+",
+       "feed = db.execute("
+      ],
+      [
+       "+",
+       "    \"SELECT p.title, u.name FROM posts p\""
+      ],
+      [
+       "+",
+       "    \" JOIN users u ON u.id = p.author_id\""
+      ],
+      [
+       "+",
+       ").fetchall()"
+      ]
+     ],
+     "flag": {
+      "line": 7,
+      "span": 4,
+      "cue": "join"
+     },
+     "comment": {
+      "cue": "review comment",
+      "text": "How many queries for 100 rows? Now it's 1. Add a test that counts them."
+     }
+    },
+    "term": {
+     "cmd": "$ python feed.py fixed",
+     "out": [
+      [
+       "posts: 100  queries: 101",
+       "green"
+      ]
+     ],
+     "cue": "same hundred",
+     "x": 1060,
+     "y": 640,
+     "w": 790
+    },
+    "nodes": [
+     {
+      "id": "a",
+      "icon": "server",
+      "x": 1180,
+      "y": 330,
+      "label": "Feed API",
+      "sub": "",
+      "col": "blue",
+      "cue": null,
+      "lab": "below"
+     },
+     {
+      "id": "d",
+      "icon": "db",
+      "x": 1680,
+      "y": 330,
+      "label": "Database",
+      "sub": "calm",
+      "col": "green",
+      "cue": null,
+      "lab": "below"
+     }
+    ],
+    "edges": [
+     {
+      "a": "a",
+      "b": "d",
+      "cue": "join",
+      "flow": 1,
+      "col": "green"
+     }
+    ],
+    "events": [
+     {
+      "type": "chip",
+      "x": 1430,
+      "y": 230,
+      "text": "1 query · JOIN",
+      "col": "green",
+      "cue": "same hundred"
+     },
+     {
+      "type": "math",
+      "x": 1430,
+      "y": 530,
+      "text": "select_related · selectinload",
+      "cue": "eager"
+     },
+     {
+      "type": "check",
+      "node": "d",
+      "cue": "one query"
+     }
+    ]
+   },
+   "narration": "The fix: one query with a join, or your ORM's eager loading, like select related in Django, or selectinload in SQLAlchemy. Same hundred posts, one query. The review comment: how many queries does this run for a hundred rows? Count them in a test, so it can't creep back.",
+   "type": "ig"
+  },
+  {
+   "chapter": "Bug 4: Swallowed errors (empty catch)",
+   "ig": {
+    "kind": "card",
+    "n": 4,
+    "head": "The error that disappears",
+    "sub": "try, except, pass",
+    "icon": "void",
+    "col": "pink"
+   },
+   "narration": "Bug four. The error that disappears.",
+   "type": "ig"
+  },
+  {
+   "ig": {
+    "kind": "pr",
+    "state": "bad",
+    "tag": "BUG 4 · THE AI'S PULL REQUEST",
+    "head": "The error that vanished",
+    "pr": {
+     "title": "Make checkout more robust",
+     "num": 358,
+     "file": "checkout.py",
+     "accent": "pink",
+     "lines": [
+      [
+       " ",
+       "def checkout(order):"
+      ],
+      [
+       "+",
+       "    try:"
+      ],
+      [
+       "+",
+       "        gateway.charge(order.card, order.total)"
+      ],
+      [
+       "+",
+       "    except Exception:"
+      ],
+      [
+       "+",
+       "        pass"
+      ],
+      [
+       " ",
+       "    order.status = \"paid\""
+      ]
+     ],
+     "t0": "robust",
+     "flag": {
+      "line": 3,
+      "span": 2,
+      "cue": "except pass"
+     },
+     "comment": {
+      "cue": "vanishes",
+      "text": "A declined card falls through to status = \"paid\". Never swallow errors silently."
+     }
+    },
+    "term": {
+     "cmd": "$ python checkout.py bad   # test card: declined",
+     "out": [
+      [
+       "order 1042 status: paid",
+       "red"
+      ]
+     ],
+     "cue": "marks the order",
+     "x": 70,
+     "y": 706,
+     "w": 930
+    },
+    "nodes": [
+     {
+      "id": "c",
+      "icon": "server",
+      "x": 1150,
+      "y": 290,
+      "label": "Checkout",
+      "sub": "",
+      "col": "blue",
+      "cue": null,
+      "lab": "below"
+     },
+     {
+      "id": "g",
+      "icon": "card",
+      "x": 1450,
+      "y": 290,
+      "label": "Payment gateway",
+      "sub": "",
+      "col": "violet",
+      "cue": null,
+      "lab": "below"
+     },
+     {
+      "id": "v",
+      "icon": "void",
+      "x": 1450,
+      "y": 570,
+      "label": "except: pass",
+      "sub": "",
+      "col": "pink",
+      "cue": "vanishes",
+      "lab": "below"
+     },
+     {
+      "id": "o",
+      "icon": "doc",
+      "x": 1750,
+      "y": 570,
+      "label": "Order 1042",
+      "sub": "status: paid",
+      "col": "red",
+      "cue": "marks the order",
+      "lab": "below"
+     }
+    ],
+    "edges": [
+     {
+      "a": "c",
+      "b": "g",
+      "cue": "payment call",
+      "flow": 3,
+      "col": "cyan"
+     },
+     {
+      "a": "g",
+      "b": "v",
+      "cue": "vanishes",
+      "flow": 3,
+      "col": "red"
+     },
+     {
+      "a": "c",
+      "b": "o",
+      "cue": "marks the order",
+      "flow": 2,
+      "col": "red"
+     }
+    ],
+    "events": [
+     {
+      "type": "fail",
+      "node": "g",
+      "style": "down",
+      "cue": "declined"
+     },
+     {
+      "type": "stamp",
+      "x": 1600,
+      "y": 745,
+      "text": "NOBODY PAID",
+      "cue": "nobody paid"
+     }
+    ]
+   },
+   "narration": "Asked to make checkout more robust, the agent wraps the payment call in try, except, pass. Now when the card is declined, the error just vanishes, and the very next line marks the order as paid. No crash, no log, no alert. You ship products nobody paid for.",
+   "type": "ig"
+  },
+  {
+   "ig": {
+    "kind": "pr",
+    "state": "good",
+    "tag": "BUG 4 · THE SENIOR'S FIX",
+    "head": "Catch it. Handle it. Log it.",
+    "pr": {
+     "title": "Suggested change",
+     "num": 358,
+     "file": "checkout.py",
+     "accent": "pink",
+     "author": "senior-dev",
+     "fs": 22,
+     "lh": 38,
+     "lines": [
+      [
+       "-",
+       "    except Exception:"
+      ],
+      [
+       "-",
+       "        pass"
+      ],
+      [
+       "+",
+       "    except CardDeclined:"
+      ],
+      [
+       "+",
+       "        log.warning(\"payment declined for order %s\", order.id)"
+      ],
+      [
+       "+",
+       "        order.status = \"payment_failed\""
+      ],
+      [
+       "+",
+       "        return order"
+      ],
+      [
+       " ",
+       "    order.status = \"paid\""
+      ]
+     ],
+     "flag": {
+      "line": 2,
+      "span": 4,
+      "cue": "catch only"
+     },
+     "comment": {
+      "cue": "review comment",
+      "text": "What happens to the customer when this fails? Handle the decline, let everything else crash."
+     }
+    },
+    "term": {
+     "cmd": "$ python checkout.py fixed",
+     "out": [
+      [
+       "WARNING payment declined for order 1042",
+       "amber"
+      ],
+      [
+       "order 1042 status: payment_failed",
+       "green"
+      ]
+     ],
+     "cue": "logs a warning",
+     "x": 1060,
+     "y": 650,
+     "w": 790
+    },
+    "nodes": [
+     {
+      "id": "g",
+      "icon": "card",
+      "x": 1150,
+      "y": 290,
+      "label": "Payment gateway",
+      "sub": "declined",
+      "col": "violet",
+      "cue": null,
+      "lab": "below"
+     },
+     {
+      "id": "h",
+      "icon": "shield",
+      "x": 1450,
+      "y": 290,
+      "label": "except CardDeclined",
+      "sub": "",
+      "col": "green",
+      "cue": "catch only",
+      "lab": "below"
+     },
+     {
+      "id": "l",
+      "icon": "monitor",
+      "x": 1750,
+      "y": 290,
+      "label": "Logs",
+      "sub": "warning",
+      "col": "amber",
+      "cue": "logs a warning",
+      "lab": "below"
+     },
+     {
+      "id": "o",
+      "icon": "doc",
+      "x": 1450,
+      "y": 500,
+      "label": "Order 1042",
+      "sub": "payment_failed",
+      "col": "green",
+      "cue": "payment failed",
+      "lab": "right"
+     }
+    ],
+    "edges": [
+     {
+      "a": "g",
+      "b": "h",
+      "cue": "catch only",
+      "flow": 3,
+      "col": "cyan"
+     },
+     {
+      "a": "h",
+      "b": "l",
+      "cue": "logs a warning",
+      "flow": 3,
+      "col": "amber"
+     },
+     {
+      "a": "h",
+      "b": "o",
+      "cue": "payment failed",
+      "flow": 3,
+      "col": "green"
+     }
+    ]
+   },
+   "narration": "The fix: catch only the error you expect, and handle it on purpose. A declined card marks the order as payment failed and logs a warning. Anything unexpected still crashes loudly, so you find out. The review comment: what happens to the customer when this fails? Never accept an empty except.",
+   "type": "ig"
+  },
+  {
+   "chapter": "Bug 5: Secrets and PII in logs",
+   "ig": {
+    "kind": "card",
+    "n": 5,
+    "head": "Passwords in your logs",
+    "sub": "the bug from the opening pull request",
+    "icon": "doc",
+    "col": "teal"
+   },
+   "narration": "Bug five. Passwords in your logs.",
+   "type": "ig"
+  },
+  {
+   "ig": {
+    "kind": "pr",
+    "state": "bad",
+    "tag": "BUG 5 · THE AI'S PULL REQUEST",
+    "head": "Passwords in your logs",
+    "pr": {
+     "title": "Add debug logging to login",
+     "num": 482,
+     "file": "auth.py",
+     "accent": "teal",
+     "lines": [
+      [
+       " ",
+       "@app.post(\"/login\")"
+      ],
+      [
+       " ",
+       "def login():"
+      ],
+      [
+       " ",
+       "    body = request.get_json()"
+      ],
+      [
+       "+",
+       "    log.info(\"login request: %s\", body)"
+      ],
+      [
+       " ",
+       "    user = authenticate(body[\"email\"], body[\"password\"])"
+      ]
+     ],
+     "t0": "debug logging",
+     "ci": {
+      "text": "3 passed in 0.08s",
+      "cue": "three tests"
+     },
+     "flag": {
+      "line": 3,
+      "cue": "whole request"
+     },
+     "comment": {
+      "cue": "plain text",
+      "text": "This logs the raw body, password included. Log events, not payloads."
+     }
+    },
+    "term": {
+     "cmd": "$ python demo.py auth_bad",
+     "out": [
+      [
+       "INFO login request: {'email': 'ana@shop.io', 'password': '<PASSWORD>'}",
+       "red"
+      ]
+     ],
+     "cue": "every login",
+     "x": 70,
+     "y": 668,
+     "w": 930
+    },
+    "nodes": [
+     {
+      "id": "u",
+      "icon": "users",
+      "x": 1150,
+      "y": 290,
+      "label": "Users",
+      "sub": "",
+      "col": "cyan",
+      "cue": null,
+      "lab": "below"
+     },
+     {
+      "id": "a",
+      "icon": "server",
+      "x": 1430,
+      "y": 290,
+      "label": "Login API",
+      "sub": "",
+      "col": "blue",
+      "cue": null,
+      "lab": "below"
+     },
+     {
+      "id": "l",
+      "icon": "doc",
+      "x": 1710,
+      "y": 290,
+      "label": "Log files",
+      "sub": "email + password",
+      "col": "red",
+      "cue": "every login",
+      "lab": "below"
+     },
+     {
+      "id": "v",
+      "icon": "users",
+      "x": 1710,
+      "y": 570,
+      "label": "Engineers, log tools",
+      "sub": "can read it all",
+      "col": "red",
+      "cue": "every engineer",
+      "lab": "below"
+     }
+    ],
+    "edges": [
+     {
+      "a": "u",
+      "b": "a",
+      "cue": "login handler",
+      "flow": 3,
+      "col": "cyan"
+     },
+     {
+      "a": "a",
+      "b": "l",
+      "cue": "every login",
+      "flow": 4,
+      "col": "red"
+     },
+     {
+      "a": "l",
+      "b": "v",
+      "cue": "every engineer",
+      "flow": 3,
+      "col": "red"
+     }
+    ],
+    "events": [
+     {
+      "type": "fail",
+      "node": "l",
+      "style": "down",
+      "cue": "plain text"
+     },
+     {
+      "type": "stamp",
+      "x": 1400,
+      "y": 735,
+      "text": "PASSWORDS IN LOGS",
+      "cue": "read them"
+     }
+    ]
+   },
+   "narration": "And here's that pull request from the start. The agent adds debug logging to the login handler, and logs the whole request body. All three tests pass, because they check the login, not the logs. In production, every login writes an email and a plain text password into your logs, where every engineer and every log tool can read them.",
+   "type": "ig"
+  },
+  {
+   "ig": {
+    "kind": "pr",
+    "state": "good",
+    "tag": "BUG 5 · THE SENIOR'S FIX",
+    "head": "Log events, not payloads",
+    "pr": {
+     "title": "Suggested change",
+     "num": 482,
+     "file": "auth.py",
+     "accent": "teal",
+     "author": "senior-dev",
+     "lines": [
+      [
+       "-",
+       "    log.info(\"login request: %s\", body)"
+      ],
+      [
+       " ",
+       "    user = authenticate(body[\"email\"], body[\"password\"])"
+      ],
+      [
+       "+",
+       "    log.info(\"login ok=%s user_id=%s\", bool(user),"
+      ],
+      [
+       "+",
+       "             user and user[\"id\"])"
+      ]
+     ],
+     "ci": {
+      "text": "3 passed in 0.08s",
+      "cue": "outcome"
+     },
+     "flag": {
+      "line": 2,
+      "span": 2,
+      "cue": "user id"
+     },
+     "comment": {
+      "cue": "review comment",
+      "text": "What exactly ends up in this log line? Now: outcome and user ID. No password."
+     }
+    },
+    "term": {
+     "cmd": "$ python demo.py auth_fixed",
+     "out": [
+      [
+       "INFO login ok=True user_id=17",
+       "green"
+      ]
+     ],
+     "cue": "never the body",
+     "x": 70,
+     "y": 628,
+     "w": 930
+    },
+    "nodes": [
+     {
+      "id": "a",
+      "icon": "server",
+      "x": 1150,
+      "y": 290,
+      "label": "Login API",
+      "sub": "",
+      "col": "blue",
+      "cue": null,
+      "lab": "below"
+     },
+     {
+      "id": "f",
+      "icon": "shield",
+      "x": 1430,
+      "y": 290,
+      "label": "Redaction filter",
+      "sub": "safety net",
+      "col": "violet",
+      "cue": "redaction",
+      "lab": "below"
+     },
+     {
+      "id": "l",
+      "icon": "doc",
+      "x": 1710,
+      "y": 290,
+      "label": "Log files",
+      "sub": "user_id + outcome",
+      "col": "green",
+      "cue": "never the body",
+      "lab": "below"
+     }
+    ],
+    "edges": [
+     {
+      "a": "a",
+      "b": "f",
+      "cue": "user id",
+      "flow": 3,
+      "col": "green"
+     },
+     {
+      "a": "f",
+      "b": "l",
+      "cue": "never the body",
+      "flow": 3,
+      "col": "green"
+     }
+    ],
+    "events": [
+     {
+      "type": "check",
+      "node": "l",
+      "cue": "never the body"
+     },
+     {
+      "type": "chip",
+      "x": 1430,
+      "y": 560,
+      "text": "OWASP Logging Cheat Sheet: don't log passwords",
+      "col": "teal",
+      "cue": "cheat sheet"
+     }
+    ]
+   },
+   "narration": "The fix: log events, not payloads. Log the user ID and the outcome, never the body. Add a redaction filter as a safety net. OWASP's logging cheat sheet lists passwords among the data that shouldn't be logged. The review comment: what exactly ends up in this log line?",
+   "type": "ig"
+  },
+  {
+   "chapter": "AI PR review checklist",
+   "ig": {
+    "kind": "recap",
+    "head": "AI PR review checklist",
+    "items": [
+     {
+      "n": 1,
+      "bad": "Hallucinated package",
+      "fix": "New package? Exists, trusted, pinned",
+      "icon": "package",
+      "col": "amber",
+      "cue": "exists"
+     },
+     {
+      "n": 2,
+      "bad": "Missing auth check",
+      "fix": "Every endpoint checks ownership",
+      "icon": "lock",
+      "col": "violet",
+      "cue": "endpoint"
+     },
+     {
+      "n": 3,
+      "bad": "N+1 queries",
+      "fix": "Count the queries in a test",
+      "icon": "db",
+      "col": "blue",
+      "cue": "count"
+     },
+     {
+      "n": 4,
+      "bad": "Swallowed errors",
+      "fix": "No empty except or catch",
+      "icon": "void",
+      "col": "pink",
+      "cue": "empty"
+     },
+     {
+      "n": 5,
+      "bad": "Secrets in logs",
+      "fix": "Nothing sensitive in log lines",
+      "icon": "doc",
+      "col": "teal",
+      "cue": "sensitive"
+     }
+    ]
+   },
+   "narration": "Here's the AI PR review checklist. One: every new package exists, is trusted, and is pinned. Two: every endpoint checks who owns the data. Three: count the queries. Four: no empty catch blocks. Five: nothing sensitive in the logs. And remember, green tests only prove what they test.",
+   "type": "ig"
+  },
+  {
+   "chapter": "Which bug did your AI ship?",
+   "tail": 5.5,
+   "ig": {
+    "kind": "end",
+    "head": "Which one did your AI ship?",
+    "sub": "Comment the number",
+    "next": "How Senior Developers Use AI in 2026",
+    "next_cue": "full workflow",
+    "cols": [
+     "amber",
+     "violet",
+     "blue",
+     "pink",
+     "teal"
+    ]
+   },
+   "narration": "Which of these five has your AI agent shipped? Tell me the number in the comments. And for the full workflow, how senior developers use AI in twenty twenty-six is right here.",
+   "type": "ig"
+  }
+ ]
+}

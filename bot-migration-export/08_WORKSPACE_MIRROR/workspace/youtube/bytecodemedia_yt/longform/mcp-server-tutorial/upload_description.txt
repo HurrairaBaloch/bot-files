@@ -1,0 +1,47 @@
+MCP server tutorial for 2026: build a real MCP server in Python with the official MCP Python SDK 2.3.0, then connect a Python client and call its tools. Every result on screen is real terminal output from the demo.
+
+In SDK 2.x, FastMCP was renamed to MCPServer (from mcp.server.mcpserver import MCPServer), so tutorials written for 1.x now fail with ModuleNotFoundError. This video uses the current 2.3.0 API.
+
+What we build:
+- An MCPServer named notes over a local SQLite demo database
+- 2 tools: search_notes (parameterized SQL) and add_note
+- 1 resource: notes://count
+- stdio transport, plus a Python client (stdio_client + ClientSession) that lists tools, calls them and reads the resource
+- The real JSON-RPC messages (initialize and tools/call)
+- What the model sees when a tool call is wrong (is_error: true)
+
+Tested with: Python 3.13, mcp 2.3.0. Migration guide: https://py.sdk.modelcontextprotocol.io/v2/migration/
+
+Chapters
+0:00 MCP server in Python: real output
+0:21 SDK 2.x: FastMCP renamed to MCPServer
+0:40 What MCP actually is
+0:59 Tools, resources and prompts
+1:16 Install mcp 2.3.0
+1:33 Create the MCPServer
+1:51 Your first tool with @mcp.tool()
+2:09 Input schema from type hints
+2:23 Safe SQL parameters
+2:40 A tool that writes
+2:56 Sync tools run on a worker thread
+3:15 Add a resource
+3:35 stdio transport
+3:55 The print() trap
+4:15 Connect a Python client
+4:30 Real JSON-RPC messages
+5:00 Call tools from Python
+5:18 Tool errors the model can read
+5:36 SDK 1.x vs 2.x changes
+5:54 Connect it to an AI app
+6:12 3 rules before you ship
+6:31 Recap
+
+Watch next:
+5 Bugs AI Coding Agents Ship to Production: https://youtu.be/NS1a8GLcyao
+JWT vs Session: why logout still returns 200 OK: https://youtu.be/j757KujtgXM
+
+Subscribe for real builds with real output: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+Follow: Instagram https://www.instagram.com/bytecodemedia/ | Facebook https://www.facebook.com/profile.php?id=61594163806336
+
+#coding #programming #developer #softwareengineer #tech

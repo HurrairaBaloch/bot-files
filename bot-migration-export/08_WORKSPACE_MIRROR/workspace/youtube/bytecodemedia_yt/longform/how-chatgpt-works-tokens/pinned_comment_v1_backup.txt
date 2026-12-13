@@ -1,0 +1,1 @@
+Try it: paste one sentence in your own language into a token counter and reply with the language and the number of tokens. My Urdu test, "آپ کیسے ہیں؟", was 16 tokens on the GPT-4 tokenizer and 4 on the GPT-4o one. Which part surprised you most: tokens, the loop, or why it makes things up?

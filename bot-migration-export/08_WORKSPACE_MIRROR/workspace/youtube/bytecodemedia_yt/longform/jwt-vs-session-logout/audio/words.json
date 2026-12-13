@@ -1,0 +1,5242 @@
+{
+"texts": [
+"You clicked logout, but your J W T still works. Watch the server answer two hundred, OK, and find out why logout can't revoke it.",
+"Real Express app. Log in, log out, it says ok. Now I replay the same token. Two hundred, OK. I am still alice, even though I logged out.",
+"Same app, but with express session. Log in, log out, then replay the old session cookie. Four oh one. Unauthorized. So why does the session really log you out, and the J W T doesn't?",
+"To be precise, this is about stateless J W Ts. The server checks only two things: the signature, and the expiry time. Nothing about the token is stored on the server. So when you log out, there is nothing on the server to delete.",
+"Here is every request with a J W T. The token arrives in the authorization header. The server recomputes the signature with its secret. Then it checks that the expiry is still in the future. If both pass, you get two hundred. No database. No lookup. That is why it scales so well.",
+"A session works the other way around. The cookie only holds a random session I D. The real data lives in a store on the server, in memory, Redis, or a database. Every request looks that I D up. Logout calls destroy, the row is gone, and the next lookup finds nothing. Four oh one.",
+"So what does JWT logout actually do? Usually the client deletes its copy of the token. But that only cleans your browser. If an attacker already copied the token, from a log, an X S S bug, or a stolen laptop, their copy is still valid. It works until it expires. A one hour token means one hour of access.",
+"And tokens do get copied. A request logger that prints the authorization header. A cross site scripting bug that reads local storage. A shared computer where someone never closed the tab. A token pasted into a bug report. In every one of these cases, pressing logout in your app does nothing to the copy that already left.",
+"This is not a J W T flaw. The token is doing exactly what it was designed to do: prove itself without a lookup. The bug is expecting a stateless token to support instant logout. If you need revocation, you have to add some state back. Here are three real ways, with their trade offs.",
+"Fix one. Short lived access tokens, five to fifteen minutes, plus a refresh token. The refresh token is stored on the server. Each time it is used, you issue a new one and kill the old one. That is rotation. On logout, you revoke the refresh token on the server, so no new access tokens can be minted.",
+"The trade off: the current access token still works until it expires. With fifteen minutes, that is at most fifteen minutes of exposure, not hours. And you need a refresh endpoint and a refresh store. For most apps, this is the default you want.",
+"One more detail makes rotation powerful: reuse detection. Each refresh token can be used exactly once. If an old refresh token ever shows up again, someone copied it. So the server revokes that whole token family, and both the attacker and the real user must log in again. That turns a silent theft into a loud one.",
+"Fix two. A deny list. Give every token a unique I D, the J T I claim. On logout, add that J T I to a deny list, in Redis, with a time to live equal to the token's expiry. On every request, check the list after verifying the signature.",
+"Here is the fixed route, real run. The token works. I log out, which adds its J T I to the deny list. Now I replay the same token. Four oh one. Logout finally means logout.",
+"Fix three. A token version on the user record. Put the user's current version inside the token. On every request, compare it with the database. To log out everywhere, after a password change or a stolen phone, just bump the version. Every old token fails at once. In my demo, that also returned four oh one.",
+"Now the honest trade offs. The deny list adds one fast lookup per request, but it stays small, because entries expire with the tokens. Token version also needs a user read per request, and it logs out every device, not just one. And both of them bring back state, which is the thing J W T was avoiding.",
+"Before you pick, check for these mistakes. A logout endpoint that returns ok but changes nothing on the server, like my first route. Access tokens that live for a day or a week. Refresh tokens that are never stored, so they can't be revoked. And forgetting that a password change should kill old tokens too.",
+"So which one should you pick? A normal web app on one domain? Use sessions. Instant logout is built in. Mobile apps, or many services verifying tokens? Short lived J W Ts with refresh rotation. Need to kill one token right now? Add a J T I deny list. Password changed, or log out everywhere? Bump the token version.",
+"In an interview, say this. A stateless J W T is verified by signature and expiry, so the server can't revoke it on its own. Logout only deletes the client copy. To revoke, use short expiry with refresh rotation, a J T I deny list, or a per user token version, and accept that each adds some state.",
+"Quick recap. Sessions log out for real, because the server deletes them. Stateless J W Ts stay valid until they expire. Keep access tokens short, rotate refresh tokens, and add a deny list or token version when you need instant logout.",
+"Go test your own logout right now. Replay an old token, and tell me in the comments what you got. Then watch how one database index made a query three thousand times faster, and subscribe for more real bugs."
+],
+"words": [
+[
+{
+"w": "You",
+"s": 0.0,
+"e": 0.12
+},
+{
+"w": "clicked",
+"s": 0.12,
+"e": 0.34
+},
+{
+"w": "logout,",
+"s": 0.34,
+"e": 2.06
+},
+{
+"w": "but",
+"s": 2.06,
+"e": 2.06
+},
+{
+"w": "your",
+"s": 2.06,
+"e": 2.06
+},
+{
+"w": "J",
+"s": 2.06,
+"e": 2.06
+},
+{
+"w": "W",
+"s": 2.06,
+"e": 2.06
+},
+{
+"w": "T",
+"s": 2.06,
+"e": 2.06
+},
+{
+"w": "still",
+"s": 2.06,
+"e": 2.5
+},
+{
+"w": "works.",
+"s": 2.5,
+"e": 2.9
+},
+{
+"w": "Watch",
+"s": 3.54,
+"e": 3.84
+},
+{
+"w": "the",
+"s": 3.84,
+"e": 4.06
+},
+{
+"w": "server",
+"s": 4.06,
+"e": 4.34
+},
+{
+"w": "answer",
+"s": 4.34,
+"e": 4.68
+},
+{
+"w": "two",
+"s": 4.68,
+"e": 4.94
+},
+{
+"w": "hundred,",
+"s": 4.94,
+"e": 5.36
+},
+{
+"w": "OK,",
+"s": 5.92,
+"e": 5.92
+},
+{
+"w": "and",
+"s": 6.52,
+"e": 6.58
+},
+{
+"w": "find",
+"s": 6.58,
+"e": 6.82
+},
+{
+"w": "out",
+"s": 6.82,
+"e": 7.04
+},
+{
+"w": "why",
+"s": 7.04,
+"e": 7.26
+},
+{
+"w": "logout",
+"s": 7.26,
+"e": 7.8
+},
+{
+"w": "can't",
+"s": 7.8,
+"e": 8.14
+},
+{
+"w": "revoke",
+"s": 8.14,
+"e": 8.38
+},
+{
+"w": "it.",
+"s": 8.38,
+"e": 8.68
+}
+],
+[
+{
+"w": "Real",
+"s": 0.0,
+"e": 0.39
+},
+{
+"w": "Express",
+"s": 0.39,
+"e": 0.78
+},
+{
+"w": "app.",
+"s": 0.78,
+"e": 1.06
+},
+{
+"w": "Log",
+"s": 1.72,
+"e": 1.76
+},
+{
+"w": "in,",
+"s": 1.76,
+"e": 2.04
+},
+{
+"w": "log",
+"s": 2.32,
+"e": 2.32
+},
+{
+"w": "out,",
+"s": 2.32,
+"e": 2.62
+},
+{
+"w": "it",
+"s": 2.72,
+"e": 2.8
+},
+{
+"w": "says",
+"s": 2.8,
+"e": 2.96
+},
+{
+"w": "ok.",
+"s": 2.96,
+"e": 3.34
+},
+{
+"w": "Now",
+"s": 3.94,
+"e": 4.1
+},
+{
+"w": "I",
+"s": 4.1,
+"e": 4.3
+},
+{
+"w": "replay",
+"s": 4.3,
+"e": 4.6
+},
+{
+"w": "the",
+"s": 4.6,
+"e": 4.82
+},
+{
+"w": "same",
+"s": 4.82,
+"e": 5.06
+},
+{
+"w": "token.",
+"s": 5.06,
+"e": 5.44
+},
+{
+"w": "Two",
+"s": 6.1,
+"e": 6.187
+},
+{
+"w": "hundred,",
+"s": 6.187,
+"e": 6.42
+},
+{
+"w": "OK.",
+"s": 6.42,
+"e": 6.94
+},
+{
+"w": "I",
+"s": 7.32,
+"e": 7.46
+},
+{
+"w": "am",
+"s": 7.46,
+"e": 7.56
+},
+{
+"w": "still",
+"s": 7.56,
+"e": 7.84
+},
+{
+"w": "alice,",
+"s": 7.84,
+"e": 8.2
+},
+{
+"w": "even",
+"s": 8.44,
+"e": 8.62
+},
+{
+"w": "though",
+"s": 8.62,
+"e": 8.76
+},
+{
+"w": "I",
+"s": 8.76,
+"e": 8.94
+},
+{
+"w": "logged",
+"s": 8.94,
+"e": 9.18
+},
+{
+"w": "out.",
+"s": 9.18,
+"e": 9.48
+}
+],
+[
+{
+"w": "Same",
+"s": 0.0,
+"e": 0.3
+},
+{
+"w": "app,",
+"s": 0.3,
+"e": 0.58
+},
+{
+"w": "but",
+"s": 0.58,
+"e": 0.78
+},
+{
+"w": "with",
+"s": 0.78,
+"e": 0.94
+},
+{
+"w": "express",
+"s": 0.94,
+"e": 1.32
+},
+{
+"w": "session.",
+"s": 1.32,
+"e": 1.7
+},
+{
+"w": "Log",
+"s": 2.54,
+"e": 2.64
+},
+{
+"w": "in,",
+"s": 2.64,
+"e": 2.92
+},
+{
+"w": "log",
+"s": 3.3,
+"e": 3.32
+},
+{
+"w": "out,",
+"s": 3.32,
+"e": 3.64
+},
+{
+"w": "then",
+"s": 3.86,
+"e": 3.9
+},
+{
+"w": "replay",
+"s": 3.9,
+"e": 4.26
+},
+{
+"w": "the",
+"s": 4.26,
+"e": 4.44
+},
+{
+"w": "old",
+"s": 4.44,
+"e": 4.68
+},
+{
+"w": "session",
+"s": 4.68,
+"e": 5.04
+},
+{
+"w": "cookie.",
+"s": 5.04,
+"e": 5.46
+},
+{
+"w": "Four",
+"s": 6.02,
+"e": 6.204
+},
+{
+"w": "oh",
+"s": 6.204,
+"e": 6.296
+},
+{
+"w": "one.",
+"s": 6.296,
+"e": 6.48
+},
+{
+"w": "Unauthorized.",
+"s": 7.28,
+"e": 7.74
+},
+{
+"w": "So",
+"s": 8.54,
+"e": 8.62
+},
+{
+"w": "why",
+"s": 8.62,
+"e": 8.82
+},
+{
+"w": "does",
+"s": 8.82,
+"e": 9.0
+},
+{
+"w": "the",
+"s": 9.0,
+"e": 9.16
+},
+{
+"w": "session",
+"s": 9.16,
+"e": 9.46
+},
+{
+"w": "really",
+"s": 9.46,
+"e": 9.74
+},
+{
+"w": "log",
+"s": 9.74,
+"e": 10.06
+},
+{
+"w": "you",
+"s": 10.06,
+"e": 10.26
+},
+{
+"w": "out,",
+"s": 10.26,
+"e": 10.5
+},
+{
+"w": "and",
+"s": 10.5,
+"e": 10.78
+},
+{
+"w": "the",
+"s": 10.78,
+"e": 10.9
+},
+{
+"w": "J",
+"s": 10.9,
+"e": 11.133
+},
+{
+"w": "W",
+"s": 11.133,
+"e": 11.367
+},
+{
+"w": "T",
+"s": 11.367,
+"e": 11.6
+},
+{
+"w": "doesn't?",
+"s": 11.6,
+"e": 12.0
+}
+],
+[
+{
+"w": "To",
+"s": 0.0,
+"e": 0.1
+},
+{
+"w": "be",
+"s": 0.1,
+"e": 0.22
+},
+{
+"w": "precise,",
+"s": 0.22,
+"e": 0.64
+},
+{
+"w": "this",
+"s": 0.92,
+"e": 1.0
+},
+{
+"w": "is",
+"s": 1.0,
+"e": 1.16
+},
+{
+"w": "about",
+"s": 1.16,
+"e": 1.4
+},
+{
+"w": "stateless",
+"s": 1.4,
+"e": 1.98
+},
+{
+"w": "J",
+"s": 1.98,
+"e": 2.36
+},
+{
+"w": "W",
+"s": 2.36,
+"e": 2.74
+},
+{
+"w": "Ts.",
+"s": 2.74,
+"e": 3.02
+},
+{
+"w": "The",
+"s": 3.8,
+"e": 4.02
+},
+{
+"w": "server",
+"s": 4.02,
+"e": 4.3
+},
+{
+"w": "checks",
+"s": 4.3,
+"e": 4.62
+},
+{
+"w": "only",
+"s": 4.62,
+"e": 4.92
+},
+{
+"w": "two",
+"s": 4.92,
+"e": 5.2
+},
+{
+"w": "things:",
+"s": 5.2,
+"e": 5.64
+},
+{
+"w": "the",
+"s": 6.0,
+"e": 6.18
+},
+{
+"w": "signature,",
+"s": 6.18,
+"e": 6.5
+},
+{
+"w": "and",
+"s": 6.5,
+"e": 7.08
+},
+{
+"w": "the",
+"s": 7.08,
+"e": 7.2
+},
+{
+"w": "expiry",
+"s": 7.2,
+"e": 7.72
+},
+{
+"w": "time.",
+"s": 7.72,
+"e": 8.12
+},
+{
+"w": "Nothing",
+"s": 8.82,
+"e": 9.04
+},
+{
+"w": "about",
+"s": 9.04,
+"e": 9.28
+},
+{
+"w": "the",
+"s": 9.28,
+"e": 9.44
+},
+{
+"w": "token",
+"s": 9.44,
+"e": 9.78
+},
+{
+"w": "is",
+"s": 9.78,
+"e": 10.06
+},
+{
+"w": "stored",
+"s": 10.16,
+"e": 10.4
+},
+{
+"w": "on",
+"s": 10.4,
+"e": 10.66
+},
+{
+"w": "the",
+"s": 10.66,
+"e": 10.8
+},
+{
+"w": "server.",
+"s": 10.8,
+"e": 11.06
+},
+{
+"w": "So",
+"s": 11.06,
+"e": 11.8
+},
+{
+"w": "when",
+"s": 11.8,
+"e": 12.0
+},
+{
+"w": "you",
+"s": 12.0,
+"e": 12.12
+},
+{
+"w": "log",
+"s": 12.12,
+"e": 12.36
+},
+{
+"w": "out,",
+"s": 12.36,
+"e": 12.7
+},
+{
+"w": "there",
+"s": 12.7,
+"e": 13.0
+},
+{
+"w": "is",
+"s": 13.0,
+"e": 13.14
+},
+{
+"w": "nothing",
+"s": 13.14,
+"e": 13.4
+},
+{
+"w": "on",
+"s": 13.4,
+"e": 13.74
+},
+{
+"w": "the",
+"s": 13.74,
+"e": 13.88
+},
+{
+"w": "server",
+"s": 13.88,
+"e": 14.16
+},
+{
+"w": "to",
+"s": 14.16,
+"e": 14.36
+},
+{
+"w": "delete.",
+"s": 14.36,
+"e": 14.62
+}
+],
+[
+{
+"w": "Here",
+"s": 0.0,
+"e": 0.18
+},
+{
+"w": "is",
+"s": 0.18,
+"e": 0.36
+},
+{
+"w": "every",
+"s": 0.36,
+"e": 0.66
+},
+{
+"w": "request",
+"s": 0.66,
+"e": 1.14
+},
+{
+"w": "with",
+"s": 1.14,
+"e": 1.4
+},
+{
+"w": "a",
+"s": 1.4,
+"e": 1.66
+},
+{
+"w": "J",
+"s": 1.66,
+"e": 1.84
+},
+{
+"w": "W",
+"s": 1.84,
+"e": 2.06
+},
+{
+"w": "T.",
+"s": 2.06,
+"e": 2.54
+},
+{
+"w": "The",
+"s": 3.16,
+"e": 3.3
+},
+{
+"w": "token",
+"s": 3.3,
+"e": 3.68
+},
+{
+"w": "arrives",
+"s": 3.68,
+"e": 4.2
+},
+{
+"w": "in",
+"s": 4.2,
+"e": 4.54
+},
+{
+"w": "the",
+"s": 4.54,
+"e": 4.68
+},
+{
+"w": "authorization",
+"s": 4.68,
+"e": 5.16
+},
+{
+"w": "header.",
+"s": 5.16,
+"e": 5.66
+},
+{
+"w": "The",
+"s": 6.34,
+"e": 6.5
+},
+{
+"w": "server",
+"s": 6.5,
+"e": 6.8
+},
+{
+"w": "recomputes",
+"s": 6.8,
+"e": 7.48
+},
+{
+"w": "the",
+"s": 7.48,
+"e": 7.68
+},
+{
+"w": "signature",
+"s": 7.68,
+"e": 8.02
+},
+{
+"w": "with",
+"s": 8.02,
+"e": 8.113
+},
+{
+"w": "its",
+"s": 8.113,
+"e": 8.207
+},
+{
+"w": "secret.",
+"s": 8.207,
+"e": 8.3
+},
+{
+"w": "Then",
+"s": 8.3,
+"e": 8.46
+},
+{
+"w": "it",
+"s": 8.46,
+"e": 9.66
+},
+{
+"w": "checks",
+"s": 9.66,
+"e": 9.92
+},
+{
+"w": "that",
+"s": 9.92,
+"e": 10.22
+},
+{
+"w": "the",
+"s": 10.22,
+"e": 10.34
+},
+{
+"w": "expiry",
+"s": 10.34,
+"e": 10.88
+},
+{
+"w": "is",
+"s": 10.88,
+"e": 11.14
+},
+{
+"w": "still",
+"s": 11.14,
+"e": 11.36
+},
+{
+"w": "in",
+"s": 11.36,
+"e": 11.52
+},
+{
+"w": "the",
+"s": 11.52,
+"e": 11.62
+},
+{
+"w": "future.",
+"s": 11.62,
+"e": 11.96
+},
+{
+"w": "If",
+"s": 12.58,
+"e": 12.72
+},
+{
+"w": "both",
+"s": 12.72,
+"e": 12.96
+},
+{
+"w": "pass,",
+"s": 12.96,
+"e": 13.4
+},
+{
+"w": "you",
+"s": 13.66,
+"e": 13.72
+},
+{
+"w": "get",
+"s": 13.72,
+"e": 13.88
+},
+{
+"w": "two",
+"s": 13.88,
+"e": 14.1
+},
+{
+"w": "hundred.",
+"s": 14.1,
+"e": 14.44
+},
+{
+"w": "No",
+"s": 14.92,
+"e": 15.14
+},
+{
+"w": "database.",
+"s": 15.14,
+"e": 15.58
+},
+{
+"w": "No",
+"s": 16.26,
+"e": 16.42
+},
+{
+"w": "lookup.",
+"s": 16.42,
+"e": 16.68
+},
+{
+"w": "That",
+"s": 17.26,
+"e": 17.4
+},
+{
+"w": "is",
+"s": 17.4,
+"e": 17.52
+},
+{
+"w": "why",
+"s": 17.52,
+"e": 17.72
+},
+{
+"w": "it",
+"s": 17.72,
+"e": 17.82
+},
+{
+"w": "scales",
+"s": 17.82,
+"e": 18.08
+},
+{
+"w": "so",
+"s": 18.08,
+"e": 18.34
+},
+{
+"w": "well.",
+"s": 18.34,
+"e": 18.56
+}
+],
+[
+{
+"w": "A",
+"s": 0.0,
+"e": 0.16
+},
+{
+"w": "session",
+"s": 0.16,
+"e": 0.38
+},
+{
+"w": "works",
+"s": 0.38,
+"e": 0.72
+},
+{
+"w": "the",
+"s": 0.72,
+"e": 0.92
+},
+{
+"w": "other",
+"s": 0.92,
+"e": 1.12
+},
+{
+"w": "way",
+"s": 1.12,
+"e": 1.34
+},
+{
+"w": "around.",
+"s": 1.34,
+"e": 1.7
+},
+{
+"w": "The",
+"s": 2.26,
+"e": 2.34
+},
+{
+"w": "cookie",
+"s": 2.34,
+"e": 2.62
+},
+{
+"w": "only",
+"s": 2.88,
+"e": 3.02
+},
+{
+"w": "holds",
+"s": 3.02,
+"e": 3.24
+},
+{
+"w": "a",
+"s": 3.24,
+"e": 3.4
+},
+{
+"w": "random",
+"s": 3.4,
+"e": 3.7
+},
+{
+"w": "session",
+"s": 3.7,
+"e": 4.16
+},
+{
+"w": "I",
+"s": 4.16,
+"e": 4.4
+},
+{
+"w": "D.",
+"s": 4.4,
+"e": 4.58
+},
+{
+"w": "The",
+"s": 5.14,
+"e": 5.3
+},
+{
+"w": "real",
+"s": 5.3,
+"e": 5.56
+},
+{
+"w": "data",
+"s": 5.56,
+"e": 5.9
+},
+{
+"w": "lives",
+"s": 5.9,
+"e": 6.28
+},
+{
+"w": "in",
+"s": 6.28,
+"e": 6.5
+},
+{
+"w": "a",
+"s": 6.5,
+"e": 6.62
+},
+{
+"w": "store",
+"s": 6.62,
+"e": 6.8
+},
+{
+"w": "on",
+"s": 6.8,
+"e": 7.04
+},
+{
+"w": "the",
+"s": 7.04,
+"e": 7.18
+},
+{
+"w": "server,",
+"s": 7.18,
+"e": 7.52
+},
+{
+"w": "in",
+"s": 7.76,
+"e": 7.9
+},
+{
+"w": "memory,",
+"s": 7.9,
+"e": 8.22
+},
+{
+"w": "Redis,",
+"s": 8.66,
+"e": 8.92
+},
+{
+"w": "or",
+"s": 9.1,
+"e": 9.26
+},
+{
+"w": "a",
+"s": 9.26,
+"e": 9.46
+},
+{
+"w": "database.",
+"s": 9.46,
+"e": 9.86
+},
+{
+"w": "Every",
+"s": 10.62,
+"e": 10.84
+},
+{
+"w": "request",
+"s": 10.84,
+"e": 11.24
+},
+{
+"w": "looks",
+"s": 11.24,
+"e": 11.56
+},
+{
+"w": "that",
+"s": 11.56,
+"e": 11.8
+},
+{
+"w": "I",
+"s": 11.8,
+"e": 11.96
+},
+{
+"w": "D",
+"s": 11.96,
+"e": 12.12
+},
+{
+"w": "up.",
+"s": 12.12,
+"e": 12.38
+},
+{
+"w": "Logout",
+"s": 13.0,
+"e": 13.36
+},
+{
+"w": "calls",
+"s": 13.36,
+"e": 13.68
+},
+{
+"w": "destroy,",
+"s": 13.68,
+"e": 14.16
+},
+{
+"w": "the",
+"s": 14.52,
+"e": 14.66
+},
+{
+"w": "row",
+"s": 14.66,
+"e": 14.86
+},
+{
+"w": "is",
+"s": 14.86,
+"e": 15.08
+},
+{
+"w": "gone,",
+"s": 15.08,
+"e": 15.36
+},
+{
+"w": "and",
+"s": 15.66,
+"e": 15.76
+},
+{
+"w": "the",
+"s": 15.76,
+"e": 15.86
+},
+{
+"w": "next",
+"s": 15.86,
+"e": 16.12
+},
+{
+"w": "lookup",
+"s": 16.12,
+"e": 16.38
+},
+{
+"w": "finds",
+"s": 16.38,
+"e": 16.76
+},
+{
+"w": "nothing.",
+"s": 16.76,
+"e": 17.16
+},
+{
+"w": "Four",
+"s": 17.76,
+"e": 18.0
+},
+{
+"w": "oh",
+"s": 18.0,
+"e": 18.14
+},
+{
+"w": "one.",
+"s": 18.14,
+"e": 18.36
+}
+],
+[
+{
+"w": "So",
+"s": 0.0,
+"e": 0.18
+},
+{
+"w": "what",
+"s": 0.26,
+"e": 0.38
+},
+{
+"w": "does",
+"s": 0.38,
+"e": 0.6
+},
+{
+"w": "JWT",
+"s": 0.6,
+"e": 1.42
+},
+{
+"w": "logout",
+"s": 1.42,
+"e": 1.66
+},
+{
+"w": "actually",
+"s": 1.66,
+"e": 1.98
+},
+{
+"w": "do?",
+"s": 1.98,
+"e": 2.1
+},
+{
+"w": "Usually",
+"s": 2.46,
+"e": 2.46
+},
+{
+"w": "the",
+"s": 2.46,
+"e": 3.7
+},
+{
+"w": "client",
+"s": 3.7,
+"e": 4.02
+},
+{
+"w": "deletes",
+"s": 4.02,
+"e": 4.48
+},
+{
+"w": "its",
+"s": 4.48,
+"e": 4.64
+},
+{
+"w": "copy",
+"s": 4.64,
+"e": 4.88
+},
+{
+"w": "of",
+"s": 4.88,
+"e": 5.1
+},
+{
+"w": "the",
+"s": 5.1,
+"e": 5.22
+},
+{
+"w": "token.",
+"s": 5.22,
+"e": 5.56
+},
+{
+"w": "But",
+"s": 6.14,
+"e": 6.32
+},
+{
+"w": "that",
+"s": 6.5,
+"e": 6.5
+},
+{
+"w": "only",
+"s": 6.5,
+"e": 6.82
+},
+{
+"w": "cleans",
+"s": 6.82,
+"e": 7.16
+},
+{
+"w": "your",
+"s": 7.16,
+"e": 7.38
+},
+{
+"w": "browser.",
+"s": 7.38,
+"e": 7.76
+},
+{
+"w": "If",
+"s": 8.44,
+"e": 8.52
+},
+{
+"w": "an",
+"s": 8.52,
+"e": 8.62
+},
+{
+"w": "attacker",
+"s": 8.62,
+"e": 9.08
+},
+{
+"w": "already",
+"s": 9.08,
+"e": 9.42
+},
+{
+"w": "copied",
+"s": 9.42,
+"e": 9.78
+},
+{
+"w": "the",
+"s": 9.78,
+"e": 9.96
+},
+{
+"w": "token,",
+"s": 9.96,
+"e": 10.32
+},
+{
+"w": "from",
+"s": 10.32,
+"e": 10.76
+},
+{
+"w": "a",
+"s": 10.76,
+"e": 10.92
+},
+{
+"w": "log,",
+"s": 10.92,
+"e": 11.2
+},
+{
+"w": "an",
+"s": 11.54,
+"e": 11.58
+},
+{
+"w": "X",
+"s": 11.58,
+"e": 11.76
+},
+{
+"w": "S",
+"s": 11.76,
+"e": 11.94
+},
+{
+"w": "S",
+"s": 11.94,
+"e": 12.12
+},
+{
+"w": "bug,",
+"s": 12.12,
+"e": 12.44
+},
+{
+"w": "or",
+"s": 12.76,
+"e": 12.92
+},
+{
+"w": "a",
+"s": 12.92,
+"e": 13.1
+},
+{
+"w": "stolen",
+"s": 13.1,
+"e": 13.36
+},
+{
+"w": "laptop,",
+"s": 13.36,
+"e": 13.9
+},
+{
+"w": "their",
+"s": 14.4,
+"e": 14.52
+},
+{
+"w": "copy",
+"s": 14.52,
+"e": 14.82
+},
+{
+"w": "is",
+"s": 14.82,
+"e": 15.04
+},
+{
+"w": "still",
+"s": 15.04,
+"e": 15.3
+},
+{
+"w": "valid.",
+"s": 15.3,
+"e": 15.66
+},
+{
+"w": "It",
+"s": 16.2,
+"e": 16.36
+},
+{
+"w": "works",
+"s": 16.36,
+"e": 16.56
+},
+{
+"w": "until",
+"s": 16.56,
+"e": 16.88
+},
+{
+"w": "it",
+"s": 16.88,
+"e": 17.04
+},
+{
+"w": "expires.",
+"s": 17.04,
+"e": 17.44
+},
+{
+"w": "A",
+"s": 18.26,
+"e": 18.42
+},
+{
+"w": "one",
+"s": 18.42,
+"e": 18.62
+},
+{
+"w": "hour",
+"s": 18.62,
+"e": 18.84
+},
+{
+"w": "token",
+"s": 18.84,
+"e": 19.32
+},
+{
+"w": "means",
+"s": 19.32,
+"e": 19.64
+},
+{
+"w": "one",
+"s": 19.64,
+"e": 20.04
+},
+{
+"w": "hour",
+"s": 20.04,
+"e": 20.26
+},
+{
+"w": "of",
+"s": 20.26,
+"e": 20.44
+},
+{
+"w": "access.",
+"s": 20.44,
+"e": 20.82
+}
+],
+[
+{
+"w": "And",
+"s": 0.0,
+"e": 0.14
+},
+{
+"w": "tokens",
+"s": 0.14,
+"e": 0.58
+},
+{
+"w": "do",
+"s": 0.58,
+"e": 0.92
+},
+{
+"w": "get",
+"s": 0.92,
+"e": 1.1
+},
+{
+"w": "copied.",
+"s": 1.1,
+"e": 1.52
+},
+{
+"w": "A",
+"s": 2.1,
+"e": 2.22
+},
+{
+"w": "request",
+"s": 2.22,
+"e": 2.58
+},
+{
+"w": "logger",
+"s": 2.58,
+"e": 3.0
+},
+{
+"w": "that",
+"s": 3.0,
+"e": 3.3
+},
+{
+"w": "prints",
+"s": 3.3,
+"e": 3.5
+},
+{
+"w": "the",
+"s": 3.5,
+"e": 3.72
+},
+{
+"w": "authorization",
+"s": 4.16,
+"e": 4.24
+},
+{
+"w": "header.",
+"s": 4.24,
+"e": 4.7
+},
+{
+"w": "A",
+"s": 5.26,
+"e": 5.44
+},
+{
+"w": "cross",
+"s": 5.44,
+"e": 5.72
+},
+{
+"w": "site",
+"s": 5.72,
+"e": 6.06
+},
+{
+"w": "scripting",
+"s": 6.06,
+"e": 6.54
+},
+{
+"w": "bug",
+"s": 6.54,
+"e": 6.92
+},
+{
+"w": "that",
+"s": 6.92,
+"e": 7.28
+},
+{
+"w": "reads",
+"s": 7.28,
+"e": 7.58
+},
+{
+"w": "local",
+"s": 7.58,
+"e": 7.86
+},
+{
+"w": "storage.",
+"s": 7.86,
+"e": 8.36
+},
+{
+"w": "A",
+"s": 8.98,
+"e": 9.16
+},
+{
+"w": "shared",
+"s": 9.16,
+"e": 9.44
+},
+{
+"w": "computer",
+"s": 9.44,
+"e": 9.92
+},
+{
+"w": "where",
+"s": 9.92,
+"e": 10.18
+},
+{
+"w": "someone",
+"s": 10.18,
+"e": 10.46
+},
+{
+"w": "never",
+"s": 10.46,
+"e": 10.82
+},
+{
+"w": "closed",
+"s": 10.82,
+"e": 11.14
+},
+{
+"w": "the",
+"s": 11.14,
+"e": 11.36
+},
+{
+"w": "tab.",
+"s": 11.36,
+"e": 11.7
+},
+{
+"w": "A",
+"s": 12.2,
+"e": 12.38
+},
+{
+"w": "token",
+"s": 12.38,
+"e": 12.76
+},
+{
+"w": "pasted",
+"s": 12.76,
+"e": 13.36
+},
+{
+"w": "into",
+"s": 13.36,
+"e": 13.6
+},
+{
+"w": "a",
+"s": 13.6,
+"e": 13.76
+},
+{
+"w": "bug",
+"s": 13.76,
+"e": 13.98
+},
+{
+"w": "report.",
+"s": 13.98,
+"e": 14.42
+},
+{
+"w": "In",
+"s": 15.12,
+"e": 15.24
+},
+{
+"w": "every",
+"s": 15.24,
+"e": 15.54
+},
+{
+"w": "one",
+"s": 15.54,
+"e": 15.7
+},
+{
+"w": "of",
+"s": 15.7,
+"e": 15.82
+},
+{
+"w": "these",
+"s": 15.82,
+"e": 15.98
+},
+{
+"w": "cases,",
+"s": 15.98,
+"e": 16.42
+},
+{
+"w": "pressing",
+"s": 16.86,
+"e": 17.12
+},
+{
+"w": "logout",
+"s": 17.12,
+"e": 17.58
+},
+{
+"w": "in",
+"s": 17.58,
+"e": 17.7
+},
+{
+"w": "your",
+"s": 17.7,
+"e": 17.82
+},
+{
+"w": "app",
+"s": 17.82,
+"e": 18.04
+},
+{
+"w": "does",
+"s": 18.04,
+"e": 18.3
+},
+{
+"w": "nothing",
+"s": 18.3,
+"e": 18.56
+},
+{
+"w": "to",
+"s": 18.56,
+"e": 18.84
+},
+{
+"w": "the",
+"s": 18.84,
+"e": 18.96
+},
+{
+"w": "copy",
+"s": 18.96,
+"e": 19.26
+},
+{
+"w": "that",
+"s": 19.26,
+"e": 19.5
+},
+{
+"w": "already",
+"s": 19.5,
+"e": 19.8
+},
+{
+"w": "left.",
+"s": 19.8,
+"e": 20.14
+}
+],
+[
+{
+"w": "This",
+"s": 0.0,
+"e": 0.2
+},
+{
+"w": "is",
+"s": 0.2,
+"e": 0.42
+},
+{
+"w": "not",
+"s": 0.42,
+"e": 0.66
+},
+{
+"w": "a",
+"s": 0.66,
+"e": 0.94
+},
+{
+"w": "J",
+"s": 0.94,
+"e": 1.24
+},
+{
+"w": "W",
+"s": 1.24,
+"e": 1.54
+},
+{
+"w": "T",
+"s": 1.54,
+"e": 1.84
+},
+{
+"w": "flaw.",
+"s": 1.84,
+"e": 2.2
+},
+{
+"w": "The",
+"s": 2.74,
+"e": 2.9
+},
+{
+"w": "token",
+"s": 2.9,
+"e": 3.2
+},
+{
+"w": "is",
+"s": 3.2,
+"e": 3.5
+},
+{
+"w": "doing",
+"s": 3.5,
+"e": 3.8
+},
+{
+"w": "exactly",
+"s": 3.8,
+"e": 4.28
+},
+{
+"w": "what",
+"s": 4.28,
+"e": 4.62
+},
+{
+"w": "it",
+"s": 4.62,
+"e": 4.72
+},
+{
+"w": "was",
+"s": 4.72,
+"e": 4.86
+},
+{
+"w": "designed",
+"s": 4.86,
+"e": 5.22
+},
+{
+"w": "to",
+"s": 5.22,
+"e": 5.44
+},
+{
+"w": "do:",
+"s": 5.44,
+"e": 5.86
+},
+{
+"w": "prove",
+"s": 6.04,
+"e": 6.28
+},
+{
+"w": "itself",
+"s": 6.28,
+"e": 6.64
+},
+{
+"w": "without",
+"s": 6.64,
+"e": 6.94
+},
+{
+"w": "a",
+"s": 6.94,
+"e": 7.1
+},
+{
+"w": "lookup.",
+"s": 7.1,
+"e": 7.44
+},
+{
+"w": "The",
+"s": 8.04,
+"e": 8.18
+},
+{
+"w": "bug",
+"s": 8.18,
+"e": 8.4
+},
+{
+"w": "is",
+"s": 8.4,
+"e": 8.6
+},
+{
+"w": "expecting",
+"s": 8.6,
+"e": 9.04
+},
+{
+"w": "a",
+"s": 9.04,
+"e": 9.34
+},
+{
+"w": "stateless",
+"s": 9.34,
+"e": 9.8
+},
+{
+"w": "token",
+"s": 9.8,
+"e": 10.18
+},
+{
+"w": "to",
+"s": 10.18,
+"e": 10.44
+},
+{
+"w": "support",
+"s": 10.44,
+"e": 10.82
+},
+{
+"w": "instant",
+"s": 10.82,
+"e": 11.3
+},
+{
+"w": "logout.",
+"s": 11.3,
+"e": 11.86
+},
+{
+"w": "If",
+"s": 12.32,
+"e": 12.46
+},
+{
+"w": "you",
+"s": 12.46,
+"e": 12.6
+},
+{
+"w": "need",
+"s": 12.6,
+"e": 12.8
+},
+{
+"w": "revocation,",
+"s": 12.8,
+"e": 13.2
+},
+{
+"w": "you",
+"s": 13.84,
+"e": 13.94
+},
+{
+"w": "have",
+"s": 13.94,
+"e": 14.08
+},
+{
+"w": "to",
+"s": 14.08,
+"e": 14.24
+},
+{
+"w": "add",
+"s": 14.24,
+"e": 14.48
+},
+{
+"w": "some",
+"s": 14.48,
+"e": 14.68
+},
+{
+"w": "state",
+"s": 14.68,
+"e": 14.98
+},
+{
+"w": "back.",
+"s": 14.98,
+"e": 15.32
+},
+{
+"w": "Here",
+"s": 15.96,
+"e": 16.12
+},
+{
+"w": "are",
+"s": 16.12,
+"e": 16.28
+},
+{
+"w": "three",
+"s": 16.28,
+"e": 16.6
+},
+{
+"w": "real",
+"s": 16.6,
+"e": 16.94
+},
+{
+"w": "ways,",
+"s": 16.94,
+"e": 17.38
+},
+{
+"w": "with",
+"s": 17.38,
+"e": 17.72
+},
+{
+"w": "their",
+"s": 17.72,
+"e": 17.88
+},
+{
+"w": "trade",
+"s": 17.88,
+"e": 18.14
+},
+{
+"w": "offs.",
+"s": 18.14,
+"e": 18.38
+}
+],
+[
+{
+"w": "Fix",
+"s": 0.0,
+"e": 0.2
+},
+{
+"w": "one.",
+"s": 0.2,
+"e": 0.56
+},
+{
+"w": "Short",
+"s": 1.06,
+"e": 1.24
+},
+{
+"w": "lived",
+"s": 1.24,
+"e": 1.5
+},
+{
+"w": "access",
+"s": 1.5,
+"e": 1.88
+},
+{
+"w": "tokens,",
+"s": 1.88,
+"e": 2.52
+},
+{
+"w": "five",
+"s": 2.76,
+"e": 3.02
+},
+{
+"w": "to",
+"s": 3.02,
+"e": 3.2
+},
+{
+"w": "fifteen",
+"s": 3.2,
+"e": 3.48
+},
+{
+"w": "minutes,",
+"s": 3.48,
+"e": 3.84
+},
+{
+"w": "plus",
+"s": 3.92,
+"e": 4.12
+},
+{
+"w": "a",
+"s": 4.12,
+"e": 4.28
+},
+{
+"w": "refresh",
+"s": 4.28,
+"e": 4.58
+},
+{
+"w": "token.",
+"s": 4.58,
+"e": 5.06
+},
+{
+"w": "The",
+"s": 5.64,
+"e": 5.78
+},
+{
+"w": "refresh",
+"s": 5.78,
+"e": 6.14
+},
+{
+"w": "token",
+"s": 6.14,
+"e": 6.6
+},
+{
+"w": "is",
+"s": 6.6,
+"e": 6.8
+},
+{
+"w": "stored",
+"s": 6.8,
+"e": 7.1
+},
+{
+"w": "on",
+"s": 7.1,
+"e": 7.38
+},
+{
+"w": "the",
+"s": 7.38,
+"e": 7.54
+},
+{
+"w": "server.",
+"s": 7.54,
+"e": 7.88
+},
+{
+"w": "Each",
+"s": 8.6,
+"e": 8.78
+},
+{
+"w": "time",
+"s": 8.78,
+"e": 9.04
+},
+{
+"w": "it",
+"s": 9.04,
+"e": 9.2
+},
+{
+"w": "is",
+"s": 9.2,
+"e": 9.36
+},
+{
+"w": "used,",
+"s": 9.36,
+"e": 9.68
+},
+{
+"w": "you",
+"s": 9.68,
+"e": 10.0
+},
+{
+"w": "issue",
+"s": 10.0,
+"e": 10.28
+},
+{
+"w": "a",
+"s": 10.28,
+"e": 10.42
+},
+{
+"w": "new",
+"s": 10.42,
+"e": 10.6
+},
+{
+"w": "one",
+"s": 10.6,
+"e": 10.8
+},
+{
+"w": "and",
+"s": 10.8,
+"e": 11.04
+},
+{
+"w": "kill",
+"s": 11.04,
+"e": 11.28
+},
+{
+"w": "the",
+"s": 11.28,
+"e": 11.48
+},
+{
+"w": "old",
+"s": 11.48,
+"e": 11.72
+},
+{
+"w": "one.",
+"s": 11.72,
+"e": 12.06
+},
+{
+"w": "That",
+"s": 12.46,
+"e": 12.54
+},
+{
+"w": "is",
+"s": 12.54,
+"e": 12.7
+},
+{
+"w": "rotation.",
+"s": 12.7,
+"e": 13.32
+},
+{
+"w": "On",
+"s": 13.98,
+"e": 14.2
+},
+{
+"w": "logout,",
+"s": 14.2,
+"e": 14.7
+},
+{
+"w": "you",
+"s": 14.7,
+"e": 14.96
+},
+{
+"w": "revoke",
+"s": 14.96,
+"e": 15.22
+},
+{
+"w": "the",
+"s": 15.22,
+"e": 15.48
+},
+{
+"w": "refresh",
+"s": 15.48,
+"e": 15.82
+},
+{
+"w": "token",
+"s": 15.82,
+"e": 16.22
+},
+{
+"w": "on",
+"s": 16.22,
+"e": 16.48
+},
+{
+"w": "the",
+"s": 16.48,
+"e": 16.62
+},
+{
+"w": "server,",
+"s": 16.62,
+"e": 17.02
+},
+{
+"w": "so",
+"s": 17.02,
+"e": 17.54
+},
+{
+"w": "no",
+"s": 17.54,
+"e": 17.74
+},
+{
+"w": "new",
+"s": 17.74,
+"e": 17.94
+},
+{
+"w": "access",
+"s": 17.94,
+"e": 18.3
+},
+{
+"w": "tokens",
+"s": 18.3,
+"e": 18.78
+},
+{
+"w": "can",
+"s": 18.78,
+"e": 19.04
+},
+{
+"w": "be",
+"s": 19.04,
+"e": 19.16
+},
+{
+"w": "minted.",
+"s": 19.16,
+"e": 19.56
+}
+],
+[
+{
+"w": "The",
+"s": 0.0,
+"e": 0.12
+},
+{
+"w": "trade",
+"s": 0.12,
+"e": 0.32
+},
+{
+"w": "off:",
+"s": 0.32,
+"e": 0.62
+},
+{
+"w": "the",
+"s": 1.04,
+"e": 1.18
+},
+{
+"w": "current",
+"s": 1.18,
+"e": 1.4
+},
+{
+"w": "access",
+"s": 1.4,
+"e": 1.82
+},
+{
+"w": "token",
+"s": 1.82,
+"e": 2.16
+},
+{
+"w": "still",
+"s": 2.16,
+"e": 2.48
+},
+{
+"w": "works",
+"s": 2.48,
+"e": 2.78
+},
+{
+"w": "until",
+"s": 2.78,
+"e": 3.12
+},
+{
+"w": "it",
+"s": 3.12,
+"e": 3.28
+},
+{
+"w": "expires.",
+"s": 3.28,
+"e": 4.58
+},
+{
+"w": "With",
+"s": 4.58,
+"e": 4.7
+},
+{
+"w": "fifteen",
+"s": 4.7,
+"e": 5.08
+},
+{
+"w": "minutes,",
+"s": 5.08,
+"e": 5.36
+},
+{
+"w": "that",
+"s": 5.66,
+"e": 5.82
+},
+{
+"w": "is",
+"s": 5.82,
+"e": 6.0
+},
+{
+"w": "at",
+"s": 6.0,
+"e": 6.14
+},
+{
+"w": "most",
+"s": 6.14,
+"e": 6.3
+},
+{
+"w": "fifteen",
+"s": 6.3,
+"e": 6.76
+},
+{
+"w": "minutes",
+"s": 6.76,
+"e": 6.98
+},
+{
+"w": "of",
+"s": 6.98,
+"e": 7.14
+},
+{
+"w": "exposure,",
+"s": 7.14,
+"e": 7.58
+},
+{
+"w": "not",
+"s": 8.04,
+"e": 8.22
+},
+{
+"w": "hours.",
+"s": 8.22,
+"e": 8.66
+},
+{
+"w": "And",
+"s": 9.28,
+"e": 9.42
+},
+{
+"w": "you",
+"s": 9.42,
+"e": 9.52
+},
+{
+"w": "need",
+"s": 9.52,
+"e": 9.7
+},
+{
+"w": "a",
+"s": 9.7,
+"e": 9.84
+},
+{
+"w": "refresh",
+"s": 9.84,
+"e": 10.2
+},
+{
+"w": "endpoint",
+"s": 10.2,
+"e": 10.62
+},
+{
+"w": "and",
+"s": 10.62,
+"e": 11.04
+},
+{
+"w": "a",
+"s": 11.04,
+"e": 11.16
+},
+{
+"w": "refresh",
+"s": 11.16,
+"e": 11.44
+},
+{
+"w": "store.",
+"s": 11.44,
+"e": 11.82
+},
+{
+"w": "For",
+"s": 12.4,
+"e": 12.5
+},
+{
+"w": "most",
+"s": 12.5,
+"e": 12.74
+},
+{
+"w": "apps,",
+"s": 12.74,
+"e": 13.14
+},
+{
+"w": "this",
+"s": 13.44,
+"e": 13.54
+},
+{
+"w": "is",
+"s": 13.54,
+"e": 13.72
+},
+{
+"w": "the",
+"s": 13.72,
+"e": 13.88
+},
+{
+"w": "default",
+"s": 13.88,
+"e": 14.2
+},
+{
+"w": "you",
+"s": 14.2,
+"e": 14.44
+},
+{
+"w": "want.",
+"s": 14.44,
+"e": 14.68
+}
+],
+[
+{
+"w": "One",
+"s": 0.0,
+"e": 0.2
+},
+{
+"w": "more",
+"s": 0.2,
+"e": 0.44
+},
+{
+"w": "detail",
+"s": 0.44,
+"e": 0.86
+},
+{
+"w": "makes",
+"s": 0.86,
+"e": 1.18
+},
+{
+"w": "rotation",
+"s": 1.18,
+"e": 1.76
+},
+{
+"w": "powerful:",
+"s": 1.76,
+"e": 2.32
+},
+{
+"w": "reuse",
+"s": 3.06,
+"e": 3.18
+},
+{
+"w": "detection.",
+"s": 3.18,
+"e": 3.76
+},
+{
+"w": "Each",
+"s": 4.46,
+"e": 4.66
+},
+{
+"w": "refresh",
+"s": 4.66,
+"e": 5.08
+},
+{
+"w": "token",
+"s": 5.08,
+"e": 5.5
+},
+{
+"w": "can",
+"s": 5.5,
+"e": 5.7
+},
+{
+"w": "be",
+"s": 5.7,
+"e": 5.8
+},
+{
+"w": "used",
+"s": 5.8,
+"e": 6.06
+},
+{
+"w": "exactly",
+"s": 6.06,
+"e": 6.46
+},
+{
+"w": "once.",
+"s": 6.46,
+"e": 6.96
+},
+{
+"w": "If",
+"s": 6.96,
+"e": 7.64
+},
+{
+"w": "an",
+"s": 7.64,
+"e": 7.76
+},
+{
+"w": "old",
+"s": 7.76,
+"e": 7.98
+},
+{
+"w": "refresh",
+"s": 7.98,
+"e": 8.34
+},
+{
+"w": "token",
+"s": 8.34,
+"e": 8.74
+},
+{
+"w": "ever",
+"s": 8.74,
+"e": 9.0
+},
+{
+"w": "shows",
+"s": 9.0,
+"e": 9.26
+},
+{
+"w": "up",
+"s": 9.26,
+"e": 9.48
+},
+{
+"w": "again,",
+"s": 9.48,
+"e": 9.82
+},
+{
+"w": "someone",
+"s": 10.28,
+"e": 10.44
+},
+{
+"w": "copied",
+"s": 10.44,
+"e": 10.78
+},
+{
+"w": "it.",
+"s": 10.78,
+"e": 11.02
+},
+{
+"w": "So",
+"s": 11.38,
+"e": 11.6
+},
+{
+"w": "the",
+"s": 11.6,
+"e": 11.76
+},
+{
+"w": "server",
+"s": 11.76,
+"e": 12.0
+},
+{
+"w": "revokes",
+"s": 12.0,
+"e": 12.48
+},
+{
+"w": "that",
+"s": 12.48,
+"e": 12.72
+},
+{
+"w": "whole",
+"s": 12.72,
+"e": 13.04
+},
+{
+"w": "token",
+"s": 13.04,
+"e": 13.44
+},
+{
+"w": "family,",
+"s": 13.44,
+"e": 13.86
+},
+{
+"w": "and",
+"s": 14.4,
+"e": 14.48
+},
+{
+"w": "both",
+"s": 14.48,
+"e": 14.66
+},
+{
+"w": "the",
+"s": 14.66,
+"e": 14.88
+},
+{
+"w": "attacker",
+"s": 14.88,
+"e": 15.26
+},
+{
+"w": "and",
+"s": 15.26,
+"e": 15.8
+},
+{
+"w": "the",
+"s": 15.8,
+"e": 15.94
+},
+{
+"w": "real",
+"s": 15.94,
+"e": 16.12
+},
+{
+"w": "user",
+"s": 16.12,
+"e": 16.52
+},
+{
+"w": "must",
+"s": 16.7,
+"e": 16.86
+},
+{
+"w": "log",
+"s": 16.86,
+"e": 17.18
+},
+{
+"w": "in",
+"s": 17.18,
+"e": 17.38
+},
+{
+"w": "again.",
+"s": 17.38,
+"e": 17.66
+},
+{
+"w": "That",
+"s": 18.34,
+"e": 18.54
+},
+{
+"w": "turns",
+"s": 18.54,
+"e": 18.88
+},
+{
+"w": "a",
+"s": 18.88,
+"e": 19.08
+},
+{
+"w": "silent",
+"s": 19.08,
+"e": 19.48
+},
+{
+"w": "theft",
+"s": 19.48,
+"e": 19.88
+},
+{
+"w": "into",
+"s": 19.88,
+"e": 20.24
+},
+{
+"w": "a",
+"s": 20.24,
+"e": 20.42
+},
+{
+"w": "loud",
+"s": 20.42,
+"e": 20.62
+},
+{
+"w": "one.",
+"s": 20.62,
+"e": 20.9
+}
+],
+[
+{
+"w": "Fix",
+"s": 0.0,
+"e": 0.16
+},
+{
+"w": "two.",
+"s": 0.16,
+"e": 0.54
+},
+{
+"w": "A",
+"s": 0.94,
+"e": 0.94
+},
+{
+"w": "deny",
+"s": 0.94,
+"e": 1.18
+},
+{
+"w": "list.",
+"s": 1.18,
+"e": 2.2
+},
+{
+"w": "Give",
+"s": 2.2,
+"e": 2.34
+},
+{
+"w": "every",
+"s": 2.34,
+"e": 2.68
+},
+{
+"w": "token",
+"s": 2.68,
+"e": 2.96
+},
+{
+"w": "a",
+"s": 2.96,
+"e": 3.2
+},
+{
+"w": "unique",
+"s": 3.2,
+"e": 3.46
+},
+{
+"w": "I",
+"s": 3.46,
+"e": 3.593
+},
+{
+"w": "D,",
+"s": 3.593,
+"e": 3.86
+},
+{
+"w": "the",
+"s": 4.3,
+"e": 4.38
+},
+{
+"w": "J",
+"s": 4.38,
+"e": 4.587
+},
+{
+"w": "T",
+"s": 4.587,
+"e": 4.793
+},
+{
+"w": "I",
+"s": 4.793,
+"e": 5.0
+},
+{
+"w": "claim.",
+"s": 5.0,
+"e": 5.38
+},
+{
+"w": "On",
+"s": 6.02,
+"e": 6.24
+},
+{
+"w": "logout,",
+"s": 6.24,
+"e": 6.74
+},
+{
+"w": "add",
+"s": 6.98,
+"e": 7.12
+},
+{
+"w": "that",
+"s": 7.12,
+"e": 7.28
+},
+{
+"w": "J",
+"s": 7.28,
+"e": 7.5
+},
+{
+"w": "T",
+"s": 7.5,
+"e": 7.72
+},
+{
+"w": "I",
+"s": 7.72,
+"e": 7.94
+},
+{
+"w": "to",
+"s": 7.94,
+"e": 8.26
+},
+{
+"w": "a",
+"s": 8.26,
+"e": 8.38
+},
+{
+"w": "deny",
+"s": 8.38,
+"e": 8.62
+},
+{
+"w": "list,",
+"s": 8.62,
+"e": 8.96
+},
+{
+"w": "in",
+"s": 8.96,
+"e": 9.28
+},
+{
+"w": "Redis,",
+"s": 9.28,
+"e": 9.66
+},
+{
+"w": "with",
+"s": 9.94,
+"e": 10.12
+},
+{
+"w": "a",
+"s": 10.12,
+"e": 10.24
+},
+{
+"w": "time",
+"s": 10.24,
+"e": 10.46
+},
+{
+"w": "to",
+"s": 10.46,
+"e": 10.68
+},
+{
+"w": "live",
+"s": 10.68,
+"e": 10.86
+},
+{
+"w": "equal",
+"s": 10.86,
+"e": 11.18
+},
+{
+"w": "to",
+"s": 11.18,
+"e": 11.4
+},
+{
+"w": "the",
+"s": 11.4,
+"e": 11.54
+},
+{
+"w": "token's",
+"s": 11.54,
+"e": 12.08
+},
+{
+"w": "expiry.",
+"s": 12.08,
+"e": 12.6
+},
+{
+"w": "On",
+"s": 13.32,
+"e": 13.5
+},
+{
+"w": "every",
+"s": 13.5,
+"e": 13.8
+},
+{
+"w": "request,",
+"s": 13.8,
+"e": 14.24
+},
+{
+"w": "check",
+"s": 14.52,
+"e": 14.74
+},
+{
+"w": "the",
+"s": 14.74,
+"e": 14.94
+},
+{
+"w": "list",
+"s": 14.94,
+"e": 15.16
+},
+{
+"w": "after",
+"s": 15.16,
+"e": 15.5
+},
+{
+"w": "verifying",
+"s": 15.6,
+"e": 16.02
+},
+{
+"w": "the",
+"s": 16.02,
+"e": 16.26
+},
+{
+"w": "signature.",
+"s": 16.26,
+"e": 16.54
+}
+],
+[
+{
+"w": "Here",
+"s": 0.0,
+"e": 0.2
+},
+{
+"w": "is",
+"s": 0.2,
+"e": 0.38
+},
+{
+"w": "the",
+"s": 0.38,
+"e": 0.56
+},
+{
+"w": "fixed",
+"s": 0.56,
+"e": 0.8
+},
+{
+"w": "route,",
+"s": 0.8,
+"e": 1.08
+},
+{
+"w": "real",
+"s": 1.46,
+"e": 1.54
+},
+{
+"w": "run.",
+"s": 1.54,
+"e": 1.84
+},
+{
+"w": "The",
+"s": 2.36,
+"e": 2.46
+},
+{
+"w": "token",
+"s": 2.46,
+"e": 2.76
+},
+{
+"w": "works.",
+"s": 2.76,
+"e": 3.1
+},
+{
+"w": "I",
+"s": 3.66,
+"e": 3.82
+},
+{
+"w": "log",
+"s": 3.82,
+"e": 4.0
+},
+{
+"w": "out,",
+"s": 4.0,
+"e": 4.32
+},
+{
+"w": "which",
+"s": 4.46,
+"e": 4.56
+},
+{
+"w": "adds",
+"s": 4.56,
+"e": 4.84
+},
+{
+"w": "its",
+"s": 4.84,
+"e": 5.06
+},
+{
+"w": "J",
+"s": 5.06,
+"e": 5.34
+},
+{
+"w": "T",
+"s": 5.34,
+"e": 5.54
+},
+{
+"w": "I",
+"s": 5.54,
+"e": 5.84
+},
+{
+"w": "to",
+"s": 5.84,
+"e": 6.02
+},
+{
+"w": "the",
+"s": 6.02,
+"e": 6.12
+},
+{
+"w": "deny",
+"s": 6.12,
+"e": 6.36
+},
+{
+"w": "list.",
+"s": 6.36,
+"e": 6.7
+},
+{
+"w": "Now",
+"s": 7.28,
+"e": 7.44
+},
+{
+"w": "I",
+"s": 7.44,
+"e": 7.66
+},
+{
+"w": "replay",
+"s": 7.66,
+"e": 7.98
+},
+{
+"w": "the",
+"s": 7.98,
+"e": 8.18
+},
+{
+"w": "same",
+"s": 8.18,
+"e": 8.4
+},
+{
+"w": "token.",
+"s": 8.4,
+"e": 8.86
+},
+{
+"w": "Four",
+"s": 9.3,
+"e": 9.56
+},
+{
+"w": "oh",
+"s": 9.56,
+"e": 9.72
+},
+{
+"w": "one.",
+"s": 9.72,
+"e": 10.12
+},
+{
+"w": "Logout",
+"s": 10.54,
+"e": 11.04
+},
+{
+"w": "finally",
+"s": 11.04,
+"e": 11.36
+},
+{
+"w": "means",
+"s": 11.36,
+"e": 11.84
+},
+{
+"w": "logout.",
+"s": 11.84,
+"e": 12.44
+}
+],
+[
+{
+"w": "Fix",
+"s": 0.0,
+"e": 0.18
+},
+{
+"w": "three.",
+"s": 0.18,
+"e": 0.56
+},
+{
+"w": "A",
+"s": 1.0,
+"e": 1.12
+},
+{
+"w": "token",
+"s": 1.12,
+"e": 1.38
+},
+{
+"w": "version",
+"s": 1.38,
+"e": 1.8
+},
+{
+"w": "on",
+"s": 1.8,
+"e": 2.02
+},
+{
+"w": "the",
+"s": 2.02,
+"e": 2.16
+},
+{
+"w": "user",
+"s": 2.16,
+"e": 2.42
+},
+{
+"w": "record.",
+"s": 2.42,
+"e": 2.9
+},
+{
+"w": "Put",
+"s": 3.28,
+"e": 3.44
+},
+{
+"w": "the",
+"s": 3.44,
+"e": 3.58
+},
+{
+"w": "user's",
+"s": 3.58,
+"e": 3.98
+},
+{
+"w": "current",
+"s": 3.98,
+"e": 4.24
+},
+{
+"w": "version",
+"s": 4.24,
+"e": 4.64
+},
+{
+"w": "inside",
+"s": 4.64,
+"e": 5.08
+},
+{
+"w": "the",
+"s": 5.08,
+"e": 5.28
+},
+{
+"w": "token.",
+"s": 5.28,
+"e": 5.64
+},
+{
+"w": "On",
+"s": 6.24,
+"e": 6.36
+},
+{
+"w": "every",
+"s": 6.36,
+"e": 6.68
+},
+{
+"w": "request,",
+"s": 6.68,
+"e": 7.18
+},
+{
+"w": "compare",
+"s": 7.34,
+"e": 7.66
+},
+{
+"w": "it",
+"s": 7.66,
+"e": 7.88
+},
+{
+"w": "with",
+"s": 7.88,
+"e": 8.0
+},
+{
+"w": "the",
+"s": 8.0,
+"e": 8.14
+},
+{
+"w": "database.",
+"s": 8.14,
+"e": 8.54
+},
+{
+"w": "To",
+"s": 9.18,
+"e": 9.38
+},
+{
+"w": "log",
+"s": 9.38,
+"e": 9.6
+},
+{
+"w": "out",
+"s": 9.6,
+"e": 9.88
+},
+{
+"w": "everywhere,",
+"s": 9.88,
+"e": 10.36
+},
+{
+"w": "after",
+"s": 10.36,
+"e": 10.8
+},
+{
+"w": "a",
+"s": 10.8,
+"e": 10.98
+},
+{
+"w": "password",
+"s": 10.98,
+"e": 11.34
+},
+{
+"w": "change",
+"s": 11.34,
+"e": 11.72
+},
+{
+"w": "or",
+"s": 11.72,
+"e": 12.12
+},
+{
+"w": "a",
+"s": 12.12,
+"e": 12.24
+},
+{
+"w": "stolen",
+"s": 12.24,
+"e": 12.56
+},
+{
+"w": "phone,",
+"s": 12.56,
+"e": 13.04
+},
+{
+"w": "just",
+"s": 13.36,
+"e": 13.6
+},
+{
+"w": "bump",
+"s": 13.6,
+"e": 13.88
+},
+{
+"w": "the",
+"s": 13.88,
+"e": 14.08
+},
+{
+"w": "version.",
+"s": 14.08,
+"e": 14.44
+},
+{
+"w": "Every",
+"s": 15.06,
+"e": 15.28
+},
+{
+"w": "old",
+"s": 15.28,
+"e": 15.64
+},
+{
+"w": "token",
+"s": 15.64,
+"e": 16.08
+},
+{
+"w": "fails",
+"s": 16.08,
+"e": 16.44
+},
+{
+"w": "at",
+"s": 16.44,
+"e": 16.68
+},
+{
+"w": "once.",
+"s": 16.68,
+"e": 17.0
+},
+{
+"w": "In",
+"s": 17.6,
+"e": 17.72
+},
+{
+"w": "my",
+"s": 17.72,
+"e": 17.9
+},
+{
+"w": "demo,",
+"s": 17.9,
+"e": 18.2
+},
+{
+"w": "that",
+"s": 18.44,
+"e": 18.62
+},
+{
+"w": "also",
+"s": 18.62,
+"e": 18.98
+},
+{
+"w": "returned",
+"s": 18.98,
+"e": 19.42
+},
+{
+"w": "four",
+"s": 19.42,
+"e": 19.58
+},
+{
+"w": "oh",
+"s": 19.58,
+"e": 19.66
+},
+{
+"w": "one.",
+"s": 19.66,
+"e": 19.82
+}
+],
+[
+{
+"w": "Now",
+"s": 0.0,
+"e": 0.281,
+"fallback": true
+},
+{
+"w": "the",
+"s": 0.281,
+"e": 0.562,
+"fallback": true
+},
+{
+"w": "honest",
+"s": 0.562,
+"e": 1.012,
+"fallback": true
+},
+{
+"w": "trade",
+"s": 1.012,
+"e": 1.406,
+"fallback": true
+},
+{
+"w": "offs.",
+"s": 1.406,
+"e": 1.799,
+"fallback": true
+},
+{
+"w": "The",
+"s": 1.799,
+"e": 2.081,
+"fallback": true
+},
+{
+"w": "deny",
+"s": 2.081,
+"e": 2.418,
+"fallback": true
+},
+{
+"w": "list",
+"s": 2.418,
+"e": 2.755,
+"fallback": true
+},
+{
+"w": "adds",
+"s": 2.755,
+"e": 3.093,
+"fallback": true
+},
+{
+"w": "one",
+"s": 3.093,
+"e": 3.374,
+"fallback": true
+},
+{
+"w": "fast",
+"s": 3.374,
+"e": 3.711,
+"fallback": true
+},
+{
+"w": "lookup",
+"s": 3.711,
+"e": 4.161,
+"fallback": true
+},
+{
+"w": "per",
+"s": 4.161,
+"e": 4.442,
+"fallback": true
+},
+{
+"w": "request,",
+"s": 4.442,
+"e": 5.005,
+"fallback": true
+},
+{
+"w": "but",
+"s": 5.005,
+"e": 5.286,
+"fallback": true
+},
+{
+"w": "it",
+"s": 5.286,
+"e": 5.511,
+"fallback": true
+},
+{
+"w": "stays",
+"s": 5.511,
+"e": 5.904,
+"fallback": true
+},
+{
+"w": "small,",
+"s": 5.904,
+"e": 6.354,
+"fallback": true
+},
+{
+"w": "because",
+"s": 6.354,
+"e": 6.86,
+"fallback": true
+},
+{
+"w": "entries",
+"s": 6.86,
+"e": 7.366,
+"fallback": true
+},
+{
+"w": "expire",
+"s": 7.366,
+"e": 7.816,
+"fallback": true
+},
+{
+"w": "with",
+"s": 7.816,
+"e": 8.154,
+"fallback": true
+},
+{
+"w": "the",
+"s": 8.154,
+"e": 8.435,
+"fallback": true
+},
+{
+"w": "tokens.",
+"s": 8.435,
+"e": 8.941,
+"fallback": true
+},
+{
+"w": "Token",
+"s": 8.941,
+"e": 9.335,
+"fallback": true
+},
+{
+"w": "version",
+"s": 9.335,
+"e": 9.841,
+"fallback": true
+},
+{
+"w": "also",
+"s": 9.841,
+"e": 10.178,
+"fallback": true
+},
+{
+"w": "needs",
+"s": 10.178,
+"e": 10.572,
+"fallback": true
+},
+{
+"w": "a",
+"s": 10.572,
+"e": 10.74,
+"fallback": true
+},
+{
+"w": "user",
+"s": 10.74,
+"e": 11.078,
+"fallback": true
+},
+{
+"w": "read",
+"s": 11.078,
+"e": 11.415,
+"fallback": true
+},
+{
+"w": "per",
+"s": 11.415,
+"e": 11.696,
+"fallback": true
+},
+{
+"w": "request,",
+"s": 11.696,
+"e": 12.259,
+"fallback": true
+},
+{
+"w": "and",
+"s": 12.259,
+"e": 12.54,
+"fallback": true
+},
+{
+"w": "it",
+"s": 12.54,
+"e": 12.765,
+"fallback": true
+},
+{
+"w": "logs",
+"s": 12.765,
+"e": 13.102,
+"fallback": true
+},
+{
+"w": "out",
+"s": 13.102,
+"e": 13.383,
+"fallback": true
+},
+{
+"w": "every",
+"s": 13.383,
+"e": 13.777,
+"fallback": true
+},
+{
+"w": "device,",
+"s": 13.777,
+"e": 14.283,
+"fallback": true
+},
+{
+"w": "not",
+"s": 14.283,
+"e": 14.564,
+"fallback": true
+},
+{
+"w": "just",
+"s": 14.564,
+"e": 14.902,
+"fallback": true
+},
+{
+"w": "one.",
+"s": 14.902,
+"e": 15.239,
+"fallback": true
+},
+{
+"w": "And",
+"s": 15.239,
+"e": 15.52,
+"fallback": true
+},
+{
+"w": "both",
+"s": 15.52,
+"e": 15.858,
+"fallback": true
+},
+{
+"w": "of",
+"s": 15.858,
+"e": 16.083,
+"fallback": true
+},
+{
+"w": "them",
+"s": 16.083,
+"e": 16.42,
+"fallback": true
+},
+{
+"w": "bring",
+"s": 16.42,
+"e": 16.814,
+"fallback": true
+},
+{
+"w": "back",
+"s": 16.814,
+"e": 17.151,
+"fallback": true
+},
+{
+"w": "state,",
+"s": 17.151,
+"e": 17.601,
+"fallback": true
+},
+{
+"w": "which",
+"s": 17.601,
+"e": 17.994,
+"fallback": true
+},
+{
+"w": "is",
+"s": 17.994,
+"e": 18.219,
+"fallback": true
+},
+{
+"w": "the",
+"s": 18.219,
+"e": 18.501,
+"fallback": true
+},
+{
+"w": "thing",
+"s": 18.501,
+"e": 18.894,
+"fallback": true
+},
+{
+"w": "J",
+"s": 18.894,
+"e": 19.063,
+"fallback": true
+},
+{
+"w": "W",
+"s": 19.063,
+"e": 19.232,
+"fallback": true
+},
+{
+"w": "T",
+"s": 19.232,
+"e": 19.4,
+"fallback": true
+},
+{
+"w": "was",
+"s": 19.4,
+"e": 19.681,
+"fallback": true
+},
+{
+"w": "avoiding.",
+"s": 19.681,
+"e": 20.3,
+"fallback": true
+}
+],
+[
+{
+"w": "Before",
+"s": 0.0,
+"e": 0.24
+},
+{
+"w": "you",
+"s": 0.24,
+"e": 0.4
+},
+{
+"w": "pick,",
+"s": 0.4,
+"e": 0.64
+},
+{
+"w": "check",
+"s": 0.88,
+"e": 1.16
+},
+{
+"w": "for",
+"s": 1.16,
+"e": 1.36
+},
+{
+"w": "these",
+"s": 1.36,
+"e": 1.6
+},
+{
+"w": "mistakes.",
+"s": 1.6,
+"e": 2.08
+},
+{
+"w": "A",
+"s": 2.66,
+"e": 2.84
+},
+{
+"w": "logout",
+"s": 2.84,
+"e": 3.26
+},
+{
+"w": "endpoint",
+"s": 3.26,
+"e": 3.64
+},
+{
+"w": "that",
+"s": 3.64,
+"e": 3.96
+},
+{
+"w": "returns",
+"s": 3.96,
+"e": 4.36
+},
+{
+"w": "ok",
+"s": 4.36,
+"e": 4.88
+},
+{
+"w": "but",
+"s": 4.88,
+"e": 5.28
+},
+{
+"w": "changes",
+"s": 5.28,
+"e": 5.66
+},
+{
+"w": "nothing",
+"s": 5.66,
+"e": 6.08
+},
+{
+"w": "on",
+"s": 6.08,
+"e": 6.36
+},
+{
+"w": "the",
+"s": 6.36,
+"e": 6.372
+},
+{
+"w": "server,",
+"s": 6.372,
+"e": 6.4
+},
+{
+"w": "like",
+"s": 6.7,
+"e": 7.28
+},
+{
+"w": "my",
+"s": 7.28,
+"e": 7.5
+},
+{
+"w": "first",
+"s": 7.5,
+"e": 7.78
+},
+{
+"w": "route.",
+"s": 7.78,
+"e": 8.14
+},
+{
+"w": "Access",
+"s": 9.16,
+"e": 9.18
+},
+{
+"w": "tokens",
+"s": 9.18,
+"e": 9.62
+},
+{
+"w": "that",
+"s": 9.62,
+"e": 9.86
+},
+{
+"w": "live",
+"s": 9.86,
+"e": 10.1
+},
+{
+"w": "for",
+"s": 10.1,
+"e": 10.32
+},
+{
+"w": "a",
+"s": 10.32,
+"e": 10.46
+},
+{
+"w": "day",
+"s": 10.46,
+"e": 10.68
+},
+{
+"w": "or",
+"s": 10.68,
+"e": 10.98
+},
+{
+"w": "a",
+"s": 10.98,
+"e": 11.12
+},
+{
+"w": "week.",
+"s": 11.12,
+"e": 11.38
+},
+{
+"w": "Refresh",
+"s": 12.02,
+"e": 12.26
+},
+{
+"w": "tokens",
+"s": 12.26,
+"e": 12.8
+},
+{
+"w": "that",
+"s": 12.8,
+"e": 13.06
+},
+{
+"w": "are",
+"s": 13.06,
+"e": 13.18
+},
+{
+"w": "never",
+"s": 13.18,
+"e": 13.36
+},
+{
+"w": "stored,",
+"s": 13.36,
+"e": 13.86
+},
+{
+"w": "so",
+"s": 13.86,
+"e": 14.28
+},
+{
+"w": "they",
+"s": 14.28,
+"e": 14.42
+},
+{
+"w": "can't",
+"s": 14.42,
+"e": 14.76
+},
+{
+"w": "be",
+"s": 14.76,
+"e": 14.88
+},
+{
+"w": "revoked.",
+"s": 14.88,
+"e": 15.3
+},
+{
+"w": "And",
+"s": 15.92,
+"e": 16.04
+},
+{
+"w": "forgetting",
+"s": 16.04,
+"e": 16.36
+},
+{
+"w": "that",
+"s": 16.36,
+"e": 16.58
+},
+{
+"w": "a",
+"s": 16.58,
+"e": 16.68
+},
+{
+"w": "password",
+"s": 16.68,
+"e": 17.06
+},
+{
+"w": "change",
+"s": 17.06,
+"e": 17.48
+},
+{
+"w": "should",
+"s": 17.48,
+"e": 17.8
+},
+{
+"w": "kill",
+"s": 17.8,
+"e": 18.12
+},
+{
+"w": "old",
+"s": 18.12,
+"e": 18.5
+},
+{
+"w": "tokens",
+"s": 18.5,
+"e": 18.9
+},
+{
+"w": "too.",
+"s": 18.9,
+"e": 19.22
+}
+],
+[
+{
+"w": "So",
+"s": 0.0,
+"e": 0.14
+},
+{
+"w": "which",
+"s": 0.14,
+"e": 0.26
+},
+{
+"w": "one",
+"s": 0.26,
+"e": 0.44
+},
+{
+"w": "should",
+"s": 0.44,
+"e": 0.6
+},
+{
+"w": "you",
+"s": 0.6,
+"e": 0.72
+},
+{
+"w": "pick?",
+"s": 0.72,
+"e": 0.94
+},
+{
+"w": "A",
+"s": 1.4,
+"e": 1.48
+},
+{
+"w": "normal",
+"s": 1.48,
+"e": 1.82
+},
+{
+"w": "web",
+"s": 1.82,
+"e": 2.02
+},
+{
+"w": "app",
+"s": 2.02,
+"e": 2.26
+},
+{
+"w": "on",
+"s": 2.26,
+"e": 2.44
+},
+{
+"w": "one",
+"s": 2.44,
+"e": 2.64
+},
+{
+"w": "domain?",
+"s": 2.64,
+"e": 3.0
+},
+{
+"w": "Use",
+"s": 3.58,
+"e": 3.68
+},
+{
+"w": "sessions.",
+"s": 3.68,
+"e": 4.08
+},
+{
+"w": "Instant",
+"s": 5.14,
+"e": 5.14
+},
+{
+"w": "logout",
+"s": 5.14,
+"e": 5.64
+},
+{
+"w": "is",
+"s": 5.64,
+"e": 5.84
+},
+{
+"w": "built",
+"s": 5.84,
+"e": 6.06
+},
+{
+"w": "in.",
+"s": 6.06,
+"e": 6.38
+},
+{
+"w": "Mobile",
+"s": 7.18,
+"e": 7.18
+},
+{
+"w": "apps,",
+"s": 7.18,
+"e": 7.54
+},
+{
+"w": "or",
+"s": 7.54,
+"e": 7.82
+},
+{
+"w": "many",
+"s": 7.82,
+"e": 7.98
+},
+{
+"w": "services",
+"s": 7.98,
+"e": 8.24
+},
+{
+"w": "verifying",
+"s": 8.24,
+"e": 9.12
+},
+{
+"w": "tokens?",
+"s": 9.74,
+"e": 10.44
+},
+{
+"w": "Short",
+"s": 10.44,
+"e": 10.44
+},
+{
+"w": "lived",
+"s": 10.44,
+"e": 10.82
+},
+{
+"w": "J",
+"s": 10.82,
+"e": 11.1
+},
+{
+"w": "W",
+"s": 11.1,
+"e": 11.38
+},
+{
+"w": "Ts",
+"s": 11.38,
+"e": 11.94
+},
+{
+"w": "with",
+"s": 11.94,
+"e": 12.34
+},
+{
+"w": "refresh",
+"s": 12.34,
+"e": 12.72
+},
+{
+"w": "rotation.",
+"s": 12.72,
+"e": 13.4
+},
+{
+"w": "Need",
+"s": 13.98,
+"e": 14.18
+},
+{
+"w": "to",
+"s": 14.18,
+"e": 14.34
+},
+{
+"w": "kill",
+"s": 14.34,
+"e": 14.54
+},
+{
+"w": "one",
+"s": 14.54,
+"e": 14.78
+},
+{
+"w": "token",
+"s": 14.78,
+"e": 15.14
+},
+{
+"w": "right",
+"s": 15.14,
+"e": 15.38
+},
+{
+"w": "now?",
+"s": 15.38,
+"e": 15.7
+},
+{
+"w": "Add",
+"s": 16.06,
+"e": 16.18
+},
+{
+"w": "a",
+"s": 16.18,
+"e": 16.4
+},
+{
+"w": "J",
+"s": 16.4,
+"e": 16.607
+},
+{
+"w": "T",
+"s": 16.607,
+"e": 16.813
+},
+{
+"w": "I",
+"s": 16.813,
+"e": 17.02
+},
+{
+"w": "deny",
+"s": 17.02,
+"e": 17.3
+},
+{
+"w": "list.",
+"s": 17.3,
+"e": 17.78
+},
+{
+"w": "Password",
+"s": 17.98,
+"e": 18.76
+},
+{
+"w": "changed,",
+"s": 18.76,
+"e": 19.2
+},
+{
+"w": "or",
+"s": 19.2,
+"e": 19.54
+},
+{
+"w": "log",
+"s": 19.54,
+"e": 19.82
+},
+{
+"w": "out",
+"s": 19.82,
+"e": 20.04
+},
+{
+"w": "everywhere?",
+"s": 20.04,
+"e": 20.5
+},
+{
+"w": "Bump",
+"s": 21.04,
+"e": 21.26
+},
+{
+"w": "the",
+"s": 21.26,
+"e": 21.44
+},
+{
+"w": "token",
+"s": 21.44,
+"e": 21.7
+},
+{
+"w": "version.",
+"s": 21.7,
+"e": 22.06
+}
+],
+[
+{
+"w": "In",
+"s": 0.0,
+"e": 0.12
+},
+{
+"w": "an",
+"s": 0.12,
+"e": 0.24
+},
+{
+"w": "interview,",
+"s": 0.24,
+"e": 0.58
+},
+{
+"w": "say",
+"s": 0.76,
+"e": 0.88
+},
+{
+"w": "this.",
+"s": 0.88,
+"e": 1.28
+},
+{
+"w": "A",
+"s": 1.82,
+"e": 1.9
+},
+{
+"w": "stateless",
+"s": 2.28,
+"e": 2.38
+},
+{
+"w": "J",
+"s": 2.38,
+"e": 2.633
+},
+{
+"w": "W",
+"s": 2.633,
+"e": 2.887
+},
+{
+"w": "T",
+"s": 2.887,
+"e": 3.14
+},
+{
+"w": "is",
+"s": 3.14,
+"e": 3.54
+},
+{
+"w": "verified",
+"s": 3.54,
+"e": 4.0
+},
+{
+"w": "by",
+"s": 4.0,
+"e": 4.28
+},
+{
+"w": "signature",
+"s": 4.28,
+"e": 4.66
+},
+{
+"w": "and",
+"s": 4.66,
+"e": 5.02
+},
+{
+"w": "expiry,",
+"s": 5.02,
+"e": 5.56
+},
+{
+"w": "so",
+"s": 5.96,
+"e": 6.12
+},
+{
+"w": "the",
+"s": 6.12,
+"e": 6.28
+},
+{
+"w": "server",
+"s": 6.28,
+"e": 6.54
+},
+{
+"w": "can't",
+"s": 6.54,
+"e": 6.98
+},
+{
+"w": "revoke",
+"s": 6.98,
+"e": 7.22
+},
+{
+"w": "it",
+"s": 7.22,
+"e": 7.42
+},
+{
+"w": "on",
+"s": 7.42,
+"e": 7.54
+},
+{
+"w": "its",
+"s": 7.54,
+"e": 7.7
+},
+{
+"w": "own.",
+"s": 7.7,
+"e": 7.96
+},
+{
+"w": "Logout",
+"s": 8.88,
+"e": 9.16
+},
+{
+"w": "only",
+"s": 9.16,
+"e": 9.48
+},
+{
+"w": "deletes",
+"s": 9.48,
+"e": 9.96
+},
+{
+"w": "the",
+"s": 9.96,
+"e": 10.1
+},
+{
+"w": "client",
+"s": 10.1,
+"e": 10.4
+},
+{
+"w": "copy.",
+"s": 10.4,
+"e": 10.68
+},
+{
+"w": "To",
+"s": 11.44,
+"e": 11.56
+},
+{
+"w": "revoke,",
+"s": 11.56,
+"e": 11.92
+},
+{
+"w": "use",
+"s": 12.3,
+"e": 12.44
+},
+{
+"w": "short",
+"s": 12.44,
+"e": 12.7
+},
+{
+"w": "expiry",
+"s": 12.7,
+"e": 13.26
+},
+{
+"w": "with",
+"s": 13.26,
+"e": 13.56
+},
+{
+"w": "refresh",
+"s": 13.56,
+"e": 13.92
+},
+{
+"w": "rotation,",
+"s": 13.92,
+"e": 14.58
+},
+{
+"w": "a",
+"s": 15.16,
+"e": 15.2
+},
+{
+"w": "J",
+"s": 15.2,
+"e": 15.433
+},
+{
+"w": "T",
+"s": 15.433,
+"e": 15.667
+},
+{
+"w": "I",
+"s": 15.667,
+"e": 15.9
+},
+{
+"w": "deny",
+"s": 15.9,
+"e": 16.16
+},
+{
+"w": "list,",
+"s": 16.16,
+"e": 16.62
+},
+{
+"w": "or",
+"s": 16.86,
+"e": 17.06
+},
+{
+"w": "a",
+"s": 17.06,
+"e": 17.22
+},
+{
+"w": "per",
+"s": 17.22,
+"e": 17.34
+},
+{
+"w": "user",
+"s": 17.34,
+"e": 17.62
+},
+{
+"w": "token",
+"s": 17.62,
+"e": 17.9
+},
+{
+"w": "version,",
+"s": 17.9,
+"e": 18.44
+},
+{
+"w": "and",
+"s": 18.78,
+"e": 18.96
+},
+{
+"w": "accept",
+"s": 18.96,
+"e": 19.28
+},
+{
+"w": "that",
+"s": 19.28,
+"e": 19.52
+},
+{
+"w": "each",
+"s": 19.52,
+"e": 19.74
+},
+{
+"w": "adds",
+"s": 19.74,
+"e": 20.06
+},
+{
+"w": "some",
+"s": 20.06,
+"e": 20.28
+},
+{
+"w": "state.",
+"s": 20.28,
+"e": 20.58
+}
+],
+[
+{
+"w": "Quick",
+"s": 0.0,
+"e": 0.2
+},
+{
+"w": "recap.",
+"s": 0.2,
+"e": 0.56
+},
+{
+"w": "Sessions",
+"s": 1.54,
+"e": 1.54
+},
+{
+"w": "log",
+"s": 1.54,
+"e": 1.84
+},
+{
+"w": "out",
+"s": 1.84,
+"e": 2.04
+},
+{
+"w": "for",
+"s": 2.04,
+"e": 2.22
+},
+{
+"w": "real,",
+"s": 2.22,
+"e": 2.54
+},
+{
+"w": "because",
+"s": 2.54,
+"e": 3.02
+},
+{
+"w": "the",
+"s": 3.02,
+"e": 3.22
+},
+{
+"w": "server",
+"s": 3.22,
+"e": 3.52
+},
+{
+"w": "deletes",
+"s": 3.52,
+"e": 3.98
+},
+{
+"w": "them.",
+"s": 3.98,
+"e": 4.3
+},
+{
+"w": "Stateless",
+"s": 5.08,
+"e": 5.38
+},
+{
+"w": "J",
+"s": 5.38,
+"e": 5.68
+},
+{
+"w": "W",
+"s": 5.68,
+"e": 5.98
+},
+{
+"w": "Ts",
+"s": 5.98,
+"e": 6.58
+},
+{
+"w": "stay",
+"s": 6.58,
+"e": 7.08
+},
+{
+"w": "valid",
+"s": 7.08,
+"e": 7.44
+},
+{
+"w": "until",
+"s": 7.44,
+"e": 7.78
+},
+{
+"w": "they",
+"s": 7.78,
+"e": 7.96
+},
+{
+"w": "expire.",
+"s": 7.96,
+"e": 8.4
+},
+{
+"w": "Keep",
+"s": 9.18,
+"e": 9.4
+},
+{
+"w": "access",
+"s": 9.4,
+"e": 9.84
+},
+{
+"w": "tokens",
+"s": 9.84,
+"e": 10.3
+},
+{
+"w": "short,",
+"s": 10.3,
+"e": 10.72
+},
+{
+"w": "rotate",
+"s": 11.04,
+"e": 11.32
+},
+{
+"w": "refresh",
+"s": 11.32,
+"e": 11.68
+},
+{
+"w": "tokens,",
+"s": 11.68,
+"e": 12.36
+},
+{
+"w": "and",
+"s": 12.68,
+"e": 12.86
+},
+{
+"w": "add",
+"s": 12.86,
+"e": 13.08
+},
+{
+"w": "a",
+"s": 13.08,
+"e": 13.2
+},
+{
+"w": "deny",
+"s": 13.2,
+"e": 13.46
+},
+{
+"w": "list",
+"s": 13.46,
+"e": 13.84
+},
+{
+"w": "or",
+"s": 13.84,
+"e": 14.2
+},
+{
+"w": "token",
+"s": 14.2,
+"e": 14.54
+},
+{
+"w": "version",
+"s": 14.54,
+"e": 14.94
+},
+{
+"w": "when",
+"s": 14.94,
+"e": 15.2
+},
+{
+"w": "you",
+"s": 15.2,
+"e": 15.32
+},
+{
+"w": "need",
+"s": 15.32,
+"e": 15.56
+},
+{
+"w": "instant",
+"s": 15.56,
+"e": 15.98
+},
+{
+"w": "logout.",
+"s": 15.98,
+"e": 16.5
+}
+],
+[
+{
+"w": "Go",
+"s": 0.0,
+"e": 0.16
+},
+{
+"w": "test",
+"s": 0.16,
+"e": 0.42
+},
+{
+"w": "your",
+"s": 0.42,
+"e": 0.62
+},
+{
+"w": "own",
+"s": 0.62,
+"e": 0.8
+},
+{
+"w": "logout",
+"s": 0.8,
+"e": 1.28
+},
+{
+"w": "right",
+"s": 1.28,
+"e": 1.48
+},
+{
+"w": "now.",
+"s": 1.48,
+"e": 2.14
+},
+{
+"w": "Replay",
+"s": 2.56,
+"e": 2.76
+},
+{
+"w": "an",
+"s": 2.76,
+"e": 2.94
+},
+{
+"w": "old",
+"s": 2.94,
+"e": 3.12
+},
+{
+"w": "token,",
+"s": 3.12,
+"e": 3.54
+},
+{
+"w": "and",
+"s": 3.92,
+"e": 4.12
+},
+{
+"w": "tell",
+"s": 4.12,
+"e": 4.32
+},
+{
+"w": "me",
+"s": 4.32,
+"e": 4.46
+},
+{
+"w": "in",
+"s": 4.46,
+"e": 4.56
+},
+{
+"w": "the",
+"s": 4.56,
+"e": 4.68
+},
+{
+"w": "comments",
+"s": 4.68,
+"e": 5.04
+},
+{
+"w": "what",
+"s": 5.04,
+"e": 5.32
+},
+{
+"w": "you",
+"s": 5.32,
+"e": 5.5
+},
+{
+"w": "got.",
+"s": 5.5,
+"e": 5.76
+},
+{
+"w": "Then",
+"s": 6.5,
+"e": 6.72
+},
+{
+"w": "watch",
+"s": 6.72,
+"e": 7.02
+},
+{
+"w": "how",
+"s": 7.02,
+"e": 7.28
+},
+{
+"w": "one",
+"s": 7.28,
+"e": 7.58
+},
+{
+"w": "database",
+"s": 7.58,
+"e": 8.0
+},
+{
+"w": "index",
+"s": 8.0,
+"e": 8.48
+},
+{
+"w": "made",
+"s": 8.48,
+"e": 8.76
+},
+{
+"w": "a",
+"s": 8.76,
+"e": 8.92
+},
+{
+"w": "query",
+"s": 8.92,
+"e": 9.2
+},
+{
+"w": "three",
+"s": 9.2,
+"e": 9.538
+},
+{
+"w": "thousand",
+"s": 9.538,
+"e": 10.08
+},
+{
+"w": "times",
+"s": 10.08,
+"e": 10.38
+},
+{
+"w": "faster,",
+"s": 10.38,
+"e": 10.92
+},
+{
+"w": "and",
+"s": 11.32,
+"e": 11.46
+},
+{
+"w": "subscribe",
+"s": 11.46,
+"e": 11.94
+},
+{
+"w": "for",
+"s": 11.94,
+"e": 12.28
+},
+{
+"w": "more",
+"s": 12.28,
+"e": 12.52
+},
+{
+"w": "real",
+"s": 12.52,
+"e": 12.84
+},
+{
+"w": "bugs.",
+"s": 12.84,
+"e": 13.16
+}
+]
+]
+}

@@ -1,0 +1,87 @@
+{
+  "frame0": [
+    "One language wins. Python or Java?",
+    "One language or five?",
+    "A Five shallow starts",
+    "B One language deeply"
+  ],
+  "frame0_broken_output": "5 shallow starts vs 1 language deeply",
+  "payoff": {
+    "t": 0,
+    "text": "One language wins"
+  },
+  "all": [
+    [
+      "One language wins",
+      "PYTHON / JAVA / JAVASCRIPT",
+      "A  Five shallow starts",
+      "B  One language deeply"
+    ],
+    [
+      [
+        "One language or five?",
+        [
+          "A  Five shallow starts",
+          "B  One language deeply"
+        ],
+        "Pick the skill, not the collection."
+      ],
+      [
+        "What proves real depth?",
+        [
+          "A  Remembering syntax",
+          "B  Finishing an app"
+        ],
+        "One language wins when you build."
+      ],
+      [
+        "Who finishes the app?",
+        [
+          "A  Switch every week",
+          "B  Know one tool well"
+        ],
+        "Choose A or B."
+      ],
+      [
+        "What should you practice?",
+        [
+          "A  Collecting tutorials",
+          "B  Debug \u2022 test \u2022 explain"
+        ],
+        "The winning habit is depth."
+      ],
+      [
+        "Cooking works the same way",
+        [
+          "A  Five recipe books",
+          "B  Finish one meal"
+        ],
+        "Learn the process, not the shelf."
+      ],
+      [
+        "What is your next step?",
+        [
+          "A  Another new language",
+          "B  One small project"
+        ],
+        "Build it. Fix it. Explain it."
+      ],
+      [
+        "What transfers later?",
+        [
+          "A  Syntax alone",
+          "B  Loops \u2022 data \u2022 debugging"
+        ],
+        "Your problem-solving habits travel."
+      ],
+      [
+        "Deep or shallow?",
+        [
+          "A  Five unfinished starts",
+          "B  One working project"
+        ],
+        "One language wins. Breadth later."
+      ]
+    ]
+  ]
+}

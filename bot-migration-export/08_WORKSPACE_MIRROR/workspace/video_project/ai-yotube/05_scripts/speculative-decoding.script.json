@@ -1,0 +1,55 @@
+{
+  "id": "speculative-decoding",
+  "title": "How Speculative Decoding Works",
+  "category": "AI ENGINEERING",
+  "short": "SPEC DECODING",
+  "theme": "purple",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "gap_s": 0.25,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "*Speculative decoding* can make LLMs *3x* faster.",
+      "speak": "Speculative decoding can make LLMs 3 times faster."
+    },
+    {
+      "id": "slow",
+      "text": "A big model writes *one token* at a time. Every token is a full pass through *all* its weights, and the GPU mostly waits on *memory*."
+    },
+    {
+      "id": "draft",
+      "text": "So a tiny *draft* model guesses the next *five* tokens first. It's fast, because it's small."
+    },
+    {
+      "id": "verify",
+      "text": "Then the big model checks all five in *one* pass, in about the time it takes to write *one* token."
+    },
+    {
+      "id": "accept",
+      "text": "Guesses match? *Keep* them. At the first wrong guess, it *throws away* the rest and writes the right token itself."
+    },
+    {
+      "id": "twist",
+      "text": "But here's the *twist*. The output is *exactly* what the big model would write alone. Same quality, just *faster*."
+    },
+    {
+      "id": "speed",
+      "text": "Predictable text like code gets *more* guesses accepted. Google's original paper measured *2 to 3x* speedups.",
+      "speak": "Predictable text like code gets more guesses accepted. Google's original paper measured 2 to 3 times speedups."
+    },
+    {
+      "id": "real",
+      "text": "*llama.cpp* takes a *draft model* flag. *vLLM* supports it. *Google* uses it in *AI Overviews*.",
+      "speak": "llama dot C P P takes a draft model flag. V L L M supports it. Google uses it in A I Overviews."
+    },
+    {
+      "id": "recap",
+      "text": "*Draft* a few tokens. *Verify* in one pass. *Keep* the matches. *Same* output."
+    },
+    {
+      "id": "cta",
+      "text": "Would you try it locally? *Comment* below, and *follow* for more."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "channel": "MindStick Animated (@mindstickanimated) only",
+  "channel_id": "UCOMMY4iwu4Mteb-V9QttaJA",
+  "scheduled_for": "2026-11-29T12:00:00+05:00",
+  "video": "/workspace/stick-channel/short03/final/mindstick_short03_work_you_cant_see_v2.mp4",
+  "sha256": "204a689f183e8607ed0fe0ef4f71bae7e073124d4f1534bc9203ea859d9f0b82",
+  "title": "The Work You Can't See Still Counts #shorts",
+  "description": "Nothing is growing. A stick figure waters one seed every day. For 29 days the soil looks empty. Then a sprout breaks through.\nThe work you can't see is still work. Keep watering.\n\n#shorts #consistency #motivation #mindset #growth",
+  "tags": [
+    "the work you can't see",
+    "trust the process",
+    "keep going",
+    "consistency",
+    "nothing is growing",
+    "patience",
+    "motivation",
+    "mindset",
+    "self improvement",
+    "delayed gratification",
+    "stickman animation",
+    "stick figure animation",
+    "stick figure story",
+    "motivational shorts",
+    "animated motivation",
+    "growth mindset",
+    "daily habits",
+    "never give up",
+    "one seed every day",
+    "MindStick Animated"
+  ],
+  "settings": {
+    "visibility": "Public",
+    "made_for_kids": false,
+    "category": "Education",
+    "license": "Standard YouTube License",
+    "language": "English"
+  },
+  "pinned_comment": "The work you can't see is still work. Keep watering.",
+  "thumbnails": [
+    "final/thumb_1080x1920.jpg",
+    "final/thumb_1280x720.jpg"
+  ],
+  "thumbnail_note": "Custom thumbnail needs phone verification (not enabled); skip at upload. Wording matches the on-screen hook (NOTHING IS GROWING. / ONE SEED. EVERY DAY.).",
+  "notes": "v2 render. Music and SFX are unchanged from v1 (scripts/build_short03_audio.py). v1 mp4 kept at final/mindstick_short03_work_you_cant_see.mp4. Do not upload until Waqas confirms after tech expert QC/APPROVE of this exact sha256."
+}

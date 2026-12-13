@@ -1,0 +1,13 @@
+Java interview question #15: why does HashMap get return null after you change a key, even though size still says 1?
+HashMap uses the key's hashCode to pick a bucket. A List's hash comes from its contents, so adding "b" after put changes the hash. get looks in the new bucket, misses the old entry and returns null. The entry is still in the map, just filed under the old hash. Fix: never change a key after put. Use immutable keys like String or List.of.
+Code from the video (Java 17): mutated key prints null, then 1. Immutable key prints Ana.
+
+System design mistakes that fail interviews: https://youtu.be/0YzZpwNnViw
+
+Follow ByteCode Media:
+Instagram: https://www.instagram.com/bytecodemedia/
+Facebook: https://www.facebook.com/profile.php?id=61594163806336
+
+#shorts #coding #programming #developer #softwareengineer #tech
+
+One word in the comments: LIST or STRING?

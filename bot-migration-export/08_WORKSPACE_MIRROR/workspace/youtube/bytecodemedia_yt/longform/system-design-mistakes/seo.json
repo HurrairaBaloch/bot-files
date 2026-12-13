@@ -1,0 +1,141 @@
+{
+  "title": "5 System Design Mistakes That Fail Interviews",
+  "title_chars": 45,
+  "title_alternates_kept": [
+    "System Design Interview: 5 Mistakes That Crash Apps",
+    "5 System Design Mistakes That Take Your App Down"
+  ],
+  "titles_considered": [
+    "5 System Design Mistakes That Fail Interviews",
+    "System Design Interview: 5 Mistakes That Crash Apps",
+    "5 System Design Mistakes That Take Your App Down",
+    "5 System Design Mistakes Juniors Make (and the Fixes)",
+    "Why Your App Goes Down on Launch Day: 5 Design Mistakes",
+    "System Design Mistakes: Cache Stampede, SPOF and More",
+    "5 System Design Interview Mistakes (With Diagrams)",
+    "Stop Making These 5 System Design Mistakes",
+    "5 Backend Design Mistakes That Fail Under Traffic",
+    "System Design Basics: 5 Mistakes and Their Fixes"
+  ],
+  "title_check": "45 chars, subject in first 40, number + named topic, 0 ALL-CAPS words, no banned hype words; every query word appears in title + description lines 1-2",
+  "target_queries": [
+    "system design mistakes",
+    "system design interview",
+    "system design interview mistakes"
+  ],
+  "description": "5 system design mistakes that fail interviews and take real apps down, each shown as a broken architecture diagram, then fixed.\nSystem design interview prep: caching and read replicas, cache stampede, queues, idempotency keys, rate limiting, and single points of failure.\nFree reference (Google SRE book, the four golden signals): https://sre.google/sre-book/monitoring-distributed-systems/\n\nChapters:\n00:00 Why apps go down on launch day\n00:18 Mistake 1: One database for everything\n01:06 Mistake 2: Cache stampede\n01:52 Mistake 3: Synchronous calls everywhere\n02:35 Mistake 4: Retries without idempotency\n03:22 Mistake 5: Single point of failure\n04:08 Bonus: Don't scale too early\n04:22 System design cheat sheet\n04:41 Which mistake bit you?\n\nWhat's covered: why one database becomes the wall under launch-day traffic, cache-aside with Redis and read replicas (and replica lag), cache stampedes and how a rebuild lock, stale data and TTL jitter stop them, moving slow side work to a queue with retries and a dead-letter queue, idempotency keys so a retry can't charge a card twice, token-bucket rate limiting with 429 + Retry-After, and running two of everything with health checks, failover and the four golden signals.\nWho it's for: junior and mid-level backend developers preparing for a system design interview, or anyone whose app has to survive real traffic. All numbers in the scenarios are worked examples, not benchmarks.\n\nSources:\nCache-aside pattern: https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside\nStripe idempotent requests: https://docs.stripe.com/api/idempotent_requests\nHTTP 429 Too Many Requests (RFC 6585): https://www.rfc-editor.org/rfc/rfc6585\nExponential backoff and jitter (AWS): https://aws.amazon.com/blogs/architecture/exponential-backoff-and-jitter/\n\nWhich of the 5 mistakes has bitten you in production? Comment the number (1-5).\n\n#systemdesign #softwareengineering #backend #programming #coding",
+  "tags": [
+    "system design mistakes",
+    "system design interview",
+    "system design interview mistakes",
+    "system design for beginners",
+    "cache stampede",
+    "read replicas",
+    "cache aside",
+    "message queue",
+    "idempotency key",
+    "rate limiting",
+    "single point of failure",
+    "four golden signals",
+    "scalability",
+    "backend engineering",
+    "ByteCode Media"
+  ],
+  "tags_char_count": 283,
+  "hashtags": [
+    "#systemdesign",
+    "#softwareengineering",
+    "#backend",
+    "#programming",
+    "#coding"
+  ],
+  "chapters": [
+    {
+      "timestamp": "00:00",
+      "title": "Why apps go down on launch day",
+      "seconds": 0.0,
+      "length_s": 19.0
+    },
+    {
+      "timestamp": "00:18",
+      "title": "Mistake 1: One database for everything",
+      "seconds": 18.98,
+      "length_s": 47.6
+    },
+    {
+      "timestamp": "01:06",
+      "title": "Mistake 2: Cache stampede",
+      "seconds": 66.54,
+      "length_s": 45.6
+    },
+    {
+      "timestamp": "01:52",
+      "title": "Mistake 3: Synchronous calls everywhere",
+      "seconds": 112.12,
+      "length_s": 43.8
+    },
+    {
+      "timestamp": "02:35",
+      "title": "Mistake 4: Retries without idempotency",
+      "seconds": 155.87,
+      "length_s": 46.8
+    },
+    {
+      "timestamp": "03:22",
+      "title": "Mistake 5: Single point of failure",
+      "seconds": 202.64,
+      "length_s": 45.7
+    },
+    {
+      "timestamp": "04:08",
+      "title": "Bonus: Don't scale too early",
+      "seconds": 248.33,
+      "length_s": 14.6
+    },
+    {
+      "timestamp": "04:22",
+      "title": "System design cheat sheet",
+      "seconds": 262.89,
+      "length_s": 18.9
+    },
+    {
+      "timestamp": "04:41",
+      "title": "Which mistake bit you?",
+      "seconds": 281.74,
+      "length_s": 18.0
+    }
+  ],
+  "cta": "Which of these five has bitten you in production? Tell me the number in the comments.",
+  "pinned_comment": "Quick check from mistake 2: a cache key is read 2,000 times a second and takes 0.2 s to rebuild. When it expires, about how many identical queries hit the database? (Answer at 01:26.) And which of the 5 mistakes bit you in production? Reply with the number.",
+  "thumbnails": {
+    "A": {
+      "file": "thumbnail_A.png",
+      "text": "DON'T DO THIS",
+      "visual": "shocked woman, hands on cheeks (Pexels 3762371, Andrea Piacquadio) + red broken architecture: users -> server on fire -> DB with red X, 503 badge, red circle",
+      "note": "recommended first"
+    },
+    "B": {
+      "file": "thumbnail_B.png",
+      "text": "DOWN IN 4 MIN",
+      "visual": "shocked man, hand on cheek (Pexels 3209639, Dima Valkov) + same broken diagram on a red background, red arrow to the burning server",
+      "note": "A/B test alternate (echoes the hook)"
+    },
+    "note": "Neither repeats title words. A is 3 words; B is 4 short words (the user allowed 2-4)."
+  },
+  "end_screen": {
+    "from": "04:41",
+    "to": "04:59",
+    "length_s": 18.0,
+    "layout": "right-side 'WATCH NEXT' frame (x 1150-1830, y 230-612 on 1920x1080) for a video element -> 'How Senior Developers Use AI in 2026: 7 Rules' (the narration says 'the next video ... it's right here'); subscribe element fits bottom-left under the number chips (y 600-860)"
+  },
+  "playlist": "System Design & Backend",
+  "category": "Science & Technology",
+  "language": "English",
+  "made_for_kids": false,
+  "altered_synthetic_content": false,
+  "shorts_to_cut": [
+    "Hook + mistake 2 cache stampede (2,000/s x 0.2 s = 400 queries) + fix",
+    "Mistake 4 double charge + idempotency key fix",
+    "Mistake 3 sync checkout 2.5 s gantt vs queue"
+  ]
+}

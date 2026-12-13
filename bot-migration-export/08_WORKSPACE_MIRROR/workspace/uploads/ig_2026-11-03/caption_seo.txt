@@ -1,0 +1,12 @@
+Need an AI model? Don't train one from scratch. Grab one from Hugging Face 🤗
+
+Hub = models + datasets + Spaces (live demo apps). Today it lists 3.2 million+ models (huggingface.co, read 2 Nov 2026).
+Before you use one, read its model card: what it does, what data trained it, and its license.
+Then 3 steps in Python with transformers: import pipeline, pick a task, pass your text.
+
+📤 Send this to a friend who's starting with AI.
+💬 One word: which model will you try first?
+
+#ai #machinelearning #python #coding #tech
+
+Full deep dive on YouTube: https://www.youtube.com/watch?v=52Esovl-QW4

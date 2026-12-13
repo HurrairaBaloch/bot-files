@@ -1,0 +1,26 @@
+scene    label                                            start      end  board/narration  result
+hook     CACHE HIT chip + NOT ASKED                      0.00s   3.00s  from frame 0: dots flow cache->browser, server greyed  OK
+problem  'opening site' -> 'visit 1'                     4.13s   9.63s  'open a website' spoken; downloads start at 'Pictures'  OK
+problem  'visit 2' / 'visit 3'                           9.63s  12.83s  bars reset+refill at 'again' / 'visit'  OK
+problem  '1 download of each file'                       9.13s  10.63s  shown only after all 3 bars full  OK
+problem  '2 / 3 downloads of each file'                 10.63s  12.83s  after 2nd / 3rd refill completes  OK
+problem  'slow page'                                    10.63s  12.83s  said 'slow'  OK
+problem  WASTES DATA + red data bar                     11.90s  12.83s  said 'data'  OK
+question 4 STEPS (solid)                                15.33s  16.33s  4 cards 01-04 popped before  OK
+step1    'cache empty' -> 'N copies saved'              24.60s  27.10s  count = tiles visible (+1 per tile pop)  OK
+step2    'downloading' -> 'label received'              30.60s  36.97s  tile reaches browser at sends+12  OK
+step2    FRESH FOR 1 hour                               36.97s  37.90s  bar full since '3600 seconds'  OK
+step3    CACHE HIT banner + HIT stamp                   39.27s  41.80s  stamp left side of lower board, off banner  OK
+step3    VISIT 2: SAME PAGE                             40.00s  48.93s  said 'open the page again'  OK
+step3    STILL FRESH / NO REQUEST / LOADS FROM DEVICE   41.87s  48.93s  at 'still' / 'no' / 'fast'  OK
+twist    1 HOUR LATER, bar drains                       49.93s  50.57s  bar reaches 0 at hour+8f  OK
+twist    STALE banner + red tile                        51.40s  56.37s  bar already 0 (50.57s) before STALE  OK
+twist    DOWNLOAD IT ALL AGAIN?                         54.43s  56.37s  said 'download'  OK
+step4    'asking server' (request dot moving)           56.37s  65.10s  GET + If-None-Match shown  OK
+step4    ETAG "v7" = VERSION ID                         61.53s  74.57s  said 'short ID'  OK
+step4    NOTHING CHANGED                                63.67s  74.57s  said 'nothing changed'  OK
+step4    304 Not Modified banner                        65.10s  69.13s  304 response card lit, dot stops  OK
+step4    COPY KEPT + KEEP USING THE COPY                69.13s  74.57s  tile glows  OK
+step4    = 1 year                                       73.67s  74.57s  max-age=31536000 strip lit  OK
+recap    marks 1-4 + 'Four steps'                       77.87s  91.33s  marks at copies/Cache-Control/hit/ETag  OK
+edge     OLD COPY FOR 1 year                            96.57s  99.00s  user's tile red at 'year'  OK

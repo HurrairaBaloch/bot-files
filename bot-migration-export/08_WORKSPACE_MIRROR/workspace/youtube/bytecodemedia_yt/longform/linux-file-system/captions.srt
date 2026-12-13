@@ -1,0 +1,583 @@
+1
+00:00:00,300 --> 00:00:01,639
+Your web app is down on a
+
+2
+00:00:01,639 --> 00:00:03,160
+fresh Ubuntu server.
+
+3
+00:00:03,160 --> 00:00:04,519
+So where is its folder?
+
+4
+00:00:04,519 --> 00:00:05,639
+One folder per app,
+
+5
+00:00:05,639 --> 00:00:07,980
+right? Wrong. Linux sorts files by what
+
+6
+00:00:07,980 --> 00:00:10,400
+they are, not by which app owns
+
+7
+00:00:10,400 --> 00:00:11,269
+them.
+
+8
+00:00:11,269 --> 00:00:13,449
+We'll fix this app in three stops.
+
+9
+00:00:13,449 --> 00:00:15,269
+One: where programs live.
+
+10
+00:00:15,269 --> 00:00:18,289
+Two: where config and changing data live.
+
+11
+00:00:18,289 --> 00:00:20,960
+Three: where you and the kernel live.
+
+12
+00:00:20,960 --> 00:00:22,820
+Everything starts at one folder,
+
+13
+00:00:22,820 --> 00:00:25,699
+called root, written as a single slash.
+
+14
+00:00:25,699 --> 00:00:27,239
+There is no C drive and no
+
+15
+00:00:27,239 --> 00:00:29,239
+D drive. Every disk,
+
+16
+00:00:29,239 --> 00:00:31,620
+every file and every device hangs somewhere
+
+17
+00:00:31,620 --> 00:00:33,259
+under this one tree.
+
+18
+00:00:33,259 --> 00:00:35,119
+The layout follows a standard called the
+
+19
+00:00:35,119 --> 00:00:36,920
+Filesystem Hierarchy Standard,
+
+20
+00:00:36,920 --> 00:00:39,600
+published by the Linux Foundation.
+
+21
+00:00:39,600 --> 00:00:40,880
+Let's walk it the way you'd fix
+
+22
+00:00:40,880 --> 00:00:42,420
+a real server.
+
+23
+00:00:42,420 --> 00:00:44,060
+Stop one: programs.
+
+24
+00:00:44,060 --> 00:00:46,320
+Our site is served by nginx.
+
+25
+00:00:46,320 --> 00:00:48,380
+So where does the nginx program actually
+
+26
+00:00:48,380 --> 00:00:50,359
+live? Ask the shell.
+
+27
+00:00:50,359 --> 00:00:51,840
+Type which nginx,
+
+28
+00:00:51,840 --> 00:00:53,759
+and it prints /usr/sbin/nginx.
+
+29
+00:00:55,359 --> 00:00:59,600
+On Ubuntu, /usr/bin holds the everyday commands
+
+30
+00:00:59,600 --> 00:01:02,719
+everyone runs, like ls and cat.
+
+31
+00:01:02,719 --> 00:01:06,000
+/usr/sbin holds system admin programs,
+
+32
+00:01:06,000 --> 00:01:09,519
+like nginx. And /usr itself holds shared,
+
+33
+00:01:09,519 --> 00:01:11,680
+read only program files,
+
+34
+00:01:11,680 --> 00:01:13,260
+not your personal stuff.
+
+35
+00:01:13,260 --> 00:01:14,760
+So what is /bin?
+
+36
+00:01:14,760 --> 00:01:17,140
+On Ubuntu and most modern distros,
+
+37
+00:01:17,140 --> 00:01:19,799
+/bin is not a real folder anymore.
+
+38
+00:01:19,799 --> 00:01:20,980
+It is a symlink,
+
+39
+00:01:20,980 --> 00:01:23,859
+a shortcut that points to /usr/bin.
+
+40
+00:01:24,420 --> 00:01:27,000
+This change is called the usr merge.
+
+41
+00:01:27,000 --> 00:01:30,099
+Old scripts that call /bin/bash still work,
+
+42
+00:01:30,099 --> 00:01:32,060
+because the shortcut sends them to the
+
+43
+00:01:32,060 --> 00:01:33,280
+same file.
+
+44
+00:01:33,280 --> 00:01:33,579
+Stop two: configuration.
+
+45
+00:01:33,579 --> 00:01:36,719
+Settings for the whole machine live in
+
+46
+00:01:36,719 --> 00:01:39,480
+/etc, as plain text files you can
+
+47
+00:01:39,480 --> 00:01:40,859
+read and edit.
+
+48
+00:01:40,859 --> 00:01:42,280
+Let's look inside.
+
+49
+00:01:42,280 --> 00:01:43,939
+Type ls /etc/nginx.
+
+50
+00:01:43,939 --> 00:01:46,920
+There is nginx.conf,
+
+51
+00:01:46,920 --> 00:01:48,180
+the main config file,
+
+52
+00:01:48,180 --> 00:01:51,140
+and sites-available, where your site's settings sit.
+
+53
+00:01:51,140 --> 00:01:51,840
+Your app's port,
+
+54
+00:01:51,840 --> 00:01:53,620
+its domain and its web root are
+
+55
+00:01:53,620 --> 00:01:55,099
+all text in here.
+
+56
+00:01:55,099 --> 00:01:55,959
+Edit a file here,
+
+57
+00:01:55,959 --> 00:01:56,939
+reload the service,
+
+58
+00:01:56,939 --> 00:01:59,040
+and the change takes effect.
+
+59
+00:01:59,040 --> 00:02:00,980
+Here is the rule in action.
+
+60
+00:02:00,980 --> 00:02:04,260
+The nginx program drops into /usr/sbin.
+
+61
+00:02:05,040 --> 00:02:08,120
+Its config file drops into /etc.
+
+62
+00:02:08,300 --> 00:02:10,199
+And its error log drops somewhere else
+
+63
+00:02:10,199 --> 00:02:12,240
+entirely. One app,
+
+64
+00:02:12,240 --> 00:02:13,400
+split up by type,
+
+65
+00:02:13,400 --> 00:02:15,319
+not kept in one box.
+
+66
+00:02:15,319 --> 00:02:17,259
+That somewhere else is /var,
+
+67
+00:02:17,259 --> 00:02:19,759
+short for variable data: things that grow
+
+68
+00:02:19,759 --> 00:02:21,840
+and change while the system runs,
+
+69
+00:02:21,840 --> 00:02:23,699
+like logs and caches.
+
+70
+00:02:23,699 --> 00:02:26,460
+On Ubuntu, nginx writes its errors to
+
+71
+00:02:26,460 --> 00:02:31,539
+/var/log/nginx/error.log by default.
+
+72
+00:02:31,539 --> 00:02:33,379
+Let's read the last lines.
+
+73
+00:02:33,379 --> 00:02:35,219
+Type tail /var/log/nginx/error.log.
+
+74
+00:02:37,979 --> 00:02:39,759
+And there's our bug.
+
+75
+00:02:39,759 --> 00:02:41,340
+Binding to port 80 failed,
+
+76
+00:02:41,340 --> 00:02:43,699
+because the address is already in use.
+
+77
+00:02:43,699 --> 00:02:46,080
+Something else grabbed the port first.
+
+78
+00:02:46,080 --> 00:02:48,719
+Run sudo ss -ltnp to see which
+
+79
+00:02:48,719 --> 00:02:50,979
+program is holding port 80.
+
+80
+00:02:50,979 --> 00:02:52,520
+Logs only grow.
+
+81
+00:02:52,520 --> 00:02:54,039
+Every request to a busy site can
+
+82
+00:02:54,039 --> 00:02:55,039
+add a new line,
+
+83
+00:02:55,039 --> 00:02:55,960
+again and again,
+
+84
+00:02:55,960 --> 00:02:57,240
+all day long.
+
+85
+00:02:57,240 --> 00:02:58,479
+That's why a full disk on a
+
+86
+00:02:58,479 --> 00:02:59,939
+server so often turns out to be
+
+87
+00:02:59,939 --> 00:03:01,840
+a full /var/log.
+
+88
+00:03:02,340 --> 00:03:04,500
+Many services also log to the systemd
+
+89
+00:03:04,500 --> 00:03:07,319
+journal, which you read with journalctl.
+
+90
+00:03:07,439 --> 00:03:09,599
+Same idea, different tool.
+
+91
+00:03:09,599 --> 00:03:10,900
+Next door is /tmp,
+
+92
+00:03:10,900 --> 00:03:12,800
+for temporary files.
+
+93
+00:03:12,800 --> 00:03:13,819
+Don't keep anything there,
+
+94
+00:03:13,819 --> 00:03:15,889
+because it can be wiped on reboot.
+
+95
+00:03:15,889 --> 00:03:17,669
+Stop three: where you live.
+
+96
+00:03:17,669 --> 00:03:19,349
+Your own files go in /home,
+
+97
+00:03:19,349 --> 00:03:21,430
+in a folder with your username.
+
+98
+00:03:21,430 --> 00:03:23,349
+Your projects, your shell settings and your
+
+99
+00:03:23,349 --> 00:03:25,389
+SSH keys sit there.
+
+100
+00:03:25,389 --> 00:03:26,169
+The admin account,
+
+101
+00:03:26,169 --> 00:03:28,169
+root, is the exception.
+
+102
+00:03:28,169 --> 00:03:29,770
+Its home is /root,
+
+103
+00:03:29,770 --> 00:03:31,650
+not a folder inside /home.
+
+104
+00:03:31,650 --> 00:03:34,349
+Type cd with nothing after it,
+
+105
+00:03:34,349 --> 00:03:36,340
+and the shell takes you straight home.
+
+106
+00:03:36,340 --> 00:03:38,520
+Now the strange one.
+
+107
+00:03:38,520 --> 00:03:40,280
+/proc looks like a folder,
+
+108
+00:03:40,280 --> 00:03:41,639
+but nothing in it is stored on
+
+109
+00:03:41,639 --> 00:03:44,020
+disk. It is a virtual file system
+
+110
+00:03:44,020 --> 00:03:46,680
+that the kernel creates on the fly.
+
+111
+00:03:46,680 --> 00:03:48,819
+Every running process gets a folder named
+
+112
+00:03:48,819 --> 00:03:50,659
+after its process ID.
+
+113
+00:03:50,659 --> 00:03:53,240
+We freed port 80 and restarted nginx,
+
+114
+00:03:53,240 --> 00:03:56,500
+and its main process is 2387.
+
+115
+00:03:57,479 --> 00:03:59,479
+Type cat /proc/2387/status,
+
+116
+00:04:01,800 --> 00:04:05,199
+and the kernel answers live: its name,
+
+117
+00:04:05,199 --> 00:04:07,199
+its state, its parent and how much
+
+118
+00:04:07,199 --> 00:04:08,800
+memory it uses.
+
+119
+00:04:08,800 --> 00:04:11,659
+/dev is provided by the kernel too.
+
+120
+00:04:11,659 --> 00:04:13,240
+It holds device files,
+
+121
+00:04:13,240 --> 00:04:15,439
+not ordinary files on disk.
+
+122
+00:04:15,439 --> 00:04:16,899
+Your first disk may show up as
+
+123
+00:04:16,899 --> 00:04:21,660
+/dev/sda, and /dev/null swallows anything you write
+
+124
+00:04:21,660 --> 00:04:23,980
+to it. Reading these talks straight to
+
+125
+00:04:23,980 --> 00:04:25,920
+the kernel and its drivers.
+
+126
+00:04:25,920 --> 00:04:28,199
+Like /proc, nothing in here is your
+
+127
+00:04:28,199 --> 00:04:30,759
+data. It's a doorway to the hardware.
+
+128
+00:04:30,759 --> 00:04:35,300
+Quick recap. /usr/bin and /usr/sbin hold programs,
+
+129
+00:04:35,300 --> 00:04:38,339
+like nginx. /bin is a shortcut to
+
+130
+00:04:38,339 --> 00:04:41,019
+/usr/bin on Ubuntu.
+
+131
+00:04:41,019 --> 00:04:42,620
+/etc holds config,
+
+132
+00:04:42,620 --> 00:04:46,660
+like nginx.conf. /var holds changing data,
+
+133
+00:04:46,660 --> 00:04:48,259
+like the error log.
+
+134
+00:04:48,259 --> 00:04:50,100
+/home holds your files.
+
+135
+00:04:50,100 --> 00:04:52,480
+And /proc and /dev are live views
+
+136
+00:04:52,480 --> 00:04:53,620
+from the kernel.
+
+137
+00:04:53,620 --> 00:04:56,550
+Three stops, one rule: sort by type.
+
+138
+00:04:56,550 --> 00:04:58,250
+So next time a server breaks,
+
+139
+00:04:58,250 --> 00:05:00,170
+don't hunt for the app's folder.
+
+140
+00:05:00,170 --> 00:05:01,550
+Ask what kind of file you need,
+
+141
+00:05:01,550 --> 00:05:03,449
+and you'll know where it lives.
+
+142
+00:05:03,449 --> 00:05:04,889
+If this made Linux click,
+
+143
+00:05:04,889 --> 00:05:07,129
+hit like and subscribe for more.
+
+144
+00:05:07,129 --> 00:05:08,529
+Want to see how a whole backend
+
+145
+00:05:08,529 --> 00:05:12,350
+fits together, or what happens inside ChatGPT?
+
+146
+00:05:12,389 --> 00:05:15,050
+Those videos are on screen now.

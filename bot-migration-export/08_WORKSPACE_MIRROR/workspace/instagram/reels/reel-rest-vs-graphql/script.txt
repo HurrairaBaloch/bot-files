@@ -1,0 +1,8 @@
+GraphQL killed REST — right?
+Here's the real tradeoff between REST and GraphQL — so you pick the right one.
+REST maps resources to URLs — fixed endpoints like GET /users/1.
+GraphQL uses one endpoint — the client asks for exact fields in a query.
+REST often overfetches or underfetches — extra round trips, or fields you never use.
+GraphQL nails the shape — but HTTP caching and tooling stay simpler with REST.
+Flexible queries versus predictable caching. Choose for your clients.
+Follow Bytecodemedia for more API deep-dives.

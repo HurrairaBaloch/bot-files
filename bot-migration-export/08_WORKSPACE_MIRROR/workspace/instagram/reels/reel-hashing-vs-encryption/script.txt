@@ -1,0 +1,11 @@
+You store passwords for your app. Hash them or encrypt them?
+Pick wrong, and one breach can expose every user's password.
+Option A: hash them. Option B: encrypt them with a secret key.
+Encryption is reversible. Whoever gets the key gets every password back, and that key often sits on the same server.
+Answer: A. A hash is one-way. At login, you hash the attempt and compare. Right password, true. Wrong one, false.
+Use a slow hash with a unique salt. OWASP says Argon2id first, and bcrypt or scrypt are fine too.
+The tell: if a site can email you your old password, it never hashed it.
+A hash shreds, encryption locks.
+Save this for your next security review.
+Hash with Argon2id, never encrypt.
+Now ask your team the same question:

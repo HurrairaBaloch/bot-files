@@ -1,0 +1,34 @@
+[
+ {
+  "id": "hook",
+  "text": "You lost a whole day of work. Why?"
+ },
+ {
+  "id": "wrong",
+  "text": "Copying folders won't save you. Git commits will."
+ },
+ {
+  "id": "commit",
+  "text": "A commit saves a snapshot of every file, with one short command."
+ },
+ {
+  "id": "id",
+  "text": "Each snapshot gets a forty character ID, so you can jump back to it anytime."
+ },
+ {
+  "id": "undo",
+  "text": "Broke something? Check out an old ID, and your work comes right back."
+ },
+ {
+  "id": "branch",
+  "text": "Branches let you try an idea on the side, then merge it back into main."
+ },
+ {
+  "id": "small",
+  "text": "Don't commit everything at once. Small commits are easy to undo."
+ },
+ {
+  "id": "verdict",
+  "text": "Commit small and often, and you never lose a day again."
+ }
+]

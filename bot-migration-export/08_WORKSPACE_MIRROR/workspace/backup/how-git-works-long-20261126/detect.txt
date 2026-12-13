@@ -1,0 +1,1 @@
+no black frames; freeze_start: 208.9 (end CTA hold, inside end-screen window)

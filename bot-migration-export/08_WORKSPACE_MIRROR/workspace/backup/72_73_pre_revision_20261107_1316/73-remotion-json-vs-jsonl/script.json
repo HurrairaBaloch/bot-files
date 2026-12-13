@@ -1,0 +1,24 @@
+[
+  {
+    "id": "hook",
+    "text": "AI fine-tune files. Which format streams one record at a time? Pick A or B."
+  },
+  {
+    "id": "wrong",
+    "text": "A giant JSON array looks neat. But you must load the whole file before you read one row."
+  },
+  {
+    "id": "right",
+    "text": "JSONL, also called NDJSON, puts one JSON object on each line.",
+    "tts": "JSON L, also called N D JSON, puts one JSON object on each line."
+  },
+  {
+    "id": "why",
+    "text": "You can stream it, append to it, and skip a bad line without breaking the rest."
+  },
+  {
+    "id": "end",
+    "text": "That is why fine-tune datasets prefer JSONL. Array or JSONL for your next dump? Comment.",
+    "tts": "That is why fine-tune datasets prefer JSON L. Array or JSON L for your next dump? Comment."
+  }
+]

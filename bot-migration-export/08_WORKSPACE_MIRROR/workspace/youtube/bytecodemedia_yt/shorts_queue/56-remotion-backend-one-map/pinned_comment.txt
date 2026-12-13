@@ -1,0 +1,1 @@
+Your page takes 8 seconds to load. Which box do you always blame first: DNS, load balancer, app server, cache, database, queue or file storage? Comment one word.

@@ -1,0 +1,22 @@
+[  0.00–  3.28] ChatGPT can now build an entire 3D design
+[  3.28–  4.68] with just one prompt,
+[  4.68–  7.44] and this completely changes 3D editing.
+[  7.44– 10.00] ChatGPT just dropped a spline plugin,
+[ 10.00– 13.68] bringing a real 3D editor right beside your conversation.
+[ 13.68– 16.60] Those 3D animation videos getting millions of views,
+[ 16.60– 18.68] those incredible 3D websites,
+[ 18.68– 20.28] you can now create things like these
+[ 20.28– 22.48] right inside ChatGPT.
+[ 22.48– 26.64] Objects, materials, lighting, camera movement, animation,
+[ 26.64– 28.28] you direct it all through chat
+[ 28.32– 31.00] without any coding or technical experience.
+[ 31.00– 33.00] And every object stays editable,
+[ 33.00– 36.00] so you can open the scene and fine tune it yourself.
+[ 36.00– 38.76] Add interactions that respond to clicks and movement,
+[ 38.76– 41.00] then publish your creation as a link.
+[ 41.00– 44.76] Product demos, interactive websites, animated scenes,
+[ 44.76– 46.92] whatever you want to bring to life in 3D,
+[ 46.92– 49.00] you can now start with a prompt.
+[ 49.00– 50.08] Comment, guide,
+[ 50.08– 51.72] and I'll send you the complete setup guide
+[ 51.72– 53.16] and prompts to get started.

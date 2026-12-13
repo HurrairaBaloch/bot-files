@@ -1,0 +1,22 @@
+[
+ {
+  "formula": "negative_contrast",
+  "text": "Your loop should print 0, 1, 2, yet it prints 3, 3, 3. Why?"
+ },
+ {
+  "formula": "outcome_preview",
+  "text": "Watch your for loop print 3 three times instead of 0, 1, 2. Why?"
+ },
+ {
+  "formula": "specific_problem",
+  "text": "Your for loop with var prints 3, 3, 3. Where did 0, 1, 2 go?"
+ },
+ {
+  "formula": "curiosity_gap",
+  "text": "Your loop printed 3, 3, 3 instead of 0, 1, 2. What happened to i?"
+ },
+ {
+  "formula": "stakes_address",
+  "text": "Your var loop of timers prints 3, 3, 3 every time. Why does var break it?"
+ }
+]

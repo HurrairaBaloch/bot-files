@@ -1,0 +1,1 @@
+Does your project have CI yet? Comment YES or NO. If yes, which tool runs it: GitHub Actions, GitLab CI, Jenkins or something else?

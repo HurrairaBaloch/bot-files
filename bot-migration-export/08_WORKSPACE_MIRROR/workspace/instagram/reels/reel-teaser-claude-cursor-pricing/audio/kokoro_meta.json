@@ -1,0 +1,339 @@
+{
+"engine": "kokoro-onnx (Kokoro-82M v1.0)",
+"voice": "af_heart",
+"speed": 0.82,
+"texts": [
+"You pay for Cursor, but Claude models in it cost extra, at API prices.",
+"Cursor Premium: thirty dollars a month. Outside models cost extra.",
+"Claude Pro: twenty dollars, Claude Code included.",
+"Catch: limits reset every five hours, plus weekly.",
+"One meters your money. The other, your time.",
+"Comment one word: money or time?",
+"Full breakdown on our YouTube: ByteCode Media."
+],
+"files": [
+"kseg_00_hook.wav",
+"kseg_01_cursor.wav",
+"kseg_02_claude.wav",
+"kseg_03_limits.wav",
+"kseg_04_gotcha.wav",
+"kseg_05_ask.wav",
+"kseg_06_loop.wav"
+],
+"words": [
+[
+{
+"w": "You",
+"s": 0.0,
+"e": 0.16
+},
+{
+"w": "pay",
+"s": 0.16,
+"e": 0.38
+},
+{
+"w": "for",
+"s": 0.38,
+"e": 0.6
+},
+{
+"w": "Cursor,",
+"s": 0.6,
+"e": 0.98
+},
+{
+"w": "but",
+"s": 1.54,
+"e": 1.72
+},
+{
+"w": "Claude",
+"s": 1.72,
+"e": 2.02
+},
+{
+"w": "models",
+"s": 2.02,
+"e": 2.44
+},
+{
+"w": "in",
+"s": 2.44,
+"e": 2.62
+},
+{
+"w": "it",
+"s": 2.62,
+"e": 2.72
+},
+{
+"w": "cost",
+"s": 2.72,
+"e": 2.94
+},
+{
+"w": "extra,",
+"s": 2.94,
+"e": 3.48
+},
+{
+"w": "at",
+"s": 3.48,
+"e": 4.04
+},
+{
+"w": "API",
+"s": 4.04,
+"e": 4.54
+},
+{
+"w": "prices.",
+"s": 4.54,
+"e": 5.16
+}
+],
+[
+{
+"w": "Cursor",
+"s": 0.0,
+"e": 0.4
+},
+{
+"w": "Premium:",
+"s": 0.4,
+"e": 0.78
+},
+{
+"w": "thirty",
+"s": 1.42,
+"e": 1.586
+},
+{
+"w": "dollars",
+"s": 1.586,
+"e": 1.78
+},
+{
+"w": "a",
+"s": 1.78,
+"e": 2.24
+},
+{
+"w": "month.",
+"s": 2.24,
+"e": 2.54
+},
+{
+"w": "Outside",
+"s": 3.08,
+"e": 3.42
+},
+{
+"w": "models",
+"s": 3.42,
+"e": 3.88
+},
+{
+"w": "cost",
+"s": 3.88,
+"e": 4.18
+},
+{
+"w": "extra.",
+"s": 4.18,
+"e": 4.78
+}
+],
+[
+{
+"w": "Claude",
+"s": 0.0,
+"e": 0.3
+},
+{
+"w": "Pro:",
+"s": 0.3,
+"e": 0.64
+},
+{
+"w": "twenty",
+"s": 1.04,
+"e": 1.22
+},
+{
+"w": "dollars,",
+"s": 1.22,
+"e": 1.7
+},
+{
+"w": "Claude",
+"s": 2.18,
+"e": 2.2
+},
+{
+"w": "Code",
+"s": 2.2,
+"e": 2.54
+},
+{
+"w": "included.",
+"s": 2.54,
+"e": 2.94
+}
+],
+[
+{
+"w": "Catch:",
+"s": 0.0,
+"e": 0.48
+},
+{
+"w": "limits",
+"s": 0.48,
+"e": 1.04
+},
+{
+"w": "reset",
+"s": 1.04,
+"e": 1.44
+},
+{
+"w": "every",
+"s": 1.44,
+"e": 1.8
+},
+{
+"w": "five",
+"s": 1.8,
+"e": 2.12
+},
+{
+"w": "hours,",
+"s": 2.12,
+"e": 2.58
+},
+{
+"w": "plus",
+"s": 2.58,
+"e": 3.02
+},
+{
+"w": "weekly.",
+"s": 3.02,
+"e": 3.42
+}
+],
+[
+{
+"w": "One",
+"s": 0.0,
+"e": 0.26
+},
+{
+"w": "meters",
+"s": 0.56,
+"e": 0.8
+},
+{
+"w": "your",
+"s": 0.8,
+"e": 0.8
+},
+{
+"w": "money.",
+"s": 0.8,
+"e": 1.06
+},
+{
+"w": "The",
+"s": 1.5,
+"e": 1.66
+},
+{
+"w": "other,",
+"s": 1.66,
+"e": 1.92
+},
+{
+"w": "your",
+"s": 1.92,
+"e": 2.18
+},
+{
+"w": "time.",
+"s": 2.18,
+"e": 2.62
+}
+],
+[
+{
+"w": "Comment",
+"s": 0.0,
+"e": 0.36
+},
+{
+"w": "one",
+"s": 0.36,
+"e": 0.68
+},
+{
+"w": "word:",
+"s": 0.68,
+"e": 1.02
+},
+{
+"w": "money",
+"s": 1.36,
+"e": 1.62
+},
+{
+"w": "or",
+"s": 1.62,
+"e": 1.9
+},
+{
+"w": "time?",
+"s": 1.9,
+"e": 2.28
+}
+],
+[
+{
+"w": "Full",
+"s": 0.0,
+"e": 0.3
+},
+{
+"w": "breakdown",
+"s": 0.3,
+"e": 0.78
+},
+{
+"w": "on",
+"s": 0.78,
+"e": 1.12
+},
+{
+"w": "our",
+"s": 1.12,
+"e": 1.24
+},
+{
+"w": "YouTube:",
+"s": 1.24,
+"e": 1.68
+},
+{
+"w": "ByteCode",
+"s": 2.4,
+"e": 2.74
+},
+{
+"w": "Media.",
+"s": 2.74,
+"e": 3.06
+}
+]
+]
+}

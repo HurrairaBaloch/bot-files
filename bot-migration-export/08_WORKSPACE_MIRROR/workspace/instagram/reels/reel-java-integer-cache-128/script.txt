@@ -1,0 +1,9 @@
+Your Java ID check passed tests, then failed at 128. Why?
+Run it: 127 prints true. 128 prints false.
+Like a hotel that keeps small rooms ready. Ask twice, same room. Ask for 128, a new room each time.
+Integer is an object. Double equals asks: same object? Not same value.
+Java caches Integers up to 127, so 128 makes two new objects: false.
+The fix: dot equals compares values. Now 128 prints true.
+Double equals checks the object. Dot equals checks the value.
+Send this to a Java dev. One word: equals, or double equals?
+Still comparing Integers with double equals?

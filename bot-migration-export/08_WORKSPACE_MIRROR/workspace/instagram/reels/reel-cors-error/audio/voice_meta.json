@@ -1,0 +1,29 @@
+{
+ "engine": "kokoro-onnx (Kokoro-82M v1.0)",
+ "voice": "af_heart",
+ "speed": 0.82,
+ "texts": [
+  "Your API works in Postman but fails in Chrome, so you start debugging the wrong thing. Who is actually blocking the request?",
+  "The mistake: blaming your API when the browser is saying no.",
+  "Frontend on one origin, API on another. The browser blocks JavaScript from the response unless you return the allow origin header. Curl never checks that.",
+  "The fix: make the server allow your real frontend origin.",
+  "Return the allow origin header for your site. Answer the OPTIONS preflight for JSON. Never use a star with credentials.",
+  "Cheat sheet: browser enforces CORS, not your tools. Return the header, handle preflight, skip the star. Save this for the next blocked request. Next time: Postman works, Chrome fails again."
+ ],
+ "files": [
+  "scene_00.wav",
+  "scene_01.wav",
+  "scene_02.wav",
+  "scene_03.wav",
+  "scene_04.wav",
+  "scene_05.wav"
+ ],
+ "durations": [
+  8.95,
+  4.07,
+  12.24,
+  3.96,
+  8.99,
+  13.92
+ ]
+}

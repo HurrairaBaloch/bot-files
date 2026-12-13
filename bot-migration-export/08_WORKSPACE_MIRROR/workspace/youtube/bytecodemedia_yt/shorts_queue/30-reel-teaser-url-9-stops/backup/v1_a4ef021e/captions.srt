@@ -1,0 +1,40 @@
+1
+00:00:00,000 --> 00:00:01,980
+You type a URL and press enter.
+
+2
+00:00:02,810 --> 00:00:04,350
+Can you name what happens next?
+
+3
+00:00:05,190 --> 00:00:10,050
+Most people say: the browser asks, the server sends the page. Too thin.
+
+4
+00:00:10,810 --> 00:00:16,910
+Think of mailing a letter. Look up the address, call ahead, agree on a secret code, then send it.
+
+5
+00:00:17,480 --> 00:00:23,640
+The address lookup: example dot com goes to DNS, and comes back as an IP number.
+
+6
+00:00:24,400 --> 00:00:31,100
+Calling ahead is the TCP handshake. The secret code is TLS, the S in https.
+
+7
+00:00:32,220 --> 00:00:38,280
+Then the HTTP request goes out, the server replies, and the browser draws the page.
+
+8
+00:00:39,100 --> 00:00:43,820
+That's five. The other four, in the order interviewers want, are in the full video.
+
+9
+00:00:44,650 --> 00:00:47,410
+Comment one word: which stop surprised you?
+
+10
+00:00:48,070 --> 00:00:51,830
+Full nine stop breakdown on our YouTube: ByteCode Media.
+

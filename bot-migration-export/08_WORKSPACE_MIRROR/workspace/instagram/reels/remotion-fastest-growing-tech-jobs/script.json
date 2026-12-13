@@ -1,0 +1,9 @@
+[
+ {"id":"hook","text":"Think tech jobs are shrinking? The US Bureau of Labor Statistics says no."},
+ {"id":"pick","text":"Quick pick. Type 1, software developer, or Type 2, security analyst. Which grows faster?"},
+ {"id":"dev","text":"Software developers: projected to grow 10 percent from 2025 to 2035. The skill: building and testing software."},
+ {"id":"sec","text":"Information security analysts: 21 percent. Their skill: protecting networks from attacks."},
+ {"id":"ds","text":"And data scientists: 35 percent. Their key skill: turning data into decisions."},
+ {"id":"avg","text":"The average for all jobs is just 3 percent."},
+ {"id":"verdict","text":"So Type 2 beats Type 1, and data science leads. Are you Type 1 or 2?"}
+]

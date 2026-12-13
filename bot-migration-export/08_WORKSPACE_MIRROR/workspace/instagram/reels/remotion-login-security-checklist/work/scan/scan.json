@@ -1,0 +1,2872 @@
+[
+ {
+  "frame": 2,
+  "seg": "hook",
+  "t": 0.03333333333333333,
+  "lines": 2,
+  "words": 4,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 662.34375,
+   "h": 232.078125
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 560,
+  "minFont": 36,
+  "minFontText": "alice@mail.com",
+  "listMin": 999,
+  "hero": {
+   "x": 300,
+   "y": 630,
+   "w": 560,
+   "h": 627.1875
+  },
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": {
+   "x": 120,
+   "y": 1358,
+   "w": 740,
+   "h": 92
+  },
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 107,
+  "seg": "hook",
+  "t": 1.7833333333333334,
+  "lines": 2,
+  "words": 4,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 662.34375,
+   "h": 232.078125
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 560,
+  "minFont": 36,
+  "minFontText": "alice@mail.com",
+  "listMin": 999,
+  "hero": {
+   "x": 300,
+   "y": 630,
+   "w": 560,
+   "h": 627.1875
+  },
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": {
+   "x": 120,
+   "y": 1358,
+   "w": 740,
+   "h": 92
+  },
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 177,
+  "seg": "hook",
+  "t": 2.95,
+  "lines": 2,
+  "words": 4,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 662.34375,
+   "h": 232.078125
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 560,
+  "minFont": 36,
+  "minFontText": "alice@mail.com",
+  "listMin": 999,
+  "hero": {
+   "x": 300,
+   "y": 630,
+   "w": 560,
+   "h": 627.1875
+  },
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": {
+   "x": 120,
+   "y": 1358,
+   "w": 740,
+   "h": 92
+  },
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 181,
+  "seg": "i01",
+  "t": 3.0166666666666666,
+  "lines": 2,
+  "words": 5,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 66.70279693603516,
+   "y": 360.19073486328125,
+   "w": 811.4602890014648,
+   "h": 231.77239990234375
+  },
+  "stage": {
+   "x": 126.318603515625,
+   "y": 654.0789794921875,
+   "x2": 853.681396484375,
+   "y2": 1460.07568359375
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "users.password",
+  "listMin": 999,
+  "hero": {
+   "x": 302.455322265625,
+   "y": 626.6831665039062,
+   "w": 552.7633056640625,
+   "h": 619.0824584960938
+  },
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 2,
+  "captionTracks": 0
+ },
+ {
+  "frame": 279,
+  "seg": "i01",
+  "t": 4.65,
+  "lines": 2,
+  "words": 5,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 818.1630859375,
+   "h": 253.041259765625
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "users.password",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 346,
+  "seg": "i01",
+  "t": 5.766666666666667,
+  "lines": 2,
+  "words": 5,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 830.953125,
+   "h": 232.078125
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "users.password",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 349,
+  "seg": "i02",
+  "t": 5.816666666666666,
+  "lines": 2,
+  "words": 4,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 68.49124908447266,
+   "y": 369.9649963378906,
+   "w": 708.9225082397461,
+   "h": 221.99813842773438
+  },
+  "stage": {
+   "x": 126.81686401367188,
+   "y": 655.977783203125,
+   "x2": 853.1830749511719,
+   "y2": 1460.8701171875
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "+ salt Qm9i",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 2,
+  "captionTracks": 0
+ },
+ {
+  "frame": 435,
+  "seg": "i02",
+  "t": 7.25,
+  "lines": 2,
+  "words": 4,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 717.4137573242188,
+   "h": 253.041259765625
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "+ salt Qm9i",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 493,
+  "seg": "i02",
+  "t": 8.216666666666667,
+  "lines": 2,
+  "words": 4,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 723.75,
+   "h": 232.078125
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "+ salt Qm9i",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 496,
+  "seg": "i03",
+  "t": 8.266666666666667,
+  "lines": 2,
+  "words": 2,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 69.13162231445312,
+   "y": 360.19073486328125,
+   "w": 538.66845703125,
+   "h": 231.77239990234375
+  },
+  "stage": {
+   "x": 126.81686401367188,
+   "y": 655.977783203125,
+   "x2": 853.1830749511719,
+   "y2": 1460.8701171875
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "password on its way",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 2,
+  "captionTracks": 0
+ },
+ {
+  "frame": 600,
+  "seg": "i03",
+  "t": 10,
+  "lines": 2,
+  "words": 2,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 570.625,
+   "h": 232.078125
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "password on its way",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 670,
+  "seg": "i03",
+  "t": 11.166666666666666,
+  "lines": 2,
+  "words": 2,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 570.625,
+   "h": 232.078125
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "password on its way",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 673,
+  "seg": "i04",
+  "t": 11.216666666666667,
+  "lines": 2,
+  "words": 3,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 67.36524200439453,
+   "y": 360.19073486328125,
+   "w": 590.7297286987305,
+   "h": 231.77239990234375
+  },
+  "stage": {
+   "x": 127.47659301757812,
+   "y": 658.491943359375,
+   "x2": 852.5234680175781,
+   "y2": 1461.922119140625
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "response header",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 2,
+  "captionTracks": 0
+ },
+ {
+  "frame": 751,
+  "seg": "i04",
+  "t": 12.516666666666667,
+  "lines": 2,
+  "words": 3,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 610.734375,
+   "h": 232.0906982421875
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "response header",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 802,
+  "seg": "i04",
+  "t": 13.366666666666667,
+  "lines": 2,
+  "words": 3,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 610.734375,
+   "h": 232.078125
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "response header",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 806,
+  "seg": "i05",
+  "t": 13.433333333333334,
+  "lines": 2,
+  "words": 3,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 69.91007995605469,
+   "y": 356.88232421875,
+   "w": 796.5536651611328,
+   "h": 235.080810546875
+  },
+  "stage": {
+   "x": 126.48171997070312,
+   "y": 654.7006225585938,
+   "x2": 853.5183410644531,
+   "y2": 1460.335693359375
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "Set-Cookie",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 2,
+  "captionTracks": 0
+ },
+ {
+  "frame": 908,
+  "seg": "i05",
+  "t": 15.133333333333333,
+  "lines": 2,
+  "words": 3,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 806.4637451171875,
+   "h": 253.041259765625
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "Set-Cookie",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 977,
+  "seg": "i05",
+  "t": 16.283333333333335,
+  "lines": 2,
+  "words": 3,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 821.140625,
+   "h": 232.078125
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "Set-Cookie",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 980,
+  "seg": "i06",
+  "t": 16.333333333333332,
+  "lines": 2,
+  "words": 4,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 65.83715057373047,
+   "y": 361.98309326171875,
+   "w": 726.6059646606445,
+   "h": 229.98004150390625
+  },
+  "stage": {
+   "x": 127.79818725585938,
+   "y": 659.7174072265625,
+   "x2": 852.2017517089844,
+   "y2": 1462.43505859375
+  },
+  "heroCardW": 740,
+  "minFont": 36,
+  "minFontText": "cookie",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 2,
+  "captionTracks": 0
+ },
+ {
+  "frame": 1063,
+  "seg": "i06",
+  "t": 17.716666666666665,
+  "lines": 2,
+  "words": 4,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 746.03125,
+   "h": 232.078125
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 36,
+  "minFontText": "cookie",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 1118,
+  "seg": "i06",
+  "t": 18.633333333333333,
+  "lines": 2,
+  "words": 4,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 746.03125,
+   "h": 232.078125
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 36,
+  "minFontText": "cookie",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 1121,
+  "seg": "i07",
+  "t": 18.683333333333334,
+  "lines": 2,
+  "words": 4,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 70.84624481201172,
+   "y": 367.8594055175781,
+   "w": 793.9730911254883,
+   "h": 224.10372924804688
+  },
+  "stage": {
+   "x": 127.252197265625,
+   "y": 657.63671875,
+   "x2": 852.747802734375,
+   "y2": 1461.564208984375
+  },
+  "heroCardW": 740,
+  "minFont": 36,
+  "minFontText": "cookie",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 2,
+  "captionTracks": 0
+ },
+ {
+  "frame": 1198,
+  "seg": "i07",
+  "t": 19.966666666666665,
+  "lines": 2,
+  "words": 4,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 808.62353515625,
+   "h": 253.041259765625
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 36,
+  "minFontText": "cookie",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 1249,
+  "seg": "i07",
+  "t": 20.816666666666666,
+  "lines": 2,
+  "words": 4,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 808.796875,
+   "h": 232.078125
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 36,
+  "minFontText": "cookie",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 1253,
+  "seg": "i08",
+  "t": 20.883333333333333,
+  "lines": 2,
+  "words": 4,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 64.8187484741211,
+   "y": 356.88232421875,
+   "w": 742.3831558227539,
+   "h": 235.080810546875
+  },
+  "stage": {
+   "x": 126.001220703125,
+   "y": 652.8695068359375,
+   "x2": 853.998779296875,
+   "y2": 1459.569580078125
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "before login",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 2,
+  "captionTracks": 0
+ },
+ {
+  "frame": 1336,
+  "seg": "i08",
+  "t": 22.266666666666666,
+  "lines": 2,
+  "words": 4,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 764.0625,
+   "h": 253.041259765625
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "before login",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 1393,
+  "seg": "i08",
+  "t": 23.216666666666665,
+  "lines": 2,
+  "words": 4,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 764.0625,
+   "h": 232.078125
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "before login",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 1396,
+  "seg": "i09",
+  "t": 23.266666666666666,
+  "lines": 2,
+  "words": 3,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 68.25335693359375,
+   "y": 360.19073486328125,
+   "w": 481.847900390625,
+   "h": 231.77239990234375
+  },
+  "stage": {
+   "x": 126.81686401367188,
+   "y": 655.977783203125,
+   "x2": 853.1830749511719,
+   "y2": 1460.8701171875
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "log in again",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 2,
+  "captionTracks": 0
+ },
+ {
+  "frame": 1485,
+  "seg": "i09",
+  "t": 24.75,
+  "lines": 2,
+  "words": 3,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 496.890625,
+   "h": 232.078125
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "log in again",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 1544,
+  "seg": "i09",
+  "t": 25.733333333333334,
+  "lines": 2,
+  "words": 3,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 496.890625,
+   "h": 232.078125
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "log in again",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 1547,
+  "seg": "i10",
+  "t": 25.783333333333335,
+  "lines": 2,
+  "words": 4,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 72.26187133789062,
+   "y": 361.98309326171875,
+   "w": 784.1881408691406,
+   "h": 229.98004150390625
+  },
+  "stage": {
+   "x": 127.252197265625,
+   "y": 657.63671875,
+   "x2": 852.747802734375,
+   "y2": 1461.564208984375
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "the UI hides the button",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 2,
+  "captionTracks": 0
+ },
+ {
+  "frame": 1639,
+  "seg": "i10",
+  "t": 27.316666666666666,
+  "lines": 2,
+  "words": 4,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 802.765625,
+   "h": 232.078125
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "the UI hides the button",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 1701,
+  "seg": "i10",
+  "t": 28.35,
+  "lines": 2,
+  "words": 4,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 802.765625,
+   "h": 232.078125
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "the UI hides the button",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 1704,
+  "seg": "i11",
+  "t": 28.4,
+  "lines": 2,
+  "words": 4,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 68.8531265258789,
+   "y": 369.9649963378906,
+   "w": 715.9668807983398,
+   "h": 221.99813842773438
+  },
+  "stage": {
+   "x": 126.6478271484375,
+   "y": 655.3336181640625,
+   "x2": 853.3521728515625,
+   "y2": 1460.6005859375
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "logged in as user 7",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 2,
+  "captionTracks": 0
+ },
+ {
+  "frame": 1774,
+  "seg": "i11",
+  "t": 29.566666666666666,
+  "lines": 2,
+  "words": 4,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 732.734375,
+   "h": 253.041259765625
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "logged in as user 7",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 1821,
+  "seg": "i11",
+  "t": 30.35,
+  "lines": 2,
+  "words": 4,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 732.734375,
+   "h": 232.078125
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "logged in as user 7",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 1824,
+  "seg": "i12",
+  "t": 30.4,
+  "lines": 2,
+  "words": 2,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 74.29937744140625,
+   "y": 369.9649963378906,
+   "w": 656.4556274414062,
+   "h": 221.99813842773438
+  },
+  "stage": {
+   "x": 126.6478271484375,
+   "y": 655.3336181640625,
+   "x2": 853.3521728515625,
+   "y2": 1460.6005859375
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "string concat",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 2,
+  "captionTracks": 0
+ },
+ {
+  "frame": 1910,
+  "seg": "i12",
+  "t": 31.833333333333332,
+  "lines": 2,
+  "words": 2,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 698.703125,
+   "h": 232.078125
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "string concat",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 1967,
+  "seg": "i12",
+  "t": 32.78333333333333,
+  "lines": 2,
+  "words": 2,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 698.703125,
+   "h": 232.078125
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "string concat",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 1971,
+  "seg": "i13",
+  "t": 32.85,
+  "lines": 2,
+  "words": 3,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 69.82139587402344,
+   "y": 358.4894104003906,
+   "w": 663.2748565673828,
+   "h": 233.47372436523438
+  },
+  "stage": {
+   "x": 126.3997802734375,
+   "y": 654.388427734375,
+   "x2": 853.6002197265625,
+   "y2": 1460.205078125
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "email field",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 2,
+  "captionTracks": 0
+ },
+ {
+  "frame": 2053,
+  "seg": "i13",
+  "t": 34.21666666666667,
+  "lines": 2,
+  "words": 3,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 683.828125,
+   "h": 232.078125
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "email field",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 2108,
+  "seg": "i13",
+  "t": 35.13333333333333,
+  "lines": 2,
+  "words": 3,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 683.828125,
+   "h": 232.078125
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "email field",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 2111,
+  "seg": "i14",
+  "t": 35.18333333333333,
+  "lines": 2,
+  "words": 4,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 70.6875,
+   "y": 369.9649963378906,
+   "w": 678.530029296875,
+   "h": 221.99813842773438
+  },
+  "stage": {
+   "x": 127.38632202148438,
+   "y": 658.1478271484375,
+   "x2": 852.6136169433594,
+   "y2": 1461.778076171875
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "it can read and write, never drop",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 2,
+  "captionTracks": 0
+ },
+ {
+  "frame": 2212,
+  "seg": "i14",
+  "t": 36.86666666666667,
+  "lines": 2,
+  "words": 4,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 705.71875,
+   "h": 253.041259765625
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "it can read and write, never drop",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 2279,
+  "seg": "i14",
+  "t": 37.983333333333334,
+  "lines": 2,
+  "words": 4,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 705.71875,
+   "h": 232.078125
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "it can read and write, never drop",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 2282,
+  "seg": "i15",
+  "t": 38.03333333333333,
+  "lines": 2,
+  "words": 4,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 66.4755630493164,
+   "y": 361.98309326171875,
+   "w": 696.6863021850586,
+   "h": 229.98004150390625
+  },
+  "stage": {
+   "x": 127.38632202148438,
+   "y": 658.1478271484375,
+   "x2": 852.6136169433594,
+   "y2": 1461.778076171875
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "login attempts / minute, one IP",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 2,
+  "captionTracks": 0
+ },
+ {
+  "frame": 2375,
+  "seg": "i15",
+  "t": 39.583333333333336,
+  "lines": 2,
+  "words": 4,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 712.484375,
+   "h": 232.078125
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "login attempts / minute, one IP",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 2437,
+  "seg": "i15",
+  "t": 40.61666666666667,
+  "lines": 2,
+  "words": 4,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 712.484375,
+   "h": 232.078125
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "login attempts / minute, one IP",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 2440,
+  "seg": "i16",
+  "t": 40.666666666666664,
+  "lines": 2,
+  "words": 3,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 74.35812377929688,
+   "y": 369.9649963378906,
+   "w": 598.8644104003906,
+   "h": 221.99813842773438
+  },
+  "stage": {
+   "x": 127.89163208007812,
+   "y": 660.073486328125,
+   "x2": 852.1084289550781,
+   "y2": 1462.583984375
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "wrong password again?",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 2,
+  "captionTracks": 0
+ },
+ {
+  "frame": 2530,
+  "seg": "i16",
+  "t": 42.166666666666664,
+  "lines": 2,
+  "words": 3,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 622.390625,
+   "h": 253.041259765625
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "wrong password again?",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 2590,
+  "seg": "i16",
+  "t": 43.166666666666664,
+  "lines": 2,
+  "words": 3,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 622.390625,
+   "h": 232.078125
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "wrong password again?",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 2594,
+  "seg": "i17",
+  "t": 43.233333333333334,
+  "lines": 2,
+  "words": 3,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 65.64606475830078,
+   "y": 356.88232421875,
+   "w": 544.8527145385742,
+   "h": 235.080810546875
+  },
+  "stage": {
+   "x": 126.11883544921875,
+   "y": 653.3177490234375,
+   "x2": 853.8811645507812,
+   "y2": 1459.757080078125
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "tells attackers which emails exist",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 2,
+  "captionTracks": 0
+ },
+ {
+  "frame": 2663,
+  "seg": "i17",
+  "t": 44.38333333333333,
+  "lines": 2,
+  "words": 3,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 562.1875,
+   "h": 232.150146484375
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "tells attackers which emails exist",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 2710,
+  "seg": "i17",
+  "t": 45.166666666666664,
+  "lines": 2,
+  "words": 3,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 562.1875,
+   "h": 232.078125
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "tells attackers which emails exist",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 2714,
+  "seg": "i18",
+  "t": 45.233333333333334,
+  "lines": 2,
+  "words": 5,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 67.88191986083984,
+   "y": 361.98309326171875,
+   "w": 751.8774185180664,
+   "h": 229.98004150390625
+  },
+  "stage": {
+   "x": 126.11883544921875,
+   "y": 653.3177490234375,
+   "x2": 853.8811645507812,
+   "y2": 1459.757080078125
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "your form",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 2,
+  "captionTracks": 0
+ },
+ {
+  "frame": 2805,
+  "seg": "i18",
+  "t": 46.75,
+  "lines": 2,
+  "words": 5,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 764.5780639648438,
+   "h": 253.041259765625
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "your form",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 2867,
+  "seg": "i18",
+  "t": 47.78333333333333,
+  "lines": 2,
+  "words": 5,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 764.578125,
+   "h": 232.078125
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "your form",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 2870,
+  "seg": "i19",
+  "t": 47.833333333333336,
+  "lines": 2,
+  "words": 4,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 68.15184020996094,
+   "y": 367.8594055175781,
+   "w": 621.8932342529297,
+   "h": 224.10372924804688
+  },
+  "stage": {
+   "x": 127.65933227539062,
+   "y": 659.188232421875,
+   "x2": 852.3407287597656,
+   "y2": 1462.2135009765625
+  },
+  "heroCardW": 740,
+  "minFont": 36,
+  "minFontText": "new code every 30s",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 2,
+  "captionTracks": 0
+ },
+ {
+  "frame": 2972,
+  "seg": "i19",
+  "t": 49.53333333333333,
+  "lines": 2,
+  "words": 4,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 651.5119018554688,
+   "h": 235.89910888671875
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 36,
+  "minFontText": "new code every 30s",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 3040,
+  "seg": "i19",
+  "t": 50.666666666666664,
+  "lines": 2,
+  "words": 4,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 656.296875,
+   "h": 232.078125
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 36,
+  "minFontText": "new code every 30s",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 3044,
+  "seg": "i20",
+  "t": 50.733333333333334,
+  "lines": 2,
+  "words": 4,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 70.86000061035156,
+   "y": 369.9649963378906,
+   "w": 623.5850067138672,
+   "h": 221.99813842773438
+  },
+  "stage": {
+   "x": 126.35910034179688,
+   "y": 654.2332763671875,
+   "x2": 853.6408386230469,
+   "y2": 1460.14013671875
+  },
+  "heroCardW": 740,
+  "minFont": 36,
+  "minFontText": "expires in 15 min",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 2,
+  "captionTracks": 0
+ },
+ {
+  "frame": 3119,
+  "seg": "i20",
+  "t": 51.983333333333334,
+  "lines": 2,
+  "words": 4,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 648.484375,
+   "h": 253.041259765625
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 36,
+  "minFontText": "expires in 15 min",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 3169,
+  "seg": "i20",
+  "t": 52.81666666666667,
+  "lines": 2,
+  "words": 4,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 648.484375,
+   "h": 232.078125
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 36,
+  "minFontText": "expires in 15 min",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 3173,
+  "seg": "i21",
+  "t": 52.88333333333333,
+  "lines": 2,
+  "words": 5,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 66.31562042236328,
+   "y": 356.88232421875,
+   "w": 675.4787521362305,
+   "h": 235.080810546875
+  },
+  "stage": {
+   "x": 125.88528442382812,
+   "y": 652.4276733398438,
+   "x2": 854.1147766113281,
+   "y2": 1459.3846435546875
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "git diff --staged",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 2,
+  "captionTracks": 0
+ },
+ {
+  "frame": 3262,
+  "seg": "i21",
+  "t": 54.36666666666667,
+  "lines": 2,
+  "words": 5,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 685.8125,
+   "h": 232.078125
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "git diff --staged",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 3322,
+  "seg": "i21",
+  "t": 55.36666666666667,
+  "lines": 2,
+  "words": 5,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 685.8125,
+   "h": 232.078125
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "git diff --staged",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 3326,
+  "seg": "i22",
+  "t": 55.43333333333333,
+  "lines": 2,
+  "words": 5,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 67.32571411132812,
+   "y": 356.88232421875,
+   "w": 696.6705017089844,
+   "h": 235.080810546875
+  },
+  "stage": {
+   "x": 126.23812866210938,
+   "y": 653.7723388671875,
+   "x2": 853.7618103027344,
+   "y2": 1459.947265625
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "revoke → reissue → redeploy",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 2,
+  "captionTracks": 0
+ },
+ {
+  "frame": 3407,
+  "seg": "i22",
+  "t": 56.78333333333333,
+  "lines": 2,
+  "words": 5,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 710.734375,
+   "h": 232.078125
+  },
+  "stage": {
+   "x": 120,
+   "y": 622.473876953125,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "revoke → reissue → redeploy",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 3462,
+  "seg": "i22",
+  "t": 57.7,
+  "lines": 2,
+  "words": 5,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 710.734375,
+   "h": 232.078125
+  },
+  "stage": {
+   "x": 120,
+   "y": 622.473876953125,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "revoke → reissue → redeploy",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 3465,
+  "seg": "i23",
+  "t": 57.75,
+  "lines": 2,
+  "words": 3,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 71.41499328613281,
+   "y": 363.86224365234375,
+   "w": 797.8774871826172,
+   "h": 228.10089111328125
+  },
+  "stage": {
+   "x": 127.1636962890625,
+   "y": 657.2994384765625,
+   "x2": 852.8363037109375,
+   "y2": 1461.423095703125
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "response header",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 2,
+  "captionTracks": 0
+ },
+ {
+  "frame": 3554,
+  "seg": "i23",
+  "t": 59.233333333333334,
+  "lines": 2,
+  "words": 3,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 825.671875,
+   "h": 232.078125
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "response header",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 3613,
+  "seg": "i23",
+  "t": 60.21666666666667,
+  "lines": 2,
+  "words": 3,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 825.671875,
+   "h": 232.078125
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "response header",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 3616,
+  "seg": "i24",
+  "t": 60.266666666666666,
+  "lines": 2,
+  "words": 2,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 69.49774169921875,
+   "y": 360.19073486328125,
+   "w": 635.5172729492188,
+   "h": 231.77239990234375
+  },
+  "stage": {
+   "x": 127.61337280273438,
+   "y": 659.01318359375,
+   "x2": 852.3865661621094,
+   "y2": 1462.1402587890625
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "package.json",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 2,
+  "captionTracks": 0
+ },
+ {
+  "frame": 3710,
+  "seg": "i24",
+  "t": 61.833333333333336,
+  "lines": 2,
+  "words": 2,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 671.890625,
+   "h": 232.078125
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "package.json",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 3773,
+  "seg": "i24",
+  "t": 62.88333333333333,
+  "lines": 2,
+  "words": 2,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 671.890625,
+   "h": 232.078125
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "package.json",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 3776,
+  "seg": "i25",
+  "t": 62.93333333333333,
+  "lines": 2,
+  "words": 4,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 70.76874542236328,
+   "y": 369.9649963378906,
+   "w": 794.0750045776367,
+   "h": 221.99813842773438
+  },
+  "stage": {
+   "x": 126.73199462890625,
+   "y": 655.654296875,
+   "x2": 853.2680053710938,
+   "y2": 1460.7347412109375
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "auth.log",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 2,
+  "captionTracks": 0
+ },
+ {
+  "frame": 3877,
+  "seg": "i25",
+  "t": 64.61666666666666,
+  "lines": 2,
+  "words": 4,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 804.84375,
+   "h": 253.041259765625
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "auth.log",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 3944,
+  "seg": "i25",
+  "t": 65.73333333333333,
+  "lines": 2,
+  "words": 4,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 338.921875,
+   "w": 826.078125,
+   "h": 232.078125
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 860,
+   "y2": 1450
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "auth.log",
+  "listMin": 999,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 3947,
+  "seg": "outro",
+  "t": 65.78333333333333,
+  "lines": 1,
+  "words": 3,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 68.95816040039062,
+   "y": 415.01434326171875,
+   "w": 570.8849792480469,
+   "h": 123.90191650390625
+  },
+  "stage": {
+   "x": 127.52200317382812,
+   "y": 658.6649780273438,
+   "x2": 855.4935302734375,
+   "y2": 1462.1629638671875
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "Not a pentest. A pre-ship checklist.",
+  "listMin": 28,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 2,
+  "captionTracks": 0
+ },
+ {
+  "frame": 4170,
+  "seg": "outro",
+  "t": 69.5,
+  "lines": 1,
+  "words": 3,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 391.953125,
+   "w": 584.765625,
+   "h": 126
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 863.078125,
+   "y2": 1450.171875
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "Not a pentest. A pre-ship checklist.",
+  "listMin": 28,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ },
+ {
+  "frame": 4319,
+  "seg": "outro",
+  "t": 71.98333333333333,
+  "lines": 1,
+  "words": 3,
+  "fontSize": 104,
+  "capHeight": 75.608,
+  "textBox": {
+   "x": 60,
+   "y": 391.953125,
+   "w": 584.765625,
+   "h": 126
+  },
+  "stage": {
+   "x": 120,
+   "y": 630,
+   "x2": 863.078125,
+   "y2": 1450.171875
+  },
+  "heroCardW": 740,
+  "minFont": 38,
+  "minFontText": "Not a pentest. A pre-ship checklist.",
+  "listMin": 28,
+  "hero": null,
+  "counter": {
+   "x": 60,
+   "y": 1474,
+   "w": 256,
+   "h": 124
+  },
+  "payoff": null,
+  "headlineTracks": 1,
+  "captionTracks": 0
+ }
+]

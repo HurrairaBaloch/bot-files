@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-19",
+  "slot": "ig_10:00",
+  "language": "hi-ur",
+  "voice": "hi-IN-MadhurNeural +14%",
+  "captions": "Roman Urdu, tech terms in English, sync_shift +0.085s",
+  "topic": "binary-search",
+  "title": "Binary search: 1 arab mein 30 steps (+ Java 9 saal ka overflow bug)",
+  "theme": "magenta",
+  "accent": "#FF4FD8",
+  "devices": ["TitleSlam"],
+  "duration_s": 74.7,
+  "sha256": "b1441ba7bd462d4ec0537b630bb60d9be6cbdc8ca85e254d4206c9335ed8a9aa",
+  "youtube_short_repost": true,
+  "composition": "BinarySearchHi",
+  "script": "/workspace/video_project/ai-yotube/05_scripts/binary-search-hi.script.json",
+  "built_at": "2026-11-18 18:41 PKT",
+  "status": "awaiting tech expert review"
+}

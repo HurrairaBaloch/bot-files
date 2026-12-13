@@ -1,0 +1,113 @@
+{
+ "reviewed_at": "2026-10-20 11:55 PKT",
+ "source": "FB: Meta Business Suite Insights > Content table only (no per-post panels). IG: Reels grid view counts only. No Reel played.",
+ "fb_median_views_oct16_19": 136,
+ "fb_median_3s_hold_oct16_19": 0.125,
+ "ig_median_grid_views_recent": 116,
+ "watch_time_unit": "table value assumed ms (matches 'Video average play time' column)",
+ "reels": [
+  {
+   "platform": "facebook",
+   "slot": "fb_10:30",
+   "date": "2026-10-18",
+   "slug": "reel-sql-left-join-where-inner",
+   "url": "https://www.facebook.com/reel/1622610246266922",
+   "style": "quiz/versus",
+   "views": 278,
+   "reach": 263,
+   "viewers": 260,
+   "views_3s": 29,
+   "hold_3s": 0.1043,
+   "watch_time_ms": 607431,
+   "avg_watch_s": 2.19,
+   "len_s": 53.7,
+   "views_15s": null,
+   "views_1min": null,
+   "completion": null,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "vs_median_views": 2.04
+  },
+  {
+   "platform": "facebook",
+   "slot": "fb_14:00",
+   "date": "2026-10-18",
+   "slug": "reel-http-put-vs-patch-one-field",
+   "url": "https://www.facebook.com/reel/1814216843203386",
+   "style": "whiteboard",
+   "views": 27,
+   "reach": 25,
+   "viewers": 23,
+   "views_3s": 4,
+   "hold_3s": 0.1481,
+   "watch_time_ms": 100620,
+   "avg_watch_s": 3.73,
+   "len_s": 52.1,
+   "views_15s": null,
+   "views_1min": null,
+   "completion": null,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "follows": 0,
+   "vs_median_views": 0.2
+  },
+  {
+   "platform": "instagram",
+   "slot": "ig_10:00",
+   "date": "2026-10-18",
+   "slug": "reel-js-settimeout-zero-runs-last",
+   "url": "https://www.instagram.com/bytecodemedia/reel/Den4cRrBSnd/",
+   "views": 117,
+   "len_s": 52.9,
+   "likes": null,
+   "comments": null,
+   "sends": null,
+   "saves": null,
+   "completion": null,
+   "avg_watch_s": null,
+   "skip_rate": null,
+   "vs_median_views": 1.01,
+   "note": "Grid count only; insights would need a panel that autoplays"
+  }
+ ],
+ "context_fb_table": {
+  "2026-10-17 10:30 prompt injection": {
+   "views": 72,
+   "3s": 9
+  },
+  "2026-10-17 14:00 git reset": {
+   "views": 31,
+   "3s": 7
+  },
+  "2026-10-19 10:30 PRIMARY KEY vs UNIQUE": {
+   "views": 136,
+   "3s": 18
+  },
+  "2026-10-19 14:00 302 POST->GET (~22h)": {
+   "views": 205,
+   "3s": 12
+  },
+  "2026-10-16 10:33 Java == vs equals": {
+   "views": 271
+  }
+ },
+ "fb_14_slot_recent": {
+  "2026-10-17": 31,
+  "2026-10-18": 27,
+  "2026-10-19 (~22h)": 205
+ },
+ "ig_grid_recent": {
+  "DetCCRPs5Xg Python list copy (2h)": 24,
+  "DeqdSJRP_G8 HashMap": 116,
+  "Den4cRrBSnd setTimeout": 117,
+  "DelTrscPnnm 404/410": 111,
+  "DeisacmJuJ5 SQL NULL": 77
+ },
+ "diagnosis": "3s hold ~10-15% on all FB Reels (uniformly weak hooks) but it doesn't separate winners from losers; the gap is initial distribution. Winners show a concrete broken result on frame 0 (LEFT JOIN sub '3 users in, 1 row out' visible at 0s); PUT vs PATCH showed no concrete output at 0s (sub appeared later) and was a 'which to use' topic. Slot: 14:00 is 31/27/205, not conclusive. IG setTimeout at median.",
+ "fix": "growth.first_frame_output_ok soft gate (warn) in first_frame_check; build_reel_v4 first_frame_meta records sub_at; MASTER override 2026-10-20 11:55: put the broken result on frame 0 (sub_at=None), prefer visible-wrong-value topics over 'which one to use' comparisons."
+}

@@ -1,0 +1,25 @@
+{
+ "reviewed_at": "2026-11-03 11:50 PKT",
+ "source": "FB: Meta Business Suite Insights > Content table only (matched by caption/date; 15s/1-min columns not shown). IG: Reels grid tile view counts only. No Reel played or opened.",
+ "watch_time_unit": "table value inferred as ms (watch_time/views matches avg play column)",
+ "fb_median_views_ref": 54.5,
+ "fb_median_3s_hold_ref": 0.18,
+ "ig_median_grid_views_last10_oct23_nov1": 131,
+ "reels": [
+  {"platform":"facebook","slot":"fb_10:30","date":"2026-11-01","slug":"remotion-vpn-how-it-works","url":"https://www.facebook.com/reel/4390129227983920",
+   "views":73,"reach":60,"viewers":62,"views_3s":15,"hold_3s":0.205,"watch_time_ms":338761,"avg_watch_s":4.64,"avg_play_time_table_s":5,
+   "views_15s":null,"views_1min":null,"completion":null,"interactions":0,"comments":0,"shares":0,"saves":0,"sends":null,"follows":0,"vs_median_views":1.34,
+   "note":"Best Remotion FB Reel: 1.34x median views and 20.5% 3s hold (above 18% median). Confirms the frame-0 question + struck-out wrong idea hook."},
+  {"platform":"instagram","slot":"ig_10:00","date":"2026-11-01","slug":"remotion-senior-code-rules","url":"https://www.instagram.com/bytecodemedia/reel/DfL7m6cPLq6/",
+   "views":118,"completion":null,"sends":null,"saves":null,"avg_watch_s":null,"hold_3s":null,"skip_rate":null,"vs_median_views":0.90,
+   "note":"Grid count only; frozen at 118 since ~26h. Below IG baseline: abstract principle listicle (DRY/KISS/YAGNI) with no concrete scenario or verdict on the cover."}
+ ],
+ "context": {
+  "ig_DfOgYBuhy26_uuid_vs_autoinc_nov2_~26h": 1309,
+  "ig_DfRFJ8Ry1b-_hugging_face_nov3_~2h": 20,
+  "fb_2026-11-02_laptop_specs_~25h": {"views":13,"viewers":11,"views_3s":4,"hold_3s":0.31,"watch_time_ms":92930,"avg_watch_s":7.15},
+  "fb_2026-11-03_tech_jobs_~1h": {"views":7,"views_3s":0}
+ },
+ "diagnosis": "FB hook fix confirmed (VPN 20.5% hold, 4.6s avg watch, 1.34x views). IG weak spot is the topic/cover: the abstract senior-rules listicle sat at 0.9x, while the Nov 2 concrete X-vs-Y with a verdict on the cover (AUTO-INC vs UUID - Use UUID v7.) broke out at 1,309 (~10x IG median) in ~26h. FB laptop specs has strong hold (31%, 7.2s) but almost no distribution so far. FB interactions still 0 everywhere.",
+ "fix": "MASTER rule 2026-11-03: IG topic proposals favour concrete 'X vs Y, which one?' dev decisions with the answer stated on the cover; abstract principle listicles go to YouTube long-form or are reframed as a concrete before/after. Frame-0 question+strike hook stays mandatory on FB."
+}

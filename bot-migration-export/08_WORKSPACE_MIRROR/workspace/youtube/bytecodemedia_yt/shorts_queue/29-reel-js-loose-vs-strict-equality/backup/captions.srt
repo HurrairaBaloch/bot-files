@@ -1,0 +1,139 @@
+1
+00:00:00,000 --> 00:00:01,920
+Your JavaScript says the text
+
+2
+00:00:01,920 --> 00:00:03,820
+zero equals the number zero.
+
+3
+00:00:04,660 --> 00:00:05,680
+Why is that true,
+
+4
+00:00:06,020 --> 00:00:06,580
+and is it safe?
+
+5
+00:00:07,430 --> 00:00:08,410
+There are two ways to
+
+6
+00:00:08,410 --> 00:00:08,810
+compare:
+
+7
+00:00:08,810 --> 00:00:10,030
+double equals,
+
+8
+00:00:10,030 --> 00:00:11,090
+and triple equals.
+
+9
+00:00:11,950 --> 00:00:13,190
+Picture two bouncers.
+
+10
+00:00:14,010 --> 00:00:14,930
+One lets you in if
+
+11
+00:00:14,930 --> 00:00:15,850
+you look close enough.
+
+12
+00:00:16,430 --> 00:00:17,670
+The other checks your exact
+
+13
+00:00:17,670 --> 00:00:17,990
+ID.
+
+14
+00:00:18,870 --> 00:00:20,730
+Double equals is the relaxed
+
+15
+00:00:20,730 --> 00:00:21,110
+one.
+
+16
+00:00:21,730 --> 00:00:22,970
+It turns the text zero
+
+17
+00:00:22,970 --> 00:00:23,990
+into the number zero.
+
+18
+00:00:24,860 --> 00:00:26,160
+Then it compares zero with
+
+19
+00:00:26,160 --> 00:00:26,520
+zero,
+
+20
+00:00:26,860 --> 00:00:27,760
+so it says true.
+
+21
+00:00:28,510 --> 00:00:30,270
+That hidden change causes bugs.
+
+22
+00:00:30,890 --> 00:00:32,670
+Even empty text equals zero.
+
+23
+00:00:33,540 --> 00:00:34,020
+The fix:
+
+24
+00:00:34,020 --> 00:00:35,140
+use triple equals.
+
+25
+00:00:35,920 --> 00:00:37,240
+It checks type and value,
+
+26
+00:00:37,240 --> 00:00:38,220
+and never converts.
+
+27
+00:00:39,090 --> 00:00:39,530
+Recap:
+
+28
+00:00:40,250 --> 00:00:41,510
+double equals converts first.
+
+29
+00:00:42,370 --> 00:00:43,850
+Triple equals compares exactly.
+
+30
+00:00:44,740 --> 00:00:45,760
+Send this to a friend
+
+31
+00:00:45,760 --> 00:00:46,860
+learning JavaScript.
+
+32
+00:00:47,580 --> 00:00:48,140
+One word:
+
+33
+00:00:48,500 --> 00:00:49,400
+double or triple?
+
+34
+00:00:50,190 --> 00:00:51,310
+Now look at that text
+
+35
+00:00:51,310 --> 00:00:52,130
+zero again.

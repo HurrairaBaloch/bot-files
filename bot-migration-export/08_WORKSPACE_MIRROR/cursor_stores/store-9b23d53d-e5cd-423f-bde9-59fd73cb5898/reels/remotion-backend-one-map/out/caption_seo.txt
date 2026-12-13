@@ -1,0 +1,11 @@
+Your page takes 8 seconds to load. Which layer is actually slow? 🐢
+
+Here is the whole backend in one map: client > DNS > load balancer > app server > cache > database > queue > file storage. One plain line per box, so next time you can walk the map instead of guessing.
+
+Save this for your next slow-page bug, and send it to a friend who is learning backend.
+
+Which box do you always blame first? Comment one word.
+
+#coding #programming #developer #softwareengineer #backend
+
+Full 4-min version on our YouTube: https://youtu.be/_VLi0aG-BO4

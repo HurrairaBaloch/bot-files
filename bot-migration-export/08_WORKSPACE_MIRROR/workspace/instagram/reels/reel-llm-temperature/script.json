@@ -1,0 +1,161 @@
+{
+  "title": "LLM temperature: why the same prompt gives different answers",
+  "topic": "LLM temperature: why the same prompt gives different answers",
+  "platform": "instagram",
+  "slot": "Tue 2026-10-06 10:00 PKT (INSTAGRAM only)",
+  "techs": [
+    "python"
+  ],
+  "category": "ai",
+  "cover_title": "SAME PROMPT. NEW ANSWER.",
+  "cover_kicker": "LLM temperature explained",
+  "caption": {
+    "line1": "LLM temperature explained: why the same prompt gives a different answer every time",
+    "cta": "Save this for your next AI project and follow @bytecodemedia for daily dev tips.",
+    "question": "What temperature do you use for coding prompts?",
+    "hashtags": [
+      "#llm",
+      "#chatgpt",
+      "#promptengineering",
+      "#generativeai",
+      "#aiengineering"
+    ]
+  },
+  "alt_text": "LLM temperature explained with a real Python demo: the model scores every possible next token, divides the scores by the temperature, turns them into probabilities with softmax and samples one. With scores 3, 2 and 1 for blue, green and red, temperature 0.2 gives blue 99%, green 1%, red 0%; temperature 1.0 gives 67%, 24%, 9%; temperature 1.5 gives 56%, 29%, 15%. Low temperature is consistent and good for code and extraction, high temperature is varied and good for brainstorming, and even temperature 0 is not a strict guarantee of identical output on hosted APIs.",
+  "sources": [
+    "Anthropic Messages API reference: temperature (0.0-1.0, default 1.0; 'even with temperature of 0.0, the results will not be fully deterministic') docs.anthropic.com/en/api/messages",
+    "OpenAI API reference: temperature (0-2; higher = more random, lower = more focused and deterministic) platform.openai.com/docs/api-reference",
+    "Softmax with temperature: Hinton et al. 2015, 'Distilling the Knowledge in a Neural Network' (logits divided by T)",
+    "Demo executed with Python 3 on build day; code scene asserted by the builder"
+  ],
+  "scenes": [
+    {
+      "type": "title",
+      "heading": "LLM temperature",
+      "headline": "SAME PROMPT. NEW ANSWER.",
+      "highlight": "NEW ANSWER.",
+      "sub": "Blame one setting",
+      "narration": "Same prompt, different answer? Blame one setting: temperature."
+    },
+    {
+      "type": "flow",
+      "heading": "How a model picks words",
+      "nodes": [
+        {
+          "label": "Score every token",
+          "icon": "code",
+          "cue": "scores"
+        },
+        {
+          "label": "Divide by temperature",
+          "icon": "gear",
+          "cue": "divides"
+        },
+        {
+          "label": "Softmax to percentages",
+          "icon": "loop",
+          "cue": "probabilities"
+        },
+        {
+          "label": "Sample one token",
+          "icon": "check",
+          "cue": "samples"
+        }
+      ],
+      "narration": "The model scores every next token, divides the scores by the temperature, turns them into probabilities, then samples one."
+    },
+    {
+      "type": "code",
+      "heading": "Run it in Python",
+      "filename": "temperature.py",
+      "lang": "python",
+      "code": [
+        "words = [\"blue\", \"green\", \"red\"]",
+        "logits = [3.0, 2.0, 1.0]",
+        "for t in (0.2, 1.0, 1.5):",
+        "    show(words, logits, t)"
+      ],
+      "output": [
+        "T=0.2: blue 99% green 1% red 0%",
+        "T=1.0: blue 67% green 24% red 9%",
+        "T=1.5: blue 56% green 29% red 15%"
+      ],
+      "highlight_output": [
+        "99%"
+      ],
+      "check": {
+        "setup": "demo_setup.py"
+      },
+      "narration": "Same words, same scores. At zero point two, blue wins almost every time. At one point five, green and red get real chances."
+    },
+    {
+      "type": "compare",
+      "heading": "Low vs high temperature",
+      "left": {
+        "title": "Low",
+        "points": [
+          {
+            "text": "Picks the likeliest tokens",
+            "cue": "focused"
+          },
+          {
+            "text": "Best for code, extraction",
+            "cue": "code"
+          }
+        ]
+      },
+      "right": {
+        "title": "High",
+        "points": [
+          {
+            "text": "Spreads the odds out",
+            "cue": "spreads"
+          },
+          {
+            "text": "Best for brainstorming ideas",
+            "cue": "brainstorming"
+          }
+        ]
+      },
+      "narration": "Low temperature stays focused, great for code. High temperature spreads the odds, good for brainstorming, but it can drift."
+    },
+    {
+      "type": "bullets",
+      "heading": "Even zero isn't guaranteed",
+      "items": [
+        {
+          "text": "Zero means near-greedy picking",
+          "cue": "zero"
+        },
+        {
+          "text": "Hosted APIs can still vary",
+          "cue": "docs"
+        },
+        {
+          "text": "Validate outputs, don't assume",
+          "cue": "validate"
+        }
+      ],
+      "narration": "Even zero isn't a promise. Anthropic's docs say results won't be fully deterministic, so validate outputs."
+    },
+    {
+      "type": "recap",
+      "heading": "Recap",
+      "items": [
+        {
+          "text": "Temperature reshapes the odds",
+          "cue": "reshapes"
+        },
+        {
+          "text": "Low for code, high for ideas",
+          "cue": "low"
+        },
+        {
+          "text": "Zero still isn't guaranteed",
+          "cue": "zero"
+        }
+      ],
+      "narration": "Recap. Temperature reshapes the odds, low for code and high for ideas, and even zero isn't guaranteed."
+    }
+  ]
+}

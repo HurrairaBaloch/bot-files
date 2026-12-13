@@ -1,0 +1,63 @@
+{
+ "slug": "remotion-uuid-vs-autoincrement",
+ "n": 62,
+ "source_path": "/workspace/instagram/reels/remotion-uuid-vs-autoincrement/out",
+ "source_published": "IG 2026-11-02 10:00 PKT (fb-in slot ig_10:00), https://www.instagram.com/bytecodemedia/reel/DfOgYBuhy26/",
+ "title": "Auto-Increment vs UUID: Which ID Should Your Database Use?",
+ "alt_titles": [
+  "Your User IDs Go 1, 2, 3. Is That Bad?",
+  "UUID v4 vs UUID v7 vs Auto-Increment Explained",
+  "Database Primary Keys Explained in Plain English"
+ ],
+ "description": "Auto-increment vs UUID: which ID should your database use? Your user IDs go 1, 2, 3. Is that bad?\nAuto-increment just counts up, but two servers can both hand out ID 7.\nUUID v4 has 122 random bits, so servers never clash. But random IDs scatter across the B-tree index.\nUUID v7 (RFC 9562) puts a 48-bit millisecond timestamp first, so new IDs sort by time and inserts stay at the end.\nIn PostgreSQL 18: SELECT uuidv7();\nRule of thumb: one small database, auto-increment. Many servers, UUID v7.\n\nWatch next: Database Indexing Explained: 1 Line, 2,960x Faster Query: https://youtu.be/sdnCkl7NwlM\n\nFollow: Instagram https://www.instagram.com/bytecodemedia/ | Facebook https://www.facebook.com/profile.php?id=61594163806336\nSubscribe: https://www.youtube.com/@bytecodemedia?sub_confirmation=1\n\n#shorts #coding #programming #developer #softwareengineer #tech\n\nWhich ID does your app use? Comment one word.\n",
+ "pinned_comment": "Your user IDs go 1, 2, 3. Is that bad? Which ID does your app use: auto-increment, UUID v4 or UUID v7? Comment one word. Why indexes matter: https://youtu.be/sdnCkl7NwlM",
+ "comment_question": "Which ID does your app use? Comment one word.",
+ "tags": [
+  "uuid vs auto increment",
+  "uuid",
+  "auto increment",
+  "uuid v7",
+  "uuid v4",
+  "primary key",
+  "database design",
+  "postgresql",
+  "sql",
+  "b-tree index",
+  "database indexing",
+  "distributed systems",
+  "backend development",
+  "system design",
+  "sql tutorial"
+ ],
+ "playlist": "System Design & Backend, Explained",
+ "related_video": "sdnCkl7NwlM",
+ "related_video_title": "Database Indexing Explained: 1 Line, 2,960x Faster Query",
+ "related_reason": "Public long video (oEmbed title confirmed 2026-11-02 12:50 PKT). Database topic per the locked rule (SQL/database Shorts go to sdnCkl7NwlM), and the Short's core point is how ID choice affects the B-tree index. Runner-up: _VLi0aG-BO4 Backend Finally Makes Sense (the long video fb-in linked in the IG caption).",
+ "made_for_kids": false,
+ "altered_content": "No",
+ "category": "Science & Technology",
+ "language": "English",
+ "duration_s": 52.0,
+ "resolution": "1080x1920",
+ "fps": 60,
+ "sha256": "3514602b3c1d2a7ce16b1b04397628107dfa2f9f477478a9de8d1753855b6f1d",
+ "approved_reel": {
+  "verdict": "APPROVE",
+  "score": 90,
+  "approved_sha": "3514602b3c1d2a7ce16b1b04397628107dfa2f9f477478a9de8d1753855b6f1d",
+  "slot": "2026-11-02 ig_10:00"
+ },
+ "thumbnail": "cover.png",
+ "hashtags": "#shorts #coding #programming #developer #softwareengineer #tech",
+ "planned_publish": "2026-11-04 11:00 PKT",
+ "studio_dialog_time": "set picker to (GMT+0500) and enter 11:00; read the zone label before saving",
+ "vidiq_keywords_to_check": [
+  "uuid vs auto increment",
+  "uuid v7",
+  "primary key",
+  "database design",
+  "postgresql uuid"
+ ],
+ "vidiq": "check on YouTube search results pages during upload",
+ "draft_source": "ByteCode YouTube SEO pack 2026-11-02 (as-is repost of tech expert-approved fb-in Reel; metadata only)"
+}

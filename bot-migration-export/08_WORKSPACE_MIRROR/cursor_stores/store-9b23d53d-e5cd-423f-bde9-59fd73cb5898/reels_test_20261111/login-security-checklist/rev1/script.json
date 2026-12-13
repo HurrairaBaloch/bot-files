@@ -1,0 +1,181 @@
+[
+ {
+  "id": "hook",
+  "text": "I don't want a vibe-coded login to leak the database,",
+  "head": "Don't *leak* the database",
+  "prop": "hook",
+  "tts": "I don't want a vibe coded login to leak the database,"
+ },
+ {
+  "id": "hook2",
+  "text": "so before you ship, run these twenty-five checks.",
+  "head": "Before you *ship*: 25 checks",
+  "prop": "hook2",
+  "tts": "so before you ship, run these twenty-five checks."
+ },
+ {
+  "id": "i01",
+  "text": "Hash passwords with Argon2 or bcrypt.",
+  "head": "Hash with *Argon2* or bcrypt",
+  "prop": "hash",
+  "tts": "Hash passwords with Argon two or B crypt."
+ },
+ {
+  "id": "i02",
+  "text": "Use a unique salt per user.",
+  "head": "Unique *salt* per user",
+  "prop": "salt"
+ },
+ {
+  "id": "i03",
+  "text": "HTTPS everywhere.",
+  "head": "*HTTPS* everywhere",
+  "prop": "https"
+ },
+ {
+  "id": "i04",
+  "text": "Send HSTS to block downgrades.",
+  "head": "*HSTS*: block downgrades",
+  "prop": "hsts",
+  "tts": "Send H S T S to block downgrades."
+ },
+ {
+  "id": "i05",
+  "text": "Mark session cookies HttpOnly.",
+  "head": "Cookies *HttpOnly*",
+  "prop": "httponly",
+  "tts": "Mark session cookies H T T P only."
+ },
+ {
+  "id": "i06",
+  "text": "Add the Secure flag too.",
+  "head": "Add the *Secure* flag",
+  "prop": "secure"
+ },
+ {
+  "id": "i07",
+  "text": "Set SameSite to Lax or Strict.",
+  "head": "*SameSite*: Lax or Strict",
+  "prop": "samesite",
+  "tts": "Set Same Site to Lax or Strict."
+ },
+ {
+  "id": "i08",
+  "text": "Rotate the session ID on login.",
+  "head": "Rotate *session ID* on login",
+  "prop": "rotate_sid",
+  "tts": "Rotate the session I D on login."
+ },
+ {
+  "id": "i09",
+  "text": "Expire idle sessions automatically.",
+  "head": "Expire *idle* sessions",
+  "prop": "idle"
+ },
+ {
+  "id": "i10",
+  "text": "Authorize on the server, every request.",
+  "head": "*Authorize* on the server",
+  "prop": "authz"
+ },
+ {
+  "id": "i11",
+  "text": "Check the user owns that record.",
+  "head": "User *owns* that record?",
+  "prop": "idor"
+ },
+ {
+  "id": "i12",
+  "text": "Use parameterized queries.",
+  "head": "*Parameterized* queries",
+  "prop": "sql"
+ },
+ {
+  "id": "i13",
+  "text": "Validate every input on the server.",
+  "head": "*Validate* every input",
+  "prop": "validate"
+ },
+ {
+  "id": "i14",
+  "text": "Give the app a least privilege database user.",
+  "head": "*Least privilege* database user",
+  "prop": "leastpriv"
+ },
+ {
+  "id": "i15",
+  "text": "Rate limit login attempts per IP.",
+  "head": "*Rate limit* login attempts",
+  "prop": "ratelimit",
+  "tts": "Rate limit login attempts per I P."
+ },
+ {
+  "id": "i16",
+  "text": "Add backoff after repeated failures.",
+  "head": "*Backoff* after failures",
+  "prop": "backoff"
+ },
+ {
+  "id": "i17",
+  "text": "Keep login errors generic.",
+  "head": "Keep errors *generic*",
+  "prop": "generic"
+ },
+ {
+  "id": "i18",
+  "text": "Add CSRF tokens to every form.",
+  "head": "*CSRF* tokens to every form",
+  "prop": "csrf",
+  "tts": "Add C S R F tokens to every form."
+ },
+ {
+  "id": "i19",
+  "text": "Offer MFA with an authenticator.",
+  "head": "Offer *MFA*",
+  "prop": "mfa",
+  "tts": "Offer M F A with an authenticator."
+ },
+ {
+  "id": "i20",
+  "text": "Make reset tokens single use.",
+  "head": "Reset tokens: *single use*",
+  "prop": "reset"
+ },
+ {
+  "id": "i21",
+  "text": "Keep API secrets out of the repo.",
+  "head": "*Secrets* out of the repo",
+  "prop": "secrets",
+  "tts": "Keep A P I secrets out of the repo."
+ },
+ {
+  "id": "i22",
+  "text": "Rotate any key that leaks, right away.",
+  "head": "*Rotate* any key that leaks",
+  "prop": "rotatekey"
+ },
+ {
+  "id": "i23",
+  "text": "Add a Content Security Policy.",
+  "head": "*Content Security Policy*",
+  "prop": "csp"
+ },
+ {
+  "id": "i24",
+  "text": "Update dependencies and run an audit.",
+  "head": "*Update* dependencies",
+  "prop": "deps"
+ },
+ {
+  "id": "i25",
+  "text": "Log failed logins, never passwords.",
+  "head": "Failed logins, never *passwords*",
+  "prop": "logs"
+ },
+ {
+  "id": "outro",
+  "text": "That's all twenty-five. Not a pentest, just a pre-ship checklist. Save it for your next launch.",
+  "head": "That's all *25*",
+  "prop": "list"
+ }
+]

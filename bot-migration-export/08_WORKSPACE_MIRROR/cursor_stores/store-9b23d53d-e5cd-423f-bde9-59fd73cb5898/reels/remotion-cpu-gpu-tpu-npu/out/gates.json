@@ -1,0 +1,34 @@
+{
+ "duration_35_55": {
+  "pass": true,
+  "info": "51.1s"
+ },
+ "first_frame_check": {
+  "pass": true,
+  "info": "tech=['AI'] broken_output='Task Manager panel: AI background blur pinning CPU 100% (red) while GPU 4% and NPU 0%; fan max, battery -18%/h (red); red fan icon; shakes at 1.4s' lit=99.9% (manifest+pixels; no OCR on box)"
+ },
+ "tech_spelling": {
+  "pass": true,
+  "info": "clean"
+ },
+ "empty_frame_check": {
+  "pass": true,
+  "info": "samples=102 min_lit=99.18% empty_at=[]"
+ },
+ "early_payoff_6s": {
+  "pass": true,
+  "info": "payoff 'CPU 100% / NPU 0% red panel visible from frame 0 under 'Fan at 100%. Wrong chip.'' at 1.4s"
+ },
+ "spoken_hook_problem_first": {
+  "pass": true,
+  "info": "first spoken sentence='Your AI feature is running on the wrong chip.' words=9 title_only=False (title goes on the tile; speak the broken result first, <=10 words)"
+ },
+ "safe_zone_4x5_icons": {
+  "pass": true,
+  "info": "max_outside_px=0 fail_frames=[] overlay=/workspace/instagram/reels/remotion-cpu-gpu-tpu-npu/out/safe_zone_overlay.png"
+ },
+ "end_card_logo_subscribe": {
+  "pass": true,
+  "info": "props.dur=49.22 video=51.10s end_card_grab=/workspace/instagram/reels/remotion-cpu-gpu-tpu-npu/out/end_card.png (needs Remotion engine >=2026-10-30 safe build)"
+ }
+}

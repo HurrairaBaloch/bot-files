@@ -1,0 +1,14 @@
+0:00 A branch can be a 41-byte file
+0:14 What is Git?
+0:29 Snapshots, not diffs
+0:42 A 40-character name
+1:01 What's inside a commit
+1:14 HEAD is where you are
+1:24 A branch is a pointer
+1:40 Merge keeps both histories
+1:50 Rebase replays commits
+2:02 Never rebase shared history
+2:16 Fetch vs pull
+2:33 Push can be rejected
+2:46 Interview answer in 4 steps
+3:12 Recap

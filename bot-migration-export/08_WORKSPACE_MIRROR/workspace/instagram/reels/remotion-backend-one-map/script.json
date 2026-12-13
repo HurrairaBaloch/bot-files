@@ -1,0 +1,42 @@
+[
+ {
+  "id": "hook",
+  "text": "Your page takes eight seconds to load. Which layer is slow?"
+ },
+ {
+  "id": "map",
+  "text": "Here is every layer a request passes through, in one map."
+ },
+ {
+  "id": "dns",
+  "text": "First, DNS turns the site name into an address."
+ },
+ {
+  "id": "lb",
+  "text": "A load balancer spreads users across many servers."
+ },
+ {
+  "id": "app",
+  "text": "The app server runs your code."
+ },
+ {
+  "id": "cache",
+  "text": "Before it asks the database, it checks the cache, a fast memory shelf."
+ },
+ {
+  "id": "db",
+  "text": "The database keeps everything for good."
+ },
+ {
+  "id": "queue",
+  "text": "Slow jobs, like sending emails, wait in a queue and run later."
+ },
+ {
+  "id": "files",
+  "text": "Big files, like images, live in file storage, usually behind a CDN."
+ },
+ {
+  "id": "verdict",
+  "text": "So when a page is slow, don't guess. Walk the map, box by box, and you will find the slow layer. Start at the top."
+ }
+]

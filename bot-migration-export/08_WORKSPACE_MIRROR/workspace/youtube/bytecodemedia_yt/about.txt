@@ -1,0 +1,12 @@
+ByteCode Media helps developers learn fast. Short, clear explanations of the programming, backend and AI ideas you use at work and get asked in interviews.
+
+What you get here:
+• Quick coding tips and "guess the output" puzzles in JavaScript, TypeScript, Python, Java, Go and more
+• Backend and system design made simple: caching, queues, rate limiting, APIs and databases
+• AI for developers: LLMs, RAG, AI agents, MCP, and what new models change in your code
+• Dev tools and practical tricks that save you time
+• Interview classics, broken down step by step
+
+New Shorts most days, plus a longer hands-on tutorial roughly once a week. One idea per video, no filler, just the part you need.
+
+If you build software, or want to, subscribe and learn something useful in under a minute.

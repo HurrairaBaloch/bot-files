@@ -1,0 +1,12 @@
+{
+ "w": 1080,
+ "h": 1920,
+ "fps": "30/1",
+ "vcodec": "h264",
+ "pix": "yuv420p",
+ "acodec": "aac",
+ "ar": "48000",
+ "duration_s": 42.7,
+ "lufs": -15.2,
+ "true_peak_dbfs": -1.4
+}

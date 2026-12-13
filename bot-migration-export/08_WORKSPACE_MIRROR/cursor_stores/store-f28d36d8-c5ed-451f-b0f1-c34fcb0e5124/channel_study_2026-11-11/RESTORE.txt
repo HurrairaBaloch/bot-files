@@ -1,0 +1,15 @@
+Store backup of /workspace/research/channel_study_2026-11-11/
+
+Loose in this folder: LEARNINGS.md, COMPARE.png, all ig_*.mp4 and ig_*.info.json,
+transcripts/, scenes/, audio/, analyze.py, transcribe.py, frame0_180px.png,
+hooks_safearea.png.
+
+The many small PNGs (hooks, midframes, frames, sheets) are packed as tars
+because the store filesystem is slow on lots of tiny files and rejected a
+single 291MB archive. Restore them with:
+
+  tar -xf sheets.tar
+  tar -xf midframes.tar
+  tar -xf frames.tar
+  tar -xf hooks_a.tar
+  tar -xf hooks_b.tar

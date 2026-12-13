@@ -1,0 +1,55 @@
+{
+  "id": "hyperloglog",
+  "title": "How HyperLogLog Works",
+  "category": "SYSTEM DESIGN",
+  "short": "HYPERLOGLOG",
+  "theme": "magenta",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "gap_s": 0.25,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "*HyperLogLog* counts a billion users in *12 kilobytes*.",
+      "speak": "Hyper Log Log counts a billion users in 12 kilobytes."
+    },
+    {
+      "id": "problem",
+      "text": "Counting *unique* visitors exactly means storing every ID. A billion 64-bit IDs is *8 gigabytes*, for one counter."
+    },
+    {
+      "id": "coins",
+      "text": "So flip coins instead. Ten *heads* in a row is rare. You'd need about a *thousand* tries to see it."
+    },
+    {
+      "id": "zeros",
+      "text": "HyperLogLog does that with *hashes*. Hash each user and count the leading *zeros*. Twenty zeros in a row? You've probably seen about a *million* users.",
+      "speak": "Hyper Log Log does that with hashes. Hash each user and count the leading zeros. Twenty zeros in a row? You've probably seen about a million users."
+    },
+    {
+      "id": "buckets",
+      "text": "One lucky hash could fool you. So it splits hashes into *16,384* buckets, keeps the longest run in each, then *averages* them."
+    },
+    {
+      "id": "size",
+      "text": "Each bucket needs just *6 bits*. That's *12 kilobytes* in total, with an error of about *0.81* percent."
+    },
+    {
+      "id": "twist",
+      "text": "But here's the *twist*. Two counters *merge* by keeping the max of each bucket. Monday plus Tuesday, and nobody is counted *twice*."
+    },
+    {
+      "id": "real",
+      "text": "*Redis* has *PFADD* and *PFCOUNT*. *BigQuery* uses it for fast *distinct counts*. *Reddit* counts post *views* with it.",
+      "speak": "Redis has P F add and P F count. BigQuery uses it for fast distinct counts. Reddit counts post views with it."
+    },
+    {
+      "id": "recap",
+      "text": "*Hash* every user. Count the *zeros*. Split into *buckets*. *Merge* by max."
+    },
+    {
+      "id": "cta",
+      "text": "What would you count with it? *Comment* below, and *follow* for more."
+    }
+  ]
+}

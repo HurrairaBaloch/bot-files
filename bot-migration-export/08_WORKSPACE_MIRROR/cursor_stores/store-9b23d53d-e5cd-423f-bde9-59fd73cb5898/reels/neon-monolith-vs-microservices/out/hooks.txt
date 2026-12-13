@@ -1,0 +1,6 @@
+5 scored hook variants (score /100: problem-first, concrete output at 0s, <=10 words, curiosity)
+1. [specific problem callout] "One crash in reports took checkout down too." + frame0 split windows monolith (checkout: DOWN) vs microservices (checkout: OK) — 90  <- PICKED (8 words)
+2. [stakes] "Your whole app dies when one feature crashes." — 80 (8 words, less concrete)
+3. [curiosity gap] "Same bug, two designs, only one stays online." — 78 (no tech named in speech)
+4. [negative contrast] "Microservices did not make your app simpler." — 64 (opinion, no broken output)
+5. [outcome preview] "Know when to split your monolith into services." — 58 (tutorial framing)

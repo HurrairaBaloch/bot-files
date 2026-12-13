@@ -1,0 +1,8 @@
+Shipping a breaking API change with no version — that's how you break every client overnight.
+API versioning — here's what it actually is.
+Three strategies: URL path, header, and query — and when URI versioning wins.
+URI path: GET /v1/users versus /v2/users — clearest, cache-friendly, most common.
+Custom header with a version — clean URLs, harder to debug and cache.
+Query param version equals two — easy to try, easy to forget, weak for caching.
+Prefer URI path for public APIs; headers when you need stable URLs.
+Follow Bytecodemedia for more API deep-dives.

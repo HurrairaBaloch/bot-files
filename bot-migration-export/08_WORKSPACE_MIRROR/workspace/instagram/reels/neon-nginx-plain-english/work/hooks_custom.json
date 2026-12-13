@@ -1,0 +1,5 @@
+[{"formula":"specific_problem","text":"Users open your site and get connection refused."},
+ {"formula":"negative_contrast","text":"Your app works on port 3000, not on your domain."},
+ {"formula":"curiosity_gap","text":"Every big site hides its app behind NGINX."},
+ {"formula":"outcome_preview","text":"Eight lines of NGINX config put your app online."},
+ {"formula":"stakes_address","text":"No reverse proxy means no HTTPS for your users."}]

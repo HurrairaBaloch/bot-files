@@ -1,0 +1,3 @@
+Ten thousand requests hit one expired cache key.
+Every one of them misses the cache and goes straight to the database. That is a cache stampede.
+Fix it with a lock. One request rebuilds the key while the rest wait.

@@ -1,0 +1,9 @@
+Your loop should print 0, 1, 2, yet it prints 3, 3, 3. Why?
+Run it in Node: 3, 3, 3. All three timers read the same i.
+Like one whiteboard everyone reads later. You write 0, then 1, then 2. They look at the end and see 3.
+Var makes one i for the whole function. The loop keeps changing that same i.
+The timers only run after the loop ends. By then, i is 3, so every timer prints 3.
+The fix: use let. Let makes a fresh i for each pass, so you get 0, 1, 2.
+Var shares one i. Let gives every pass its own.
+Share this with the dev still writing var. One word: var, or let?
+Still writing var in your loops?

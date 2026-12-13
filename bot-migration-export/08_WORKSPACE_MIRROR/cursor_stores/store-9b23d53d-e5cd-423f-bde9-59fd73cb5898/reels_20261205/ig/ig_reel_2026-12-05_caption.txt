@@ -1,0 +1,13 @@
+How does a 256-bit seal stop fake logins? 🔐
+
+JWT login is like a hotel key card:
+1. Log in once and get a token.
+2. It has 3 parts: header, payload, signature.
+3. Every click, the server remakes the seal. Change 1 letter: rejected.
+4. Tokens expire. A refresh token gets a new one.
+
+Edge case: you log out, but your token still works for 15 minutes. Comment how you'd stop it 👇
+
+Save this for your next interview.
+
+#bytecodemedia #coding #programming #developer #softwareengineer #tech #computerscience #webdevelopment #jwt #interviewprep

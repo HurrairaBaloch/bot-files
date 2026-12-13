@@ -1,0 +1,20 @@
+Backend explained in one map: your page takes 8 seconds to load, so which layer is actually slow?
+Every request passes through the same backend layers. Walk them box by box instead of guessing:
+1. Client: your browser or app sends the request
+2. DNS: turns the site name into an address
+3. Load balancer: spreads users across many servers
+4. App server: runs your code
+5. Cache: a fast memory shelf, checked before the database
+6. Database: keeps everything for good
+7. Queue: slow jobs like sending emails wait and run later
+8. File storage: big files like images, usually behind a CDN
+Slow page? Don't guess. Walk the map, box by box, and start at the top.
+
+Watch next: Backend Finally Makes Sense: Every Layer in One Map: https://youtu.be/_VLi0aG-BO4
+
+Follow: Instagram https://www.instagram.com/bytecodemedia/ | Facebook https://www.facebook.com/profile.php?id=61594163806336
+Subscribe: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+#shorts #coding #programming #developer #softwareengineer #tech
+
+Which box do you always blame first? Comment one word.

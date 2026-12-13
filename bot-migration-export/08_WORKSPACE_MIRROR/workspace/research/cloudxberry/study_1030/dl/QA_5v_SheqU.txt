@@ -1,0 +1,13 @@
+[   0.0] Let's walk through the most important machine learning algorithms with real-world intuition and practical examples.
+[   5.9] Let's begin with linear regression, one of the simplest and most widely used algorithms.
+[  10.4] Imagine you're trying to predict the price of a house based on its size.
+[  13.7] You collect past data, square footage and corresponding prices, and plot them on a graph.
+[  18.8] You'll notice that as the size increases, the price generally increases, too.
+[  23.0] Linear regression draws a straight line through those points in such a way that the overall error between the predicted values
+[  29.2] and actual values is minimized.
+[  31.5] That line becomes your model.
+[  33.1] Now, if a new house comes in with a specific size, you can use that line to estimate its price.
+[  38.4] This is widely used in forecasting, like predicting sales, stock trends, or even temperature changes over time.
+[  44.8] Now let's move to logistic regression.
+[  46.6] Despite the name, this is not used for predicting continuous values.
+[  50.4] Instead, it's used for classification problems.

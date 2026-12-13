@@ -1,0 +1,12 @@
+How does GPS find you from 20,000+ km away? 🛰️
+
+GPS in 4 steps:
+• Time: satellites send the exact time (atomic clocks)
+• Delay: delay × speed of light = distance
+• Spot: 3 spheres meet at one spot (trilateration)
+• 4th satellite: fixes your phone's clock. 1 microsecond off = ~300 m off
+Phones land within ~5 m under open sky.
+
+Could you explain GPS in an interview? Comment below 👇 and follow for more.
+
+#gps #howitworks #computerscience #programming #coding #softwareengineering #interviewprep #techexplained #developer #bytecodemedia

@@ -1,0 +1,4 @@
+90 | 6 Computer Science Concepts Every Programmer Must Know | broad evergreen search phrase (computer science concepts / every programmer should know), Top-N format, matches on-screen 6 ideas, one map
+86 | Why Your Code Went From Instant to 41 Seconds (6 CS Ideas) | curiosity from the hook, keyword later
+83 | Computer Science Explained: 6 Ideas in One Map | Explained format, weaker search phrase
+78 | Big O, Recursion, Hash Tables: CS Basics in 50 Seconds | keywords but list-like, narrow

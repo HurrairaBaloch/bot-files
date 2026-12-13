@@ -1,0 +1,4 @@
+90 | Auto-Increment vs UUID: Which ID Should Your Database Use? | tech-war comparison with both search keywords first, broad question matches the on-screen hook and verdict
+87 | Your User IDs Go 1, 2, 3. Is That Bad? | curiosity straight from the spoken hook, no search keyword
+84 | UUID v4 vs UUID v7 vs Auto-Increment Explained | keyword-rich, flatter, three-way list
+79 | Database Primary Keys Explained in Plain English | broad, but the video is specifically about ID types

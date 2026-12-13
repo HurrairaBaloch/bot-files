@@ -1,0 +1,44 @@
+{
+  "title": "Go defer Order: Guess the Output of 3 Deferred Prints #shorts",
+  "description": "Go defer order explained: three defers in one function, which prints first? Guess the output before the answer.\nDeferred calls in Go run LIFO (last in, first out), and defer arguments are evaluated when defer runs, not when the function returns.\nGo spec, Defer statements: https://go.dev/ref/spec#Defer_statements\nComment the order you guessed before the answer.\n#shorts #golang #go #backend #codingquiz",
+  "tags": [
+    "go defer order",
+    "golang defer",
+    "defer lifo",
+    "go defer",
+    "golang",
+    "go programming",
+    "defer statement",
+    "guess the output",
+    "golang interview questions",
+    "go interview",
+    "defer arguments evaluated",
+    "golang tutorial",
+    "backend",
+    "coding quiz",
+    "goland defer"
+  ],
+  "playlist": "Coding Interview Prep",
+  "slug": "reel-go-defer-order",
+  "source_path": "/workspace/instagram/reels/reel-go-defer-order",
+  "aliases": [
+    "reel-go-defer-order"
+  ],
+  "category": "Science & Technology",
+  "made_for_kids": false,
+  "language": "English",
+  "duration_s": 56.81,
+  "resolution": "1080x1920",
+  "aspect_ratio": "9:16",
+  "has_audio": true,
+  "sha256": "83df0cb68f9b342db1eed53a40c6e74b6c335bece03beb0a0436859d0278a7bb",
+  "thumbnail": "cover.png",
+  "problems": [],
+  "blocked": false,
+  "extra": true,
+  "warnings": [
+    "EXTRA same-day upload requested by user 2026-10-08 (12:30 / 15:00 PKT); does not count toward the 2/day routine limit"
+  ],
+  "draft_source": "hand-written",
+  "staged_at": "2026-10-08T11:57:24"
+}

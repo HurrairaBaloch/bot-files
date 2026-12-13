@@ -1,0 +1,14 @@
+Create a 10-second vertical 9:16 animated story clip.
+
+{{STYLE_BLOCK}}
+
+TOPIC / GENRE: {{TOPIC}} / {{GENRE}}
+STORY RULE: {{RULE}}
+SETTING: {{SETTING}}
+
+CAST:
+{{CAST_BLOCK}}
+
+0–3s / 3–6s / 6–8.5s / 8.5–10s timed beats…
+FINAL FRAME: …
+Silent picture. No captions, logos, or on-screen text.

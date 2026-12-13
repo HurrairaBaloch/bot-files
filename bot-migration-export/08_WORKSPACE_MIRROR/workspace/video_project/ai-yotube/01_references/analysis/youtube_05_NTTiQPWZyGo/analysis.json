@@ -1,0 +1,73 @@
+{
+  "file": "01_references\\youtube\\05_NTTiQPWZyGo.mp4",
+  "duration_s": 50.85,
+  "width": 608,
+  "height": 1080,
+  "fps": 30.0,
+  "video_codec": "av1",
+  "audio_codec": "opus",
+  "size_mb": 1.71,
+  "meta": {
+    "title": "Jev Explained in Plain English",
+    "description": "In this video, I have explained about the new AI model- Typesafe's JEV in plain english.\n\n#jev #ai",
+    "uploader": "Cloud X Berry",
+    "channel": "Cloud X Berry",
+    "view_count": 2726,
+    "like_count": 62,
+    "tags": [],
+    "webpage_url": "https://www.youtube.com/watch?v=NTTiQPWZyGo"
+  },
+  "transcript": {
+    "language": "en",
+    "words": 149,
+    "segments": 10
+  },
+  "scene_count": 11,
+  "avg_shot_len_s": 4.62,
+  "scenes": [
+    [
+      0.0,
+      6.27
+    ],
+    [
+      6.27,
+      9.4
+    ],
+    [
+      9.4,
+      15.07
+    ],
+    [
+      15.07,
+      19.4
+    ],
+    [
+      19.4,
+      22.53
+    ],
+    [
+      22.53,
+      25.73
+    ],
+    [
+      25.73,
+      28.53
+    ],
+    [
+      28.53,
+      40.2
+    ],
+    [
+      40.2,
+      42.2
+    ],
+    [
+      42.2,
+      48.6
+    ],
+    [
+      48.6,
+      50.87
+    ]
+  ]
+}

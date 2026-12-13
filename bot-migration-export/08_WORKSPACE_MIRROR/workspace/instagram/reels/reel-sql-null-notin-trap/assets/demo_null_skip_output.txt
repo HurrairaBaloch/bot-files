@@ -1,0 +1,4 @@
+total=5
+neq_banned=2
+is_distinct=4
+nulls=2

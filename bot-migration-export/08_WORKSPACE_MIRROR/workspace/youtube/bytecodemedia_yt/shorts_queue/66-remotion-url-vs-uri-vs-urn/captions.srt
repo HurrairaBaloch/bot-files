@@ -1,0 +1,80 @@
+1
+00:00:00,150 --> 00:00:02,990
+URL or URI? Most devs think
+
+2
+00:00:02,990 --> 00:00:04,590
+they are rivals. They are not.
+
+3
+00:00:05,210 --> 00:00:09,810
+Per RFC 3986, URI is the
+
+4
+00:00:09,810 --> 00:00:12,750
+whole family. Any string that identifies
+
+5
+00:00:12,750 --> 00:00:13,470
+a resource.
+
+6
+00:00:14,200 --> 00:00:16,500
+A URL is a URI that
+
+7
+00:00:16,500 --> 00:00:18,200
+says where to find it, like
+
+8
+00:00:18,200 --> 00:00:19,780
+an https link.
+
+9
+00:00:20,360 --> 00:00:22,840
+A URN is a URI that
+
+10
+00:00:22,840 --> 00:00:24,700
+only names it, like a book's
+
+11
+00:00:24,700 --> 00:00:27,560
+ISBN. It never says where to
+
+12
+00:00:27,560 --> 00:00:28,020
+fetch it.
+
+13
+00:00:28,540 --> 00:00:29,660
+So a URI can be a
+
+14
+00:00:29,660 --> 00:00:31,640
+locator, a name, or both.
+
+15
+00:00:32,320 --> 00:00:34,900
+And modern web specs, like WHATWG,
+
+16
+00:00:34,900 --> 00:00:36,900
+just say URL for web addresses.
+
+17
+00:00:37,620 --> 00:00:39,620
+Every URL is a URI.
+
+18
+00:00:40,440 --> 00:00:42,780
+In docs, URL is fine for
+
+19
+00:00:42,780 --> 00:00:43,820
+anything you can fetch.
+
+20
+00:00:44,540 --> 00:00:46,300
+URL or URI?
+

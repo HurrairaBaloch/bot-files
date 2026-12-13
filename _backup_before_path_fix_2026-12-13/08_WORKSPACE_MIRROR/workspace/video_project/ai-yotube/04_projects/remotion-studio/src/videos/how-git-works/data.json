@@ -1,0 +1,2119 @@
+{
+  "id": "how-git-works",
+  "title": "How Git Works",
+  "category": "HOW IT WORKS",
+  "short": "GIT",
+  "theme": "magenta",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 2813,
+  "voiceDuration": 92.179,
+  "scenes": [
+    {
+      "id": "hook",
+      "firstWord": 0.0,
+      "lastWord": 2.999,
+      "start": 0.0,
+      "end": 3.261,
+      "startFrame": 0,
+      "endFrame": 98
+    },
+    {
+      "id": "problem",
+      "firstWord": 3.906,
+      "lastWord": 11.397,
+      "start": 3.261,
+      "end": 12.23,
+      "startFrame": 98,
+      "endFrame": 367
+    },
+    {
+      "id": "question",
+      "firstWord": 12.41,
+      "lastWord": 15.963,
+      "start": 12.23,
+      "end": 16.616,
+      "startFrame": 367,
+      "endFrame": 498
+    },
+    {
+      "id": "step1",
+      "firstWord": 16.796,
+      "lastWord": 27.401,
+      "start": 16.616,
+      "end": 28.17,
+      "startFrame": 498,
+      "endFrame": 845
+    },
+    {
+      "id": "step2",
+      "firstWord": 28.35,
+      "lastWord": 39.395,
+      "start": 28.17,
+      "end": 40.278,
+      "startFrame": 845,
+      "endFrame": 1208
+    },
+    {
+      "id": "step3",
+      "firstWord": 40.458,
+      "lastWord": 51.921,
+      "start": 40.278,
+      "end": 52.648,
+      "startFrame": 1208,
+      "endFrame": 1579
+    },
+    {
+      "id": "twist",
+      "firstWord": 52.828,
+      "lastWord": 57.711,
+      "start": 52.648,
+      "end": 58.466,
+      "startFrame": 1579,
+      "endFrame": 1754
+    },
+    {
+      "id": "step4",
+      "firstWord": 58.646,
+      "lastWord": 71.869,
+      "start": 58.466,
+      "end": 72.588,
+      "startFrame": 1754,
+      "endFrame": 2178
+    },
+    {
+      "id": "save",
+      "firstWord": 72.768,
+      "lastWord": 73.891,
+      "start": 72.588,
+      "end": 74.701,
+      "startFrame": 2178,
+      "endFrame": 2241
+    },
+    {
+      "id": "recap",
+      "firstWord": 74.881,
+      "lastWord": 81.933,
+      "start": 74.701,
+      "end": 82.641,
+      "startFrame": 2241,
+      "endFrame": 2479
+    },
+    {
+      "id": "edge",
+      "firstWord": 82.821,
+      "lastWord": 87.223,
+      "start": 82.641,
+      "end": 87.87,
+      "startFrame": 2479,
+      "endFrame": 2636
+    },
+    {
+      "id": "cta",
+      "firstWord": 88.05,
+      "lastWord": 91.465,
+      "start": 87.87,
+      "end": 93.779,
+      "startFrame": 2636,
+      "endFrame": 2813
+    }
+  ],
+  "words": [
+    {
+      "text": "Interviewer",
+      "key": false,
+      "scene": "hook",
+      "start": 0.0,
+      "end": 0.459
+    },
+    {
+      "text": "asked",
+      "key": false,
+      "scene": "hook",
+      "start": 0.459,
+      "end": 0.699
+    },
+    {
+      "text": "how",
+      "key": false,
+      "scene": "hook",
+      "start": 0.699,
+      "end": 0.939
+    },
+    {
+      "text": "40",
+      "key": true,
+      "scene": "hook",
+      "start": 0.939,
+      "end": 1.239
+    },
+    {
+      "text": "characters",
+      "key": true,
+      "scene": "hook",
+      "start": 1.239,
+      "end": 1.679
+    },
+    {
+      "text": "let",
+      "key": false,
+      "scene": "hook",
+      "start": 1.679,
+      "end": 1.939
+    },
+    {
+      "text": "Git",
+      "key": true,
+      "scene": "hook",
+      "start": 1.939,
+      "end": 2.119
+    },
+    {
+      "text": "save",
+      "key": false,
+      "scene": "hook",
+      "start": 2.119,
+      "end": 2.399
+    },
+    {
+      "text": "every",
+      "key": false,
+      "scene": "hook",
+      "start": 2.399,
+      "end": 2.679
+    },
+    {
+      "text": "version.",
+      "key": false,
+      "scene": "hook",
+      "start": 2.679,
+      "end": 2.999
+    },
+    {
+      "text": "You",
+      "key": false,
+      "scene": "problem",
+      "start": 3.906,
+      "end": 3.977
+    },
+    {
+      "text": "change",
+      "key": false,
+      "scene": "problem",
+      "start": 3.977,
+      "end": 4.217
+    },
+    {
+      "text": "your",
+      "key": false,
+      "scene": "problem",
+      "start": 4.217,
+      "end": 4.337
+    },
+    {
+      "text": "code,",
+      "key": false,
+      "scene": "problem",
+      "start": 4.337,
+      "end": 4.637
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "problem",
+      "start": 4.637,
+      "end": 5.057
+    },
+    {
+      "text": "it",
+      "key": false,
+      "scene": "problem",
+      "start": 5.057,
+      "end": 5.157
+    },
+    {
+      "text": "breaks.",
+      "key": true,
+      "scene": "problem",
+      "start": 5.157,
+      "end": 5.397
+    },
+    {
+      "text": "You",
+      "key": false,
+      "scene": "problem",
+      "start": 6.043,
+      "end": 6.103
+    },
+    {
+      "text": "want",
+      "key": false,
+      "scene": "problem",
+      "start": 6.097,
+      "end": 6.237
+    },
+    {
+      "text": "yesterday's",
+      "key": false,
+      "scene": "problem",
+      "start": 6.237,
+      "end": 6.737
+    },
+    {
+      "text": "version",
+      "key": false,
+      "scene": "problem",
+      "start": 6.737,
+      "end": 6.977
+    },
+    {
+      "text": "back.",
+      "key": false,
+      "scene": "problem",
+      "start": 6.977,
+      "end": 7.277
+    },
+    {
+      "text": "Saving",
+      "key": false,
+      "scene": "problem",
+      "start": 7.838,
+      "end": 8.057
+    },
+    {
+      "text": "copies",
+      "key": false,
+      "scene": "problem",
+      "start": 8.057,
+      "end": 8.357
+    },
+    {
+      "text": "like",
+      "key": false,
+      "scene": "problem",
+      "start": 8.357,
+      "end": 8.557
+    },
+    {
+      "text": "final,",
+      "key": true,
+      "scene": "problem",
+      "start": 8.557,
+      "end": 8.877
+    },
+    {
+      "text": "final",
+      "key": true,
+      "scene": "problem",
+      "start": 9.3,
+      "end": 9.477
+    },
+    {
+      "text": "2,",
+      "key": true,
+      "scene": "problem",
+      "start": 9.477,
+      "end": 9.777
+    },
+    {
+      "text": "really",
+      "key": true,
+      "scene": "problem",
+      "start": 10.097,
+      "end": 10.257
+    },
+    {
+      "text": "final",
+      "key": true,
+      "scene": "problem",
+      "start": 10.257,
+      "end": 10.597
+    },
+    {
+      "text": "gets",
+      "key": false,
+      "scene": "problem",
+      "start": 10.597,
+      "end": 10.797
+    },
+    {
+      "text": "messy",
+      "key": false,
+      "scene": "problem",
+      "start": 10.797,
+      "end": 11.077
+    },
+    {
+      "text": "fast.",
+      "key": false,
+      "scene": "problem",
+      "start": 11.077,
+      "end": 11.397
+    },
+    {
+      "text": "So",
+      "key": false,
+      "scene": "question",
+      "start": 12.41,
+      "end": 12.523
+    },
+    {
+      "text": "how",
+      "key": false,
+      "scene": "question",
+      "start": 12.523,
+      "end": 12.683
+    },
+    {
+      "text": "does",
+      "key": false,
+      "scene": "question",
+      "start": 12.683,
+      "end": 12.813
+    },
+    {
+      "text": "Git",
+      "key": false,
+      "scene": "question",
+      "start": 12.813,
+      "end": 12.943
+    },
+    {
+      "text": "remember",
+      "key": false,
+      "scene": "question",
+      "start": 12.943,
+      "end": 13.203
+    },
+    {
+      "text": "every",
+      "key": true,
+      "scene": "question",
+      "start": 13.203,
+      "end": 13.523
+    },
+    {
+      "text": "version,",
+      "key": true,
+      "scene": "question",
+      "start": 13.523,
+      "end": 13.843
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "question",
+      "start": 13.843,
+      "end": 14.303
+    },
+    {
+      "text": "know",
+      "key": false,
+      "scene": "question",
+      "start": 14.303,
+      "end": 14.443
+    },
+    {
+      "text": "where",
+      "key": true,
+      "scene": "question",
+      "start": 14.443,
+      "end": 14.603
+    },
+    {
+      "text": "you",
+      "key": true,
+      "scene": "question",
+      "start": 14.603,
+      "end": 14.763
+    },
+    {
+      "text": "are?",
+      "key": true,
+      "scene": "question",
+      "start": 14.763,
+      "end": 14.963
+    },
+    {
+      "text": "Let's",
+      "key": false,
+      "scene": "question",
+      "start": 15.465,
+      "end": 15.623
+    },
+    {
+      "text": "build",
+      "key": false,
+      "scene": "question",
+      "start": 15.623,
+      "end": 15.783
+    },
+    {
+      "text": "it.",
+      "key": false,
+      "scene": "question",
+      "start": 15.783,
+      "end": 15.963
+    },
+    {
+      "text": "Step",
+      "key": false,
+      "scene": "step1",
+      "start": 16.796,
+      "end": 16.941
+    },
+    {
+      "text": "one.",
+      "key": false,
+      "scene": "step1",
+      "start": 16.941,
+      "end": 17.258
+    },
+    {
+      "text": "Think",
+      "key": false,
+      "scene": "step1",
+      "start": 17.709,
+      "end": 17.821
+    },
+    {
+      "text": "of",
+      "key": false,
+      "scene": "step1",
+      "start": 17.821,
+      "end": 17.941
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "step1",
+      "start": 17.941,
+      "end": 18.061
+    },
+    {
+      "text": "photo",
+      "key": true,
+      "scene": "step1",
+      "start": 18.061,
+      "end": 18.241
+    },
+    {
+      "text": "album.",
+      "key": true,
+      "scene": "step1",
+      "start": 18.241,
+      "end": 18.621
+    },
+    {
+      "text": "Each",
+      "key": false,
+      "scene": "step1",
+      "start": 19.117,
+      "end": 19.241
+    },
+    {
+      "text": "time",
+      "key": false,
+      "scene": "step1",
+      "start": 19.241,
+      "end": 19.461
+    },
+    {
+      "text": "you",
+      "key": false,
+      "scene": "step1",
+      "start": 19.461,
+      "end": 19.581
+    },
+    {
+      "text": "commit,",
+      "key": true,
+      "scene": "step1",
+      "start": 19.581,
+      "end": 19.918
+    },
+    {
+      "text": "Git",
+      "key": false,
+      "scene": "step1",
+      "start": 20.34,
+      "end": 20.401
+    },
+    {
+      "text": "takes",
+      "key": false,
+      "scene": "step1",
+      "start": 20.401,
+      "end": 20.621
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "step1",
+      "start": 20.621,
+      "end": 20.761
+    },
+    {
+      "text": "snapshot",
+      "key": true,
+      "scene": "step1",
+      "start": 20.761,
+      "end": 21.101
+    },
+    {
+      "text": "of",
+      "key": false,
+      "scene": "step1",
+      "start": 21.101,
+      "end": 21.381
+    },
+    {
+      "text": "your",
+      "key": false,
+      "scene": "step1",
+      "start": 21.381,
+      "end": 21.501
+    },
+    {
+      "text": "whole",
+      "key": false,
+      "scene": "step1",
+      "start": 21.501,
+      "end": 21.681
+    },
+    {
+      "text": "project,",
+      "key": false,
+      "scene": "step1",
+      "start": 21.681,
+      "end": 22.181
+    },
+    {
+      "text": "like",
+      "key": false,
+      "scene": "step1",
+      "start": 22.51,
+      "end": 22.601
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "step1",
+      "start": 22.601,
+      "end": 22.701
+    },
+    {
+      "text": "photo.",
+      "key": false,
+      "scene": "step1",
+      "start": 22.701,
+      "end": 22.921
+    },
+    {
+      "text": "Files",
+      "key": false,
+      "scene": "step1",
+      "start": 23.543,
+      "end": 23.741
+    },
+    {
+      "text": "that",
+      "key": false,
+      "scene": "step1",
+      "start": 23.741,
+      "end": 23.921
+    },
+    {
+      "text": "did",
+      "key": false,
+      "scene": "step1",
+      "start": 23.921,
+      "end": 24.041
+    },
+    {
+      "text": "not",
+      "key": false,
+      "scene": "step1",
+      "start": 24.041,
+      "end": 24.201
+    },
+    {
+      "text": "change",
+      "key": false,
+      "scene": "step1",
+      "start": 24.201,
+      "end": 24.561
+    },
+    {
+      "text": "are",
+      "key": false,
+      "scene": "step1",
+      "start": 24.561,
+      "end": 24.761
+    },
+    {
+      "text": "not",
+      "key": false,
+      "scene": "step1",
+      "start": 24.761,
+      "end": 24.941
+    },
+    {
+      "text": "copied",
+      "key": false,
+      "scene": "step1",
+      "start": 24.941,
+      "end": 25.281
+    },
+    {
+      "text": "again.",
+      "key": false,
+      "scene": "step1",
+      "start": 25.281,
+      "end": 25.561
+    },
+    {
+      "text": "Git",
+      "key": false,
+      "scene": "step1",
+      "start": 26.1,
+      "end": 26.181
+    },
+    {
+      "text": "just",
+      "key": false,
+      "scene": "step1",
+      "start": 26.181,
+      "end": 26.361
+    },
+    {
+      "text": "points",
+      "key": true,
+      "scene": "step1",
+      "start": 26.361,
+      "end": 26.621
+    },
+    {
+      "text": "to",
+      "key": false,
+      "scene": "step1",
+      "start": 26.621,
+      "end": 26.821
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "step1",
+      "start": 26.821,
+      "end": 26.921
+    },
+    {
+      "text": "old",
+      "key": false,
+      "scene": "step1",
+      "start": 26.921,
+      "end": 27.081
+    },
+    {
+      "text": "copy.",
+      "key": false,
+      "scene": "step1",
+      "start": 27.081,
+      "end": 27.401
+    },
+    {
+      "text": "Step",
+      "key": false,
+      "scene": "step2",
+      "start": 28.35,
+      "end": 28.515
+    },
+    {
+      "text": "two.",
+      "key": false,
+      "scene": "step2",
+      "start": 28.515,
+      "end": 28.868
+    },
+    {
+      "text": "Git",
+      "key": false,
+      "scene": "step2",
+      "start": 29.276,
+      "end": 29.336
+    },
+    {
+      "text": "gives",
+      "key": false,
+      "scene": "step2",
+      "start": 29.335,
+      "end": 29.515
+    },
+    {
+      "text": "each",
+      "key": false,
+      "scene": "step2",
+      "start": 29.515,
+      "end": 29.635
+    },
+    {
+      "text": "snapshot",
+      "key": false,
+      "scene": "step2",
+      "start": 29.635,
+      "end": 30.035
+    },
+    {
+      "text": "an",
+      "key": false,
+      "scene": "step2",
+      "start": 30.035,
+      "end": 30.275
+    },
+    {
+      "text": "ID",
+      "key": false,
+      "scene": "step2",
+      "start": 30.275,
+      "end": 30.535
+    },
+    {
+      "text": "called",
+      "key": false,
+      "scene": "step2",
+      "start": 30.535,
+      "end": 30.855
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "step2",
+      "start": 30.855,
+      "end": 30.995
+    },
+    {
+      "text": "hash.",
+      "key": true,
+      "scene": "step2",
+      "start": 30.995,
+      "end": 31.255
+    },
+    {
+      "text": "It",
+      "key": false,
+      "scene": "step2",
+      "start": 31.849,
+      "end": 31.915
+    },
+    {
+      "text": "runs",
+      "key": false,
+      "scene": "step2",
+      "start": 31.915,
+      "end": 32.095
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "step2",
+      "start": 32.095,
+      "end": 32.275
+    },
+    {
+      "text": "snapshot,",
+      "key": false,
+      "scene": "step2",
+      "start": 32.275,
+      "end": 32.695
+    },
+    {
+      "text": "your",
+      "key": false,
+      "scene": "step2",
+      "start": 33.095,
+      "end": 33.155
+    },
+    {
+      "text": "message,",
+      "key": false,
+      "scene": "step2",
+      "start": 33.155,
+      "end": 33.435
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "step2",
+      "start": 33.786,
+      "end": 33.855
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "step2",
+      "start": 33.855,
+      "end": 33.935
+    },
+    {
+      "text": "time",
+      "key": false,
+      "scene": "step2",
+      "start": 33.935,
+      "end": 34.155
+    },
+    {
+      "text": "through",
+      "key": false,
+      "scene": "step2",
+      "start": 34.155,
+      "end": 34.355
+    },
+    {
+      "text": "SHA-1.",
+      "key": true,
+      "scene": "step2",
+      "start": 34.355,
+      "end": 35.23
+    },
+    {
+      "text": "Out",
+      "key": false,
+      "scene": "step2",
+      "start": 35.235,
+      "end": 35.295
+    },
+    {
+      "text": "come",
+      "key": false,
+      "scene": "step2",
+      "start": 35.706,
+      "end": 35.935
+    },
+    {
+      "text": "40",
+      "key": true,
+      "scene": "step2",
+      "start": 35.935,
+      "end": 36.215
+    },
+    {
+      "text": "characters.",
+      "key": true,
+      "scene": "step2",
+      "start": 36.215,
+      "end": 36.655
+    },
+    {
+      "text": "Change",
+      "key": false,
+      "scene": "step2",
+      "start": 37.335,
+      "end": 37.495
+    },
+    {
+      "text": "one",
+      "key": false,
+      "scene": "step2",
+      "start": 37.495,
+      "end": 37.715
+    },
+    {
+      "text": "letter,",
+      "key": false,
+      "scene": "step2",
+      "start": 37.715,
+      "end": 37.935
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "step2",
+      "start": 38.305,
+      "end": 38.375
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "step2",
+      "start": 38.375,
+      "end": 38.475
+    },
+    {
+      "text": "hash",
+      "key": false,
+      "scene": "step2",
+      "start": 38.475,
+      "end": 38.675
+    },
+    {
+      "text": "changes",
+      "key": false,
+      "scene": "step2",
+      "start": 38.675,
+      "end": 39.035
+    },
+    {
+      "text": "completely.",
+      "key": true,
+      "scene": "step2",
+      "start": 39.035,
+      "end": 39.395
+    },
+    {
+      "text": "Step",
+      "key": false,
+      "scene": "step3",
+      "start": 40.458,
+      "end": 40.621
+    },
+    {
+      "text": "three.",
+      "key": false,
+      "scene": "step3",
+      "start": 40.621,
+      "end": 41.005
+    },
+    {
+      "text": "Each",
+      "key": false,
+      "scene": "step3",
+      "start": 41.436,
+      "end": 41.561
+    },
+    {
+      "text": "commit",
+      "key": false,
+      "scene": "step3",
+      "start": 41.561,
+      "end": 41.821
+    },
+    {
+      "text": "also",
+      "key": false,
+      "scene": "step3",
+      "start": 41.821,
+      "end": 42.181
+    },
+    {
+      "text": "saves",
+      "key": false,
+      "scene": "step3",
+      "start": 42.181,
+      "end": 42.521
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "step3",
+      "start": 42.521,
+      "end": 42.721
+    },
+    {
+      "text": "hash",
+      "key": false,
+      "scene": "step3",
+      "start": 42.721,
+      "end": 42.941
+    },
+    {
+      "text": "of",
+      "key": false,
+      "scene": "step3",
+      "start": 42.941,
+      "end": 43.081
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "step3",
+      "start": 43.081,
+      "end": 43.161
+    },
+    {
+      "text": "commit",
+      "key": false,
+      "scene": "step3",
+      "start": 43.161,
+      "end": 43.361
+    },
+    {
+      "text": "before",
+      "key": false,
+      "scene": "step3",
+      "start": 43.361,
+      "end": 43.701
+    },
+    {
+      "text": "it,",
+      "key": false,
+      "scene": "step3",
+      "start": 43.701,
+      "end": 43.96
+    },
+    {
+      "text": "called",
+      "key": false,
+      "scene": "step3",
+      "start": 44.231,
+      "end": 44.381
+    },
+    {
+      "text": "its",
+      "key": false,
+      "scene": "step3",
+      "start": 44.381,
+      "end": 44.541
+    },
+    {
+      "text": "parent.",
+      "key": true,
+      "scene": "step3",
+      "start": 44.541,
+      "end": 44.881
+    },
+    {
+      "text": "So",
+      "key": false,
+      "scene": "step3",
+      "start": 45.406,
+      "end": 45.541
+    },
+    {
+      "text": "commits",
+      "key": false,
+      "scene": "step3",
+      "start": 45.541,
+      "end": 45.781
+    },
+    {
+      "text": "link",
+      "key": false,
+      "scene": "step3",
+      "start": 45.781,
+      "end": 46.001
+    },
+    {
+      "text": "into",
+      "key": false,
+      "scene": "step3",
+      "start": 46.001,
+      "end": 46.221
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "step3",
+      "start": 46.221,
+      "end": 46.361
+    },
+    {
+      "text": "chain,",
+      "key": true,
+      "scene": "step3",
+      "start": 46.361,
+      "end": 46.741
+    },
+    {
+      "text": "from",
+      "key": false,
+      "scene": "step3",
+      "start": 47.054,
+      "end": 47.141
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "step3",
+      "start": 47.141,
+      "end": 47.261
+    },
+    {
+      "text": "newest",
+      "key": false,
+      "scene": "step3",
+      "start": 47.261,
+      "end": 47.521
+    },
+    {
+      "text": "back",
+      "key": false,
+      "scene": "step3",
+      "start": 47.521,
+      "end": 47.801
+    },
+    {
+      "text": "to",
+      "key": false,
+      "scene": "step3",
+      "start": 47.801,
+      "end": 47.961
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "step3",
+      "start": 47.961,
+      "end": 48.041
+    },
+    {
+      "text": "very",
+      "key": false,
+      "scene": "step3",
+      "start": 48.041,
+      "end": 48.241
+    },
+    {
+      "text": "first.",
+      "key": false,
+      "scene": "step3",
+      "start": 48.241,
+      "end": 48.601
+    },
+    {
+      "text": "Change",
+      "key": false,
+      "scene": "step3",
+      "start": 49.199,
+      "end": 49.361
+    },
+    {
+      "text": "an",
+      "key": false,
+      "scene": "step3",
+      "start": 49.361,
+      "end": 49.521
+    },
+    {
+      "text": "old",
+      "key": false,
+      "scene": "step3",
+      "start": 49.521,
+      "end": 49.681
+    },
+    {
+      "text": "commit,",
+      "key": false,
+      "scene": "step3",
+      "start": 49.681,
+      "end": 50.001
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "step3",
+      "start": 50.433,
+      "end": 50.501
+    },
+    {
+      "text": "every",
+      "key": false,
+      "scene": "step3",
+      "start": 50.501,
+      "end": 50.701
+    },
+    {
+      "text": "hash",
+      "key": false,
+      "scene": "step3",
+      "start": 50.701,
+      "end": 50.981
+    },
+    {
+      "text": "after",
+      "key": false,
+      "scene": "step3",
+      "start": 50.981,
+      "end": 51.221
+    },
+    {
+      "text": "it",
+      "key": false,
+      "scene": "step3",
+      "start": 51.221,
+      "end": 51.381
+    },
+    {
+      "text": "changes",
+      "key": true,
+      "scene": "step3",
+      "start": 51.381,
+      "end": 51.641
+    },
+    {
+      "text": "too.",
+      "key": false,
+      "scene": "step3",
+      "start": 51.641,
+      "end": 51.921
+    },
+    {
+      "text": "But",
+      "key": false,
+      "scene": "twist",
+      "start": 52.828,
+      "end": 52.911
+    },
+    {
+      "text": "wait.",
+      "key": false,
+      "scene": "twist",
+      "start": 52.911,
+      "end": 53.091
+    },
+    {
+      "text": "A",
+      "key": false,
+      "scene": "twist",
+      "start": 53.644,
+      "end": 53.711
+    },
+    {
+      "text": "branch",
+      "key": true,
+      "scene": "twist",
+      "start": 53.711,
+      "end": 53.891
+    },
+    {
+      "text": "sounds",
+      "key": false,
+      "scene": "twist",
+      "start": 53.891,
+      "end": 54.191
+    },
+    {
+      "text": "like",
+      "key": false,
+      "scene": "twist",
+      "start": 54.191,
+      "end": 54.351
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "twist",
+      "start": 54.351,
+      "end": 54.451
+    },
+    {
+      "text": "full",
+      "key": false,
+      "scene": "twist",
+      "start": 54.451,
+      "end": 54.691
+    },
+    {
+      "text": "copy",
+      "key": false,
+      "scene": "twist",
+      "start": 54.691,
+      "end": 55.011
+    },
+    {
+      "text": "of",
+      "key": false,
+      "scene": "twist",
+      "start": 55.011,
+      "end": 55.171
+    },
+    {
+      "text": "your",
+      "key": false,
+      "scene": "twist",
+      "start": 55.171,
+      "end": 55.251
+    },
+    {
+      "text": "project.",
+      "key": false,
+      "scene": "twist",
+      "start": 55.251,
+      "end": 55.591
+    },
+    {
+      "text": "It's",
+      "key": false,
+      "scene": "twist",
+      "start": 56.221,
+      "end": 56.371
+    },
+    {
+      "text": "not.",
+      "key": false,
+      "scene": "twist",
+      "start": 56.371,
+      "end": 56.511
+    },
+    {
+      "text": "It's",
+      "key": false,
+      "scene": "twist",
+      "start": 57.082,
+      "end": 57.211
+    },
+    {
+      "text": "almost",
+      "key": false,
+      "scene": "twist",
+      "start": 57.211,
+      "end": 57.391
+    },
+    {
+      "text": "free.",
+      "key": true,
+      "scene": "twist",
+      "start": 57.391,
+      "end": 57.711
+    },
+    {
+      "text": "Step",
+      "key": false,
+      "scene": "step4",
+      "start": 58.646,
+      "end": 58.829
+    },
+    {
+      "text": "four.",
+      "key": false,
+      "scene": "step4",
+      "start": 58.829,
+      "end": 59.228
+    },
+    {
+      "text": "A",
+      "key": false,
+      "scene": "step4",
+      "start": 59.675,
+      "end": 59.749
+    },
+    {
+      "text": "branch",
+      "key": false,
+      "scene": "step4",
+      "start": 59.749,
+      "end": 59.989
+    },
+    {
+      "text": "is",
+      "key": false,
+      "scene": "step4",
+      "start": 59.989,
+      "end": 60.189
+    },
+    {
+      "text": "just",
+      "key": false,
+      "scene": "step4",
+      "start": 60.189,
+      "end": 60.349
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "step4",
+      "start": 60.349,
+      "end": 60.509
+    },
+    {
+      "text": "pointer.",
+      "key": true,
+      "scene": "step4",
+      "start": 60.509,
+      "end": 60.749
+    },
+    {
+      "text": "It's",
+      "key": false,
+      "scene": "step4",
+      "start": 61.349,
+      "end": 61.469
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "step4",
+      "start": 61.469,
+      "end": 61.529
+    },
+    {
+      "text": "tiny",
+      "key": false,
+      "scene": "step4",
+      "start": 61.529,
+      "end": 61.769
+    },
+    {
+      "text": "file",
+      "key": false,
+      "scene": "step4",
+      "start": 61.769,
+      "end": 62.109
+    },
+    {
+      "text": "that",
+      "key": false,
+      "scene": "step4",
+      "start": 62.109,
+      "end": 62.289
+    },
+    {
+      "text": "holds",
+      "key": false,
+      "scene": "step4",
+      "start": 62.289,
+      "end": 62.489
+    },
+    {
+      "text": "one",
+      "key": false,
+      "scene": "step4",
+      "start": 62.489,
+      "end": 62.709
+    },
+    {
+      "text": "commit's",
+      "key": false,
+      "scene": "step4",
+      "start": 62.709,
+      "end": 63.109
+    },
+    {
+      "text": "hash.",
+      "key": false,
+      "scene": "step4",
+      "start": 63.109,
+      "end": 63.269
+    },
+    {
+      "text": "When",
+      "key": false,
+      "scene": "step4",
+      "start": 63.93,
+      "end": 64.009
+    },
+    {
+      "text": "you",
+      "key": false,
+      "scene": "step4",
+      "start": 64.009,
+      "end": 64.109
+    },
+    {
+      "text": "commit,",
+      "key": false,
+      "scene": "step4",
+      "start": 64.109,
+      "end": 64.349
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "step4",
+      "start": 64.752,
+      "end": 64.812
+    },
+    {
+      "text": "branch",
+      "key": false,
+      "scene": "step4",
+      "start": 64.809,
+      "end": 65.069
+    },
+    {
+      "text": "moves",
+      "key": true,
+      "scene": "step4",
+      "start": 65.069,
+      "end": 65.329
+    },
+    {
+      "text": "forward.",
+      "key": true,
+      "scene": "step4",
+      "start": 65.329,
+      "end": 65.689
+    },
+    {
+      "text": "And",
+      "key": false,
+      "scene": "step4",
+      "start": 65.689,
+      "end": 66.269
+    },
+    {
+      "text": "HEAD",
+      "key": true,
+      "scene": "step4",
+      "start": 66.269,
+      "end": 66.429
+    },
+    {
+      "text": "points",
+      "key": false,
+      "scene": "step4",
+      "start": 66.429,
+      "end": 66.689
+    },
+    {
+      "text": "to",
+      "key": false,
+      "scene": "step4",
+      "start": 66.689,
+      "end": 66.889
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "step4",
+      "start": 66.889,
+      "end": 66.969
+    },
+    {
+      "text": "branch",
+      "key": false,
+      "scene": "step4",
+      "start": 66.969,
+      "end": 67.209
+    },
+    {
+      "text": "you're",
+      "key": false,
+      "scene": "step4",
+      "start": 67.209,
+      "end": 67.409
+    },
+    {
+      "text": "on,",
+      "key": false,
+      "scene": "step4",
+      "start": 67.409,
+      "end": 67.589
+    },
+    {
+      "text": "so",
+      "key": false,
+      "scene": "step4",
+      "start": 67.921,
+      "end": 68.049
+    },
+    {
+      "text": "Git",
+      "key": false,
+      "scene": "step4",
+      "start": 68.049,
+      "end": 68.169
+    },
+    {
+      "text": "knows",
+      "key": false,
+      "scene": "step4",
+      "start": 68.169,
+      "end": 68.329
+    },
+    {
+      "text": "where",
+      "key": false,
+      "scene": "step4",
+      "start": 68.329,
+      "end": 68.529
+    },
+    {
+      "text": "you",
+      "key": false,
+      "scene": "step4",
+      "start": 68.529,
+      "end": 68.669
+    },
+    {
+      "text": "are.",
+      "key": false,
+      "scene": "step4",
+      "start": 68.669,
+      "end": 68.869
+    },
+    {
+      "text": "And",
+      "key": false,
+      "scene": "step4",
+      "start": 69.401,
+      "end": 69.469
+    },
+    {
+      "text": "that's",
+      "key": false,
+      "scene": "step4",
+      "start": 69.469,
+      "end": 69.689
+    },
+    {
+      "text": "how",
+      "key": false,
+      "scene": "step4",
+      "start": 69.689,
+      "end": 69.789
+    },
+    {
+      "text": "40",
+      "key": true,
+      "scene": "step4",
+      "start": 69.789,
+      "end": 70.069
+    },
+    {
+      "text": "characters",
+      "key": true,
+      "scene": "step4",
+      "start": 70.069,
+      "end": 70.509
+    },
+    {
+      "text": "let",
+      "key": false,
+      "scene": "step4",
+      "start": 70.509,
+      "end": 70.809
+    },
+    {
+      "text": "Git",
+      "key": true,
+      "scene": "step4",
+      "start": 70.809,
+      "end": 71.029
+    },
+    {
+      "text": "save",
+      "key": false,
+      "scene": "step4",
+      "start": 71.029,
+      "end": 71.249
+    },
+    {
+      "text": "every",
+      "key": false,
+      "scene": "step4",
+      "start": 71.249,
+      "end": 71.569
+    },
+    {
+      "text": "version.",
+      "key": false,
+      "scene": "step4",
+      "start": 71.569,
+      "end": 71.869
+    },
+    {
+      "text": "Save",
+      "key": true,
+      "scene": "save",
+      "start": 72.768,
+      "end": 72.931
+    },
+    {
+      "text": "this",
+      "key": false,
+      "scene": "save",
+      "start": 72.931,
+      "end": 73.091
+    },
+    {
+      "text": "for",
+      "key": false,
+      "scene": "save",
+      "start": 73.091,
+      "end": 73.251
+    },
+    {
+      "text": "your",
+      "key": false,
+      "scene": "save",
+      "start": 73.251,
+      "end": 73.351
+    },
+    {
+      "text": "next",
+      "key": false,
+      "scene": "save",
+      "start": 73.351,
+      "end": 73.551
+    },
+    {
+      "text": "interview.",
+      "key": true,
+      "scene": "save",
+      "start": 73.551,
+      "end": 73.891
+    },
+    {
+      "text": "So,",
+      "key": false,
+      "scene": "recap",
+      "start": 74.881,
+      "end": 75.073
+    },
+    {
+      "text": "commits",
+      "key": false,
+      "scene": "recap",
+      "start": 75.234,
+      "end": 75.433
+    },
+    {
+      "text": "are",
+      "key": false,
+      "scene": "recap",
+      "start": 75.433,
+      "end": 75.613
+    },
+    {
+      "text": "snapshots,",
+      "key": true,
+      "scene": "recap",
+      "start": 75.613,
+      "end": 76.213
+    },
+    {
+      "text": "each",
+      "key": false,
+      "scene": "recap",
+      "start": 76.536,
+      "end": 76.653
+    },
+    {
+      "text": "one",
+      "key": false,
+      "scene": "recap",
+      "start": 76.653,
+      "end": 76.833
+    },
+    {
+      "text": "gets",
+      "key": false,
+      "scene": "recap",
+      "start": 76.833,
+      "end": 77.013
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "recap",
+      "start": 77.013,
+      "end": 77.133
+    },
+    {
+      "text": "hash,",
+      "key": true,
+      "scene": "recap",
+      "start": 77.133,
+      "end": 77.473
+    },
+    {
+      "text": "hashes",
+      "key": false,
+      "scene": "recap",
+      "start": 77.819,
+      "end": 78.093
+    },
+    {
+      "text": "link",
+      "key": false,
+      "scene": "recap",
+      "start": 78.093,
+      "end": 78.273
+    },
+    {
+      "text": "into",
+      "key": false,
+      "scene": "recap",
+      "start": 78.273,
+      "end": 78.473
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "recap",
+      "start": 78.473,
+      "end": 78.573
+    },
+    {
+      "text": "chain,",
+      "key": true,
+      "scene": "recap",
+      "start": 78.573,
+      "end": 78.913
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "recap",
+      "start": 79.314,
+      "end": 79.374
+    },
+    {
+      "text": "branches",
+      "key": false,
+      "scene": "recap",
+      "start": 79.373,
+      "end": 79.713
+    },
+    {
+      "text": "are",
+      "key": false,
+      "scene": "recap",
+      "start": 79.713,
+      "end": 79.913
+    },
+    {
+      "text": "pointers.",
+      "key": true,
+      "scene": "recap",
+      "start": 79.913,
+      "end": 80.193
+    },
+    {
+      "text": "Four",
+      "key": false,
+      "scene": "recap",
+      "start": 80.193,
+      "end": 80.933
+    },
+    {
+      "text": "steps,",
+      "key": false,
+      "scene": "recap",
+      "start": 80.933,
+      "end": 81.193
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "recap",
+      "start": 81.507,
+      "end": 81.593
+    },
+    {
+      "text": "that's",
+      "key": false,
+      "scene": "recap",
+      "start": 81.593,
+      "end": 81.793
+    },
+    {
+      "text": "Git.",
+      "key": false,
+      "scene": "recap",
+      "start": 81.793,
+      "end": 81.933
+    },
+    {
+      "text": "Now",
+      "key": false,
+      "scene": "edge",
+      "start": 82.821,
+      "end": 82.923
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "edge",
+      "start": 82.923,
+      "end": 83.043
+    },
+    {
+      "text": "edge",
+      "key": false,
+      "scene": "edge",
+      "start": 83.043,
+      "end": 83.243
+    },
+    {
+      "text": "case.",
+      "key": false,
+      "scene": "edge",
+      "start": 83.243,
+      "end": 83.483
+    },
+    {
+      "text": "What",
+      "key": false,
+      "scene": "edge",
+      "start": 84.155,
+      "end": 84.243
+    },
+    {
+      "text": "if",
+      "key": false,
+      "scene": "edge",
+      "start": 84.243,
+      "end": 84.343
+    },
+    {
+      "text": "two",
+      "key": false,
+      "scene": "edge",
+      "start": 84.343,
+      "end": 84.463
+    },
+    {
+      "text": "branches",
+      "key": false,
+      "scene": "edge",
+      "start": 84.463,
+      "end": 84.783
+    },
+    {
+      "text": "change",
+      "key": false,
+      "scene": "edge",
+      "start": 84.783,
+      "end": 85.083
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "edge",
+      "start": 85.083,
+      "end": 85.263
+    },
+    {
+      "text": "same",
+      "key": true,
+      "scene": "edge",
+      "start": 85.263,
+      "end": 85.483
+    },
+    {
+      "text": "line?",
+      "key": true,
+      "scene": "edge",
+      "start": 85.483,
+      "end": 85.723
+    },
+    {
+      "text": "Comment",
+      "key": true,
+      "scene": "edge",
+      "start": 86.258,
+      "end": 86.463
+    },
+    {
+      "text": "how",
+      "key": false,
+      "scene": "edge",
+      "start": 86.463,
+      "end": 86.703
+    },
+    {
+      "text": "you'd",
+      "key": false,
+      "scene": "edge",
+      "start": 86.703,
+      "end": 86.863
+    },
+    {
+      "text": "fix",
+      "key": false,
+      "scene": "edge",
+      "start": 86.863,
+      "end": 87.023
+    },
+    {
+      "text": "it.",
+      "key": false,
+      "scene": "edge",
+      "start": 87.023,
+      "end": 87.223
+    },
+    {
+      "text": "Could",
+      "key": false,
+      "scene": "cta",
+      "start": 88.05,
+      "end": 88.145
+    },
+    {
+      "text": "you",
+      "key": false,
+      "scene": "cta",
+      "start": 88.145,
+      "end": 88.245
+    },
+    {
+      "text": "explain",
+      "key": false,
+      "scene": "cta",
+      "start": 88.245,
+      "end": 88.565
+    },
+    {
+      "text": "Git",
+      "key": true,
+      "scene": "cta",
+      "start": 88.565,
+      "end": 88.765
+    },
+    {
+      "text": "in",
+      "key": false,
+      "scene": "cta",
+      "start": 88.765,
+      "end": 88.885
+    },
+    {
+      "text": "an",
+      "key": false,
+      "scene": "cta",
+      "start": 88.885,
+      "end": 88.965
+    },
+    {
+      "text": "interview?",
+      "key": false,
+      "scene": "cta",
+      "start": 88.965,
+      "end": 89.225
+    },
+    {
+      "text": "Comment",
+      "key": true,
+      "scene": "cta",
+      "start": 89.854,
+      "end": 90.025
+    },
+    {
+      "text": "below,",
+      "key": false,
+      "scene": "cta",
+      "start": 90.025,
+      "end": 90.345
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "cta",
+      "start": 90.345,
+      "end": 90.805
+    },
+    {
+      "text": "follow",
+      "key": true,
+      "scene": "cta",
+      "start": 90.805,
+      "end": 91.105
+    },
+    {
+      "text": "for",
+      "key": false,
+      "scene": "cta",
+      "start": 91.105,
+      "end": 91.305
+    },
+    {
+      "text": "more.",
+      "key": false,
+      "scene": "cta",
+      "start": 91.305,
+      "end": 91.465
+    }
+  ]
+}

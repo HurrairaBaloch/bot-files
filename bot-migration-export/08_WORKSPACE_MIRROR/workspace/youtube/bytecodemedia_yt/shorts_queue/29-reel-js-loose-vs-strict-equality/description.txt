@@ -1,0 +1,11 @@
+JavaScript == vs ===: why does '0' == 0 print true, but '0' === 0 print false? (Interview Question #6)
+== converts the string to a number before it compares, so even '' == 0 is true. === checks type and value with no conversion, so use === by default.
+Code from the video (Node.js): console.log('0' == 0); console.log('' == 0); console.log('0' === 0); → true, true, false
+
+Follow ByteCode Media:
+Instagram: https://www.instagram.com/bytecodemedia/
+Facebook: https://www.facebook.com/profile.php?id=61594163806336
+
+#shorts #coding #programming #developer #softwareengineer #tech
+
+One word in the comments: double or triple?

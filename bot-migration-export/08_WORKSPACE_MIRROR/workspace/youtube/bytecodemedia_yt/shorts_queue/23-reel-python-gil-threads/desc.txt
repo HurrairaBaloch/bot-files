@@ -1,0 +1,5 @@
+Python interview questions: why don't 4 Python threads speed up a CPU-bound job? The GIL explained.
+The global interpreter lock (GIL) in CPython lets only one thread run Python bytecode at a time, so threads take turns on one core. The right answer: use multiprocessing (a process pool) for CPU work, since each process gets its own interpreter and GIL. Threads are still fine for waiting work like network calls.
+Processes for CPU work, threads for waiting work. How would you answer this one in an interview?
+
+#shorts #coding #programming #developer #softwareengineer #tech

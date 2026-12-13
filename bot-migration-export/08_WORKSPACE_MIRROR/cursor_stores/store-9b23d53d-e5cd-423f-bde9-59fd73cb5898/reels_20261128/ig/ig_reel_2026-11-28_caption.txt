@@ -1,0 +1,14 @@
+Interviewer asked: how do 2,000 packets cross the internet with no map? 🌐
+
+Packet routing in 4 steps:
+• Label: each packet gets a to + from IP address
+• Hop: each router knows only the next hop
+• Roads: packets can take different roads, and go around a broken one
+• Number: TCP puts them back in order and resends lost ones
+3 MB photo ÷ ~1,500 bytes ≈ 2,000 packets.
+
+Edge case: what if a packet loops between routers forever? Comment how you'd fix it 👇
+
+Could you explain packet routing in an interview? Follow for more.
+
+#networking #howitworks #computerscience #programming #coding #softwareengineering #interviewprep #techexplained #developer #bytecodemedia

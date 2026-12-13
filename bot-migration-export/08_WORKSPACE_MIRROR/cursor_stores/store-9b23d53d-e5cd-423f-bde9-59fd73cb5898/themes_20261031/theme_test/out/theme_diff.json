@@ -1,0 +1,41 @@
+{
+ "pass": true,
+ "me": {
+  "dir": "../scratch/theme_test",
+  "id": "security-navy",
+  "bg": "#0B1530",
+  "bg_sampled": "#0A122E",
+  "accent": "#38E1C6",
+  "accent2": "#5B8CFF"
+ },
+ "compared": [
+  {
+   "when": "2026-11-01 ig_10:00",
+   "other": "reels/remotion-senior-code-rules",
+   "other_id": null,
+   "bg_dE": 93.2,
+   "min_accent_dE": 21.8,
+   "same_day": false,
+   "issues": []
+  },
+  {
+   "when": "2026-11-01 fb_10:30",
+   "other": "reels/remotion-vpn-how-it-works",
+   "other_id": null,
+   "bg_dE": 89.5,
+   "min_accent_dE": 29.4,
+   "same_day": false,
+   "issues": []
+  },
+  {
+   "when": "2026-10-31 ig_10:00",
+   "other": "reels/remotion-cs-concepts-map",
+   "other_id": null,
+   "bg_dE": 90.3,
+   "min_accent_dE": 51.6,
+   "same_day": false,
+   "issues": []
+  }
+ ],
+ "info": "differs from 3 Reels (dE>=20.0)"
+}

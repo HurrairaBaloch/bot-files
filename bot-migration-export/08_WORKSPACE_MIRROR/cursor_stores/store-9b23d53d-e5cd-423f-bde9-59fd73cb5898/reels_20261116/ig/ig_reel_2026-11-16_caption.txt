@@ -1,0 +1,13 @@
+Why does a server that's fast 99% of the time make most pages slow? 🐢
+
+Tail latency is the slow 1 request in 100:
+• A page calling 100 servers waits for the slowest
+• Only 37% of pages get all 100 fast
+• So 63% wait a full second
+The fix: hedged requests. If a reply is late, send a copy and take the first answer.
+
+In Google's Bigtable test, that cut the slowest reads from 1,800 ms to 74 ms.
+
+Where would you hedge? Comment below 👇
+
+#taillatency #systemdesign #distributedsystems #softwareengineering #backend #performance #programming #coding #developer #bytecodemedia

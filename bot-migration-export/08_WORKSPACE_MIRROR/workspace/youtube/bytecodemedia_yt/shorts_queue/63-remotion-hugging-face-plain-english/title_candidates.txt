@@ -1,0 +1,4 @@
+90 | Hugging Face Explained: Stop Training AI Models From Scratch | brand keyword first, contrarian promise matches the struck-out hook card
+87 | Need an AI Model? Don't Train One From Scratch | curiosity straight from the spoken hook, no brand keyword
+84 | What Is Hugging Face? Explained in Plain English | plain-English format keyword, flatter
+80 | Use Any AI Model in 3 Lines of Python (Hugging Face) | code promise, but the on-screen code is 8 lines

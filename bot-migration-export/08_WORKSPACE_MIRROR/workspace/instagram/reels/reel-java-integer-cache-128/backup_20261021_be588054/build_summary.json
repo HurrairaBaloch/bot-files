@@ -1,0 +1,244 @@
+{
+  "builder": "build_reel_v4",
+  "style": "quiz",
+  "platform": "instagram",
+  "title": "Why 127 == 127 but 128 != 128 in Java (Interview Question #21)",
+  "format": "versus",
+  "variant": "redteal",
+  "voice": {
+    "engine": "kokoro-onnx (Kokoro-82M v1.0)",
+    "voice": "af_heart",
+    "speed": 0.82
+  },
+  "music": "quiz_pizzicato_96bpm",
+  "sfx_set": "gameshow",
+  "cover_style": "versus_redteal",
+  "font_pair": "poppins_battle",
+  "duration": 54.6,
+  "timeline": {
+    "voice_end": 54.09,
+    "total": 54.49,
+    "first_word": 0.0
+  },
+  "segments": [
+    {
+      "id": "hook",
+      "start": 0.0,
+      "end": 5.58,
+      "voice_s": 5.48
+    },
+    {
+      "id": "demo",
+      "start": 5.58,
+      "end": 11.15,
+      "voice_s": 5.02
+    },
+    {
+      "id": "analogy",
+      "start": 11.15,
+      "end": 20.42,
+      "voice_s": 8.72
+    },
+    {
+      "id": "how1",
+      "start": 20.42,
+      "end": 26.71,
+      "voice_s": 5.74
+    },
+    {
+      "id": "how2",
+      "start": 26.71,
+      "end": 35.1,
+      "voice_s": 7.84
+    },
+    {
+      "id": "fix",
+      "start": 35.1,
+      "end": 41.04,
+      "voice_s": 5.39
+    },
+    {
+      "id": "summary",
+      "start": 41.04,
+      "end": 45.84,
+      "voice_s": 4.25
+    },
+    {
+      "id": "cta",
+      "start": 45.84,
+      "end": 50.89,
+      "voice_s": 4.5
+    },
+    {
+      "id": "loop",
+      "start": 50.89,
+      "end": 54.09,
+      "voice_s": 2.7
+    }
+  ],
+  "planned_worst_beat_gap": 2.719999999999999,
+  "hashtags": [
+    "#programming",
+    "#coder",
+    "#softwaredeveloper",
+    "#learntocode",
+    "#100daysofcode"
+  ],
+  "pacing_pass": true,
+  "sync_pass": true,
+  "safe_zone_pass": true,
+  "mean_luma_qa_frames": {
+    "00_hook_a_start": 126.5,
+    "00_hook_b_mid": 126.6,
+    "00_hook_c_end": 126.7,
+    "01_demo_a_start": 139.1,
+    "01_demo_b_mid": 129.6,
+    "01_demo_c_end": 127.3,
+    "02_analogy_a_start": 126.6,
+    "02_analogy_b_mid": 138.6,
+    "02_analogy_c_end": 149.8,
+    "03_how1_a_start": 129.5,
+    "03_how1_b_mid": 133.7,
+    "03_how1_c_end": 136.9,
+    "04_how2_a_start": 125.9,
+    "04_how2_b_mid": 128.2,
+    "04_how2_c_end": 132.3,
+    "05_fix_a_start": 132.8,
+    "05_fix_b_mid": 125.8,
+    "05_fix_c_end": 125.8,
+    "06_summary_a_start": 128.3,
+    "06_summary_b_mid": 122.3,
+    "06_summary_c_end": 117.7,
+    "07_cta_a_start": 127.7,
+    "07_cta_b_mid": 126.4,
+    "07_cta_c_end": 126.2,
+    "08_loop_a_start": 125.6,
+    "08_loop_b_mid": 125.9,
+    "08_loop_c_end": 126.3,
+    "contact_sheet": 112.7,
+    "frame0": 126.4,
+    "zz_last_frame": 126.4
+  },
+  "contact_sheet_frames": [
+    "frame0",
+    "00_hook_c_end",
+    "01_demo_c_end",
+    "02_analogy_c_end",
+    "03_how1_c_end",
+    "04_how2_c_end",
+    "05_fix_c_end",
+    "06_summary_c_end",
+    "07_cta_c_end"
+  ],
+  "first_frame": {
+    "text": "Java: 128 == 128 prints false",
+    "text_raw": "Java: 128 == 128\nprints false",
+    "kicker": "Interview Question #21",
+    "sub": "but 127 == 127 is true",
+    "sub_at": "tests",
+    "text_at": null,
+    "kind": "big",
+    "no_fade": true,
+    "dense_terminal": false
+  },
+  "checks": {
+    "duration_s": 54.6,
+    "duration_ok": true,
+    "video": {
+      "codec_name": "h264",
+      "width": 1080,
+      "height": 1920,
+      "r_frame_rate": "30/1"
+    },
+    "audio": [
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "spec_ok": true,
+    "safe_zone": "PASS",
+    "cover_ok": true,
+    "cover_check": {
+      "result": "PASS",
+      "violations": [],
+      "title_width_frac": 0.798,
+      "rule": "text inside 4:5 crop (y 345..1575, x 70..1010), title >= 50% of the width",
+      "text_top": 821,
+      "text_bottom": 1541,
+      "crop_4x5": [
+        285,
+        1635
+      ],
+      "crop_3x4": [
+        240,
+        1680
+      ],
+      "margin": 60
+    },
+    "voice": {
+      "engine": "kokoro-onnx (Kokoro-82M v1.0)",
+      "voice": "af_heart",
+      "speed": 0.82
+    },
+    "voice_ok": true,
+    "hook_visible_by_1s": true,
+    "hook_texts": [
+      "Java: 128 == 128",
+      "prints false"
+    ],
+    "sync": "PASS",
+    "sync_max_abs_offset_s": 0.053,
+    "captions": true,
+    "code_checks": "PASS",
+    "legacy_pacing_check": "PASS",
+    "hashtags": [
+      "#programming",
+      "#coder",
+      "#softwaredeveloper",
+      "#learntocode",
+      "#100daysofcode"
+    ],
+    "viral": {
+      "ok": true,
+      "fails": [],
+      "warns": [
+        "cover shares caption words ['JAVA', '128', '128', 'FALSE']"
+      ],
+      "hook_score": {
+        "score": 62,
+        "band": "WORKABLE",
+        "parts": {
+          "specificity": 74,
+          "address": 76,
+          "stakes": 48,
+          "curiosity": 59,
+          "brevity": 100
+        }
+      },
+      "hook_words": 11,
+      "cover_words": 4
+    },
+    "viral_ok": true,
+    "first_frame": {
+      "text": "Java: 128 == 128 prints false",
+      "text_raw": "Java: 128 == 128\nprints false",
+      "kicker": "Interview Question #21",
+      "sub": "but 127 == 127 is true",
+      "sub_at": "tests",
+      "text_at": null,
+      "kind": "big",
+      "no_fade": true,
+      "dense_terminal": false,
+      "fails": [],
+      "warns": [],
+      "ok": true
+    },
+    "first_frame_ok": true
+  },
+  "qa_pass": true,
+  "sample_only": false,
+  "slot": "2026-10-21 10:00 PKT ig_10:00 \u2014 INSTAGRAM ONLY (prebuilt, not published)",
+  "build_seconds": 24.9
+}

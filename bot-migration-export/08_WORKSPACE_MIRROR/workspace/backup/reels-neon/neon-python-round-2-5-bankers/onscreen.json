@@ -1,0 +1,3 @@
+{"frame0":["PY","PYTHON","python3",">>> round(2.5)","2","round(2.5) is NOT 3"],"frame0_broken_output":">>> round(2.5) -> 2 (expected 3)",
+ "payoff":{"t":1.7,"text":"EXPECTED 3 turns red, 'got 2 ?!'"},
+ "all":["EXPECTED 3","got 2 ?!","NOT A BUG","A fair TIE break","A runner","B runner","TIE","ALWAYS A = UNFAIR","PYTHON: FAIR TIE","Ties go to EVEN","2.5","HALFWAY?","2 even","3 odd","3.5","4","4.5 = 4","NEAREST EVEN WINS","Banker's ROUNDING","0.5 1.5 2.5 3.5","0 2 2 4","ERRORS CANCEL","SUM 8 = 8","SUM 10 != 8","The FIX","fix.py","from decimal import *","Decimal('2.5').quantize(","Decimal('1'),","rounding=ROUND_HALF_UP)","# 3","team chat","round(2.5) gave 2??","Use ROUND_HALF_UP","REMEMBER this","TIES GO TO EVEN","SUMS STAY FAIR","DECIMAL = HALF UP"]}

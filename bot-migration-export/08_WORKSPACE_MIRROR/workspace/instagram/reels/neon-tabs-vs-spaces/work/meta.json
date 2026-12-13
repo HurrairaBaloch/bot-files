@@ -1,0 +1,28 @@
+{
+ "slot": "2026-10-26 10:30 PKT fb_10:30 (Facebook only)",
+ "title": "Tabs vs spaces: why one tab crashes Python (TabError)",
+ "hooks": "5 scored hook variants (score /100: problem-first, concrete output at 0s, <=10 words, curiosity, beginner-relatable for FB)\n1. [specific problem callout] \"One tab crashed this Python script.\" + frame0 terminal python3 total.py -> TabError: inconsistent use of tabs and spaces in indentation \u2014 89  <- PICKED (6 words)\n2. [curiosity gap] \"Tabs and spaces look the same. Python disagrees.\" \u2014 81\n3. [negative contrast] \"Your code is fine. Your indentation isn't.\" \u2014 74 (vaguer)\n4. [debate] \"Tabs or spaces? Python already picked a side.\" \u2014 72 (no broken output spoken)\n5. [outcome preview] \"Fix TabError in one editor command.\" \u2014 60 (tutorial framing)\n",
+ "code": [
+  [
+   "sandbox/demo.sh",
+   "code_demo.sh"
+  ],
+  [
+   "sandbox/total.py",
+   "total.py"
+  ],
+  [
+   "sandbox/main.go",
+   "main.go"
+  ],
+  [
+   "sandbox/run_output.txt",
+   "code_run_output.txt"
+  ],
+  [
+   "sources.txt",
+   "sources.txt"
+  ]
+ ],
+ "notes": "Type: X vs Y comparison (beginner, broad FB). neon_motion v3; pink(tabs)/lime(spaces)/cyan palette, electro_drive_124bpm music (prev FB synth_pulse, held Python reel marimba). Opener = crashed Python terminal + TAB vs 4 SPACES tiles at frame 0. 11 scenes, 49.5s, longest 5.49s. 'Type 1 or 2' vote scene 22.2-26.0s (45-53%) + end CTA + caption question. Code PASS Python 3.13.5: total.py (tab on line 3) -> TabError: inconsistent use of tabs and spaces in indentation; after expand -t 4 -> 6. go1.27.3 gofmt converts 4-space indent to tab (^I). Facts: PEP 8 '4 spaces per indentation level', 'Spaces are the preferred indentation method', tabs only for consistency with tab-indented code, 'Python disallows mixing tabs and spaces'; gofmt docs 'uses tabs for indentation and blanks for alignment'. YT https://youtu.be/EqL0rSYmgjo (oEmbed author ByteCode Media; closest editor/tools match, no indentation long video exists; differs from today's IG link and previous FB t_uXaF6orNk)."
+}

@@ -1,0 +1,10 @@
+Part 2 plugged tools in — but how does the agent actually CALL them?
+Building a simple agent with tool-calling — here's what it actually is.
+You'll see the loop: model requests a tool, your code runs it, model continues.
+Tool-calling means the model returns a structured request — tool name plus arguments — not just text.
+Here's how: user goal in. LLM decides. Emits a tool call.
+Your code runs the tool. Result goes back into the messages.
+Then the LLM answers — or calls again. That loop is the agent.
+Example: get_weather with a city. Function runs. Result returns. Final answer.
+Remember: the agent is the loop around the model and tools — not magic.
+Follow Bytecodemedia for Agentic Part 4.

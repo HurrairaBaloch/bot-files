@@ -1,0 +1,51 @@
+{
+  "slug": "reel-java-integer-cache-128",
+  "source_path": "/workspace/instagram/reels/reel-java-integer-cache-128/out",
+  "title": "Java Integer Cache: Why 128 == 128 Is False",
+  "alt_titles": [
+    "Java == vs equals: Why 127 Is True but 128 Is False",
+    "Integer Caching in Java: 128 == 128 Prints False (Interview Q)"
+  ],
+  "spoken_keyword_check": "'Java' + '128' on screen from frame 0; 'Java' spoken at ~0.3s",
+  "description": "Java interview question #21: why does 127 == 127 print true but 128 == 128 print false?\nInteger is an object, so == asks \"same object?\", not \"same value?\". Java's Integer cache (Integer.valueOf) reuses objects from -128 to 127, so two 127s point to the same object. 128 is outside the default cache, so autoboxing makes two new objects and == returns false. Fix: compare values with .equals().\nCode from the video (Java 17): Integer c = 128, d = 128; c == d prints false, c.equals(d) prints true.\n\nFull video: JWT vs Session, why logout still returns 200 OK: https://youtu.be/j757KujtgXM\n\nFollow ByteCode Media:\nInstagram: https://www.instagram.com/bytecodemedia/\nFacebook: https://www.facebook.com/profile.php?id=61594163806336\nSubscribe: https://www.youtube.com/@bytecodemedia?sub_confirmation=1\n\n#shorts #coding #programming #developer #softwareengineer #tech\n\nOne word in the comments: EQUALS or ==?\n",
+  "pinned_comment": "One word in the comments: EQUALS or ==?",
+  "series_number": 21,
+  "tags": [
+    "java integer cache",
+    "integer caching in java",
+    "java 128 == 128",
+    "java == vs equals",
+    "java integer comparison",
+    "java autoboxing and unboxing",
+    "java autoboxing",
+    "java interview questions",
+    "java interview questions and answers",
+    "java interview questions and answers for freshers",
+    "learn java",
+    "java tutorial",
+    "coding interview",
+    "programming",
+    "software engineer"
+  ],
+  "playlist": "Interview Questions",
+  "related_video": "j757KujtgXM",
+  "made_for_kids": false,
+  "category": "Science & Technology",
+  "language": "English",
+  "duration_s": 54.6,
+  "resolution": "1080x1920",
+  "aspect_ratio": "9:16",
+  "has_audio": true,
+  "sha256": "ea0549571ec8ec9aab70d31745dfc8a677b93998ecd56857d714c9eba0627861",
+  "thumbnail": "cover.png",
+  "problems": [],
+  "blocked": false,
+  "warnings": [
+    "length 54.6s > 45s: low priority (target 20-35s)"
+  ],
+  "draft_source": "ByteCode YouTube SEO pack 2026-10-21 14:20 (awaiting tech expert APPROVE)",
+  "staged_at": "2026-10-21T14:20:00",
+  "hashtags": "#shorts #coding #programming #developer #softwareengineer #tech",
+  "length_priority": "low (>45s; target 20-35s)",
+  "planned_publish": "2026-10-22 10:00 PKT (after #38)"
+}

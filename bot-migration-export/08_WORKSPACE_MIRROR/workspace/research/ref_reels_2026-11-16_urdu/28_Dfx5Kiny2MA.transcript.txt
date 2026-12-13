@@ -1,0 +1,2 @@
+lang=hi (rerun, condition_on_previous_text=False)
+[  0.00- 30.00]  मैं इक लोड को चेरील्स दिखाएं? अब वो मेरी स्टायल मेडिट करता है

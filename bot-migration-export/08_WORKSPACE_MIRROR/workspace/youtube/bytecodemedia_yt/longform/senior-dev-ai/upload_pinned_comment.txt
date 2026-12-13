@@ -1,0 +1,1 @@
+Quick check: the AI draft used start = page * size. What's the one-line fix so page 1 starts at id 1? (Answer at 00:32.) And which of the 7 rules do you break most? Reply with the number.

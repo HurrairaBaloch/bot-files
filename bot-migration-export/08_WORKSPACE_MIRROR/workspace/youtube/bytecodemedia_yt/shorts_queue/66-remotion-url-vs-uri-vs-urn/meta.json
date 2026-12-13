@@ -1,0 +1,31 @@
+{
+  "slug": "remotion-url-vs-uri-vs-urn",
+  "n": 66,
+  "source_path": "/workspace/instagram/reels/remotion-url-vs-uri-vs-urn/out",
+  "source_published": "IG 2026-11-04 10:00 PKT (ig_10:00), https://www.instagram.com/bytecodemedia/reel/DfTp9PzBdO6/",
+  "title": "URL vs URI vs URN: Most Devs Get This Wrong",
+  "playlist": "System Design & Backend, Explained",
+  "related_video": "EQ4_VQ7Ktyc",
+  "related_video_title": "What Happens When You Type a URL? Finally Makes Sense",
+  "made_for_kids": false,
+  "altered_content": "No",
+  "category": "Science & Technology",
+  "language": "English",
+  "resolution": "1080x1920",
+  "fps": 60,
+  "duration_s": 49.5,
+  "sha256": "e0c225d9b4151c191143cdb7c081a8f2c76f5ba0c8f85619f4ca61a0fab7e4f5",
+  "approved_reel": {
+    "verdict": "APPROVE",
+    "score": 88,
+    "slot": "ig_10:00 2026-11-04"
+  },
+  "thumbnail": "cover.png",
+  "hashtags": "#shorts #coding #programming #developer #softwareengineer #tech",
+  "comment_question": "URL or URI? Comment one word.",
+  "planned_publish": "2026-11-05 15:00 PKT",
+  "studio_dialog_time": "picker (GMT+0500) Local Time, 15:00; read zone label before saving",
+  "status": "NOT UPLOADED",
+  "yt_metadata_review": "PENDING (tech expert)",
+  "theme": "web-coral (light coral bg #FFE9E4, accents #E11D48 / #0F766E)"
+}

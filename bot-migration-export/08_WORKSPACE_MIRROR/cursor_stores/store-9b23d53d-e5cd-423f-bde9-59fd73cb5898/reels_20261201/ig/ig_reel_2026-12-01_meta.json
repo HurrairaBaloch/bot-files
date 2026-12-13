@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-01",
+  "platform": "instagram",
+  "slot": "IG daily Reel, 9:45-10:30 PKT window (built after the window after a topic change from Git to database indexes)",
+  "youtube_short_repost": false,
+  "youtube_note": "Not handed to ByteCode YouTube (Nov 28 rule: no same-day Short repost of the IG Reel). Instagram only, no Facebook.",
+  "language": "en",
+  "topic": "how-a-database-index-works",
+  "title": "How a database index works",
+  "topic_pick_note": "Waqas changed today's topic at 10:12 PKT from Git to 'How a database index works'. Git prebuild work was dropped and not used in the outputs. English only.",
+  "theme": "cyan",
+  "accent": "#5EE7FF",
+  "theme_note": "Must not be mint #3DFFA2 (Nov 30), orange #FF7A1A (Nov 29) or purple #B07CFF (Nov 28). Cyan #5EE7FF was last used Nov 26, and was an allowed example (cyan, lime or pink). brand.ts / themes / outro untouched.",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "tts": "edge-tts 7.3.1 (venv /workspace/video_project/.venv)",
+  "devices": [
+    "StampSlam",
+    "InterviewSayThis"
+  ],
+  "device_notes": "StampSlam 'FOUND \u2713' slams on the payoff word 'row' at the end of step 4. InterviewSayThis = 4-step 'say this in the interview' recap. Remaining-keys counter and B-tree pages are custom visuals, not a third named device.",
+  "kit_used": [
+    "ReelShell",
+    "HookStage-style hook (two-line title so 'How a database index works' fits)",
+    "AnalogyCard(preset=phonebook)",
+    "Camera",
+    "SaveForInterview",
+    "CliffhangerCard",
+    "Headline",
+    "CtaScene",
+    "PushIn"
+  ],
+  "number_hook": {
+    "on_screen": "27 STEPS TO FIND 1 ROW \u00b7 in 100 million",
+    "spoken": "Interviewer asked how to find one row in 100 million, in 27 steps.",
+    "fact": "Binary search finds one item in a sorted list of n items in at most ceil(log2(n)) comparisons. log2(100,000,000) \u2248 26.575, so about 27 steps. 100 million is an example table size, not a claim about a named company.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Binary_search_algorithm",
+      "https://en.wikipedia.org/wiki/Database_index"
+    ]
+  },
+  "nov27_upgrades_applied": [
+    "1 hook: 'Interviewer asked how to find one row in 100 million, in 27 steps.' Voice starts at 0.00 s (lead silence cut 0.568 s by 05_scripts/_db_index_fix.py; first 0.2 s RMS of the cut VO = -15.3 dB; silencedetect -40 dB finds no silence in the first 6 s of the final mp4). Indirect question, so no pause after 'asked' ('asked' 0.48-0.72 s, 'how' 0.72 s). Payoff '100' at 1.88 s, 'million' 2.28-2.62 s (inside ~2 s); '27 steps' 3.04-3.48 s. Hook audio ends 4.008 s, hold ends 4.208 s (frame 126). Two-line title + number card 27 / STEPS TO FIND 1 ROW / in 100 million on frame 0; sorted-keys row already shrinking halves; light sweep on the number card; glow flash when '27' is spoken.",
+    "2 analogy: AnalogyCard preset phonebook at the start of step 1: 'Open a book's index, then jump to the page' \u2248 'A database index does the same for rows', plus a read-every-page vs index-jump board.",
+    "3 sound: 54 sfx() cues (17 pop, 8 whoosh, 4 click, 10 chime, 7 tick, 8 buzz) on visual changes + ReelShell scene whooshes; ReelShell looped ducked bed (MUSIC constants unchanged, 0.13 under voice / 0.19 in gaps).",
+    "4 captions: ReelShell KeywordCaptions (1-3 words, pop in as spoken, unspoken hidden, *keywords* + numbers in cyan with glow). '100 million' and '27 steps' stay inside one hook chunk (comma split). Problem-scene 'hold,' was patched in data.json so '100 million rows' also stay in one chunk.",
+    "5 flow: problem->puzzle on one Camera board; steps 1-4 + catch on ONE tall Camera board (900 px pans + small zoom nudges, ROW spacing matches the wifi Reel so boards do not leak into the next step). warnMotionGaps(60f) reports 0 gaps for DbIndex.",
+    "6 INTERVIEW PREP badge (ReelShell default, top-bar row, left half) + 'Save this for your next interview' scene right before the recap.",
+    "7 ending: CliffhangerCard edge case 'What if you search a column that has no index? Comment how you'd fix it' + a SELECT ... email query with no index, then the unchanged CtaScene ('Could you explain a database index?').",
+    "8 dark cyan theme (#050B10 bg, #5EE7FF glow accent; red/amber only for errors, always on dark plates)."
+  ],
+  "nits_handled": {
+    "hook_under_4s": "hook scene 0-4.208 s; hold ends 0.2 s after the hook audio (silencedetect). Slightly over 4 s ('about 4 s') because of a short comma pause before 'in 27 steps'.",
+    "payoff_within_3s": "payoff number '100 million' spoken 1.88-2.62 s (100 inside 2 s); '27' at 3.04 s; 27 and 'in 100 million' are on screen from frame 0.",
+    "captions": "chunks 1-3 words, lone-word phrases glued where the chunker allows; unspoken words hidden; number+unit kept in one chunk for '100 million' and '27 steps'.",
+    "badges": "QuickFade 3-frame dips; kickers THE PROBLEM, THE PUZZLE, STEP 1-4, THE CATCH, YOUR TURN (none repeat the HOW IT WORKS pill). INTERVIEW PREP stays in the left half of the top bar.",
+    "early_cards": "ghost cards from scene start in every step; analogy card in at step-1 start; 100,000,000 shown from the start of step 3 (first real value, never 0 or a dash); save text 8 f before 'save'; recap rows 1-4 in within ~0.2-0.5 s of the recap start (Sequence -14 f); CliffhangerCard at edge-scene frame 0; CTA 20 f ahead.",
+    "recap_full_brightness": "all 4 recap rows at full brightness from early in the recap, held for the rest of the recap (~8 s).",
+    "counters": "table-scan CHECKED starts at 8,240,000 (a real mid-scan value, never 0). Step 3 remaining-keys starts at 100,000,000. Step counter starts at 1 on the first cut.",
+    "red_text": "every red/amber label sits on a rgba(0,0,0,0.78) plate",
+    "LevelMetric": "not used",
+    "caption_words": "IG caption 86 words + 10 hashtags (under ~90).",
+    "recap_count": "spoken 'Four steps' = 4 recap rows = STEP 1-4 kickers = 4 puzzle tiles (BOOK INDEX, CUT IN HALF, POINT TO ROW, B-TREE PAGES) = 4 recap dots",
+    "orders_match": "recap order book's index / sorted & cut in half / points to the row / B-tree = steps 1-4 on screen and in the IG caption.",
+    "named_companies": "none",
+    "cover_matches_video": "cover: INTERVIEWER ASKED: / How a database / index works / 27 / STEPS TO FIND 1 ROW / in 100 million = hook frame wording",
+    "git_accuracy_nits": "n/a \u2014 Git topic was dropped. Database-index accuracy: SHA-1/Git claims are absent. Binary search 27 steps and B-tree 'often 3 or 4 page reads' are phrased carefully and sourced.",
+    "known_issues": "A ~20-frame Camera pan can briefly show the edge of the previous step (same pattern as the wifi Reel). Hook hold is 4.21 s rather than under 4.0 s. Caption '100' / 'in 27' can appear a few frames before the unit word is spoken, but they share a chunk so the unit is reserved and then pops in."
+  },
+  "duration_s": 95.9,
+  "frames": 2876,
+  "word_count_script": 306,
+  "length_note": "Same depth as the wifi (97.3 s) and cookies (95.9 s) Reels incl. save + edge beats; nothing trimmed.",
+  "facts": {
+    "binary_search_27": "Wikipedia Binary search algorithm: the number of comparisons is at most ceil(log2(n)). log2(100,000,000) \u2248 26.575424, so about 27 steps. 100 million is an illustrative table size.",
+    "book_index": "A book's index vs reading every page is the standard teaching analogy for a database index (Wikipedia: Database index describes an index as a structure that lets you look up rows without scanning the whole table).",
+    "sorted_keys": "A common index (and binary search) keeps keys in sorted order and discards half the remaining range at each comparison.",
+    "pointer_to_row": "Leaf entries point at the matching table row (or, in an index-organized / covering index, may hold the row). Spoken simply: each key 'points to a real row in the table'. On-screen keys (10, 20, \u2026 70) and 'ROW 70 \u00b7 users' are made-up examples.",
+    "btree_page_reads": "Wikipedia B-tree / B+ tree / Database index: database indexes are commonly B-trees or B+ trees; each node (page) holds many keys, so the tree is short. With a typical high fanout, 100 million keys often sit behind about 3 or 4 page reads. Spoken as 'often a B-tree' and 'often 3 or 4 page reads' \u2014 not an exact height for every engine. The on-screen 4-level path is a simplified illustration.",
+    "edge_answer_not_spoken": "If you search a column with no index, the database may have to scan the table; add an index on that column (or a composite index that starts with it). (Wikipedia: Database index; Full table scan).",
+    "example_values": "Table name USERS, key 70, email predicate, and all numeric ids on screen are illustrative."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Binary_search_algorithm",
+    "https://en.wikipedia.org/wiki/Database_index",
+    "https://en.wikipedia.org/wiki/B-tree",
+    "https://en.wikipedia.org/wiki/B%2B_tree",
+    "https://en.wikipedia.org/wiki/Full_table_scan"
+  ],
+  "sources_checked": "All 5 returned HTTP 200 with no redirect from the box on 2026-12-01 PKT. No named-company claims in the script.",
+  "composition": "DbIndex",
+  "cover_composition": "DbIndexCover",
+  "script": "/workspace/video_project/ai-yotube/05_scripts/db-index.script.json",
+  "timing_fix": "/workspace/video_project/ai-yotube/05_scripts/_db_index_fix.py",
+  "scene_source": "/workspace/video_project/ai-yotube/04_projects/remotion-studio/src/videos/db-index/",
+  "contact_sheet": "/workspace/video_project/out/ig_contact_sheet_2026-12-01.png",
+  "cover": "/workspace/video_project/out/ig_reel_2026-12-01_cover.png",
+  "caption": "/workspace/video_project/out/ig_reel_2026-12-01_caption.txt",
+  "built_at": "2026-12-01 PKT",
+  "status": "awaiting tech expert review (not posted, no APPROVE.json)",
+  "sha256": "fa8f630dfb0cce999ee2ac2cf9735da9029210781d7f093f72c0a983bea2d2d0",
+  "loudness": {
+    "integrated_lufs": -14.0,
+    "true_peak_dbtp": -1.8,
+    "finalize": "finalize_video.py --tp=-2.0, check_loudness.py PASS"
+  }
+}

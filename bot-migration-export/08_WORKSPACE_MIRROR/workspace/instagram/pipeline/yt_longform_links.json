@@ -1,0 +1,127 @@
+{
+ "updated": "2026-10-16T12:55:00+05:00",
+ "source": "/workspace/youtube/bytecodemedia_yt/longform/",
+ "note": "URLs collected from longform seo/upload metadata and cross-links. jev-ai has no published youtu.be/watch URL in tree, so omitted.",
+ "videos": [
+  {
+   "id": "NS1a8GLcyao",
+   "slug": "ai-agent-bugs",
+   "title": "5 Bugs AI Coding Agents Ship to Production",
+   "url": "https://youtu.be/NS1a8GLcyao",
+   "keywords": [
+    "ai coding agents",
+    "ai generated code bugs",
+    "ai code review",
+    "claude code",
+    "cursor",
+    "github copilot",
+    "slopsquatting",
+    "idor",
+    "n+1",
+    "secrets",
+    "agent bugs",
+    "llm code"
+   ]
+  },
+  {
+   "id": "t_uXaF6orNk",
+   "slug": "senior-dev-ai",
+   "title": "How Senior Developers Use AI in 2026: 7 Rules",
+   "url": "https://youtu.be/t_uXaF6orNk",
+   "keywords": [
+    "senior developers",
+    "ai coding best practices",
+    "how to use ai",
+    "prompt engineering",
+    "code review",
+    "pytest",
+    "python",
+    "llm security",
+    "owasp",
+    "ai assistant",
+    "developer ai"
+   ]
+  },
+  {
+   "id": "0YzZpwNnViw",
+   "slug": "system-design-mistakes",
+   "title": "5 System Design Mistakes That Fail Interviews",
+   "url": "https://youtu.be/0YzZpwNnViw",
+   "keywords": [
+    "system design",
+    "system design interview",
+    "cache stampede",
+    "read replicas",
+    "cache aside",
+    "message queue",
+    "idempotency",
+    "rate limiting",
+    "single point of failure",
+    "backend",
+    "distributed",
+    "scalability",
+    "load balancer",
+    "database"
+   ]
+  },
+  {
+   "id": "EQ4_VQ7Ktyc",
+   "slug": "what-happens-type-url",
+   "title": "What Happens When You Type a URL? (Interview Answer)",
+   "url": "https://youtu.be/EQ4_VQ7Ktyc",
+   "keywords": [
+    "what happens when you type a url",
+    "dns",
+    "tcp",
+    "tls",
+    "https",
+    "http",
+    "browser",
+    "web interview",
+    "rendering",
+    "cdn",
+    "handshake",
+    "url",
+    "network"
+   ]
+  },
+  {
+   "id": "EqL0rSYmgjo",
+   "slug": "claude-code-vs-cursor",
+   "title": "Claude Code vs Cursor: Which AI Coding Tool Wins?",
+   "url": "https://youtu.be/EqL0rSYmgjo",
+   "keywords": [
+    "claude code",
+    "cursor",
+    "claude code vs cursor",
+    "ai coding tools",
+    "cursor pricing",
+    "claude code pricing",
+    "ai editor",
+    "coding agent",
+    "anthropic"
+   ]
+  },
+  {
+   "id": "j757KujtgXM",
+   "slug": "jwt-vs-session",
+   "title": "JWT vs Session Authentication: Why Logout Still Returns 200 OK",
+   "url": "https://youtu.be/j757KujtgXM",
+   "keywords": [
+    "jwt",
+    "session",
+    "authentication",
+    "auth",
+    "login",
+    "logout",
+    "tokens",
+    "cookies",
+    "api keys",
+    "secrets",
+    "env",
+    "security"
+   ],
+   "verified": "oEmbed author ByteCode Media 2026-10-25"
+  }
+ ]
+}

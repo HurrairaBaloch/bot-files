@@ -1,0 +1,6 @@
+5 scored hook variants (score /100: problem-first, concrete output at 0s, <=10 words, curiosity, relatable)
+1. [specific problem callout] "A red X just stopped your code from going live." + frame0 CI run #42: build PASS, test FAIL, deploy SKIP, AssertionError: 20 != 10, DEPLOY BLOCKED — 88  <- PICKED (10 words)
+2. [curiosity gap] "Nobody pressed deploy. The code shipped anyway." — 82
+3. [outcome preview] "A robot tests every push before it ships." — 76
+4. [negative contrast] "Your code passed on your laptop. CI said no." — 74
+5. [definition] "CI/CD explained in 45 seconds." — 58 (title-only, no broken output)

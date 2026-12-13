@@ -1,0 +1,34 @@
+{
+ "duration_35_55": {
+  "pass": true,
+  "info": "50.0s"
+ },
+ "first_frame_check": {
+  "pass": true,
+  "info": "tech=['Linux'] broken_output='bash terminal: $ cd /settings -> bash: cd: /settings: No such file or directory (red, real GNU bash 5.2.37 output) + red tile NO /settings FOLDER + green tile settings live in /etc' lit=26.2% (manifest+pixels; no OCR on box)"
+ },
+ "tech_spelling": {
+  "pass": true,
+  "info": "clean"
+ },
+ "empty_frame_check": {
+  "pass": true,
+  "info": "samples=100 min_lit=2.91% empty_at=[]"
+ },
+ "early_payoff_6s": {
+  "pass": true,
+  "info": "payoff 'NO /settings FOLDER tile shakes red under the real bash error; 'settings live in /etc' visible from frame 0' at 1.5s"
+ },
+ "spoken_hook_problem_first": {
+  "pass": true,
+  "info": "first spoken sentence='Linux has no settings folder.' words=5 title_only=False (title goes on the tile; speak the broken result first, <=10 words)"
+ },
+ "viral_ok": {
+  "pass": true,
+  "info": "viral_checks.check_caption: clean (5 pool hashtags, 1 CTA, caps/hype ok)"
+ },
+ "qa_pass": {
+  "pass": true,
+  "info": "-14.7 LUFS, TP -1.6 dBFS, freezes>=2s=0, black>=0.5s=0"
+ }
+}

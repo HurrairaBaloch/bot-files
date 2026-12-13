@@ -1,0 +1,1 @@
+uuid vs auto increment, uuid, auto increment, uuid v7, uuid v4, primary key, database design, postgresql, sql, b-tree index, database indexing, distributed systems, backend development, system design, sql tutorial

@@ -1,0 +1,47 @@
+[
+ {
+  "id": "hook",
+  "text": "100 applications, zero replies. Your project is localhost-only.",
+  "tts": "A hundred applications, zero replies. Your project is localhost only."
+ },
+ {
+  "id": "tryit",
+  "text": "Open that link on another laptop: failed to connect. Nothing loads.",
+  "tts": "Open that link on another laptop. Failed to connect. Nothing loads."
+ },
+ {
+  "id": "analogy",
+  "text": "Hiring is a chef trial. They taste the dish, not your recipe list.",
+  "tts": "Hiring is a chef trial. They taste the dish, not your recipe list."
+ },
+ {
+  "id": "d12",
+  "text": "One, Git: clean commits. Two, SQL: write a JOIN from memory.",
+  "tts": "One, Git: clean commits. Two, S Q L: write a join, from memory."
+ },
+ {
+  "id": "d34",
+  "text": "Three, one cloud, not three. Four, debugging: find the exact line.",
+  "tts": "Three, one cloud, not three. Four, debugging: find the exact line."
+ },
+ {
+  "id": "d56",
+  "text": "Five, tests that catch your bug. Six, ship it with a live link.",
+  "tts": "Five, tests that catch your bug. Six, ship it, with a live link."
+ },
+ {
+  "id": "fix",
+  "text": "The fix: deploy once, check the link, put it first on your resume.",
+  "tts": "The fix: deploy once, check the link, and put it first on your resume."
+ },
+ {
+  "id": "recap",
+  "text": "Git and SQL. One cloud. Debug, test, then ship.",
+  "tts": "Git and S Q L. One cloud. Debug, test, then ship."
+ },
+ {
+  "id": "cta",
+  "text": "Verdict: one live project beats a hundred more applications.",
+  "tts": "My verdict? One live project beats a hundred more applications."
+ }
+]

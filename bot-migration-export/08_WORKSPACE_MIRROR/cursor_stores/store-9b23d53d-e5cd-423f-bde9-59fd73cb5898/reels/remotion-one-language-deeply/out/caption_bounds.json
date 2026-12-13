@@ -1,0 +1,10 @@
+{
+ "pass": true,
+ "top_min_y": 309,
+ "bottom_max_y": 1602,
+ "worst_bottom_t": 11.6,
+ "worst_top_t": 9.4,
+ "frames": 500,
+ "thr": 14,
+ "grab": "/workspace/instagram/reels/remotion-one-language-deeply/out/caption_box_grab.png"
+}

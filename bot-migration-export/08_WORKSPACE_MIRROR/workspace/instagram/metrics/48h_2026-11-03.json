@@ -1,0 +1,96 @@
+{
+  "reviewed_at": "2026-11-05 11:52 PKT",
+  "source": "FB: Meta Business Suite Insights > Content table only (matched by caption/date; reach retired Oct 31 so shown as --; no 15s/1-min columns; watch time inferred ms). IG: Reels grid tile view counts only. No Reel played or opened.",
+  "watch_time_unit": "table value inferred as ms (watch_time/views matches avg play column)",
+  "fb_median_views_oct26_nov2_n10": 43.5,
+  "fb_median_views_ref": 54.5,
+  "fb_median_3s_hold_ref": 0.18,
+  "ig_median_grid_views_last10_oct24_nov2": 129.5,
+  "reels": [
+    {
+      "platform": "facebook",
+      "slot": "fb_10:30",
+      "date": "2026-11-03",
+      "slug": "remotion-fastest-growing-tech-jobs",
+      "url": "https://www.facebook.com/reel/2896034364085003",
+      "sha256": "b02341f63c39483519b64422c98f280fb1ea5b9f05413f03a5c3d45ddfec326f",
+      "views": 207,
+      "reach": null,
+      "viewers": 189,
+      "views_3s": 23,
+      "hold_3s": 0.111,
+      "watch_time_ms": 470925,
+      "avg_watch_s": 2.28,
+      "avg_play_time_table_s": 2,
+      "views_15s": null,
+      "views_1min": null,
+      "completion": null,
+      "interactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "sends": null,
+      "follows": 0,
+      "vs_median_views": 4.76,
+      "crosspost_candidate": true,
+      "note": "4.76x FB median views but flat since ~25h (206\u2192207). 3s hold 11.1% (below 18% median), avg watch 2.3s. Had frame-0 question + MYTH stamp + payoff at 2.4s already; career/BLS listicle still loses early viewers. Cross-post candidate to IG (IG active); FB target still paused."
+    },
+    {
+      "platform": "instagram",
+      "slot": "ig_10:00",
+      "date": "2026-11-03",
+      "slug": "remotion-hugging-face-plain-english",
+      "url": "https://www.instagram.com/bytecodemedia/reel/DfRFJ8Ry1b-/",
+      "sha256": "4248c71a7ffa758c7b1487761b60eb948023b6f8b1d6981d837b671761824844",
+      "views": 107,
+      "completion": null,
+      "sends": null,
+      "saves": null,
+      "avg_watch_s": null,
+      "hold_3s": null,
+      "skip_rate": null,
+      "vs_median_views": 0.83,
+      "crosspost_candidate": false,
+      "note": "Grid count only; frozen at 107 since ~26h. Below IG median: 'X in plain English' tool explainer, not a concrete X-vs-Y with verdict on the cover."
+    }
+  ],
+  "context": {
+    "ig_DfOgYBuhy26_uuid_vs_autoinc_nov2_~48h+": 1314,
+    "ig_DfTp9PzBdO6_url_vs_uri_nov4_~26h": 187,
+    "ig_DfWOwECBVmj_port_nov5_~2h": 108,
+    "fb_2026-11-02_laptop_specs_~48h+": {
+      "views": 15,
+      "viewers": 11,
+      "views_3s": 4,
+      "hold_3s": 0.267,
+      "watch_time_ms": 95547,
+      "avg_watch_s": 6.37
+    },
+    "fb_2026-11-04_password_pwned_~25h": {
+      "views": 17,
+      "viewers": 12,
+      "views_3s": 3,
+      "hold_3s": 0.176,
+      "watch_time_ms": 73940,
+      "avg_watch_s": 4.35
+    },
+    "fb_2026-11-05_ai_engineer_~1h": {
+      "views": 6,
+      "viewers": 0,
+      "views_3s": 0,
+      "watch_time_ms": 4716,
+      "avg_watch_s": 0.79
+    },
+    "fb_2026-10-31_linux_repost": {
+      "views": 26,
+      "viewers": 24,
+      "views_3s": 6,
+      "hold_3s": 0.231,
+      "watch_time_ms": 127065,
+      "avg_watch_s": 4.89
+    }
+  },
+  "crosspost_health": "No cross-posts in the last 1\u20133 days (only Oct 31 Linux FB re-post remains in table at 26 views / ~0.60x of rolling median 43.5, still under the prior 0.5x-vs-54.5 pause). FB already paused until >= Nov 8. No new pause. Last 3 new FB at 48h: VPN 73 (>=), laptop 15 (<), tech jobs 207 (>=) \u2014 resume condition not met.",
+  "diagnosis": "FB: career/BLS listicle got 4.8x distribution but hold stayed ~11% and avg watch 2.3s even with the mandatory myth-stamp hook + 2.4s payoff; weak spot is topic form (multi-stat career list), not missing hook. IG: Hugging Face plain-English tool explainer at 0.83x confirms concrete X-vs-Y-with-verdict covers (UUID 1,314; URL vs URI 187 at ~26h) beat explainers.",
+  "fix": "MASTER rule 2026-11-05: on FB prefer concrete 'X vs Y, which one?' over multi-stat career/BLS listicles (those get reach but hold ~11%). If a career Reel is used, put the surprising winning number on frame 0 (e.g. '+35% data scientists'), not only a myth stamp on a soft claim. IG keeps favouring X-vs-Y with the verdict on the cover."
+}

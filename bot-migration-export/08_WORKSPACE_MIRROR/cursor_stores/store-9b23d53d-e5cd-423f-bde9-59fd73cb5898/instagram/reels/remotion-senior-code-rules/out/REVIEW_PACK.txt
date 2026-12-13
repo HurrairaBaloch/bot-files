@@ -1,0 +1,34 @@
+REVIEW PACK reels/remotion-senior-code-rules (ig_10:00 2026-11-01) style=remotion_smooth patterns 1080x1920 60fps, engine pipeline/remotion/engine (Oct 31 presentation rules)
+mp4: /workspace/instagram/reels/remotion-senior-code-rules/out/reel.mp4
+sha256: 45ecc7907ae2ebf008362acbdc12d1f89e47f80a9b332073045174703f7ed2b6
+duration: 44.1s (incl. 1.8s end card)  LUFS: -14.0 via final_audio, soft music bed lofi_chill_86bpm
+voice: Kokoro af_heart speed 0.85   font: Inter   camera: static (staticCam, 0 pans)   theme: light mint (#F2FBF7 bg, #047857 accent)
+gates: {"duration_35_55": {"pass": true, "info": "44.1s"}, "first_frame_check": {"pass": true, "info": "tech=['Python'] broken_output=\"'Comments' card (red icon) struck out in red at ~1s (the wrong fix); SnackDash: 1 change, 9 files\" lit=98.9% (manifest+pixels; no OCR on box)"}, "tech_spelling": {"pass": true, "info": "clean"}, "empty_frame_check": {"pass": true, "info": "samples=88 min_lit=98.45% empty_at=[]"}, "early_payoff_6s": {"pass": true, "info": "payoff 'Comments struck out -> Better rules' at 1.6s"}, "spoken_hook_problem_first": {"pass": true, "info": "first spoken sentence='Your code works, but nobody can change it.' words=8 title_only=False (title goes on the tile; speak the broken result first, <=10 words)"}, "safe_zone_4x5_icons": {"pass": true, "info": "max_outside_px=0 fail_frames=[] overlay=/workspace/instagram/reels/remotion-senior-code-rules/out/safe_zone_overlay.png"}, "end_card_logo_subscribe": {"pass": true, "info": "props.dur=42.27 video=44.10s end_card_grab=/workspace/instagram/reels/remotion-senior-code-rules/out/end_card.png (needs Remotion engine >=2026-10-30 safe build)"}}
+soft gates: {"soft_top_caption_4_7_words": true, "soft_no_camera_pan": true, "soft_arrow_flow_max_1": true, "soft_patterns_2_4": true}
+safe-zone grab: /workspace/instagram/reels/remotion-senior-code-rules/out/safe_zone_overlay.png
+end card grab: /workspace/instagram/reels/remotion-senior-code-rules/out/end_card.png
+review sheet: /workspace/instagram/reels/remotion-senior-code-rules/out/review_sheet.jpg   cover: /workspace/instagram/reels/remotion-senior-code-rules/out/cover.png
+key frames: /workspace/instagram/reels/remotion-senior-code-rules/out/key_0.0s.png  /workspace/instagram/reels/remotion-senior-code-rules/out/key_1.8s.png  /workspace/instagram/reels/remotion-senior-code-rules/out/key_13.0s.png  /workspace/instagram/reels/remotion-senior-code-rules/out/key_30.5s.png  /workspace/instagram/reels/remotion-senior-code-rules/out/key_39.5s.png
+YouTube link: https://youtu.be/t_uXaF6orNk (oEmbed 200 on 2026-10-31 19:33 PKT: "How to Use AI as a Developer: 7 Senior Dev Rules", author ByteCode Media)
+Layout: Patterns: strike (Comments -> Better rules, frame 0 icon card), rail (5 rules), code x5 (bad->good flip in place, key line highlighted; snackdash/*.py, 4 lines each), checklist (5/5 recap loop). Running example: SnackDash. No salary/popularity claims.
+top captions: 0s Why can't anyone change your *Python*? | 3.72s Five rules *senior devs* follow | 9.02s 1. *DRY*: write it once | 15.94s 2. *KISS*: keep it simple | 21.56s 3. *YAGNI*: skip the extras | 26.73s 4. *One job* per function | 32.5s 5. *Fail fast* at the door | 37.78s Five rules, *easy* changes
+script: Your code works, but nobody can change it. Why? More comments won't save it. Senior developers follow five rules instead. One. Don't repeat yourself. The same tax math in three places means three bugs. Write it once. Two. Keep it simple. A plain if beats a clever one-liner nobody can read. Three. You aren't gonna need it. Don't build a plugin system nobody asked for. Four. One job per function. Split the one that saves, emails, and logs. Five. Fail fast. Check bad input at the door, not three calls later. Follow these five, and your code is easy to change again.
+
+CAPTION:
+Your code works, but nobody can change it. These 5 rules fix that. 🧠
+
+DRY: write it once, so one change means one fix.
+KISS: a plain if beats a clever one-liner.
+YAGNI: don't build what nobody asked for.
+One job per function: split save, email and log.
+Fail fast: check bad input at the door.
+
+Save this, and send it to a friend who writes code.
+
+Which rule do you break most? Comment one word.
+
+#coding #programming #developer #softwareengineer #cleancode
+
+Full deep dive on YouTube: https://youtu.be/t_uXaF6orNk
+
+APPROVE.json: not written (tech expert only). Not published.

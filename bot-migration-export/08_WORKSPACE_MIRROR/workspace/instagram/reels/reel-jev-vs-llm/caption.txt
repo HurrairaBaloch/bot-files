@@ -1,0 +1,13 @@
+Jev vs LLM — TypeSafe AI's new decision model.
+
+WHAT: An LLM (like ChatGPT) writes text one token at a time, so its answer is a string that could be anything. Jev, launched Sep 15, 2026 by TypeSafe AI, doesn't write text at all. It returns typed decisions.
+
+HOW:
+• You send your app's state plus typed questions: pick an option (Choice), give a score (Score), or yes/no
+• Jev answers every question in one parallel pass, each with a probability
+• Answers always come from the options you defined, so no malformed output
+• TypeSafe says a call takes about 70-500 ms
+
+When to use which: an LLM for words, code, and open-ended reasoning. Jev for fast, repeated decisions like routing support tickets or scoring risk.
+
+Takeaway: LLMs write, Jev decides. It's still in early access, so test it on your own data first.

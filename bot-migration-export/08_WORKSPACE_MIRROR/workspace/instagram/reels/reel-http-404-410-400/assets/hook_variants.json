@@ -1,0 +1,7 @@
+[
+ {"formula": "negative_contrast", "text": "Stop sending 404 for every API error. Your clients can't tell a broken request from a deleted one."},
+ {"formula": "outcome_preview", "text": "Watch your API client choke on one wrong status code. Then see which of 404, 410 or 400 fits."},
+ {"formula": "specific_problem", "text": "Your API returns 404 when the request itself is broken. Why does that confuse every client calling it?"},
+ {"formula": "curiosity_gap", "text": "You see 404, 410 and 400 every day. Which one means gone forever, and why does it matter?"},
+ {"formula": "stakes_address", "text": "Your app keeps retrying a deleted user forever. Which status code should your API have sent?"}
+]

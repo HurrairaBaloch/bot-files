@@ -1,0 +1,1 @@
+5 Coding Rules Senior Developers Never Break (DRY, KISS, YAGNI)

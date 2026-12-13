@@ -1,0 +1,62 @@
+[
+ {
+  "id": "hook",
+  "text": "You installed Git, but git push fails.",
+  "tts": "You installed git, but git push fails."
+ },
+ {
+  "id": "tryit",
+  "text": "New project, first push: Git says no push destination.",
+  "tts": "New project, first push: git says, no push destination."
+ },
+ {
+  "id": "why",
+  "text": "Because Git and GitHub are two different things.",
+  "tts": "Because git and GitHub are two different things."
+ },
+ {
+  "id": "analogy",
+  "text": "Git is your phone's camera roll. GitHub is the cloud album.",
+  "tts": "Git is your phone's camera roll. GitHub is the cloud album."
+ },
+ {
+  "id": "analogy2",
+  "text": "Photos save on the phone first. Uploading is a separate step.",
+  "tts": "Photos save on the phone first. Uploading is a separate step."
+ },
+ {
+  "id": "q",
+  "text": "Quick question: which did you learn first, Git or GitHub?",
+  "tts": "Quick question: which did you learn first, git or GitHub?"
+ },
+ {
+  "id": "d1",
+  "text": "One: Git tracks every change on your own computer, even offline.",
+  "tts": "One: git tracks every change on your own computer, even offline."
+ },
+ {
+  "id": "d2",
+  "text": "Two: GitHub is a website that hosts a copy of your repo.",
+  "tts": "Two: GitHub is a website that hosts a copy of your repo."
+ },
+ {
+  "id": "d3",
+  "text": "Three: a remote called origin links them. Push and pull sync.",
+  "tts": "Three: a remote called origin links them. Push and pull sync."
+ },
+ {
+  "id": "fix",
+  "text": "Fix: add the remote, rename your branch to main, then push with dash u.",
+  "tts": "Fix: add the remote, rename your branch to main, then push with dash u."
+ },
+ {
+  "id": "recap",
+  "text": "Git saves history. GitHub shares it. The remote connects them.",
+  "tts": "Git saves history. GitHub shares it. The remote connects them."
+ },
+ {
+  "id": "cta",
+  "text": "Git or GitHub, which came first for you? Comment one word.",
+  "tts": "Git or GitHub, which came first for you? Comment one word."
+ }
+]

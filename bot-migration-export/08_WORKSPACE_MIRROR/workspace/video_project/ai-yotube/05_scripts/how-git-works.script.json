@@ -1,0 +1,25 @@
+{
+  "id": "how-git-works",
+  "title": "How Git Works",
+  "category": "HOW IT WORKS",
+  "short": "GIT",
+  "theme": "magenta",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "gap_s": 0.25,
+  "scenes": [
+    { "id": "hook", "text": "Interviewer asked how *40 characters* let *Git* save every version." },
+    { "id": "problem", "text": "You change your code, and it *breaks*. You want yesterday's version back. Saving copies like *final*, *final 2*, *really final* gets messy fast." },
+    { "id": "question", "text": "So how does Git remember *every version*, and know *where you are*? Let's build it." },
+    { "id": "step1", "text": "Step one. Think of a *photo album*. Each time you *commit*, Git takes a *snapshot* of your whole project, like a photo. Files that did not change are not copied again. Git just *points* to the old copy." },
+    { "id": "step2", "text": "Step two. Git gives each snapshot an ID called a *hash*. It runs the snapshot, your message, and the time through *SHA-1*. Out come *40 characters*. Change one letter, and the hash changes *completely*." },
+    { "id": "step3", "text": "Step three. Each commit also saves the hash of the commit before it, called its *parent*. So commits link into a *chain*, from the newest back to the very first. Change an old commit, and every hash after it *changes* too." },
+    { "id": "twist", "text": "But wait. A *branch* sounds like a full copy of your project. It's not. It's almost *free*." },
+    { "id": "step4", "text": "Step four. A branch is just a *pointer*. It's a tiny file that holds one commit's hash. When you commit, the branch *moves forward*. And *HEAD* points to the branch you're on, so Git knows where you are. And that's how *40 characters* let *Git* save every version." },
+    { "id": "save", "text": "*Save* this for your next *interview*." },
+    { "id": "recap", "text": "So, commits are *snapshots*, each one gets a *hash*, hashes link into a *chain*, and branches are *pointers*. Four steps, and that's Git." },
+    { "id": "edge", "text": "Now the edge case. What if two branches change the *same line*? *Comment* how you'd fix it." },
+    { "id": "cta", "text": "Could you explain *Git* in an interview? *Comment* below, and *follow* for more." }
+  ]
+}

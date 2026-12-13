@@ -1,0 +1,38 @@
+{
+ "duration_35_55": {
+  "pass": true,
+  "info": "52.0s"
+ },
+ "first_frame_check": {
+  "pass": true,
+  "info": "tech=['UUID'] broken_output=\"'/users/1, 2, 3' auto-increment card struck out, swapped to 'IDs that scale'; next ID = last + 1\" lit=13.0% (manifest+pixels; no OCR on box)"
+ },
+ "tech_spelling": {
+  "pass": true,
+  "info": "clean"
+ },
+ "empty_frame_check": {
+  "pass": true,
+  "info": "samples=104 min_lit=4.24% empty_at=[]"
+ },
+ "early_payoff_6s": {
+  "pass": true,
+  "info": "payoff 'IDs that scale' at 3.0s"
+ },
+ "spoken_hook_problem_first": {
+  "pass": true,
+  "info": "first spoken sentence='Your user IDs go 1, 2, 3.' words=7 title_only=False (title goes on the tile; speak the broken result first, <=10 words)"
+ },
+ "safe_zone_4x5_icons": {
+  "pass": true,
+  "info": "max_outside_px=0 fail_frames=[] overlay=/workspace/instagram/reels/remotion-uuid-vs-autoincrement/out/safe_zone_overlay.png"
+ },
+ "end_card_logo_subscribe": {
+  "pass": true,
+  "info": "props.dur=50.12 video=52.00s end_card_grab=/workspace/instagram/reels/remotion-uuid-vs-autoincrement/out/end_card.png (needs Remotion engine >=2026-10-30 safe build)"
+ },
+ "caption_box_in_safe": {
+  "pass": true,
+  "info": "top caption min y=332 (>=285), bottom caption box max y=1596 (<=1635) incl glow/scale, grab=/workspace/instagram/reels/remotion-uuid-vs-autoincrement/out/caption_box_grab.png"
+ }
+}

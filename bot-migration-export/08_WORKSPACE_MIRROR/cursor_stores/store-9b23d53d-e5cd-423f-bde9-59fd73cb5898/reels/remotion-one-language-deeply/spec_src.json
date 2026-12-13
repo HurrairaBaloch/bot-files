@@ -1,0 +1,284 @@
+{
+  "date": "2026-11-08",
+  "formatId": "quiz",
+  "staticCam": true,
+  "hook": {
+    "big": [
+      ""
+    ],
+    "win": {
+      "title": "",
+      "lines": []
+    },
+    "out": -5,
+    "back": 9999,
+    "shake": 9999
+  },
+  "titles": [
+    [
+      0,
+      "",
+      ""
+    ]
+  ],
+  "cam": [
+    [
+      0,
+      450,
+      500,
+      1
+    ]
+  ],
+  "nodes": [],
+  "arrows": [],
+  "fitEnd": false,
+  "blocks": [],
+  "motions": [],
+  "theme": {
+    "kind": "tinted",
+    "bg": "#F3D4FA",
+    "bgBase": "#F3D4FA",
+    "bgGrid": "transparent",
+    "card": "#FFFFFF",
+    "ink": "#291237",
+    "sub": "#563468",
+    "accent": "#7613AB",
+    "accent2": "#2549A8",
+    "line": "#C294D5",
+    "bad": "#DC2626",
+    "shadow": "0 10px 30px rgba(43,23,0,0.10), 0 2px 6px rgba(43,23,0,0.06)",
+    "id": "career-orchid"
+  },
+  "productionScenes": [
+    {
+      "at": 0,
+      "title": "One language or five?",
+      "lines": [
+        "A  Five shallow starts",
+        "B  One language deeply"
+      ],
+      "note": "Pick the skill, not the collection.",
+      "beats": [
+        "SWITCHING TOOLS?",
+        "FINISH A PROJECT",
+        "BUILD \u2192 DEBUG"
+      ]
+    },
+    {
+      "at": 3.593,
+      "title": "What proves real depth?",
+      "lines": [
+        "A  Remembering syntax",
+        "B  Finishing an app"
+      ],
+      "note": "One language wins when you build.",
+      "beats": [
+        "CHOOSE ONE",
+        "FINISH AN APP",
+        "EXPLAIN IT"
+      ]
+    },
+    {
+      "at": 8.338,
+      "title": "Who finishes the app?",
+      "lines": [
+        "A  Switch every week",
+        "B  Know one tool well"
+      ],
+      "note": "Choose A or B.",
+      "beats": [
+        "A: SWITCH WEEKLY",
+        "B: KNOW ONE WELL",
+        "WHICH ONE FINISHES?",
+        "MAKE YOUR PICK"
+      ]
+    },
+    {
+      "at": 15.771,
+      "title": "What should you practice?",
+      "lines": [
+        "A  Collecting tutorials",
+        "B  Debug \u2022 test \u2022 explain"
+      ],
+      "note": "The winning habit is depth.",
+      "beats": [
+        "FIX ERRORS",
+        "TEST CHANGES",
+        "UNDERSTAND DATA",
+        "NOT JUST SYNTAX",
+        "DEPTH WINS"
+      ]
+    },
+    {
+      "at": 24.142,
+      "title": "Cooking works the same way",
+      "lines": [
+        "A  Five recipe books",
+        "B  Finish one meal"
+      ],
+      "note": "Learn the process, not the shelf.",
+      "beats": [
+        "LEARN TO COOK",
+        "FINISH ONE MEAL",
+        "THEN EXPAND",
+        "NOT FIVE BOOKS"
+      ]
+    },
+    {
+      "at": 29.953,
+      "title": "What is your next step?",
+      "lines": [
+        "A  Another new language",
+        "B  One small project"
+      ],
+      "note": "Build it. Fix it. Explain it.",
+      "beats": [
+        "CHOOSE YOUR GOAL",
+        "BUILD SOMETHING",
+        "FIX ITS BUGS",
+        "EXPLAIN DECISIONS"
+      ]
+    },
+    {
+      "at": 36.895,
+      "title": "What transfers later?",
+      "lines": [
+        "A  Syntax alone",
+        "B  Loops \u2022 data \u2022 debugging"
+      ],
+      "note": "Your problem-solving habits travel.",
+      "beats": [
+        "LOOPS TRANSFER",
+        "DATA STRUCTURES",
+        "DEBUGGING HABITS",
+        "THEN LANGUAGE TWO"
+      ]
+    },
+    {
+      "at": 43.24,
+      "title": "Deep or shallow?",
+      "lines": [
+        "A  Five unfinished starts",
+        "B  One working project"
+      ],
+      "note": "One language wins. Breadth later.",
+      "beats": [
+        "BREADTH LATER",
+        "BUILD FIRST",
+        "ONE LANGUAGE WINS",
+        "DEEP OR SHALLOW?"
+      ]
+    }
+  ],
+  "frame0Verdict": "One language wins",
+  "revealAt": 15.77,
+  "topCaptions": [
+    [
+      0,
+      "One language wins. Python or Java?"
+    ],
+    [
+      3.59,
+      "One language beats five shallow starts"
+    ],
+    [
+      8.34,
+      "Who can finish an app?"
+    ],
+    [
+      15.77,
+      "Depth means debugging and testing"
+    ],
+    [
+      24.14,
+      "It is like cooking"
+    ],
+    [
+      29.95,
+      "Choose one language for your goal"
+    ],
+    [
+      36.9,
+      "Loops and debugging skills transfer"
+    ],
+    [
+      43.24,
+      "Breadth comes later. One language wins"
+    ]
+  ],
+  "captionTop": 1443,
+  "topCaptionFonts": [
+    80,
+    48,
+    64,
+    51,
+    64,
+    54,
+    52,
+    47
+  ],
+  "topCaptionWordTimes": [
+    [
+      0,
+      0.22,
+      0.44,
+      0.66,
+      0.88,
+      1.1
+    ],
+    [
+      3.59,
+      3.89,
+      4.71,
+      5.09,
+      5.37,
+      5.77
+    ],
+    [
+      8.34,
+      8.5,
+      8.66,
+      8.94,
+      9.42
+    ],
+    [
+      16.95,
+      16.95,
+      17.27,
+      17.75,
+      18.91
+    ],
+    [
+      24.14,
+      24.34,
+      24.56,
+      24.74
+    ],
+    [
+      29.95,
+      30.23,
+      30.53,
+      30.89,
+      31.19,
+      31.35
+    ],
+    [
+      36.9,
+      38.92,
+      39.04,
+      39.38,
+      39.92
+    ],
+    [
+      43.24,
+      43.6,
+      43.9,
+      44.78,
+      45.06,
+      45.42
+    ]
+  ],
+  "revision": "CD_REVISE_2026-11-07_18:15_PKT",
+  "opening_title_preserved": true,
+  "captionLayoutGate": true
+}

@@ -1,0 +1,14 @@
+{
+  "video": "/workspace/video_project/out/ig_reel_2026-12-07.mp4",
+  "sha256": "54714dfd30f181aea22f933e79e98bba3a77bb107ea5161daf68ebe03ace499d",
+  "topic": "How Browser Caching Works",
+  "score": 86,
+  "decision": "approve",
+  "reviewer": "tech expert",
+  "reviewed_at": "2026-12-06T18:35:00+05:00",
+  "platforms": ["instagram"],
+  "window": "2026-12-07 10:30 PKT sharp (start prep ~10:00)",
+  "youtube_short_repost": "do not hand to ByteCode YouTube; Instagram only",
+  "facebook": "do not post",
+  "notes": "Post as-is at 10:30 PKT. Any rebuild voids this approval. Lean QC: sha match, 107.0s 1080x1920 30fps, -14.0 LUFS, -1.8 dBTP, no freeze/black flagged; contact sheet reviewed: clear cyan theme, steps and recap readable, safe zones fine. Future nits: some board text is small for phone viewing; lone first-word caption flashes."
+}

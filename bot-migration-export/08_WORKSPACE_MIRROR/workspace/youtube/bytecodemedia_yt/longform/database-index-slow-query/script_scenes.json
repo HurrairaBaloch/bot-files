@@ -1,0 +1,629 @@
+{
+ "title": "SQL Index Explained: Same Query, 228ms to 0.08ms",
+ "topic": "Database indexing explained",
+ "category": "system",
+ "scenes": [
+  {
+   "type": "title",
+   "narration": "Your database is wasting 228 milliseconds to find one email in 10 million rows. Why? And how does one line make it zero point zero eight milliseconds? Watch. This is a real run on Postgres. Seq Scan, a sequential scan, means it read every single row. Now I add one index. Same query. Index Scan. Zero point zero eight milliseconds. Almost three thousand times faster.",
+   "wb": {
+    "kind": "term",
+    "robot": false,
+    "head": "228 ms to find ONE email in 10 million rows",
+    "blocks": [
+     {
+      "t": 0.0,
+      "lines": [
+       [
+        "box=# EXPLAIN ANALYZE",
+        "b"
+       ],
+       [
+        "SELECT * FROM users WHERE email = 'user7654321@mail.com';",
+        "w"
+       ],
+       [
+        "Gather (actual time=173.410..227.609 rows=1)",
+        "d"
+       ],
+       [
+        "->  Parallel Seq Scan on users",
+        "r",
+        false,
+        true
+       ],
+       [
+        "      Rows Removed by Filter: 3333333  (per process, x3)",
+        "d"
+       ],
+       [
+        "Execution Time: 227.915 ms",
+        "r",
+        false,
+        true
+       ]
+      ],
+      "timer": 227.9,
+      "timer_dur": 2.2,
+      "timer_delay": 0.6,
+      "tlabel": "query time (real run)"
+     },
+     {
+      "cue": "Now I add",
+      "lines": [
+       [
+        "box=# EXPLAIN ANALYZE",
+        "b"
+       ],
+       [
+        "SELECT * FROM users WHERE email = 'user7654321@mail.com';",
+        "w"
+       ],
+       [
+        "->  Parallel Seq Scan on users",
+        "r",
+        false,
+        true
+       ],
+       [
+        "Execution Time: 227.915 ms",
+        "r",
+        false,
+        true
+       ],
+       [
+        "box=# CREATE INDEX idx_users_email ON users (email);",
+        "y",
+        true
+       ],
+       [
+        "CREATE INDEX   (built in 4.2 s)",
+        "d"
+       ]
+      ],
+      "timer": null
+     },
+     {
+      "cue": "Index Scan",
+      "lines": [
+       [
+        "box=# EXPLAIN ANALYZE",
+        "b"
+       ],
+       [
+        "SELECT * FROM users WHERE email = 'user7654321@mail.com';",
+        "w"
+       ],
+       [
+        "->  Parallel Seq Scan on users",
+        "r",
+        false,
+        true
+       ],
+       [
+        "Execution Time: 227.915 ms",
+        "r",
+        false,
+        true
+       ],
+       [
+        "box=# CREATE INDEX idx_users_email ON users (email);",
+        "y",
+        true
+       ],
+       [
+        "CREATE INDEX   (built in 4.2 s)",
+        "d"
+       ],
+       [
+        "->  Index Scan using idx_users_email on users",
+        "g",
+        false,
+        true
+       ],
+       [
+        "Execution Time: 0.077 ms",
+        "g",
+        false,
+        true
+       ]
+      ],
+      "timer": 0.077,
+      "timer_fmt": "{:.3f} ms",
+      "timer_col": "g",
+      "timer_dur": 0.5,
+      "timer_delay": 0.1,
+      "tlabel": "same query, with index"
+     }
+    ],
+    "notes": [
+     {
+      "text": "why so slow?",
+      "cue": "Why",
+      "x": 140,
+      "y": 640,
+      "color": "red",
+      "size": 80
+     },
+     {
+      "text": "read all 10,000,000 rows",
+      "cue": "every single",
+      "x": 140,
+      "y": 740,
+      "color": "red",
+      "size": 70
+     },
+     {
+      "text": "~3,000x faster",
+      "cue": "Almost",
+      "x": 1240,
+      "y": 570,
+      "color": "yel",
+      "size": 80
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "cue": "Seq",
+     "kind": "bad"
+    },
+    {
+     "cue": "Index Scan",
+     "kind": "good"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "narration": "Without an index, Postgres has no idea where that email lives, so it checks all 10 million rows, one by one. That's a full table scan. And it gets slower every time your table grows.",
+   "wb": {
+    "kind": "bigtext",
+    "kicker": "no index = check every row",
+    "big": "10,000,000 ROWS",
+    "big_cue": "checks",
+    "color": "red",
+    "sub": "slower every time the table grows",
+    "sub_cue": "slower",
+    "mood": "sad"
+   },
+   "sfx": [
+    {
+     "cue": "slower",
+     "kind": "bad"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "narration": "Think of a 1,000 page book. To find one topic, you could read every page. Or you flip to the index at the back. It's sorted, so you jump straight to page 742. A database index is exactly that.",
+   "wb": {
+    "kind": "list",
+    "title": "A DATABASE INDEX = A BOOK INDEX",
+    "robot": [
+     1730,
+     560,
+     0.9
+    ],
+    "items": [
+     {
+      "text": "no index: read all 1,000 pages",
+      "cue": "read",
+      "mark": "cross"
+     },
+     {
+      "text": "index: sorted list at the back",
+      "cue": "index",
+      "mark": "check"
+     },
+     {
+      "text": "jump straight to page 742",
+      "cue": "jump",
+      "mark": "check",
+      "hi": true
+     }
+    ]
+   },
+   "sfx": []
+  },
+  {
+   "type": "title",
+   "narration": "Under the hood, Postgres builds a B-tree. It's a sorted tree of keys. The root splits the range, like A to M, and N to Z. Each level narrows it down, until a leaf points to the exact row.",
+   "wb": {
+    "kind": "flow",
+    "title": "HOW A B-TREE FINDS ONE ROW",
+    "robot": false,
+    "nodes": [
+     {
+      "label": "root: A-M | N-Z",
+      "cue": "root",
+      "glyph": "1"
+     },
+     {
+      "label": "branch: u-v",
+      "cue": "level",
+      "glyph": "2"
+     },
+     {
+      "label": "leaf: user7654321",
+      "cue": "leaf",
+      "glyph": "3"
+     },
+     {
+      "label": "the exact row",
+      "cue": "exact",
+      "glyph": "4"
+     }
+    ],
+    "circle_last": true,
+    "circle_cue": "exact"
+   },
+   "sfx": []
+  },
+  {
+   "type": "title",
+   "narration": "Here's why it's so fast. With 10 million rows, the tree is only about four levels deep. So instead of 10 million checks, Postgres reads a handful of pages. That's the jump from 228 milliseconds to zero point zero eight.",
+   "wb": {
+    "kind": "bigtext",
+    "kicker": "10 million rows, about 4 levels deep",
+    "big": "A FEW PAGES",
+    "big_cue": "handful",
+    "color": "green",
+    "sub": "228 ms  ->  0.08 ms",
+    "sub_cue": "jump",
+    "mood": "happy"
+   },
+   "sfx": [
+    {
+     "cue": "jump",
+     "kind": "good"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "narration": "The fix is one line. Create index, give it a name, on the table, and the column you search by. Index the columns in your WHERE clauses, your joins, and your order by.",
+   "wb": {
+    "kind": "snippet",
+    "title": "THE ONE-LINE FIX",
+    "robot": false,
+    "code": [
+     "CREATE INDEX idx_users_email",
+     "    ON users (email);",
+     "",
+     "-- index what you search by:",
+     "-- WHERE, JOIN, ORDER BY"
+    ],
+    "marks": [
+     {
+      "line": 1,
+      "sub": "(email)",
+      "cue": "column",
+      "color": "green",
+      "label": "the column you search",
+      "label_x": 1000,
+      "label_y": 520
+     }
+    ]
+   },
+   "sfx": []
+  },
+  {
+   "type": "title",
+   "narration": "So how do you know a query needs an index? Put EXPLAIN ANALYZE in front of it. If you see Seq Scan on a big table, with millions of rows removed by filter, that's your red flag. If you see Index Scan, you're good.",
+   "wb": {
+    "kind": "term",
+    "robot": false,
+    "head": "How to spot a missing index",
+    "tab": "psql  -  EXPLAIN ANALYZE",
+    "blocks": [
+     {
+      "t": 0.0,
+      "lines": [
+       [
+        "box=# EXPLAIN ANALYZE SELECT ... WHERE email = ...;",
+        "b",
+        true
+       ]
+      ]
+     },
+     {
+      "cue": "Seq",
+      "lines": [
+       [
+        "box=# EXPLAIN ANALYZE SELECT ... WHERE email = ...;",
+        "b"
+       ],
+       [
+        "->  Parallel Seq Scan on users",
+        "r",
+        false,
+        true
+       ],
+       [
+        "      Rows Removed by Filter: 3333333",
+        "r",
+        false,
+        true
+       ]
+      ]
+     },
+     {
+      "cue": "Index Scan",
+      "lines": [
+       [
+        "box=# EXPLAIN ANALYZE SELECT ... WHERE email = ...;",
+        "b"
+       ],
+       [
+        "->  Parallel Seq Scan on users",
+        "r",
+        false,
+        true
+       ],
+       [
+        "      Rows Removed by Filter: 3333333",
+        "r",
+        false,
+        true
+       ],
+       [
+        "",
+        "d"
+       ],
+       [
+        "->  Index Scan using idx_users_email",
+        "g",
+        false,
+        true
+       ]
+      ]
+     }
+    ],
+    "notes": [
+     {
+      "text": "red flag",
+      "cue": "red",
+      "x": 1350,
+      "y": 420,
+      "color": "red",
+      "size": 90
+     },
+     {
+      "text": "good",
+      "cue": "good",
+      "x": 1350,
+      "y": 640,
+      "color": "green",
+      "size": 90
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "cue": "red",
+     "kind": "bad"
+    },
+    {
+     "cue": "good",
+     "kind": "good"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "narration": "One more thing beginners miss. Your primary key already has an index, Postgres creates it for you. That's why looking up a user by I D is fast, but looking them up by email is slow, until you add one yourself.",
+   "wb": {
+    "kind": "list",
+    "title": "INDEXED FOR YOU?",
+    "robot": [
+     1730,
+     560,
+     0.9
+    ],
+    "items": [
+     {
+      "text": "PRIMARY KEY (id): index created for you",
+      "cue": "creates",
+      "mark": "check"
+     },
+     {
+      "text": "WHERE id = 42  ->  fast",
+      "cue": "fast",
+      "mark": "check"
+     },
+     {
+      "text": "WHERE email = ...  ->  full scan",
+      "cue": "slow",
+      "mark": "cross"
+     },
+     {
+      "text": "add the email index yourself",
+      "cue": "yourself",
+      "mark": "check",
+      "hi": true
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "cue": "slow",
+     "kind": "bad"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "narration": "But indexes are not free. Every insert, update, and delete now has to update the index too, so writes get slower. On our table, the index alone took 387 megabytes. And on a column with only a few values, like true or false, Postgres often skips the index anyway.",
+   "wb": {
+    "kind": "list",
+    "title": "WHEN INDEXES HURT",
+    "robot": [
+     1730,
+     560,
+     0.9
+    ],
+    "items": [
+     {
+      "text": "slower inserts, updates, deletes",
+      "cue": "insert",
+      "mark": "cross"
+     },
+     {
+      "text": "disk: this index = 387 MB",
+      "cue": "megabytes",
+      "mark": "cross"
+     },
+     {
+      "text": "few values (true/false)? often skipped",
+      "cue": "few",
+      "mark": "cross",
+      "hi": true
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "cue": "slower",
+     "kind": "bad"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "narration": "Now, composite indexes. An index on country, then city, works like a phone book sorted by last name, then first name. It helps queries on country, or country and city. But a query on city alone can't use it well, because the index isn't sorted by city first. Put the column you filter on most, and most precisely, first. Column order matters.",
+   "wb": {
+    "kind": "list",
+    "title": "INDEX ON (country, city)",
+    "robot": [
+     1730,
+     560,
+     0.9
+    ],
+    "items": [
+     {
+      "text": "WHERE country = 'PK'  ->  uses it",
+      "cue": "helps",
+      "mark": "check"
+     },
+     {
+      "text": "country AND city  ->  uses it",
+      "cue": "city",
+      "mark": "check"
+     },
+     {
+      "text": "WHERE city = 'Lahore' alone  ->  not well",
+      "cue": "alone",
+      "mark": "cross"
+     },
+     {
+      "text": "most-filtered column first",
+      "cue": "Put",
+      "mark": "num",
+      "hi": true
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "cue": "order",
+     "kind": "bad"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "narration": "In an interview, say this. An index is a sorted data structure, usually a B-tree, that lets the database find rows without scanning the whole table. It makes reads much faster, but costs disk space and slows down writes. Then show EXPLAIN ANALYZE as proof.",
+   "wb": {
+    "kind": "list",
+    "title": "THE INTERVIEW ANSWER",
+    "robot": [
+     1730,
+     560,
+     0.9
+    ],
+    "items": [
+     {
+      "text": "sorted structure, usually a B-tree",
+      "cue": "sorted",
+      "mark": "num"
+     },
+     {
+      "text": "find rows without a full scan",
+      "cue": "without",
+      "mark": "num"
+     },
+     {
+      "text": "trade-off: disk + slower writes",
+      "cue": "costs",
+      "mark": "num"
+     },
+     {
+      "text": "prove it with EXPLAIN ANALYZE",
+      "cue": "EXPLAIN",
+      "mark": "num",
+      "hi": true
+     }
+    ]
+   },
+   "sfx": []
+  },
+  {
+   "type": "title",
+   "narration": "Quick recap. No index means a full scan. An index is a sorted B-tree, like a book index. Index what you filter and join on, mind the column order, and don't index everything.",
+   "wb": {
+    "kind": "list",
+    "title": "RECAP",
+    "robot": [
+     1730,
+     560,
+     0.9
+    ],
+    "items": [
+     {
+      "text": "no index = full table scan",
+      "cue": "No",
+      "mark": "cross"
+     },
+     {
+      "text": "index = sorted B-tree",
+      "cue": "sorted",
+      "mark": "check"
+     },
+     {
+      "text": "index WHERE + JOIN columns",
+      "cue": "filter",
+      "mark": "check"
+     },
+     {
+      "text": "column order matters",
+      "cue": "order",
+      "mark": "check"
+     },
+     {
+      "text": "don't index everything",
+      "cue": "everything",
+      "mark": "cross"
+     }
+    ]
+   },
+   "sfx": []
+  },
+  {
+   "type": "title",
+   "narration": "Which query in your app is doing a full scan right now? Comment it below. Then watch what happens when you type a URL, and subscribe for more.",
+   "wb": {
+    "kind": "end",
+    "lines": [
+     "FULL SCAN",
+     "IN YOUR APP?"
+    ],
+    "sub": "comment the query below",
+    "dots": 4,
+    "dot_gap": 110,
+    "robot": false
+   },
+   "sfx": []
+  }
+ ]
+}

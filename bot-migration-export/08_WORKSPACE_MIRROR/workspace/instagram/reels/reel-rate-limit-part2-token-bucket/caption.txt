@@ -1,0 +1,16 @@
+Token bucket — here's what it actually is.
+
+Part 1: why rate limiting exists. Part 2: the token bucket.
+
+WHAT: A bucket holds tokens. Each request spends one. Tokens refill at a steady rate. Empty bucket = 429 reject.
+
+HOW:
+• Capacity = how big a short burst you allow.
+• Refill rate = the long-term average you cap.
+• Unlike a hard window, short bursts are fine if the average stays under the cap.
+
+Takeaway: steady refill · burst when you need it · cap the average.
+
+Follow @bytecodemedia for more backend deep-dives.
+
+#ratelimiting #backend #systemdesign #techtips #softwareengineer

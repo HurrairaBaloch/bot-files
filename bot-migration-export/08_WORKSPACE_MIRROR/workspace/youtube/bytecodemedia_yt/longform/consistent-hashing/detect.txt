@@ -1,0 +1,16 @@
+lavfi.freezedetect.freeze_start: 70.3
+lavfi.freezedetect.freeze_duration: 3.433333
+lavfi.freezedetect.freeze_end: 73.733333
+lavfi.freezedetect.freeze_start: 143.233333
+lavfi.freezedetect.freeze_duration: 3.033333
+lavfi.freezedetect.freeze_end: 146.266667
+lavfi.freezedetect.freeze_start: 173.066667
+lavfi.freezedetect.freeze_duration: 3.066667
+lavfi.freezedetect.freeze_end: 176.133333
+lavfi.freezedetect.freeze_start: 285.8
+lavfi.freezedetect.freeze_duration: 4.1
+lavfi.freezedetect.freeze_end: 289.9
+lavfi.freezedetect.freeze_start: 327.933333
+lavfi.freezedetect.freeze_duration: 4.533333
+lavfi.freezedetect.freeze_end: 332.466667
+lavfi.freezedetect.freeze_start: 342.166667

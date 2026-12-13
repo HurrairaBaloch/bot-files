@@ -1,0 +1,50 @@
+{
+ "engine": "kokoro-onnx (Kokoro-82M v1.0)",
+ "voice": "af_heart",
+ "speed": 0.98,
+ "texts": [
+  "Your database is wasting 228 milliseconds to find one email in 10 million rows. Why? And how does one line make it zero point zero eight milliseconds? Watch. This is a real run on Postgres. Seq Scan, a sequential scan, means it read every single row. Now I add one index. Same query. Index Scan. Zero point zero eight milliseconds. Almost three thousand times faster.",
+  "Without an index, Postgres has no idea where that email lives, so it checks all 10 million rows, one by one. That's a full table scan. And it gets slower every time your table grows.",
+  "Think of a 1,000 page book. To find one topic, you could read every page. Or you flip to the index at the back. It's sorted, so you jump straight to page 742. A database index is exactly that.",
+  "Under the hood, Postgres builds a B-tree. It's a sorted tree of keys. The root splits the range, like A to M, and N to Z. Each level narrows it down, until a leaf points to the exact row.",
+  "Here's why it's so fast. With 10 million rows, the tree is only about four levels deep. So instead of 10 million checks, Postgres reads a handful of pages. That's the jump from 228 milliseconds to zero point zero eight.",
+  "The fix is one line. Create index, give it a name, on the table, and the column you search by. Index the columns in your WHERE clauses, your joins, and your order by.",
+  "So how do you know a query needs an index? Put EXPLAIN ANALYZE in front of it. If you see Seq Scan on a big table, with millions of rows removed by filter, that's your red flag. If you see Index Scan, you're good.",
+  "One more thing beginners miss. Your primary key already has an index, Postgres creates it for you. That's why looking up a user by I D is fast, but looking them up by email is slow, until you add one yourself.",
+  "But indexes are not free. Every insert, update, and delete now has to update the index too, so writes get slower. On our table, the index alone took 387 megabytes. And on a column with only a few values, like true or false, Postgres often skips the index anyway.",
+  "Now, composite indexes. An index on country, then city, works like a phone book sorted by last name, then first name. It helps queries on country, or country and city. But a query on city alone can't use it well, because the index isn't sorted by city first. Put the column you filter on most, and most precisely, first. Column order matters.",
+  "In an interview, say this. An index is a sorted data structure, usually a B-tree, that lets the database find rows without scanning the whole table. It makes reads much faster, but costs disk space and slows down writes. Then show EXPLAIN ANALYZE as proof.",
+  "Quick recap. No index means a full scan. An index is a sorted B-tree, like a book index. Index what you filter and join on, mind the column order, and don't index everything.",
+  "Which query in your app is doing a full scan right now? Comment it below. Then watch what happens when you type a URL, and subscribe for more."
+ ],
+ "files": [
+  "scene_00.wav",
+  "scene_01.wav",
+  "scene_02.wav",
+  "scene_03.wav",
+  "scene_04.wav",
+  "scene_05.wav",
+  "scene_06.wav",
+  "scene_07.wav",
+  "scene_08.wav",
+  "scene_09.wav",
+  "scene_10.wav",
+  "scene_11.wav",
+  "scene_12.wav"
+ ],
+ "durations": [
+  25.69,
+  12.25,
+  13.94,
+  12.39,
+  15.23,
+  10.76,
+  13.22,
+  12.78,
+  18.36,
+  21.34,
+  16.89,
+  11.68,
+  8.62
+ ]
+}

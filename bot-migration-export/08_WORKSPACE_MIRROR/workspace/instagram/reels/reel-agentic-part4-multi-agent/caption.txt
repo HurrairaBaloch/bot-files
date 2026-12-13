@@ -1,0 +1,18 @@
+Multi-agent systems — Agentic Part 4 (series ends).
+
+Part 3 was one agent calling tools — what if the job needs several specialists?
+
+WHAT: A multi-agent system is multiple agents (or roles) that collaborate — planner, researcher, coder — each with goals/tools, coordinated by a router or shared state.
+
+HOW:
+• User goal → orchestrator
+• Orchestrator routes to specialist agents
+• Results merge → final answer
+• Contrast: one agent looping alone vs roles with a coordinator
+
+Takeaway: multi-agent = divide the work across roles with a coordinator — not one mega-prompt.
+
+Follow @bytecodemedia — this agentic series ends here.
+
+#aiagents #multiagent #llm #backend #softwareengineer
+@bytecodemedia

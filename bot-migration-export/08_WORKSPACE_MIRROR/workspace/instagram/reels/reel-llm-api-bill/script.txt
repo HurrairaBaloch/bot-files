@@ -1,0 +1,10 @@
+Your LLM bill exploded — and it wasn't the model you chose.
+Why your LLM API bill is high.
+You'll learn what drives the cost, and how tokens quietly multiply.
+What: APIs bill by tokens — your input prompt plus the model's output reply. Output usually costs more per token.
+Long context, chat history, and retries add up silently.
+How: every call charges input tokens and output tokens. Paste a whole document into context — you pay for every token of it.
+Send a chat again, and the full history is re-sent — billed again.
+Retries and tool loops multiply calls — same work, triple the bill.
+Takeaway: tokens, context, and retries drive the spike — not just the model name.
+Follow Bytecodemedia for clearer AI engineering.

@@ -1,0 +1,18 @@
+{
+ "voice_energy_first_0.3s": {
+  "pass": true,
+  "info": "rms=0.110"
+ },
+ "soft_hold_3s": {
+  "pass": true,
+  "info": "2.25s"
+ },
+ "headline_change_gaps": {
+  "pass": true,
+  "info": "headline swaps every 2.0-6.75s (outro list keeps animating: ticks, note, counter turns green)"
+ },
+ "first_headline_word_lag_all_items": {
+  "pass": true,
+  "info": "max lag 0.87s (i14); items lagging >0.3s: ['i02', 'i11', 'i14', 'i25']"
+ }
+}

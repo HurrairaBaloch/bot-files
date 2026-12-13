@@ -1,0 +1,552 @@
+===== LPJ1zHDC0Ck 2026-10-24T15:33:02+00:00 14823 AWS Will Finally Make Sense After This Video
+In this video, Cloud X Berry explains AWS and cloud computing in a simple and beginner-friendly way.
+
+You run a small online shoe shop on two servers in your office. For most of the year they cope just fine. Then November arrives, a holiday sale pushes traffic to four times the normal level, pages crawl, and customers give up and leave. The old fix was to buy two more servers, pay for them up front, set them up, patch them, and then watch them sit idle for the rest of the year. That is exactly the problem the cloud solves, and Amazon Web Services is the biggest cloud provider in the world.
+
+We start with what the cloud really is: computers, storage and networks that someone else owns and runs, rented over the internet. From there we cover the five things that make something a real cloud, how CapEx turns into OpEx, and the three service types, IaaS, PaaS and SaaS, explained with a simple kitchen analogy.
+
+Then we look at how AWS is organised around the world: regions and how to choose one, availability zones and why spreading across them keeps your app online, which services are global, regional or zonal, and how edge locations and CloudFront bring content closer to your users. Next comes your AWS account: the root user and how to protect it, IAM users, multiple accounts with AWS Organizations, and ARNs.
+
+We finish with the parts beginners most often get wrong: the three ways to work with AWS (the console, the CLI and the SDKs, which all call the same API), what AWS actually charges for, why stopping a server is not the same as deleting it, budgets that warn but never stop spending, what an SLA and "five nines" really mean, and the shared responsibility model that decides which parts of security are yours. Our shoe shop comes with us the whole way.
+
+CHAPTERS
+
+0:00  A small shoe shop with a November problem
+0:59  What the cloud really is
+1:44  Five things that make a real cloud
+3:12  IaaS, PaaS and SaaS
+4:36  What AWS is
+5:21  Regions and how to choose one
+6:33  Availability zones
+7:28  Global, regional and zonal services
+8:54  Accounts, the root user and IAM
+10:09  Console, CLI, SDKs and the AWS API
+11:22  How AWS pricing works
+12:59  Budgets and avoiding surprise bills
+13:44  Uptime, SLAs and the nines
+14:29  The shared responsibility model
+15:14  Recap: the shoe shop on AWS
+
+WHO THIS IS FOR
+Complete beginners who keep hearing "AWS" and "the cloud" and want the ideas to actually click, developers about to deploy their first app on AWS, students preparing for the AWS Certified Cloud Practitioner exam, and anyone who wants to understand regions, zones, pricing and security before spending a single dollar.
+
+#aws #cloudcomputing #awsforbeginners
+
+===== JmZznmi2JVY 2026-10-23T09:58:13+00:00 17040 I Bet Nobody Has Ever Explained the Security (IAM) Ecosystem Like This Before
+In this video, Cloud X Berry explains Identity and Access Management (IAM) in a simple, beginner-friendly way.
+
+You start learning about security and within five minutes you've met IAM, SSO, MFA, OAuth, SAML, JWT, RBAC, SCIM and PAM. Everyone uses them like you already know what they mean, and nobody explains how they fit together. That's the moment most beginners decide identity is confusing. The ideas aren't the hard part. The hard part is the pile of acronyms around them.
+
+So instead of a list of acronyms, we follow one person. Sarah joins a food delivery company called CXB Eats, moves to another team and eventually leaves. Then a forgotten local account almost causes a data breach. Every term you keep hearing answers one of three simple questions: Who are you? What are you allowed to do? What did you actually do?
+
+We start with the three A's: authentication, authorization and accounting. Then we cover where an identity lives: the HR record as the source of truth, directories like Active Directory, and identity platforms like Okta and Microsoft Entra ID. We look at passwords, multi-factor authentication, security keys, authenticator apps and passkeys, and why passkeys stop phishing. Next comes authorization: least privilege, role-based and attribute-based access control. Then single sign-on and federation, and how SAML, OpenID Connect, JWTs and OAuth actually differ. After that we cover sessions and tokens and the joiner, mover and leaver lifecycle with SCIM provisioning. We also look at privilege creep, complete offboarding, just-in-time access, privileged access management, access reviews, orphan accounts and identity governance. We finish with logs and SIEMs, adaptive authentication, zero trust, customer and partner identities, machine identities and secrets managers, and one complete IAM architecture.
+
+CHAPTERS
+
+0:00   So many IAM acronyms
+0:13   IAM in a real company: Sarah's story
+1:39   The three A's: authentication, authorization, accounting
+2:54   Where an identity lives: HR, directories, Active Directory
+4:17   Passwords and multi-factor authentication
+5:46   Passkeys and why they stop phishing
+6:27   Account recovery and the help desk
+6:41   Least privilege
+7:33   Role-based and attribute-based access control
+9:08   Single sign-on (SSO) and federation
+10:39  SAML, OpenID Connect and JWT
+11:27  OAuth and access tokens
+12:33  Sessions and refresh tokens
+13:16  Joiners, movers and leavers
+14:09  SCIM provisioning
+15:25  Privilege creep and offboarding
+16:35  Temporary access and just-in-time elevation
+17:25  Privileged access management (PAM)
+18:22  Segregation of duties and access reviews
+19:46  Orphan accounts and identity governance (IGA)
+20:53  Logs and SIEM
+21:48  Adaptive authentication and zero trust
+23:08  Customer identity (CIAM) and partners
+24:17  Machine identities and secrets managers
+25:15  One IAM architecture
+27:09  A different ending
+27:51  What IAM is really about
+
+WHO THIS IS FOR
+Beginners who feel buried under IAM acronyms, developers who use "Sign in with Google" or OAuth every day without knowing what happens underneath, IT and help desk staff moving into identity or security roles, and anyone preparing for cloud, security or IAM interviews where these concepts come up.
+
+#iam #cybersecurity #identitymanagement
+
+===== dZh68SpsgoI 2026-10-22T11:50:11+00:00 30159 I Bet Nobody Has Ever Explained the OOP Concepts Like This Before
+In this video, Cloud X Berry explains Object-Oriented Programming (OOP) in a simple and beginner friendly way.
+
+Sam opens the Berry's Pizza app, orders two large pizzas and a cold drink, pays, and watches the order status move from Placed to Baking to On the way. Behind that screen, the app has to remember the order, calculate the total, process the payment and track the status. With one customer, a handful of variables and functions is enough. With hundreds of orders, more menu items and new ways to pay, that same code turns into a mess where anything can change anything.
+
+We start with the version that has no objects: separate variables for every order and functions that pass them around. Then we build OOP up piece by piece: what an object really is, how a class works as a blueprint for many objects, and how __init__ sets each one up. Months later something goes wrong, and that is where encapsulation comes in, explained with a bank account and with why it is not the same thing as security. As the menu grows we look at inheritance and the is-a relationship, then composition with a family combo, and why many developers prefer composition. Polymorphism replaces a ladder of type checks, with a short Python example where each item calculates its own price. We also cover duck typing, method overriding and overloading, abstraction with a car's brake pedal, interfaces and abstract classes for card and wallet payments, and the difference between encapsulation and abstraction. We finish with a recap of the four pillars and how to think like a developer when deciding whether OOP fits.
+
+CHAPTERS
+
+0:00 Berry's Pizza: the ordering app
+0:59 When separate variables stop scaling
+1:51 What an object ?
+2:37 Classes: one blueprint, many objects
+4:31 Encapsulation explained 
+6:17 Inheritance and the is-a relationship
+7:21 Composition: the family combo
+8:18 Why prefer composition over inheritance
+9:03 Polymorphism: removing type checks
+10:13 Python example: calculate_price()
+11:34 Checkout and multiple payment methods
+12:26 Abstraction: the brake pedal
+13:31 Interfaces, contracts and abstract classes
+14:33 Encapsulation vs abstraction
+16:54 The four pillars of OOP
+17:44 Think like a developer
+
+WHO THIS IS FOR
+Beginners who know basic programming and want OOP to finally click, students learning classes and objects in Python, Java or C#, and anyone preparing for interviews where the four pillars of OOP come up.
+
+#oop #python #programming
+
+===== SMYzc9FMXj0 2026-10-21T12:18:54+00:00 125391 NCM Just Killed LLM: This Time, It Might Be for Real
+In this video, Cloud X Berry explains Next Concept Modeling (NCM) in a simple and beginner-friendly way.
+
+Ask an AI to write a short summary and it writes the first word, then the next, then the next. Every word has to wait for the one before it. That's how most language models generate text. Now imagine a different approach: sketch the shape of the whole answer first, then fill in the details in a handful of passes. That's the idea behind NCM, a new research method from Stanford, and on one benchmark it runs up to 31× faster than a diffusion language model.
+
+But a headline number like "31× faster" is easy to misread. So instead of hype, we answer three simple questions: How does NCM actually generate text? What did the results really show? And what does it mean for developers today?
+
+We start with how language models write: autoregressive generation, one token at a time, and why each step must wait for the last. Then diffusion language models, which refine every position
+over several passes, and the trade-off between them. Next comes coarse-to-fine generation: what a "concept" really is in NCM, codes arranged in levels, the multi-scale tokenizer and the transformer generator that writes a whole level in parallel. We compare how diffusion revisits the whole sequence while NCM moves on, and why function evaluations and wall-clock time matter.
+Then the results: the XSum summarization benchmark (comparable ROUGE-L quality, 31× faster on a single NVIDIA H100), LM1B and OpenWebText, Sudoku and structured tasks, and German-to-English
+translation with minimum Bayes risk decoding. We finish with the open questions (scale, bounded output formats, reconstruction quality), the published checkpoints on Hugging Face, why NCM is still an LLM, and three practical lessons for developers.
+
+CHAPTERS
+
+0:00   Word by word, or sketch first?
+0:23   Next Concept Modeling from Stanford
+0:31   Up to 31× faster, but faster than what?
+1:05   How autoregressive models generate text
+2:04   Diffusion language models and the trade-off
+2:25   Coarse to fine generation
+3:23   What is a "concept"?
+3:45   The tokenizer and the generator
+4:46   A whole level in parallel
+5:08   Diffusion revisits, NCM moves on
+5:51   Function evaluations and wall-clock time
+6:23   The XSum experiment
+6:51   What 31× does not mean
+7:20   More results: LM1B and OpenWebText
+7:50   Sudoku and structured tasks
+8:59   Translation and MBR decoding
+9:54   Open questions: scale, format, reconstruction
+11:31  Can you download NCM?
+12:30  Is NCM still an LLM?
+13:08  Three lessons for developers
+14:03  A new way to study text
+
+WHO THIS IS FOR
+Developers who keep seeing "X times faster" AI headlines and want to know what they really mean, students and beginners curious about how language models generate text, ML engineers comparing
+autoregressive, diffusion and coarse-to-fine approaches, and anyone who wants new AI research explained as one clear picture instead of a pile of jargon.
+
+#ai #machinelearning #llm
+
+===== yMbUr5op98Y 2026-10-20T13:21:10+00:00 30653 The Complete JavaScript Ecosystem Explained in 20 Minutes
+In this video, Cloud X Berry explains the JavaScript ecosystem in a simple and beginner-friendly way.
+
+You open a JavaScript tutorial and within five minutes you've met Node.js, npm, TypeScript, Vite, React, Bun and Deno. Everyone talks about them like you already know what they are, and nobody
+explains how they fit together. That's the moment most beginners decide JavaScript is confusing. The language isn't the hard part. The hard part is the pile of names around it.
+
+So instead of a list of tools, we build one connected picture. Every name you keep hearing answers one simple question: What runs my code? Where do I get code from others? How do I catch mistakes early? How do I get it to users?
+
+We start with the language itself: ECMAScript as the rule book, and the engine (V8) that runs it. Then the runtimes: the browser, Node.js, Deno and Bun, and what each lets your code reach. We look at why JavaScript is interpreted, how just-in-time compilation turns hot code into fast machine code, and how one thread with an event loop handles thousands of users. Next come libraries vs frameworks (React, Next.js, Express) and npm: packages, package.json, the lock
+file, pnpm and Yarn. We cover the Shai-Hulud supply-chain worm and the habits that keep you safe. Then TypeScript, TypeScript 7 written in Go, build tools like Vite and Rolldown, linters, formatters and tests. We finish with ES2015 and yearly updates like Temporal, choosing a Node
+LTS version, and what people actually build with JavaScript, from websites to mobile apps, desktop apps and the edge.
+
+CHAPTERS
+
+0:00   JavaScript is confusing?
+0:48   ECMAScript, the rule book
+1:10   The JavaScript engine (V8)
+2:01   Runtimes: browser, Node.js, Deno, Bun
+3:57   Compiled vs interpreted
+5:33   JIT: how JavaScript got fast
+6:45   One thread and the event loop
+8:38   Libraries vs frameworks
+10:13  npm and packages
+12:16  Supply-chain attacks (Shai-Hulud)
+13:42  TypeScript
+15:16  Build tools and Vite
+16:27  Linters, formatters and tests
+17:33  ES2015 and Temporal
+18:26  Node LTS versions
+19:18  What people build with JavaScript
+20:26  The full picture
+
+WHO THIS IS FOR
+Beginners who feel buried under JavaScript tool names, developers coming from Python or Java who want the ecosystem explained as one picture, self-taught programmers who use npm and Node every
+day without knowing what happens underneath, and anyone preparing for web development or full-stack interviews where these concepts come up.
+
+#javascript #nodejs #webdevelopment
+
+===== 3zFOJz9zi0Q 2026-10-19T16:17:37+00:00 49069 JSON vs JSONL vs NDJSON: The Most Confused Topic Finally Makes Sense
+In this video, Cloud X Berry explains JSONL (JSON Lines), what it is, how it differs from regular JSON and NDJSON, and when you should choose it, in a simple and beginner-friendly way.
+
+If you've worked with APIs, configuration files or data pipelines, you've used JSON. It's simple, readable, and supported by almost every programming language. But the moment your data grows into
+millions of records  or you need to process data as it arrives, one big JSON array starts working against you. The parser may need the entire document before it can hand you the first record.
+
+JSONL fixes that with something as small as a new line character. Instead of wrapping every record inside one large array, each record sits on its own line as an independent JSON object. The data
+doesn't change, only how it's organized. And that one change decides how your application reads, processes and stores it.
+
+We start with plain JSON and a single array of three customers, then rewrite the same data as JSON Lines, Alice on line one, Bob on line two, Carol on line three. Then we see why it matters: reading
+one line at a time instead of the whole file, memory that follows the record instead of the file size, and streaming parsers. We look at where JSONL shows up in the real world, pandas, Spark,
+Hadoop and the command line, application logging with append-only writes, machine learning datasets trained in batches, and data engineering pipelines that split work into parallel chunks. Then the
+other side: why JSON is still the right choice for API responses, browsers, configuration files and document databases. We cover NDJSON, the .jsonl and .ndjson extensions and the edge cases to check, and finish with one question to ask before you pick a format for your next pipeline.
+
+CHAPTERS
+
+
+0:45   What is JSON?
+1:57   Parse the whole document
+3:38   pandas reads JSONL
+4:46   Machine learning
+5:49   Should you replace every JSON file?
+6:36   Where JSONL fits
+6:58   What about NDJSON?
+7:23   .jsonl and .ndjson
+7:48   What to remember
+7:56   JSON vs JSONL
+
+WHO THIS IS FOR
+Developers who use JSON every day but have never needed to think about its shape, backend and data engineers working with logs, large files or streaming pipelines, ML engineers preparing training
+datasets, beginners who want to understand why file formats matter, and anyone preparing for system design or data engineering interviews where data formats and streaming come up.
+
+#jsonl #json #dataengineering #backend #systemdesign #bigdata #programming
+
+===== sR2ceadjNUc 2026-10-19T12:16:25+00:00 9717 How GPUs Work? The Full Architecture Explained
+What’s Actually Inside a GPU? Every Component Explained
+
+What happens inside a graphics card when it runs a game or trains an AI model? This video takes you inside a modern GPU, layer by layer. We start with the silicon die and the streaming multiprocessors, then go down to CUDA cores, warp schedulers, registers and caches. From there it covers VRAM, memory bandwidth, tensor cores, RT cores, PCI Express, NVLink and the power and cooling systems that keep it all running.
+
+Each component is pulled out of the card, explained on its own with 3D animation, and put back in place. By the end you’ll see how they work together as one system.
+
+⏱️ Chapters
+0:38 The silicon die
+1:35 Streaming multiprocessors (SM)
+2:18 CUDA cores: thousands of calculations at once
+3:19 Warp scheduler: who decides what runs next
+4:13 Registers: the fastest storage
+5:03 Shared memory
+6:04 L1 cache
+6:27 L2 cache
+6:56 VRAM: GDDR memory chips
+7:53 Memory bandwidth
+8:44 Memory controllers & interconnect
+9:30 Tensor cores and AI acceleration
+10:33 The graphics pipeline: rasterization, textures, shaders
+11:08 RT cores and ray tracing
+11:39 How the CPU talks to the GPU
+11:52 PCI Express
+12:21 Multi-GPU and NVLink
+12:36 Power delivery and cooling
+13:24 Recap: the whole GPU architecture
+14:14 What GPU spec sheets really mean
+14:29 Balancing compute, memory and communication
+14:50 Final thoughts
+
+Subscribe to Cloud X Berry for more deep technical concepts explained in a way that makes them easier to understand.
+
+#GPU #NVIDIA #GPUArchitecture #CUDA
+
+===== MqMD3Rbvl0Q 2026-10-18T12:33:10+00:00 39939 The 4 Lines Every CLAUDE.md Needs that Make Claude 100x Better
+Want to master Backend System Design and learn how to design scalable, real-world applications?
+
+We've created a complete course to help you understand system design concepts, make better architectural decisions, and prepare for real-world engineering challenges.
+
+Check out the course below and start building your system design skills today! 👇
+
+https://www.udemy.com/course/the-complete-backend-system-design-guide/?referralCode=70F570B3E5870F8B47D6
+--------------------------------------------------------------------------------------------------------------------------
+
+
+
+
+In this video, Cloud X Berry explains the four behavioural principles every CLAUDE.md needs, in a simple and beginner-friendly way.
+
+AI coding agents can write code, fix bugs and build features. But if you’ve used them on real projects, you’ve probably run into the same frustrating habits. They make assumptions without asking. They turn a simple requirement into a complicated implementation. They change code nobody asked them to touch. And they say everything works without testing it. These aren’t random mistakes. They are habits, and four short lines in your Claude Code instructions can change them.
+
+The principles come from Andrej Karpathy Skills, an open-source GitHub project that turns those observations into four rules. We go through each one with a concrete example. First, “Don’t assume”: an agent asked to export user data that picks JSON, includes every user and writes a file, all before checking a single requirement. Second, “Minimum code”: a percentage-discount function that should be three lines but becomes a set of classes, interfaces and config objects. Third, “Touch only what you must”: a one-line email validation fix that turns into a sprawling diff of renamed variables and reformatted files. Fourth, “Define success criteria”: an authentication bug where changing a password should log out existing sessions, and why the fix isn’t done until a test proves it.
+
+We finish with how to use these guidelines in practice, why they don’t replace your own project context, and the four things to focus on whenever you work with an AI coding agent.
+
+CHAPTERS:
+0:33 Principle 1: Don’t assume
+1:39 Principle 2: Minimum code, nothing speculative
+2:38 Principle 3: Touch only what you must
+3:44 Principle 4: Define success criteria
+4:46 Where to find the guidelines
+5:24 Recap: the four things to focus on
+
+WHO THIS IS FOR
+Developers who use Claude Code or other AI coding agents on real projects and are tired of over-built code, surprise edits and “it works” claims that don’t hold up. Also anyone writing or improving a CLAUDE.md file who wants rules that change the agent’s behaviour instead of just adding noise, and teams deciding how much to trust an agent working on its own.
+
+#claudecode #claudemd #aicoding #karpathy #aiagents #softwareengineering
+
+===== RXhU9-oQCjY 2026-10-17T14:22:57+00:00 122170 10 Insanely Useful CLI Tools That Make Developers 10x More Productive
+Want to master Backend System Design and learn how to design scalable, real-world applications?
+
+We've created a complete course to help you understand system design concepts, make better architectural decisions, and prepare for real-world engineering challenges.
+
+Check out the course below and start building your system design skills today! 👇
+
+https://www.udemy.com/course/the-complete-backend-system-design-guide/?referralCode=70F570B3E5870F8B47D6
+-----------------------------------------------------------------------------------------------------------
+In this video, Cloud X Berry walks through 10 modern CLI tools that can make your developer workflow highly productive.
+
+We spend a lot of our day in the terminal: Git, Docker, configuration files, data, networking, even local AI models. Most of us already have the handful of commands we type every day, but a newer generation of tools can turn jobs that normally take several commands, a browser tab or a separate application into one simple command. None of them try to replace the tools you already use; each one makes one specific task noticeably easier.
+
+We start with dnsglobe, which watches a DNS change propagate across public resolvers around the world right from the terminal, so you stop refreshing a website. gitlogue turns your Git history
+into an animated replay, so you can watch a codebase evolve commit by commit. VisiData gives you a spreadsheet-like interface for CSV files and other datasets, even on a remote machine with no
+GUI. oxker puts your Docker containers, status, resource usage and logs into one terminal interface instead of a dozen separate commands. llmfit checks your hardware and scores local LLMs
+on memory, speed, quality and context size before you spend time downloading one.
+
+Then croc sends files and folders directly between two computers, end-to-end encrypted and resumable, with no SSH keys or port forwarding to set up. grex generates a regular expression
+from example strings you want to match, Unicode included. kondo scans old projects for build artifacts, dependencies and node_modules folders and shows how much disk space they take before you clean them up. Worktrunk makes Git worktrees easy to create, switch, list and remove, which is especially handy when you run AI coding agents such as Claude Code on parallel branches. And
+yq lets you read, filter, update, merge and convert YAML, JSON, XML, CSV and TOML from the command line, which makes it a natural fit for scripts and CI/CD pipelines.
+
+CHAPTERS
+0:30  1. dnsglobe: watch DNS propagation from the terminal
+1:17  2. gitlogue: replay your Git history as an animation
+2:02  3. VisiData: explore CSV files and datasets in the terminal
+2:47  4. oxker: manage Docker containers in one interface
+3:35  5. llmfit: find local AI models that fit your hardware
+4:28  6. croc: send files between computers, end-to-end encrypted
+5:10  7. grex: generate regular expressions from examples
+5:54  8. kondo: clean build artifacts and free disk space
+6:46  9. Worktrunk: manage Git worktrees (and AI coding agents)
+7:37  10. yq: read and update YAML, JSON, XML, CSV and TOML
+8:40  Recap of all 10 tools
+
+WHO THIS IS FOR
+Developers who live in the terminal and want a faster workflow, DevOps and backend engineers juggling Docker, DNS, Git and YAML configs every day, and anyone experimenting with local AI models who wants to know which ones their machine can actually run.
+
+#cli #terminal #developertools #devops #git #docker #productivity
+
+===== b4IlyJSIlL0 2026-10-16T12:39:58+00:00 82701 10 Backend Design Pattern Laws of Senior Engineers and Architects
+In this video, Cloud X Berry explains 10 backend design patterns worth understanding before 2027, in a simple and beginner-friendly way.
+
+When you start backend development, everything looks simple. You pick a language, choose a framework, connect a database, build a few APIs, and it all works. Then the application grows. More features land, more developers join the same codebase, and the business keeps changing its mind. Code that looked perfectly fine on day one becomes hard to understand and risky to touch. Design patterns exist for exactly this moment: they are proven ways to structure code
+around problems that keep coming back.
+
+We go through ten of them, one problem at a time. Repository keeps database access out of your business logic, so you can test with a mock and swap MySQL for PostgreSQL without rewriting the app. Factory gives you one place to create the right payment provider, whether that's Stripe, Razorpay or PayPal. Singleton keeps one shared instance of things like configuration and logging, and we look at why it is so easy to overuse. Strategy replaces a growing pile of if-else discount rules with interchangeable strategies. Observer lets an
+order service publish an ORDER PLACED event while inventory, email, loyalty and analytics react on their own, which is the same idea behind Kafka, RabbitMQ, Azure Service Bus, AWS SNS and Google Pub/Sub. Builder replaces a constructor with 10 or 15 parameters with a readable, step-by-step build. Adapter translates every external API's format into one consistent interface. Decorator layers caching, logging, metrics and authorization around a service without changing it, just like middleware. CQRS separates commands from queries so reads and writes can scale on their own, and we cover when it's worth the complexity. Circuit breaker stops one failing payment gateway from taking your whole application down, with the CLOSED, OPEN and HALF-OPEN states explained step by step.
+
+We finish by looking at how these patterns work together in a real backend, and why understanding the problem behind each one matters far more than memorising its definition.
+
+CHAPTERS
+
+
+0:45  1. Repository pattern
+2:02  2. Factory pattern
+3:08  3. Singleton pattern
+4:14  4. Strategy pattern
+5:29  5. Observer pattern
+6:52  6. Builder pattern
+8:08  7. Adapter pattern
+9:27  8. Decorator pattern
+10:41 9. CQRS
+11:55 10. Circuit breaker pattern
+13:27 Recap: the 10 patterns
+
+WHO THIS IS FOR
+Backend developers who have moved past "it works" and want code that stays easy to maintain, extend and test as the project grows; engineers who keep hearing pattern names in code reviews and want them to actually click; and anyone preparing for backend, system design or software architecture interviews.
+
+#designpatterns #backend #softwarearchitecture #systemdesign #programming #cleancode
+
+===== Nxy_UROEkd4 2026-10-15T14:57:01+00:00 98336 I Wish Someone Explained Programming to Me Like This
+Programming Basics Explained: Everything You Need Before Your First Language
+
+If you've ever opened a coding tutorial and felt buried under new words, this video is for you. Instead of explaining each term on its own, we build one small coffee ordering app and pick up every core idea as the app needs it. By the end you'll know what data types, variables, constants, operators, functions, objects and arrays are, how compilers, interpreters and transpilers turn your code into something a computer can run, and why some code runs in the browser while the rest stays on the server.
+
+These ideas barely change from one language to the next, so once they click, Python, JavaScript, Java, C# and Go all get much easier to learn.
+
+Chapters
+00:00 Introduction
+00:26 The coffee ordering app we'll build
+00:40 Machine code and why programming languages exist
+01:31 Syntax
+01:55 Data types
+03:35 Variables and constants
+04:33 Static vs dynamic typing
+05:43 Operators
+07:03 Functions
+09:10 Objects
+10:47 Arrays
+12:30 Compilers, interpreters and transpilers
+15:56 High-level vs low-level languages
+16:44 Client-side vs server-side code
+19:01 Recap
+
+If this helped you, subscribe to cloudxberry for more beginner-friendly explainers on programming and software engineering.
+
+#programming #coding #learntocode #programmingforbeginners #softwareengineering
+
+===== gjCBASA-1as 2026-10-14T12:36:52+00:00 200001 Reverse Engineer Anything (REA) Explained: The Software Industry Will Never Be the Same
+In this video, Cloud X Berry explains REA (Reverse Engineer Anything) in a simple and beginner-friendly way.
+
+You're using an application and there's a feature you really like. You want to understand how it works and build something similar in your own project. The problem is you don't have the source code. You can click around, watch what it does and test it, but the implementation stays hidden. Traditionally, working that out could take an experienced reverse engineer days or even weeks. REA is an open source project that hands that investigation to an AI coding agent, and it crossed 42,000 GitHub stars in under a week.
+
+We start with what REA actually is. It isn't a decompiler. It's a coordination layer between your AI coding agent and the specialized tools that do the real analysis: Ghidra, Hopper and IDA Pro for native binaries, plus workflows for JavaScript and Electron apps, .NET
+assemblies, Android apps, websites and firmware. Then we walk through the GitHub repository and the three stages REA is built around: decompile, understand and recreate. We look at how
+one common interface sits in front of many tools, how investigation context carries across tool calls, and what is in the catalog of 139 MCP tools. From there we set it up with npx rea-agents setup and follow a practical example: tracing how a Notes app's exporter formats titles, then rebuilding that formatter and checking it against 14 test cases.
+
+Then the part most videos skip. REA can't give you back the original source code, and we explain why. We cover prompt injection hidden in the software you're analyzing, why REA is not a sandbox, what gets sent to your model provider, when reverse engineering is legally allowed, and the practical limits you should plan around. We finish with the workflow worth keeping long after this tool: gather evidence, follow it, then build something new and test it.
+
+Chapters
+0:00:35 Meet REA: Reverse Engineer Anything
+0:02:34 Exploring the GitHub repository
+0:03:55 Decompile, understand, recreate
+0:05:37 One interface for many analysis tools
+0:06:58 What REA can analyze
+0:08:17 139 MCP tools and the agent's judgment
+0:09:24 Setting up REA
+0:12:20 Can REA recover the original source code?
+0:13:38 Security: prompt injection and why REA is not a sandbox
+0:15:16 Is reverse engineering legal?
+0:16:33 Practical limitations
+0:17:42 The takeaway: gather, follow, build
+
+WHO THIS IS FOR
+Developers who have looked at a feature in someone else's app and wondered how it really works, engineers using AI coding agents who want to point them at more than their own codebase, security learners curious about decompilers and binary analysis, and anyone who
+needs to understand an unfamiliar dependency, protocol or legacy system without its original documentation.
+
+#reverseengineering #aiagents #mcp #ghidra #cybersecurity #softwareengineering
+
+===== TR0RU2pmMeA 2026-10-13T12:11:18+00:00 338630 I Bet Nobody Has Ever Explained the Networking Topics Like This Before
+In this video, Cloud X Berry explains the 20 networking topics every developer should know, in a simple and beginner-friendly way.
+
+Your app works on your laptop. The database is running, the credentials are right and yet the app can't connect. The request leaves, disappears somewhere in between, and all you get back is
+a timeout. That is the moment most developers realise networking was never really explained to them as one connected picture. It was handed over as twenty separate definitions to memorise.
+
+So instead of definitions, we follow one request. A passenger opens RideNow, taps Request Ride, and a driver appears on the map a few seconds later. Simple on the outside, but underneath, that
+one tap travels from the phone, through the home router, across the internet and into RideNow's backend, and every networking concept solves one specific problem along the way.
+
+We start with where the phone is: IP addresses, IPv4 vs IPv6, and private vs public IPs. Then how it finds RideNow at all, DNS turning a name into an address, and ports picking the right application on that machine. We drop down to the local network with MAC addresses and ARP, then leave the house: routing hop by hop, and NAT letting a private address talk through a public one.
+
+Inside RideNow we split the infrastructure with subnets and hand new machines their configuration with DHCP. Then the connection itself, TCP, the three-way handshake, HTTPS and TLS keeping the data private, and HTTP carrying the actual request. As RideNow grows we add load balancers, reverse proxies and firewalls, then WebSockets for live driver location and UDP for when fresh beats complete. We finish with the OSI model, not as seven layers to recite in an interview, but
+as a way to find exactly where a problem is happening.
+
+CHAPTERS
+
+1:30   01 · IP address
+4:50   02 · DNS
+5:48   03 · Ports
+6:48   04 · MAC address
+7:39   05 · ARP
+8:30   06 · Routing
+9:17   07 · NAT
+10:18  08 · Subnetting
+11:16  09 · DHCP
+12:17  10 · TCP
+13:07  11 · Three-way handshake
+13:51  12 · HTTPS and TLS
+15:02  13 · HTTP
+15:41  14 · Load balancer
+16:33  15 · Reverse proxy
+17:40  16 · Firewall
+18:50  17 · WebSockets
+20:18  18 · UDP
+21:29  OSI model
+22:50  Recap: one request, start to finish
+
+
+WHO THIS IS FOR
+Developers who have shipped apps but still feel lost when something "can't connect", backend engineers who want to debug network issues instead of guessing, beginners who want networking to finally click as one picture, and anyone preparing for system design or DevOps interviews where these concepts come up.
+
+#networking #systemdesign #backend #devops #tcpip #dns #computernetworking
+
+===== wwSeLs0daEc 2026-10-12T16:36:55+00:00 5842 WebMCP Will Finally Make Sense After This Video
+🤖 Make your automation better — no more blocks, no more re-logins. Cloud Browser free: https://bit.ly/cloud-browser_cloud_berry
+
+Promo code: CLOUDXBERRY2 — get 2GB of proxy traffic
+
+In this video, Cloud X Berry explains WebMCP in a simple and beginner-friendly way.
+
+AI agents are getting very good at using websites, and there's still a big problem with how they do it. An agent opens a page, looks at it, guesses which button does what, fills in a form, clicks something and hopes it works. It's impressive when it does. Then a button moves, a CSS class changes, a modal pops up, and the agent that worked yesterday starts making mistakes. That isn't a bug in the agent. It's what happens when a machine has to read a website the way a human would, and WebMCP is the proposed web standard built to fix it.
+
+We start with the way agents work today: browser actuation. The agent reads the DOM, guesses what each element means, then simulates clicks and keystrokes. It's fragile because the website never says what it can actually do. So we flip the question: what if the website could tell the agent exactly what it can do? For example: this is the checkout operation, these are the inputs it needs, and this is the result it returns.
+
+From there we build the idea up piece by piece. We cover what WebMCP is and who is developing it (the W3C Web Machine Learning Community Group), and its two ways in: a JavaScript API and HTML annotations. If you already know MCP, we show how WebMCP moves tools from a backend server into the browser, so the page itself becomes an MCP server. We then walk through the three ideas at its core:
+
+Discovery: the page tells the agent which tools exist.
+Schema: inputs and outputs are explicitly defined.
+State: tools work with what's live in the page right now.
+
+Next we follow one real request, "show me my orders from last week", first by browser actuation and then through an order lookup tool that reuses the logic you already have. After that comes the part most explainers skip. Tools can be marked read-only or consequential, with user confirmation before checkout runs. Untrusted content, like reviews that could hide instructions, gets flagged. And a small set of explicit tools makes agents more predictable and easier to monitor. We finish honestly: where backend MCP still makes more sense, where WebMCP fits best, its current limitations, and why the best way to think about it right now is progressive enhancement.
+
+WHO THIS IS FOR
+
+Web developers who keep hearing "WebMCP" and want the idea to actually click.
+Front-end engineers wondering how to make their existing app usable by AI agents without rebuilding it.
+Developers who already know MCP and want to see where the browser fits in.
+Anyone building or evaluating AI agents that currently scrape and click their way through the web.
+
+#webmcp #mcp #aiagents #webdevelopment #javascript #modelcontextprotocol
+
+===== XFNggsFFZJw 2026-10-11T12:48:40+00:00 120839 AI Engineer Full Course in 3 Hours [FREE]
+This is a full course on how modern AI systems actually work, and instead of jumping between disconnected examples, we learn everything by building one imaginary agent from start to finish. It's a refund agent for Cloud X Berry, a made-up online store, and it starts out simple: a customer says their order arrived broken and asks for a refund. By the end of the course that same agent is calling tools, pulling answers from company documents, running on real infrastructure, getting tested and red-teamed, and handling live traffic in production.
+
+Every time the agent hits a wall, we stop and learn the idea that gets it past that wall. When it can only reply but can't actually do anything, we look at what makes something an agent and how tool calling works. When it needs to reach other systems, we cover MCP, agent skills, and AI gateways. When it doesn't know your company's policies, we get into RAG, knowledge graphs, and how to keep a knowledge base from going stale. From there we look at where a model's behavior comes from and how teams change it with fine-tuning, LoRA, distillation, and reinforcement learning, what kind of hardware all of this runs on and what it really costs, and finally what it takes to keep an AI system working once it's live.
+
+You don't need a machine learning background for this. If you're a developer, an engineer, a product person, or just someone who wants to understand what's going on under the hood of the AI tools everyone's talking about, this course is meant for you. Everything is explained visually, one step at a time, and each idea builds on the one before it.
+
+Chapters
+0:00:00 Course Intro
+0:02:38 Module 1 Intro: From Answering to Doing
+0:03:26 1. What Makes Something an Agent
+0:06:08 2. Five Core Subsystems Around an Agent: Perception, Reasoning, Action, Learning, Communication
+0:09:40 3. Single Agent vs. Multi-Agent: When One Isn't Enough
+0:13:09 4. Agent Memory: Why Agents Forget
+0:16:53 5. The Context Window as a Budget: The "Lost in the Middle" Problem
+0:21:05 Module 1 Recap: The Shape of an Agent
+0:22:01 Module 2 Intro: From One Agent to a System
+0:22:47 6. Tool Calling: How an Agent Does Something
+0:28:20 7. MCP (Model Context Protocol): A Standard Way for Agents to Reach Tools
+0:33:13 8. MCP vs. Agent Skills: Two Different Answers to the Same Problem
+0:37:54 9. Agent Roles and Boundaries: Why Multi-Agent Systems Need Clear Ownership
+0:43:01 10. The AI Gateway: A Different Front Door for AI Traffic Than a Website Needs
+0:47:46 Module 2 Recap: Where Every Request Gets Checked
+0:49:07 Module 3 Intro: Giving an Agent Something to Stand On
+0:50:00 11. Beyond Basic RAG: Why Simple Retrieval Stops Working
+0:54:53 12. A Field Guide to RAG Variants: When Simple, Self-Correcting, or Agentic RAG Applies
+1:00:03 13. Knowledge Graphs vs. GraphRAG vs. Graph Engineering: Three Different Jobs
+1:05:34 14. Agentic RAG: When Retrieval Becomes a Decision Instead of a Step
+1:10:14 15. Building a Living Knowledge Base Instead of a Notes Graveyard
+1:15:44 Module 3 Recap: When the Answer Lives in a Document
+1:17:07 Module 4 Intro: Where a Model's Behavior Comes From
+1:17:56 16. Data Architecture for AI: Pipelines, Versioning, and Keeping Training Data Honest
+1:23:31 17. From Early Neural Networks to Transformers: Why Today's Models Look This Way
+1:29:19 18. Changing a Model: Knowledge, Behavior, or Size?
+1:34:18 19. LoRA: How Teams Fine-Tune Without Retraining Everything
+1:38:59 20. Distillation: Teaching a Small Model to Act Like a Big One
+1:43:37 21. Reinforcement Learning's Role in Modern Model Training
+1:49:08 Module 4 Recap: Where Behavior Comes From, and How to Change It
+1:50:29 Module 5 Intro: What It Takes to Run These Systems
+1:51:19 22. The Chip Alphabet: CPU, GPU, TPU, NPU, and Why the Difference Matters
+1:55:54 23. What CUDA Does, and Why AI Software Depends on It
+2:00:42 24. Inside a GPU: What's Happening During Training vs. Inference
+2:05:47 25. Clouds Built for AI: Why "Cloud" Isn't One Thing Anymore
+2:10:59 26. Prompt Caching and Other Cost Levers Most Teams Miss
+2:16:19 Module 5 Recap: What Runs Underneath, and What It Costs
+2:17:42 Module 6 Intro: How You Know It Works, and Keeps Working
+2:18:38 27. SDLC vs. AIDLC: Why the Development Lifecycle Itself Has to Change
+2:23:16 28. DevOps vs. MLOps vs. LLMOps, and Tracing Every Request
+2:27:42 29. AI Evals: How Production Teams Know a System Still Works
+2:32:59 30. Why AI Projects Fail in Production
+2:37:21 31. AI Red Teaming: Testing a System Before Someone Else Does
+2:42:17 32. Platform Engineering for AI: Building the Internal Roads Other Teams Drive On
+2:47:06 33. Putting It Together: The Anatomy of a Production-Ready AI System
+2:52:35 Module 6 Recap: The Whole System, End to End
+
+If this helped you make sense of how AI systems fit together, consider subscribing. I'd also love to hear in the comments which part clicked for you, or what you'd like me to go deeper on next.
+
+#ArtificialIntelligence #AIAgents #MachineLearning #RAG
+

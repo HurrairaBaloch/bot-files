@@ -1,0 +1,11 @@
+What is an LLM — and how it actually works.
+
+WHAT: A Large Language Model is AI trained on huge amounts of text (books, code, the web) to predict what comes next.
+
+HOW: You type a prompt in. The model predicts the next small piece of text, then the next — until a full answer comes out. Patterns from training drive it.
+
+Takeaway: an LLM doesn't look things up — it predicts the next piece of text from patterns.
+
+Follow @bytecodemedia for more AI foundations.
+
+#llm #ai #machinelearning #techtips #softwareengineer

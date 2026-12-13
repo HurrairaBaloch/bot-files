@@ -1,0 +1,41 @@
+{
+  "file": "01_references\\instagram\\02_DfHOkIwxHnx.mp4",
+  "duration_s": 82.71,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "video_codec": "vp9",
+  "audio_codec": "aac",
+  "size_mb": 7.75,
+  "meta": {
+    "title": "Video by app.engineering",
+    "description": "How WeChat become an App for Everything?",
+    "uploader": "App Engineering",
+    "channel": "app.engineering",
+    "view_count": null,
+    "like_count": 3004,
+    "tags": null,
+    "webpage_url": "https://www.instagram.com/reel/DfHOkIwxHnx/"
+  },
+  "transcript": {
+    "language": "en",
+    "words": 234,
+    "segments": 27
+  },
+  "scene_count": 3,
+  "avg_shot_len_s": 27.57,
+  "scenes": [
+    [
+      0.0,
+      55.53
+    ],
+    [
+      55.53,
+      60.13
+    ],
+    [
+      60.13,
+      82.7
+    ]
+  ]
+}

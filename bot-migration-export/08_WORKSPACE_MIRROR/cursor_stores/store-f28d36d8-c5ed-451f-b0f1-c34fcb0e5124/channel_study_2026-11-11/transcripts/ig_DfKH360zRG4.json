@@ -1,0 +1,87 @@
+{
+  "language": "en",
+  "prob": 1,
+  "duration": 92.4865,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.48,
+      "text": "Claude, I don't want my vibe coded app getting me in legal trouble, so please add a privacy policy,"
+    },
+    {
+      "start": 6.48,
+      "end": 12.16,
+      "text": "add terms of service, add a cookie banner, add unsubscribe option to marketing emails,"
+    },
+    {
+      "start": 12.16,
+      "end": 17.92,
+      "text": "set data retention limits, fix color contrast, remove fake countdown timers,"
+    },
+    {
+      "start": 17.92,
+      "end": 23.68,
+      "text": "add alt text, enable keyboard navigation, don't use customer logos without permission,"
+    },
+    {
+      "start": 23.68,
+      "end": 29.28,
+      "text": "verify image, font, and code licenses, enable data access and deletion requests,"
+    },
+    {
+      "start": 29.28,
+      "end": 35.6,
+      "text": "remove dark patterns, label AI generated content, add a checkbox to accept the privacy policy and"
+    },
+    {
+      "start": 35.6,
+      "end": 41.52,
+      "text": "terms of service, add a refund policy, make subscriptions easy to cancel, stop collecting"
+    },
+    {
+      "start": 41.52,
+      "end": 48.0,
+      "text": "unnecessary data, remove fake reviews, remove unsupported claims, obtain parental consent"
+    },
+    {
+      "start": 48.0,
+      "end": 52.96,
+      "text": "before collecting children's data, record acceptance of the terms, check open source"
+    },
+    {
+      "start": 52.96,
+      "end": 59.76,
+      "text": "license obligations, add separate marketing consent, remove false SOC2 claims, check DMCA"
+    },
+    {
+      "start": 59.76,
+      "end": 66.32,
+      "text": "registration requirements, prevent unauthorized AI training on user data, disclose auto renewals,"
+    },
+    {
+      "start": 66.32,
+      "end": 72.88,
+      "text": "audit third-party SDKs, analytics, and tracking, set up data processing agreements, block trackers"
+    },
+    {
+      "start": 72.88,
+      "end": 78.88,
+      "text": "until users consent, publish a sub-processors list, state realistic uptime commitments,"
+    },
+    {
+      "start": 78.96,
+      "end": 85.04,
+      "text": "remove hidden fees, add business contact details, and most importantly, make no mistakes."
+    },
+    {
+      "start": 85.6,
+      "end": 90.24,
+      "text": "Comment safe and I'll send you the complete checklist. This is not legal advice."
+    },
+    {
+      "start": 90.24,
+      "end": 94.8,
+      "text": "Have a qualified lawyer review your app."
+    }
+  ]
+}

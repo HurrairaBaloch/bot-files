@@ -1,0 +1,1 @@
+Fan at 100%, wrong chip. Which chip is doing the work in your phone right now: CPU, GPU, TPU or NPU? Comment one word. Full breakdown: https://youtu.be/58znTaYTDqE

@@ -1,0 +1,14 @@
+Your interviewer asks: one slow dependency freezes every caller.
+How do you stop the cascade?
+That's the classic circuit breaker interview question.
+The common wrong answer: just keep retrying the slow service.
+Each call holds a thread, waiting on a timeout.
+The caller runs out of threads, and its own callers fail too.
+The right answer: wrap the call in a circuit breaker.
+In the closed state, calls flow through and the breaker counts failures.
+Too many failures, and it trips open. Calls fail fast with a fallback.
+After a cool-down, it goes half-open and lets one trial call through.
+If the trial fails, it opens again. If it works, it closes.
+Recap: retries pile up. A breaker fails fast, then probes.
+Comment how you would answer it.
+Timeout, trip, wait, probe, recover. How would you answer?

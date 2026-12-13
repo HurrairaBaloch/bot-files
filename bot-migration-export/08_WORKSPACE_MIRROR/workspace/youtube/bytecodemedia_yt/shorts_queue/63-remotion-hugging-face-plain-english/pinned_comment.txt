@@ -1,0 +1,1 @@
+Need an AI model? Don't train one from scratch. Which model will you try first on Hugging Face? Comment one word. How ChatGPT actually works: https://youtu.be/52Esovl-QW4

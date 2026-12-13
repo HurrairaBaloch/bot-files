@@ -1,0 +1,12 @@
+[
+ "Your request took 0.07 seconds, and 9 things happened before you saw the page.",
+ "I timed it with curl, on example dot com.",
+ "Stops one and two: the browser parses the URL, and checks its cache.",
+ "Three, DNS. Cached, so under one millisecond.",
+ "Four, the TCP handshake. Done at one millisecond.",
+ "Five, TLS. The secure handshake is the slow part. Forty six milliseconds.",
+ "Six and seven: the request goes out, and the first byte comes back at sixty five milliseconds.",
+ "Eight, the download. Nine, the browser draws the page.",
+ "Which stop is slowest on your site? Comment it.",
+ "Full nine stops in the related video. Six of those took 0.07 seconds."
+]

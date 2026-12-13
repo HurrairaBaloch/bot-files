@@ -1,0 +1,29 @@
+{
+ "reviewed_at": "2026-11-02 11:45 PKT",
+ "source": "FB: Meta Business Suite Insights > Content table only (rows matched by caption/date). IG: Reels grid tile view counts only. No Reel played or opened.",
+ "watch_time_unit": "table value inferred as ms (watch_time/views matches avg play column)",
+ "fb_median_views_ref": 54.5,
+ "fb_median_3s_hold_ref": 0.18,
+ "ig_median_grid_views_last10_oct21_30": 130.5,
+ "reels": [
+  {"platform":"facebook","slot":"fb_10:30","date":"2026-10-31","slug":"remotion-cpu-gpu-tpu-npu","url":"https://www.facebook.com/reel/1687629602788117",
+   "views":65,"reach":56,"viewers":57,"views_3s":9,"hold_3s":0.138,"watch_time_ms":154027,"avg_watch_s":2.37,"avg_play_time_table_s":3,
+   "views_15s":null,"views_1min":null,"completion":null,"interactions":0,"comments":0,"shares":0,"saves":0,"sends":0,"follows":0,"vs_median_views":1.19,
+   "note":"Frozen since ~25h (65). Above FB median on views; hook weak (13.8% 3s hold, pre-question-hook opener)."},
+  {"platform":"facebook","slot":"fb_extra_14:00","date":"2026-10-31","slug":"neon-linux-folders-plain-english","url":"https://www.facebook.com/reel/2271543630083231",
+   "views":25,"reach":23,"viewers":23,"views_3s":6,"hold_3s":0.24,"watch_time_ms":124758,"avg_watch_s":4.99,"avg_play_time_table_s":5,
+   "views_15s":null,"views_1min":null,"completion":null,"interactions":0,"comments":0,"shares":0,"saves":0,"sends":0,"follows":0,"vs_median_views":0.46,
+   "note":"IG re-post; frozen since ~22h. Good hold, no distribution (re-posts already stopped 2026-11-01)."},
+  {"platform":"instagram","slot":"ig_10:00","date":"2026-10-31","slug":"remotion-cs-concepts-map","url":"https://www.instagram.com/bytecodemedia/reel/DfJWx69BOpL/",
+   "views":136,"completion":null,"sends":null,"saves":null,"avg_watch_s":null,"hold_3s":null,"skip_rate":null,"vs_median_views":1.04,
+   "note":"Grid count only (132 at ~26h). At IG baseline."}
+ ],
+ "context": {
+  "fb_2026-11-01_vpn_10:30_~25h":{"views":70,"reach":59,"viewers":59,"views_3s":13,"hold_3s":0.186,"watch_time_ms":330414,"avg_watch_s":4.72,"interactions":0,
+     "note":"First FB build with the question + struck-out wrong idea frame-0 hook: best Remotion FB hold so far (18.6%, just above 18% median) and 2x the CPU/GPU avg watch."},
+  "fb_2026-11-02_laptop_specs_10:30_~1h":{"views":2,"viewers":0},
+  "ig_grid":{"DfOgYBuhy26_uuid_nov2_~2h":151,"DfL7m6cPLq6_senior_rules_nov1_~26h":118}
+ },
+ "diagnosis": "No new weakness. FB CPU/GPU beat the FB median on views but leaked at the hook (13.8%); the Nov 1 VPN build with the new question+strike frame-0 hook lifted FB 3s hold to 18.6% and avg watch to 4.7s at ~25h, the first sign the presentation-rule hook works. FB interactions remain 0 across the board. IG flat at ~130 baseline; UUID Reel is pacing ahead (151 at ~2h).",
+ "fix": "No code change. MASTER note 2026-11-02: keep the frame-0 question+strike hook mandatory; confirm VPN at its Nov 3 48h review; IG next build favours the UUID-style concrete-scenario X-vs-Y if it holds."
+}

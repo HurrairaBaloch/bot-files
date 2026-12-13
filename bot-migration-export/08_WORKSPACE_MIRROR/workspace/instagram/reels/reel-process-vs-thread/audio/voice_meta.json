@@ -1,0 +1,29 @@
+{
+ "engine": "kokoro-onnx (Kokoro-82M v1.0)",
+ "voice": "af_heart",
+ "speed": 0.82,
+ "texts": [
+  "One browser tab crashed. The other twenty kept running. That's the difference between a process and a thread.",
+  "A process has its own isolated memory. Threads share their process's memory, so they're cheap, but one bad thread can take them all down.",
+  "Here's proof in Python. A thread bumps the counter, and we see one. A child process bumps it too, but the parent still sees one, because the child changed its own copy.",
+  "Chrome runs each site in its own renderer process. If one crashes, the browser process and the other tabs keep going.",
+  "Use threads to share data fast, and guard it with locks. Use processes when you need isolation.",
+  "Recap. A process has its own memory, while threads share one process. Pick isolation or speed."
+ ],
+ "files": [
+  "scene_00.wav",
+  "scene_01.wav",
+  "scene_02.wav",
+  "scene_03.wav",
+  "scene_04.wav",
+  "scene_05.wav"
+ ],
+ "durations": [
+  6.94,
+  10.13,
+  12.39,
+  8.29,
+  6.56,
+  7.21
+ ]
+}

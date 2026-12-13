@@ -1,0 +1,11 @@
+Your SQL filter uses equals NULL and returns zero rows.
+Why did every matching row vanish?
+This is the classic SQL where null interview trap.
+Picture unlabeled boxes. You match a label that does not exist, so nothing comes back.
+Step one: NULL means unknown, not a value you can compare with equals.
+Step two: equals NULL is never true, so every row is skipped.
+Run it. Equals NULL returns zero. IS NULL finds the missing emails.
+The fix: write IS NULL when you mean missing, not equals NULL.
+Recap: equals NULL finds nothing. IS NULL finds the missing rows.
+Send this to a friend learning SQL. One word: equals or is?
+Now try that equals NULL filter again.

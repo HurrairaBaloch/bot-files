@@ -1,0 +1,6 @@
+5 scored hook variants (score /100)
+1. [specific problem callout] "In Python, round of two point five gives you two." + frame0 REPL '>>> round(2.5)' -> 2 — 88  <- PICKED (spoken 10 words)
+2. [negative contrast] "round(2.5) is not 3 in Python." — 80
+3. [curiosity gap] "Python rounds 2.5 down and 3.5 up. Why?" — 76
+4. [outcome preview] "Your totals drift? Python's rounding is why not." — 55
+5. [question] "What does round(2.5) return?" — 62 (no output at 0s)

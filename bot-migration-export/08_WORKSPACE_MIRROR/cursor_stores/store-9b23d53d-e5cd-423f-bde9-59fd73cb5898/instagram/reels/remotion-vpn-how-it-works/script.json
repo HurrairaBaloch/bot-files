@@ -1,0 +1,9 @@
+[
+ {"id":"hook","text":"You turned on a VPN, and ads still know you. Why?"},
+ {"id":"myth","text":"A VPN does not make you anonymous. Here is what it really does."},
+ {"id":"tunnel","text":"It wraps your traffic in an encrypted tunnel, from your phone to the VPN server."},
+ {"id":"isp","text":"Your Wi-Fi and internet provider see scrambled data going to one server, not the sites you visit."},
+ {"id":"sites","text":"Websites see the VPN server's IP address, not your home IP address."},
+ {"id":"cant","text":"But it can't hide your logins, your cookies, or your browser fingerprint. And the VPN company can see where your traffic goes."},
+ {"id":"verdict","text":"So a VPN hides your address, not you. That's why ads still know you."}
+]

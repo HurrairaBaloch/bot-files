@@ -1,0 +1,38 @@
+{
+ "soft_top_caption_4_7_words": {
+  "pass": true,
+  "info": "top captions word counts=[6, 6, 6, 6, 6, 6, 6]"
+ },
+ "soft_no_camera_pan": {
+  "pass": true,
+  "info": "staticCam=True camera moves=0"
+ },
+ "soft_arrow_flow_max_1": {
+  "pass": true,
+  "info": "arrows=0 flows(clustered by >3s gap)=0"
+ },
+ "soft_patterns_2_4": {
+  "pass": false,
+  "info": "pattern kinds=[] + arrow_flow=False"
+ },
+ "soft_theme_differs_prev3": {
+  "pass": true,
+  "info": "theme=java-rust differs from 3 Reels (dE>=20.0)"
+ },
+ "soft_motions_2_3": {
+  "pass": false,
+  "info": "toolkit motions=[]"
+ },
+ "soft_motion_set_differs_prev": {
+  "pass": false,
+  "info": "no motions"
+ },
+ "soft_dynamic_top_caption": {
+  "pass": true,
+  "info": "topCaptions=7 word_timings=107"
+ },
+ "soft_max_hold_3s": {
+  "pass": true,
+  "info": "longest static stretch=2.00s from 0.00s"
+ }
+}

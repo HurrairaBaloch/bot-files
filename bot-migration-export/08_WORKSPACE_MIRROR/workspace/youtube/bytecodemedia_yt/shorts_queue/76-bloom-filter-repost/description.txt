@@ -1,0 +1,15 @@
+How does an app say "username taken" without asking the database? A Bloom filter.
+
+A Bloom filter is just a row of bits + a few hash functions:
+• Any bit is 0 → definitely NOT in the set (skip the database)
+• All bits are 1 → MAYBE (confirm in the database)
+False positives can happen. False negatives never do.
+
+~10 bits per item keeps false positives near 1%, so a billion names fit in about 1.2 GB.
+Cassandra, HBase and Bigtable use them to skip disk reads.
+
+Where would you use one? Comment below 👇
+
+Subscribe for more programming Shorts: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+#Shorts #bloomfilter #systemdesign #softwareengineering #backend #programming #datastructures #coding

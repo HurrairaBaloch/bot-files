@@ -1,0 +1,53 @@
+{
+ "slug": "neon-git-vs-github",
+ "n": 47,
+ "source_path": "/workspace/instagram/reels/neon-git-vs-github/out",
+ "source_published": "FB 2026-10-25 10:30:03 PKT https://www.facebook.com/reel/1867790124380384",
+ "title": "Git vs GitHub: Why Your First git push Fails",
+ "alt_titles": [
+  "Git vs GitHub Explained: Why git push Fails (Beginner Fix)",
+  "git push Not Working? Git vs GitHub in Plain English",
+  "src refspec main does not match any: Git vs GitHub Fix",
+  "Git and GitHub Are Not the Same Thing (First Push Fix)"
+ ],
+ "description": "Git vs GitHub explained for beginners: why your first git push fails.\nGit is the tool on your computer that saves your code history. GitHub is a website that hosts a copy of your repo. Until you add a remote, git push has nowhere to go. A plain git init can also still name your branch master, so pushing main fails with: src refspec main does not match any.\nFix, in GitHub's own order:\ngit remote add origin https://github.com/you/app.git\ngit branch -M main\ngit push -u origin main\n\nFull video: How to Use AI as a Developer, 7 Senior Dev Rules: https://youtu.be/t_uXaF6orNk\n\nFollow ByteCode Media:\nInstagram: https://www.instagram.com/bytecodemedia/\nFacebook: https://www.facebook.com/profile.php?id=61594163806336\nSubscribe: https://www.youtube.com/@bytecodemedia?sub_confirmation=1\n\n#shorts #coding #programming #developer #softwareengineer #tech\n\nWhich did you learn first? One word in the comments: GIT or GITHUB.\n",
+ "pinned_comment": "Which did you learn first? One word in the comments: GIT or GITHUB.",
+ "tags": [
+  "git vs github",
+  "git and github",
+  "git vs github explained",
+  "git push",
+  "git push not working",
+  "git push error",
+  "src refspec main does not match any",
+  "git remote add origin",
+  "git tutorial for beginners",
+  "github tutorial",
+  "learn git",
+  "version control",
+  "git basics",
+  "programming",
+  "software engineer"
+ ],
+ "playlist": "Explained in Plain English",
+ "related_video": "t_uXaF6orNk",
+ "made_for_kids": false,
+ "altered_content": "No",
+ "category": "Science & Technology",
+ "language": "English",
+ "duration_s": 50.27,
+ "resolution": "1080x1920",
+ "sha256": "8fb2e562bab47addaaa7426797f29edc193b84842b07e946bb86c6566fa49936",
+ "approved_reel": {
+  "verdict": "APPROVE",
+  "score": 86,
+  "approved_sha": "8fb2e562bab47addaaa7426797f29edc193b84842b07e946bb86c6566fa49936",
+  "slot": "fb_10:30 2026-10-25 (re-review after fix)"
+ },
+ "thumbnail": "cover.png",
+ "hashtags": "#shorts #coding #programming #developer #softwareengineer #tech",
+ "planned_publish": "2026-10-28 11:00 PKT",
+ "staged_at": "2026-10-26T09:15:00",
+ "draft_source": "ByteCode YouTube SEO pack 2026-10-26 (awaiting tech expert APPROVE)",
+ "vidiq": "not checked this run (no browser step); verify title/tags on vidIQ search results page before upload"
+}

@@ -1,0 +1,20 @@
+{
+ "slot": "2026-10-27 10:30 PKT fb_10:30 (Facebook only)",
+ "title": "AWS vs Azure: which cloud should you learn first?",
+ "hooks": "5 scored hook variants (score /100: problem-first, concrete output at 0s, <=10 words, curiosity, beginner-relatable for FB)\n1. [specific problem callout] \"This cloud command failed over one word.\" + frame0 terminal $ aws vm create -> Found invalid choice 'vm' + \"vm\" IS AN AZURE WORD \u2014 87  <- PICKED (7 words)\n2. [debate] \"AWS or Azure? Pick wrong and nothing works... or does it?\" \u2014 78\n3. [curiosity gap] \"Same server, two names. Which do you learn first?\" \u2014 77\n4. [negative contrast] \"You don't need both clouds. You need one.\" \u2014 70\n5. [title-only] \"AWS vs Azure for beginners.\" \u2014 55 (no broken output)\n",
+ "code": [
+  [
+   "sandbox/demo.sh",
+   "code_demo.sh"
+  ],
+  [
+   "sandbox/run_output.txt",
+   "code_run_output.txt"
+  ],
+  [
+   "sources.txt",
+   "sources.txt"
+  ]
+ ],
+ "notes": "Type: tech war / X vs Y comparison (non-gotcha, broad FB). neon_motion v3; two-colour orange AWS vs blue Azure (+ lime/yellow accents; prev FB pink/lime/cyan), quiz_pizzicato_96bpm music (prev FB electro_drive_124bpm). Opener = red terminal with real aws-cli/2.38.6 error ($ aws vm create -> Found invalid choice 'vm') + shaking \"vm\" IS AN AZURE WORD tile + AWS server = EC2 / AZURE server = VM tiles at frame 0. 11 scenes, 49.6s, longest 6.02s (wins). Growing comparison table: EC2 vs Azure Virtual Machines, S3 vs Blob Storage, Lambda vs Azure Functions. 'Type 1 for AWS, or 2 for Azure' vote scene 22.2-26.4s (~45-53%) + end CTA + caption question. Fair: AWS wins where local jobs ask for it, Azure wins at Microsoft shops; no market-share numbers, no winner crowned. Facts: Microsoft Learn 'Azure for AWS professionals' service mappings (EC2<->Virtual Machines, S3<->Blob Storage, Lambda<->Functions, IAM<->Entra ID); beginner certs AWS Certified Cloud Practitioner / AZ-900. YT https://youtu.be/0YzZpwNnViw (oEmbed author ByteCode Media; closest architecture/system-design match, no cloud long video exists; differs from today's IG t_uXaF6orNk and previous FB EqL0rSYmgjo)."
+}

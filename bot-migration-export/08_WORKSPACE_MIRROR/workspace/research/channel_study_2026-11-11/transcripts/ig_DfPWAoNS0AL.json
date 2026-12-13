@@ -1,0 +1,192 @@
+{
+  "language": "en",
+  "prob": 1,
+  "duration": 88.02825,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.16,
+      "text": "Claude, I don't want attackers abusing my API credits"
+    },
+    {
+      "start": 3.16,
+      "end": 5.2,
+      "text": "and costing me thousands of dollars."
+    },
+    {
+      "start": 5.2,
+      "end": 8.96,
+      "text": "So please, keep secret keys out of front-end code."
+    },
+    {
+      "start": 8.96,
+      "end": 11.32,
+      "text": "Revoke and replace leaked keys."
+    },
+    {
+      "start": 11.32,
+      "end": 13.48,
+      "text": "Add bot checks to public forms."
+    },
+    {
+      "start": 13.48,
+      "end": 16.0,
+      "text": "Limit fake signups and trial abuse."
+    },
+    {
+      "start": 16.0,
+      "end": 18.16,
+      "text": "Set daily quotas per user."
+    },
+    {
+      "start": 18.16,
+      "end": 20.64,
+      "text": "Cap input tokens and chat history."
+    },
+    {
+      "start": 20.64,
+      "end": 22.92,
+      "text": "Separate test and prod keys."
+    },
+    {
+      "start": 22.92,
+      "end": 25.4,
+      "text": "Verify paid access on the server."
+    },
+    {
+      "start": 25.4,
+      "end": 27.68,
+      "text": "Protect checkout from card testing."
+    },
+    {
+      "start": 27.68,
+      "end": 29.96,
+      "text": "Rate limit per user and IP."
+    },
+    {
+      "start": 30.0,
+      "end": 32.48,
+      "text": "Limit verification emails and texts."
+    },
+    {
+      "start": 32.48,
+      "end": 35.24,
+      "text": "Lock models and token limits server side."
+    },
+    {
+      "start": 35.24,
+      "end": 36.88,
+      "text": "Cap output tokens."
+    },
+    {
+      "start": 36.88,
+      "end": 39.52,
+      "text": "Limit paid third-party API calls."
+    },
+    {
+      "start": 39.52,
+      "end": 41.6,
+      "text": "Limit simultaneous requests."
+    },
+    {
+      "start": 41.6,
+      "end": 43.96,
+      "text": "Prevent duplicate billable requests."
+    },
+    {
+      "start": 43.96,
+      "end": 46.4,
+      "text": "Reserve quota before the paid call."
+    },
+    {
+      "start": 46.4,
+      "end": 49.16,
+      "text": "Cap retries and skip permanent errors."
+    },
+    {
+      "start": 49.16,
+      "end": 51.64,
+      "text": "Limit upload size and processing time."
+    },
+    {
+      "start": 51.64,
+      "end": 54.08,
+      "text": "Block zip bombs and giant images."
+    },
+    {
+      "start": 54.08,
+      "end": 56.88,
+      "text": "Use signed, expiring file URLs."
+    },
+    {
+      "start": 56.88,
+      "end": 58.96,
+      "text": "Block public rights to storage."
+    },
+    {
+      "start": 58.96,
+      "end": 61.0,
+      "text": "Delete expired temp files."
+    },
+    {
+      "start": 61.0,
+      "end": 62.88,
+      "text": "Set log retention limits."
+    },
+    {
+      "start": 62.88,
+      "end": 65.04,
+      "text": "Prevent recursive function triggers."
+    },
+    {
+      "start": 65.04,
+      "end": 66.64,
+      "text": "Set job timeouts."
+    },
+    {
+      "start": 66.64,
+      "end": 69.04,
+      "text": "Stop scheduled jobs from overlapping."
+    },
+    {
+      "start": 69.04,
+      "end": 71.52,
+      "text": "Limit batch sizes and query results."
+    },
+    {
+      "start": 71.52,
+      "end": 74.28,
+      "text": "Cap autoscaling and serverless concurrency."
+    },
+    {
+      "start": 74.28,
+      "end": 76.8,
+      "text": "Track spending by user and service."
+    },
+    {
+      "start": 76.8,
+      "end": 78.48,
+      "text": "Detect spending spikes."
+    },
+    {
+      "start": 78.48,
+      "end": 80.4,
+      "text": "Alert before hitting the budget."
+    },
+    {
+      "start": 80.4,
+      "end": 83.04,
+      "text": "Stop paid requests when the budget runs out."
+    },
+    {
+      "start": 83.04,
+      "end": 85.0,
+      "text": "Add a spending kill switch."
+    },
+    {
+      "start": 85.0,
+      "end": 88.04,
+      "text": "Test that parallel requests can't bypass limits."
+    }
+  ]
+}

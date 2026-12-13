@@ -1,0 +1,116 @@
+1
+00:00:00,150 --> 00:00:01,410
+Your server won't start.
+
+2
+00:00:01,790 --> 00:00:02,910
+Address already in use.
+
+3
+00:00:03,330 --> 00:00:03,870
+Don't reboot.
+
+4
+00:00:04,570 --> 00:00:06,670
+Another program is already listening on
+
+5
+00:00:06,670 --> 00:00:07,150
+that port.
+
+6
+00:00:07,770 --> 00:00:09,090
+One command finds it.
+
+7
+00:00:09,600 --> 00:00:12,000
+Run sudo ss -ltnp,
+
+8
+00:00:12,140 --> 00:00:13,640
+filtered to port 80.
+
+9
+00:00:14,260 --> 00:00:15,300
+L means listening,
+
+10
+00:00:15,840 --> 00:00:16,900
+T means TCP,
+
+11
+00:00:17,720 --> 00:00:18,540
+N keeps port numbers,
+
+12
+00:00:18,920 --> 00:00:20,140
+and P shows the process.
+
+13
+00:00:20,810 --> 00:00:21,990
+Why sudo?
+
+14
+00:00:21,990 --> 00:00:23,790
+Without root, it only shows your
+
+15
+00:00:23,790 --> 00:00:24,530
+own processes.
+
+16
+00:00:25,410 --> 00:00:26,510
+Other users' stay hidden.
+
+17
+00:00:27,140 --> 00:00:27,860
+There it is:
+
+18
+00:00:27,860 --> 00:00:29,980
+apache2 is holding port 80.
+
+19
+00:00:30,710 --> 00:00:32,730
+Fix it: stop that service with
+
+20
+00:00:32,730 --> 00:00:36,050
+sudo systemctl stop apache2,
+
+21
+00:00:36,050 --> 00:00:37,310
+or move your app to another
+
+22
+00:00:37,310 --> 00:00:37,610
+port.
+
+23
+00:00:38,230 --> 00:00:39,100
+No ss?
+
+24
+00:00:39,150 --> 00:00:42,430
+sudo lsof -i :80 works too.
+
+25
+00:00:42,990 --> 00:00:44,470
+Port in use means someone is
+
+26
+00:00:44,470 --> 00:00:45,210
+already listening.
+
+27
+00:00:45,990 --> 00:00:46,610
+Find them first.
+
+28
+00:00:47,190 --> 00:00:47,990
+Ever hit this?
+
+29
+00:00:48,230 --> 00:00:49,030
+Yes or no?
+

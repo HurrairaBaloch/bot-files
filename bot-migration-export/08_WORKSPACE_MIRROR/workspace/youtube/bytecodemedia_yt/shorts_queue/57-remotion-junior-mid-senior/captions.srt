@@ -1,0 +1,64 @@
+1
+00:00:00,150 --> 00:00:02,510
+Three years of coding, and still called junior?
+
+2
+00:00:03,250 --> 00:00:04,770
+The title isn't about years.
+
+3
+00:00:05,290 --> 00:00:06,090
+It's about scope.
+
+4
+00:00:06,740 --> 00:00:09,400
+A junior finishes a task someone else planned.
+
+5
+00:00:10,050 --> 00:00:13,010
+A mid-level dev owns a whole feature, start to
+
+6
+00:00:13,010 --> 00:00:13,250
+finish.
+
+7
+00:00:13,880 --> 00:00:16,740
+A senior owns the problem, and decides what not
+
+8
+00:00:16,740 --> 00:00:17,120
+to build.
+
+9
+00:00:17,770 --> 00:00:20,350
+In code review, a junior asks what's wrong.
+
+10
+00:00:21,000 --> 00:00:22,600
+A mid explains why it's wrong.
+
+11
+00:00:23,230 --> 00:00:26,130
+A senior fixes the pattern, so it stops happening.
+
+12
+00:00:26,870 --> 00:00:29,430
+And seniors say no to work that doesn't matter.
+
+13
+00:00:29,880 --> 00:00:31,460
+So the jump isn't more code.
+
+14
+00:00:31,920 --> 00:00:35,020
+It's more ownership. Own one thing end to end,
+
+15
+00:00:35,200 --> 00:00:36,180
+and the title follows.
+
+16
+00:00:36,880 --> 00:00:37,940
+Three years or not.
+

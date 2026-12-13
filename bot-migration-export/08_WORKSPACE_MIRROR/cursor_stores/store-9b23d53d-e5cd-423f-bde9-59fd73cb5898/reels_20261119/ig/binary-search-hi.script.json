@@ -1,0 +1,77 @@
+{
+  "id": "binary-search",
+  "title": "Binary search: 1 arab mein 30 steps",
+  "category": "ALGORITHMS",
+  "short": "BINARY SEARCH",
+  "theme": "magenta",
+  "gap_s": 0.25,
+  "voices": {
+    "hi": {
+      "voice": "hi-IN-MadhurNeural",
+      "rate": "+14%",
+      "sync_shift": 0.085
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "*Binary* *search*: *1* *arab* mein ek naam, sirf *30* steps.",
+      "hi": "Binary search: 1 अरब में एक नाम, सिर्फ़ 30 steps।"
+    },
+    {
+      "id": "problem",
+      "text": "Seedha tareeqa? Har naam ek ek kar ke *check* karo. Bad luck ho toh, *1* *arab* checks.",
+      "hi": "सीधा तरीक़ा? हर नाम एक एक कर के check करो। Bad luck हो तो, 1 अरब checks।"
+    },
+    {
+      "id": "sorted",
+      "text": "Lekin agar list *sorted* hai, toh ek *trick* sab badal deti hai.",
+      "hi": "लेकिन अगर list sorted है, तो एक trick सब बदल देती है।"
+    },
+    {
+      "id": "trick",
+      "text": "*Beech* wala naam kholo. Aap ka naam us se *pehle* hai ya *baad* mein? Aadhi list *gayab*.",
+      "hi": "बीच वाला नाम खोलो। आप का नाम उस से पहले है या बाद में? आधी list ग़ायब।"
+    },
+    {
+      "id": "halve",
+      "text": "Har step pe list *aadhi*. *100* crore, *50* crore, *25* crore... aur *30* steps mein, sirf *1* naam bachta hai.",
+      "hi": "हर step पे list आधी। 100 करोड़, 50 करोड़, 25 करोड़... और 30 steps में, सिर्फ़ 1 नाम बचता है।"
+    },
+    {
+      "id": "math",
+      "text": "Kyun *30*? Kyunke *2* ko *30* baar *double* karo, toh *1* *arab* se upar. Data double ho, toh bas *1* step aur.",
+      "hi": "क्यों 30? क्योंकि 2 को 30 बार double करो, तो 1 अरब से ऊपर। Data double हो, तो बस 1 step और।"
+    },
+    {
+      "id": "twist",
+      "text": "Lekin *twist*: Java ki binary search mein ek line ka *bug* tha, jo lagbhag *9* *saal* chhupa raha.",
+      "hi": "लेकिन twist: Java की binary search में एक line का bug था, जो लगभग 9 साल छुपा रहा।"
+    },
+    {
+      "id": "bug",
+      "text": "Beech nikalne ke liye *low* plus *high*, phir *2* se divide. Badi list pe yeh sum *2.1* *arab* se upar gaya, int ki *limit*, aur number *negative*.",
+      "hi": "बीच निकालने के लिए low plus high, फिर 2 से divide। बड़ी list पे ये sum 2.1 अरब से ऊपर गया, int की limit, और number negative।"
+    },
+    {
+      "id": "fix",
+      "text": "*Fix* ek line ka: *low* plus, *high* minus *low* ka *aadha*. Ab sum kabhi limit tak *jata* hi nahi.",
+      "hi": "Fix एक line का: low plus, high minus low का आधा। अब sum कभी limit तक जाता ही नहीं।"
+    },
+    {
+      "id": "real",
+      "text": "Yahi trick *git* *bisect* mein hai. *1,000* commits mein se *bug* wala commit, sirf *10* steps mein.",
+      "hi": "यही trick git bisect में है। 1000 commits में से bug वाला commit, सिर्फ़ 10 steps में।"
+    },
+    {
+      "id": "recap",
+      "text": "List *sorted*. *Beech* se shuru. Har step *aadha*. *30* steps, *1* *arab*.",
+      "hi": "List sorted। बीच से शुरू। हर step आधा। 30 steps, 1 अरब।"
+    },
+    {
+      "id": "cta",
+      "text": "*1* *lakh* items, kitne steps? *Comment* mein batao, aur *follow* karo.",
+      "hi": "1 लाख items, कितने steps? comment में बताओ, और follow करो।"
+    }
+  ]
+}

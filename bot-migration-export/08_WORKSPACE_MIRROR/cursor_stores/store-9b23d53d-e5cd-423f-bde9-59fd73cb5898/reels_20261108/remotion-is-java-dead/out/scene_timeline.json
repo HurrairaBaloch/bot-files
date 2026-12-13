@@ -1,0 +1,78 @@
+[
+  {
+    "at": 0,
+    "title": "cat 00-verdict.txt",
+    "lines": [
+      "Java is NOT dead.",
+      "Android / Spring / Minecraft",
+      "TIOBE #3 / Nov 2026"
+    ],
+    "note": "Source-backed notes; actual cat output."
+  },
+  {
+    "at": 3.06,
+    "title": "cat 01-tiobe.txt",
+    "lines": [
+      "Java: #3",
+      "November 2026",
+      "TIOBE popularity index",
+      "NOT a job-openings count"
+    ],
+    "note": "Source: www.tiobe.com/tiobe-index/"
+  },
+  {
+    "at": 11.837,
+    "title": "cat 02-android.txt",
+    "lines": [
+      "Android: Java supported",
+      "New apps: Kotlin-first",
+      "Java APIs still supported",
+      "Kotlin != Java removed"
+    ],
+    "note": "Source: developer.android.com/kotlin/first"
+  },
+  {
+    "at": 19.824,
+    "title": "cat 03-spring-bank.txt",
+    "lines": [
+      "Spring: Java backends",
+      "Deutsche Bank: Java",
+      "Java 21 + Spring Boot",
+      "Private Bank systems"
+    ],
+    "note": "Sources: spring.io / Deutsche Bank careers"
+  },
+  {
+    "at": 28.302,
+    "title": "cat 04-minecraft.txt",
+    "lines": [
+      "Minecraft: Java Edition",
+      "PC / Mac / Linux",
+      "A distinct edition",
+      "Not all Minecraft = Java"
+    ],
+    "note": "Source: minecraft.net \u2014 edition comparison"
+  },
+  {
+    "at": 36.353,
+    "title": "cat 05-context.txt",
+    "lines": [
+      "Older != obsolete",
+      "Systems need maintenance",
+      "Requirements first",
+      "Ecosystems matter"
+    ],
+    "note": "Advice, not a market-size or jobs claim."
+  },
+  {
+    "at": 45.621,
+    "title": "cat 06-verdict.txt",
+    "lines": [
+      "Do not pick from a meme.",
+      "Check the ecosystem.",
+      "Java is NOT dead.",
+      "Dead or alive?"
+    ],
+    "note": "No invented adoption / salary numbers."
+  }
+]

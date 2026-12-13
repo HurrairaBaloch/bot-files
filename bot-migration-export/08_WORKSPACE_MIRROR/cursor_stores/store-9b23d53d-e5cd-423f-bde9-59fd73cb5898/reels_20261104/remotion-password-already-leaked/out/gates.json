@@ -1,0 +1,42 @@
+{
+ "duration_35_55": {
+  "pass": true,
+  "info": "41.8s"
+ },
+ "first_frame_check": {
+  "pass": true,
+  "info": "tech=['password'] broken_output='\\'Nobody uses \"password\"\\' struck out at frame 0, swapped to \\'Seen 52M+ times\\'; Have I Been Pwned' lit=18.5% (manifest+pixels; no OCR on box)"
+ },
+ "tech_spelling": {
+  "pass": true,
+  "info": "clean"
+ },
+ "empty_frame_check": {
+  "pass": true,
+  "info": "samples=83 min_lit=2.04% empty_at=[]"
+ },
+ "early_payoff_6s": {
+  "pass": true,
+  "info": "payoff 'Seen 52M+ times' at 3.4s"
+ },
+ "spoken_hook_problem_first": {
+  "pass": true,
+  "info": "first spoken sentence='Think nobody still uses the password, password?' words=7 title_only=False (title goes on the tile; speak the broken result first, <=10 words)"
+ },
+ "safe_zone_4x5_icons": {
+  "pass": true,
+  "info": "max_outside_px=0 fail_frames=[] overlay=/workspace/instagram/reels/remotion-password-already-leaked/out/safe_zone_overlay.png"
+ },
+ "end_card_logo_subscribe": {
+  "pass": true,
+  "info": "props.dur=39.89 video=41.80s end_card_grab=/workspace/instagram/reels/remotion-password-already-leaked/out/end_card.png (needs Remotion engine >=2026-10-30 safe build)"
+ },
+ "caption_box_in_safe": {
+  "pass": true,
+  "info": "top caption min y=335 (>=285), bottom caption box max y=1589 (<=1635) incl glow/scale, grab=/workspace/instagram/reels/remotion-password-already-leaked/out/caption_box_grab.png"
+ },
+ "bottom_caption_no_unspoken_preview": {
+  "pass": true,
+  "info": "chunks=23 preview_fail=0 "
+ }
+}

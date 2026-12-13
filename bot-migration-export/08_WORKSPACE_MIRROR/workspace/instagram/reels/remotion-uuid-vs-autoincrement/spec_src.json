@@ -1,0 +1,390 @@
+{
+ "themeId": "network-teal",
+ "date": "2026-11-02",
+ "staticCam": true,
+ "hook": {
+  "big": [
+   ""
+  ],
+  "win": {
+   "title": "",
+   "lines": []
+  },
+  "out": -5,
+  "back": 9999,
+  "shake": 9999
+ },
+ "titles": [
+  [
+   0,
+   "",
+   ""
+  ]
+ ],
+ "cam": [
+  [
+   0,
+   450,
+   500,
+   1
+  ]
+ ],
+ "nodes": [],
+ "arrows": [],
+ "fitEnd": false,
+ "topCaptions": [
+  [
+   0,
+   "IDs *1, 2, 3* or UUID?"
+  ],
+  [
+   "@Auto increment",
+   "Two servers, *one ID 7*"
+  ],
+  [
+   "@So teams",
+   "UUID v4: *122 random bits*"
+  ],
+  [
+   "@But random",
+   "Random IDs *scatter* the index"
+  ],
+  [
+   "@UUID version 7",
+   "UUID v7: *time first*"
+  ],
+  [
+   "@So new",
+   "New IDs land *in order*"
+  ],
+  [
+   "@In Postgres",
+   "In Postgres 18: *uuidv7()*"
+  ],
+  [
+   "@So remember",
+   "Many servers? *UUID v7*"
+  ]
+ ],
+ "blocks": [
+  {
+   "type": "strike",
+   "at": -0.6,
+   "wrong": "/users/1, 2, 3",
+   "right": "IDs that scale",
+   "icon": "Hash",
+   "swapAt": "@Is that",
+   "note": "next ID = last + 1",
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "code",
+   "at": "@But two",
+   "title": "merge.sql",
+   "key": 2,
+   "hlAt": "@hand out",
+   "swapAt": "@So teams",
+   "bad": [
+    "-- server A: id 7",
+    "-- server B: id 7",
+    "INSERT ... merge"
+   ],
+   "good": [
+    "",
+    ""
+   ],
+   "badOut": "> ERROR: duplicate key",
+   "goodOut": "",
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "bignum",
+   "at": "@So teams",
+   "value": 122,
+   "unit": "random bits in UUID v4",
+   "countDur": 2.8,
+   "top": 515,
+   "height": 950,
+   "big": true,
+   "bits": 128,
+   "fixed": [
+    48,
+    49,
+    50,
+    51,
+    64,
+    65
+   ]
+  },
+  {
+   "type": "table",
+   "at": "@So remember",
+   "cols": [
+    "Setup",
+    "Pick"
+   ],
+   "rows": [
+    [
+     "One small DB",
+     "Auto-increment"
+    ],
+    [
+     "Many servers",
+     "UUID v7"
+    ]
+   ],
+   "key": 1,
+   "keyAt": 2.6,
+   "top": 515,
+   "height": 950,
+   "rowAt": [
+    1.1,
+    4.15
+   ],
+   "hlRows": [
+    [
+     1,
+     1.1
+    ],
+    [
+     2,
+     4.15
+    ],
+    [
+     1,
+     6.0
+    ],
+    [
+     2,
+     7.2
+    ]
+   ]
+  }
+ ],
+ "motions": [
+  {
+   "type": "counter",
+   "at": "@Auto increment",
+   "value": 3,
+   "from": 1,
+   "prefix": "id = ",
+   "label": "auto-increment",
+   "dur": 1.4,
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "drawgraph",
+   "at": "@122 random",
+   "lines": [
+    {
+     "pts": [
+      [
+       0.05,
+       0.25
+      ],
+      [
+       0.8,
+       0.08
+      ],
+      [
+       0.3,
+       0.38
+      ],
+      [
+       0.95,
+       0.2
+      ],
+      [
+       0.15,
+       0.1
+      ],
+      [
+       0.6,
+       0.35
+      ]
+     ],
+     "c": "accent2",
+     "at": 0.3,
+     "dur": 6.5
+    },
+    {
+     "pts": [
+      [
+       0.05,
+       0.92
+      ],
+      [
+       0.24,
+       0.88
+      ],
+      [
+       0.43,
+       0.84
+      ],
+      [
+       0.62,
+       0.8
+      ],
+      [
+       0.81,
+       0.76
+      ],
+      [
+       0.95,
+       0.72
+      ]
+     ],
+     "c": "accent",
+     "at": "@UUID version 7",
+     "dur": 2.0
+    }
+   ],
+   "labels": [
+    {
+     "x": 0.02,
+     "y": 0.0,
+     "text": "v4: random spots",
+     "c": "accent2",
+     "at": 0.2
+    },
+    {
+     "x": 0.02,
+     "y": 0.6,
+     "text": "v7: always at the end",
+     "c": "accent",
+     "at": "@UUID version 7"
+    },
+    {
+     "x": 0.45,
+     "y": 0.52,
+     "text": "time \u2192",
+     "c": "ink",
+     "at": "@sort by"
+    },
+    {
+     "x": 0.02,
+     "y": 0.44,
+     "text": "48-bit ms time",
+     "c": "accent",
+     "at": "@48 bit"
+    },
+    {
+     "x": 0.5,
+     "y": 0.44,
+     "text": "+ random bits",
+     "c": "accent2",
+     "at": "@then random"
+    },
+    {
+     "x": 0.6,
+     "y": 0.62,
+     "text": "new insert \u2192 end",
+     "c": "accent",
+     "at": "@inserts"
+    }
+   ],
+   "caption": "B-tree inserts",
+   "top": 515,
+   "height": 950,
+   "nodes": [
+    {
+     "x": 0.05,
+     "y": 0.25,
+     "c": "accent2",
+     "at": 0.4
+    },
+    {
+     "x": 0.8,
+     "y": 0.08,
+     "c": "accent2",
+     "at": 1.6
+    },
+    {
+     "x": 0.3,
+     "y": 0.38,
+     "c": "accent2",
+     "at": 2.8
+    },
+    {
+     "x": 0.95,
+     "y": 0.2,
+     "c": "accent2",
+     "at": 4.0
+    },
+    {
+     "x": 0.15,
+     "y": 0.1,
+     "c": "accent2",
+     "at": 5.2
+    },
+    {
+     "x": 0.6,
+     "y": 0.35,
+     "c": "accent2",
+     "at": 6.4
+    },
+    {
+     "x": 0.05,
+     "y": 0.92,
+     "c": "accent",
+     "at": "@UUID version 7+0.2"
+    },
+    {
+     "x": 0.24,
+     "y": 0.88,
+     "c": "accent",
+     "at": "@UUID version 7+1.5"
+    },
+    {
+     "x": 0.43,
+     "y": 0.84,
+     "c": "accent",
+     "at": "@UUID version 7+2.8"
+    },
+    {
+     "x": 0.62,
+     "y": 0.8,
+     "c": "accent",
+     "at": "@UUID version 7+4.1"
+    },
+    {
+     "x": 0.81,
+     "y": 0.76,
+     "c": "accent",
+     "at": "@UUID version 7+5.4"
+    },
+    {
+     "x": 0.95,
+     "y": 0.72,
+     "c": "accent",
+     "at": "@UUID version 7+6.7"
+    },
+    {
+     "x": 0.99,
+     "y": 0.7,
+     "c": "accent",
+     "at": "@inserts+0.3"
+    }
+   ]
+  },
+  {
+   "type": "typing",
+   "at": "@In Postgres",
+   "title": "psql (PostgreSQL 18)",
+   "prompt": "=# ",
+   "cmd": "SELECT uuidv7();",
+   "out": [
+    "019535d9-3df7-79fb-",
+    "b466-fa907fa17f9e",
+    "^ 48-bit ms time first"
+   ],
+   "cps": 16,
+   "startAt": 0.2,
+   "top": 515,
+   "height": 950
+  }
+ ]
+}

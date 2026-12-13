@@ -1,0 +1,32 @@
+[  0.00-  4.56] A square is a rectangle, so extending rectangle should be safe, right?
+[  5.14- 10.38] We have a rectangle class with a width, a height and an area, and now we need a square.
+[ 10.94- 16.48] So we extend rectangle, and since a square's sides are equal, setting 1 sets both.
+[ 17.18- 22.34] We set the width to 3, and the height becomes 3 too, so it's behaving like a square.
+[ 23.14- 26.72] Now we have a test that verifies the area of a rectangle.
+[ 27.24- 32.14] It sets the width to 5, then the height to 2, and checks that the area is 10.
+[ 32.72- 35.30] And when we pass in a rectangle, that's what we get.
+[ 36.18- 37.48] Then we pass in a square.
+[ 38.26- 43.76] Setting the width to 5 makes the height 5 too, and setting the height to 2 makes the width 2.
+[ 44.20- 47.64] So the area is 4, not 10, and the test fails.
+[ 48.68- 52.74] The Liskov substitution principle exists to prevent this kind of failure.
+[ 53.30- 58.50] It says a child class must be able to replace its parent, behaving the way the parent does,
+[ 58.76- 61.74] so code using the parent never notices the difference.
+[ 62.52- 69.54] But in our case, the square violates the principle, because a rectangle promises that we can set its width and height independently,
+[ 70.08- 72.94] and the square breaks that promise by tying them together.
+[ 73.88- 74.82] Here's another example.
+[ 75.52- 79.64] A bird can fly, and a penguin is a bird, so we extend it.
+[ 80.02- 81.42] But a penguin can't fly.
+[ 81.98- 87.10] So when a function tells a bird to fly, it works with a bird and crashes with a penguin.
+[ 87.86- 91.82] Now the code that uses the parent would have to change just to handle a child.
+[ 92.86- 95.04] A square and a penguin have the same problem.
+[ 95.60- 98.10] Each one inherits a promise it can't keep.
+[ 98.84-103.30] So if a child can't stand in for its parent, it shouldn't be that parent's child.
+[103.94-108.02] Instead, both should sit under a parent that promises only what they share.
+[108.62-110.32] For our shapes, that's an area.
+[110.32-113.64] So rectangle and square both extend a shape.
+[114.36-116.96] For our birds, that's everything except flying.
+[117.42-121.28] So remove flying out of bird and into a new flying bird class.
+[121.76-123.62] And a penguin just extends bird.
+[124.30-129.50] So before you extend a class, ask whether the child can keep every promise the parent makes,
+[129.74-132.66] not just whether it's the same kind of thing in the real world.
+[133.24-136.12] Follow for more engineering principles coming next.

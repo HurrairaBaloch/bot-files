@@ -1,0 +1,14 @@
+Caching strategies — cache-aside, write-through, write-back.
+
+WHAT: A cache sits between your app and the database. The strategy is who writes where, and when.
+
+HOW:
+• Cache-aside — app reads cache; on miss load DB then fill cache. Writes go to DB, then update/invalidate cache.
+• Write-through — write cache AND DB together (always fresh, slower writes).
+• Write-back — write cache first; flush to DB later (fast writes, risk if cache dies).
+
+Takeaway: pick by pattern — aside for most APIs, through for consistency, back for write-heavy bursts.
+
+Follow @bytecodemedia for more backend deep-dives.
+
+#caching #backend #systemdesign #techtips #softwareengineer

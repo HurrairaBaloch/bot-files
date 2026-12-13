@@ -1,0 +1,3 @@
+No usage statistics or survey numbers are used on screen or in the caption (per build_notes: no numbers unless cited).
+Regex example verified locally with Node v20.19.2 (sandbox/demo.mjs, sandbox/run_output.txt): /\d{5}/.test("123456") -> true; /^\d{5}$/.test("123456") -> false; /^\d{5}$/.test("12345") -> true. ^ and $ anchors: MDN "Regular expressions > Assertions" (^ matches the beginning of input, $ matches the end of input).
+The 5 uses are illustrative everyday workflows (explain error, write tests, read code, draft docs, regex/SQL) with a verification step each; no claims about how many developers do them.

@@ -1,0 +1,20 @@
+REVIEW PACK reels/remotion-backend-one-map (ig_10:00 2026-10-30) style=remotion_smooth 1080x1920 60fps
+sha256: d77698a548aac463fa711cb669a52c8f54b2956db2cfd7b719cf0398d7364b6e
+duration: 44.7s  LUFS: -14.11 (TP <= -1.39 dBTP)
+voice: Kokoro af_heart speed 0.85
+review sheet: reels/remotion-backend-one-map/out/review_sheet.jpg   cover: reels/remotion-backend-one-map/out/cover.png
+gates: ALL PASS  {"duration_35_55": true, "first_frame_check": true, "tech_spelling": true, "empty_frame_check": true, "early_payoff_6s": true, "spoken_hook_problem_first": true}
+script: Your page takes eight seconds to load. Which layer is slow? Here is every layer a request passes through, in one map. First, DNS turns the site name into an address. A load balancer spreads users across many servers. The app server runs your code. Before it asks the database, it checks the cache, a fast memory shelf. The database keeps everything for good. Slow jobs, like sending emails, wait in a queue and run later. Big files, like images, live in file storage, usually behind a CDN. So when a page is slow, don't guess. Walk the map, box by box, and you will find the slow layer. Start at the top.
+
+CAPTION:
+Your page takes 8 seconds to load. Which layer is actually slow? 🐢
+
+Here is the whole backend in one map: client > DNS > load balancer > app server > cache > database > queue > file storage. One plain line per box, so next time you can walk the map instead of guessing.
+
+Save this for your next slow-page bug, and send it to a friend who is learning backend.
+
+Which box do you always blame first? Comment one word.
+
+#coding #programming #developer #softwareengineer #backend
+
+Full 4-min version on our YouTube: https://youtu.be/_VLi0aG-BO4

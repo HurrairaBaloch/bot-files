@@ -1,0 +1,21 @@
+The skills that actually get developers hired faster: is your project live, or localhost-only?
+
+100 applications and 0 replies? First check that anyone can open your work. localhost means "this machine", so on a recruiter's laptop your link just fails to connect.
+
+The 6 skills to show, in order:
+1. Git: small, clean commits with clear messages
+2. SQL: write a JOIN without looking it up
+3. One cloud: AWS, Azure or Google Cloud, learned properly
+4. Debugging: read the error, find the exact line, prove the fix
+5. Testing: a test that fails before your fix and passes after
+6. Shipping: a deployed project with a live link
+
+Verdict: one live project beats a hundred more applications. Put the link on the first line of your resume.
+
+Send this to a friend who is job hunting.
+
+Which skill are you missing? Comment one word 👇
+
+#coding #programming #developer #softwareengineer #tech
+
+Full deep dive on YouTube: https://youtu.be/0YzZpwNnViw

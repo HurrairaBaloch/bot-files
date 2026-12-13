@@ -1,0 +1,80 @@
+1
+00:00:00,150 --> 00:00:02,090
+Think nobody still uses the password,
+
+2
+00:00:02,290 --> 00:00:03,710
+password? Think again.
+
+3
+00:00:04,380 --> 00:00:06,480
+Have I Been Pwned has seen
+
+4
+00:00:06,560 --> 00:00:08,740
+it in data breaches over 52
+
+5
+00:00:08,820 --> 00:00:09,960
+million times.
+
+6
+00:00:10,390 --> 00:00:11,690
+So is yours leaked?
+
+7
+00:00:12,310 --> 00:00:13,590
+Never type it into a random
+
+8
+00:00:13,590 --> 00:00:14,670
+site to find out.
+
+9
+00:00:15,220 --> 00:00:17,810
+The safe check: your device hashes
+
+10
+00:00:17,890 --> 00:00:20,030
+it with SHA-1 and sends only
+
+11
+00:00:20,100 --> 00:00:21,860
+the first 5 characters.
+
+12
+00:00:22,290 --> 00:00:24,170
+The site sends back every leaked
+
+13
+00:00:24,170 --> 00:00:26,170
+hash with that start, and your
+
+14
+00:00:26,170 --> 00:00:27,930
+device compares the rest locally.
+
+15
+00:00:28,630 --> 00:00:30,670
+If it matches, change it everywhere,
+
+16
+00:00:31,130 --> 00:00:33,030
+use a password manager, and turn
+
+17
+00:00:33,030 --> 00:00:34,070
+on two-factor.
+
+18
+00:00:34,420 --> 00:00:36,240
+Leaked passwords get tried first.
+
+19
+00:00:36,760 --> 00:00:37,540
+Will you check yours?
+
+20
+00:00:38,160 --> 00:00:38,680
+Yes or no?
+

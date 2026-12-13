@@ -1,0 +1,33 @@
+REVIEW PACK reels/remotion-uuid-vs-autoincrement (ig #11) style=remotion motion toolkit 1080x1920 60fps, engine pipeline/remotion/engine (Nov 1 rules: XF 0.2s, dynamic top caption, bottom key-glow captions)
+mp4: /workspace/instagram/reels/remotion-uuid-vs-autoincrement/out/reel.mp4
+sha256: 3514602b3c1d2a7ce16b1b04397628107dfa2f9f477478a9de8d1753855b6f1d
+duration: 52.0s (incl. ~1.8s end card)  LUFS: -14.0 LUFS, TP -1.4/-1.5 (target -14, TP<=-1), music bed synth_pulse_118bpm
+voice: Kokoro af_heart speed 0.85   whisper word-match: 0.964   font: Inter   camera: static   theme: network-teal
+gates: {"duration_35_55": {"pass": true, "info": "52.0s"}, "first_frame_check": {"pass": true, "info": "tech=['UUID'] broken_output=\"'/users/1, 2, 3' auto-increment card struck out, swapped to 'IDs that scale'; next ID = last + 1\" lit=13.0% (manifest+pixels; no OCR on box)"}, "tech_spelling": {"pass": true, "info": "clean"}, "empty_frame_check": {"pass": true, "info": "samples=104 min_lit=4.24% empty_at=[]"}, "early_payoff_6s": {"pass": true, "info": "payoff 'IDs that scale' at 3.0s"}, "spoken_hook_problem_first": {"pass": true, "info": "first spoken sentence='Your user IDs go 1, 2, 3.' words=7 title_only=False (title goes on the tile; speak the broken result first, <=10 words)"}, "safe_zone_4x5_icons": {"pass": true, "info": "max_outside_px=0 fail_frames=[] overlay=/workspace/instagram/reels/remotion-uuid-vs-autoincrement/out/safe_zone_overlay.png"}, "end_card_logo_subscribe": {"pass": true, "info": "props.dur=50.12 video=52.00s end_card_grab=/workspace/instagram/reels/remotion-uuid-vs-autoincrement/out/end_card.png (needs Remotion engine >=2026-10-30 safe build)"}, "caption_box_in_safe": {"pass": true, "info": "top caption min y=332 (>=285), bottom caption box max y=1596 (<=1635) incl glow/scale, grab=/workspace/instagram/reels/remotion-uuid-vs-autoincrement/out/caption_box_grab.png"}}
+soft gates: {"soft_top_caption_4_7_words": {"pass": true, "info": "top captions word counts=[6, 5, 5, 5, 4, 5, 4, 4]"}, "soft_no_camera_pan": {"pass": true, "info": "staticCam=True camera moves=0"}, "soft_arrow_flow_max_1": {"pass": true, "info": "arrows=0 flows(clustered by >3s gap)=0"}, "soft_patterns_2_4": {"pass": true, "info": "pattern kinds=['bignum', 'code', 'strike', 'table'] + arrow_flow=False"}, "soft_theme_differs_prev3": {"pass": true, "info": "theme=network-teal differs from 3 Reels (dE>=20.0)"}, "soft_motions_2_3": {"pass": true, "info": "toolkit motions=['counter', 'drawgraph', 'typing']"}, "soft_motion_set_differs_prev": {"pass": true, "info": "motions=['counter', 'drawgraph', 'typing'] differ from no earlier toolkit Reel"}, "soft_dynamic_top_caption": {"pass": true, "info": "topCaptions=8 word_timings=101"}, "soft_max_hold_3s": {"pass": true, "info": "longest static stretch=2.00s from 20.25s"}}
+safe-zone grab: /workspace/instagram/reels/remotion-uuid-vs-autoincrement/out/safe_zone_overlay.png
+end card grab: /workspace/instagram/reels/remotion-uuid-vs-autoincrement/out/end_card.png
+contact sheet: /workspace/instagram/reels/remotion-uuid-vs-autoincrement/out/contact_sheet.png   cover: /workspace/instagram/reels/remotion-uuid-vs-autoincrement/out/cover.png
+YouTube link: https://youtu.be/_VLi0aG-BO4 (oEmbed 200 on 2026-11-01 19:14 PKT: "Backend Finally Makes Sense: Every Layer in One Map", author ByteCode Media)
+Layout: REVISE 2026-11-01 (tech expert): stray lone '2,' bottom-caption chunk fixed (chunker no longer breaks inside '1, 2, 3'); 0:09-0:12 v4 visual now full width: 250px count 0->122 + 16x8 128-bit grid (122 random bits light up, 6 fixed version/variant bits grey); final table animated (rows reveal, row highlight alternates 1->2->1->2, key glow), no hold >3s; drawgraph gained 48-bit time / random bits / new insert labels; caption boxes moved up (bottom max y 1596, top min y 332). Postgres 18 uuidv7() kept. Motions {counter, drawgraph, typing}. Hook template A = strike CARD (frame 0: '/users/1, 2, 3' struck -> 'IDs that scale'). Motions (concept-literal): counter 'id = 1 -> 2 -> 3' auto-increment; drawgraph scattered v4 inserts (random zig-zag nodes) vs ordered v7 inserts (staircase to the end, nodes synced to voice); typing psql terminal 'SELECT uuidv7();' -> real doc UUID. Patterns: strike, code (server A id 7 / server B id 7 -> ERROR duplicate key), bignum 122 random bits, table (One small DB -> Auto-increment / Many servers -> UUID v7, rows synced to voice).
+top captions: 0 IDs *1, 2, 3* or UUID? | @Auto increment Two servers, *one ID 7* | @So teams UUID v4: *122 random bits* | @But random Random IDs *scatter* the index | @UUID version 7 UUID v7: *time first* | @So new New IDs land *in order* | @In Postgres In Postgres 18: *uuidv7()* | @So remember Many servers? *UUID v7*
+script: Your user IDs go 1, 2, 3. Is that bad? Auto increment just counts up. But two servers can both hand out ID 7. So teams switch to random UUIDs. Version 4 has 122 random bits, so servers never clash. But random IDs scatter across the index, and the B tree pays. UUID version 7 fixes this. RFC 9562 puts a 48 bit millisecond time stamp first, then random bits. So new IDs sort by time, and inserts stay at the end. In Postgres 18, just call UUID V7. So remember. One small database? Auto increment. Many servers? UUID version 7.
+SOURCES (official docs only):
+- RFC 9562 (May 2024, obsoletes RFC 4122): UUIDv4 = 122 random bits (§5.4); UUIDv7 = 48-bit big-endian Unix ms timestamp then random bits (§5.7); random v4 inserts hurt B-tree index locality, time-ordered IDs stay close (§2.1, §6.11); don't treat UUIDs as security capabilities (§8): https://www.rfc-editor.org/rfc/rfc9562.html
+- PostgreSQL 18 docs §9.14: gen_random_uuid()/uuidv4() = v4, uuidv7() = time-ordered v7; example output 019535d9-3df7-79fb-b466-fa907fa17f9e used verbatim in the terminal: https://www.postgresql.org/docs/current/functions-uuid.html
+
+CAPTION:
+Auto-increment vs UUID: which ID should your database use? 🔑
+
+Auto-increment counts 1, 2, 3 — simple, but two servers can both hand out ID 7. UUID v4 is 122 random bits, but random inserts scatter your B-tree index. UUID v7 (RFC 9562) puts a 48-bit millisecond timestamp first, so new IDs land in order. In PostgreSQL 18: SELECT uuidv7();
+
+Rule of thumb: one small database → auto-increment. Many servers → UUID v7.
+
+📤 Send this to a friend who still uses SERIAL everywhere.
+💬 One word: which ID does your app use?
+
+▶️ Full backend breakdown on YouTube: https://youtu.be/_VLi0aG-BO4
+
+#programming #database #coding #developer #softwareengineering
+
+APPROVE.json: not written (tech expert only). Not published.

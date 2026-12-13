@@ -1,0 +1,14 @@
+Title candidates (score: search-phrase-first / ≤60 / honest / differentiates from 05 "5 Steps")
+1. [WINNER 92] What Happens When You Type a URL? 9 Stops  (41 chars)
+   - search phrase first; "9 Stops" differentiates from existing Short 05; subject in first 40
+2. [88] What Happens When You Type a URL in Browser?  (44 chars)
+   - exact autocomplete phrase; no "9 Stops" differentiator
+3. [84] What Happens When You Type a URL? (Interview)  (45 chars)
+   - interview angle; weaker differentiator vs 05
+4. [80] What Happens When You Type a URL? Most Answers Miss 4  (53 chars)
+   - curiosity; slightly long; honest (teaser says other four in full video)
+5. [72] URL Interview Question: Can You Name All 9 Stops?  (49 chars)
+   - "URL" first is weaker than full search phrase
+
+Winner: #1
+vidIQ: NOT pulled this run (no browser session on YouTube search results). Autocomplete evidence in evidence/search_suggest.txt.

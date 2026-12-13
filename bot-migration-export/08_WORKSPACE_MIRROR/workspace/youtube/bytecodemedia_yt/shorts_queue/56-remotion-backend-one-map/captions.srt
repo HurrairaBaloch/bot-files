@@ -1,0 +1,72 @@
+1
+00:00:00,150 --> 00:00:02,170
+Your page takes eight seconds to load.
+
+2
+00:00:02,570 --> 00:00:03,610
+Which layer is slow?
+
+3
+00:00:04,280 --> 00:00:07,120
+Here is every layer a request passes through, in
+
+4
+00:00:07,120 --> 00:00:07,680
+one map.
+
+5
+00:00:08,210 --> 00:00:11,190
+First, DNS turns the site name into an address.
+
+6
+00:00:11,850 --> 00:00:14,890
+A load balancer spreads users across many servers.
+
+7
+00:00:15,630 --> 00:00:17,470
+The app server runs your code.
+
+8
+00:00:17,880 --> 00:00:20,760
+Before it asks the database, it checks the cache,
+
+9
+00:00:20,760 --> 00:00:22,440
+a fast memory shelf.
+
+10
+00:00:23,070 --> 00:00:25,070
+The database keeps everything for good.
+
+11
+00:00:25,750 --> 00:00:29,010
+Slow jobs, like sending emails, wait in a queue
+
+12
+00:00:29,010 --> 00:00:29,770
+and run later.
+
+13
+00:00:30,340 --> 00:00:34,460
+Big files, like images, live in file storage, usually
+
+14
+00:00:34,460 --> 00:00:35,700
+behind a CDN.
+
+15
+00:00:36,200 --> 00:00:38,140
+So when a page is slow, don't guess.
+
+16
+00:00:38,900 --> 00:00:41,140
+Walk the map, box by box, and you will
+
+17
+00:00:41,140 --> 00:00:42,180
+find the slow layer.
+
+18
+00:00:42,700 --> 00:00:43,440
+Start at the top.
+

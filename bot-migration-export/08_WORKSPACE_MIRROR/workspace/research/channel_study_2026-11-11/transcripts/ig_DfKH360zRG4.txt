@@ -1,0 +1,16 @@
+[  0.00–  6.48] Claude, I don't want my vibe coded app getting me in legal trouble, so please add a privacy policy,
+[  6.48– 12.16] add terms of service, add a cookie banner, add unsubscribe option to marketing emails,
+[ 12.16– 17.92] set data retention limits, fix color contrast, remove fake countdown timers,
+[ 17.92– 23.68] add alt text, enable keyboard navigation, don't use customer logos without permission,
+[ 23.68– 29.28] verify image, font, and code licenses, enable data access and deletion requests,
+[ 29.28– 35.60] remove dark patterns, label AI generated content, add a checkbox to accept the privacy policy and
+[ 35.60– 41.52] terms of service, add a refund policy, make subscriptions easy to cancel, stop collecting
+[ 41.52– 48.00] unnecessary data, remove fake reviews, remove unsupported claims, obtain parental consent
+[ 48.00– 52.96] before collecting children's data, record acceptance of the terms, check open source
+[ 52.96– 59.76] license obligations, add separate marketing consent, remove false SOC2 claims, check DMCA
+[ 59.76– 66.32] registration requirements, prevent unauthorized AI training on user data, disclose auto renewals,
+[ 66.32– 72.88] audit third-party SDKs, analytics, and tracking, set up data processing agreements, block trackers
+[ 72.88– 78.88] until users consent, publish a sub-processors list, state realistic uptime commitments,
+[ 78.96– 85.04] remove hidden fees, add business contact details, and most importantly, make no mistakes.
+[ 85.60– 90.24] Comment safe and I'll send you the complete checklist. This is not legal advice.
+[ 90.24– 94.80] Have a qualified lawyer review your app.

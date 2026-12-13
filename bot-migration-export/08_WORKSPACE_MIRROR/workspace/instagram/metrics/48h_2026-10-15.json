@@ -1,0 +1,8 @@
+{"reviewed_at":"2026-10-17 11:55 PKT","source":"Meta Business Suite per-post insights (FB); IG grid thumbnail counts","fb_median_views_oct9_16":135,"ig_median_views_recent12":112.5,
+"reels":[
+{"platform":"facebook","slot":"fb_10:30","slug":"reel-js-loose-vs-strict-equality","views":337,"reach":315,"avg_watch_s":2,"len_s":53.1,"views_3s":36,"views_15s":5,"ret_3s":0.806,"ret_5s":0.5,"ret_7s":0.22,"ret_12s":0.11,"drop_at":"0:08","shares":0,"saves":0,"reactions":0,"comments":0,"follows":0,"completion":null},
+{"platform":"facebook","slot":"fb_14:00 teaser","slug":"reel-teaser-claude-cursor-pricing","views":208,"reach":203,"avg_watch_s":1,"len_s":30.0,"views_3s":21,"views_15s":0,"ret_4s":0.71,"ret_5s":0.52,"ret_8s":0.095,"drop_at":"0:03","shares":0,"saves":0,"comments":1,"completion":0.0},
+{"platform":"facebook","slot":"fb_16:00 teaser","slug":"reel-teaser-url-9-stops","views":204,"reach":191,"avg_watch_s":2,"len_s":52.9,"views_3s":22,"views_15s":2,"ret_3s":0.727,"ret_4s":0.45,"ret_7s":0.23,"drop_at":"0:05","shares":0,"saves":0,"comments":1,"completion":null},
+{"platform":"instagram","slot":"ig_10:00","slug":"reel-python-mutable-default","views":48,"len_s":45.7,"other":"n/a (IG insights not readable without opening Reel)"},
+{"platform":"instagram","slot":"ig_13:00 teaser","slug":"reel-teaser-claude-cursor-pricing","views":4},
+{"platform":"instagram","slot":"ig_16:00 teaser","slug":"reel-teaser-url-9-stops","views":11}]}

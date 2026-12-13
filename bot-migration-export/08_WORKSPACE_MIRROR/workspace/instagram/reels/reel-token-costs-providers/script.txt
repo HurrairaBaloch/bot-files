@@ -1,0 +1,7 @@
+All AI APIs cost about the same, right? Wrong — token costs tell the real story.
+Token costs compared across providers — here's what that actually means.
+You'll see input versus output prices across GPT, Claude, Gemini, and Grok.
+APIs bill by tokens — chunks of text. Input is your prompt. Output is the reply — and it usually costs more.
+Per million: GPT-5.6 Terra — two in, twelve out. Claude Sonnet 5 — two in, ten out. Gemini 3.8 Flash — seventy-five cents in, three seventy-five out. Grok 4.7 — two in, six out. Prices move — compare the order.
+A long reply costs more than a long prompt. Pick the model to the job.
+Follow Bytecodemedia for more AI foundations.

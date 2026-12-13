@@ -1,0 +1,28 @@
+# neon_motion: THE standard Reel template (v3, approved 88/100, 2026-10-21)
+Reference build: reels/proto-neon-js-float-0-1-plus-0-2 (sha 8196c0d3...). Second build: reels/neon-python-round-2-5-bankers.
+Library: pipeline/neon_motion/neon.py (S=2 supersample -> LANCZOS downscale 1080x1920). TTS: tts.py (af_heart, speed 0.85).
+Copy a reel's render.py + script.json as the starting point; edit scenes per topic spec.
+
+## Scene order (one idea per scene, heading -> diagram -> result, fill y~560-1600)
+1. hook: topic tile (language/tech) + BROKEN OUTPUT in big text at frame 0; 1.5-3s element turns red + shakes; payoff <= 6s
+2. try it: mock window (terminal / browser / SQL client / chat) typing the real output
+3. real-life analogy: tiles connected by self-drawing lines
+4. growing diagram: nodes pop in one at a time, arrows draw on, numbered chips 1/2/3
+5. fix: code in a terminal card (green) and/or chat window bubbles
+6. recap: 3 numbered chips + pills (text >= 70px), slide UP (never out of frame) + topic tile in lower third
+
+## Per-topic spec (vary every Reel)
+- icons: SQL = DB cylinders/tables, HTTP = servers/globe, auth = lock/key, AI = bot/brain, DevOps = container/terminal. Own drawings only, no vendor logos.
+- flow type: request flow | table/index | timeline | comparison | node graph
+- mock window: terminal | browser | SQL client | chat
+- palette lead: JS yellow, Java orange, SQL blue, HTTP green, Python cyan/violet; always multi-colour (cyan, pink, lime, orange, yellow, violet)
+- opener: topic-tile + statement | demo terminal at frame 0 | comparison split | chat message
+- music: rotate pipeline/assets/music/*.wav (lofi, marimba, pizzicato, synth...), bed -22..-24 dB
+## Template rules (from tech expert review)
+- caption on top with ONE coloured word; no small header; captions do NOT crossfade (outgoing scene caption hidden: neon.NO_CAPTION)
+- tile labels auto-shrink to fit; sliding pills stay inside the frame (slide vertically near edges)
+- fill the lower third (put the result/payoff tile at y~1400-1600)
+- new visual every 1.5-2.5s; eased pop (overshoot)/slide/draw-on on every element; 0.3s crossfades, no hard cuts
+- audio: -14 LUFS (two-pass linear loudnorm), TP <= -1 dBTP; 35-55s; ~150-155 wpm
+## Gates (default): pipeline/gates/run_all.sh REEL_DIR  -> out/gates.json
+duration_35_55, first_frame_check (tech named + broken output, manifest onscreen.json + pixels; no OCR on box), tech_spelling (incl. SOLITE etc), empty_frame_check (every 0.5s, >=2% lit in y400-1600), early_payoff_6s.

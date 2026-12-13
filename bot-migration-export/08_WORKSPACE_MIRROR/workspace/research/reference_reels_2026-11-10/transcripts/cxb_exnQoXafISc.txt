@@ -1,0 +1,9 @@
+[  0.00-  5.88] This is why Kimi AI could beat Claude. Claude is one of the best AI models for coding, so why are
+[  5.88- 10.50] developers suddenly paying attention to Kimi? Because in AI, being the smartest model isn't
+[ 10.50- 15.72] enough. Let's say Claude solves your coding problem perfectly, but another model solves it almost as
+[ 15.72- 20.32] well, for a fraction of the cost. Now imagine you're not asking one question. You're building
+[ 20.32- 25.86] an AI agent that makes thousands of API calls. That small price difference suddenly becomes huge.
+[ 25.86- 30.22] And this is where Kimi could be dangerous. If it can deliver strong reasoning and coding
+[ 30.22- 34.96] performance while keeping costs lower, developers might start asking a different question. Not,
+[ 35.36- 39.30] which model is the smartest, but which model gives me the most intelligence for my money?
+[ 39.52- 42.38] And if that answer becomes Kimi, Claude has a real competitor.

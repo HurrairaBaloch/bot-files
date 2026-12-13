@@ -1,0 +1,28 @@
+{
+ "frame0": [
+  "8 seconds to load.",
+  "Which layer?",
+  "DevTools \u00b7 Network",
+  "GET /checkout",
+  "HTTP 504 Gateway Timeout",
+  "time: 8.02 s"
+ ],
+ "frame0_broken_output": "DevTools Network panel: GET /checkout -> HTTP 504 Gateway Timeout, time 8.02 s (red), red timer icon; shakes at 1.5s",
+ "payoff": {
+  "t": 1.5,
+  "text": "504 / 8.02 s panel shakes red under '8 seconds to load. Which layer?' visible from frame 0"
+ },
+ "all": [
+  "The whole backend",
+  "Client",
+  "DNS",
+  "Load balancer",
+  "App server",
+  "Cache",
+  "Database",
+  "Queue",
+  "File storage",
+  "CDN",
+  "Slow page? Walk the map"
+ ]
+}

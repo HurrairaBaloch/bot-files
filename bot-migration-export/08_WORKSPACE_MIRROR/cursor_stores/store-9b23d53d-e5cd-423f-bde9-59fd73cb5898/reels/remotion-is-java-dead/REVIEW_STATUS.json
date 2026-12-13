@@ -1,0 +1,14 @@
+{
+  "status": "APPROVED_READY",
+  "sha256": "fd1cb722fe33410d53505e227b73df633d5ca87054dbfc27144acb57d596609c",
+  "format": "terminal",
+  "publish_allowed": true,
+  "all_hard_gates_pass": true,
+  "caption_scan_pass": true,
+  "revised_non_opening_captions_pass": true,
+  "approved": true,
+  "score": 86,
+  "approval_sha_verified": true,
+  "published": false,
+  "opening_title_exception": "Frame-0 opening hook only; up to two lines. All later captions one line."
+}

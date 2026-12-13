@@ -1,0 +1,64 @@
+{
+ "entries": [
+  {
+   "folder": "reels/reel-401-vs-403",
+   "title": "401 vs 403: Unauthorized vs Forbidden",
+   "built_at_pkt": "2026-10-02 16:06",
+   "font_pair": "poppins_battle",
+   "format": "versus",
+   "voice": "en-US-ChristopherNeural",
+   "rate": "+6%",
+   "music": "quiz_pizzicato_96bpm",
+   "sfx_set": "gameshow",
+   "cover_style": "versus_redteal"
+  },
+  {
+   "folder": "reels/reel-sql-injection-login",
+   "title": "SQL injection: one quote logs you in as admin",
+   "built_at_pkt": "2026-10-02 16:11",
+   "font_pair": "inter_code",
+   "format": "ide",
+   "voice": "en-US-AndrewNeural",
+   "rate": "+6%",
+   "music": "synth_pulse_118bpm",
+   "sfx_set": "digital",
+   "cover_style": "ide_dark"
+  },
+  {
+   "folder": "reels/reel-what-happens-when-you-type-a-url",
+   "title": "What happens when you type a URL",
+   "built_at_pkt": "2026-10-03 10:15",
+   "font_pair": "marker_board",
+   "format": "whiteboard",
+   "voice": "en-US-AndrewNeural",
+   "rate": "+6%",
+   "music": "marimba_bounce_100bpm",
+   "sfx_set": "paper",
+   "cover_style": "whiteboard_grid"
+  },
+  {
+   "folder": "reels/reel-tcp-vs-udp-video-calls",
+   "title": "TCP vs UDP: why video calls use UDP",
+   "built_at_pkt": "2026-10-03 20:46",
+   "font_pair": "archivo_battle",
+   "format": "versus",
+   "voice": "en-US-AndrewNeural",
+   "rate": "+6%",
+   "music": "electro_drive_124bpm",
+   "sfx_set": "punchy",
+   "cover_style": "versus_orangeblue"
+  },
+  {
+   "folder": "reels/reel-sql-vs-nosql-choose",
+   "title": "SQL vs NoSQL: how to actually choose",
+   "built_at_pkt": "2026-10-04 10:17",
+   "font_pair": "anton_meme",
+   "format": "meme",
+   "voice": "en-US-AndrewNeural",
+   "rate": "+6%",
+   "music": "bcm_upbeat_loop_112bpm",
+   "sfx_set": "gameshow",
+   "cover_style": "meme_yellow"
+  }
+ ]
+}

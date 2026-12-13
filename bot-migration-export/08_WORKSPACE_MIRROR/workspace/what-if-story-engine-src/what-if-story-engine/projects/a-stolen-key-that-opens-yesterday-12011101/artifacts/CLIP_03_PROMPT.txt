@@ -1,0 +1,51 @@
+Use the attached final-frame image from the previous clip as the starting image. Match its composition exactly and continue the action before making the next cut.
+CONTINUITY: Keep every character's flat 2D design, clothes, hair and colors identical; keep the shop layout, props and lighting direction consistent.
+
+Create a 10-second vertical 9:16 animated story clip.
+Clip 3 of 3. Timeline outside prompt: 00:20–00:30. Local timing inside: 0–10 seconds.
+
+MANDATORY VISUAL STYLE (Mark AI Guy / RicksClips-inspired hybrid):
+A hybrid scene combining FLAT 2D illustrated characters with a fully dimensional stylized 3D environment.
+
+Every person must look like a flat hand-drawn animation cel composited into the scene:
+— Solid white circular face with a thick, consistent dark outline.
+— Flat black oval eyes, separate graphic eyebrows, simple drawn mouth.
+— Flat solid-color hair and clothing, with no gradients or modeled volume.
+— A small narrow torso and extremely thin black line arms and legs.
+— Simple rounded flat hands and minimal feet.
+— No visible character thickness, sculpted cheeks, rounded skull, cylindrical limbs, fabric volume, skin texture, or realistic anatomy.
+— No highlights, ambient shading, or realistic lighting across faces and clothing.
+
+Characters may cast shadows onto the 3D ground, but their artwork remains flat and unshaded.
+Animate them like expressive 2D puppets using joint rotations, small body bounces, head tilts, and replacement facial expressions.
+
+Only scenery, architecture, vehicles, furniture, and props are shaded 3D objects with perspective, material textures, directional light, and contact shadows.
+Keep flat characters visually distinct from shaded 3D objects.
+
+Silent picture (no burned-in captions, logos, speech bubbles, or on-screen text). Sound is mixed later.
+
+CHARACTER STYLE LOCK (repeat): characters are STRICTLY flat 2D cels — solid white circular faces, thick dark outlines, flat black oval eyes, graphic eyebrows and mouths, solid-color hair and clothes, narrow torsos, extremely thin black stick limbs, flat hands. NO 3D thickness, face shading, cylindrical limbs, fabric volume, skin texture, gradients, anime faces or photoreal people.
+ENVIRONMENT LOCK: the shop, furniture, clocks and props are stylized 3D with perspective, material textures (walnut, brass, glass), directional light and contact shadows.
+
+TOPIC / GENRE: a stolen key that opens yesterday / thriller
+TITLE: The Key That Opens Yesterday
+RULE: The stolen brass key opens any door into YESTERDAY. Turning it in a lock swings the door open onto the same place one day earlier, in daylight; every clock hand spins backwards when it is used. The doorway behind you closes for good once someone else follows you through.
+SETTING: A cramped antique clockmaker's shop rendered as a stylized 3D set: dark polished walnut floorboards, tall walnut shelves crowded with brass pocket watches, cuckoo clocks and a towering grandfather clock with a swinging brass pendulum, a glass-topped display case on a carved wooden counter, green-glass banker's lamps, and an arched wooden back door with an old iron keyhole. A big front window faces the street.
+YESTERDAY LIGHTING (through the door): the same shop in warm golden late-afternoon sunlight, honey-yellow light beams, crisp warm contact shadows. Palette: honey gold, walnut, brass, soft cream.
+
+CAST VISIBLE IN THIS CLIP (flat 2D only):
+- Juno (hero): flat white circular face with thick dark outline, flat black oval eyes, determined graphic eyebrows, spiky solid teal hair, solid mustard-yellow trench coat, solid black trousers, narrow torso, extremely thin black stick arms and legs, small flat rounded hands
+- Pip (ally): flat white circular face with thick dark outline, flat black oval eyes, worried graphic eyebrows, puffy solid orange curly hair, solid lime-green hoodie, solid brown shorts, narrow torso, extremely thin black stick arms and legs, small flat rounded hands
+- Mr. Hollis (elder): flat white circular face with thick dark outline, flat black oval eyes behind flat round black-rimmed spectacles, bushy solid white eyebrows, bald head with solid white side tufts, solid white shirt under a solid brown leather apron, narrow torso, extremely thin black stick arms and legs, small flat rounded hands
+- Vera (wildcard): flat white circular face with thick dark outline, flat black oval eyes, sly graphic eyebrows, small smirk, long straight solid silver hair, solid crimson-red long coat, solid black gloves, narrow torso, extremely thin black stick arms and legs, small flat rounded hands
+- Detective Crane (rival): flat white circular face with thick dark outline, flat black oval eyes, angry slanted graphic eyebrows, solid black moustache, solid grey fedora hat, solid navy-blue long trench coat, narrow torso, extremely thin black stick arms and legs, small flat rounded hand holding a flat flashlight
+
+TIMED BEATS:
+0–3s: Continue from the starting image. Behind Juno and Pip, Detective Crane bursts through the open doorway out of the night side, flashlight raised, coat flapping. The instant he is through, the arched door slams shut and melts away into a flat walnut-panelled wall. Juno and Pip spin around in shock.
+3–6s: Cut to the grandfather clock: Vera steps out from behind it with a sly smirk, holding up a SECOND identical glowing brass key between two black-gloved fingers.
+6–8.5s: Quick reaction close-ups: Juno's eyes go wide; Crane freezes mid-step and lowers his flashlight; Mr. Hollis calmly sets down his pocket watch and folds his hands.
+8.5–10s: HOLD: wide high-angle shot of the sunlit shop: all five characters standing in a loose circle staring at each other, two glowing keys catching the sunlight, every clock on the wall ticking backwards, the wall where the door used to be now solid.
+
+FINAL FRAME: Wide high-angle shot. Juno and Pip center, Detective Crane left by the solid wall where the door vanished, Vera right beside the grandfather clock holding up her key, Mr. Hollis at his workbench in the back. Warm golden sunlight, clocks on the shelves.
+
+Silent picture. No captions, subtitles, logos, watermarks, speech bubbles, signs with writing, or any on-screen text.

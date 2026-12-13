@@ -1,0 +1,25 @@
+{
+ "frame0": [
+  "Fan at 100%.",
+  "Wrong chip.",
+  "Task Manager \u00b7 AI background blur",
+  "CPU 100%",
+  "GPU 4%",
+  "NPU 0%",
+  "fan: max \u00b7 battery: -18%/h"
+ ],
+ "frame0_broken_output": "Task Manager panel: AI background blur pinning CPU 100% (red) while GPU 4% and NPU 0%; fan max, battery -18%/h (red); red fan icon; shakes at 1.4s",
+ "payoff": {
+  "t": 1.4,
+  "text": "CPU 100% / NPU 0% red panel visible from frame 0 under 'Fan at 100%. Wrong chip.'"
+ },
+ "all": [
+  "4 chips, 4 jobs",
+  "CPU",
+  "GPU",
+  "TPU",
+  "NPU",
+  "Low power",
+  "Right job, right chip"
+ ]
+}

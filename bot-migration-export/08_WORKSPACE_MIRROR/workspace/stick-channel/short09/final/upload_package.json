@@ -1,0 +1,45 @@
+{
+  "channel": "MindStick Animated (@mindstickanimated) only",
+  "channel_id": "UCOMMY4iwu4Mteb-V9QttaJA",
+  "scheduled_for": "2026-12-07T12:00:00+05:00",
+  "video": "/workspace/stick-channel/short09/final/mindstick_short09_just_light_the_next_step.mp4",
+  "sha256": "8b74c2d57a35d90159141aaafe8cd88407a465159ab819c5b38f137027ae1fa6",
+  "title": "Just Light the Next Step #shorts",
+  "description": "You can't see the way. A stick figure walks into thick fog and stumbles on a hidden rock three times. They slump: I'm lost. Then they look down: one small light. It only shows one step, and one step is enough.\nThe fog never lifted. You don't need the whole road, just light the next step. One step. Then the next.\n\n#shorts #motivation #mindset #selfimprovement #nevergiveup",
+  "tags": [
+    "just light the next step",
+    "you can't see the way",
+    "one step at a time",
+    "one step then the next",
+    "lantern in the fog",
+    "take the next step",
+    "keep going",
+    "small steps",
+    "overcome uncertainty",
+    "feeling lost",
+    "motivation",
+    "mindset",
+    "self improvement",
+    "stickman animation",
+    "stick figure animation",
+    "stick figure story",
+    "motivational shorts",
+    "animated motivation",
+    "never give up",
+    "MindStick Animated"
+  ],
+  "settings": {
+    "visibility": "Public",
+    "made_for_kids": false,
+    "category": "Education",
+    "license": "Standard YouTube License",
+    "language": "English"
+  },
+  "pinned_comment": "What's your fog right now? You don't need to see the whole road. What's your next step?",
+  "thumbnails": [
+    "final/thumb_1080x1920.jpg",
+    "final/thumb_1280x720.jpg"
+  ],
+  "thumbnail_note": "FINAL. Posted titles and thumbnails are never changed (standing rule, Waqas 2026-12-02), so get these right before upload. A custom thumbnail needs phone verification (not enabled). If it is still not enabled at upload, skip it and keep the default. Wording matches the on-screen hook (YOU CAN'T SEE THE WAY. / JUST LIGHT THE NEXT STEP.), with WAY, LIGHT and STEP gold as in the video.",
+  "notes": "Candidate render for the 2026-12-07 12:00 PKT slot. Fresh numpy/scipy score in scripts/build_short09_audio.py (A minor to C major lift, 84 BPM, kalimba / frame drum / bowed drone / fog air / rock thud / lantern-ignite palette). Do not upload until Waqas confirms after tech expert QC/APPROVE of this exact sha256. No APPROVE.json or WAQAS_GO.json has been written."
+}

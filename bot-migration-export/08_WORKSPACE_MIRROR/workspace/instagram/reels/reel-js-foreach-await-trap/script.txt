@@ -1,0 +1,7 @@
+This loop says it's done before a single await has finished.
+Watch the real log order. done prints before any item has finished.
+The callback returns a Promise, but forEach never awaits it, so the loop finishes and done prints later items.
+Fix one: for of with await. It waits for each item, then done.
+Fix two: await Promise all with map. It runs in parallel, waits for every one, then done.
+Rule: forEach plus async is a trap. It never waits. Use for of, or Promise all. Pick the order you need.
+Send this to a friend who still awaits inside forEach. Follow bytecodemedia.

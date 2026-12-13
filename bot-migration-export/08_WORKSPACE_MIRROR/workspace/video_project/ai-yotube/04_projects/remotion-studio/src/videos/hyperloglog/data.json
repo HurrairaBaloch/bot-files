@@ -1,0 +1,1331 @@
+{
+  "id": "hyperloglog",
+  "title": "How HyperLogLog Works",
+  "category": "SYSTEM DESIGN",
+  "short": "HYPERLOGLOG",
+  "theme": "magenta",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 2100,
+  "voiceDuration": 68.394,
+  "scenes": [
+    {
+      "id": "hook",
+      "firstWord": 0.35,
+      "lastWord": 3.49,
+      "start": 0.0,
+      "end": 4.02,
+      "startFrame": 0,
+      "endFrame": 121
+    },
+    {
+      "id": "problem",
+      "firstWord": 4.2,
+      "lastWord": 11.88,
+      "start": 4.02,
+      "end": 12.406,
+      "startFrame": 121,
+      "endFrame": 372
+    },
+    {
+      "id": "coins",
+      "firstWord": 12.586,
+      "lastWord": 17.606,
+      "start": 12.406,
+      "end": 18.032,
+      "startFrame": 372,
+      "endFrame": 541
+    },
+    {
+      "id": "zeros",
+      "firstWord": 18.212,
+      "lastWord": 26.512,
+      "start": 18.032,
+      "end": 27.138,
+      "startFrame": 541,
+      "endFrame": 814
+    },
+    {
+      "id": "buckets",
+      "firstWord": 27.318,
+      "lastWord": 36.278,
+      "start": 27.138,
+      "end": 36.724,
+      "startFrame": 814,
+      "endFrame": 1102
+    },
+    {
+      "id": "size",
+      "firstWord": 36.904,
+      "lastWord": 43.768,
+      "start": 36.724,
+      "end": 43.838,
+      "startFrame": 1102,
+      "endFrame": 1315
+    },
+    {
+      "id": "twist",
+      "firstWord": 44.018,
+      "lastWord": 50.998,
+      "start": 43.838,
+      "end": 51.696,
+      "startFrame": 1315,
+      "endFrame": 1551
+    },
+    {
+      "id": "real",
+      "firstWord": 51.876,
+      "lastWord": 58.816,
+      "start": 51.696,
+      "end": 59.242,
+      "startFrame": 1551,
+      "endFrame": 1777
+    },
+    {
+      "id": "recap",
+      "firstWord": 59.422,
+      "lastWord": 63.922,
+      "start": 59.242,
+      "end": 64.532,
+      "startFrame": 1777,
+      "endFrame": 1936
+    },
+    {
+      "id": "cta",
+      "firstWord": 64.712,
+      "lastWord": 67.672,
+      "start": 64.532,
+      "end": 69.994,
+      "startFrame": 1936,
+      "endFrame": 2100
+    }
+  ],
+  "words": [
+    {
+      "text": "HyperLogLog",
+      "key": true,
+      "scene": "hook",
+      "start": 0.35,
+      "end": 1.23
+    },
+    {
+      "text": "counts",
+      "key": false,
+      "scene": "hook",
+      "start": 1.23,
+      "end": 1.47
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "hook",
+      "start": 1.47,
+      "end": 1.67
+    },
+    {
+      "text": "billion",
+      "key": false,
+      "scene": "hook",
+      "start": 1.67,
+      "end": 2.01
+    },
+    {
+      "text": "users",
+      "key": false,
+      "scene": "hook",
+      "start": 2.01,
+      "end": 2.43
+    },
+    {
+      "text": "in",
+      "key": false,
+      "scene": "hook",
+      "start": 2.43,
+      "end": 2.69
+    },
+    {
+      "text": "12",
+      "key": true,
+      "scene": "hook",
+      "start": 2.69,
+      "end": 2.93
+    },
+    {
+      "text": "kilobytes.",
+      "key": true,
+      "scene": "hook",
+      "start": 2.93,
+      "end": 3.49
+    },
+    {
+      "text": "Counting",
+      "key": false,
+      "scene": "problem",
+      "start": 4.2,
+      "end": 4.62
+    },
+    {
+      "text": "unique",
+      "key": true,
+      "scene": "problem",
+      "start": 4.62,
+      "end": 4.86
+    },
+    {
+      "text": "visitors",
+      "key": false,
+      "scene": "problem",
+      "start": 4.86,
+      "end": 5.28
+    },
+    {
+      "text": "exactly",
+      "key": false,
+      "scene": "problem",
+      "start": 5.28,
+      "end": 5.88
+    },
+    {
+      "text": "means",
+      "key": false,
+      "scene": "problem",
+      "start": 5.88,
+      "end": 6.36
+    },
+    {
+      "text": "storing",
+      "key": false,
+      "scene": "problem",
+      "start": 6.36,
+      "end": 6.8
+    },
+    {
+      "text": "every",
+      "key": false,
+      "scene": "problem",
+      "start": 6.8,
+      "end": 7.24
+    },
+    {
+      "text": "ID.",
+      "key": false,
+      "scene": "problem",
+      "start": 7.24,
+      "end": 7.6
+    },
+    {
+      "text": "A",
+      "key": false,
+      "scene": "problem",
+      "start": 8.06,
+      "end": 8.18
+    },
+    {
+      "text": "billion",
+      "key": false,
+      "scene": "problem",
+      "start": 8.18,
+      "end": 8.42
+    },
+    {
+      "text": "64-bit",
+      "key": false,
+      "scene": "problem",
+      "start": 8.42,
+      "end": 9.32
+    },
+    {
+      "text": "IDs",
+      "key": false,
+      "scene": "problem",
+      "start": 9.32,
+      "end": 9.76
+    },
+    {
+      "text": "is",
+      "key": false,
+      "scene": "problem",
+      "start": 9.76,
+      "end": 10.08
+    },
+    {
+      "text": "8",
+      "key": true,
+      "scene": "problem",
+      "start": 10.08,
+      "end": 10.37
+    },
+    {
+      "text": "gigabytes,",
+      "key": true,
+      "scene": "problem",
+      "start": 10.37,
+      "end": 10.66
+    },
+    {
+      "text": "for",
+      "key": false,
+      "scene": "problem",
+      "start": 10.66,
+      "end": 11.42
+    },
+    {
+      "text": "one",
+      "key": false,
+      "scene": "problem",
+      "start": 11.42,
+      "end": 11.62
+    },
+    {
+      "text": "counter.",
+      "key": false,
+      "scene": "problem",
+      "start": 11.62,
+      "end": 11.88
+    },
+    {
+      "text": "So",
+      "key": false,
+      "scene": "coins",
+      "start": 12.586,
+      "end": 12.846
+    },
+    {
+      "text": "flip",
+      "key": false,
+      "scene": "coins",
+      "start": 12.846,
+      "end": 13.026
+    },
+    {
+      "text": "coins",
+      "key": false,
+      "scene": "coins",
+      "start": 13.026,
+      "end": 13.306
+    },
+    {
+      "text": "instead.",
+      "key": false,
+      "scene": "coins",
+      "start": 13.306,
+      "end": 13.686
+    },
+    {
+      "text": "Ten",
+      "key": false,
+      "scene": "coins",
+      "start": 14.126,
+      "end": 14.306
+    },
+    {
+      "text": "heads",
+      "key": true,
+      "scene": "coins",
+      "start": 14.306,
+      "end": 14.546
+    },
+    {
+      "text": "in",
+      "key": false,
+      "scene": "coins",
+      "start": 14.546,
+      "end": 14.686
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "coins",
+      "start": 14.686,
+      "end": 14.766
+    },
+    {
+      "text": "row",
+      "key": false,
+      "scene": "coins",
+      "start": 14.766,
+      "end": 14.966
+    },
+    {
+      "text": "is",
+      "key": false,
+      "scene": "coins",
+      "start": 14.966,
+      "end": 15.106
+    },
+    {
+      "text": "rare.",
+      "key": false,
+      "scene": "coins",
+      "start": 15.106,
+      "end": 15.326
+    },
+    {
+      "text": "You'd",
+      "key": false,
+      "scene": "coins",
+      "start": 15.826,
+      "end": 16.006
+    },
+    {
+      "text": "need",
+      "key": false,
+      "scene": "coins",
+      "start": 16.006,
+      "end": 16.106
+    },
+    {
+      "text": "about",
+      "key": false,
+      "scene": "coins",
+      "start": 16.106,
+      "end": 16.286
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "coins",
+      "start": 16.286,
+      "end": 16.426
+    },
+    {
+      "text": "thousand",
+      "key": true,
+      "scene": "coins",
+      "start": 16.426,
+      "end": 16.786
+    },
+    {
+      "text": "tries",
+      "key": false,
+      "scene": "coins",
+      "start": 16.786,
+      "end": 17.106
+    },
+    {
+      "text": "to",
+      "key": false,
+      "scene": "coins",
+      "start": 17.106,
+      "end": 17.266
+    },
+    {
+      "text": "see",
+      "key": false,
+      "scene": "coins",
+      "start": 17.266,
+      "end": 17.466
+    },
+    {
+      "text": "it.",
+      "key": false,
+      "scene": "coins",
+      "start": 17.466,
+      "end": 17.606
+    },
+    {
+      "text": "HyperLogLog",
+      "key": false,
+      "scene": "zeros",
+      "start": 18.212,
+      "end": 19.112
+    },
+    {
+      "text": "does",
+      "key": false,
+      "scene": "zeros",
+      "start": 19.112,
+      "end": 19.352
+    },
+    {
+      "text": "that",
+      "key": false,
+      "scene": "zeros",
+      "start": 19.352,
+      "end": 19.532
+    },
+    {
+      "text": "with",
+      "key": false,
+      "scene": "zeros",
+      "start": 19.532,
+      "end": 19.652
+    },
+    {
+      "text": "hashes.",
+      "key": true,
+      "scene": "zeros",
+      "start": 19.652,
+      "end": 20.112
+    },
+    {
+      "text": "Hash",
+      "key": false,
+      "scene": "zeros",
+      "start": 20.492,
+      "end": 20.752
+    },
+    {
+      "text": "each",
+      "key": false,
+      "scene": "zeros",
+      "start": 20.752,
+      "end": 21.052
+    },
+    {
+      "text": "user",
+      "key": false,
+      "scene": "zeros",
+      "start": 21.052,
+      "end": 21.372
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "zeros",
+      "start": 21.372,
+      "end": 21.712
+    },
+    {
+      "text": "count",
+      "key": false,
+      "scene": "zeros",
+      "start": 21.712,
+      "end": 21.992
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "zeros",
+      "start": 21.992,
+      "end": 22.152
+    },
+    {
+      "text": "leading",
+      "key": false,
+      "scene": "zeros",
+      "start": 22.152,
+      "end": 22.352
+    },
+    {
+      "text": "zeros.",
+      "key": true,
+      "scene": "zeros",
+      "start": 22.352,
+      "end": 22.732
+    },
+    {
+      "text": "Twenty",
+      "key": false,
+      "scene": "zeros",
+      "start": 22.732,
+      "end": 23.532
+    },
+    {
+      "text": "zeros",
+      "key": false,
+      "scene": "zeros",
+      "start": 23.532,
+      "end": 23.872
+    },
+    {
+      "text": "in",
+      "key": false,
+      "scene": "zeros",
+      "start": 23.872,
+      "end": 24.092
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "zeros",
+      "start": 24.092,
+      "end": 24.172
+    },
+    {
+      "text": "row?",
+      "key": false,
+      "scene": "zeros",
+      "start": 24.172,
+      "end": 24.372
+    },
+    {
+      "text": "You've",
+      "key": false,
+      "scene": "zeros",
+      "start": 24.692,
+      "end": 24.932
+    },
+    {
+      "text": "probably",
+      "key": false,
+      "scene": "zeros",
+      "start": 24.932,
+      "end": 25.252
+    },
+    {
+      "text": "seen",
+      "key": false,
+      "scene": "zeros",
+      "start": 25.252,
+      "end": 25.532
+    },
+    {
+      "text": "about",
+      "key": false,
+      "scene": "zeros",
+      "start": 25.532,
+      "end": 25.712
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "zeros",
+      "start": 25.712,
+      "end": 25.852
+    },
+    {
+      "text": "million",
+      "key": true,
+      "scene": "zeros",
+      "start": 25.852,
+      "end": 26.172
+    },
+    {
+      "text": "users.",
+      "key": false,
+      "scene": "zeros",
+      "start": 26.172,
+      "end": 26.512
+    },
+    {
+      "text": "One",
+      "key": false,
+      "scene": "buckets",
+      "start": 27.318,
+      "end": 27.598
+    },
+    {
+      "text": "lucky",
+      "key": false,
+      "scene": "buckets",
+      "start": 27.598,
+      "end": 27.838
+    },
+    {
+      "text": "hash",
+      "key": false,
+      "scene": "buckets",
+      "start": 27.838,
+      "end": 28.138
+    },
+    {
+      "text": "could",
+      "key": false,
+      "scene": "buckets",
+      "start": 28.138,
+      "end": 28.298
+    },
+    {
+      "text": "fool",
+      "key": false,
+      "scene": "buckets",
+      "start": 28.298,
+      "end": 28.538
+    },
+    {
+      "text": "you.",
+      "key": false,
+      "scene": "buckets",
+      "start": 28.538,
+      "end": 28.758
+    },
+    {
+      "text": "So",
+      "key": false,
+      "scene": "buckets",
+      "start": 29.158,
+      "end": 29.278
+    },
+    {
+      "text": "it",
+      "key": false,
+      "scene": "buckets",
+      "start": 29.278,
+      "end": 29.418
+    },
+    {
+      "text": "splits",
+      "key": false,
+      "scene": "buckets",
+      "start": 29.418,
+      "end": 29.658
+    },
+    {
+      "text": "hashes",
+      "key": false,
+      "scene": "buckets",
+      "start": 29.658,
+      "end": 30.198
+    },
+    {
+      "text": "into",
+      "key": false,
+      "scene": "buckets",
+      "start": 30.198,
+      "end": 30.398
+    },
+    {
+      "text": "16,384",
+      "key": true,
+      "scene": "buckets",
+      "start": 30.398,
+      "end": 32.638
+    },
+    {
+      "text": "buckets,",
+      "key": false,
+      "scene": "buckets",
+      "start": 32.638,
+      "end": 32.918
+    },
+    {
+      "text": "keeps",
+      "key": false,
+      "scene": "buckets",
+      "start": 33.378,
+      "end": 33.598
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "buckets",
+      "start": 33.598,
+      "end": 33.798
+    },
+    {
+      "text": "longest",
+      "key": false,
+      "scene": "buckets",
+      "start": 33.798,
+      "end": 34.238
+    },
+    {
+      "text": "run",
+      "key": false,
+      "scene": "buckets",
+      "start": 34.238,
+      "end": 34.618
+    },
+    {
+      "text": "in",
+      "key": false,
+      "scene": "buckets",
+      "start": 34.618,
+      "end": 34.778
+    },
+    {
+      "text": "each,",
+      "key": false,
+      "scene": "buckets",
+      "start": 34.778,
+      "end": 35.098
+    },
+    {
+      "text": "then",
+      "key": false,
+      "scene": "buckets",
+      "start": 35.518,
+      "end": 35.638
+    },
+    {
+      "text": "averages",
+      "key": true,
+      "scene": "buckets",
+      "start": 35.638,
+      "end": 35.978
+    },
+    {
+      "text": "them.",
+      "key": false,
+      "scene": "buckets",
+      "start": 35.978,
+      "end": 36.278
+    },
+    {
+      "text": "Each",
+      "key": false,
+      "scene": "size",
+      "start": 36.904,
+      "end": 37.164
+    },
+    {
+      "text": "bucket",
+      "key": false,
+      "scene": "size",
+      "start": 37.164,
+      "end": 37.404
+    },
+    {
+      "text": "needs",
+      "key": false,
+      "scene": "size",
+      "start": 37.404,
+      "end": 37.684
+    },
+    {
+      "text": "just",
+      "key": false,
+      "scene": "size",
+      "start": 37.684,
+      "end": 37.924
+    },
+    {
+      "text": "6",
+      "key": true,
+      "scene": "size",
+      "start": 37.924,
+      "end": 38.204
+    },
+    {
+      "text": "bits.",
+      "key": true,
+      "scene": "size",
+      "start": 38.204,
+      "end": 38.424
+    },
+    {
+      "text": "That's",
+      "key": false,
+      "scene": "size",
+      "start": 38.944,
+      "end": 39.224
+    },
+    {
+      "text": "12",
+      "key": true,
+      "scene": "size",
+      "start": 39.224,
+      "end": 39.544
+    },
+    {
+      "text": "kilobytes",
+      "key": true,
+      "scene": "size",
+      "start": 39.544,
+      "end": 40.104
+    },
+    {
+      "text": "in",
+      "key": false,
+      "scene": "size",
+      "start": 40.104,
+      "end": 40.224
+    },
+    {
+      "text": "total,",
+      "key": false,
+      "scene": "size",
+      "start": 40.224,
+      "end": 40.504
+    },
+    {
+      "text": "with",
+      "key": false,
+      "scene": "size",
+      "start": 40.844,
+      "end": 41.004
+    },
+    {
+      "text": "an",
+      "key": false,
+      "scene": "size",
+      "start": 41.004,
+      "end": 41.104
+    },
+    {
+      "text": "error",
+      "key": false,
+      "scene": "size",
+      "start": 41.104,
+      "end": 41.364
+    },
+    {
+      "text": "of",
+      "key": false,
+      "scene": "size",
+      "start": 41.364,
+      "end": 41.564
+    },
+    {
+      "text": "about",
+      "key": false,
+      "scene": "size",
+      "start": 41.564,
+      "end": 41.764
+    },
+    {
+      "text": "0.81",
+      "key": true,
+      "scene": "size",
+      "start": 41.764,
+      "end": 43.204
+    },
+    {
+      "text": "percent.",
+      "key": false,
+      "scene": "size",
+      "start": 43.204,
+      "end": 43.768
+    },
+    {
+      "text": "But",
+      "key": false,
+      "scene": "twist",
+      "start": 44.018,
+      "end": 44.238
+    },
+    {
+      "text": "here's",
+      "key": false,
+      "scene": "twist",
+      "start": 44.238,
+      "end": 44.478
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "twist",
+      "start": 44.478,
+      "end": 44.558
+    },
+    {
+      "text": "twist.",
+      "key": true,
+      "scene": "twist",
+      "start": 44.558,
+      "end": 44.798
+    },
+    {
+      "text": "Two",
+      "key": false,
+      "scene": "twist",
+      "start": 45.318,
+      "end": 45.498
+    },
+    {
+      "text": "counters",
+      "key": false,
+      "scene": "twist",
+      "start": 45.498,
+      "end": 45.818
+    },
+    {
+      "text": "merge",
+      "key": true,
+      "scene": "twist",
+      "start": 45.818,
+      "end": 46.178
+    },
+    {
+      "text": "by",
+      "key": false,
+      "scene": "twist",
+      "start": 46.178,
+      "end": 46.478
+    },
+    {
+      "text": "keeping",
+      "key": false,
+      "scene": "twist",
+      "start": 46.478,
+      "end": 46.738
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "twist",
+      "start": 46.738,
+      "end": 46.938
+    },
+    {
+      "text": "max",
+      "key": false,
+      "scene": "twist",
+      "start": 46.938,
+      "end": 47.198
+    },
+    {
+      "text": "of",
+      "key": false,
+      "scene": "twist",
+      "start": 47.198,
+      "end": 47.378
+    },
+    {
+      "text": "each",
+      "key": false,
+      "scene": "twist",
+      "start": 47.378,
+      "end": 47.618
+    },
+    {
+      "text": "bucket.",
+      "key": false,
+      "scene": "twist",
+      "start": 47.618,
+      "end": 47.938
+    },
+    {
+      "text": "Monday",
+      "key": false,
+      "scene": "twist",
+      "start": 48.418,
+      "end": 48.638
+    },
+    {
+      "text": "plus",
+      "key": false,
+      "scene": "twist",
+      "start": 48.638,
+      "end": 48.938
+    },
+    {
+      "text": "Tuesday,",
+      "key": false,
+      "scene": "twist",
+      "start": 48.938,
+      "end": 49.318
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "twist",
+      "start": 49.798,
+      "end": 49.918
+    },
+    {
+      "text": "nobody",
+      "key": false,
+      "scene": "twist",
+      "start": 49.918,
+      "end": 50.218
+    },
+    {
+      "text": "is",
+      "key": false,
+      "scene": "twist",
+      "start": 50.218,
+      "end": 50.458
+    },
+    {
+      "text": "counted",
+      "key": false,
+      "scene": "twist",
+      "start": 50.458,
+      "end": 50.718
+    },
+    {
+      "text": "twice.",
+      "key": true,
+      "scene": "twist",
+      "start": 50.718,
+      "end": 50.998
+    },
+    {
+      "text": "Redis",
+      "key": true,
+      "scene": "real",
+      "start": 51.876,
+      "end": 52.236
+    },
+    {
+      "text": "has",
+      "key": false,
+      "scene": "real",
+      "start": 52.236,
+      "end": 52.376
+    },
+    {
+      "text": "PFADD",
+      "key": true,
+      "scene": "real",
+      "start": 52.376,
+      "end": 53.236
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "real",
+      "start": 53.236,
+      "end": 53.456
+    },
+    {
+      "text": "PFCOUNT.",
+      "key": true,
+      "scene": "real",
+      "start": 53.456,
+      "end": 54.536
+    },
+    {
+      "text": "BigQuery",
+      "key": true,
+      "scene": "real",
+      "start": 54.536,
+      "end": 54.796
+    },
+    {
+      "text": "uses",
+      "key": false,
+      "scene": "real",
+      "start": 54.796,
+      "end": 55.376
+    },
+    {
+      "text": "it",
+      "key": false,
+      "scene": "real",
+      "start": 55.376,
+      "end": 55.556
+    },
+    {
+      "text": "for",
+      "key": false,
+      "scene": "real",
+      "start": 55.556,
+      "end": 55.696
+    },
+    {
+      "text": "fast",
+      "key": false,
+      "scene": "real",
+      "start": 55.696,
+      "end": 56.096
+    },
+    {
+      "text": "distinct",
+      "key": true,
+      "scene": "real",
+      "start": 56.136,
+      "end": 56.436
+    },
+    {
+      "text": "counts.",
+      "key": true,
+      "scene": "real",
+      "start": 56.436,
+      "end": 56.816
+    },
+    {
+      "text": "Reddit",
+      "key": true,
+      "scene": "real",
+      "start": 57.296,
+      "end": 57.536
+    },
+    {
+      "text": "counts",
+      "key": false,
+      "scene": "real",
+      "start": 57.536,
+      "end": 57.836
+    },
+    {
+      "text": "post",
+      "key": false,
+      "scene": "real",
+      "start": 57.836,
+      "end": 58.156
+    },
+    {
+      "text": "views",
+      "key": true,
+      "scene": "real",
+      "start": 58.156,
+      "end": 58.416
+    },
+    {
+      "text": "with",
+      "key": false,
+      "scene": "real",
+      "start": 58.416,
+      "end": 58.716
+    },
+    {
+      "text": "it.",
+      "key": false,
+      "scene": "real",
+      "start": 58.716,
+      "end": 58.816
+    },
+    {
+      "text": "Hash",
+      "key": true,
+      "scene": "recap",
+      "start": 59.422,
+      "end": 59.742
+    },
+    {
+      "text": "every",
+      "key": false,
+      "scene": "recap",
+      "start": 59.742,
+      "end": 60.062
+    },
+    {
+      "text": "user.",
+      "key": false,
+      "scene": "recap",
+      "start": 60.062,
+      "end": 60.362
+    },
+    {
+      "text": "Count",
+      "key": false,
+      "scene": "recap",
+      "start": 60.842,
+      "end": 61.022
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "recap",
+      "start": 61.022,
+      "end": 61.162
+    },
+    {
+      "text": "zeros.",
+      "key": true,
+      "scene": "recap",
+      "start": 61.162,
+      "end": 61.422
+    },
+    {
+      "text": "Split",
+      "key": false,
+      "scene": "recap",
+      "start": 61.962,
+      "end": 62.222
+    },
+    {
+      "text": "into",
+      "key": false,
+      "scene": "recap",
+      "start": 62.222,
+      "end": 62.402
+    },
+    {
+      "text": "buckets.",
+      "key": true,
+      "scene": "recap",
+      "start": 62.402,
+      "end": 62.682
+    },
+    {
+      "text": "Merge",
+      "key": true,
+      "scene": "recap",
+      "start": 63.182,
+      "end": 63.542
+    },
+    {
+      "text": "by",
+      "key": false,
+      "scene": "recap",
+      "start": 63.542,
+      "end": 63.662
+    },
+    {
+      "text": "max.",
+      "key": false,
+      "scene": "recap",
+      "start": 63.662,
+      "end": 63.922
+    },
+    {
+      "text": "What",
+      "key": false,
+      "scene": "cta",
+      "start": 64.712,
+      "end": 64.932
+    },
+    {
+      "text": "would",
+      "key": false,
+      "scene": "cta",
+      "start": 64.932,
+      "end": 65.012
+    },
+    {
+      "text": "you",
+      "key": false,
+      "scene": "cta",
+      "start": 65.012,
+      "end": 65.112
+    },
+    {
+      "text": "count",
+      "key": false,
+      "scene": "cta",
+      "start": 65.112,
+      "end": 65.292
+    },
+    {
+      "text": "with",
+      "key": false,
+      "scene": "cta",
+      "start": 65.292,
+      "end": 65.492
+    },
+    {
+      "text": "it?",
+      "key": false,
+      "scene": "cta",
+      "start": 65.492,
+      "end": 65.612
+    },
+    {
+      "text": "Comment",
+      "key": true,
+      "scene": "cta",
+      "start": 65.972,
+      "end": 66.192
+    },
+    {
+      "text": "below,",
+      "key": false,
+      "scene": "cta",
+      "start": 66.192,
+      "end": 66.592
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "cta",
+      "start": 66.592,
+      "end": 67.032
+    },
+    {
+      "text": "follow",
+      "key": true,
+      "scene": "cta",
+      "start": 67.032,
+      "end": 67.292
+    },
+    {
+      "text": "for",
+      "key": false,
+      "scene": "cta",
+      "start": 67.292,
+      "end": 67.492
+    },
+    {
+      "text": "more.",
+      "key": false,
+      "scene": "cta",
+      "start": 67.492,
+      "end": 67.672
+    }
+  ]
+}

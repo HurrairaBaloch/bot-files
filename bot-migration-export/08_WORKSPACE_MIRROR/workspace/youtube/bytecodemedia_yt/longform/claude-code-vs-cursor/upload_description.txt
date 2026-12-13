@@ -1,0 +1,27 @@
+Claude Code vs Cursor: which AI coding tool should you use in 2026? A 5-round comparison for developers, explained with whiteboard diagrams.
+Claude Code vs Cursor compared on workflow, hands-on editing, model choice, usage limits and pricing, and automation in CI.
+
+Chapters:
+00:00 Claude Code vs Cursor in one line
+00:29 Round 1: Terminal agent vs AI editor
+01:01 Round 2: Hands-on editing and Tab
+01:20 Round 3: Model choice
+01:40 Round 4: Limits and pricing
+02:14 Round 5: Automation, headless and CI
+02:38 Which one should you pick?
+03:07 Scoreboard + which one do you use?
+
+Claude Code (by Anthropic) is a terminal-first coding agent. You hand it a task and it reads your repo, plans, edits many files, runs your tests and fixes what fails. Cursor is an AI code editor built as a fork of VS Code, with Tab completion that predicts your next edit, inline edits and visual diffs, and models from several providers.
+The biggest surprise is limits. Both start at $20 a month on Pro, but Cursor meters usage in dollars and then bills on demand, while Claude Code uses a rolling 5-hour window plus a weekly limit. One runs out of money, the other runs out of time. Plans change often, so check the current pricing pages before you buy.
+Quick pick: if you type most of the code yourself or switch models often, Cursor fits better. If you hand off big multi-file changes or want headless runs in scripts and CI (claude -p), Claude Code fits better. Many developers use both.
+
+Watch next:
+5 Bugs AI Coding Agents Ship: https://youtu.be/NS1a8GLcyao
+How to Use AI as a Developer: 7 Senior Dev Rules: https://youtu.be/t_uXaF6orNk
+System Design Interview: 5 Mistakes That Fail You: https://youtu.be/0YzZpwNnViw
+
+Subscribe for more AI coding tool breakdowns: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+Which one do you use, Claude Code or Cursor? Tell me in the comments.
+
+#coding #programming #developer #softwareengineer #tech

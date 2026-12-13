@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-25",
+  "slot": "ig_14:00 (second Reel of the day, requested by Waqas via tech expert 10:55 PKT)",
+  "variant": "2026-11-25b",
+  "language": "en",
+  "language_note": "English only. Simple words, short sentences, every term explained.",
+  "voice": "en-US-AndrewNeural +8%",
+  "topic": "how-password-hashing-works",
+  "title": "How password hashing works: good sites hash your password 600,000 times (salt -> hash -> repeat -> store and compare; twist: why salt, same password = same hash without it)",
+  "category": "HOW IT WORKS",
+  "theme": "magenta",
+  "accent": "#FF4FD8",
+  "previous_reel": {
+    "date": "2026-11-25",
+    "topic": "how-qr-codes-work",
+    "theme": "mint",
+    "accent": "#3DFFA2"
+  },
+  "theme_rotation_note": "Recent IG themes: Nov 21 cyan, Nov 22 lime, Nov 23 purple, Nov 24 orange, Nov 25 AM mint -> magenta (not used in this run of Reels).",
+  "template": "Nov 21-25 structure: 'How X works' title, real big-number hook on frame 0 (600,000x), numbered steps (4, matching the recap and the spoken 'Four steps'), one device, InterviewSayThis recap, 'Could you explain password hashing?' CTA",
+  "devices": [
+    "StampSlam",
+    "InterviewSayThis"
+  ],
+  "device_notes": "StampSlam 'HASHED ✓' slams under the saved-hash card on the word 'times' (hook payoff); InterviewSayThis = 4-step recap.",
+  "kit_used": [
+    "Headline",
+    "CtaScene"
+  ],
+  "duration_s": 69.1,
+  "frames": 2072,
+  "word_count_script": 191,
+  "facts": {
+    "hook_600000": "OWASP Password Storage Cheat Sheet: 'use PBKDF2 with a work factor of 600,000 or more and set with an internal hash function of HMAC-SHA-256'. On screen: 'OWASP: PBKDF2-SHA256 · 600,000 ROUNDS'. Spoken: 'Good sites hash your password 600,000 times.'",
+    "never_plain_text": "OWASP: 'Passwords should never be stored in plain text'.",
+    "salt": "NIST SP 800-63B: passwords SHALL be salted and hashed; salt at least 32 bits, chosen to minimise collisions 'to prevent multiple subscriber accounts from having the same hashed password'; both the salt value and the resulting hash SHALL be stored. OWASP: unique salt per password prevents precomputed lookup tables like rainbow tables.",
+    "billions": "NIST SP 800-63B: attackers can 'compute many billions of hashes per second in an offline environment'.",
+    "one_way": "Cryptographic hash functions are one-way (preimage resistance): https://en.wikipedia.org/wiki/Cryptographic_hash_function",
+    "on_screen_values": "All hashes on screen are real (python hashlib): sha256('sunflower7')=81580afc7bfc..., sha256('x7Kq9P'+'sunflower7')=4546319f88c6..., sha256('R2mZ4w'+'sunflower7')=ca10f1a6761a..., pbkdf2_hmac('sha256','sunflower7','x7Kq9P',600000)=40b4d4bd12f9..., sha256('123456')=8d969eef6eca..., sha256('password')=5e884898da28...",
+    "simplification": "Step 3 'hash it again 600,000 times' simplifies PBKDF2 (600,000 HMAC-SHA-256 iterations). Salts shown are 6 characters for readability (NIST asks for >= 32 bits; 6 base62 chars ~ 35.7 bits)."
+  },
+  "sources": [
+    "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html",
+    "https://pages.nist.gov/800-63-4/sp800-63b.html",
+    "https://en.wikipedia.org/wiki/Salt_(cryptography)",
+    "https://en.wikipedia.org/wiki/PBKDF2",
+    "https://en.wikipedia.org/wiki/Rainbow_table",
+    "https://en.wikipedia.org/wiki/Cryptographic_hash_function"
+  ],
+  "sources_checked": "All 6 returned HTTP 200 with no redirect from the box on 2026-11-25 (~11:15 PKT).",
+  "ig_only": true,
+  "ig_only_note": "Instagram only. Not a YouTube Short repost.",
+  "composition": "PasswordHashing",
+  "cover_composition": "PasswordHashingCover",
+  "script": "/workspace/video_project/ai-yotube/05_scripts/password-hashing.script.json",
+  "timing_fix": "/workspace/video_project/ai-yotube/05_scripts/_pw_fix.py (snaps whisper word edges out of real silences; re-times interpolated words in hook/salt/repeat/recap; hook audio ends 3.149 s, hold ends 3.349 s = frame 100)",
+  "scene_source": "/workspace/video_project/ai-yotube/04_projects/remotion-studio/src/videos/password-hashing/",
+  "built_at": "2026-11-25 11:10 PKT",
+  "status": "awaiting tech expert review",
+  "sha256": "e7a37795c58aca4a12c34802b68aa69aa6a4cdcb804037cbed9fcdb9701916a8",
+  "loudness": {
+    "integrated_lufs": -14.0,
+    "true_peak_dbtp": -2.0,
+    "finalize": "finalize_video.py --tp=-2.0 (default -1.5 target measured -1.4 dBTP, so re-finalized)"
+  }
+}

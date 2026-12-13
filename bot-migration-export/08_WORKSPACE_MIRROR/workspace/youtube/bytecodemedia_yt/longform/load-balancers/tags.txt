@@ -1,0 +1,1 @@
+load balancer,load balancing,load balancer explained,system design,round robin,least connections,power of two choices,health checks,layer 4 vs layer 7,sticky sessions,nginx load balancing,haproxy,aws load balancer,system design interview,backend engineering

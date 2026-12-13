@@ -1,0 +1,18 @@
+{
+ "soft_top_caption_4_7_words": {
+  "pass": true,
+  "info": "top captions word counts=[6, 5, 5, 5, 5, 5, 6, 4]"
+ },
+ "soft_no_camera_pan": {
+  "pass": true,
+  "info": "staticCam=True camera moves=0"
+ },
+ "soft_arrow_flow_max_1": {
+  "pass": true,
+  "info": "arrows=0 flows(clustered by >3s gap)=0"
+ },
+ "soft_patterns_2_4": {
+  "pass": true,
+  "info": "pattern kinds=['checklist', 'code', 'rail', 'strike'] + arrow_flow=False"
+ }
+}

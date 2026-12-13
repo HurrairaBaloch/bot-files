@@ -1,0 +1,7 @@
+How do your earbuds jump channels 1,600 times a second?
+
+Four steps: your phone asks who is near, a saved secret key pairs them, they hop across 79 channels, and broken packets are sent again.
+
+Edge case: you leave your phone in another room, behind a wall. Will the music keep playing? Comment your answer.
+
+#bytecodemedia #bluetooth #earbuds #howitworks #tech #techexplained #wireless #learntech #interviewprep #gadgets

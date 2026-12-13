@@ -1,0 +1,523 @@
+1
+00:00:00,150 --> 00:00:03,150
+You clicked logout, but your JWT still works.
+
+2
+00:00:03,690 --> 00:00:07,180
+Watch the server answer 200 OK, and find out
+
+3
+00:00:07,190 --> 00:00:08,930
+why logout can't revoke it.
+
+4
+00:00:09,310 --> 00:00:12,100
+Real Express app. Log in, log out, it
+
+5
+00:00:12,110 --> 00:00:14,850
+says ok. Now I replay the same token.
+
+6
+00:00:15,410 --> 00:00:18,240
+200 OK. I am still alice, even though I
+
+7
+00:00:18,250 --> 00:00:18,890
+logged out.
+
+8
+00:00:19,290 --> 00:00:22,310
+Same app, but with express session. Log in,
+
+9
+00:00:22,590 --> 00:00:24,850
+log out, then replay the old session cookie.
+
+10
+00:00:25,310 --> 00:00:29,020
+401. Unauthorized. So why does the session really
+
+11
+00:00:29,030 --> 00:00:31,390
+log you out, and the JWT doesn't?
+
+12
+00:00:31,850 --> 00:00:34,970
+To be precise, this is about stateless JWTs.
+
+13
+00:00:35,650 --> 00:00:38,340
+The server checks only two things: the signature,
+
+14
+00:00:38,350 --> 00:00:41,620
+and the expiry time. Nothing about the token
+
+15
+00:00:41,630 --> 00:00:43,960
+is stored on the server. So when you
+
+16
+00:00:43,970 --> 00:00:46,000
+log out, there is nothing on the server
+
+17
+00:00:46,010 --> 00:00:46,570
+to delete.
+
+18
+00:00:47,050 --> 00:00:50,340
+Here is every request with a JWT. The
+
+19
+00:00:50,350 --> 00:00:53,840
+token arrives in the authorization header. The server
+
+20
+00:00:53,850 --> 00:00:56,700
+recomputes the signature with its secret. Then it
+
+21
+00:00:56,710 --> 00:00:58,660
+checks that the expiry is still in the
+
+22
+00:00:58,670 --> 00:01:02,180
+future. If both pass, you get 200. No
+
+23
+00:01:02,190 --> 00:01:05,120
+database. No lookup. That is why it scales
+
+24
+00:01:05,130 --> 00:01:05,710
+so well.
+
+25
+00:01:06,130 --> 00:01:08,460
+A session works the other way around. The
+
+26
+00:01:08,470 --> 00:01:11,420
+cookie only holds a random session ID. The
+
+27
+00:01:11,430 --> 00:01:13,300
+real data lives in a store on the
+
+28
+00:01:13,310 --> 00:01:16,960
+server, in memory, Redis, or a database. Every
+
+29
+00:01:16,970 --> 00:01:20,390
+request looks that ID up. Logout calls destroy,
+
+30
+00:01:20,650 --> 00:01:22,500
+the row is gone, and the next lookup
+
+31
+00:01:22,510 --> 00:01:24,590
+finds nothing. 401.
+
+32
+00:01:24,970 --> 00:01:27,420
+So what does JWT logout actually do? Usually
+
+33
+00:01:27,430 --> 00:01:30,630
+the client deletes its copy of the token.
+
+34
+00:01:31,110 --> 00:01:33,580
+But that only cleans your browser. If an
+
+35
+00:01:33,590 --> 00:01:36,270
+attacker already copied the token, from a log,
+
+36
+00:01:36,510 --> 00:01:39,480
+an XSS bug, or a stolen laptop, their
+
+37
+00:01:39,490 --> 00:01:42,000
+copy is still valid. It works until it
+
+38
+00:01:42,010 --> 00:01:45,220
+expires. A one hour token means one hour
+
+39
+00:01:45,230 --> 00:01:45,890
+of access.
+
+40
+00:01:46,430 --> 00:01:49,420
+And tokens do get copied. A request logger
+
+41
+00:01:49,430 --> 00:01:52,480
+that prints the authorization header. A cross site
+
+42
+00:01:52,490 --> 00:01:55,860
+scripting bug that reads local storage. A shared
+
+43
+00:01:55,870 --> 00:01:58,800
+computer where someone never closed the tab. A
+
+44
+00:01:58,810 --> 00:02:01,960
+token pasted into a bug report. In every
+
+45
+00:02:01,970 --> 00:02:04,240
+one of these cases, pressing logout in your
+
+46
+00:02:04,250 --> 00:02:06,220
+app does nothing to the copy that already
+
+47
+00:02:06,230 --> 00:02:06,670
+left.
+
+48
+00:02:07,160 --> 00:02:10,350
+This is not a JWT flaw. The token
+
+49
+00:02:10,360 --> 00:02:12,590
+is doing exactly what it was designed to
+
+50
+00:02:12,600 --> 00:02:15,550
+do: prove itself without a lookup. The bug
+
+51
+00:02:15,560 --> 00:02:18,450
+is expecting a stateless token to support instant
+
+52
+00:02:18,460 --> 00:02:21,390
+logout. If you need revocation, you have to
+
+53
+00:02:21,400 --> 00:02:24,090
+add some state back. Here are three real
+
+54
+00:02:24,100 --> 00:02:25,640
+ways, with their trade offs.
+
+55
+00:02:26,200 --> 00:02:29,390
+Fix one. Short lived access tokens, five to
+
+56
+00:02:29,400 --> 00:02:32,330
+fifteen minutes, plus a refresh token. The refresh
+
+57
+00:02:32,340 --> 00:02:35,230
+token is stored on the server. Each time
+
+58
+00:02:35,240 --> 00:02:36,990
+it is used, you issue a new one
+
+59
+00:02:37,000 --> 00:02:39,620
+and kill the old one. That is rotation.
+
+60
+00:02:40,180 --> 00:02:42,670
+On logout, you revoke the refresh token on
+
+61
+00:02:42,680 --> 00:02:45,230
+the server, so no new access tokens can
+
+62
+00:02:45,240 --> 00:02:45,860
+be minted.
+
+63
+00:02:46,180 --> 00:02:48,650
+The trade off: the current access token still
+
+64
+00:02:48,660 --> 00:02:51,990
+works until it expires. With fifteen minutes, that
+
+65
+00:02:52,000 --> 00:02:54,390
+is at most fifteen minutes of exposure, not
+
+66
+00:02:54,400 --> 00:02:57,210
+hours. And you need a refresh endpoint and
+
+67
+00:02:57,220 --> 00:02:59,890
+a refresh store. For most apps, this is
+
+68
+00:02:59,900 --> 00:03:00,960
+the default you want.
+
+69
+00:03:01,430 --> 00:03:05,290
+One more detail makes rotation powerful: reuse detection.
+
+70
+00:03:05,890 --> 00:03:08,380
+Each refresh token can be used exactly once.
+
+71
+00:03:08,390 --> 00:03:10,900
+If an old refresh token ever shows up
+
+72
+00:03:10,910 --> 00:03:13,900
+again, someone copied it. So the server revokes
+
+73
+00:03:13,910 --> 00:03:16,680
+that whole token family, and both the attacker
+
+74
+00:03:16,690 --> 00:03:19,190
+and the real user must log in again.
+
+75
+00:03:19,770 --> 00:03:22,040
+That turns a silent theft into a loud
+
+76
+00:03:22,050 --> 00:03:22,430
+one.
+
+77
+00:03:22,830 --> 00:03:25,780
+Fix two. A deny list. Give every token
+
+78
+00:03:25,790 --> 00:03:29,670
+a unique ID, the jti claim. On logout,
+
+79
+00:03:29,810 --> 00:03:32,100
+add that jti to a deny list, in
+
+80
+00:03:32,110 --> 00:03:34,220
+Redis, with a time to live equal to
+
+81
+00:03:34,230 --> 00:03:37,760
+the token's expiry. On every request, check the
+
+82
+00:03:37,770 --> 00:03:39,470
+list after verifying the signature.
+
+83
+00:03:40,060 --> 00:03:42,510
+Here is the fixed route, real run. The
+
+84
+00:03:42,520 --> 00:03:45,110
+token works. I log out, which adds its
+
+85
+00:03:45,120 --> 00:03:48,030
+jti to the deny list. Now I replay
+
+86
+00:03:48,040 --> 00:03:52,600
+the same token. 401. Logout finally means logout.
+
+87
+00:03:52,930 --> 00:03:55,340
+Fix three. A token version on the user
+
+88
+00:03:55,350 --> 00:03:58,200
+record. Put the user's current version inside the
+
+89
+00:03:58,210 --> 00:04:01,060
+token. On every request, compare it with the
+
+90
+00:04:01,070 --> 00:04:04,260
+database. To log out everywhere, after a password
+
+91
+00:04:04,270 --> 00:04:07,000
+change or a stolen phone, just bump the
+
+92
+00:04:07,010 --> 00:04:10,640
+version. Every old token fails at once. In
+
+93
+00:04:10,650 --> 00:04:12,850
+my demo, that also returned 401.
+
+94
+00:04:13,520 --> 00:04:16,265
+Now the honest trade offs. The deny list
+
+95
+00:04:16,275 --> 00:04:19,021
+adds one fast lookup per request, but it
+
+96
+00:04:19,031 --> 00:04:22,451
+stays small, because entries expire with the tokens.
+
+97
+00:04:22,461 --> 00:04:25,206
+Token version also needs a user read per
+
+98
+00:04:25,216 --> 00:04:28,074
+request, and it logs out every device, not
+
+99
+00:04:28,084 --> 00:04:30,661
+just one. And both of them bring back
+
+100
+00:04:30,671 --> 00:04:33,920
+state, which is the thing JWT was avoiding.
+
+101
+00:04:34,220 --> 00:04:37,050
+Before you pick, check for these mistakes. A
+
+102
+00:04:37,060 --> 00:04:40,290
+logout endpoint that returns ok but changes nothing
+
+103
+00:04:40,300 --> 00:04:43,390
+on the server, like my first route. Access
+
+104
+00:04:43,400 --> 00:04:45,330
+tokens that live for a day or a
+
+105
+00:04:45,340 --> 00:04:48,490
+week. Refresh tokens that are never stored, so
+
+106
+00:04:48,500 --> 00:04:50,890
+they can't be revoked. And forgetting that a
+
+107
+00:04:50,900 --> 00:04:53,540
+password change should kill old tokens too.
+
+108
+00:04:54,020 --> 00:04:55,830
+So which one should you pick? A normal
+
+109
+00:04:55,840 --> 00:04:59,150
+web app on one domain? Use sessions. Instant
+
+110
+00:04:59,160 --> 00:05:01,990
+logout is built in. Mobile apps, or many
+
+111
+00:05:02,000 --> 00:05:06,730
+services verifying tokens? Short lived JWTs with refresh
+
+112
+00:05:06,740 --> 00:05:09,820
+rotation. Need to kill one token right now?
+
+113
+00:05:10,080 --> 00:05:13,550
+Add a jti deny list. Password changed, or
+
+114
+00:05:13,560 --> 00:05:16,180
+log out everywhere? Bump the token version.
+
+115
+00:05:16,700 --> 00:05:19,830
+In an interview, say this. A stateless JWT
+
+116
+00:05:19,840 --> 00:05:22,970
+is verified by signature and expiry, so the
+
+117
+00:05:22,980 --> 00:05:25,850
+server can't revoke it on its own. Logout
+
+118
+00:05:25,860 --> 00:05:29,130
+only deletes the client copy. To revoke, use
+
+119
+00:05:29,140 --> 00:05:32,850
+short expiry with refresh rotation, a jti deny
+
+120
+00:05:32,860 --> 00:05:35,650
+list, or a per user token version, and
+
+121
+00:05:35,660 --> 00:05:37,380
+accept that each adds some state.
+
+122
+00:05:37,850 --> 00:05:40,860
+Quick recap. Sessions log out for real, because
+
+123
+00:05:40,870 --> 00:05:45,280
+the server deletes them. Stateless JWTs stay valid
+
+124
+00:05:45,290 --> 00:05:49,160
+until they expire. Keep access tokens short, rotate
+
+125
+00:05:49,170 --> 00:05:52,040
+refresh tokens, and add a deny list or
+
+126
+00:05:52,050 --> 00:05:54,450
+token version when you need instant logout.
+
+127
+00:05:54,860 --> 00:05:57,610
+Go test your own logout right now. Replay
+
+128
+00:05:57,620 --> 00:05:59,530
+an old token, and tell me in the
+
+129
+00:05:59,540 --> 00:06:02,430
+comments what you got. Then watch how one
+
+130
+00:06:02,440 --> 00:06:05,230
+database index made a query three thousand times
+
+131
+00:06:05,240 --> 00:06:08,120
+faster, and subscribe for more real bugs.

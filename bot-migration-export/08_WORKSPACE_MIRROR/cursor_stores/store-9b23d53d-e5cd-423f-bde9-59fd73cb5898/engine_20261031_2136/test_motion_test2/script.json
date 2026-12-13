@@ -1,0 +1,10 @@
+[
+ {"id":"hook","text":"Your undo button and your printer use different lines. Why?"},
+ {"id":"title","text":"Stack versus queue, explained in thirty seconds."},
+ {"id":"stack","text":"A stack piles up like plates. You push on top, and pop from the top. Last in, first out."},
+ {"id":"undo","text":"That is your undo button. The newest change comes off first."},
+ {"id":"queue","text":"A queue lines up like people at a counter. New ones join the back, and the front leaves first. First in, first out."},
+ {"id":"scale","text":"Real systems push millions of jobs through queues every second."},
+ {"id":"global","text":"And they spread those queues across servers all over the world."},
+ {"id":"verdict","text":"So remember. Stack means last in, first out. Queue means first in, first out."}
+]

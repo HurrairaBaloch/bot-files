@@ -1,0 +1,103 @@
+{
+ "voice": {
+  "speech_rms_dbfs": -18.83,
+  "peak_dbfs": -3.2
+ },
+ "sr": 48000,
+ "assets_license": "CC0 1.0, self-generated (pipeline/assets/LICENSES.md)",
+ "music": {
+  "file": "assets/music/bcm_upbeat_loop_112bpm.wav",
+  "target_under_speech_db": -24.0,
+  "target_gaps_db": -20.0,
+  "measured_under_speech_rel_db": -23.9,
+  "measured_gaps_rel_db": -22.72
+ },
+ "sfx": [
+  {
+   "t": 1.397,
+   "start": 1.487,
+   "sfx": "stamp",
+   "level_dbfs": -10.2,
+   "why": "sticker:100K OPS/SEC"
+  },
+  {
+   "t": 3.663,
+   "start": 3.753,
+   "sfx": "stamp",
+   "level_dbfs": -10.2,
+   "why": "sticker:SINGLE THREAD"
+  },
+  {
+   "t": 4.366,
+   "start": 4.366,
+   "sfx": "click",
+   "level_dbfs": -21.2,
+   "why": "dock:2"
+  },
+  {
+   "t": 4.366,
+   "start": 4.196,
+   "sfx": "whoosh",
+   "level_dbfs": -16.2,
+   "why": "cut:why"
+  },
+  {
+   "t": 5.359,
+   "start": 5.359,
+   "sfx": "typing",
+   "level_dbfs": -20.2,
+   "why": "event:why"
+  },
+  {
+   "t": 7.56,
+   "start": 7.65,
+   "sfx": "stamp",
+   "level_dbfs": -10.2,
+   "why": "sticker:NO LOCKS"
+  },
+  {
+   "t": 9.357,
+   "start": 9.357,
+   "sfx": "pop",
+   "level_dbfs": -19.2,
+   "why": "beat:why:fast"
+  },
+  {
+   "t": 10.112,
+   "start": 10.112,
+   "sfx": "click",
+   "level_dbfs": -21.2,
+   "why": "dock:3"
+  },
+  {
+   "t": 10.112,
+   "start": 9.942,
+   "sfx": "whoosh",
+   "level_dbfs": -16.2,
+   "why": "cut:cta"
+  },
+  {
+   "t": 10.897,
+   "start": 10.987,
+   "sfx": "stamp",
+   "level_dbfs": -10.2,
+   "why": "sticker:ASKED IN INTERVIEWS"
+  },
+  {
+   "t": 12.564,
+   "start": 12.564,
+   "sfx": "pop",
+   "level_dbfs": -19.2,
+   "why": "beat:cta:threads"
+  },
+  {
+   "t": 13.918,
+   "start": 14.008,
+   "sfx": "stamp",
+   "level_dbfs": -10.2,
+   "why": "sticker:MYTH"
+  }
+ ],
+ "mix": "audio/mix_v3.wav",
+ "mix_peak_dbfs": -3.14
+}

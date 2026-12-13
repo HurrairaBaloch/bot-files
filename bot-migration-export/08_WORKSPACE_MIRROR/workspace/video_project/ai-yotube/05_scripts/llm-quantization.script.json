@@ -1,0 +1,53 @@
+{
+  "id": "llm-quantization",
+  "title": "How LLM Quantization Works",
+  "category": "AI ENGINEERING",
+  "short": "QUANTIZATION",
+  "theme": "cyan",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "gap_s": 0.25,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "*Quantization* shrinks AI models nearly *four times*."
+    },
+    {
+      "id": "size",
+      "text": "Every weight is a number. In *16-bit*, each one takes *two bytes*. Seventy billion weights is *140 gigabytes*. Too big for one *H100*, which has *80*."
+    },
+    {
+      "id": "bits",
+      "text": "Quantization stores each weight in *fewer bits*. *8-bit* halves it to *70* gigs. *4-bit* gets it down to about *40*, scales included."
+    },
+    {
+      "id": "how",
+      "text": "How? Take a small *group* of weights and find the *biggest* one. That sets a *scale*. Then round every weight to one of just *16* levels."
+    },
+    {
+      "id": "cost",
+      "text": "Rounding loses a little *precision*. At 8-bit, quality barely *moves*. At 4-bit, there's a small but real *drop*."
+    },
+    {
+      "id": "twist",
+      "text": "But here's the *twist*. One huge *outlier* stretches the scale, and the small weights all round to *zero*."
+    },
+    {
+      "id": "fix",
+      "text": "So each *group* gets its own scale, often every *32* to *128* weights. An outlier only hurts its *own* group."
+    },
+    {
+      "id": "real",
+      "text": "*llama.cpp* runs *GGUF* files like *Q4_K_M*. *GPTQ* and *AWQ* squeeze GPU models to 4-bit.",
+      "speak": "llama dot C P P runs G G U F files like Q4 K M. G P T Q and A W Q squeeze G P U models to 4-bit."
+    },
+    {
+      "id": "recap",
+      "text": "Fewer *bits* per weight. A *scale* per group. Round to the nearest *level*. Watch the *outliers*."
+    },
+    {
+      "id": "cta",
+      "text": "Which model do you run locally? *Comment* below, and *follow* for more."
+    }
+  ]
+}

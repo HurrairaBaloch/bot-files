@@ -1,0 +1,7 @@
+Database indexing — why queries get slow. Your query takes three seconds on a million rows? That's a full table scan.
+You'll see what an index actually is — and why it turns a scan into a lookup.
+Without an index, the database checks every row — like flipping through a whole phone book.
+With an index, it jumps straight to the page — a lookup structure, not the data itself.
+Tradeoff: faster reads — but writes and storage cost more.
+Indexes make reads fast — use them where you filter and join.
+Follow Bytecodemedia for more backend deep-dives.

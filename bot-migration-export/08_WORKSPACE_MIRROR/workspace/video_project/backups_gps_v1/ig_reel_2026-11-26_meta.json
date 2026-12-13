@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-26",
+  "slot": "ig_10:00",
+  "language": "en",
+  "language_note": "English only. Simple words, short sentences, every term explained (atomic clock, microsecond = a millionth of a second, trilateration).",
+  "voice": "en-US-AndrewNeural +8%",
+  "topic": "how-gps-works",
+  "title": "How GPS works: satellites 20,000+ km up find you just by listening (time -> delay -> 3 spheres meet at one spot -> a 4th satellite fixes the clock; twist: 1 microsecond clock error = ~300 m off)",
+  "category": "HOW IT WORKS",
+  "theme": "cyan",
+  "accent": "#5EE7FF",
+  "previous_reel": {
+    "date": "2026-11-25",
+    "variant": "2026-11-25b",
+    "topic": "how-password-hashing-works",
+    "theme": "magenta",
+    "accent": "#FF4FD8"
+  },
+  "theme_rotation_note": "Recent IG themes: Nov 21 cyan, Nov 22 lime, Nov 23 purple, Nov 24 orange, Nov 25 mint, Nov 25b magenta -> cyan (oldest in the rotation, last used 5 days ago; also the topic theme for networking/signals).",
+  "template": "Nov 21-25b structure: 'How X works' title, real big-number hook on frame 0 (20,000+ km), numbered steps (4, matching the 'in 4 steps' tiles, the recap list and the spoken 'Four steps'), one device, InterviewSayThis recap, 'Could you explain GPS?' CTA",
+  "devices": [
+    "StampSlam",
+    "InterviewSayThis"
+  ],
+  "device_notes": "StampSlam 'FOUND YOU ✓' slams under the satellite->phone map on the word 'away' (hook payoff); InterviewSayThis = 4-step recap.",
+  "kit_used": [
+    "Headline",
+    "CtaScene"
+  ],
+  "duration_s": 70.0,
+  "frames": 2098,
+  "word_count_script": 193,
+  "script_craft": "Delay the answer: hook -> 'your phone only listens' puzzle -> question 'how can just listening tell your phone where you are?'. Mid-video rehook: 'But wait. Your phone's clock is cheap' (1 microsecond = 300 m). Ends right on the payoff: 4th satellite fixes the clock -> ~5 m -> recap -> CTA.",
+  "facts": {
+    "hook_20000km": "GPS.gov Space Segment: 'GPS satellites fly in medium Earth orbit (MEO) at an altitude of approximately 20,200 km'. Also NIST and NASA (about 20,200 km). Spoken 'from 20,000 km away'; on screen '20,000+ km' + chip 'GPS.GOV: ORBIT ≈ 20,200 KM'.",
+    "listen_only": "Wikipedia (GPS): 'It does not require the user to transmit any data, and operates independently of any telephone or Internet reception'.",
+    "atomic_clocks": "NIST: 'Each of these satellites has several atomic clocks aboard'; 'The GPS satellites are constantly broadcasting signals with their time and position'.",
+    "delay_distance": "NIST: 'Knowing the speed of light and when the signals were sent and received, your device can calculate your distance from each satellite'. 0.07 s is computed: 20,200 km / 299,792 km/s = 0.067 s straight overhead (slant paths are longer); 0.07 s x 300,000 km/s = 21,000 km shown on screen.",
+    "trilateration": "Wikipedia Trilateration: determining position using distances (spheres). 3D spheres drawn as circles for simplicity.",
+    "four_satellites": "Wikipedia (GPS): 'at a minimum, four satellites must be in view of the receiver for it to compute four unknown quantities (three position coordinates and the deviation of its own clock from satellite time)'. NIST: 'You need at least four satellites to get a fix on your position'.",
+    "microsecond_300m": "c = 299,792,458 m/s (Wikipedia Speed of light) -> 299.8 m per microsecond, shown as ~300 m.",
+    "five_meters": "GPS.gov GPS Accuracy: 'GPS-enabled smartphones are typically accurate to within a 4.9 m (16 ft.) radius under open sky'. NIST also says 4.9 m. Spoken 'about 5 meters'; on screen '~5 meters' + 'GPS.GOV: PHONES ≈ 4.9 M'."
+  },
+  "sources": [
+    "https://www.gps.gov/space-segment",
+    "https://www.gps.gov/gps-accuracy",
+    "https://www.nist.gov/how-do-you-measure-it/how-do-you-measure-your-location-using-gps",
+    "https://www.nasa.gov/directorates/somd/space-communications-navigation-program/gps/",
+    "https://en.wikipedia.org/wiki/Global_Positioning_System",
+    "https://en.wikipedia.org/wiki/Trilateration",
+    "https://en.wikipedia.org/wiki/Speed_of_light"
+  ],
+  "sources_checked": "All 7 returned HTTP 200 with no redirect from the box on 2026-11-25 (~18:40-18:50 PKT). Dropped: old gps.gov/systems/gps/* URLs (404), ion.org abstract (403 from the box), navcen.uscg.gov (403).",
+  "youtube_short_repost": true,
+  "composition": "Gps",
+  "cover_composition": "GpsCover",
+  "script": "/workspace/video_project/ai-yotube/05_scripts/gps.script.json",
+  "timing_fix": "/workspace/video_project/ai-yotube/05_scripts/_gps_fix.py (snaps whisper word edges out of real silences; hook audio ends 3.123 s, hold ends 3.323 s = frame 100)",
+  "scene_source": "/workspace/video_project/ai-yotube/04_projects/remotion-studio/src/videos/gps/",
+  "built_at": "2026-11-25 18:50 PKT",
+  "status": "awaiting tech expert review",
+  "sha256": "1e13360da862b91ce3ded36bdea9697946df608e17389598780759e1c254c5c9",
+  "loudness": {
+    "integrated_lufs": -14.0,
+    "true_peak_dbtp": -2.0,
+    "finalize": "finalize_video.py --tp=-2.0 (default -1.5 target measured -1.4 dBTP, so re-finalized)"
+  }
+}

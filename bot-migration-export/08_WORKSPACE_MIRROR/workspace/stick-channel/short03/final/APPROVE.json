@@ -1,0 +1,15 @@
+{
+  "file": "/workspace/stick-channel/short03/final/mindstick_short03_work_you_cant_see_v2.mp4",
+  "sha256": "204a689f183e8607ed0fe0ef4f71bae7e073124d4f1534bc9203ea859d9f0b82",
+  "score": 88,
+  "decision": "approve",
+  "reviewer": "tech expert",
+  "approved_at": "2026-11-28T22:34:24+05:00",
+  "platform": "youtube",
+  "channel": "MindStick Animated (@mindstickanimated)",
+  "title": "The Work You Can't See Still Counts #shorts",
+  "post_window": "2026-11-29 11:50-12:00 PKT",
+  "requires": "Waqas's own go-ahead in stick Channel chat",
+  "notes": "v2 only; v1 (sha 766d62...1120) is NOT approved. Post as-is; any rebuild needs a new review. No custom thumbnail or pinned comment (phone verification pending). Future builds: keep holds under 1.5s (the early watering sits at exactly 1.5s), and make small speech bubbles readable on phone.",
+  "qc": "/workspace/qc_mindstick_short03/QC_NOTES.md"
+}

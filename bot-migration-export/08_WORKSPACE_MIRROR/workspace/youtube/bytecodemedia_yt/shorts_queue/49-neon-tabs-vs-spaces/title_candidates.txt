@@ -1,0 +1,5 @@
+90 | Tabs vs Spaces: Why One Tab Crashes Python | keyword first, broad X vs Y debate + concrete stake stated in the hook
+84 | Tabs or Spaces? Python Already Picked a Side | debate curiosity, PEP 8 stated at 17s
+80 | Python TabError Explained: Tabs vs Spaces | search-friendly, less curiosity
+78 | Tabs vs Spaces: Python Says Spaces, Go Says Tabs | true per PEP 8 + gofmt, but gives away the payoff
+72 | One Invisible Tab Broke This Python Script | curious, but keyword not first

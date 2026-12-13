@@ -1,0 +1,87 @@
+{
+  "id": "whatsapp-e2ee",
+  "title": "WhatsApp end-to-end encryption kaise kaam karti hai",
+  "category": "SECURITY",
+  "short": "WHATSAPP E2EE",
+  "theme": "custom-gold",
+  "gap_s": 0.25,
+  "voices": {
+    "ur": {
+      "voice": "ur-PK-AsadNeural",
+      "rate": "+8%"
+    },
+    "hi": {
+      "voice": "hi-IN-MadhurNeural",
+      "rate": "+14%",
+      "sync_shift": 0.085
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "WhatsApp khud aap ka *message* *parh* *nahi* sakta. Kyun?",
+      "ur": "WhatsApp خود آپ کا message پڑھ نہیں سکتا۔ کیوں؟",
+      "hi": "WhatsApp ख़ुद आप का message पढ़ नहीं सकता। क्यों?"
+    },
+    {
+      "id": "problem",
+      "text": "Toh *lock* kaun lagata hai, aur *chabi* kahan hai?",
+      "ur": "تو lock کون لگاتا ہے، اور چابی کہاں ہے؟",
+      "hi": "तो lock कौन लगाता है, और चाबी कहाँ है?"
+    },
+    {
+      "id": "keys",
+      "text": "Har phone do *keys* banata hai. *Public* key, sab ke liye. Aur *private* key, jo phone se *bahar* nahi jati.",
+      "ur": "ہر فون دو keys بناتا ہے۔ Public key، سب کے لیے۔ اور private key، جو فون سے باہر نہیں جاتی۔",
+      "hi": "हर फ़ोन दो keys बनाता है। Public key, सब के लिए। और private key, जो फ़ोन से बाहर नहीं जाती।"
+    },
+    {
+      "id": "secret",
+      "text": "Keys mila kar, dono phones pe ek hi *secret* banta hai, jo network pe kabhi *jata* hi nahi.",
+      "ur": "keys ملا کر، دونوں phones پہ ایک ہی secret بنتا ہے، جو network پہ کبھی جاتا ہی نہیں۔",
+      "hi": "keys मिला कर, दोनों phones पे एक ही secret बनता है, जो network पे कभी जाता ही नहीं।"
+    },
+    {
+      "id": "lock",
+      "text": "Message isi secret se *lock* hota hai. Isay *Signal* *Protocol* kehte hain, *2016* se WhatsApp ki har *personal* chat pe *on*.",
+      "ur": "message اسی secret سے lock ہوتا ہے۔ اسے Signal Protocol کہتے ہیں، 2016 سے WhatsApp کی ہر personal chat پہ on۔",
+      "hi": "message इसी secret से lock होता है। इसे Signal Protocol कहते हैं, 2016 से WhatsApp की हर personal chat पे on।"
+    },
+    {
+      "id": "ratchet",
+      "text": "Har message ke baad key *badal* jati hai. Aaj ki key *leak* ho bhi jaye, purane messages *safe*.",
+      "ur": "ہر message کے بعد key بدل جاتی ہے۔ آج کی key leak ہو بھی جائے، پرانے messages سیف۔",
+      "hi": "हर message के बाद key बदल जाती है। आज की key leak हो भी जाए, पुराने messages safe।"
+    },
+    {
+      "id": "verify",
+      "text": "Shak ho toh contact info mein *Encryption* kholo. *60* digit code dono phones pe *same*, toh beech mein koi nahi.",
+      "ur": "شک ہو تو contact info میں Encryption کھولو۔ 60 digit code دونوں phones پہ same، تو بیچ میں کوئی نہیں۔",
+      "hi": "शक हो तो contact info में Encryption खोलो। 60 digit code दोनों phones पे same, तो बीच में कोई नहीं।"
+    },
+    {
+      "id": "twist",
+      "text": "Lekin *twist*: WhatsApp ko phir bhi pata hota hai, aap *kis* se aur *kab* baat karte ho. Yeh hai *metadata*.",
+      "ur": "لیکن twist: WhatsApp کو پھر بھی پتا ہوتا ہے، آپ کس سے اور کب بات کرتے ہو۔ یہ ہے میٹا‌ڈیٹا۔",
+      "hi": "लेकिन twist: WhatsApp को फिर भी पता होता है, आप किस से और कब बात करते हो। ये है metadata।"
+    },
+    {
+      "id": "backup",
+      "text": "Aur Google Drive ya iCloud *backup*, end-to-end encrypted *nahi*, jab tak aap khud *on* na karo.",
+      "ur": "اور Google Drive یا آئی‌کلاؤڈ backup، اینڈ‌ٹو‌اینڈ encrypted نہیں، جب تک آپ خود on نہ کرو۔",
+      "hi": "और Google Drive या iCloud backup, end-to-end encrypted नहीं, जब तक आप ख़ुद on न करो।"
+    },
+    {
+      "id": "recap",
+      "text": "Keys *phone* pe. Secret kabhi *travel* nahi karta. Har message nayi *key*. *Backup* khud lock karo.",
+      "ur": "keys فون پہ۔ secret کبھی travel نہیں کرتا۔ ہر message نئی key۔ backup خود lock کرو۔",
+      "hi": "keys फ़ोन पे। secret कभी travel नहीं करता। हर message नई key। backup ख़ुद lock करो।"
+    },
+    {
+      "id": "cta",
+      "text": "Aap ka backup encrypted hai? *Comment* mein batao, aur *follow* karo.",
+      "ur": "آپ کا backup encrypted ہے؟ comment میں بتاؤ، اور follow کرو۔",
+      "hi": "आप का backup encrypted है? comment में बताओ, और follow करो।"
+    }
+  ]
+}

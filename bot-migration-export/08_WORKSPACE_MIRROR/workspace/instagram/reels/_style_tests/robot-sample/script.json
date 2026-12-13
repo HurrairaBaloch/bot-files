@@ -1,0 +1,176 @@
+{
+  "title": "N+1 query problem: 101 queries for one page",
+  "topic": "N+1 query problem",
+  "slot": "STYLE TEST (throwaway) - not for publishing",
+  "techs": [
+    "python",
+    "sqlite",
+    "django"
+  ],
+  "category": "databases",
+  "cover_title": "101 QUERIES?",
+  "cover_kicker": "The N+1 query problem",
+  "caption": {
+    "line1": "N+1 query problem explained: why one page runs 101 database queries",
+    "cta": "Save this before your next code review. Follow @bytecodemedia for daily dev tips.",
+    "question": "Have you ever caught an N+1 bug in production?",
+    "hashtags": [
+      "#orm",
+      "#sql",
+      "#database",
+      "#backend",
+      "#performance"
+    ]
+  },
+  "alt_text": "N+1 query problem explained: a Python loop over 100 posts runs one query per author, 101 queries in total; one JOIN or ORM eager loading (Django select_related, Prisma include, Rails includes) fetches the same data in 1 query.",
+  "sources": [
+    "Stack Overflow: What is the N+1 SELECT query issue? (stackoverflow.com/questions/97197)",
+    "Django docs: QuerySet.select_related / prefetch_related",
+    "Prisma docs: Query optimization, solving the N+1 problem with include",
+    "Rails guides: Active Record Query Interface, eager loading with includes",
+    "Demo executed with Python sqlite3 (set_trace_callback counts statements)"
+  ],
+  "scenes": [
+    {
+      "type": "title",
+      "heading": "101 queries for one page",
+      "headline": "101 QUERIES FOR ONE PAGE",
+      "highlight": "101",
+      "sub": "It should be just one.",
+      "narration": "This page runs one hundred and one database queries. It should run one. That's the N plus one problem."
+    },
+    {
+      "type": "code",
+      "heading": "The innocent-looking loop",
+      "filename": "naive.py",
+      "lang": "python",
+      "code": [
+        "posts = db.execute(",
+        "  \"SELECT * FROM posts\").fetchall()",
+        "for p in posts:",
+        "  author = db.execute(",
+        "    \"SELECT name FROM authors \"",
+        "    \"WHERE id = ?\", (p[2],)",
+        "  ).fetchone()",
+        "print(\"queries:\", n)"
+      ],
+      "output": [
+        "queries: 101"
+      ],
+      "highlight_output": [
+        "101"
+      ],
+      "check": {
+        "setup": "demo_setup.py"
+      },
+      "narration": "One query loads a hundred posts. Then the loop asks for each author, one at a time. That's one plus one hundred queries."
+    },
+    {
+      "type": "flow",
+      "heading": "Every author is a round trip",
+      "nodes": [
+        {
+          "label": "Browser",
+          "icon": "browser",
+          "cue": "every"
+        },
+        {
+          "label": "Django view",
+          "icon": "django",
+          "cue": "app"
+        },
+        {
+          "label": "Python loop x100",
+          "icon": "python",
+          "cue": "trip from"
+        },
+        {
+          "label": "SQLite database",
+          "icon": "sqlite",
+          "cue": "database"
+        }
+      ],
+      "narration": "Every query is a round trip from your app to the database. A hundred trips add up, and the page slows down as your data grows."
+    },
+    {
+      "type": "code",
+      "heading": "Fix: one JOIN query",
+      "filename": "join.py",
+      "lang": "python",
+      "code": [
+        "rows = db.execute(",
+        "  \"SELECT p.title, a.name \"",
+        "  \"FROM posts p JOIN authors a \"",
+        "  \"ON a.id = p.author_id\"",
+        ").fetchall()",
+        "print(\"rows:\", len(rows))",
+        "print(\"queries:\", n)"
+      ],
+      "output": [
+        "rows: 100",
+        "queries: 1"
+      ],
+      "highlight_output": [
+        "queries: 1"
+      ],
+      "check": {
+        "setup": "demo_setup.py"
+      },
+      "narration": "The fix is to fetch posts and authors together with one join. Same hundred rows, just one query."
+    },
+    {
+      "type": "compare",
+      "heading": "Lazy vs eager loading",
+      "left": {
+        "title": "Lazy",
+        "points": [
+          {
+            "text": "Fetches author when touched",
+            "cue": "lazy"
+          },
+          {
+            "text": "One query per post",
+            "cue": "one query"
+          }
+        ]
+      },
+      "right": {
+        "title": "Eager",
+        "points": [
+          {
+            "text": "Fetches all up front",
+            "cue": "eager"
+          },
+          {
+            "text": "Django: select_related",
+            "cue": "select"
+          },
+          {
+            "text": "Prisma: include",
+            "cue": "include"
+          }
+        ]
+      },
+      "narration": "Lazy loading fetches each author when you touch it, one query per post. Eager loading grabs them all up front, like select related in Django or include in Prisma."
+    },
+    {
+      "type": "recap",
+      "heading": "Recap",
+      "items": [
+        {
+          "text": "Query inside a loop = N+1",
+          "cue": "query inside"
+        },
+        {
+          "text": "Use a JOIN or eager loading",
+          "cue": "use"
+        },
+        {
+          "text": "Count your queries",
+          "cue": "count"
+        }
+      ],
+      "narration": "Recap. A query inside a loop is N plus one. Use a join or eager loading, and count your queries."
+    }
+  ]
+}

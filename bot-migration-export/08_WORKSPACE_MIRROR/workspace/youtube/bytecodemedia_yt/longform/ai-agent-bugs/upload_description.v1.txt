@@ -1,0 +1,24 @@
+5 bugs AI coding agents ship to production: AI generated code that passes every test, then fails in prod. Real code, real output, real fixes.
+Use this AI code review checklist to catch common AI coding agent mistakes: fake packages, missing auth checks, N+1 queries, swallowed errors and secrets in logs.
+Free reference (OWASP Top 10:2025, A01 Broken Access Control): https://owasp.org/Top10/2025/A01_2025-Broken_Access_Control/
+
+Chapters:
+00:00 AI pull request leaks passwords
+00:19 Bug 1: Hallucinated packages (slopsquatting)
+01:16 Bug 2: Missing authorization check (IDOR)
+02:00 Bug 3: N+1 queries in a loop
+02:41 Bug 4: Swallowed errors, empty except
+03:20 Bug 5: Passwords and PII in logs
+04:01 AI PR review checklist
+04:21 Which bug did your AI ship?
+
+What's covered: each bug is shown as the AI agent's pull request (a real diff), the failure running for real, and the fix a senior reviewer would request, with the one review comment that catches it. 1) A hallucinated package (flask-jwt-guard does not exist on PyPI) and slopsquatting. 2) An invoice endpoint that checks login but not ownership (IDOR / broken access control). 3) An N+1 query loop: 101 queries for one page, fixed with a single JOIN. 4) try / except / pass that marks a declined order as paid. 5) Debug logging that writes plain-text passwords to your logs.
+Who it's for: developers who use Claude Code, Cursor, Copilot or other AI coding agents and review their pull requests. Every terminal output in the video comes from actually running the code (Python 3, Flask, SQLite).
+
+Sources:
+Package hallucinations study (Spracklen et al.): https://arxiv.org/abs/2406.10279
+OWASP Logging Cheat Sheet (data to exclude): https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html
+
+Which of the 5 bugs has your AI agent shipped? Comment the number (1-5).
+
+#coding #programming #developer #softwareengineer #tech

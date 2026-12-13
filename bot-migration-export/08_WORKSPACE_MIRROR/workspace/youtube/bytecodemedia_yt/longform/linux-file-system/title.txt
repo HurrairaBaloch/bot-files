@@ -1,0 +1,1 @@
+Linux Folders Finally Make Sense: What /etc, /bin, /home and /var Actually Hold

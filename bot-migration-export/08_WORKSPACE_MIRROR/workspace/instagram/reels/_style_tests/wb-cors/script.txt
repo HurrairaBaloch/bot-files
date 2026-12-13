@@ -1,0 +1,8 @@
+Interview question: why does your API work in Postman, but fail in Chrome?
+Step one: the browser checks the scheme, the host, and the port. All three must match.
+Step two: before a JSON POST, the browser sends an OPTIONS request first. That's the preflight.
+Step three: the server replies with one header. Access control allow origin, set to your site.
+Step four: no header? The browser blocks your JavaScript from reading the response.
+And Postman? Postman and curl never check CORS. Only the browser enforces it.
+Interview tip: a wildcard origin doesn't work with cookies or credentials.
+Four steps, one header. Save this for your next frontend interview.

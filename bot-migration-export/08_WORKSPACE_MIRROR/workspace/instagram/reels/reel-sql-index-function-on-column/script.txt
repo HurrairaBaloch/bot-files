@@ -1,0 +1,9 @@
+Your query wraps email in lower, and the SQL index stops working. Why?
+Run it in SQLite: the plan says scan users. Every row, even with an email index.
+Like a phone book sorted by name. Search it in lowercase? The order can't help. You read every page.
+The index stores email exactly as written, in sorted order.
+But lower of email is a new value the index never stored. So SQL checks every row.
+The fix: index the same expression, lower of email. Now the plan says search using the index.
+Function on the column: scan. Same function indexed: search.
+Send this to the dev who owns your login query. One word: scan, or search?
+Still wrapping your indexed column in a function?

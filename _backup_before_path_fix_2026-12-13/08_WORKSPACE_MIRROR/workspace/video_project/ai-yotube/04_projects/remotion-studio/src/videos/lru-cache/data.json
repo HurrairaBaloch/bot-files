@@ -1,0 +1,1398 @@
+{
+  "id": "lru-cache",
+  "title": "How an LRU Cache Works",
+  "category": "DATA STRUCTURES",
+  "short": "LRU CACHE",
+  "theme": "orange",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 1972,
+  "voiceDuration": 64.118,
+  "scenes": [
+    {
+      "id": "hook",
+      "firstWord": 0.35,
+      "lastWord": 2.23,
+      "start": 0.0,
+      "end": 2.7,
+      "startFrame": 0,
+      "endFrame": 81
+    },
+    {
+      "id": "answer",
+      "firstWord": 2.88,
+      "lastWord": 6.48,
+      "start": 2.7,
+      "end": 6.55,
+      "startFrame": 81,
+      "endFrame": 196
+    },
+    {
+      "id": "idea",
+      "firstWord": 6.73,
+      "lastWord": 11.61,
+      "start": 6.55,
+      "end": 12.08,
+      "startFrame": 196,
+      "endFrame": 362
+    },
+    {
+      "id": "read",
+      "firstWord": 12.26,
+      "lastWord": 17.46,
+      "start": 12.08,
+      "end": 17.994,
+      "startFrame": 362,
+      "endFrame": 540
+    },
+    {
+      "id": "evict",
+      "firstWord": 18.174,
+      "lastWord": 23.074,
+      "start": 17.994,
+      "end": 23.548,
+      "startFrame": 540,
+      "endFrame": 706
+    },
+    {
+      "id": "map",
+      "firstWord": 23.728,
+      "lastWord": 28.728,
+      "start": 23.548,
+      "end": 29.174,
+      "startFrame": 706,
+      "endFrame": 875
+    },
+    {
+      "id": "list",
+      "firstWord": 29.354,
+      "lastWord": 34.854,
+      "start": 29.174,
+      "end": 35.328,
+      "startFrame": 875,
+      "endFrame": 1060
+    },
+    {
+      "id": "twist",
+      "firstWord": 35.508,
+      "lastWord": 40.328,
+      "start": 35.328,
+      "end": 40.81,
+      "startFrame": 1060,
+      "endFrame": 1224
+    },
+    {
+      "id": "fix",
+      "firstWord": 40.99,
+      "lastWord": 47.05,
+      "start": 40.81,
+      "end": 47.66,
+      "startFrame": 1224,
+      "endFrame": 1430
+    },
+    {
+      "id": "real",
+      "firstWord": 47.84,
+      "lastWord": 53.6,
+      "start": 47.66,
+      "end": 53.67,
+      "startFrame": 1430,
+      "endFrame": 1610
+    },
+    {
+      "id": "recap",
+      "firstWord": 53.85,
+      "lastWord": 59.51,
+      "start": 53.67,
+      "end": 60.016,
+      "startFrame": 1610,
+      "endFrame": 1800
+    },
+    {
+      "id": "cta",
+      "firstWord": 60.196,
+      "lastWord": 63.416,
+      "start": 60.016,
+      "end": 65.718,
+      "startFrame": 1800,
+      "endFrame": 1972
+    }
+  ],
+  "words": [
+    {
+      "text": "Your",
+      "key": false,
+      "scene": "hook",
+      "start": 0.35,
+      "end": 0.55
+    },
+    {
+      "text": "cache",
+      "key": false,
+      "scene": "hook",
+      "start": 0.55,
+      "end": 0.79
+    },
+    {
+      "text": "is",
+      "key": false,
+      "scene": "hook",
+      "start": 0.79,
+      "end": 0.97
+    },
+    {
+      "text": "full.",
+      "key": true,
+      "scene": "hook",
+      "start": 0.97,
+      "end": 1.21
+    },
+    {
+      "text": "Who",
+      "key": false,
+      "scene": "hook",
+      "start": 1.63,
+      "end": 1.73
+    },
+    {
+      "text": "gets",
+      "key": false,
+      "scene": "hook",
+      "start": 1.73,
+      "end": 1.87
+    },
+    {
+      "text": "kicked",
+      "key": true,
+      "scene": "hook",
+      "start": 1.87,
+      "end": 2.03
+    },
+    {
+      "text": "out?",
+      "key": true,
+      "scene": "hook",
+      "start": 2.03,
+      "end": 2.23
+    },
+    {
+      "text": "The",
+      "key": false,
+      "scene": "answer",
+      "start": 2.88,
+      "end": 3.1
+    },
+    {
+      "text": "least",
+      "key": true,
+      "scene": "answer",
+      "start": 3.1,
+      "end": 3.3
+    },
+    {
+      "text": "recently",
+      "key": true,
+      "scene": "answer",
+      "start": 3.3,
+      "end": 3.68
+    },
+    {
+      "text": "used",
+      "key": true,
+      "scene": "answer",
+      "start": 3.68,
+      "end": 4.06
+    },
+    {
+      "text": "item.",
+      "key": false,
+      "scene": "answer",
+      "start": 4.06,
+      "end": 4.36
+    },
+    {
+      "text": "That's",
+      "key": false,
+      "scene": "answer",
+      "start": 4.82,
+      "end": 4.98
+    },
+    {
+      "text": "an",
+      "key": false,
+      "scene": "answer",
+      "start": 4.98,
+      "end": 5.08
+    },
+    {
+      "text": "LRU",
+      "key": true,
+      "scene": "answer",
+      "start": 5.08,
+      "end": 5.78
+    },
+    {
+      "text": "cache.",
+      "key": true,
+      "scene": "answer",
+      "start": 5.78,
+      "end": 6.48
+    },
+    {
+      "text": "The",
+      "key": false,
+      "scene": "idea",
+      "start": 6.73,
+      "end": 6.93
+    },
+    {
+      "text": "bet",
+      "key": false,
+      "scene": "idea",
+      "start": 6.93,
+      "end": 7.05
+    },
+    {
+      "text": "is",
+      "key": false,
+      "scene": "idea",
+      "start": 7.05,
+      "end": 7.19
+    },
+    {
+      "text": "simple.",
+      "key": false,
+      "scene": "idea",
+      "start": 7.19,
+      "end": 7.47
+    },
+    {
+      "text": "What",
+      "key": false,
+      "scene": "idea",
+      "start": 7.93,
+      "end": 8.03
+    },
+    {
+      "text": "you",
+      "key": false,
+      "scene": "idea",
+      "start": 8.03,
+      "end": 8.15
+    },
+    {
+      "text": "used",
+      "key": false,
+      "scene": "idea",
+      "start": 8.15,
+      "end": 8.37
+    },
+    {
+      "text": "recently,",
+      "key": true,
+      "scene": "idea",
+      "start": 8.37,
+      "end": 8.79
+    },
+    {
+      "text": "you'll",
+      "key": false,
+      "scene": "idea",
+      "start": 9.11,
+      "end": 9.29
+    },
+    {
+      "text": "probably",
+      "key": false,
+      "scene": "idea",
+      "start": 9.29,
+      "end": 9.59
+    },
+    {
+      "text": "use",
+      "key": false,
+      "scene": "idea",
+      "start": 9.59,
+      "end": 9.87
+    },
+    {
+      "text": "again.",
+      "key": true,
+      "scene": "idea",
+      "start": 9.87,
+      "end": 10.13
+    },
+    {
+      "text": "What",
+      "key": false,
+      "scene": "idea",
+      "start": 10.53,
+      "end": 10.67
+    },
+    {
+      "text": "you",
+      "key": false,
+      "scene": "idea",
+      "start": 10.67,
+      "end": 10.77
+    },
+    {
+      "text": "haven't",
+      "key": false,
+      "scene": "idea",
+      "start": 10.77,
+      "end": 11.05
+    },
+    {
+      "text": "touched",
+      "key": false,
+      "scene": "idea",
+      "start": 11.05,
+      "end": 11.19
+    },
+    {
+      "text": "can",
+      "key": false,
+      "scene": "idea",
+      "start": 11.19,
+      "end": 11.41
+    },
+    {
+      "text": "go.",
+      "key": true,
+      "scene": "idea",
+      "start": 11.41,
+      "end": 11.61
+    },
+    {
+      "text": "Say",
+      "key": false,
+      "scene": "read",
+      "start": 12.26,
+      "end": 12.54
+    },
+    {
+      "text": "it",
+      "key": false,
+      "scene": "read",
+      "start": 12.54,
+      "end": 12.62
+    },
+    {
+      "text": "holds",
+      "key": false,
+      "scene": "read",
+      "start": 12.62,
+      "end": 12.82
+    },
+    {
+      "text": "three",
+      "key": true,
+      "scene": "read",
+      "start": 12.82,
+      "end": 13.12
+    },
+    {
+      "text": "items:",
+      "key": false,
+      "scene": "read",
+      "start": 13.12,
+      "end": 13.46
+    },
+    {
+      "text": "A,",
+      "key": false,
+      "scene": "read",
+      "start": 13.94,
+      "end": 14.24
+    },
+    {
+      "text": "B",
+      "key": false,
+      "scene": "read",
+      "start": 14.46,
+      "end": 14.58
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "read",
+      "start": 14.88,
+      "end": 14.94
+    },
+    {
+      "text": "C.",
+      "key": false,
+      "scene": "read",
+      "start": 14.94,
+      "end": 15.24
+    },
+    {
+      "text": "You",
+      "key": false,
+      "scene": "read",
+      "start": 15.74,
+      "end": 15.8
+    },
+    {
+      "text": "read",
+      "key": false,
+      "scene": "read",
+      "start": 15.8,
+      "end": 15.96
+    },
+    {
+      "text": "A,",
+      "key": true,
+      "scene": "read",
+      "start": 15.96,
+      "end": 16.14
+    },
+    {
+      "text": "so",
+      "key": false,
+      "scene": "read",
+      "start": 16.5,
+      "end": 16.62
+    },
+    {
+      "text": "A",
+      "key": false,
+      "scene": "read",
+      "start": 16.62,
+      "end": 16.78
+    },
+    {
+      "text": "jumps",
+      "key": false,
+      "scene": "read",
+      "start": 16.78,
+      "end": 17.0
+    },
+    {
+      "text": "to",
+      "key": false,
+      "scene": "read",
+      "start": 17.0,
+      "end": 17.2
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "read",
+      "start": 17.2,
+      "end": 17.28
+    },
+    {
+      "text": "front.",
+      "key": true,
+      "scene": "read",
+      "start": 17.28,
+      "end": 17.46
+    },
+    {
+      "text": "Now",
+      "key": false,
+      "scene": "evict",
+      "start": 18.174,
+      "end": 18.434
+    },
+    {
+      "text": "D",
+      "key": true,
+      "scene": "evict",
+      "start": 18.434,
+      "end": 18.554
+    },
+    {
+      "text": "arrives.",
+      "key": false,
+      "scene": "evict",
+      "start": 18.554,
+      "end": 19.034
+    },
+    {
+      "text": "The",
+      "key": false,
+      "scene": "evict",
+      "start": 19.454,
+      "end": 19.574
+    },
+    {
+      "text": "cache",
+      "key": false,
+      "scene": "evict",
+      "start": 19.574,
+      "end": 19.814
+    },
+    {
+      "text": "is",
+      "key": false,
+      "scene": "evict",
+      "start": 19.814,
+      "end": 19.994
+    },
+    {
+      "text": "full,",
+      "key": false,
+      "scene": "evict",
+      "start": 19.994,
+      "end": 20.314
+    },
+    {
+      "text": "so",
+      "key": false,
+      "scene": "evict",
+      "start": 20.654,
+      "end": 20.814
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "evict",
+      "start": 20.814,
+      "end": 20.934
+    },
+    {
+      "text": "item",
+      "key": false,
+      "scene": "evict",
+      "start": 20.934,
+      "end": 21.174
+    },
+    {
+      "text": "at",
+      "key": false,
+      "scene": "evict",
+      "start": 21.174,
+      "end": 21.274
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "evict",
+      "start": 21.274,
+      "end": 21.354
+    },
+    {
+      "text": "back,",
+      "key": true,
+      "scene": "evict",
+      "start": 21.354,
+      "end": 21.614
+    },
+    {
+      "text": "B,",
+      "key": true,
+      "scene": "evict",
+      "start": 21.994,
+      "end": 22.234
+    },
+    {
+      "text": "gets",
+      "key": false,
+      "scene": "evict",
+      "start": 22.574,
+      "end": 22.734
+    },
+    {
+      "text": "evicted.",
+      "key": true,
+      "scene": "evict",
+      "start": 22.734,
+      "end": 23.074
+    },
+    {
+      "text": "To",
+      "key": false,
+      "scene": "map",
+      "start": 23.728,
+      "end": 23.928
+    },
+    {
+      "text": "do",
+      "key": false,
+      "scene": "map",
+      "start": 23.928,
+      "end": 24.048
+    },
+    {
+      "text": "that",
+      "key": false,
+      "scene": "map",
+      "start": 24.048,
+      "end": 24.228
+    },
+    {
+      "text": "fast,",
+      "key": false,
+      "scene": "map",
+      "start": 24.228,
+      "end": 24.548
+    },
+    {
+      "text": "you",
+      "key": false,
+      "scene": "map",
+      "start": 24.888,
+      "end": 24.988
+    },
+    {
+      "text": "need",
+      "key": false,
+      "scene": "map",
+      "start": 24.988,
+      "end": 25.108
+    },
+    {
+      "text": "two",
+      "key": true,
+      "scene": "map",
+      "start": 25.108,
+      "end": 25.268
+    },
+    {
+      "text": "things.",
+      "key": false,
+      "scene": "map",
+      "start": 25.268,
+      "end": 25.548
+    },
+    {
+      "text": "A",
+      "key": false,
+      "scene": "map",
+      "start": 26.088,
+      "end": 26.248
+    },
+    {
+      "text": "hash",
+      "key": true,
+      "scene": "map",
+      "start": 26.248,
+      "end": 26.448
+    },
+    {
+      "text": "map",
+      "key": true,
+      "scene": "map",
+      "start": 26.448,
+      "end": 26.728
+    },
+    {
+      "text": "finds",
+      "key": false,
+      "scene": "map",
+      "start": 26.728,
+      "end": 27.188
+    },
+    {
+      "text": "any",
+      "key": false,
+      "scene": "map",
+      "start": 27.188,
+      "end": 27.528
+    },
+    {
+      "text": "item",
+      "key": false,
+      "scene": "map",
+      "start": 27.528,
+      "end": 27.868
+    },
+    {
+      "text": "in",
+      "key": false,
+      "scene": "map",
+      "start": 27.868,
+      "end": 28.068
+    },
+    {
+      "text": "constant",
+      "key": true,
+      "scene": "map",
+      "start": 28.068,
+      "end": 28.408
+    },
+    {
+      "text": "time.",
+      "key": true,
+      "scene": "map",
+      "start": 28.408,
+      "end": 28.728
+    },
+    {
+      "text": "And",
+      "key": false,
+      "scene": "list",
+      "start": 29.354,
+      "end": 29.574
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "list",
+      "start": 29.574,
+      "end": 29.634
+    },
+    {
+      "text": "doubly",
+      "key": true,
+      "scene": "list",
+      "start": 29.634,
+      "end": 29.994
+    },
+    {
+      "text": "linked",
+      "key": true,
+      "scene": "list",
+      "start": 29.994,
+      "end": 30.194
+    },
+    {
+      "text": "list",
+      "key": true,
+      "scene": "list",
+      "start": 30.194,
+      "end": 30.574
+    },
+    {
+      "text": "keeps",
+      "key": false,
+      "scene": "list",
+      "start": 30.574,
+      "end": 30.874
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "list",
+      "start": 30.874,
+      "end": 31.074
+    },
+    {
+      "text": "order.",
+      "key": false,
+      "scene": "list",
+      "start": 31.074,
+      "end": 31.294
+    },
+    {
+      "text": "Move",
+      "key": false,
+      "scene": "list",
+      "start": 31.774,
+      "end": 31.974
+    },
+    {
+      "text": "to",
+      "key": false,
+      "scene": "list",
+      "start": 31.974,
+      "end": 32.154
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "list",
+      "start": 32.154,
+      "end": 32.254
+    },
+    {
+      "text": "front,",
+      "key": true,
+      "scene": "list",
+      "start": 32.254,
+      "end": 32.494
+    },
+    {
+      "text": "drop",
+      "key": false,
+      "scene": "list",
+      "start": 32.794,
+      "end": 33.074
+    },
+    {
+      "text": "from",
+      "key": false,
+      "scene": "list",
+      "start": 33.074,
+      "end": 33.294
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "list",
+      "start": 33.294,
+      "end": 33.394
+    },
+    {
+      "text": "back,",
+      "key": true,
+      "scene": "list",
+      "start": 33.394,
+      "end": 33.674
+    },
+    {
+      "text": "both",
+      "key": false,
+      "scene": "list",
+      "start": 33.994,
+      "end": 34.134
+    },
+    {
+      "text": "constant",
+      "key": true,
+      "scene": "list",
+      "start": 34.134,
+      "end": 34.534
+    },
+    {
+      "text": "time.",
+      "key": true,
+      "scene": "list",
+      "start": 34.534,
+      "end": 34.854
+    },
+    {
+      "text": "But",
+      "key": false,
+      "scene": "twist",
+      "start": 35.508,
+      "end": 35.728
+    },
+    {
+      "text": "here's",
+      "key": false,
+      "scene": "twist",
+      "start": 35.728,
+      "end": 35.948
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "twist",
+      "start": 35.948,
+      "end": 36.048
+    },
+    {
+      "text": "twist.",
+      "key": true,
+      "scene": "twist",
+      "start": 36.048,
+      "end": 36.288
+    },
+    {
+      "text": "One",
+      "key": false,
+      "scene": "twist",
+      "start": 36.808,
+      "end": 37.008
+    },
+    {
+      "text": "big",
+      "key": false,
+      "scene": "twist",
+      "start": 37.008,
+      "end": 37.208
+    },
+    {
+      "text": "scan",
+      "key": true,
+      "scene": "twist",
+      "start": 37.208,
+      "end": 37.488
+    },
+    {
+      "text": "reads",
+      "key": false,
+      "scene": "twist",
+      "start": 37.488,
+      "end": 37.828
+    },
+    {
+      "text": "every",
+      "key": false,
+      "scene": "twist",
+      "start": 37.828,
+      "end": 38.268
+    },
+    {
+      "text": "row",
+      "key": false,
+      "scene": "twist",
+      "start": 38.268,
+      "end": 38.548
+    },
+    {
+      "text": "once",
+      "key": false,
+      "scene": "twist",
+      "start": 38.548,
+      "end": 38.888
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "twist",
+      "start": 38.888,
+      "end": 39.228
+    },
+    {
+      "text": "pushes",
+      "key": false,
+      "scene": "twist",
+      "start": 39.228,
+      "end": 39.508
+    },
+    {
+      "text": "your",
+      "key": false,
+      "scene": "twist",
+      "start": 39.508,
+      "end": 39.688
+    },
+    {
+      "text": "hot",
+      "key": true,
+      "scene": "twist",
+      "start": 39.688,
+      "end": 39.888
+    },
+    {
+      "text": "data",
+      "key": false,
+      "scene": "twist",
+      "start": 39.888,
+      "end": 40.068
+    },
+    {
+      "text": "out.",
+      "key": false,
+      "scene": "twist",
+      "start": 40.068,
+      "end": 40.328
+    },
+    {
+      "text": "So",
+      "key": false,
+      "scene": "fix",
+      "start": 40.99,
+      "end": 41.25
+    },
+    {
+      "text": "MySQL's",
+      "key": true,
+      "scene": "fix",
+      "start": 41.25,
+      "end": 42.07
+    },
+    {
+      "text": "InnoDB",
+      "key": true,
+      "scene": "fix",
+      "start": 42.07,
+      "end": 42.89
+    },
+    {
+      "text": "puts",
+      "key": false,
+      "scene": "fix",
+      "start": 42.89,
+      "end": 43.31
+    },
+    {
+      "text": "new",
+      "key": false,
+      "scene": "fix",
+      "start": 43.31,
+      "end": 43.63
+    },
+    {
+      "text": "pages",
+      "key": false,
+      "scene": "fix",
+      "start": 43.63,
+      "end": 44.03
+    },
+    {
+      "text": "in",
+      "key": false,
+      "scene": "fix",
+      "start": 44.03,
+      "end": 44.23
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "fix",
+      "start": 44.23,
+      "end": 44.31
+    },
+    {
+      "text": "middle",
+      "key": true,
+      "scene": "fix",
+      "start": 44.31,
+      "end": 44.51
+    },
+    {
+      "text": "of",
+      "key": false,
+      "scene": "fix",
+      "start": 44.51,
+      "end": 44.67
+    },
+    {
+      "text": "its",
+      "key": false,
+      "scene": "fix",
+      "start": 44.67,
+      "end": 44.77
+    },
+    {
+      "text": "list.",
+      "key": false,
+      "scene": "fix",
+      "start": 44.77,
+      "end": 45.09
+    },
+    {
+      "text": "A",
+      "key": false,
+      "scene": "fix",
+      "start": 45.53,
+      "end": 45.61
+    },
+    {
+      "text": "scan",
+      "key": false,
+      "scene": "fix",
+      "start": 45.61,
+      "end": 45.81
+    },
+    {
+      "text": "can't",
+      "key": false,
+      "scene": "fix",
+      "start": 45.81,
+      "end": 46.15
+    },
+    {
+      "text": "flush",
+      "key": false,
+      "scene": "fix",
+      "start": 46.15,
+      "end": 46.37
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "fix",
+      "start": 46.37,
+      "end": 46.59
+    },
+    {
+      "text": "hot",
+      "key": true,
+      "scene": "fix",
+      "start": 46.59,
+      "end": 46.77
+    },
+    {
+      "text": "pages.",
+      "key": false,
+      "scene": "fix",
+      "start": 46.77,
+      "end": 47.05
+    },
+    {
+      "text": "Redis",
+      "key": true,
+      "scene": "real",
+      "start": 47.84,
+      "end": 48.2
+    },
+    {
+      "text": "has",
+      "key": false,
+      "scene": "real",
+      "start": 48.2,
+      "end": 48.34
+    },
+    {
+      "text": "an",
+      "key": false,
+      "scene": "real",
+      "start": 48.34,
+      "end": 48.46
+    },
+    {
+      "text": "allkeys-lru",
+      "key": true,
+      "scene": "real",
+      "start": 48.46,
+      "end": 49.66
+    },
+    {
+      "text": "policy,",
+      "key": false,
+      "scene": "real",
+      "start": 49.66,
+      "end": 50.02
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "real",
+      "start": 50.5,
+      "end": 50.62
+    },
+    {
+      "text": "Python",
+      "key": false,
+      "scene": "real",
+      "start": 50.62,
+      "end": 50.96
+    },
+    {
+      "text": "ships",
+      "key": false,
+      "scene": "real",
+      "start": 50.96,
+      "end": 51.28
+    },
+    {
+      "text": "lru_cache",
+      "key": true,
+      "scene": "real",
+      "start": 51.28,
+      "end": 52.053
+    },
+    {
+      "text": "in",
+      "key": false,
+      "scene": "real",
+      "start": 52.053,
+      "end": 52.827
+    },
+    {
+      "text": "functools.",
+      "key": false,
+      "scene": "real",
+      "start": 52.827,
+      "end": 53.6
+    },
+    {
+      "text": "Hash",
+      "key": true,
+      "scene": "recap",
+      "start": 53.85,
+      "end": 54.13
+    },
+    {
+      "text": "map",
+      "key": true,
+      "scene": "recap",
+      "start": 54.13,
+      "end": 54.37
+    },
+    {
+      "text": "to",
+      "key": false,
+      "scene": "recap",
+      "start": 54.37,
+      "end": 54.61
+    },
+    {
+      "text": "find.",
+      "key": false,
+      "scene": "recap",
+      "start": 54.61,
+      "end": 54.83
+    },
+    {
+      "text": "Linked",
+      "key": true,
+      "scene": "recap",
+      "start": 55.17,
+      "end": 55.47
+    },
+    {
+      "text": "list",
+      "key": true,
+      "scene": "recap",
+      "start": 55.47,
+      "end": 55.73
+    },
+    {
+      "text": "for",
+      "key": false,
+      "scene": "recap",
+      "start": 55.73,
+      "end": 55.89
+    },
+    {
+      "text": "order.",
+      "key": false,
+      "scene": "recap",
+      "start": 55.89,
+      "end": 56.13
+    },
+    {
+      "text": "Use",
+      "key": false,
+      "scene": "recap",
+      "start": 56.51,
+      "end": 56.81
+    },
+    {
+      "text": "it,",
+      "key": false,
+      "scene": "recap",
+      "start": 56.81,
+      "end": 56.95
+    },
+    {
+      "text": "move",
+      "key": false,
+      "scene": "recap",
+      "start": 57.21,
+      "end": 57.35
+    },
+    {
+      "text": "it",
+      "key": false,
+      "scene": "recap",
+      "start": 57.35,
+      "end": 57.47
+    },
+    {
+      "text": "to",
+      "key": false,
+      "scene": "recap",
+      "start": 57.47,
+      "end": 57.55
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "recap",
+      "start": 57.55,
+      "end": 57.65
+    },
+    {
+      "text": "front.",
+      "key": true,
+      "scene": "recap",
+      "start": 57.65,
+      "end": 57.85
+    },
+    {
+      "text": "Full?",
+      "key": false,
+      "scene": "recap",
+      "start": 58.25,
+      "end": 58.57
+    },
+    {
+      "text": "Drop",
+      "key": false,
+      "scene": "recap",
+      "start": 58.93,
+      "end": 59.13
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "recap",
+      "start": 59.13,
+      "end": 59.29
+    },
+    {
+      "text": "back.",
+      "key": true,
+      "scene": "recap",
+      "start": 59.29,
+      "end": 59.51
+    },
+    {
+      "text": "What",
+      "key": false,
+      "scene": "cta",
+      "start": 60.196,
+      "end": 60.416
+    },
+    {
+      "text": "would",
+      "key": false,
+      "scene": "cta",
+      "start": 60.416,
+      "end": 60.516
+    },
+    {
+      "text": "you",
+      "key": false,
+      "scene": "cta",
+      "start": 60.516,
+      "end": 60.576
+    },
+    {
+      "text": "cache",
+      "key": false,
+      "scene": "cta",
+      "start": 60.576,
+      "end": 60.816
+    },
+    {
+      "text": "first?",
+      "key": false,
+      "scene": "cta",
+      "start": 60.816,
+      "end": 61.136
+    },
+    {
+      "text": "Comment",
+      "key": true,
+      "scene": "cta",
+      "start": 61.716,
+      "end": 61.936
+    },
+    {
+      "text": "below,",
+      "key": false,
+      "scene": "cta",
+      "start": 61.936,
+      "end": 62.336
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "cta",
+      "start": 62.696,
+      "end": 62.776
+    },
+    {
+      "text": "follow",
+      "key": true,
+      "scene": "cta",
+      "start": 62.776,
+      "end": 63.036
+    },
+    {
+      "text": "for",
+      "key": false,
+      "scene": "cta",
+      "start": 63.036,
+      "end": 63.236
+    },
+    {
+      "text": "more.",
+      "key": false,
+      "scene": "cta",
+      "start": 63.236,
+      "end": 63.416
+    }
+  ]
+}

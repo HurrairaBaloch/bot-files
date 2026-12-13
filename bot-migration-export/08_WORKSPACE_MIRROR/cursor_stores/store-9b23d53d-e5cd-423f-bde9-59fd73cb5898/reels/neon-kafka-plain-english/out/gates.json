@@ -1,0 +1,22 @@
+{
+ "duration_35_55": {
+  "pass": true,
+  "info": "50.8s"
+ },
+ "first_frame_check": {
+  "pass": true,
+  "info": "tech=['Kafka'] broken_output='POST /checkout -> 500 ORDER FAILED (email-service: timeout)' lit=18.0% (manifest+pixels; no OCR on box)"
+ },
+ "tech_spelling": {
+  "pass": true,
+  "info": "clean"
+ },
+ "empty_frame_check": {
+  "pass": true,
+  "info": "samples=102 min_lit=3.75% empty_at=[]"
+ },
+ "early_payoff_6s": {
+  "pass": true,
+  "info": "payoff 'EMAIL turns red: SLOW, checkout 500 ORDER FAILED' at 1.5s"
+ }
+}

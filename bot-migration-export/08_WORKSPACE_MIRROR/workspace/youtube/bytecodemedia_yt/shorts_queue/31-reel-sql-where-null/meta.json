@@ -1,0 +1,59 @@
+{
+ "slug": "reel-sql-where-null",
+ "source_path": "/workspace/instagram/reels/reel-sql-where-null/out",
+ "title": "SQL Interview Question #7: Why = NULL Finds 0 Rows",
+ "alt_titles": [
+  "SQL Null Values: Why = NULL Finds 0 Rows (Use IS NULL)",
+  "SQL Interview Question #7: = NULL vs IS NULL"
+ ],
+ "spoken_keyword_check": "'SQL' at ~0.3s, 'equals NULL' at ~1.5s, 'SQL where null' at ~8.9s; on-screen hook = '= NULL FINDS ZERO ROWS'",
+ "description": "SQL interview question #7: why does WHERE email = NULL return 0 rows, while WHERE email IS NULL finds the missing values?\nNULL means unknown, so = NULL is never true (the result is UNKNOWN) and every row gets filtered out. Use IS NULL or IS NOT NULL to check for missing values.\nCode from the video (sqlite3, 4 users, 2 with no email): = NULL returns 0 rows, IS NULL returns 2.\n\nSpeed up slow SQL queries with an index: https://youtu.be/sdnCkl7NwlM\n\nFollow ByteCode Media:\nInstagram: https://www.instagram.com/bytecodemedia/\nFacebook: https://www.facebook.com/profile.php?id=61594163806336\n\n#shorts #coding #programming #developer #softwareengineer #tech\n\nOne word in the comments: equals or is?",
+ "pinned_comment": "One word in the comments: equals or is?",
+ "series_number": 7,
+ "tags": [
+  "sql interview questions",
+  "sql null values",
+  "sql is null",
+  "sql where null",
+  "is null vs = null",
+  "sql null handling",
+  "sql is not null",
+  "sql interview questions and answers for beginners",
+  "sql tutorial for beginners",
+  "three valued logic sql",
+  "database interview questions",
+  "coding interview",
+  "programming",
+  "coding",
+  "software engineer"
+ ],
+ "playlist": "Coding Interview Prep",
+ "related_video": "sdnCkl7NwlM",
+ "made_for_kids": false,
+ "category": "Science & Technology",
+ "language": "English",
+ "duration_s": 53.52,
+ "resolution": "1080x1920",
+ "aspect_ratio": "9:16",
+ "has_audio": true,
+ "sha256": "bbff851615fb8f15138b98d27534c3b3fe218c9bc49fa5609767791db2a54527",
+ "thumbnail": "cover.png",
+ "problems": [],
+ "blocked": false,
+ "warnings": [
+  "length 53.5s > 45s: low priority (target 20-35s); only new item in queue"
+ ],
+ "draft_source": "hand-written YouTube SEO pack 2026-10-17 (playbook 10-13, 16, LOCKED)",
+ "staged_at": "2026-10-17T09:12:55",
+ "hashtags": "#shorts #coding #programming #developer #softwareengineer #tech",
+ "length_priority": "low (>45s; target 20-35s)",
+ "extra_playlists": [
+  "Interview Questions"
+ ],
+ "previous_sha256": "1fac6ad09f63e5732ea58d3580b4d1ccabad302b782d91a1130ae1be4c556ce0",
+ "thumb_text": "= NULL FINDS ZERO ROWS",
+ "review_status": "HOLD: awaiting tech expert APPROVE",
+ "planned_time": "2026-10-17 15:00 PKT",
+ "ai_disclosure": true,
+ "revision": "yt-r1: 2-pass loudnorm to -14 LUFS (video stream copied); cover = hook frame (IG cover had elephant icon + off-topic text)"
+}

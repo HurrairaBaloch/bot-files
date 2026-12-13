@@ -1,0 +1,110 @@
+{
+  "title": "5 Bugs AI Coding Agents Ship to Production",
+  "title_chars": 42,
+  "backup_titles": [
+    "AI Wrote This Bug: 5 Mistakes Senior Devs Catch",
+    "AI Code Review Checklist: 5 Bugs AI Agents Ship",
+    "AI Generated Code Bugs That Pass Every Test"
+  ],
+  "title_check": "42 chars, subject in first 40, number + named topic, no banned hype words; all target-query words appear in title + description lines 1-2",
+  "target_queries": [
+    "AI generated code bugs",
+    "AI code review checklist",
+    "AI coding agent mistakes"
+  ],
+  "description": "5 bugs AI coding agents ship to production: AI generated code that passes every test, then fails in prod. Real code, real output, real fixes.\nUse this AI code review checklist to catch common AI coding agent mistakes: fake packages, missing auth checks, N+1 queries, swallowed errors and secrets in logs.\nFree reference (OWASP Top 10:2025, A01 Broken Access Control): https://owasp.org/Top10/2025/A01_2025-Broken_Access_Control/\n\nChapters:\n00:00 AI pull request leaks passwords\n00:19 Bug 1: Hallucinated packages (slopsquatting)\n01:16 Bug 2: Missing authorization check (IDOR)\n02:00 Bug 3: N+1 queries in a loop\n02:41 Bug 4: Swallowed errors, empty except\n03:20 Bug 5: Passwords and PII in logs\n04:01 AI PR review checklist\n04:21 Which bug did your AI ship?\n\nWhat's covered: each bug is shown as the AI agent's pull request (a real diff), the failure running for real, and the fix a senior reviewer would request, with the one review comment that catches it. 1) A hallucinated package (flask-jwt-guard does not exist on PyPI) and slopsquatting. 2) An invoice endpoint that checks login but not ownership (IDOR / broken access control). 3) An N+1 query loop: 101 queries for one page, fixed with a single JOIN. 4) try / except / pass that marks a declined order as paid. 5) Debug logging that writes plain-text passwords to your logs.\nWho it's for: developers who use Claude Code, Cursor, Copilot or other AI coding agents and review their pull requests. Every terminal output in the video comes from actually running the code (Python 3, Flask, SQLite).\n\nSources:\nPackage hallucinations study (Spracklen et al.): https://arxiv.org/abs/2406.10279\nOWASP Logging Cheat Sheet (data to exclude): https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html\n\nWhich of the 5 bugs has your AI agent shipped? Comment the number (1-5).\n\n#coding #programming #developer #softwareengineer #tech",
+  "tags": [
+    "AI generated code bugs",
+    "AI code review checklist",
+    "AI coding agent mistakes",
+    "AI code review",
+    "AI coding agents",
+    "Claude Code",
+    "Cursor AI",
+    "GitHub Copilot",
+    "slopsquatting",
+    "IDOR",
+    "N+1 query",
+    "secrets in logs",
+    "code review",
+    "secure coding",
+    "ByteCode Media"
+  ],
+  "tags_char_count": 227,
+  "hashtag_line": "#coding #programming #developer #softwareengineer #tech",
+  "chapters": [
+    {
+      "timestamp": "00:00",
+      "title": "AI pull request leaks passwords",
+      "seconds": 0.0,
+      "length_s": 19.4
+    },
+    {
+      "timestamp": "00:19",
+      "title": "Bug 1: Hallucinated packages (slopsquatting)",
+      "seconds": 19.38,
+      "length_s": 56.7
+    },
+    {
+      "timestamp": "01:16",
+      "title": "Bug 2: Missing authorization check (IDOR)",
+      "seconds": 76.08,
+      "length_s": 44.5
+    },
+    {
+      "timestamp": "02:00",
+      "title": "Bug 3: N+1 queries in a loop",
+      "seconds": 120.63,
+      "length_s": 40.7
+    },
+    {
+      "timestamp": "02:41",
+      "title": "Bug 4: Swallowed errors, empty except",
+      "seconds": 161.37,
+      "length_s": 38.8
+    },
+    {
+      "timestamp": "03:20",
+      "title": "Bug 5: Passwords and PII in logs",
+      "seconds": 200.13,
+      "length_s": 41.1
+    },
+    {
+      "timestamp": "04:01",
+      "title": "AI PR review checklist",
+      "seconds": 241.22,
+      "length_s": 20.4
+    },
+    {
+      "timestamp": "04:21",
+      "title": "Which bug did your AI ship?",
+      "seconds": 261.64,
+      "length_s": 16.4
+    }
+  ],
+  "cta": "Which of these five has your AI agent shipped? Tell me the number in the comments.",
+  "thumbnails": {
+    "1": {
+      "file": "thumb_1.png",
+      "text": "ALL TESTS PASSED",
+      "visual": "glowing PR card with green CI check, one red leaked-password log line as the focal point, diagram users -> API -> burning log file"
+    },
+    "2": {
+      "file": "thumb_2.png",
+      "text": "WHO REVIEWED THIS?",
+      "visual": "robot (AI agent) pushing a diff into a burning server: one red failure focal point"
+    },
+    "note": "Neither repeats title words (title/thumb say different halves of one promise)."
+  },
+  "end_screen": {
+    "from": "04:21",
+    "to": "04:38",
+    "length_s": 16.4,
+    "layout": "right-side 'WATCH NEXT' frame (x 1150-1830, y 230-612) for a video element -> 'How Senior Developers Use AI in 2026'; subscribe element bottom-left"
+  },
+  "playlist": "AI for Developers",
+  "category": "Science & Technology",
+  "language": "English",
+  "made_for_kids": false,
+  "altered_synthetic_content": false
+}

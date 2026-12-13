@@ -1,0 +1,6 @@
+5 scored hook variants (score /100: problem-first, concrete output at 0s, <=10 words, curiosity, beginner-relatable)
+1. [specific problem callout] "Your first C program crashed with no explanation." + frame0 PICKED THE WRONG FIRST LANGUAGE? + real gcc build -> Segmentation fault + CRASH. NO LINE NUMBER. — 88  <- PICKED (8 words)
+2. [stakes] "Picked the wrong first language? Here's the ladder." — 80
+3. [curiosity gap] "Why Rust feels harder than Python on day one." — 76
+4. [negative contrast] "Don't start with C. Here's why." — 68 (sounds like a 'bad language' claim)
+5. [title-only] "Every programming language, ranked." — 50 (no broken output; spoken title)

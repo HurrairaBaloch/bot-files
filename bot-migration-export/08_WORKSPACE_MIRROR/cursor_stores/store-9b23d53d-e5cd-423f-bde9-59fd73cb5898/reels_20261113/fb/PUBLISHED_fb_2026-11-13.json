@@ -1,0 +1,16 @@
+{
+  "platform": "facebook",
+  "slot": "fb_10:30",
+  "date": "2026-11-13",
+  "video": "/workspace/video_project/out/fb_reel_2026-11-13.mp4",
+  "sha256": "7173a7b1f2fbe7973be2b1b6cbe6fe7053f3b8a18fc7eaf562ee0e43ef930aa6",
+  "topic": "write-ahead-log",
+  "url": "https://www.facebook.com/reel/1070954335986012/",
+  "cover": "/workspace/video_project/out/fb_reel_2026-11-13_cover.png",
+  "caption_verified": true,
+  "ig_share": false,
+  "crop": "9:16",
+  "published_at": "2026-11-13 10:33 PKT",
+  "store": "/cursor/stores/store-9b23d53d-e5cd-423f-bde9-59fd73cb5898/reels_20261113/fb/",
+  "score": 87
+}

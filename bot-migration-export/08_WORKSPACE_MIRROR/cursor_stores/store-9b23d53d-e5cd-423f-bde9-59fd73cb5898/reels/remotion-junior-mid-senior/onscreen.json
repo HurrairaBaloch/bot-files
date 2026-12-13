@@ -1,0 +1,27 @@
+{
+ "frame0": [
+  "3 years in.",
+  "Still junior?",
+  "GitHub \u00b7 Pull request #212",
+  "Changes requested",
+  "14 comments from senior dev",
+  "title: Junior Developer"
+ ],
+ "frame0_broken_output": "GitHub PR review: 'Changes requested' + '14 comments from senior dev' (red) on a dev with title Junior Developer; shakes at 1.4s",
+ "payoff": {
+  "t": 1.4,
+  "text": "Changes-requested PR shakes red under '3 years in. Still junior?' visible from frame 0"
+ },
+ "all": [
+  "Not years. Scope.",
+  "Finishes a task",
+  "Owns a feature",
+  "Owns the problem",
+  "Code review",
+  "Asks what's wrong",
+  "Explains why",
+  "Fixes the pattern",
+  "Says no",
+  "Not more code. Ownership."
+ ]
+}

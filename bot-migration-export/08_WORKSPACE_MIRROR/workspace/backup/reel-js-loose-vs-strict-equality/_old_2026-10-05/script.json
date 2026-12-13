@@ -1,0 +1,170 @@
+{
+  "title": "JavaScript == vs ===: why an empty array equals false",
+  "topic": "JavaScript == vs === (loose vs strict equality)",
+  "platform": "facebook",
+  "slot": "Mon 2026-10-05 11:00 PKT (FACEBOOK only)",
+  "techs": [
+    "javascript",
+    "nodejs"
+  ],
+  "category": "frontend",
+  "cover_title": "[] == false IS TRUE",
+  "cover_kicker": "JavaScript == vs ===",
+  "caption": {
+    "line1": "JavaScript == vs === explained: why an empty array equals false but still runs your if",
+    "cta": "Share this with a JS dev and follow @bytecodemedia for daily dev tips.",
+    "question": "Which JavaScript coercion gotcha caught you first?",
+    "hashtags": [
+      "#javascript",
+      "#typecoercion",
+      "#frontend",
+      "#webdev",
+      "#javascripttips"
+    ]
+  },
+  "alt_text": "JavaScript == vs === explained with a real Node.js demo: [] == false is true because false becomes 0 and the empty array becomes an empty string, then 0; yet if ([]) still runs because every object is truthy, and [] === false is false because strict equality never converts types. A table shows more gotchas: '' == 0 true, null == 0 false, null == undefined true, NaN == NaN false. Rule: use ===.",
+  "sources": [
+    "ECMAScript 2025 spec: 7.2.14 IsLooselyEqual and 7.2.15 IsStrictlyEqual (tc39.es/ecma262)",
+    "MDN: Equality comparisons and sameness (developer.mozilla.org/en-US/docs/Web/JavaScript/Equality_comparisons_and_sameness)",
+    "MDN: Truthy (all objects, including [], are truthy)",
+    "Demo executed with Node.js v20.19.2; code scenes asserted by the builder, table + flow asserted by verify_table.js"
+  ],
+  "scenes": [
+    {
+      "type": "title",
+      "heading": "JavaScript equality",
+      "headline": "[] == false IS TRUE",
+      "highlight": "TRUE",
+      "sub": "So why does if ([]) run?",
+      "narration": "In JavaScript, an empty array equals false. But put it in an if, and the code still runs."
+    },
+    {
+      "type": "code",
+      "heading": "Run it in Node",
+      "filename": "loose.js",
+      "lang": "javascript",
+      "code": [
+        "console.log([] == false);",
+        "console.log(Number(false));",
+        "console.log(Number([]));"
+      ],
+      "output": [
+        "true",
+        "0",
+        "0"
+      ],
+      "highlight_output": [
+        "true"
+      ],
+      "check": {
+        "setup": "demo_setup.js"
+      },
+      "narration": "Loose equals says true. That's because both sides get converted to numbers, and both become zero."
+    },
+    {
+      "type": "flow",
+      "heading": "How == converts",
+      "nodes": [
+        {
+          "label": "[] == false",
+          "icon": "javascript",
+          "cue": "first"
+        },
+        {
+          "label": "false becomes 0",
+          "icon": "gear",
+          "cue": "false"
+        },
+        {
+          "label": "[] becomes \"\", then 0",
+          "icon": "loop",
+          "cue": "array"
+        },
+        {
+          "label": "0 == 0 is true",
+          "icon": "check",
+          "cue": "zero equals"
+        }
+      ],
+      "narration": "First, false becomes zero. Then the array becomes an empty string, which becomes zero. And zero equals zero, so it's true."
+    },
+    {
+      "type": "code",
+      "heading": "But objects are truthy",
+      "filename": "strict.js",
+      "lang": "javascript",
+      "code": [
+        "if ([]) console.log(\"if runs\");",
+        "console.log(Boolean([]));",
+        "console.log([] === false);"
+      ],
+      "output": [
+        "if runs",
+        "true",
+        "false"
+      ],
+      "highlight_output": [
+        "false"
+      ],
+      "check": {
+        "setup": "demo_setup.js"
+      },
+      "narration": "Yet an if checks truthiness, and every object is truthy, so it runs. Triple equals never converts types, so it's false."
+    },
+    {
+      "type": "table",
+      "heading": "More == gotchas",
+      "columns": [
+        "expression",
+        "result"
+      ],
+      "rows": [
+        [
+          "[] == false",
+          "true"
+        ],
+        [
+          "[] === false",
+          "false"
+        ],
+        [
+          "'' == 0",
+          "true"
+        ],
+        [
+          "null == 0",
+          "false"
+        ],
+        [
+          "null == undefined",
+          "true"
+        ],
+        [
+          "NaN == NaN",
+          "false"
+        ]
+      ],
+      "highlight_row": 0,
+      "narration": "Loose equality has more surprises. Empty string equals zero, null equals undefined, but null doesn't equal zero, and not a number never equals itself."
+    },
+    {
+      "type": "recap",
+      "heading": "Recap",
+      "items": [
+        {
+          "text": "== converts types first",
+          "cue": "converts"
+        },
+        {
+          "text": "Objects are always truthy",
+          "cue": "objects"
+        },
+        {
+          "text": "Use === by default",
+          "cue": "use"
+        }
+      ],
+      "narration": "Recap. Double equals converts types first, objects are always truthy, so use triple equals by default."
+    }
+  ]
+}

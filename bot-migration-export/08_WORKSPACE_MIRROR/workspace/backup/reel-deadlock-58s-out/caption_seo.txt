@@ -1,0 +1,5 @@
+deadlock interview question: two threads, two locks, forever
+Comment below: how would you answer?
+
+#coding #softwareengineer #computerscience #learntocode #programmer
+@bytecodemedia

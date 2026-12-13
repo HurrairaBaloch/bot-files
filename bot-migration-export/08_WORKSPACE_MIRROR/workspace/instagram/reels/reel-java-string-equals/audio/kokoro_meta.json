@@ -1,0 +1,655 @@
+{
+"engine": "kokoro-onnx (Kokoro-82M v1.0)",
+"voice": "af_heart",
+"speed": 0.82,
+"texts": [
+"Your Java says two strings with the same text are not equal.",
+"Why does double equals lie?",
+"This is the classic Java string comparison interview question.",
+"Picture two books with the same story. Same words, different copies on the shelf.",
+"Step one: new String creates a brand new object in memory for each call.",
+"Step two: double equals asks are these the same object, so it prints false.",
+"Run it. Double equals is false. Equals checks the text and prints true.",
+"The fix: use equals to compare the text inside the string.",
+"Recap: double equals is identity. Equals checks the content.",
+"Send this to a friend learning Java. One word: identity or content?",
+"Look at those two equal strings again."
+],
+"files": [
+"kseg_00_hook.wav",
+"kseg_01_hook2.wav",
+"kseg_02_kw.wav",
+"kseg_03_analogy.wav",
+"kseg_04_step1.wav",
+"kseg_05_step2.wav",
+"kseg_06_demo.wav",
+"kseg_07_fix.wav",
+"kseg_08_recap.wav",
+"kseg_09_cta.wav",
+"kseg_10_loop.wav"
+],
+"words": [
+[
+{
+"w": "Your",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "Java",
+"s": 0.22,
+"e": 0.6
+},
+{
+"w": "says",
+"s": 0.6,
+"e": 0.88
+},
+{
+"w": "two",
+"s": 0.88,
+"e": 1.18
+},
+{
+"w": "strings",
+"s": 1.18,
+"e": 1.58
+},
+{
+"w": "with",
+"s": 1.58,
+"e": 1.9
+},
+{
+"w": "the",
+"s": 1.9,
+"e": 2.06
+},
+{
+"w": "same",
+"s": 2.06,
+"e": 2.3
+},
+{
+"w": "text",
+"s": 2.3,
+"e": 2.76
+},
+{
+"w": "are",
+"s": 2.76,
+"e": 3.12
+},
+{
+"w": "not",
+"s": 3.12,
+"e": 3.36
+},
+{
+"w": "equal.",
+"s": 3.36,
+"e": 3.7
+}
+],
+[
+{
+"w": "Why",
+"s": 0.0,
+"e": 0.26
+},
+{
+"w": "does",
+"s": 0.26,
+"e": 0.5
+},
+{
+"w": "double",
+"s": 0.5,
+"e": 0.82
+},
+{
+"w": "equals",
+"s": 0.82,
+"e": 1.22
+},
+{
+"w": "lie?",
+"s": 1.22,
+"e": 1.56
+}
+],
+[
+{
+"w": "This",
+"s": 0.0,
+"e": 0.3
+},
+{
+"w": "is",
+"s": 0.3,
+"e": 0.68
+},
+{
+"w": "the",
+"s": 0.68,
+"e": 0.88
+},
+{
+"w": "classic",
+"s": 0.88,
+"e": 1.36
+},
+{
+"w": "Java",
+"s": 1.36,
+"e": 1.84
+},
+{
+"w": "string",
+"s": 1.84,
+"e": 2.2
+},
+{
+"w": "comparison",
+"s": 2.2,
+"e": 2.84
+},
+{
+"w": "interview",
+"s": 2.84,
+"e": 3.32
+},
+{
+"w": "question.",
+"s": 3.32,
+"e": 3.8
+}
+],
+[
+{
+"w": "Picture",
+"s": 0.0,
+"e": 0.3
+},
+{
+"w": "two",
+"s": 0.3,
+"e": 0.62
+},
+{
+"w": "books",
+"s": 0.62,
+"e": 0.94
+},
+{
+"w": "with",
+"s": 0.94,
+"e": 1.14
+},
+{
+"w": "the",
+"s": 1.14,
+"e": 1.28
+},
+{
+"w": "same",
+"s": 1.28,
+"e": 1.5
+},
+{
+"w": "story.",
+"s": 1.5,
+"e": 1.98
+},
+{
+"w": "Same",
+"s": 2.78,
+"e": 2.92
+},
+{
+"w": "words,",
+"s": 2.92,
+"e": 3.36
+},
+{
+"w": "different",
+"s": 3.68,
+"e": 3.86
+},
+{
+"w": "copies",
+"s": 3.86,
+"e": 4.3
+},
+{
+"w": "on",
+"s": 4.3,
+"e": 4.58
+},
+{
+"w": "the",
+"s": 4.58,
+"e": 4.72
+},
+{
+"w": "shelf.",
+"s": 4.72,
+"e": 4.98
+}
+],
+[
+{
+"w": "Step",
+"s": 0.0,
+"e": 0.32
+},
+{
+"w": "one:",
+"s": 0.32,
+"e": 0.7
+},
+{
+"w": "new",
+"s": 1.26,
+"e": 1.34
+},
+{
+"w": "String",
+"s": 1.34,
+"e": 1.66
+},
+{
+"w": "creates",
+"s": 1.66,
+"e": 2.1
+},
+{
+"w": "a",
+"s": 2.1,
+"e": 2.3
+},
+{
+"w": "brand",
+"s": 2.3,
+"e": 2.56
+},
+{
+"w": "new",
+"s": 2.56,
+"e": 2.8
+},
+{
+"w": "object",
+"s": 2.8,
+"e": 3.26
+},
+{
+"w": "in",
+"s": 3.26,
+"e": 3.52
+},
+{
+"w": "memory",
+"s": 3.52,
+"e": 3.84
+},
+{
+"w": "for",
+"s": 3.84,
+"e": 4.3
+},
+{
+"w": "each",
+"s": 4.3,
+"e": 4.52
+},
+{
+"w": "call.",
+"s": 4.52,
+"e": 4.84
+}
+],
+[
+{
+"w": "Step",
+"s": 0.0,
+"e": 0.26
+},
+{
+"w": "two:",
+"s": 0.26,
+"e": 0.68
+},
+{
+"w": "double",
+"s": 1.0,
+"e": 1.18
+},
+{
+"w": "equals",
+"s": 1.18,
+"e": 1.58
+},
+{
+"w": "asks",
+"s": 1.58,
+"e": 2.06
+},
+{
+"w": "are",
+"s": 2.06,
+"e": 2.32
+},
+{
+"w": "these",
+"s": 2.32,
+"e": 2.5
+},
+{
+"w": "the",
+"s": 2.5,
+"e": 2.72
+},
+{
+"w": "same",
+"s": 2.72,
+"e": 2.98
+},
+{
+"w": "object,",
+"s": 2.98,
+"e": 3.46
+},
+{
+"w": "so",
+"s": 3.82,
+"e": 4.1
+},
+{
+"w": "it",
+"s": 4.1,
+"e": 4.22
+},
+{
+"w": "prints",
+"s": 4.22,
+"e": 4.46
+},
+{
+"w": "false.",
+"s": 4.46,
+"e": 4.78
+}
+],
+[
+{
+"w": "Run",
+"s": 0.0,
+"e": 0.28
+},
+{
+"w": "it.",
+"s": 0.28,
+"e": 0.5
+},
+{
+"w": "Double",
+"s": 0.78,
+"e": 0.96
+},
+{
+"w": "equals",
+"s": 0.96,
+"e": 1.36
+},
+{
+"w": "is",
+"s": 1.36,
+"e": 1.64
+},
+{
+"w": "false.",
+"s": 1.64,
+"e": 2.0
+},
+{
+"w": "Equals",
+"s": 2.82,
+"e": 3.1
+},
+{
+"w": "checks",
+"s": 3.1,
+"e": 3.36
+},
+{
+"w": "the",
+"s": 3.36,
+"e": 3.58
+},
+{
+"w": "text",
+"s": 3.58,
+"e": 3.9
+},
+{
+"w": "and",
+"s": 3.9,
+"e": 4.12
+},
+{
+"w": "prints",
+"s": 4.12,
+"e": 4.38
+},
+{
+"w": "true.",
+"s": 4.38,
+"e": 4.72
+}
+],
+[
+{
+"w": "The",
+"s": 0.0,
+"e": 0.18
+},
+{
+"w": "fix:",
+"s": 0.18,
+"e": 0.48
+},
+{
+"w": "use",
+"s": 0.9,
+"e": 1.12
+},
+{
+"w": "equals",
+"s": 1.12,
+"e": 1.46
+},
+{
+"w": "to",
+"s": 1.46,
+"e": 1.7
+},
+{
+"w": "compare",
+"s": 1.7,
+"e": 1.98
+},
+{
+"w": "the",
+"s": 1.98,
+"e": 2.16
+},
+{
+"w": "text",
+"s": 2.16,
+"e": 2.52
+},
+{
+"w": "inside",
+"s": 2.52,
+"e": 2.98
+},
+{
+"w": "the",
+"s": 2.98,
+"e": 3.2
+},
+{
+"w": "string.",
+"s": 3.2,
+"e": 3.44
+}
+],
+[
+{
+"w": "Recap:",
+"s": 0.0,
+"e": 0.48
+},
+{
+"w": "double",
+"s": 0.48,
+"e": 1.06
+},
+{
+"w": "equals",
+"s": 1.06,
+"e": 1.46
+},
+{
+"w": "is",
+"s": 1.46,
+"e": 1.76
+},
+{
+"w": "identity.",
+"s": 1.76,
+"e": 2.26
+},
+{
+"w": "Equals",
+"s": 2.78,
+"e": 3.28
+},
+{
+"w": "checks",
+"s": 3.28,
+"e": 3.52
+},
+{
+"w": "the",
+"s": 3.52,
+"e": 3.76
+},
+{
+"w": "content.",
+"s": 3.76,
+"e": 4.18
+}
+],
+[
+{
+"w": "Send",
+"s": 0.0,
+"e": 0.26
+},
+{
+"w": "this",
+"s": 0.26,
+"e": 0.42
+},
+{
+"w": "to",
+"s": 0.42,
+"e": 0.62
+},
+{
+"w": "a",
+"s": 0.62,
+"e": 0.76
+},
+{
+"w": "friend",
+"s": 0.76,
+"e": 1.0
+},
+{
+"w": "learning",
+"s": 1.0,
+"e": 1.36
+},
+{
+"w": "Java.",
+"s": 1.36,
+"e": 1.76
+},
+{
+"w": "One",
+"s": 2.44,
+"e": 2.68
+},
+{
+"w": "word:",
+"s": 2.68,
+"e": 3.04
+},
+{
+"w": "identity",
+"s": 3.66,
+"e": 3.88
+},
+{
+"w": "or",
+"s": 3.88,
+"e": 4.36
+},
+{
+"w": "content?",
+"s": 4.36,
+"e": 4.86
+}
+],
+[
+{
+"w": "Look",
+"s": 0.0,
+"e": 0.2
+},
+{
+"w": "at",
+"s": 0.2,
+"e": 0.36
+},
+{
+"w": "those",
+"s": 0.36,
+"e": 0.56
+},
+{
+"w": "two",
+"s": 0.56,
+"e": 0.9
+},
+{
+"w": "equal",
+"s": 0.9,
+"e": 1.24
+},
+{
+"w": "strings",
+"s": 1.24,
+"e": 1.64
+},
+{
+"w": "again.",
+"s": 1.64,
+"e": 1.96
+}
+]
+]
+}

@@ -1,0 +1,8 @@
+[  0.00-  5.98] Have you ever used Claude Code, Codex, or another AI coding agent and wondered how it actually does all of this?
+[  6.56- 14.40] How does it read your files, understand your code base, create a plan, edit multiple files, run commands, fix errors,
+[ 14.84- 17.06] and sometimes keep working without you doing anything?
+[ 17.66- 19.96] Is the AI model doing all of this by itself?
+[ 20.56- 25.56] Does GPT or Claude somehow have direct access to your terminal, your files, and your computer?
+[ 26.24- 27.12] The answer is no.
+[ 27.76- 29.74] The model is only one part of the system.
+[ 30.44- 36.60] The thing that turns a language model into an agent that can actually do all of this is called an agentic harness.

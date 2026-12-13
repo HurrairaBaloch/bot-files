@@ -1,0 +1,10 @@
+Your first C program crashed with no explanation.
+Run it: C says segmentation fault. Python names the line.
+Like driving: automatic first, manual next, race car last.
+Easiest: Python and JavaScript. No compile, memory cleans itself.
+Next: TypeScript, Go, Java. A compiler checks your types first.
+Harder: C and C++. You allocate and free memory yourself.
+Hardest: Rust. Its borrow checker blocks code until ownership is right.
+So start where errors name the line. Fix it, run it, climb.
+Easy: no compile. Medium: types. Hard: memory and ownership.
+Verdict: start with Python. That crash was never your fault.

@@ -1,0 +1,19 @@
+{
+ "me": {
+  "id": "login-paper-redgreen",
+  "bg_sampled": "#F4F0E8",
+  "accent": "#0E9F6E",
+  "bad": "#E5383B"
+ },
+ "vs": {
+  "career-orchid": {
+   "bg": 26.5,
+   "accent": 134.3
+  },
+  "java-rust": {
+   "bg": 77.2,
+   "accent": 66.0
+  }
+ },
+ "threshold": 20
+}

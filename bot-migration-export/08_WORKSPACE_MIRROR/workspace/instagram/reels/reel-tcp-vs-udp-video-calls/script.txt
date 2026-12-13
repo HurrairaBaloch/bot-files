@@ -1,0 +1,6 @@
+Your video call drops frames on purpose.
+TCP never loses a byte. UDP skips loss and keeps going.
+TCP retransmits. Lost packet. Everything stalls. Head of line blocking.
+Frozen call or skipped frame? Live media picks the skip.
+So files and web pages need TCP. Live calls use RTP over UDP.
+So skip a frame. Do not freeze the call. Send this to your team.

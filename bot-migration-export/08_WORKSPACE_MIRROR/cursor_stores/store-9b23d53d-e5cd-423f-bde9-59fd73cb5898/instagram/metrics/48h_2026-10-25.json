@@ -1,0 +1,23 @@
+{
+ "reviewed_at": "2026-10-27 11:50 PKT",
+ "source": "FB: Meta Business Suite Insights > Content table only (range Sep 28-Oct 25; table dates ~12h behind PKT). IG: Reels grid view counts only. No Reel played or opened.",
+ "watch_time_unit": "table value inferred as ms (consistent with avg play column)",
+ "fb_median_views_oct17_26_n12": 119,
+ "fb_median_3s_hold_oct17_26_n12": 0.1385,
+ "fb_median_views_oct15_20_prev": 208,
+ "ig_median_grid_views_recent9": 129,
+ "reels": [
+  {"platform":"facebook","slot":"fb_10:30","date":"2026-10-25","slug":"neon-git-vs-github","url":"https://www.facebook.com/reel/1867790124380384","views":62,"reach":57,"viewers":57,"views_3s":18,"hold_3s":0.290,"watch_time_ms":244344,"avg_watch_s":3.94,"avg_play_time_table_s":4,"views_15s":null,"views_1min":null,"completion":null,"reactions":0,"comments":0,"shares":0,"saves":1,"sends":0,"follows":0,"vs_median_views":0.52,"note":"First build with Oct 24 fixes. Best FB hold/avg watch, but flat since ~25h (61 -> 62)."},
+  {"platform":"instagram","slot":"ig_10:00","date":"2026-10-25","slug":"neon-env-file-plain-english","url":"https://www.instagram.com/bytecodemedia/reel/De56AgTBkxt/","views":132,"completion":null,"sends":null,"saves":null,"avg_watch_s":null,"hold_3s":null,"skip_rate":null,"vs_median_views":1.02,"note":"Grid count only; flat at 132 since ~26h"}
+ ],
+ "context": {
+  "fb_2026-10-26_tabs_vs_spaces_~25h":{"views":202,"reach":201,"views_3s":24,"hold_3s":0.119,"watch_time_ms":358891,"avg_watch_s":1.78,"interactions":0,"note":"first FB build with binary 'Type 1 or 2' pick; best neon FB views (~1.7x recent median) but 0 comments, below-median hold"},
+  "fb_2026-10-27_aws_vs_azure_~1h":{"views":0,"note":"no data yet"},
+  "fb_2026-10-24_monolith_vs_microservices_~73h":{"views":82,"views_3s":12,"hold_3s":0.146,"avg_watch_s":2.26},
+  "fb_2026-10-23_js_vs_python_sort":{"views":48,"views_3s":8,"hold_3s":0.167,"avg_watch_s":3.09},
+  "fb_2026-10-22_every_api_style":{"views":67,"views_3s":17,"hold_3s":0.254,"avg_watch_s":4.18},
+  "ig_grid":{"De_DmZRufpQ Oct27 ~2h":57,"De8ezPtPOUs Oct26":129,"De56AgTBkxt .env Oct25":132,"De3VNd_hwIr NGINX Oct24":130,"De0wccqh0P3 round(2.5) Oct23":138,"DeyLotEuYAf Kafka":90,"Devm1FGB1sa":130,"DetCCRPs5Xg":114,"DeqdSJRP_G8":117,"Den4cRrBSnd":117}
+ },
+ "diagnosis": "Oct 24 pacing fixes work on retention (Git vs GitHub 29% hold, 3.9s avg watch, 1 save) but not on distribution: it froze at 62 views. Views track topic breadth, not hold: Tabs vs spaces, a debate anyone has an opinion on, got 202 views in ~25h with a weaker hook (11.9% hold, 1.8s avg). Binary 'Type 1 or 2' pick produced 0 comments so far. IG steady (.env 132, ~1.0x median).",
+ "fix": "FB topic rule (builds/proposals from 2026-10-28): FB slot prefers broad debate X-vs-Y topics where a beginner already has a side (opinion/preference debates), framed as 'which side are you on'; keep Oct 24 pacing fixes and the binary pick. Hook for debate topics must show the clash in frame 0 (both options side by side + the stakes) to lift the 3s hold toward Git-vs-GitHub levels. Re-judge binary pick at Oct 28 review (Tabs vs spaces at 48h)."
+}

@@ -1,0 +1,30 @@
+[
+ {
+  "id": "hook",
+  "text": "Your AI feature is running on the wrong chip."
+ },
+ {
+  "id": "map",
+  "text": "Your devices have up to four kinds of chip. Here is what each one does."
+ },
+ {
+  "id": "cpu",
+  "text": "The CPU has a few powerful cores. It runs a few dozen tasks at once, each one as fast as possible."
+ },
+ {
+  "id": "gpu",
+  "text": "The GPU runs thousands of small tasks in parallel. That's why it's great for graphics and training AI."
+ },
+ {
+  "id": "tpu",
+  "text": "A TPU is Google's custom chip for machine learning, built for huge matrix math."
+ },
+ {
+  "id": "npu",
+  "text": "An NPU is built for AI right on your phone or laptop, at low power, so your battery lasts."
+ },
+ {
+  "id": "verdict",
+  "text": "So: general work, CPU. Thousands at once, GPU. Google scale training, TPU. AI on your device, NPU. Pick the right chip."
+ }
+]

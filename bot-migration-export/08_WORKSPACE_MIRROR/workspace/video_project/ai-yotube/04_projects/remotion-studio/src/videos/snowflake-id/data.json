@@ -1,0 +1,1303 @@
+{
+  "id": "snowflake-id",
+  "title": "Snowflake IDs",
+  "category": "SYSTEM DESIGN",
+  "short": "SNOWFLAKE IDS",
+  "theme": "lime",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 2183,
+  "voiceDuration": 71.178,
+  "scenes": [
+    {
+      "id": "hook",
+      "firstWord": 0.35,
+      "lastWord": 3.63,
+      "start": 0.0,
+      "end": 3.83,
+      "startFrame": 0,
+      "endFrame": 115
+    },
+    {
+      "id": "problem",
+      "firstWord": 4.512,
+      "lastWord": 12.612,
+      "start": 3.83,
+      "end": 13.198,
+      "startFrame": 115,
+      "endFrame": 396
+    },
+    {
+      "id": "uuid",
+      "firstWord": 13.378,
+      "lastWord": 20.018,
+      "start": 13.198,
+      "end": 20.72,
+      "startFrame": 396,
+      "endFrame": 622
+    },
+    {
+      "id": "bits",
+      "firstWord": 20.9,
+      "lastWord": 27.68,
+      "start": 20.72,
+      "end": 28.362,
+      "startFrame": 622,
+      "endFrame": 851
+    },
+    {
+      "id": "math",
+      "firstWord": 28.542,
+      "lastWord": 36.142,
+      "start": 28.362,
+      "end": 36.724,
+      "startFrame": 851,
+      "endFrame": 1102
+    },
+    {
+      "id": "sorted",
+      "firstWord": 36.904,
+      "lastWord": 42.084,
+      "start": 36.724,
+      "end": 42.614,
+      "startFrame": 1102,
+      "endFrame": 1278
+    },
+    {
+      "id": "twist",
+      "firstWord": 42.794,
+      "lastWord": 50.634,
+      "start": 42.614,
+      "end": 51.096,
+      "startFrame": 1278,
+      "endFrame": 1533
+    },
+    {
+      "id": "real",
+      "firstWord": 51.276,
+      "lastWord": 60.976,
+      "start": 51.096,
+      "end": 61.666,
+      "startFrame": 1533,
+      "endFrame": 1850
+    },
+    {
+      "id": "recap",
+      "firstWord": 61.846,
+      "lastWord": 66.026,
+      "start": 61.666,
+      "end": 67.372,
+      "startFrame": 1850,
+      "endFrame": 2021
+    },
+    {
+      "id": "cta",
+      "firstWord": 66.872,
+      "lastWord": 70.472,
+      "start": 67.372,
+      "end": 72.778,
+      "startFrame": 2021,
+      "endFrame": 2183
+    }
+  ],
+  "words": [
+    {
+      "text": "Snowflake",
+      "key": true,
+      "scene": "hook",
+      "start": 0.35,
+      "end": 0.75
+    },
+    {
+      "text": "makes",
+      "key": false,
+      "scene": "hook",
+      "start": 0.75,
+      "end": 1.21
+    },
+    {
+      "text": "4",
+      "key": true,
+      "scene": "hook",
+      "start": 1.21,
+      "end": 1.57
+    },
+    {
+      "text": "million",
+      "key": true,
+      "scene": "hook",
+      "start": 1.57,
+      "end": 1.95
+    },
+    {
+      "text": "IDs",
+      "key": false,
+      "scene": "hook",
+      "start": 1.95,
+      "end": 2.31
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "hook",
+      "start": 2.31,
+      "end": 2.47
+    },
+    {
+      "text": "second.",
+      "key": false,
+      "scene": "hook",
+      "start": 2.47,
+      "end": 2.71
+    },
+    {
+      "text": "No",
+      "key": false,
+      "scene": "hook",
+      "start": 3.19,
+      "end": 3.33
+    },
+    {
+      "text": "database.",
+      "key": true,
+      "scene": "hook",
+      "start": 3.33,
+      "end": 3.63
+    },
+    {
+      "text": "Every",
+      "key": false,
+      "scene": "problem",
+      "start": 4.512,
+      "end": 4.832
+    },
+    {
+      "text": "tweet",
+      "key": false,
+      "scene": "problem",
+      "start": 4.832,
+      "end": 5.072
+    },
+    {
+      "text": "needs",
+      "key": false,
+      "scene": "problem",
+      "start": 5.072,
+      "end": 5.372
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "problem",
+      "start": 5.372,
+      "end": 5.512
+    },
+    {
+      "text": "unique",
+      "key": true,
+      "scene": "problem",
+      "start": 5.512,
+      "end": 5.772
+    },
+    {
+      "text": "ID.",
+      "key": false,
+      "scene": "problem",
+      "start": 5.772,
+      "end": 6.152
+    },
+    {
+      "text": "One",
+      "key": false,
+      "scene": "problem",
+      "start": 6.592,
+      "end": 6.832
+    },
+    {
+      "text": "auto-increment",
+      "key": true,
+      "scene": "problem",
+      "start": 6.832,
+      "end": 7.472
+    },
+    {
+      "text": "counter",
+      "key": false,
+      "scene": "problem",
+      "start": 7.472,
+      "end": 7.832
+    },
+    {
+      "text": "means",
+      "key": false,
+      "scene": "problem",
+      "start": 7.832,
+      "end": 8.272
+    },
+    {
+      "text": "every",
+      "key": false,
+      "scene": "problem",
+      "start": 8.272,
+      "end": 8.752
+    },
+    {
+      "text": "server",
+      "key": false,
+      "scene": "problem",
+      "start": 8.752,
+      "end": 9.032
+    },
+    {
+      "text": "waits",
+      "key": false,
+      "scene": "problem",
+      "start": 9.032,
+      "end": 9.392
+    },
+    {
+      "text": "on",
+      "key": false,
+      "scene": "problem",
+      "start": 9.392,
+      "end": 9.712
+    },
+    {
+      "text": "one",
+      "key": true,
+      "scene": "problem",
+      "start": 9.712,
+      "end": 9.952
+    },
+    {
+      "text": "database.",
+      "key": false,
+      "scene": "problem",
+      "start": 9.952,
+      "end": 10.272
+    },
+    {
+      "text": "If",
+      "key": false,
+      "scene": "problem",
+      "start": 10.952,
+      "end": 11.112
+    },
+    {
+      "text": "it",
+      "key": false,
+      "scene": "problem",
+      "start": 11.112,
+      "end": 11.232
+    },
+    {
+      "text": "dies,",
+      "key": false,
+      "scene": "problem",
+      "start": 11.232,
+      "end": 11.492
+    },
+    {
+      "text": "nobody",
+      "key": true,
+      "scene": "problem",
+      "start": 11.852,
+      "end": 12.092
+    },
+    {
+      "text": "can",
+      "key": false,
+      "scene": "problem",
+      "start": 12.092,
+      "end": 12.332
+    },
+    {
+      "text": "post.",
+      "key": false,
+      "scene": "problem",
+      "start": 12.332,
+      "end": 12.612
+    },
+    {
+      "text": "Random",
+      "key": false,
+      "scene": "uuid",
+      "start": 13.378,
+      "end": 13.778
+    },
+    {
+      "text": "UUIDs",
+      "key": true,
+      "scene": "uuid",
+      "start": 13.778,
+      "end": 14.478
+    },
+    {
+      "text": "skip",
+      "key": false,
+      "scene": "uuid",
+      "start": 14.478,
+      "end": 14.858
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "uuid",
+      "start": 14.858,
+      "end": 15.038
+    },
+    {
+      "text": "counter.",
+      "key": false,
+      "scene": "uuid",
+      "start": 15.038,
+      "end": 15.278
+    },
+    {
+      "text": "But",
+      "key": false,
+      "scene": "uuid",
+      "start": 15.718,
+      "end": 15.858
+    },
+    {
+      "text": "they're",
+      "key": false,
+      "scene": "uuid",
+      "start": 15.858,
+      "end": 15.998
+    },
+    {
+      "text": "128",
+      "key": true,
+      "scene": "uuid",
+      "start": 15.998,
+      "end": 16.558
+    },
+    {
+      "text": "bits,",
+      "key": false,
+      "scene": "uuid",
+      "start": 16.558,
+      "end": 17.018
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "uuid",
+      "start": 17.018,
+      "end": 17.538
+    },
+    {
+      "text": "random",
+      "key": false,
+      "scene": "uuid",
+      "start": 17.538,
+      "end": 17.878
+    },
+    {
+      "text": "keys",
+      "key": false,
+      "scene": "uuid",
+      "start": 17.878,
+      "end": 18.178
+    },
+    {
+      "text": "scatter",
+      "key": false,
+      "scene": "uuid",
+      "start": 18.178,
+      "end": 18.498
+    },
+    {
+      "text": "inserts",
+      "key": false,
+      "scene": "uuid",
+      "start": 18.498,
+      "end": 19.018
+    },
+    {
+      "text": "all",
+      "key": false,
+      "scene": "uuid",
+      "start": 19.018,
+      "end": 19.418
+    },
+    {
+      "text": "over",
+      "key": false,
+      "scene": "uuid",
+      "start": 19.418,
+      "end": 19.658
+    },
+    {
+      "text": "your",
+      "key": false,
+      "scene": "uuid",
+      "start": 19.658,
+      "end": 19.798
+    },
+    {
+      "text": "index.",
+      "key": true,
+      "scene": "uuid",
+      "start": 19.798,
+      "end": 20.018
+    },
+    {
+      "text": "Snowflake",
+      "key": false,
+      "scene": "bits",
+      "start": 20.9,
+      "end": 21.5
+    },
+    {
+      "text": "fits",
+      "key": false,
+      "scene": "bits",
+      "start": 21.5,
+      "end": 21.8
+    },
+    {
+      "text": "in",
+      "key": false,
+      "scene": "bits",
+      "start": 21.8,
+      "end": 22.08
+    },
+    {
+      "text": "64",
+      "key": true,
+      "scene": "bits",
+      "start": 22.08,
+      "end": 22.52
+    },
+    {
+      "text": "bits.",
+      "key": false,
+      "scene": "bits",
+      "start": 22.52,
+      "end": 22.88
+    },
+    {
+      "text": "41",
+      "key": true,
+      "scene": "bits",
+      "start": 23.32,
+      "end": 23.8
+    },
+    {
+      "text": "bits",
+      "key": false,
+      "scene": "bits",
+      "start": 23.8,
+      "end": 24.1
+    },
+    {
+      "text": "of",
+      "key": false,
+      "scene": "bits",
+      "start": 24.1,
+      "end": 24.26
+    },
+    {
+      "text": "time,",
+      "key": true,
+      "scene": "bits",
+      "start": 24.26,
+      "end": 24.58
+    },
+    {
+      "text": "10",
+      "key": true,
+      "scene": "bits",
+      "start": 25.02,
+      "end": 25.24
+    },
+    {
+      "text": "bits",
+      "key": false,
+      "scene": "bits",
+      "start": 25.24,
+      "end": 25.5
+    },
+    {
+      "text": "of",
+      "key": false,
+      "scene": "bits",
+      "start": 25.5,
+      "end": 25.62
+    },
+    {
+      "text": "machine",
+      "key": true,
+      "scene": "bits",
+      "start": 25.62,
+      "end": 25.88
+    },
+    {
+      "text": "ID,",
+      "key": false,
+      "scene": "bits",
+      "start": 25.88,
+      "end": 26.22
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "bits",
+      "start": 26.6,
+      "end": 26.76
+    },
+    {
+      "text": "12",
+      "key": true,
+      "scene": "bits",
+      "start": 26.76,
+      "end": 26.98
+    },
+    {
+      "text": "bits",
+      "key": false,
+      "scene": "bits",
+      "start": 26.98,
+      "end": 27.28
+    },
+    {
+      "text": "of",
+      "key": false,
+      "scene": "bits",
+      "start": 27.28,
+      "end": 27.42
+    },
+    {
+      "text": "sequence.",
+      "key": true,
+      "scene": "bits",
+      "start": 27.42,
+      "end": 27.68
+    },
+    {
+      "text": "That's",
+      "key": false,
+      "scene": "math",
+      "start": 28.542,
+      "end": 28.862
+    },
+    {
+      "text": "about",
+      "key": false,
+      "scene": "math",
+      "start": 28.862,
+      "end": 29.002
+    },
+    {
+      "text": "69",
+      "key": true,
+      "scene": "math",
+      "start": 29.002,
+      "end": 29.642
+    },
+    {
+      "text": "years",
+      "key": true,
+      "scene": "math",
+      "start": 29.642,
+      "end": 30.082
+    },
+    {
+      "text": "of",
+      "key": false,
+      "scene": "math",
+      "start": 30.082,
+      "end": 30.262
+    },
+    {
+      "text": "milliseconds,",
+      "key": false,
+      "scene": "math",
+      "start": 30.262,
+      "end": 30.782
+    },
+    {
+      "text": "1,024",
+      "key": true,
+      "scene": "math",
+      "start": 31.222,
+      "end": 32.262
+    },
+    {
+      "text": "machines,",
+      "key": false,
+      "scene": "math",
+      "start": 32.262,
+      "end": 32.782
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "math",
+      "start": 33.202,
+      "end": 33.342
+    },
+    {
+      "text": "4,096",
+      "key": true,
+      "scene": "math",
+      "start": 33.342,
+      "end": 34.302
+    },
+    {
+      "text": "IDs",
+      "key": false,
+      "scene": "math",
+      "start": 34.302,
+      "end": 34.862
+    },
+    {
+      "text": "per",
+      "key": false,
+      "scene": "math",
+      "start": 34.862,
+      "end": 35.182
+    },
+    {
+      "text": "millisecond",
+      "key": false,
+      "scene": "math",
+      "start": 35.182,
+      "end": 35.742
+    },
+    {
+      "text": "on",
+      "key": false,
+      "scene": "math",
+      "start": 35.742,
+      "end": 35.882
+    },
+    {
+      "text": "each.",
+      "key": false,
+      "scene": "math",
+      "start": 35.882,
+      "end": 36.142
+    },
+    {
+      "text": "Time",
+      "key": false,
+      "scene": "sorted",
+      "start": 36.904,
+      "end": 37.164
+    },
+    {
+      "text": "comes",
+      "key": false,
+      "scene": "sorted",
+      "start": 37.164,
+      "end": 37.404
+    },
+    {
+      "text": "first,",
+      "key": false,
+      "scene": "sorted",
+      "start": 37.404,
+      "end": 37.744
+    },
+    {
+      "text": "so",
+      "key": false,
+      "scene": "sorted",
+      "start": 38.144,
+      "end": 38.284
+    },
+    {
+      "text": "newer",
+      "key": false,
+      "scene": "sorted",
+      "start": 38.284,
+      "end": 38.544
+    },
+    {
+      "text": "IDs",
+      "key": false,
+      "scene": "sorted",
+      "start": 38.544,
+      "end": 38.864
+    },
+    {
+      "text": "are",
+      "key": false,
+      "scene": "sorted",
+      "start": 38.864,
+      "end": 39.124
+    },
+    {
+      "text": "bigger.",
+      "key": true,
+      "scene": "sorted",
+      "start": 39.124,
+      "end": 39.344
+    },
+    {
+      "text": "You",
+      "key": false,
+      "scene": "sorted",
+      "start": 39.844,
+      "end": 40.004
+    },
+    {
+      "text": "can",
+      "key": false,
+      "scene": "sorted",
+      "start": 40.004,
+      "end": 40.124
+    },
+    {
+      "text": "read",
+      "key": false,
+      "scene": "sorted",
+      "start": 40.124,
+      "end": 40.284
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "sorted",
+      "start": 40.284,
+      "end": 40.404
+    },
+    {
+      "text": "tweet's",
+      "key": false,
+      "scene": "sorted",
+      "start": 40.404,
+      "end": 40.784
+    },
+    {
+      "text": "timestamp",
+      "key": true,
+      "scene": "sorted",
+      "start": 40.784,
+      "end": 41.324
+    },
+    {
+      "text": "straight",
+      "key": false,
+      "scene": "sorted",
+      "start": 41.324,
+      "end": 41.504
+    },
+    {
+      "text": "from",
+      "key": false,
+      "scene": "sorted",
+      "start": 41.504,
+      "end": 41.724
+    },
+    {
+      "text": "its",
+      "key": false,
+      "scene": "sorted",
+      "start": 41.724,
+      "end": 41.844
+    },
+    {
+      "text": "ID.",
+      "key": false,
+      "scene": "sorted",
+      "start": 41.844,
+      "end": 42.084
+    },
+    {
+      "text": "But",
+      "key": false,
+      "scene": "twist",
+      "start": 42.794,
+      "end": 43.014
+    },
+    {
+      "text": "here's",
+      "key": false,
+      "scene": "twist",
+      "start": 43.014,
+      "end": 43.234
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "twist",
+      "start": 43.234,
+      "end": 43.334
+    },
+    {
+      "text": "catch.",
+      "key": true,
+      "scene": "twist",
+      "start": 43.334,
+      "end": 43.574
+    },
+    {
+      "text": "If",
+      "key": false,
+      "scene": "twist",
+      "start": 44.114,
+      "end": 44.234
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "twist",
+      "start": 44.234,
+      "end": 44.314
+    },
+    {
+      "text": "server's",
+      "key": false,
+      "scene": "twist",
+      "start": 44.314,
+      "end": 44.674
+    },
+    {
+      "text": "clock",
+      "key": true,
+      "scene": "twist",
+      "start": 44.674,
+      "end": 44.894
+    },
+    {
+      "text": "jumps",
+      "key": false,
+      "scene": "twist",
+      "start": 44.894,
+      "end": 45.234
+    },
+    {
+      "text": "backwards,",
+      "key": false,
+      "scene": "twist",
+      "start": 45.234,
+      "end": 45.674
+    },
+    {
+      "text": "it",
+      "key": false,
+      "scene": "twist",
+      "start": 46.074,
+      "end": 46.174
+    },
+    {
+      "text": "could",
+      "key": false,
+      "scene": "twist",
+      "start": 46.174,
+      "end": 46.294
+    },
+    {
+      "text": "repeat",
+      "key": false,
+      "scene": "twist",
+      "start": 46.294,
+      "end": 46.674
+    },
+    {
+      "text": "an",
+      "key": false,
+      "scene": "twist",
+      "start": 46.674,
+      "end": 46.854
+    },
+    {
+      "text": "ID.",
+      "key": false,
+      "scene": "twist",
+      "start": 46.854,
+      "end": 47.094
+    },
+    {
+      "text": "So",
+      "key": false,
+      "scene": "twist",
+      "start": 47.594,
+      "end": 47.774
+    },
+    {
+      "text": "Snowflake",
+      "key": false,
+      "scene": "twist",
+      "start": 47.774,
+      "end": 48.254
+    },
+    {
+      "text": "refuses",
+      "key": true,
+      "scene": "twist",
+      "start": 48.254,
+      "end": 48.654
+    },
+    {
+      "text": "to",
+      "key": false,
+      "scene": "twist",
+      "start": 48.654,
+      "end": 48.874
+    },
+    {
+      "text": "make",
+      "key": false,
+      "scene": "twist",
+      "start": 48.874,
+      "end": 49.034
+    },
+    {
+      "text": "IDs",
+      "key": false,
+      "scene": "twist",
+      "start": 49.034,
+      "end": 49.434
+    },
+    {
+      "text": "until",
+      "key": false,
+      "scene": "twist",
+      "start": 49.434,
+      "end": 49.854
+    },
+    {
+      "text": "time",
+      "key": false,
+      "scene": "twist",
+      "start": 49.854,
+      "end": 50.114
+    },
+    {
+      "text": "catches",
+      "key": false,
+      "scene": "twist",
+      "start": 50.114,
+      "end": 50.354
+    },
+    {
+      "text": "up.",
+      "key": false,
+      "scene": "twist",
+      "start": 50.354,
+      "end": 50.634
+    },
+    {
+      "text": "Discord",
+      "key": true,
+      "scene": "real",
+      "start": 51.276,
+      "end": 51.676
+    },
+    {
+      "text": "uses",
+      "key": false,
+      "scene": "real",
+      "start": 51.676,
+      "end": 51.996
+    },
+    {
+      "text": "Snowflakes",
+      "key": false,
+      "scene": "real",
+      "start": 51.996,
+      "end": 52.656
+    },
+    {
+      "text": "for",
+      "key": false,
+      "scene": "real",
+      "start": 52.656,
+      "end": 52.976
+    },
+    {
+      "text": "every",
+      "key": false,
+      "scene": "real",
+      "start": 52.976,
+      "end": 53.356
+    },
+    {
+      "text": "message.",
+      "key": true,
+      "scene": "real",
+      "start": 53.356,
+      "end": 53.696
+    },
+    {
+      "text": "Instagram",
+      "key": true,
+      "scene": "real",
+      "start": 54.176,
+      "end": 54.636
+    },
+    {
+      "text": "built",
+      "key": false,
+      "scene": "real",
+      "start": 54.636,
+      "end": 55.116
+    },
+    {
+      "text": "its",
+      "key": false,
+      "scene": "real",
+      "start": 55.116,
+      "end": 55.356
+    },
+    {
+      "text": "own",
+      "key": false,
+      "scene": "real",
+      "start": 55.356,
+      "end": 55.696
+    },
+    {
+      "text": "inside",
+      "key": false,
+      "scene": "real",
+      "start": 55.696,
+      "end": 56.176
+    },
+    {
+      "text": "Postgres:",
+      "key": true,
+      "scene": "real",
+      "start": 56.176,
+      "end": 57.216
+    },
+    {
+      "text": "41",
+      "key": false,
+      "scene": "real",
+      "start": 57.216,
+      "end": 57.636
+    },
+    {
+      "text": "bits",
+      "key": false,
+      "scene": "real",
+      "start": 57.636,
+      "end": 57.976
+    },
+    {
+      "text": "of",
+      "key": false,
+      "scene": "real",
+      "start": 57.976,
+      "end": 58.156
+    },
+    {
+      "text": "time,",
+      "key": false,
+      "scene": "real",
+      "start": 58.156,
+      "end": 58.456
+    },
+    {
+      "text": "13",
+      "key": false,
+      "scene": "real",
+      "start": 58.896,
+      "end": 59.216
+    },
+    {
+      "text": "for",
+      "key": false,
+      "scene": "real",
+      "start": 59.216,
+      "end": 59.416
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "real",
+      "start": 59.416,
+      "end": 59.516
+    },
+    {
+      "text": "shard,",
+      "key": true,
+      "scene": "real",
+      "start": 59.516,
+      "end": 59.896
+    },
+    {
+      "text": "10",
+      "key": false,
+      "scene": "real",
+      "start": 60.096,
+      "end": 60.396
+    },
+    {
+      "text": "for",
+      "key": false,
+      "scene": "real",
+      "start": 60.396,
+      "end": 60.576
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "real",
+      "start": 60.576,
+      "end": 60.676
+    },
+    {
+      "text": "sequence.",
+      "key": false,
+      "scene": "real",
+      "start": 60.676,
+      "end": 60.976
+    },
+    {
+      "text": "Time",
+      "key": true,
+      "scene": "recap",
+      "start": 61.846,
+      "end": 62.106
+    },
+    {
+      "text": "first.",
+      "key": false,
+      "scene": "recap",
+      "start": 62.106,
+      "end": 62.426
+    },
+    {
+      "text": "Then",
+      "key": false,
+      "scene": "recap",
+      "start": 62.826,
+      "end": 63.066
+    },
+    {
+      "text": "the",
+      "key": false,
+      "scene": "recap",
+      "start": 63.066,
+      "end": 63.126
+    },
+    {
+      "text": "machine.",
+      "key": true,
+      "scene": "recap",
+      "start": 63.126,
+      "end": 63.446
+    },
+    {
+      "text": "Then",
+      "key": false,
+      "scene": "recap",
+      "start": 63.886,
+      "end": 64.026
+    },
+    {
+      "text": "a",
+      "key": false,
+      "scene": "recap",
+      "start": 64.026,
+      "end": 64.126
+    },
+    {
+      "text": "sequence.",
+      "key": true,
+      "scene": "recap",
+      "start": 64.126,
+      "end": 64.406
+    },
+    {
+      "text": "All",
+      "key": false,
+      "scene": "recap",
+      "start": 64.986,
+      "end": 65.166
+    },
+    {
+      "text": "in",
+      "key": false,
+      "scene": "recap",
+      "start": 65.166,
+      "end": 65.306
+    },
+    {
+      "text": "64",
+      "key": true,
+      "scene": "recap",
+      "start": 65.306,
+      "end": 65.726
+    },
+    {
+      "text": "bits.",
+      "key": false,
+      "scene": "recap",
+      "start": 65.726,
+      "end": 66.026
+    },
+    {
+      "text": "Snowflake",
+      "key": false,
+      "scene": "cta",
+      "start": 66.872,
+      "end": 67.552
+    },
+    {
+      "text": "or",
+      "key": false,
+      "scene": "cta",
+      "start": 67.552,
+      "end": 67.752
+    },
+    {
+      "text": "UUID?",
+      "key": false,
+      "scene": "cta",
+      "start": 67.752,
+      "end": 68.332
+    },
+    {
+      "text": "Comment",
+      "key": true,
+      "scene": "cta",
+      "start": 68.692,
+      "end": 68.992
+    },
+    {
+      "text": "below,",
+      "key": false,
+      "scene": "cta",
+      "start": 68.992,
+      "end": 69.392
+    },
+    {
+      "text": "and",
+      "key": false,
+      "scene": "cta",
+      "start": 69.392,
+      "end": 69.832
+    },
+    {
+      "text": "follow",
+      "key": true,
+      "scene": "cta",
+      "start": 69.832,
+      "end": 70.092
+    },
+    {
+      "text": "for",
+      "key": false,
+      "scene": "cta",
+      "start": 70.092,
+      "end": 70.292
+    },
+    {
+      "text": "more.",
+      "key": false,
+      "scene": "cta",
+      "start": 70.292,
+      "end": 70.472
+    }
+  ]
+}

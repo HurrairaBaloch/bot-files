@@ -1,0 +1,12 @@
+How can a QR code lose up to 30% and still scan? 🔳
+
+A QR code in 4 steps:
+• Bits: your link becomes 1s and 0s (dark = 1, light = 0)
+• Finder squares: 3 big corners show where the code is and which way is up
+• Backup data: Reed-Solomon error correction
+• Scan and fix: your phone rebuilds broken squares and opens the link
+Level H can lose up to 30%, so a logo fits in the middle.
+
+Could you explain QR codes in an interview? Comment below 👇 and follow for more.
+
+#qrcode #howitworks #computerscience #programming #coding #softwareengineering #interviewprep #techexplained #developer #bytecodemedia

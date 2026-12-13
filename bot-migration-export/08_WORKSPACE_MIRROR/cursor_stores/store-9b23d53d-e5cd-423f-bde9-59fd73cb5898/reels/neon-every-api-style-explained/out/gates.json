@@ -1,0 +1,22 @@
+{
+ "duration_35_55": {
+  "pass": true,
+  "info": "54.6s"
+ },
+ "first_frame_check": {
+  "pass": true,
+  "info": "tech=['API'] broken_output='GET /users/1 -> 40 fields (needed 2)' lit=6.8% (manifest+pixels; no OCR on box)"
+ },
+ "tech_spelling": {
+  "pass": true,
+  "info": "clean"
+ },
+ "empty_frame_check": {
+  "pass": true,
+  "info": "samples=109 min_lit=3.34% empty_at=[]"
+ },
+ "early_payoff_6s": {
+  "pass": true,
+  "info": "payoff 'SENT: 40 turns red vs NEEDED: 2' at 1.5s"
+ }
+}

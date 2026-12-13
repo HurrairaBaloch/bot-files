@@ -1,0 +1,10 @@
+{
+ "pass": true,
+ "top_min_y": 336,
+ "bottom_max_y": 1588,
+ "worst_bottom_t": 2.0,
+ "worst_top_t": 0.6,
+ "frames": 502,
+ "thr": 14,
+ "grab": "reels/remotion-port-already-in-use/out/caption_box_grab.png"
+}

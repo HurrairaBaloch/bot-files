@@ -1,0 +1,5 @@
+Your container died — and your data died with it.
+A container’s filesystem is ephemeral. Stop it, remove it, and anything written inside is gone.
+Volumes keep data outside the container lifecycle.
+A named volume is managed by Docker. A bind mount points at a host path you choose.
+Need data to survive restarts? Use a volume.

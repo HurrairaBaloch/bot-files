@@ -1,0 +1,14 @@
+{
+  "video": "/workspace/video_project/out/ig_reel_2026-12-10.mp4",
+  "sha256": "3ba3bc66c7563ae4b56eacc12b69036e9991be474c09a739efb8ccbc608b73ec",
+  "topic": "How tap to pay works (NFC, tokens)",
+  "score": 87,
+  "decision": "approve",
+  "reviewer": "tech expert",
+  "reviewed_at": "2026-12-09T18:35:00+05:00",
+  "platforms": ["instagram"],
+  "window": "2026-12-10 10:30 PKT sharp (start prep ~10:00)",
+  "youtube_short_repost": "do not hand to ByteCode YouTube; Instagram only",
+  "facebook": "do not post",
+  "notes": "Post as-is. Any rebuild voids this approval. Lean QC: sha match (out + store), -14.0 LUFS, -1.9 dBTP, no black/freeze. First frame follows new Dec 9 rules: real-life scene line + 4 cm big-number hook; everyday topic; closing comment question. Nits for next time: 'an FC' mishearing in step 1 captions, empty lower half on edge-case screen."
+}

@@ -1,0 +1,6 @@
+file 'hook.wav'
+file 'tryit.wav'
+file 'analogy.wav'
+file 'diagram.wav'
+file 'fix.wav'
+file 'recap.wav'

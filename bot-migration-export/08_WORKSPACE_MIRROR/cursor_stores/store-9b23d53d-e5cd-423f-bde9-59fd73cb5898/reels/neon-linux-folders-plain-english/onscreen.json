@@ -1,0 +1,13 @@
+{
+ "frame0": ["LINUX folders","LINUX","bash","$ cd /settings","bash: cd: /settings:","No such file or directory","NO /settings FOLDER","settings live in /etc"],
+ "frame0_broken_output": "bash terminal: $ cd /settings -> bash: cd: /settings: No such file or directory (red, real GNU bash 5.2.37 output) + red tile NO /settings FOLDER + green tile settings live in /etc",
+ "payoff": {"t": 1.5, "text": "NO /settings FOLDER tile shakes red under the real bash error; 'settings live in /etc' visible from frame 0"},
+ "all": ["LINUX folders","LINUX","$ cd /settings","bash: cd: /settings:","No such file or directory","NO /settings FOLDER","settings live in /etc","so what do the other folders hold?","a city map of Linux",
+ "Type ls /","$ ls /","bin boot dev etc home lib media mnt opt proc root run sbin srv sys tmp usr var","short names, one job each","bin  etc  home  var  tmp",
+ "A CITY map","/bin tool shed","/etc city hall","/home housing","/var records","/tmp scratch","one building, one job","the root / is the whole city",
+ "/bin = TOOLS","tools: ls, cp, mv","ls, cp and mv are programs here","/etc = SETTINGS","settings (text files)","e.g. /etc/hostname, /etc/passwd","/home = USERS","one folder per user","/home/ana  /home/sam",
+ "/var = LOGS","logs & changing data","logs grow in /var/log","/tmp = SCRATCH","temporary files","don't keep files here","next stop...",
+ "Lost? START here","$ cd /etc && pwd","/etc","$ ls -d /var/log","/var/log","works on any Linux with these folders","SETTINGS","ERRORS","check here first",
+ "Linux in 3","/bin  =  TOOLS","/etc  =  SETTINGS","/var  =  LOGS","+ /home for users, /tmp for scratch","save this map",
+ "Your PICK?","WHICH FOLDER CONFUSED YOU?","bin","etc","var","tmp","comment one word","send this to a friend new to Linux"]
+}

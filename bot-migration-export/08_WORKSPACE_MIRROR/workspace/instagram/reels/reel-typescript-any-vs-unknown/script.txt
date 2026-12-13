@@ -1,0 +1,6 @@
+Writing any in TypeScript is like turning TypeScript off.
+Pass a string into a function typed any. At runtime you get NaN. No compile error.
+Change any to unknown. TypeScript blocks the multiply until you narrow with typeof.
+any turns the checker off. unknown means prove it first. Use unknown for untrusted data, then narrow.
+Rule: ban casual any. Prefer unknown for APIs. Narrow with typeof or a type guard. Strict catches more.
+Send this to a TypeScript friend before their next code review. Follow bytecodemedia.

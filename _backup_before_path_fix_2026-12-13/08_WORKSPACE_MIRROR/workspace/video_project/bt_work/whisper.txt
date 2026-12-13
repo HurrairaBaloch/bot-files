@@ -1,0 +1,9 @@
+0.0 . Your earbuds jump channels 1,600 times a second. How? You open the case. Pop. Your phone shows your earbuds. But there are no wires, and the room is full of other phones. So how do yours find each other and stay together? So how does Bluetooth connect with no wires
+30.0  Step 2. A secret handshake. When you tap connect, the two devices make a shared secret key. This is called pairing. Both of them save the key. Next time, they reconnect on their own.
+41.0  But wait. Wi-Fi and even microwave ovens use the same radio band. So why doesn't your music cut out?
+47.0  Step 3. Hop channels. Bluetooth splits the band into 79 channels. Your phone and earbuds jump to a new channel 1600 times a second. Both follow the same hop pattern, so they always land together.
+59.0  Step 4. Small packets. Your music is cut into tiny pieces called packets. Each one carries a check code. If it. Most of the time, you never hear a gap.
+74.0  Step 5. Save this for your next interview. So your phone asks who is near. A safe secret key pairs them. They hop across 79 channels.
+82.0  And broken packets are sent again. For steps, and that's Bluetooth.
+86.0  Now the edge case. You leave your phone in another room, behind a wall, while the music keeps playing.
+92.0  Comment. Comment your answer. Guess how many Bluetooth devices you own? Comment your number, and follow for more.

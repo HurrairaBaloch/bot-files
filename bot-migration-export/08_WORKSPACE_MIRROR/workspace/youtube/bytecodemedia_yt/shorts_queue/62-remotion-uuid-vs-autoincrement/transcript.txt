@@ -1,0 +1,8 @@
+Your user IDs go 1, 2, 3. Is that bad?
+Auto increment just counts up. But two servers can both hand out ID 7.
+So teams switch to random UUIDs. Version 4 has 122 random bits, so servers never clash.
+But random IDs scatter across the index, and the B tree pays.
+UUID version 7 fixes this. RFC 9562 puts a 48 bit millisecond time stamp first, then random bits.
+So new IDs sort by time, and inserts stay at the end.
+In Postgres 18, just call UUID V7.
+So remember. One small database? Auto increment. Many servers? UUID version 7.

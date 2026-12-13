@@ -1,0 +1,6 @@
+Advisory retrospective hook alternatives; rendered hook = #1. Not a pre-render auto-pick claim.
+1. Java is dead? The evidence says no. | score=27 (WEAK)
+2. Why does Java still show up in real systems? | score=38 (WEAK)
+3. Is Java obsolete, or are the memes misleading you? | score=39 (WEAK)
+4. Before you dismiss Java, check what still uses it. | score=42 (WEAK)
+5. Would you call Java dead after checking these examples? | score=42 (WEAK)

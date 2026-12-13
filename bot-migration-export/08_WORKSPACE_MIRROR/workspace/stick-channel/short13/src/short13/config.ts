@@ -1,0 +1,9 @@
+export const HOOK = "HIS FEAR KEEPS GROWING.";
+export const HOOK_A = "HIS FEAR";
+export const HOOK_B = "KEEPS GROWING.";
+export const HOOK_GOLD = ["FEAR"];
+export const SUBTITLE = "THE FASTER HE RUNS...";
+export const SUB_GOLD: string[] = [];
+export const CTA_A = "SEND THIS TO SOMEONE";
+export const CTA_B = "RUNNING FROM SOMETHING.";
+export const GOLD = "#F5B700";

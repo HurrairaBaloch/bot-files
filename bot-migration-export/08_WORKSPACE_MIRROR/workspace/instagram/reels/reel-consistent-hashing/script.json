@@ -1,0 +1,467 @@
+{
+  "title": "Consistent hashing: add one server without a cache meltdown",
+  "topic": "Consistent hashing vs hash mod N for cache servers",
+  "style": "infographic",
+  "platform": "facebook",
+  "slot": "2026-10-11 fb_10:30",
+  "hook_spoken": "You add one cache server, and suddenly most of your keys miss at once. Why does one server cause that?",
+  "hook_options": [
+    "You add one cache server, and suddenly most of your keys miss at once. Why does one server cause that?",
+    "Your cache cluster grows from four servers to five, and the database gets flooded. What just happened?",
+    "You scale your cache up to handle traffic, and response times get worse. Why?",
+    "Interview question for you: how do you add a cache server without remapping almost every key?",
+    "Your hash of key modulo N works fine until N changes. Then what breaks?"
+  ],
+  "onscreen_hook": "4 → 5 NODES 80% of entries remapped",
+  "search_phrase": "consistent hashing",
+  "cover_title": "80% MISS?",
+  "cover_kicker": "",
+  "cover": {
+    "nodes": [
+      {
+        "icon": "cache",
+        "col": "blue"
+      },
+      {
+        "icon": "cache",
+        "col": "cyan"
+      },
+      {
+        "icon": "db",
+        "col": "amber",
+        "fail": "overload"
+      }
+    ],
+    "fix_icon": "cache"
+  },
+  "caption": {
+    "line1": "Consistent hashing explained: add a server without a cache meltdown",
+    "cta": "Save this for your next system design interview.",
+    "hashtags": [
+      "#consistenthashing",
+      "#systemdesign",
+      "#distributedsystems",
+      "#scalability",
+      "#backend"
+    ]
+  },
+  "alt_text": "Animated diagram: an app picks a cache node with hash of key modulo N; adding a fifth node remaps about 80 percent of keys and the misses flood the database (red); the fix in green is a consistent hash ring where the new node takes keys only from its neighbor, and a Python check shows 80 percent moved versus 18 percent.",
+  "loop_line": "On a ring, under one in five keys move. Add that server again.",
+  "sources": [
+    "Karger et al., 'Consistent Hashing and Random Trees', STOC 1997: adding or removing a node only remaps the keys in its range (about 1/N of keys) instead of nearly all of them.",
+    "Arithmetic: a key stays put from mod 4 to mod 5 only when h mod 20 is 0-3, so 16 of 20 residues move = 80%. Run and asserted in assets/demo.py on 100,000 keys (MD5 hash): mod N 80% moved, ring (200 virtual nodes per server) 18% moved.",
+    "Virtual nodes spread each server over many ring points so the load stays even (used by e.g. Amazon Dynamo paper, SOSP 2007)."
+  ],
+  "palette": "networking",
+  "scenes": [
+    {
+      "narration": "You add one cache server, and suddenly most of your keys miss at once. Why does one server cause that?",
+      "ig": {
+        "kind": "diagram",
+        "state": "bad",
+        "tag": "4 → 5 NODES",
+        "head": "80% of entries remapped",
+        "head_size": 64,
+        "nodes": [
+          {
+            "id": "app",
+            "icon": "server",
+            "x": 540,
+            "y": 590,
+            "label": "Your app",
+            "col": "violet",
+            "lab": "right"
+          },
+          {
+            "id": "c1",
+            "icon": "cache",
+            "x": 200,
+            "y": 830,
+            "label": "Node 1",
+            "col": "blue"
+          },
+          {
+            "id": "c2",
+            "icon": "cache",
+            "x": 370,
+            "y": 830,
+            "label": "Node 2",
+            "col": "blue"
+          },
+          {
+            "id": "c3",
+            "icon": "cache",
+            "x": 540,
+            "y": 830,
+            "label": "Node 3",
+            "col": "blue"
+          },
+          {
+            "id": "c4",
+            "icon": "cache",
+            "x": 710,
+            "y": 830,
+            "label": "Node 4",
+            "col": "blue"
+          },
+          {
+            "id": "c5",
+            "icon": "cache",
+            "x": 880,
+            "y": 830,
+            "label": "Node 5",
+            "sub": "new",
+            "col": "cyan",
+            "cue": "one cache"
+          },
+          {
+            "id": "db",
+            "icon": "db",
+            "x": 540,
+            "y": 1110,
+            "label": "Database",
+            "col": "amber",
+            "lab": "right"
+          }
+        ],
+        "edges": [
+          {
+            "a": "app",
+            "b": [
+              "c1",
+              "c2",
+              "c3",
+              "c4"
+            ],
+            "flow_type": "fanout",
+            "flow": 1,
+            "col": "blue"
+          },
+          {
+            "a": "c3",
+            "b": "db",
+            "flow": 0,
+            "col": "red",
+            "burst": "miss"
+          }
+        ],
+        "events": [
+          {
+            "type": "chip",
+            "x": 540,
+            "y": 470,
+            "text": "hash(key) % 4  ->  % 5",
+            "col": "amber",
+            "cue": "add",
+            "mono": true
+          },
+          {
+            "type": "fail",
+            "node": "db",
+            "style": "overload",
+            "cue": "at once"
+          },
+          {
+            "type": "stamp",
+            "x": 620,
+            "y": 1250,
+            "text": "80% MISS",
+            "cue": "why"
+          }
+        ]
+      }
+    },
+    {
+      "narration": "The mistake: you pick a cache server with hash of key, mod N.",
+      "ig": {
+        "kind": "card",
+        "n": 1,
+        "of": 2,
+        "kicker": "THE WRONG WAY",
+        "head": "hash(key) % N",
+        "sub": "N changes, almost every key moves",
+        "icon": "warning",
+        "col": "red",
+        "grad": "fire"
+      }
+    },
+    {
+      "narration": "With four servers, a key lives on hash mod four. Add a fifth, and eighty percent of keys change server. They all miss, and every miss hits your database at once.",
+      "ig": {
+        "kind": "diagram",
+        "state": "bad",
+        "tag": "01 · THE WRONG WAY",
+        "head": "Mod N: most keys move",
+        "nodes": [
+          {
+            "id": "k",
+            "icon": "token",
+            "x": 200,
+            "y": 620,
+            "label": "key 42",
+            "col": "violet",
+            "cue": "a key"
+          },
+          {
+            "id": "a",
+            "icon": "cache",
+            "x": 540,
+            "y": 620,
+            "label": "Node 2",
+            "sub": "mod 4",
+            "col": "blue",
+            "cue": "four servers"
+          },
+          {
+            "id": "b",
+            "icon": "cache",
+            "x": 880,
+            "y": 620,
+            "label": "Node 5",
+            "sub": "mod 5",
+            "col": "cyan",
+            "cue": "fifth"
+          },
+          {
+            "id": "db",
+            "icon": "db",
+            "x": 540,
+            "y": 1010,
+            "label": "Database",
+            "col": "amber",
+            "lab": "right",
+            "cue": "database"
+          }
+        ],
+        "edges": [
+          {
+            "a": "k",
+            "b": "a",
+            "flow": 0,
+            "col": "blue",
+            "packet": "token",
+            "cue": "lives",
+            "seq": [
+              [
+                "lives",
+                0.8,
+                "blue"
+              ]
+            ]
+          },
+          {
+            "a": "k",
+            "b": "b",
+            "flow": 0,
+            "col": "red",
+            "packet": "token",
+            "cue": "change",
+            "seq": [
+              [
+                "change",
+                0.8,
+                "red"
+              ]
+            ],
+            "bend": 60
+          },
+          {
+            "a": "b",
+            "b": "db",
+            "flow": 0,
+            "col": "red",
+            "burst": "every miss"
+          }
+        ],
+        "events": [
+          {
+            "type": "math",
+            "x": 540,
+            "y": 470,
+            "text": "100,000 keys: 80% change node",
+            "cue": "eighty percent"
+          },
+          {
+            "type": "xmark",
+            "node": "b",
+            "cue": "all miss"
+          },
+          {
+            "type": "fail",
+            "node": "db",
+            "style": "overload",
+            "cue": "every miss"
+          },
+          {
+            "type": "stamp",
+            "x": 640,
+            "y": 1240,
+            "text": "DB FLOOD",
+            "cue": "at once"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "sound": "alarm",
+          "cue": "every miss"
+        }
+      ]
+    },
+    {
+      "narration": "The fix: put servers and keys on a hash ring.",
+      "ig": {
+        "kind": "card",
+        "n": 2,
+        "of": 2,
+        "kicker": "THE FIX",
+        "head": "Consistent hashing ring",
+        "sub": "a new node takes keys from one neighbor",
+        "icon": "cache",
+        "col": "green",
+        "grad": "fresh"
+      }
+    },
+    {
+      "narration": "Each key walks clockwise to the next server on the ring. A new server only takes keys from its neighbor. In our test of one hundred thousand keys, fewer than one in five moved.",
+      "ig": {
+        "kind": "diagram",
+        "state": "good",
+        "tag": "02 · THE FIX",
+        "head": "Only the neighbor's keys move",
+        "nodes": [
+          {
+            "id": "n1",
+            "icon": "cache",
+            "x": 200,
+            "y": 600,
+            "label": "Node 1",
+            "sub": "unchanged",
+            "col": "blue"
+          },
+          {
+            "id": "n5",
+            "icon": "cache",
+            "x": 540,
+            "y": 600,
+            "label": "Node 5",
+            "sub": "new",
+            "col": "green",
+            "cue": "new server"
+          },
+          {
+            "id": "n2",
+            "icon": "cache",
+            "x": 880,
+            "y": 600,
+            "label": "Node 2",
+            "sub": "neighbor",
+            "col": "blue",
+            "cue": "neighbor"
+          }
+        ],
+        "edges": [
+          {
+            "a": "n2",
+            "b": "n5",
+            "flow": 0,
+            "col": "green",
+            "packet": "key",
+            "cue": "neighbor",
+            "seq": [
+              [
+                "neighbor",
+                0.8,
+                "green"
+              ],
+              [
+                "test",
+                0.8,
+                "green"
+              ]
+            ]
+          }
+        ],
+        "events": [
+          {
+            "type": "code",
+            "y": 860,
+            "title": "remap.py",
+            "lines": [
+              "m = sum(h(k)%4 != h(k)%5 for k in K)",
+              "print(f\"mod N: {m/1000:.0f}% moved\")",
+              "print(f\"ring:  {rm()/1000:.0f}% moved\")"
+            ],
+            "output": [
+              "mod N: 80% moved",
+              "ring:  18% moved"
+            ],
+            "cue": "test",
+            "out_cue": "fewer",
+            "check": {
+              "lang": "python",
+              "setup": "assets/ring_setup.py"
+            }
+          },
+          {
+            "type": "check",
+            "node": "n1",
+            "cue": "clockwise"
+          },
+          {
+            "type": "check",
+            "node": "n5",
+            "cue": "moved"
+          }
+        ]
+      }
+    },
+    {
+      "narration": "Cheat sheet: modulo remaps most keys, a ring moves a neighbor's share, virtual nodes keep it even. Save this for your next system design interview. On a ring, under one in five keys move. Add that server again.",
+      "ig": {
+        "kind": "recap",
+        "head": "Hashing in one page",
+        "sub": "add a node, keep the cache",
+        "items": [
+          {
+            "n": 1,
+            "bad": "hash(key) % N",
+            "fix": "Hash ring",
+            "icon": "cache",
+            "col": "blue",
+            "cue": "modulo"
+          },
+          {
+            "n": 2,
+            "bad": "Most keys remap",
+            "fix": "Only a neighbor's share",
+            "icon": "token",
+            "col": "cyan",
+            "cue": "neighbor"
+          },
+          {
+            "n": 3,
+            "bad": "Uneven ring",
+            "fix": "Virtual nodes",
+            "icon": "gear",
+            "col": "violet",
+            "cue": "virtual"
+          },
+          {
+            "n": 4,
+            "bad": "Cache miss storm",
+            "fix": "Small, local remap",
+            "icon": "db",
+            "col": "amber",
+            "cue": "Save this"
+          }
+        ],
+        "foot": {
+          "text": "+1 node: 80% vs 18% moved",
+          "col": "cyan",
+          "cue": "under"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+Backend explained in plain English: what really happens after you click Buy. We build the whole backend architecture as one growing map, layer by layer: client, DNS, CDN, load balancer, API server, cache, database, queue and workers, and object storage.
+
+Each box gets one plain-English line and one everyday analogy, so the system design basics finally click, whether you are starting a backend roadmap or prepping for an interview.
+
+Chapters
+0:00 You click Buy: 8 systems wake up
+0:13 1. Client: the customer at the counter
+0:30 2. DNS: the internet's phone book
+0:50 3. CDN: copies close to your users
+1:14 4. Load balancer: the restaurant host
+1:41 5. API server: where your code runs
+2:09 6. Cache: hot data in memory
+2:31 7. Database: the source of truth
+2:58 8. Queue and workers: jobs in the background
+3:23 9. Object storage: files by key
+3:50 The whole backend map + verdict
+4:21 Watch next
+
+What you will learn
+- Client: your browser or app sends the request and holds none of the shop's data
+- DNS: turns a name like shop.com into an IP address, the internet's phone book
+- CDN: keeps copies of images, scripts and styles on servers close to your users
+- Load balancer: spreads requests across copies of your app and skips a server that is down
+- API server: where your code runs, from checking who you are to the business rules
+- Cache: hot data kept in memory with tools like Redis, and why stale data is the hard part
+- Database: the source of truth, with transactions so an order and its payment save together or not at all
+- Queue and workers: slow jobs like receipt emails go to a queue such as RabbitMQ or Amazon SQS
+- Object storage: files stored and fetched by key, like Amazon S3 (launched 2006)
+- The verdict: a small app often starts with just an API server and a database
+
+Sources
+- Cloudflare Learning, What is DNS: https://www.cloudflare.com/learning/dns/what-is-dns/
+- Cloudflare Learning, What is a CDN: https://www.cloudflare.com/learning/cdn/what-is-a-cdn/
+- Redis docs: https://redis.io/docs/latest/
+- PostgreSQL docs, Transactions: https://www.postgresql.org/docs/current/tutorial-transactions.html
+- Amazon SQS: https://aws.amazon.com/sqs/
+- AWS, Amazon S3 launch announcement (March 2006): https://aws.amazon.com/about-aws/whats-new/2006/03/13/announcing-amazon-s3---simple-storage-service/
+
+Watch next, CPU vs GPU vs TPU vs NPU explained: https://www.youtube.com/watch?v=58znTaYTDqE
+
+Subscribe for more: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+Follow ByteCode Media: Instagram https://www.instagram.com/bytecodemedia/ | Facebook https://www.facebook.com/profile.php?id=61594163806336
+
+#coding #programming #developer #softwareengineer #tech

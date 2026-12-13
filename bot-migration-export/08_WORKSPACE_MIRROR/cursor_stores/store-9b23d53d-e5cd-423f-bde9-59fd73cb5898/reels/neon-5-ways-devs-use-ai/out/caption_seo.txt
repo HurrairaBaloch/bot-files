@@ -1,0 +1,19 @@
+Do you use AI every day for coding? Type 1 if you use AI daily, 2 if not yet.
+
+5 ways developers actually use AI every day, and the check that keeps each one safe:
+
+1. Explain an error → check it: reproduce the fix yourself
+2. Write tests → check it: make sure each test can fail
+3. Read unfamiliar code → check it: run it with real input
+4. Draft docs → check it: run every command in them
+5. Regex and SQL → check it: test edge cases first
+
+Real example: AI suggested /\d{5}/ for a 5-digit ZIP code, and /\d{5}/.test("123456") returns true. Add ^ and $ (/^\d{5}$/) and it returns false. One test caught it.
+
+Send this to a dev friend who uses AI.
+
+Type 1 if you use AI daily, 2 if not yet 👇
+
+#coding #programming #developer #softwareengineer #tech
+
+Full deep dive on YouTube: https://youtu.be/t_uXaF6orNk

@@ -1,0 +1,1 @@
+assets/unknown_rejects.ts(2,10): error TS18046: 'n' is of type 'unknown'.

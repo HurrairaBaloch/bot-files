@@ -1,0 +1,10 @@
+Two requests. Eight milliseconds apart. The customer got charged twice.
+A real NestJS post-mortem. Request one at twenty-seven point four ten. Request two, eight milliseconds later.
+Both read status pending. Both called charge. Two provider charge IDs. One order.
+The bug looks safe. Await find by ID, then if status equals pending. That if only saw a snapshot.
+Between the check and the write, the other request slipped through. Classic check then act.
+Fix it. Make check and write one atomic step. Update where status is still pending.
+In Prisma, updateMany. Count equals one wins. Zero means you lost the race. Or select for update.
+Also send an idempotency key to the payment provider.
+Every if-check before an await is a race waiting to happen.
+Send this to the dev who writes the payment code.

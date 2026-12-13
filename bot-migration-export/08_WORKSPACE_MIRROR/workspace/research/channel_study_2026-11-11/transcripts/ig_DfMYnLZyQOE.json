@@ -1,0 +1,172 @@
+{
+  "language": "en",
+  "prob": 1,
+  "duration": 85.9849375,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.36,
+      "text": "Claude, I don't want my vibe-coded app to feel slow and lose users, so please add skeleton loading screens."
+    },
+    {
+      "start": 7.36,
+      "end": 10.24,
+      "text": "Serve images in WebP or AVIF."
+    },
+    {
+      "start": 10.24,
+      "end": 12.44,
+      "text": "Prevent duplicate API calls."
+    },
+    {
+      "start": 12.44,
+      "end": 15.0,
+      "text": "Debounce search and autocomplete inputs."
+    },
+    {
+      "start": 15.0,
+      "end": 16.96,
+      "text": "Paginate API results."
+    },
+    {
+      "start": 16.96,
+      "end": 19.28,
+      "text": "Serve static files through a CDN."
+    },
+    {
+      "start": 19.28,
+      "end": 22.16,
+      "text": "Move slow tasks to a background job queue."
+    },
+    {
+      "start": 22.16,
+      "end": 24.08,
+      "text": "Fix N plus 1 queries."
+    },
+    {
+      "start": 24.08,
+      "end": 26.56,
+      "text": "Enable brought-in ZIP compression."
+    },
+    {
+      "start": 26.56,
+      "end": 29.36,
+      "text": "Cache frequently accessed data with Redis."
+    },
+    {
+      "start": 29.36,
+      "end": 31.44,
+      "text": "Remove unused dependencies."
+    },
+    {
+      "start": 31.44,
+      "end": 34.04,
+      "text": "Set timeouts for external API calls."
+    },
+    {
+      "start": 34.04,
+      "end": 36.88,
+      "text": "Stream AI responses token by token."
+    },
+    {
+      "start": 36.88,
+      "end": 39.64,
+      "text": "Update the UI before the server responds."
+    },
+    {
+      "start": 39.64,
+      "end": 42.0,
+      "text": "Lazy load images below the screen."
+    },
+    {
+      "start": 42.0,
+      "end": 44.52,
+      "text": "Run independent requests in parallel."
+    },
+    {
+      "start": 44.52,
+      "end": 47.08,
+      "text": "Add database indexes for common queries."
+    },
+    {
+      "start": 47.08,
+      "end": 50.04,
+      "text": "Trace slow backend requests with open telemetry."
+    },
+    {
+      "start": 50.04,
+      "end": 52.32,
+      "text": "Place servers close to the database."
+    },
+    {
+      "start": 52.32,
+      "end": 55.24,
+      "text": "Render pages on the server or at build time."
+    },
+    {
+      "start": 55.24,
+      "end": 57.88,
+      "text": "Load third-party scripts after the page."
+    },
+    {
+      "start": 57.88,
+      "end": 59.88,
+      "text": "Split JavaScript by page."
+    },
+    {
+      "start": 59.88,
+      "end": 61.88,
+      "text": "Virtualize long lists."
+    },
+    {
+      "start": 61.88,
+      "end": 64.04,
+      "text": "Select only the columns you need."
+    },
+    {
+      "start": 64.04,
+      "end": 65.96,
+      "text": "Use database connection pooling."
+    },
+    {
+      "start": 65.96,
+      "end": 68.36,
+      "text": "Prevent unnecessary re-renders."
+    },
+    {
+      "start": 68.36,
+      "end": 70.84,
+      "text": "Enable browser caching for static files."
+    },
+    {
+      "start": 70.84,
+      "end": 74.0,
+      "text": "Load balanced traffic across multiple app instances."
+    },
+    {
+      "start": 74.0,
+      "end": 76.64,
+      "text": "Self-host fonts and limit font weights."
+    },
+    {
+      "start": 76.64,
+      "end": 79.76,
+      "text": "Track real user speed with a performance monitoring tool."
+    },
+    {
+      "start": 79.76,
+      "end": 82.28,
+      "text": "Test on slow phones and networks."
+    },
+    {
+      "start": 82.28,
+      "end": 83.88,
+      "text": "Comment app and I'll send you"
+    },
+    {
+      "start": 83.88,
+      "end": 85.8,
+      "text": "the complete app performance toolkit."
+    }
+  ]
+}

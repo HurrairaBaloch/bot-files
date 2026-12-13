@@ -1,0 +1,27 @@
+{
+  "decision": "APPROVE",
+  "score": 88,
+  "reviewer": "tech expert",
+  "file": "/workspace/youtube/bytecodemedia_yt/longform/linux-file-system/video.mp4",
+  "sha256": "5f98e35c184e7fd5ff7f636483e906cb5df3b97ce7ec395bc13499699b5982d8",
+  "approved_at": "2026-11-02T21:45:00+05:00",
+  "slot": "YouTube long video, 2026-11-03 16:00 PKT (Studio picker GMT+0500)",
+  "verified": [
+    "sha matches the file",
+    "independent content-area hold scan (y150-1050, mpdecimate): no hold over 3s",
+    "ss -ltnp output shows apache2 on 0.0.0.0:80 with culprit chip",
+    "top caption hides words until spoken, accent glow kept",
+    "end card green band removed",
+    "accuracy notes from the topic review all in (usr-merge wording, /proc and /dev virtual, Ubuntu nginx log path plus journalctl)",
+    "metadata, chapters, sources, end screen plan OK"
+  ],
+  "notes": [
+    "Brief key-term glow on the active card/node is fine to keep, since it emphasises the spoken term.",
+    "Minor, optional: culprit chip and error.log node sit close to the right edge around 2:48."
+  ],
+  "post_actions": [
+    "End screens: 52Esovl-QW4, _VLi0aG-BO4, subscribe",
+    "After live: set #52 LiK1_YWZ4Fc Related video to this video",
+    "Playlist: new 'Linux & DevOps Basics'"
+  ]
+}

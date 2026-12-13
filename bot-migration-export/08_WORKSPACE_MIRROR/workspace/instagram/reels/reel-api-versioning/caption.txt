@@ -1,0 +1,16 @@
+API versioning — here's what it actually is.
+
+Shipping a breaking API change with no version breaks every client overnight.
+
+WHAT: Three common strategies to ship API changes safely.
+
+HOW:
+• URI path (/v1/users vs /v2/users) — clearest, cache-friendly, most common.
+• Custom header (Accept … version=2) — clean URLs, harder to debug/cache.
+• Query param (?version=2) — easy to try, easy to forget, weak for caching.
+
+Takeaway: Prefer URI path for public APIs; headers when you need stable URLs.
+
+Follow @bytecodemedia for more API deep-dives.
+
+#api #backend #systemdesign #techtips #softwareengineer

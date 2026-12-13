@@ -1,0 +1,34 @@
+{
+  "instagram": "active",
+  "facebook": "paused",
+  "updated": "2026-11-05 11:52 PKT",
+  "facebook_pause": {
+    "reason": "Oct 31 Linux re-post at 0.46x (< 0.5x health stop) and 2/2 window",
+    "paused_at": "2026-11-03",
+    "resume_earliest": "2026-11-08",
+    "resume_condition": "Linux re-post out of 7-day window AND last 3 new FB Reels >= FB median",
+    "set_by": "tech expert (Nov 4 verdict); confirmed still paused at 2026-11-05 48h review",
+    "last3_new_fb_48h": {
+      "2026-11-01_vpn": 73,
+      "2026-11-02_laptop": 15,
+      "2026-11-03_tech_jobs": 207,
+      "all_ge_median": false,
+      "median_ref": 43.5
+    }
+  },
+  "fb_top_candidate": {
+    "slug": "remotion-uuid-vs-autoincrement",
+    "sha": "3514602b3c1d2a7ce16b1b04397628107dfa2f9f477478a9de8d1753855b6f1d",
+    "note": "re-propose as an EXTRA post at a separate time (not 10:30) with fresh 48h+ numbers once FB resumes",
+    "ig_48h_views": 1314,
+    "ig_48h_vs_median": 10.1
+  },
+  "ig_top_candidate": {
+    "slug": "remotion-fastest-growing-tech-jobs",
+    "sha": "b02341f63c39483519b64422c98f280fb1ea5b9f05413f03a5c3d45ddfec326f",
+    "note": "FB\u2192IG extra candidate (4.76x FB median at 48h); native upload only, no FB watermark, fresh IG caption/cover text; does not replace daily new IG Reel",
+    "fb_48h_views": 207,
+    "fb_48h_vs_median": 4.76,
+    "fb_48h_hold_3s": 0.111
+  }
+}

@@ -1,0 +1,167 @@
+{
+ "theme": {
+  "bg": "#EEF3FF",
+  "bgGrid": "rgba(30,50,140,0.08)",
+  "card": "#FFFFFF",
+  "ink": "#111A3A",
+  "sub": "#4A5578",
+  "accent": "#4F46E5",
+  "accent2": "#0D9488",
+  "line": "#B3BCDB",
+  "bad": "#DC2626",
+  "shadow": "0 10px 30px rgba(17,26,58,0.10), 0 2px 6px rgba(17,26,58,0.06)"
+ },
+ "staticCam": true,
+ "hook": {
+  "big": [
+   ""
+  ],
+  "win": {
+   "title": "",
+   "lines": []
+  },
+  "out": -5,
+  "back": 9999,
+  "shake": 9999
+ },
+ "titles": [
+  [
+   0,
+   "",
+   ""
+  ]
+ ],
+ "cam": [
+  [
+   0,
+   450,
+   500,
+   1
+  ]
+ ],
+ "nodes": [],
+ "arrows": [],
+ "fitEnd": false,
+ "topCaptions": [
+  [
+   0,
+   "Does a *VPN* hide you?"
+  ],
+  [
+   "@Here is what",
+   "What a VPN *really* does"
+  ],
+  [
+   "@It wraps",
+   "An *encrypted tunnel* to one server"
+  ],
+  [
+   "@Your Wi-Fi",
+   "Who sees *what* now?"
+  ],
+  [
+   "@But it",
+   "What a VPN *can't* hide"
+  ],
+  [
+   "@So a VPN",
+   "Hides your *IP*, not you"
+  ]
+ ],
+ "blocks": [
+  {
+   "type": "strike",
+   "at": -0.6,
+   "off": "@Here is what-0.2",
+   "wrong": "Anonymous",
+   "right": "Hidden IP",
+   "icon": "EyeOff",
+   "swapAt": 2.2,
+   "note": "Ads still know it's you",
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "equation",
+   "at": "@Here is what",
+   "off": "@Your Wi-Fi-0.3",
+   "a": "Your traffic",
+   "b": "Encryption",
+   "result": "VPN tunnel",
+   "aIcon": "Smartphone",
+   "bIcon": "Lock",
+   "rIcon": "Shield",
+   "revealAt": 1.8,
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "table",
+   "at": "@Your Wi-Fi",
+   "off": "@But it-0.3",
+   "cols": [
+    "Who",
+    "Sees"
+   ],
+   "rows": [
+    [
+     "Wi-Fi / ISP",
+     "Scrambled data"
+    ],
+    [
+     "Websites",
+     "VPN server IP"
+    ],
+    [
+     "VPN company",
+     "Where it goes"
+    ]
+   ],
+   "key": 1,
+   "keyAt": 1.0,
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "rail",
+   "at": "@But it",
+   "off": "@So a VPN-0.3",
+   "step": 1.1,
+   "items": [
+    {
+     "title": "Your logins",
+     "sub": "you tell the site who you are",
+     "icon": "KeyRound"
+    },
+    {
+     "title": "Cookies",
+     "sub": "stored in your browser",
+     "icon": "Cookie"
+    },
+    {
+     "title": "Fingerprint",
+     "sub": "screen, fonts, settings",
+     "icon": "Fingerprint"
+    },
+    {
+     "title": "VPN company",
+     "sub": "sees where traffic goes",
+     "icon": "Building2"
+    }
+   ],
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "strike",
+   "at": "@So a VPN",
+   "off": 9999,
+   "wrong": "Hides you",
+   "right": "Hides your IP",
+   "icon": "UserX",
+   "swapAt": 1.4,
+   "top": 515,
+   "height": 950
+  }
+ ]
+}

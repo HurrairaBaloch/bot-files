@@ -1,0 +1,11 @@
+Your API returns four oh four when the request itself is broken.
+Why does that confuse every client calling it?
+Think of a mail carrier: smudged address, nobody home, or moved away for good.
+Four hundred: your request is broken. Resending won't help.
+Four oh four: nothing is there right now. It might come back.
+Four ten: it was here, now it is gone for good. Stop asking.
+Run it: bad ID, four hundred. Missing user, four oh four. Deleted, four ten.
+The fix: send the code that matches the cause, so clients know.
+Quick rule: broken, fix it. Missing, maybe later. Gone, stop asking.
+Send this to an API friend. One word: four ten or four oh four?
+What does your API send back for a broken request?

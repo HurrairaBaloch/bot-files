@@ -1,0 +1,37 @@
+REVIEW PACK reels/remotion-laptop-specs-coding (fb #29) style=remotion motion toolkit 1080x1920 60fps, engine pipeline/remotion/engine (Nov 1 rules: XF 0.2s, dynamic top caption, bottom key-glow captions)
+mp4: /workspace/instagram/reels/remotion-laptop-specs-coding/out/reel.mp4
+sha256: 257052ba49bafbc3be5427f07c08814169f2aa078012d64b6fc8b635a394aa96
+duration: 48.6s (incl. ~1.8s end card)  LUFS: -14.0 LUFS, TP -1.4/-1.5 (target -14, TP<=-1), music bed bcm_upbeat_loop_112bpm
+voice: Kokoro af_heart speed 0.85   whisper word-match: 0.961   font: Inter   camera: static   theme: hardware-copper
+gates: {"duration_35_55": {"pass": true, "info": "48.6s"}, "first_frame_check": {"pass": true, "info": "tech=['RAM', 'SSD', 'CPU'] broken_output=\"'Pricier = faster' myth struck out with MYTH stamp, swapped to 'Check 3 specs'; RAM \u00b7 SSD \u00b7 CPU\" lit=4.2% (manifest+pixels; no OCR on box)"}, "tech_spelling": {"pass": true, "info": "clean"}, "empty_frame_check": {"pass": true, "info": "samples=97 min_lit=3.96% empty_at=[]"}, "early_payoff_6s": {"pass": true, "info": "payoff 'Check 3 specs' at 3.0s"}, "spoken_hook_problem_first": {"pass": true, "info": "first spoken sentence='Your new coding laptop freezes.' words=5 title_only=False (title goes on the tile; speak the broken result first, <=10 words)"}, "safe_zone_4x5_icons": {"pass": true, "info": "max_outside_px=0 fail_frames=[] overlay=/workspace/instagram/reels/remotion-laptop-specs-coding/out/safe_zone_overlay.png"}, "end_card_logo_subscribe": {"pass": true, "info": "props.dur=46.74 video=48.60s end_card_grab=/workspace/instagram/reels/remotion-laptop-specs-coding/out/end_card.png (needs Remotion engine >=2026-10-30 safe build)"}, "caption_box_in_safe": {"pass": true, "info": "top caption min y=336 (>=285), bottom caption box max y=1596 (<=1635) incl glow/scale, grab=/workspace/instagram/reels/remotion-laptop-specs-coding/out/caption_box_grab.png"}}
+soft gates: {"soft_top_caption_4_7_words": {"pass": true, "info": "top captions word counts=[5, 4, 4, 4, 5, 6, 6]"}, "soft_no_camera_pan": {"pass": true, "info": "staticCam=True camera moves=0"}, "soft_arrow_flow_max_1": {"pass": true, "info": "arrows=0 flows(clustered by >3s gap)=0"}, "soft_patterns_2_4": {"pass": true, "info": "pattern kinds=['checklist', 'equation', 'strike', 'table'] + arrow_flow=False"}, "soft_theme_differs_prev3": {"pass": true, "info": "theme=hardware-copper differs from 3 Reels (dE>=20.0)"}, "soft_motions_2_3": {"pass": true, "info": "toolkit motions=['cores', 'race', 'ramfill']"}, "soft_motion_set_differs_prev": {"pass": true, "info": "motions=['cores', 'race', 'ramfill'] differ from no earlier toolkit Reel"}, "soft_dynamic_top_caption": {"pass": true, "info": "topCaptions=7 word_timings=102"}, "soft_max_hold_3s": {"pass": true, "info": "longest static stretch=2.25s from 6.25s"}}
+safe-zone grab: /workspace/instagram/reels/remotion-laptop-specs-coding/out/safe_zone_overlay.png
+end card grab: /workspace/instagram/reels/remotion-laptop-specs-coding/out/end_card.png
+contact sheet: /workspace/instagram/reels/remotion-laptop-specs-coding/out/contact_sheet.png   cover: /workspace/instagram/reels/remotion-laptop-specs-coding/out/cover.png
+YouTube link: https://youtu.be/58znTaYTDqE (oEmbed 200 on 2026-11-01 19:14 PKT: "CPU vs GPU vs TPU vs NPU: Finally Know What Each Chip Does", author ByteCode Media)
+Layout: REVISE 2026-11-01 (tech expert): 0:09-0:30 concept-literal motions replace shine/counters: RAMFILL (RAM stick fills as IDE/Browser/Build/Emulator/Docker open, 8 GB goes FULL/red then upgrades to 16 GB), RACE (SSD 0.9s vs HDD 4.5s load bars + '32 GB free for one tool'), CORES (4 core tiles light up, 64-bit quad-core); equation result is a big card with a 170px laptop icon that pulses (no hold >3s); top captions moved down to y>=336 inside safe box. Motions {ramfill, race, cores} differ from IG. Hook template B = STAMP (different from IG card): 'Coding laptop freezing?' ask line, bare 'Pricier = faster' struck with rotated MYTH stamp -> 'Check 3 specs' pill. Patterns: strike-stamp, checklist with counter (1/3 -> 3/3 SPECS: RAM, Storage (SSD), Processor), table (Type 1 8 GB web/Python, Type 2 16 GB apps/emulators; rows + 2-step highlight synced), equation (RAM + SSD + Cores = Type 1 or 2?). Motions: glowing counters 0->8 GB, 8->16 GB RAM, 0->32 GB SSD free; shine RAM / SSD / 4+ CORES. Motion set {counter, shine} differs from IG {counter, drawgraph, typing}.
+top captions: 0 Why does your *laptop freeze*? | @No. Three *3 specs* matter first | @RAM first RAM: *8 GB* minimum | @Storage next Storage: get an *SSD* | @For the CPU: *4+ cores*, 64 bit | @So here's Pick: *8 GB* or *16 GB* | @So remember RAM, SSD, cores. *1 or 2?*
+script: Your new coding laptop freezes. Was it the price? No. Three specs matter first: RAM, storage, and the processor. RAM first. Official tool pages list 8 GB as a minimum, and 16 GB for heavy work like phone emulators. Storage next. They recommend a solid state drive, and one tool alone wants 32 GB free. For the processor, they recommend a 64 bit chip with 4 or more cores. So here's the easy pick. Type 1, 8 GB, for web and Python basics. Type 2, 16 GB, for apps and emulators. So remember. RAM, SSD, cores. Are you Type 1 or 2?
+SOURCES (official docs only):
+- Android Studio install page, system requirements (Win/Mac/Linux): RAM min 8 GB Studio / 16 GB Studio & Emulator, recommended 32 GB; disk min 8 GB (16 GB with emulator), recommended solid state drive with 32 GB or more: https://developer.android.com/studio/install
+- Visual Studio 2022 system requirements: 64-bit (x64/ARM64), quad-core or better recommended; minimum 4 GB RAM, 16 GB recommended for typical professional solutions; SSD recommended: https://learn.microsoft.com/en-us/visualstudio/releases/2022/system-requirements
+- VS Code requirements (lightweight baseline: 1.6 GHz, 1 GB RAM) - used only to justify Type 1 (8 GB) as enough for web/Python basics: https://code.visualstudio.com/docs/supporting/requirements
+- No laptop brands, no prices. The Type 1 (8 GB) / Type 2 (16 GB) split is our editorial pick derived from the minimums above.
+
+CAPTION:
+Buying a laptop for coding? Check these 3 specs before anything else 💻
+
+RAM: official IDE requirement pages list 8 GB as a minimum and 16 GB for heavier work like phone emulators.
+Storage: they recommend a solid state drive (SSD) — one tool alone wants 32 GB free.
+CPU: a 64-bit chip, quad-core or better.
+
+Easy pick → Type 1: 8 GB for web & Python basics. Type 2: 16 GB for apps & emulators.
+
+📤 Send this to a friend who's buying their first coding laptop.
+💬 One word: Type 1 or 2?
+
+▶️ CPU vs GPU vs TPU vs NPU explained on YouTube: https://youtu.be/58znTaYTDqE
+
+#coding #programming #laptop #developer #tech
+
+APPROVE.json: not written (tech expert only). Not published.

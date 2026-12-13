@@ -1,0 +1,433 @@
+{
+ "title": "Fine-tuning vs RAG vs prompting: which one first",
+ "topic": "Fine-tuning vs RAG vs prompting: which one first",
+ "style": "infographic",
+ "platform": "facebook",
+ "slot": "2026-10-12 fb_10:30 (LATE)",
+ "palette": "ai",
+ "hook_spoken": "You fine-tune a model to teach it your company docs, and it can still get the facts wrong. What should you try first?",
+ "hook_options": [
+  "You fine-tune a model to teach it your company docs, and it can still get the facts wrong. What should you try first?",
+  "Your team spends weeks fine-tuning when a better prompt would have fixed it. How do you know which you need?",
+  "You need your chatbot to know last week's policies. Fine-tune, RAG, or just prompt?",
+  "You keep adding examples to your prompt and it stops helping. Is it time to fine-tune, or not?",
+  "Interview question for you: when would you choose RAG over fine-tuning?"
+ ],
+ "onscreen_hook": "FINE-TUNED Facts still wrong",
+ "search_phrase": "fine-tuning vs RAG",
+ "cover_title": "WRONG ORDER?",
+ "cover_kicker": "",
+ "cover": {
+  "nodes": [
+   {
+    "icon": "doc",
+    "col": "blue"
+   },
+   {
+    "icon": "gear",
+    "col": "amber"
+   },
+   {
+    "icon": "bot",
+    "col": "violet",
+    "fail": "down"
+   }
+  ],
+  "fix_icon": "search"
+ },
+ "caption": {
+  "line1": "Fine-tuning vs RAG vs prompting: which one to try first for your LLM app",
+  "cta": "Share this with the teammate who wants to fine-tune today.",
+  "hashtags": [
+   "#computerscience",
+   "#tech",
+   "#programming",
+   "#coder",
+   "#programmer"
+  ]
+ },
+ "alt_text": "Animated diagram: company docs are fine-tuned into a model that still states wrong facts and goes stale when docs change (red). The fix in green: improve the prompt first, then use RAG to fetch the right docs at question time, and fine-tune last for style or format.",
+ "loop_line": "So, before you fine-tune on those docs, try the first two steps.",
+ "sources": [
+  "OpenAI 'Optimizing LLM accuracy' guide: start with prompt engineering; RAG gives the model context/knowledge it lacks (in-context memory); fine-tuning teaches consistent behavior/format (learned memory) and is not the primary way to add new knowledge.",
+  "OpenAI fine-tuning guide: use fine-tuning for style, tone, format and reliability; prompt engineering first.",
+  "Concept Reel: no code shown."
+ ],
+ "scenes": [
+  {
+   "narration": "You fine-tune a model to teach it your company docs, and it can still get the facts wrong. What should you try first?",
+   "ig": {
+    "kind": "diagram",
+    "state": "bad",
+    "tag": "FINE-TUNED",
+    "head": "Facts still wrong",
+    "head_size": 64,
+    "nodes": [
+     {
+      "id": "d",
+      "icon": "doc",
+      "x": 200,
+      "y": 640,
+      "label": "Company docs",
+      "col": "blue"
+     },
+     {
+      "id": "g",
+      "icon": "gear",
+      "x": 540,
+      "y": 640,
+      "label": "Fine-tune",
+      "col": "amber",
+      "cue": "fine-tune"
+     },
+     {
+      "id": "b",
+      "icon": "bot",
+      "x": 880,
+      "y": 640,
+      "label": "Your bot",
+      "col": "violet",
+      "cue": "model"
+     },
+     {
+      "id": "u",
+      "icon": "user",
+      "x": 880,
+      "y": 1020,
+      "label": "Customer",
+      "col": "cyan",
+      "lab": "left",
+      "cue": "facts"
+     }
+    ],
+    "edges": [
+     {
+      "a": "d",
+      "b": "g",
+      "flow": 1,
+      "col": "blue",
+      "packet": "doc"
+     },
+     {
+      "a": "g",
+      "b": "b",
+      "flow": 1,
+      "col": "amber"
+     },
+     {
+      "a": "b",
+      "b": "u",
+      "flow": 0,
+      "col": "red",
+      "burst": "facts wrong"
+     }
+    ],
+    "events": [
+     {
+      "type": "chip",
+      "x": 540,
+      "y": 480,
+      "text": "train on your docs",
+      "col": "amber",
+      "cue": "company docs",
+      "mono": true
+     },
+     {
+      "type": "fail",
+      "node": "b",
+      "style": "down",
+      "cue": "facts wrong"
+     },
+     {
+      "type": "stamp",
+      "x": 560,
+      "y": 1230,
+      "text": "WRONG ANSWER",
+      "cue": "first"
+     }
+    ]
+   }
+  },
+  {
+   "narration": "The mistake: fine-tuning first, to add knowledge.",
+   "ig": {
+    "kind": "card",
+    "n": 1,
+    "of": 2,
+    "kicker": "THE WRONG WAY",
+    "head": "Fine-tune to add facts",
+    "sub": "costly, no sources, goes stale",
+    "icon": "warning",
+    "col": "red",
+    "grad": "fire"
+   }
+  },
+  {
+   "narration": "Fine-tuning changes how a model behaves, but it is a weak way to add facts. It can still make things up, and there is no source to check. When your docs change, you train again.",
+   "ig": {
+    "kind": "diagram",
+    "state": "bad",
+    "tag": "01 · THE WRONG WAY",
+    "head": "Weights can't cite sources",
+    "nodes": [
+     {
+      "id": "d1",
+      "icon": "doc",
+      "x": 200,
+      "y": 620,
+      "label": "Docs v1",
+      "col": "blue",
+      "cue": "Fine-tuning"
+     },
+     {
+      "id": "t",
+      "icon": "gear",
+      "x": 540,
+      "y": 620,
+      "label": "Train job",
+      "sub": "training cost",
+      "col": "amber",
+      "cue": "behaves"
+     },
+     {
+      "id": "m",
+      "icon": "bot",
+      "x": 880,
+      "y": 620,
+      "label": "Model",
+      "col": "violet",
+      "cue": "weak way"
+     },
+     {
+      "id": "d2",
+      "icon": "doc",
+      "x": 200,
+      "y": 1000,
+      "label": "Docs v2",
+      "sub": "changed",
+      "col": "cyan",
+      "lab": "right",
+      "cue": "docs change"
+     }
+    ],
+    "edges": [
+     {
+      "a": "d1",
+      "b": "t",
+      "flow": 1,
+      "col": "blue",
+      "packet": "doc"
+     },
+     {
+      "a": "t",
+      "b": "m",
+      "flow": 1,
+      "col": "amber"
+     },
+     {
+      "a": "d2",
+      "b": "t",
+      "flow": 0,
+      "col": "red",
+      "packet": "doc",
+      "cue": "train again",
+      "seq": [
+       [
+        "train again",
+        0.8,
+        "red"
+       ]
+      ],
+      "bend": 60
+     }
+    ],
+    "events": [
+     {
+      "type": "fail",
+      "node": "m",
+      "style": "down",
+      "cue": "make things up"
+     },
+     {
+      "type": "callout",
+      "node": "m",
+      "text": "no source to check",
+      "col": "red",
+      "cue": "no source"
+     },
+     {
+      "type": "stamp",
+      "x": 660,
+      "y": 1220,
+      "text": "STALE",
+      "cue": "train again"
+     }
+    ]
+   }
+  },
+  {
+   "narration": "The fix: climb one step at a time.",
+   "ig": {
+    "kind": "card",
+    "n": 2,
+    "of": 2,
+    "kicker": "THE FIX",
+    "head": "Prompt, then RAG, then tune",
+    "sub": "cheapest step first",
+    "icon": "search",
+    "col": "green",
+    "grad": "fresh"
+   }
+  },
+  {
+   "narration": "Start with the prompt: clear instructions and a few examples. Missing knowledge? Use RAG, and fetch the right docs when the question arrives. Fine-tune last, for consistent style or format.",
+   "ig": {
+    "kind": "diagram",
+    "state": "good",
+    "tag": "02 · THE FIX",
+    "head": "Knowledge at question time",
+    "nodes": [
+     {
+      "id": "p",
+      "icon": "edit",
+      "x": 200,
+      "y": 600,
+      "label": "1. Prompt",
+      "sub": "instructions",
+      "col": "cyan",
+      "cue": "prompt"
+     },
+     {
+      "id": "r",
+      "icon": "search",
+      "x": 540,
+      "y": 600,
+      "label": "2. RAG",
+      "sub": "fetch docs",
+      "col": "green",
+      "cue": "Use RAG"
+     },
+     {
+      "id": "f",
+      "icon": "gear",
+      "x": 880,
+      "y": 600,
+      "label": "3. Fine-tune",
+      "sub": "style + format",
+      "col": "amber",
+      "cue": "Fine-tune last"
+     },
+     {
+      "id": "db",
+      "icon": "db",
+      "x": 540,
+      "y": 980,
+      "label": "Your docs",
+      "sub": "update anytime",
+      "col": "blue",
+      "lab": "right",
+      "cue": "right docs"
+     }
+    ],
+    "edges": [
+     {
+      "a": "p",
+      "b": "r",
+      "flow": 1,
+      "col": "green"
+     },
+     {
+      "a": "db",
+      "b": "r",
+      "flow": 0,
+      "col": "green",
+      "packet": "doc",
+      "cue": "right docs",
+      "seq": [
+       [
+        "right docs",
+        0.8,
+        "green"
+       ],
+       [
+        "question arrives",
+        0.8,
+        "green"
+       ]
+      ]
+     },
+     {
+      "a": "r",
+      "b": "f",
+      "flow": 1,
+      "col": "green"
+     }
+    ],
+    "events": [
+     {
+      "type": "check",
+      "node": "p",
+      "cue": "few examples"
+     },
+     {
+      "type": "check",
+      "node": "r",
+      "cue": "question arrives"
+     },
+     {
+      "type": "check",
+      "node": "f",
+      "cue": "style or format"
+     }
+    ]
+   }
+  },
+  {
+   "narration": "Cheat sheet: prompt first, then retrieval for knowledge, then fine-tuning for behavior. So, before you fine-tune on those docs, try the first two steps.",
+   "ig": {
+    "kind": "recap",
+    "head": "Which one first?",
+    "sub": "cheapest fix that works",
+    "items": [
+     {
+      "n": 1,
+      "bad": "Fine-tune for facts",
+      "fix": "Better prompt first",
+      "icon": "edit",
+      "col": "cyan",
+      "cue": "prompt first"
+     },
+     {
+      "n": 2,
+      "bad": "Facts baked into weights",
+      "fix": "RAG for knowledge",
+      "icon": "search",
+      "col": "green",
+      "cue": "retrieval"
+     },
+     {
+      "n": 3,
+      "bad": "Retrain on every change",
+      "fix": "Update the docs",
+      "icon": "db",
+      "col": "blue",
+      "cue": "knowledge"
+     },
+     {
+      "n": 4,
+      "bad": "Prompt can't fix tone",
+      "fix": "Fine-tune for behavior",
+      "icon": "gear",
+      "col": "amber",
+      "cue": "behavior"
+     }
+    ],
+    "foot": {
+     "text": "prompt · RAG · fine-tune",
+     "col": "green",
+     "cue": "first two"
+    }
+   }
+  }
+ ]
+}

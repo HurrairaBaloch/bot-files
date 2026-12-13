@@ -1,0 +1,13 @@
+The power dies mid-write. Why is your data still there? ⚡
+
+Databases use a write-ahead log (WAL):
+• Every change is appended to the log first
+• The log is flushed to disk with fsync before the database says "committed"
+• After a crash, the database replays the log from the last checkpoint
+Table pages are updated later in the background, and checkpoints let old log files be recycled so the log doesn't grow forever.
+
+PostgreSQL keeps its WAL in pg_wal (16 MB segments by default), SQLite has WAL mode, and MySQL's InnoDB uses a redo log.
+
+Which database do you use? Comment below 👇 and follow for more.
+
+#writeaheadlog #database #postgresql #sqlite #mysql #systemdesign #softwareengineering #backend #programming #bytecodemedia

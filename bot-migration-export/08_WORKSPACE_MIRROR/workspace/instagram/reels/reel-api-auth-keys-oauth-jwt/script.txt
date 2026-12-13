@@ -1,0 +1,7 @@
+API key, OAuth, JWT — they are NOT the same thing.
+API authentication: keys versus OAuth versus JWT.
+You'll learn what each is for, and when to pick which.
+What: an API key is a shared secret in a header — simple for services, risky if leaked. OAuth is delegated login — user authorizes, your app gets a token, no password stored. JWT is a signed token after login — verify the signature, no database hit every time.
+How: keys for server-to-server. OAuth when users delegate. JWT for your own app sessions. Mistake: long-lived keys in mobile apps, or JWT as a forever password.
+Takeaway: keys for services, OAuth for delegated login, JWT for your own sessions.
+Follow Bytecodemedia for more backend and AI deep-dives.

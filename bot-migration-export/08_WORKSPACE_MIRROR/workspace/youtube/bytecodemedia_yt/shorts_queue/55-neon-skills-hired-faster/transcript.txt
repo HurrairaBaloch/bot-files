@@ -1,0 +1,9 @@
+100 applications, zero replies. Your project is localhost-only.
+Open that link on another laptop: failed to connect. Nothing loads.
+Hiring is a chef trial. They taste the dish, not your recipe list.
+One, Git: clean commits. Two, SQL: write a JOIN from memory.
+Three, one cloud, not three. Four, debugging: find the exact line.
+Five, tests that catch your bug. Six, ship it with a live link.
+The fix: deploy once, check the link, put it first on your resume.
+Git and SQL. One cloud. Debug, test, then ship.
+Verdict: one live project beats a hundred more applications.

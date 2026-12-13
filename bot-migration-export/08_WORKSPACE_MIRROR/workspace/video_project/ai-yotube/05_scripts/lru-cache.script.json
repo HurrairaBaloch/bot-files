@@ -1,0 +1,24 @@
+{
+  "id": "lru-cache",
+  "title": "How an LRU Cache Works",
+  "category": "DATA STRUCTURES",
+  "short": "LRU CACHE",
+  "theme": "orange",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "gap_s": 0.25,
+  "scenes": [
+    { "id": "hook", "text": "Your cache is *full*. Who gets *kicked out*?" },
+    { "id": "answer", "text": "The *least recently used* item. That's an *LRU cache*.", "speak": "The least recently used item. That's an L R U cache." },
+    { "id": "idea", "text": "The bet is simple. What you used *recently*, you'll probably use *again*. What you haven't touched can *go*." },
+    { "id": "read", "text": "Say it holds *three* items: A, B and C. You read *A*, so A jumps to the *front*." },
+    { "id": "evict", "text": "Now *D* arrives. The cache is full, so the item at the *back*, *B*, gets *evicted*." },
+    { "id": "map", "text": "To do that fast, you need *two* things. A *hash map* finds any item in *constant time*." },
+    { "id": "list", "text": "And a *doubly linked list* keeps the order. Move to the *front*, drop from the *back*, both *constant time*." },
+    { "id": "twist", "text": "But here's the *twist*. One big *scan* reads every row once and pushes your *hot* data out." },
+    { "id": "fix", "text": "So *MySQL's InnoDB* puts new pages in the *middle* of its list. A scan can't flush the *hot* pages.", "speak": "So My S Q L's InnoDB puts new pages in the middle of its list. A scan can't flush the hot pages." },
+    { "id": "real", "text": "*Redis* has an *allkeys-lru* policy, and Python ships *lru_cache* in functools.", "speak": "Redis has an all keys L R U policy, and Python ships L R U cache in funk tools." },
+    { "id": "recap", "text": "*Hash map* to find. *Linked list* for order. Use it, move it to the *front*. Full? Drop the *back*." },
+    { "id": "cta", "text": "What would you cache first? *Comment* below, and *follow* for more." }
+  ]
+}

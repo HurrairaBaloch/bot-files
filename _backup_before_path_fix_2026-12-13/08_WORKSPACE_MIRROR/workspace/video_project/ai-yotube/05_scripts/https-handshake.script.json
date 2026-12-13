@@ -1,0 +1,57 @@
+{
+  "id": "https-handshake",
+  "title": "How HTTPS Works",
+  "category": "WEB BASICS",
+  "short": "HTTPS",
+  "theme": "cyan",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "gap_s": 0.25,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "*HTTPS* hides your *password* from everyone on the *Wi-Fi*.",
+      "speak": "H T T P S hides your password from everyone on the Wi-Fi."
+    },
+    {
+      "id": "problem",
+      "text": "With plain *HTTP*, your data travels as *plain text*. Every router on the way can *read* it, or even *change* it.",
+      "speak": "With plain H T T P, your data travels as plain text. Every router on the way can read it, or even change it."
+    },
+    {
+      "id": "question",
+      "text": "So lock it with a *secret key*? But your browser and the server have *never met*. How do they agree on a key while everyone is *listening*?"
+    },
+    {
+      "id": "cert",
+      "text": "Step one. Your browser says *hello*. The server sends back its *certificate*. It's like an *ID card*, signed by someone your browser already *trusts*."
+    },
+    {
+      "id": "mix",
+      "text": "Step two is the clever *trick*. Think of paint. Each side mixes a *secret* color into a shared one, and sends only the *mix*. Then each side adds its secret again. Both get the *same* color. That's the *key*."
+    },
+    {
+      "id": "listener",
+      "text": "Anyone listening only sees the mixes, and you can't *unmix* paint. This trick is called *Diffie-Hellman*.",
+      "speak": "Anyone listening only sees the mixes, and you can't unmix paint. This trick is called Diffie Hellman."
+    },
+    {
+      "id": "catch",
+      "text": "But here's the *catch*. That math is *slow*. So HTTPS does it only *once*. After that, every message is locked with the key, using a fast lock called *AES*.",
+      "speak": "But here's the catch. That math is slow. So H T T P S does it only once. After that, every message is locked with the key, using a fast lock called A E S."
+    },
+    {
+      "id": "strong",
+      "text": "And a *128-bit* key has about *340 trillion trillion trillion* options. Guessing it would take longer than the *universe* has existed.",
+      "speak": "And a 128 bit key has about 340 trillion trillion trillion options. Guessing it would take longer than the universe has existed."
+    },
+    {
+      "id": "recap",
+      "text": "So, *check* the ID. *Mix* a shared key. *Lock* everything with it. That's the *padlock*."
+    },
+    {
+      "id": "cta",
+      "text": "Could you explain this in an *interview*? *Comment* below, and *follow* for more."
+    }
+  ]
+}

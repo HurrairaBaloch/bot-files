@@ -1,0 +1,23 @@
+{
+  "id": "token-bucket",
+  "title": "How a Token Bucket Works",
+  "category": "SYSTEM DESIGN",
+  "short": "TOKEN BUCKET",
+  "theme": "cyan",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "gap_s": 0.25,
+  "scenes": [
+    { "id": "hook", "text": "One user sent a *thousand* requests in a second. Your API is *down*. How do you stop *them*, not *everyone*?", "speak": "One user sent a thousand requests in a second. Your A P I is down. How do you stop them, not everyone?" },
+    { "id": "harsh", "text": "A hard cap is *harsh*. Twenty requests, then a *wall*. Even a burst of photos gets *blocked*." },
+    { "id": "idea", "text": "The fix is a *token bucket*. A bucket holds *tokens*. Each request spends *one*." },
+    { "id": "refill", "text": "Tokens *refill* at a steady rate, say *ten* per second. When the bucket is full, new tokens *spill*." },
+    { "id": "burst", "text": "That's the trick. A bucket of *twenty* lets a user *burst* twenty requests, then they wait for tokens to *return*." },
+    { "id": "empty", "text": "When the bucket is *empty*, the API says *slow down*. That's a *four two nine*, and the server *stays up*.", "speak": "When the bucket is empty, the A P I says slow down. That's a four two nine, and the server stays up." },
+    { "id": "twist", "text": "But here's the *twist*. One *global* bucket is not enough. A noisy user empties it, and *everyone* pays." },
+    { "id": "peruser", "text": "So you give *each* user their own bucket. One person hits the limit. The rest keep *going*." },
+    { "id": "real", "text": "*Amazon API Gateway*, *Envoy*, and Google's *Guava* library all use a token bucket.", "speak": "Amazon A P I Gateway, Envoy, and Google's Guava library all use a token bucket." },
+    { "id": "recap", "text": "Give each user a *bucket*. Spend a *token* per request. *Refill* at a rate. *Reject* when empty." },
+    { "id": "cta", "text": "Where would you put the limit? *Comment* below, and *follow* for more." }
+  ]
+}

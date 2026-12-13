@@ -1,0 +1,16 @@
+Prompt caching — how it saves money (tokens set ends).
+
+WHAT: providers cache the shared PREFIX of your prompt. Identical static bytes at the start = cache hit on later calls (cheaper / faster input). Dynamic user messages still go each turn.
+
+HOW:
+• Put static system prompt + tool schemas FIRST
+• Put dynamic user messages LAST
+• Keep that prefix byte-identical — reorder or mutate it = silent cache miss
+• Append-only remainder
+
+Takeaway: static prefix. Append-only remainder. That's the cache that cuts token cost.
+
+Follow @bytecodemedia for more backend and AI deep-dives.
+
+#llm #promptengineering #aiengineering #backend #softwareengineer
+@bytecodemedia

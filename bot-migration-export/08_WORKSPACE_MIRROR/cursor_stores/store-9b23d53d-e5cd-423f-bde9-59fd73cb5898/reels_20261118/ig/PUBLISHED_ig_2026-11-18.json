@@ -1,0 +1,17 @@
+{
+  "platform": "instagram",
+  "slot": "ig_10:00",
+  "date": "2026-11-18",
+  "video": "/workspace/video_project/out/ig_reel_2026-11-18.mp4",
+  "sha256": "ae722e7e42ebfe2ea13774b0b60ae8b27d0ca0820dea9a7492fb9abe017cc000",
+  "topic": "snowflake-ids (English voice)",
+  "url": "https://www.instagram.com/bytecodemedia/reel/Df3tF85t3uJ/",
+  "cover": "/workspace/video_project/out/ig_reel_2026-11-18_cover.png",
+  "caption": "/workspace/video_project/out/ig_reel_2026-11-18_caption.txt",
+  "caption_verified": true,
+  "fb_share": false,
+  "crop": "9:16",
+  "published_at": "2026-11-18 10:00 PKT",
+  "score": 86,
+  "store": "/cursor/stores/store-9b23d53d-e5cd-423f-bde9-59fd73cb5898/reels_20261118/ig/"
+}

@@ -1,0 +1,14 @@
+# Upload plan (NOT uploaded; awaiting tech expert APPROVE)
+- Slot: Mon Nov 9 2026 18:00 PKT (Studio picker set to GMT+0500; read the zone label first)
+- Title: How SSH Really Logs You In (No Password on the Wire)
+- Description: description.txt (no IG/FB line, subscribe link only, no angle brackets); Tags: tags.txt (15); Thumbnail: thumb.png
+- Playlist: Linux & DevOps Basics (no security playlist exists in playlists.md; jYN2qNkGYO0 and Ye9S5SGgK88 live there)
+- Category Education; language English; captions EN (captions.srt)
+- Not made for kids; Altered content: No
+- End screen: end_screen.txt (5:20 to end, j757KujtgXM + jYN2qNkGYO0 + Subscribe)
+- Pinned comment: pinned_comment.txt (post after it goes public)
+- Gate: upload only when APPROVE.json sha256 == video.sha256
+- Related-video switch after live (log old values in docs/upload_log.md):
+  - #72 SSH Short (Nov 9 11:00; not built or uploaded yet at build time). If it is uploaded before this long is public, set its Related to j757KujtgXM first, then switch to this video after 18:00.
+  - Optional: #61 zvW9ymy_h04 (VPN), currently EQ4_VQ7Ktyc. Switch only if tech expert agrees.
+  - Optional: #67 QwjzLk8taHo (password already leaked), currently j757KujtgXM. Judgement call for tech expert.

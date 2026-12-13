@@ -1,0 +1,43 @@
+1
+00:00:00,000 --> 00:00:03,080
+A red X just stopped your code from going live.
+
+2
+00:00:03,080 --> 00:00:07,530
+You pushed one commit. A robot ran the tests. One failed.
+
+3
+00:00:07,530 --> 00:00:12,420
+That robot is CI: every change gets tested automatically.
+
+4
+00:00:12,420 --> 00:00:16,910
+Think of a bakery belt. Every cake is tasted before the shelf.
+
+5
+00:00:16,910 --> 00:00:21,160
+One: you push. Two: a fresh machine builds your code.
+
+6
+00:00:21,160 --> 00:00:25,290
+Three: tests run. One failure stops the line right here.
+
+7
+00:00:25,290 --> 00:00:29,930
+Four: deploy. Only green code ships. That part is CD.
+
+8
+00:00:29,930 --> 00:00:35,030
+The robot is one file. GitHub Actions runs it on every push.
+
+9
+00:00:35,030 --> 00:00:38,800
+Fix the bug, push again. All green, and it ships.
+
+10
+00:00:38,800 --> 00:00:43,240
+Push, test, ship. Red stops the line. Green goes live.
+
+11
+00:00:43,240 --> 00:00:47,110
+Does your project have CI yet? Comment yes or no.

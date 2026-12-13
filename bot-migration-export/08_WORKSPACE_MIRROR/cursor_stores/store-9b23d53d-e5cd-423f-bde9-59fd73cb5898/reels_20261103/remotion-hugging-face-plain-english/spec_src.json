@@ -1,0 +1,207 @@
+{
+ "themeId": "ai-purple",
+ "date": "2026-11-03",
+ "staticCam": true,
+ "hook": {
+  "big": [
+   ""
+  ],
+  "win": {
+   "title": "",
+   "lines": []
+  },
+  "out": -5,
+  "back": 9999,
+  "shake": 9999
+ },
+ "titles": [
+  [
+   0,
+   "",
+   ""
+  ]
+ ],
+ "cam": [
+  [
+   0,
+   450,
+   500,
+   1
+  ]
+ ],
+ "nodes": [],
+ "arrows": [],
+ "fitEnd": false,
+ "topCaptions": [
+  [
+   0,
+   "Train your own *AI model*?"
+  ],
+  [
+   "@No. You",
+   "Grab one from *Hugging Face*"
+  ],
+  [
+   "@The Hub",
+   "Hub: *models*, *datasets*, *Spaces*"
+  ],
+  [
+   "@Today it",
+   "*3.2 million+* models listed"
+  ],
+  [
+   "@Before you",
+   "Read the *model card* first"
+  ],
+  [
+   "@Then three",
+   "*3 steps* in Python"
+  ],
+  [
+   "@So remember",
+   "Hub, card, *pipeline*. Which first?"
+  ]
+ ],
+ "blocks": [
+  {
+   "type": "strike",
+   "tpl": "card",
+   "at": -0.6,
+   "wrong": "Train it from scratch",
+   "right": "Grab it from the Hub",
+   "icon": "BrainCircuit",
+   "swapAt": "@No. You",
+   "note": "huggingface.co",
+   "top": 515,
+   "height": 950,
+   "lineAt": 0.2,
+   "noteAt": "@scratch?"
+  },
+  {
+   "type": "checklist",
+   "at": "@Before you",
+   "step": 1.2,
+   "items": [
+    "What it does",
+    "Training data",
+    "License"
+   ],
+   "counterLabel": "MODEL CARD",
+   "top": 515,
+   "height": 950,
+   "start": 2.9
+  },
+  {
+   "type": "rail",
+   "at": "@So remember",
+   "step": 1.3,
+   "items": [
+    {
+     "title": "Hub",
+     "sub": "find a model",
+     "icon": "Library"
+    },
+    {
+     "title": "Model card",
+     "sub": "check it",
+     "icon": "FileCheck"
+    },
+    {
+     "title": "pipeline()",
+     "sub": "run it",
+     "icon": "Terminal"
+    }
+   ],
+   "top": 515,
+   "height": 950,
+   "big": true
+  }
+ ],
+ "motions": [
+  {
+   "type": "shelf",
+   "at": "@the GitHub",
+   "step": 0.3,
+   "cols": [
+    {
+     "name": "Models",
+     "items": [
+      "Llama",
+      "BERT",
+      "Whisper"
+     ],
+     "at": 0.1,
+     "hi": 4.85
+    },
+    {
+     "name": "Datasets",
+     "items": [
+      "IMDB",
+      "SQuAD",
+      "Wiki"
+     ],
+     "at": 0.8,
+     "hi": 5.29
+    },
+    {
+     "name": "Spaces",
+     "items": [
+      "Chat",
+      "Image",
+      "Voice"
+     ],
+     "at": 1.5,
+     "hi": 6.49
+    }
+   ],
+   "label": "live demo apps",
+   "labelAt": "@live demo",
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "counter",
+   "at": "@Today it",
+   "value": 3206533,
+   "from": 2800000,
+   "dur": 1.6,
+   "label": "models on the Hub",
+   "sub": "huggingface.co",
+   "top": 515,
+   "height": 950,
+   "card": true,
+   "subAt": 1.0,
+   "sub2": "read 2 Nov 2026",
+   "sub2At": 1.8
+  },
+  {
+   "type": "typing",
+   "at": "@Then three",
+   "title": "app.py",
+   "startAt": 0.3,
+   "cps": 44,
+   "cmds": [
+    "from transformers import (",
+    "    pipeline)",
+    "clf = pipeline(",
+    "  \"sentiment-analysis\",",
+    "  model=\"distilbert/\"",
+    "  \"distilbert-base-uncased-\"",
+    "  \"finetuned-sst-2-english\")",
+    "clf(\"I love this!\")"
+   ],
+   "hl": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "out": [
+    "label: POSITIVE"
+   ],
+   "top": 515,
+   "height": 950
+  }
+ ]
+}

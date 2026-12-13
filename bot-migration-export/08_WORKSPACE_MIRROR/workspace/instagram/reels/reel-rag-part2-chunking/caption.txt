@@ -1,0 +1,16 @@
+RAG chunking — here's what it actually is.
+
+Part 1 was what RAG is. Part 2: chunking — where most RAG apps fail.
+
+WHAT: After you load docs for RAG, you split source text into chunks before embedding. Chunk size, overlap, and boundaries decide what the model can find.
+
+HOW:
+• Fixed-size — simple, but can cut mid-sentence.
+• Overlap — carry context across chunk boundaries.
+• Semantic / structure-aware — split by heading or paragraph for better retrieval.
+
+Takeaway: chunk size + overlap + boundaries matter more than picking a fancier model.
+
+Follow @bytecodemedia for more backend and AI deep-dives.
+
+#rag #llm #backend #techtips #softwareengineer

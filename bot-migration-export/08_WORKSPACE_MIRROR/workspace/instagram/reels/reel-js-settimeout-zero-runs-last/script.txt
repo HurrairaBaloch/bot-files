@@ -1,0 +1,9 @@
+You think setTimeout zero runs first? It runs last.
+Most people say the timer. Do you know? It prints A, D, C, and B comes last.
+Think of one cashier. Promises get the express lane. Timers join the back of the line, even at zero.
+JavaScript runs one task at a time. It finishes the current code first: A, then D.
+Next it empties the promise queue: C. Only then does the timer run: B.
+The fix: zero means at least zero, not first. Need it sooner? Use queue Microtask.
+Timers wait their turn. Promises cut ahead, right after the current code.
+Save this before your next JavaScript interview. Quick test: what prints last, B or C?
+Still think zero means first?

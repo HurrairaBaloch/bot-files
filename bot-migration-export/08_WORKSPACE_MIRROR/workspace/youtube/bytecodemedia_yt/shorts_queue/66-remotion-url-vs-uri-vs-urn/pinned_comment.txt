@@ -1,0 +1,1 @@
+Every URL is a URI, but not every URI is a URL (RFC 3986). A URN only names a thing, like an ISBN. Which word do you use in your docs: URL or URI? Comment one word. What happens when you type a URL: https://youtu.be/EQ4_VQ7Ktyc

@@ -1,0 +1,13 @@
+Is 99.9% uptime good enough? ⏱️
+
+Your error budget is the downtime your SLO allows:
+• 99.9% = 43 minutes down a month
+• 99.99% = about 4 minutes, 99.999% = 26 seconds
+• 3 dependencies at 99.9% each = about 99.7%, or 130 minutes
+Spend the budget on shipping. When it hits zero, freeze releases except urgent fixes.
+
+Google's SRE book calls 100% the wrong reliability target for basically everything.
+
+How many nines does your app need? Comment below 👇
+
+#errorbudget #sre #sitereliability #devops #slo #systemdesign #softwareengineering #backend #programming #bytecodemedia

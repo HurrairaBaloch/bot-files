@@ -1,0 +1,16 @@
+5 coding rules senior developers never break: your code works, but nobody can change it. More comments won't fix that. These rules will.
+1. DRY (don't repeat yourself): the same tax math in three places means three bugs. Write it once.
+2. KISS (keep it simple): a plain if beats a clever one-liner nobody can read.
+3. YAGNI (you aren't gonna need it): don't build a plugin system nobody asked for.
+4. One job per function: split the one that saves, emails and logs.
+5. Fail fast: check bad input at the door, not three calls later.
+Follow these five, and your code is easy to change again.
+
+Watch next: How to Use AI as a Developer: 7 Senior Dev Rules: https://youtu.be/t_uXaF6orNk
+
+Follow: Instagram https://www.instagram.com/bytecodemedia/ | Facebook https://www.facebook.com/profile.php?id=61594163806336
+Subscribe: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+#shorts #coding #programming #developer #softwareengineer #tech
+
+Which rule do you break most? Comment one word.

@@ -1,0 +1,4 @@
+90 | URL vs URI vs URN: Most Devs Get This Wrong | search phrase first, curiosity from the spoken hook "Most devs think they are rivals"
+87 | Is Every URL a URI? The Difference Explained | question form, payoff line of the video, flatter
+84 | URL or URI? Stop Calling Them Rivals | mirrors the struck-out card, but no URN keyword
+79 | URL, URI and URN Explained (RFC 3986) | pure search phrase, no hook

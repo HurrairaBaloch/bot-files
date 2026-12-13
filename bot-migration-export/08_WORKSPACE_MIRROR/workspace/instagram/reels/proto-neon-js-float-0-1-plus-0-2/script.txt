@@ -1,0 +1,6 @@
+In JavaScript, zero point one plus zero point two is not equal to zero point three.
+Run it, and you get zero point three, then fifteen zeros, then a four. So the check returns false.
+Think of one third in decimal. You write zero point three three three, but you never land on it exactly.
+Computers store numbers in binary. Zero point one has no exact binary form, so it gets rounded. Add two rounded numbers, and the tiny errors add up.
+So don't compare decimals with triple equals. Check that the difference is smaller than Number dot EPSILON, or count money in whole cents.
+Recap. Binary can't store zero point one exactly. Small errors add up. Compare with a tolerance.

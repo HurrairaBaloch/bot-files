@@ -1,0 +1,11 @@
+What happens when you type a URL in a browser? Most interview answers name about five stops — this Short shows why that is too thin, and points to the full 9-stop breakdown.
+
+DNS lookup, TCP handshake, TLS (the S in https), the HTTP request, then the browser draws the page. The other four stops interviewers want are in the full video (Related video).
+
+Follow ByteCode Media:
+Instagram: https://www.instagram.com/bytecodemedia/
+Facebook: https://www.facebook.com/profile.php?id=61594163806336
+
+#shorts #coding #programming #developer #softwareengineer #tech
+
+One word: DNS, TCP, TLS or render?

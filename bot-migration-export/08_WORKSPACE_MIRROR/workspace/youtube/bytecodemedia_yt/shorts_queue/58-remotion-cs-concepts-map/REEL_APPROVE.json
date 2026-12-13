@@ -1,0 +1,12 @@
+{
+  "verdict": "APPROVE",
+  "score": 86,
+  "sha256": "1924074aeee9335f1af2ead4c68d47e61364e3ab00b222f544e7a8cabe56bd1c",
+  "file": "reel.mp4",
+  "slot": "IG 10:00 Oct 31",
+  "reviewer": "tech expert",
+  "reviewed_at": "2026-10-30T18:27:00+05:00",
+  "notes": "Fixed camera, full grid in frame, no dead frames, safe zone and end card OK. Grid 0.956x accepted (width-limited).",
+  "decision": "APPROVE",
+  "date": "2026-10-30"
+}

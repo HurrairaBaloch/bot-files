@@ -1,0 +1,8 @@
+[
+ {"id":"hook","text":"In Python, round of two point five gives you two. Not three. And it is not a bug."},
+ {"id":"analogy","text":"Think of a tie in a race. If the tie always goes to the same runner, that is unfair. Python breaks ties fairly."},
+ {"id":"rule","text":"When a number sits exactly halfway, Python rounds to the nearest even number. Two point five goes to two. Three point five goes to four."},
+ {"id":"why","text":"This is called banker's rounding. Over many numbers, the ups and downs cancel out, so your totals don't drift."},
+ {"id":"fix","text":"Need classic rounding? Use the decimal module with ROUND HALF UP, and two point five becomes three."},
+ {"id":"recap","text":"Remember: ties go to even, it keeps sums fair, and use decimal when you need half up."}
+]

@@ -1,0 +1,23 @@
+{
+  "id": "one-percent-better",
+  "title": "The 1% Better Rule",
+  "category": "LIFE",
+  "short": "1% BETTER",
+  "theme": "lime",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "gap_s": 0.25,
+  "scenes": [
+    { "id": "hook", "text": "Get *one percent* better every day." },
+    { "id": "answer", "text": "In a year, you're *thirty-seven times* better. That's *compounding*.", "speak": "In a year, you're thirty-seven times better. That's compounding." },
+    { "id": "idea", "text": "Most people wait for *motivation*. It fades. *Tiny* daily work does not." },
+    { "id": "math", "text": "Each day multiplies the last by *one point zero one*. Do that for a *year*." },
+    { "id": "curve", "text": "Day *one* looks flat. By day *one hundred*, the curve goes *steep*." },
+    { "id": "year", "text": "Keep going all the way to day *three hundred sixty-five*, and that line hits *thirty-seven times* the start.", "speak": "Keep going all the way to day three hundred sixty-five, and that line hits thirty-seven times the start." },
+    { "id": "down", "text": "The flip side is just as real. One percent *worse* each day lands you near *zero*." },
+    { "id": "twist", "text": "Here's the *twist*. Miss *one* day? Fine. Miss *two*, and stopping becomes the *habit*." },
+    { "id": "do", "text": "Don't chase a *perfect* day. Protect the *streak*. Show up *small*." },
+    { "id": "recap", "text": "*One percent* daily. *Compound* it. Never skip *twice*." },
+    { "id": "cta", "text": "What's your one percent today? *Comment* below, and *follow* for more." }
+  ]
+}

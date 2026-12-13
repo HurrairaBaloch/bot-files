@@ -1,0 +1,30 @@
+{
+  "duration": 44,
+  "fps": 30,
+  "walkEnd": 7.2,
+  "kneelStart": 10.4,
+  "dropsStart": 13.0,
+  "cycle": 2.6,
+  "flicks": [14.7, 17.3, 19.9, 22.5, 25.1],
+  "seamLag": 0.35,
+  "seamDur": 0.9,
+  "standUp": 27.4,
+  "walk2Start": 28.2,
+  "walk2End": 31.2,
+  "ctaStart": 39.8,
+  "bubble": { "s": 8.2, "e": 10.4, "text": "IT'S RUINED." },
+  "seamLabels": ["FAILED.", "QUIT.", "LOST.", "DOUBTED.", "AGAIN."],
+  "captions": [
+    { "s": 2.4, "e": 5.4, "text": "CRACKED FIVE TIMES. NOW WHAT?", "gold": ["CRACKED"] },
+    { "s": 5.6, "e": 8.0, "text": "SOME SAY: THROW IT OUT.", "gold": ["THROW"] },
+    { "s": 10.6, "e": 12.8, "text": "OR MEND IT IN GOLD.", "gold": ["GOLD"] },
+    { "s": 15.05, "e": 16.95, "text": "SEAM 1 — FAILED.", "gold": ["SEAM", "1"] },
+    { "s": 17.65, "e": 19.55, "text": "SEAM 2 — QUIT.", "gold": ["SEAM", "2"] },
+    { "s": 20.25, "e": 22.15, "text": "SEAM 3 — LOST.", "gold": ["SEAM", "3"] },
+    { "s": 22.85, "e": 24.75, "text": "SEAM 4 — DOUBTED.", "gold": ["SEAM", "4"] },
+    { "s": 25.45, "e": 27.35, "text": "SEAM 5 — AGAIN.", "gold": ["SEAM", "5"] },
+    { "s": 27.7, "e": 31.0, "text": "STRONGER WHERE IT BROKE.", "gold": ["STRONGER"] },
+    { "s": 31.2, "e": 35.0, "text": "DON'T HIDE THE CRACKS.", "gold": ["CRACKS"] },
+    { "s": 35.2, "e": 39.6, "text": "BROKEN THINGS CAN SHINE.", "gold": ["SHINE"] }
+  ]
+}

@@ -1,0 +1,60 @@
+1
+00:00:00,150 --> 00:00:01,510
+You need an AI model.
+
+2
+00:00:01,970 --> 00:00:03,030
+Do you train one from scratch?
+
+3
+00:00:03,760 --> 00:00:06,740
+No. You grab one from Hugging Face, the GitHub
+
+4
+00:00:06,740 --> 00:00:07,860
+of AI models.
+
+5
+00:00:08,550 --> 00:00:10,030
+The Hub has three shelves.
+
+6
+00:00:11,230 --> 00:00:14,130
+Models, datasets to train them, and Spaces, which are
+
+7
+00:00:14,130 --> 00:00:15,270
+live demo apps.
+
+8
+00:00:15,880 --> 00:00:18,560
+Today it lists over 3.2 million models.
+
+9
+00:00:19,260 --> 00:00:22,340
+Before you grab one, read its model card: what
+
+10
+00:00:22,340 --> 00:00:25,020
+it does, what data trained it, and its license.
+
+11
+00:00:25,790 --> 00:00:27,230
+Then three steps in Python.
+
+12
+00:00:27,230 --> 00:00:30,710
+Import pipeline, pick a task, and pass your text.
+
+13
+00:00:30,710 --> 00:00:33,250
+It answers: positive.
+
+14
+00:00:33,500 --> 00:00:36,220
+So remember. Hub, card, pipeline.
+
+15
+00:00:36,680 --> 00:00:37,940
+Which model will you try first?
+

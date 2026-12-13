@@ -1,0 +1,56 @@
+REVIEW PACK reels/remotion-hugging-face-plain-english (ig #12) for 2026-11-03, remotion motion toolkit 1080x1920 60fps
+mp4: /workspace/instagram/reels/remotion-hugging-face-plain-english/out/reel.mp4
+sha256: 4248c71a7ffa758c7b1487761b60eb948023b6f8b1d6981d837b671761824844
+duration: 41.1s (incl. end card with logo + SUBSCRIBE + bell)  LUFS: -14.02 LUFS, TP -1.49 (target -14), music bed bcm_upbeat_loop_112bpm
+voice: Kokoro af_heart speed 0.85   font: Inter   camera: static   theme: ai-purple
+hook template: A = CARD (struck "Train it from scratch" -> "Grab it from the Hub"; note "huggingface.co" fades in at "scratch?" to break the frame-0 hold)
+motions: SHELF (3 Hub shelves fill: Models Llama/BERT/Whisper, Datasets IMDB/SQuAD/Wiki, Spaces Chat/Image/Voice), glowing COUNTER 0 -> 3,206,533 models (sub "huggingface.co, 2 Nov 2026"), TYPING app.py (transformers pipeline, output strip "label: POSITIVE"). Patterns: strike-card, checklist (MODEL CARD 3/3), rail (Hub / Model card / pipeline()).
+hard gates: ALL PASS {"duration_35_55": {"pass": true, "info": "41.1s"}, "first_frame_check": {"pass": true, "info": "tech=['AI'] broken_output=\"'Train it from scratch' card struck out (red line + X) at frame 0, swapped to 'Grab it from the Hub'; huggingface.co\" lit=18.5% (manifest+pixels; no OCR on box)"}, "tech_spelling": {"pass": true, "info": "clean"}, "empty_frame_check": {"pass": true, "info": "samples=82 min_lit=4.92% empty_at=[]"}, "early_payoff_6s": {"pass": true, "info": "payoff 'Grab it from the Hub' at 3.8s"}, "spoken_hook_problem_first": {"pass": true, "info": "first spoken sentence='You need an AI model.' words=5 title_only=False (title goes on the tile; speak the broken result first, <=10 words)"}, "safe_zone_4x5_icons": {"pass": true, "info": "max_outside_px=0 fail_frames=[] overlay=/workspace/instagram/reels/remotion-hugging-face-plain-english/out/safe_zone_overlay.png"}, "end_card_logo_subscribe": {"pass": true, "info": "props.dur=39.27 video=41.10s end_card_grab=/workspace/instagram/reels/remotion-hugging-face-plain-english/out/end_card.png (needs Remotion engine >=2026-10-30 safe build)"}, "caption_box_in_safe": {"pass": true, "info": "top caption min y=335 (>=285), bottom caption box max y=1596 (<=1635) incl glow/scale, grab=/workspace/instagram/reels/remotion-hugging-face-plain-english/out/caption_box_grab.png"}}
+soft gates: ALL PASS {"soft_top_caption_4_7_words": {"pass": true, "info": "top captions word counts=[5, 5, 4, 4, 5, 4, 5]"}, "soft_no_camera_pan": {"pass": true, "info": "staticCam=True camera moves=0"}, "soft_arrow_flow_max_1": {"pass": true, "info": "arrows=0 flows(clustered by >3s gap)=0"}, "soft_patterns_2_4": {"pass": true, "info": "pattern kinds=['checklist', 'rail', 'strike'] + arrow_flow=False"}, "soft_theme_differs_prev3": {"pass": true, "info": "theme=ai-purple differs from 3 Reels (dE>=20.0)"}, "soft_motions_2_3": {"pass": true, "info": "toolkit motions=['counter', 'shelf', 'typing']"}, "soft_motion_set_differs_prev": {"pass": true, "info": "motions=['counter', 'shelf', 'typing'] differ from ['reels/remotion-uuid-vs-autoincrement']"}, "soft_dynamic_top_caption": {"pass": true, "info": "topCaptions=7 word_timings=93"}, "soft_max_hold_3s": {"pass": true, "info": "longest static stretch=2.50s from 0.00s"}}
+safe-zone grab: /workspace/instagram/reels/remotion-hugging-face-plain-english/out/safe_zone_overlay.png
+end card grab: /workspace/instagram/reels/remotion-hugging-face-plain-english/out/end_card.png
+caption-box grab: /workspace/instagram/reels/remotion-hugging-face-plain-english/out/caption_box_grab.png
+contact sheet: /workspace/instagram/reels/remotion-hugging-face-plain-english/out/contact_sheet.png   cover: /workspace/instagram/reels/remotion-hugging-face-plain-english/out/cover.png
+YouTube link: https://www.youtube.com/watch?v=52Esovl-QW4 (oEmbed 200 checked 2026-11-02 PKT, author ByteCode Media)
+top captions: 0 Train your own *AI model*? | @No. You Grab one from *Hugging Face* | @The Hub Hub: *models*, *datasets*, *Spaces* | @Today it *3.2 million+* models listed | @Before you Read the *model card* first | @Then three *3 steps* in Python | @So remember Hub, card, *pipeline*. Which first?
+script: You need an AI model. Do you train one from scratch? No. You grab one from Hugging Face, the GitHub of AI models. The Hub has three shelves. Models, datasets to train them, and Spaces, which are live demo apps. Today it lists over 3.2 million models. Before you grab one, read its model card: what it does, what data trained it, and its license. Then three steps in Python. Import pipeline, pick a task, and pass your text. It answers: positive. So remember. Hub, card, pipeline. Which model will you try first?
+SOURCES:
+- Hugging Face model count 3,206,533, read from the https://huggingface.co/models header on 2026-11-02 at 18:15 PKT (on screen as "3,206,533 ... huggingface.co, 2 Nov 2026"; voice and caption say "over 3.2 million").
+- Code checked against the current transformers release (5.22.1 on PyPI, 2 Nov 2026): pipeline("sentiment-analysis") is a supported alias of text-classification in transformers/pipelines/__init__.py; it returns label POSITIVE for "I love this!" with the default model. https://huggingface.co/docs/transformers/main_classes/pipelines
+- Model cards: https://huggingface.co/docs/hub/model-cards  Spaces: https://huggingface.co/docs/hub/spaces-overview
+- Code on screen (rev 2): 8 lines at 50px, no backslash, model= on its own line; still 3 steps (import, pick task+model, pass text) as the voice says.
+
+CAPTION:
+Need an AI model? Don't train one from scratch. Grab one from Hugging Face 🤗
+
+Hub = models + datasets + Spaces (live demo apps). Today it lists 3.2 million+ models (huggingface.co, read 2 Nov 2026).
+Before you use one, read its model card: what it does, what data trained it, and its license.
+Then 3 steps in Python with transformers: import pipeline, pick a task, pass your text.
+
+📤 Send this to a friend who's starting with AI.
+💬 One word: which model will you try first?
+
+#ai #machinelearning #python #coding #tech
+
+Full deep dive on YouTube: https://www.youtube.com/watch?v=52Esovl-QW4
+
+APPROVE.json: not written (tech expert only). Not published.
+
+REVISION 2 (tech expert REVISE ~85, 2026-11-02 PKT):
+- 0:16-0:18 counter: full-width 884px card; "models on the Hub" / "huggingface.co" on its own line / "read 2 Nov 2026" pill; lines fade in whole (no half-typed "huggingf").
+- 0:00-0:03 hook: red scribble removed; icon now sits in a clean rounded vector badge, the strike line runs straight across the text only.
+- 0:06-0:07 shelf: all three shelves with dashed empty slots visible from the first frame; Models, Datasets, Spaces fill by 0:09; each column header pops and glows when the voice names it (0:11.2 / 0:11.7 / 0:12.9).
+- 0:34-0:38 summary rail: scaled 1.4x (130px badges, 70px titles), spans the full card width.
+- Code: no backslash. Valid multi-line call with model= on its own line (implicit string concatenation inside the call), JetBrains Mono 50px (>=48):
+    from transformers import (
+        pipeline)
+    clf = pipeline(
+      "sentiment-analysis",
+      model="distilbert/"
+      "distilbert-base-uncased-"
+      "finetuned-sst-2-english")
+    clf("I love this!")
+  Executed on the box with transformers 5.2.0: [{'label': 'POSITIVE', 'score': 0.99988}]. The concatenated id equals distilbert/distilbert-base-uncased-finetuned-sst-2-english (HF API: text-classification, DistilBertForSequenceClassification).
+
+REVISION 3 (tech expert rev2 note, 2026-11-02 PKT):
+- 0:17-0:18 date pill: the pill now auto-sizes to its text (inline-flex, max-content width, nowrap, 40px side padding), so the full "read 2 Nov 2026" sits inside with padding. The words reveal 0.15s apart, so the whole pill is complete by about 0:18.0. Frame grabs at 17.0 / 17.5 / 18.2s show the full "read 2 Nov 2026" inside the pill.

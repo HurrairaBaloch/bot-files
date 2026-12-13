@@ -1,0 +1,13 @@
+How can an LLM write up to 3x faster with no quality loss? ⚡
+
+Speculative decoding pairs a big model with a tiny one:
+• A small draft model guesses a few tokens ahead
+• The big model checks them all in one pass
+• Matches stay. At the first miss, the big model writes the right token
+The output is exactly what the big model writes alone.
+
+Google's original paper measured 2-3x speedups. llama.cpp, vLLM and Google AI Overviews use it.
+
+Would you try it locally? Comment below 👇 and follow for more.
+
+#speculativedecoding #llm #aiengineering #machinelearning #localllm #llamacpp #vllm #gpu #softwareengineering #bytecodemedia

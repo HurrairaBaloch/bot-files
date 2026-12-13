@@ -1,0 +1,7 @@
+Think nobody still uses the password, password? Think again.
+Have I Been Pwned has seen it in data breaches over 52 million times.
+So is yours leaked? Never type it into a random site to find out.
+The safe check: your device hashes it with SHA-1 and sends only the first 5 characters.
+The site sends back every leaked hash with that start, and your device compares the rest locally.
+If it matches, change it everywhere, use a password manager, and turn on two-factor.
+Leaked passwords get tried first. Will you check yours? Yes or no?

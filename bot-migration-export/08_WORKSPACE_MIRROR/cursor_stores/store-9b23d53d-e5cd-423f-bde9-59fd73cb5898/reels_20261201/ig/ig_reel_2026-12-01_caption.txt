@@ -1,0 +1,13 @@
+How do you find one row in 100 million, in about 27 steps? 🔎
+
+A database index works like a book's index:
+1. Don't read every page. Jump from the index.
+2. Keys stay sorted, so each step cuts the work in half.
+3. Each match points to the real row.
+4. A B-tree packs many keys per page, so you often need just 3 or 4 page reads.
+
+Edge case: no index on that column? Comment how you'd fix it 👇
+
+Save this for your next interview.
+
+#bytecodemedia #coding #programming #developer #softwareengineer #tech #computerscience #database #sql #interviewprep

@@ -1,0 +1,6 @@
+REST vs GraphQL vs gRPC vs WebSocket: Every API Style Explained
+Every API Style Explained: REST, GraphQL, gRPC, WebSocket
+REST vs GraphQL vs gRPC: Which API Should You Use?
+API Types Explained in Plain English (REST, GraphQL, gRPC, WebSocket)
+GraphQL vs REST: Why Your API Sends 40 Fields
+Which API Style to Use? REST vs GraphQL vs gRPC vs WebSocket

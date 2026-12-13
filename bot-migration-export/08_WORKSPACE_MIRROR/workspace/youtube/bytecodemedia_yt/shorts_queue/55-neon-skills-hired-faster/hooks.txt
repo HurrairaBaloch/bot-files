@@ -1,0 +1,6 @@
+5 scored hook variants (score /100: problem-first, concrete output at 0s, <=10 words, curiosity, beginner-relatable for FB)
+1. [specific problem callout] "100 applications, zero replies. Your project is localhost-only." + frame0 100 APPLICATIONS, 0 REPLIES? + resume card Project link: localhost:3000 + NO ONE CAN OPEN IT — 89  <- PICKED (first sentence 4 words)
+2. [stakes] "Your resume link fails on every recruiter's laptop." — 82
+3. [curiosity gap] "Six skills hiring managers can actually check." — 74
+4. [negative contrast] "Stop sending applications. Ship one project." — 72
+5. [title-only] "Skills that get developers hired faster." — 50 (spoken title, no broken output)

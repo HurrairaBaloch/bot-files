@@ -1,0 +1,18 @@
+{
+  "duration": 26,
+  "fps": 30,
+  "bubble": { "s": 5.75, "e": 7.75, "text": "I CAN'T OUTRUN IT." },
+  "captions": [
+    { "s": 0.6, "e": 2.55, "text": "HE RUNS. IT GROWS.", "gold": [] },
+    { "s": 2.6, "e": 4.9, "text": "THE FASTER... THE BIGGER.", "gold": [] },
+    { "s": 7.95, "e": 9.1, "text": "SO HE TURNS AROUND.", "gold": [] },
+    { "s": 9.14, "e": 10.19, "text": "STEP 1 — IT SHRINKS.", "gold": ["STEP", "1"] },
+    { "s": 10.3, "e": 11.36, "text": "STEP 2 — SMALLER.", "gold": ["STEP", "2"] },
+    { "s": 11.47, "e": 12.52, "text": "STEP 3 — SMALLER.", "gold": ["STEP", "3"] },
+    { "s": 12.63, "e": 13.75, "text": "STEP 4 — TINY.", "gold": ["STEP", "4"] },
+    { "s": 13.8, "e": 15.6, "text": "IT WAS NEVER THAT BIG.", "gold": [] },
+    { "s": 15.65, "e": 17.5, "text": "RUN FROM FEAR, IT GROWS.", "gold": ["FEAR"] },
+    { "s": 17.55, "e": 19.4, "text": "FACE IT, IT SHRINKS.", "gold": ["FACE"] },
+    { "s": 19.45, "e": 21.2, "text": "TURN AROUND. FACE IT.", "gold": ["FACE"] }
+  ]
+}

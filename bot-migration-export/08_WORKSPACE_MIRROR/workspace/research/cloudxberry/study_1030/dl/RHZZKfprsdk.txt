@@ -1,0 +1,4 @@
+[   0.0] Have you ever used Cloud Code, Code REPL or another AI coding agent and wondered how it actually does all of of it?
+[   6.6] How does it it does? Understand your code base, create a plan, edit multiple files, run commands, fix errors, and sometimes keep working without you doing anything?
+[  17.7] Is the AI model doing all of this by itself? Does GPT or Claude somehow have direct access to your terminal, your files, and your computer?
+[  26.2] The answer is no. The model is only one part of the system. The thing that turns a language model into an agentumbai can actually do all of this is called an Agentic harness.

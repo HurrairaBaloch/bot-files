@@ -1,0 +1,36 @@
+{
+  "metric": "CIE76",
+  "threshold": 20,
+  "comparisons": [
+    {
+      "other": "port-already-in-use",
+      "bg_dE": 43.92,
+      "primary_accent_dE": 126.03,
+      "secondary_accent_dE": 51.38
+    },
+    {
+      "other": "ai-engineer-path-2026",
+      "bg_dE": 87.17,
+      "primary_accent_dE": 177.83,
+      "secondary_accent_dE": 65.63
+    },
+    {
+      "other": "url-vs-uri-vs-urn",
+      "bg_dE": 23.07,
+      "primary_accent_dE": 89.42,
+      "secondary_accent_dE": 73.29
+    },
+    {
+      "other": "password-already-leaked",
+      "bg_dE": 82.68,
+      "primary_accent_dE": 161.91,
+      "secondary_accent_dE": 129.55
+    },
+    {
+      "other": "is-java-dead",
+      "bg_dE": 78.19,
+      "primary_accent_dE": 126.04,
+      "secondary_accent_dE": 85.39
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "platform": "instagram",
+  "date": "2026-12-10",
+  "share_clicked_at": "10:30:10 PKT",
+  "sha256": "3ba3bc66c7563ae4b56eacc12b69036e9991be474c09a739efb8ccbc608b73ec",
+  "topic": "How tap to pay works (NFC, tokens)",
+  "language": "en",
+  "url": null,
+  "cover_confirmed": true,
+  "fb_share_off": true,
+  "caption_verified_live": false,
+  "share_confirmation_seen": false,
+  "note": "Share clicked once; dialog stuck on 'Sharing' spinner, configure_to_clips returned 200; tab navigated to about:blank. Live status unverified.",
+  "youtube_short_handoff": "none \u2014 no same-day Short per Waqas Nov 28",
+  "grid_check_1136": {
+    "found": false,
+    "count": 0,
+    "tiles_checked": 14,
+    "newest_tile": "How 2FA codes work (222 views) /bytecodemedia/reel/Dgt1Pg7yH9B/",
+    "method": "read-only, no clicks/plays, no warnings"
+  },
+  "live_status": "reposted 12:29:04 PKT, share confirmed",
+  "repost": {
+    "reason": "10:30 attempt not on grid at 11:36",
+    "approved_by": "Waqas 12:22 PKT via tech expert",
+    "share_clicked_at": "12:29:04 PKT",
+    "share_confirmation_seen": true,
+    "confirmation_text": "Your reel has been shared.",
+    "url": null,
+    "sha256": "3ba3bc66c7563ae4b56eacc12b69036e9991be474c09a739efb8ccbc608b73ec",
+    "cover_confirmed": true,
+    "caption_verified": true,
+    "fb_threads_toggles": "none present",
+    "configure_to_clips_200_count": "several (Share clicked once)"
+  }
+}

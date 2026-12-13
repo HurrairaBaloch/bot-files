@@ -1,0 +1,3 @@
+file '/workspace/instagram/reels/reel-rag-part5-hallucinating/audio/silence_lead.mp3'
+file '/workspace/instagram/reels/reel-rag-part5-hallucinating/audio/voice_norm.mp3'
+file '/workspace/instagram/reels/reel-rag-part5-hallucinating/audio/silence_tail.mp3'

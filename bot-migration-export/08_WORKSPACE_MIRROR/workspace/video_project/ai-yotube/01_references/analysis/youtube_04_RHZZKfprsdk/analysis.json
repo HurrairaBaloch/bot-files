@@ -1,0 +1,49 @@
+{
+  "file": "01_references\\youtube\\04_RHZZKfprsdk.mp4",
+  "duration_s": 37.05,
+  "width": 608,
+  "height": 1080,
+  "fps": 30.0,
+  "video_codec": "av1",
+  "audio_codec": "opus",
+  "size_mb": 0.94,
+  "meta": {
+    "title": "What Exactly is Agentic Harness?",
+    "description": "In this video, I have explained about the Agent Harness in the simple way possible. \n\n#ai #agent #harness",
+    "uploader": "Cloud X Berry",
+    "channel": "Cloud X Berry",
+    "view_count": 2089,
+    "like_count": 38,
+    "tags": [],
+    "webpage_url": "https://www.youtube.com/watch?v=RHZZKfprsdk"
+  },
+  "transcript": {
+    "language": "en",
+    "words": 110,
+    "segments": 11
+  },
+  "scene_count": 5,
+  "avg_shot_len_s": 7.41,
+  "scenes": [
+    [
+      0.0,
+      6.73
+    ],
+    [
+      6.73,
+      14.0
+    ],
+    [
+      14.0,
+      26.4
+    ],
+    [
+      26.4,
+      34.4
+    ],
+    [
+      34.4,
+      37.07
+    ]
+  ]
+}

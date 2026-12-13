@@ -1,0 +1,5 @@
+End screen (last 20 s of the video; captions are hidden in this window and the on-screen recap/CTA sits in the top-left area, above y~640 of 1080, left of x~1400):
+- Video element 1: mZkSLPXnrAw  (Load Balancers Explained: How Your Request Picks a Server) - the narration names it
+- Video element 2: u7zfZq_42O0  (Add 1 Server, Lose 80% of Your Cache: Consistent Hashing) - the narration names it
+- Subscribe element
+Place the elements in the bottom/right band, which stays empty in the last 20 s.

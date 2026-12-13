@@ -1,0 +1,34 @@
+{
+ "duration_35_55": {
+  "pass": true,
+  "info": "43.8s"
+ },
+ "first_frame_check": {
+  "pass": true,
+  "info": "tech=['JS'] broken_output=\"'Same JS array' card struck out at ~3.5s, swapped to 'Stack vs Queue'\" lit=12.7% (manifest+pixels; no OCR on box)"
+ },
+ "tech_spelling": {
+  "pass": true,
+  "info": "clean"
+ },
+ "empty_frame_check": {
+  "pass": true,
+  "info": "samples=87 min_lit=1.84% empty_at=[]"
+ },
+ "early_payoff_6s": {
+  "pass": true,
+  "info": "payoff 'Stack VS Queue' at 4.5s"
+ },
+ "spoken_hook_problem_first": {
+  "pass": true,
+  "info": "first spoken sentence='Your undo button and your printer use different lines.' words=9 title_only=False (title goes on the tile; speak the broken result first, <=10 words)"
+ },
+ "safe_zone_4x5_icons": {
+  "pass": true,
+  "info": "max_outside_px=0 fail_frames=[] overlay=./out/safe_zone_overlay.png"
+ },
+ "end_card_logo_subscribe": {
+  "pass": true,
+  "info": "props.dur=41.89 video=43.80s end_card_grab=./out/end_card.png (needs Remotion engine >=2026-10-30 safe build)"
+ }
+}

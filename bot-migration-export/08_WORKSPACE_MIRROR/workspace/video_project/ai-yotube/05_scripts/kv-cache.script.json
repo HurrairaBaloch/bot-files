@@ -1,0 +1,56 @@
+{
+  "id": "kv-cache",
+  "title": "How the KV Cache Works",
+  "category": "AI ENGINEERING",
+  "short": "KV CACHE",
+  "theme": "lime",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "gap_s": 0.25,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Without a *KV cache*, every new word gets *slower*.",
+      "speak": "Without a K V cache, every new word gets slower."
+    },
+    {
+      "id": "attend",
+      "text": "An LLM writes one *token* at a time. Each new token looks back at every token before it, through their *keys* and *values*."
+    },
+    {
+      "id": "naive",
+      "text": "With no cache, token *1,000* recomputes keys and values for all *999* before it. Then token *1,001* does it all *again*."
+    },
+    {
+      "id": "fix",
+      "text": "So *keep* them. Compute each token's keys and values *once*, store them, and *reuse* them. Every new token adds just *one* row."
+    },
+    {
+      "id": "rehook",
+      "text": "Free speed? Not quite. There's a *catch*, and it's *memory*."
+    },
+    {
+      "id": "size",
+      "text": "In *Llama 2 7B*, every token stores about *half a megabyte*. A full *4,096*-token chat? *2 gigabytes*, for one user.",
+      "speak": "In Llama 2 7 B, every token stores about half a megabyte. A full 4,096 token chat? 2 gigabytes, for one user."
+    },
+    {
+      "id": "shrink",
+      "text": "So *Llama 2 70B* shares keys and values across attention heads, for an *8x* smaller cache.",
+      "speak": "So Llama 2 70 B shares keys and values across attention heads, for an 8 times smaller cache."
+    },
+    {
+      "id": "pages",
+      "text": "And *vLLM* stores the cache in *pages*, cutting wasted memory from up to *80%* to under *4%*.",
+      "speak": "And V L L M stores the cache in pages, cutting wasted memory from up to 80 percent to under 4 percent."
+    },
+    {
+      "id": "recap",
+      "text": "*Store* keys and values. *Reuse* them every token. *Pay* in memory."
+    },
+    {
+      "id": "cta",
+      "text": "Did you know this one? *Comment* below, and *follow* for more."
+    }
+  ]
+}

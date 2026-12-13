@@ -1,0 +1,72 @@
+1
+00:00:00,150 --> 00:00:02,110
+With SSH public-key login,
+
+2
+00:00:02,530 --> 00:00:04,330
+no password goes to the server.
+
+3
+00:00:05,150 --> 00:00:06,410
+Watch what actually happens.
+
+4
+00:00:07,110 --> 00:00:09,150
+You type ssh ada at prod.
+
+5
+00:00:09,750 --> 00:00:11,510
+Your laptop prepares session data.
+
+6
+00:00:12,140 --> 00:00:14,220
+Your laptop signs session data,
+
+7
+00:00:14,660 --> 00:00:16,220
+including the session identifier,
+
+8
+00:00:16,680 --> 00:00:17,600
+with the private key.
+
+9
+00:00:18,260 --> 00:00:19,880
+That key never leaves the machine.
+
+10
+00:00:20,550 --> 00:00:22,690
+Only the signature crosses the network.
+
+11
+00:00:23,490 --> 00:00:26,210
+The server checks authorized_keys and opens
+
+12
+00:00:26,210 --> 00:00:26,630
+a shell.
+
+13
+00:00:27,710 --> 00:00:29,010
+Password auth would still send the
+
+14
+00:00:29,010 --> 00:00:30,190
+password through the tunnel.
+
+15
+00:00:30,190 --> 00:00:32,390
+Public-key auth never does.
+
+16
+00:00:32,980 --> 00:00:34,280
+Private key stays home.
+
+17
+00:00:35,040 --> 00:00:36,440
+Keys or passwords for prod?
+
+18
+00:00:37,000 --> 00:00:37,600
+Comment below.
+

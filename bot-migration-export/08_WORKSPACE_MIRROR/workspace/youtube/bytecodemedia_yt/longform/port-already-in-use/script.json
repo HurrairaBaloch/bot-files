@@ -1,0 +1,50 @@
+[
+ {
+  "id": "hook",
+  "n": "You run npm run dev, and boom. Address already in use, port 3000. Restart the laptop? Wrong. Something still owns that port, and one command tells you who."
+ },
+ {
+  "id": "agenda",
+  "n": "In the next six minutes: One: what a port really is. Two: how to find the process holding it on Mac, Linux and Windows. Three: how to free it safely, Docker included."
+ },
+ {
+  "id": "port",
+  "n": "Think of a port as a door number on one building. The IP address is the building, and the port is the door. Your dev server asks the operating system to listen on door 3000. Here is the rule behind this whole error: only one listening socket can own a port on the same address. When a second process asks for door 3000, the system says no, and Node reports EADDRINUSE, address in use. The Node docs call it one of the most common errors raised when listening."
+ },
+ {
+  "id": "why",
+  "n": "So who is behind the door? Usually, it is you. An old copy of the same server is still running in another terminal tab. Or you closed the terminal, but a background watcher kept running. People call it a zombie, but it is really an orphan that is still alive. Or a Docker container is publishing port 3000. Or another app simply got there first. A restart kills all of these, but it also kills your whole session. Let's find the exact process instead."
+ },
+ {
+  "id": "find",
+  "n": "On Mac or Linux, run lsof -i :3000. lsof lists open files, and on Unix a network socket counts as a file. The output shows the command, here node, and its PID, the process id. Add -sTCP:LISTEN to see only the listener. On Linux you can also run ss -ltnp. -l for listening sockets, -t for TCP, -n for numeric ports, and -p to show the process. If the process belongs to another user, add sudo, or the process column stays empty."
+ },
+ {
+  "id": "win",
+  "n": "On Windows, run netstat -ano, and pipe it into findstr :3000. -a shows all connections and listening ports, -n keeps the numbers numeric, and -o adds the owning process id in the last column. Look for the line that says LISTENING. Then run tasklist with a filter on that PID, and Windows tells you the program name. Here, it is node.exe."
+ },
+ {
+  "id": "kill",
+  "n": "Now free the door, politely first. On Mac and Linux, run kill and the PID. By default, that sends SIGTERM, which asks the process to shut down, so it can close files and finish requests. Give it a second, then check again. Only if it ignores you, use kill -9. That sends SIGKILL, which cannot be caught, so the process gets no chance to clean up. On Windows, taskkill /PID with the number ends it, and /F forces it. Before you kill anything, read the command name. If it is a database or a system service, stop it the proper way instead."
+ },
+ {
+  "id": "timewait",
+  "n": "Sometimes you stop the server, start it again, and the error still flashes for a moment. That can be TIME_WAIT. After a TCP connection closes, the side that closed first keeps a small record of it for a while, so late packets cannot land in a new connection. Servers set a socket option called SO_REUSEADDR, so they can bind again while old connections sit in TIME_WAIT. Node already does this on Mac and Linux, through libuv. But here is what it does not do. The Linux socket manual says a socket may bind, except when there is an active listening socket bound to the address. So SO_REUSEADDR never steals a port from a server that is still running. If this saved you a reboot, hit like and subscribe."
+ },
+ {
+  "id": "env",
+  "n": "Or skip the fight, and use another door. Many tools read a PORT environment variable. On Mac or Linux, run PORT=3001 npm run dev. In PowerShell, set $env:PORT first. In your own Node code, read process.env.PORT, and fall back to 3000. Next.js reads PORT too. Vite ignores PORT. It uses its own --port flag, and by default it simply tries the next free port."
+ },
+ {
+  "id": "docker",
+  "n": "Docker adds one more twist. When you run docker run -p 3000:3000, the first number is the port on your machine, and the second is the port inside the container. The host side is the one that clashes. If something already holds 3000, Docker refuses to start the container, with port is already allocated, or address already in use. And if a container holds the port, lsof may only show Docker itself, not your app. Run docker ps, read the PORTS column, and stop that container. Or map a different host port, like 3001:3000. The app inside still listens on 3000."
+ },
+ {
+  "id": "recap",
+  "n": "Quick recap. One port, one listener per address. Find it with lsof or ss on Mac and Linux, or netstat and tasklist on Windows. Free it with kill, then kill -9 only if it ignores you, or taskkill on Windows. Docker? Check docker ps and the host side of -p. Or just pick another port with PORT. You never need to restart the laptop."
+ },
+ {
+  "id": "outro",
+  "n": "So next time you see address already in use, don't reboot. Find the PID, end it politely, and get back to coding. If you want the next deep dive, subscribe, so you never miss one."
+ }
+]

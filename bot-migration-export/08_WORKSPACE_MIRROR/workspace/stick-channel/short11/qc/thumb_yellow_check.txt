@@ -1,0 +1,2 @@
+final/thumb_1080x1920.jpg fig_px 30764 h 537 fig_yellow 0 ring_yellow 0 of 17009
+final/thumb_1280x720.jpg fig_px 19352 h 426 fig_yellow 0 ring_yellow 0 of 13381

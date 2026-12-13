@@ -1,0 +1,168 @@
+{
+  "title": "Process vs thread: why one crashed tab doesn't kill the others",
+  "topic": "Process vs thread",
+  "platform": "instagram",
+  "slot": "Sun 2026-10-04 21:30 PKT (INSTAGRAM only)",
+  "techs": [
+    "python",
+    "linux"
+  ],
+  "category": "languages",
+  "cover_title": "PROCESS vs THREAD",
+  "cover_kicker": "Why one crashed tab spares the rest",
+  "caption": {
+    "line1": "Process vs thread explained: why one crashed browser tab doesn't kill the others",
+    "cta": "Save this for your next interview and follow @bytecodemedia for daily dev tips.",
+    "question": "Which do you reach for first, threads or processes?",
+    "hashtags": [
+      "#operatingsystem",
+      "#multithreading",
+      "#concurrency",
+      "#threads",
+      "#multiprocessing"
+    ]
+  },
+  "alt_text": "Process vs thread explained: a process has its own isolated memory, threads share their process's memory. A Python demo shows a thread changing a shared counter while a child process only changes its own copy. Chrome runs sites in separate renderer processes, so one crashed tab does not take down the others.",
+  "sources": [
+    "Chromium design docs: Multi-process Architecture (chromium.org/developers/design-documents/multi-process-architecture)",
+    "Chromium: Site Isolation (chromium.org/Home/chromium-security/site-isolation)",
+    "OSTEP (Operating Systems: Three Easy Pieces): ch. 4 The Process, ch. 26 Concurrency and Threads",
+    "Python docs: threading and multiprocessing (fork start method)",
+    "Demo executed with Python 3.13 (threading.Thread vs multiprocessing fork Process)"
+  ],
+  "scenes": [
+    {
+      "type": "title",
+      "heading": "One tab crashed",
+      "headline": "1 TAB DIED. 20 LIVED.",
+      "highlight": "20 LIVED.",
+      "sub": "Process vs thread",
+      "narration": "One browser tab crashed. The other twenty kept running. That's the difference between a process and a thread."
+    },
+    {
+      "type": "compare",
+      "heading": "Process vs thread",
+      "left": {
+        "title": "Process",
+        "points": [
+          {
+            "text": "Own memory space",
+            "cue": "own memory"
+          },
+          {
+            "text": "Isolated from others",
+            "cue": "isolated"
+          }
+        ]
+      },
+      "right": {
+        "title": "Thread",
+        "points": [
+          {
+            "text": "Shares process memory",
+            "cue": "share"
+          },
+          {
+            "text": "Cheap to create",
+            "cue": "cheap"
+          },
+          {
+            "text": "One crash can kill all",
+            "cue": "bad thread"
+          }
+        ]
+      },
+      "narration": "A process has its own isolated memory. Threads share their process's memory, so they're cheap, but one bad thread can take them all down."
+    },
+    {
+      "type": "code",
+      "heading": "Proof in Python",
+      "filename": "memory.py",
+      "lang": "python",
+      "code": [
+        "def bump():",
+        "    global count; count += 1",
+        "t = Thread(target=bump)",
+        "t.start(); t.join()",
+        "print(\"after thread:\", count)",
+        "p = Process(target=bump)",
+        "p.start(); p.join()",
+        "print(\"after process:\", count)"
+      ],
+      "output": [
+        "after thread: 1",
+        "after process: 1"
+      ],
+      "highlight_output": [
+        "after process: 1"
+      ],
+      "check": {
+        "setup": "demo_setup.py"
+      },
+      "narration": "Here's proof in Python. A thread bumps the counter, and we see one. A child process bumps it too, but the parent still sees one, because the child changed its own copy."
+    },
+    {
+      "type": "layers",
+      "heading": "Why Chrome uses processes",
+      "layers": [
+        {
+          "label": "Browser process",
+          "desc": "UI, tabs, network",
+          "icon": "browser",
+          "cue": "browser"
+        },
+        {
+          "label": "Renderer process",
+          "desc": "one per site",
+          "icon": "page",
+          "cue": "renderer"
+        },
+        {
+          "label": "Renderer process",
+          "desc": "crash stays here",
+          "icon": "shield",
+          "cue": "crashes"
+        }
+      ],
+      "narration": "Chrome runs each site in its own renderer process. If one crashes, the browser process and the other tabs keep going."
+    },
+    {
+      "type": "bullets",
+      "heading": "When to use which",
+      "items": [
+        {
+          "text": "Threads: share data fast",
+          "cue": "threads"
+        },
+        {
+          "text": "Guard shared data with locks",
+          "cue": "guard"
+        },
+        {
+          "text": "Processes: contain crashes",
+          "cue": "processes"
+        }
+      ],
+      "narration": "Use threads to share data fast, and guard it with locks. Use processes when you need isolation."
+    },
+    {
+      "type": "recap",
+      "heading": "Recap",
+      "items": [
+        {
+          "text": "Process = own memory",
+          "cue": "process"
+        },
+        {
+          "text": "Threads share one process",
+          "cue": "threads"
+        },
+        {
+          "text": "Isolation vs speed",
+          "cue": "pick"
+        }
+      ],
+      "narration": "Recap. A process has its own memory, while threads share one process. Pick isolation or speed."
+    }
+  ]
+}

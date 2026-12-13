@@ -1,0 +1,58 @@
+[
+ {
+  "id": "hook",
+  "n": "Your web app is down on a fresh Ubuntu server. So where is its folder? One folder per app, right? Wrong. Linux sorts files by what they are, not by which app owns them."
+ },
+ {
+  "id": "agenda",
+  "n": "We'll fix this app in three stops. One: where programs live. Two: where config and changing data live. Three: where you and the kernel live."
+ },
+ {
+  "id": "root",
+  "n": "Everything starts at one folder, called root, written as a single slash. There is no C drive and no D drive. Every disk, every file and every device hangs somewhere under this one tree. The layout follows a standard called the Filesystem Hierarchy Standard, published by the Linux Foundation. Let's walk it the way you'd fix a real server."
+ },
+ {
+  "id": "which",
+  "n": "Stop one: programs. Our site is served by nginx. So where does the nginx program actually live? Ask the shell. Type which nginx, and it prints /usr/sbin/nginx. On Ubuntu, /usr/bin holds the everyday commands everyone runs, like ls and cat. /usr/sbin holds system admin programs, like nginx. And /usr itself holds shared, read only program files, not your personal stuff."
+ },
+ {
+  "id": "symlink",
+  "n": "So what is /bin? On Ubuntu and most modern distros, /bin is not a real folder anymore. It is a symlink, a shortcut that points to /usr/bin. This change is called the usr merge. Old scripts that call /bin/bash still work, because the shortcut sends them to the same file."
+ },
+ {
+  "id": "etc",
+  "n": "Stop two: configuration. Settings for the whole machine live in /etc, as plain text files you can read and edit. Let's look inside. Type ls /etc/nginx. There is nginx.conf, the main config file, and sites-available, where your site's settings sit. Your app's port, its domain and its web root are all text in here. Edit a file here, reload the service, and the change takes effect."
+ },
+ {
+  "id": "drop",
+  "n": "Here is the rule in action. The nginx program drops into /usr/sbin. Its config file drops into /etc. And its error log drops somewhere else entirely. One app, split up by type, not kept in one box."
+ },
+ {
+  "id": "var",
+  "n": "That somewhere else is /var, short for variable data: things that grow and change while the system runs, like logs and caches. On Ubuntu, nginx writes its errors to /var/log/nginx/error.log by default. Let's read the last lines. Type tail /var/log/nginx/error.log. And there's our bug. Binding to port 80 failed, because the address is already in use. Something else grabbed the port first. Run sudo ss -ltnp to see which program is holding port 80."
+ },
+ {
+  "id": "count",
+  "n": "Logs only grow. Every request to a busy site can add a new line, again and again, all day long. That's why a full disk on a server so often turns out to be a full /var/log. Many services also log to the systemd journal, which you read with journalctl. Same idea, different tool. Next door is /tmp, for temporary files. Don't keep anything there, because it can be wiped on reboot."
+ },
+ {
+  "id": "home",
+  "n": "Stop three: where you live. Your own files go in /home, in a folder with your username. Your projects, your shell settings and your SSH keys sit there. The admin account, root, is the exception. Its home is /root, not a folder inside /home. Type cd with nothing after it, and the shell takes you straight home."
+ },
+ {
+  "id": "proc",
+  "n": "Now the strange one. /proc looks like a folder, but nothing in it is stored on disk. It is a virtual file system that the kernel creates on the fly. Every running process gets a folder named after its process ID. We freed port 80 and restarted nginx, and its main process is 2387. Type cat /proc/2387/status, and the kernel answers live: its name, its state, its parent and how much memory it uses."
+ },
+ {
+  "id": "dev",
+  "n": "/dev is provided by the kernel too. It holds device files, not ordinary files on disk. Your first disk may show up as /dev/sda, and /dev/null swallows anything you write to it. Reading these talks straight to the kernel and its drivers. Like /proc, nothing in here is your data. It's a doorway to the hardware."
+ },
+ {
+  "id": "recap",
+  "n": "Quick recap. /usr/bin and /usr/sbin hold programs, like nginx. /bin is a shortcut to /usr/bin on Ubuntu. /etc holds config, like nginx.conf. /var holds changing data, like the error log. /home holds your files. And /proc and /dev are live views from the kernel. Three stops, one rule: sort by type."
+ },
+ {
+  "id": "outro",
+  "n": "So next time a server breaks, don't hunt for the app's folder. Ask what kind of file you need, and you'll know where it lives. If this made Linux click, hit like and subscribe for more. Want to see how a whole backend fits together, or what happens inside ChatGPT? Those videos are on screen now."
+ }
+]

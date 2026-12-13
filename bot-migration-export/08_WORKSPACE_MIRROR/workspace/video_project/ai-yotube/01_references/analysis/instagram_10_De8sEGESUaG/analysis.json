@@ -1,0 +1,28 @@
+{
+  "file": "01_references\\instagram\\10_De8sEGESUaG.mp4",
+  "duration_s": 168.74,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "video_codec": "vp9",
+  "audio_codec": "aac",
+  "size_mb": 5.43,
+  "meta": {
+    "title": "Video by kodekloud",
+    "description": "How do websites stored your passwords? \n\nSecure websites never actually know or store your real password in a database. Instead, they pass your password through a one-way hash function, which behaves like a digital blender: once scrambled into a unique string of characters, it can never be un-blended back into your original text. When you log in, the server simply hashes what you typed and checks if the resulting code matches the hash stored in its database. However, basic hashing has a dangerous flaw because identical passwords always produce identical hashes, allowing attackers with a leaked database to crack passwords by comparing them against trillions of pre-calculated hashes.\n\nTo prevent this, systems use a technique called salting. The server generates a unique random string for every account and attaches it to your password before hashing, ensuring that two users with the exact same password end up with completely different hashes. When you log in, the server retrieves your account’s specific salt, mixes it back into your input, and recalculates the hash. To make brute-force cracking even more impossible, modern architectures ditch fast algorithms like SHA in favor of deliberately slow algorithms like Argon2 and bcrypt, making stolen data virtually useless to hackers.\n\n#CyberSecurity #SoftwareEngineering #TechExplained #Coding #systemdesign",
+    "uploader": "KodeKloud | DevOps Learning Platform",
+    "channel": "kodekloud",
+    "view_count": null,
+    "like_count": 12275,
+    "tags": null,
+    "webpage_url": "https://www.instagram.com/reel/De8sEGESUaG/"
+  },
+  "transcript": {
+    "language": "en",
+    "words": 585,
+    "segments": 36
+  },
+  "scene_count": 0,
+  "avg_shot_len_s": 168.74,
+  "scenes": []
+}

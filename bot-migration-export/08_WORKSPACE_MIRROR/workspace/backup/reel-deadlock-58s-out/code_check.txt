@@ -1,0 +1,6 @@
+$ /workspace/.venv-ig/bin/python assets/demo.py  (exit 0)
+crossed: both stuck after 2s
+same order: both done
+timeout: one gives up, no hang
+
+RESULT: PASS

@@ -1,0 +1,76 @@
+1
+00:00:00,150 --> 00:00:02,850
+Your search went from instant to forty-one seconds.
+
+2
+00:00:03,370 --> 00:00:03,650
+Why?
+
+3
+00:00:04,300 --> 00:00:07,660
+Six computer science ideas explain bugs like this.
+
+4
+00:00:08,200 --> 00:00:09,720
+Here they are, in one map.
+
+5
+00:00:10,320 --> 00:00:12,480
+Big O tells you how work grows as data
+
+6
+00:00:12,480 --> 00:00:15,860
+grows. A loop inside a loop gets slow, fast.
+
+7
+00:00:16,560 --> 00:00:19,280
+Recursion is a function that calls itself on a
+
+8
+00:00:19,280 --> 00:00:22,480
+smaller piece, like folders inside folders.
+
+9
+00:00:23,220 --> 00:00:25,640
+A hash table finds any item by its key
+
+10
+00:00:25,640 --> 00:00:28,040
+in one step, like a coat check ticket.
+
+11
+00:00:28,670 --> 00:00:30,630
+Trees and graphs store connections.
+
+12
+00:00:31,350 --> 00:00:32,210
+Folders are a tree.
+
+13
+00:00:32,710 --> 00:00:34,170
+Your friends list is a graph.
+
+14
+00:00:34,830 --> 00:00:37,170
+The stack holds short-lived function data.
+
+15
+00:00:37,830 --> 00:00:39,850
+The heap holds objects that live longer.
+
+16
+00:00:40,490 --> 00:00:43,030
+Concurrency means many tasks at once.
+
+17
+00:00:43,610 --> 00:00:46,190
+Two tasks touching the same data can collide.
+
+18
+00:00:46,830 --> 00:00:50,010
+Learn these six, and forty-one seconds goes back to
+
+19
+00:00:50,010 --> 00:00:50,170
+instant.
+

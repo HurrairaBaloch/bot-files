@@ -1,0 +1,6 @@
+5 scored hook variants (score /100: problem-first, concrete output at 0s, <=10 words, curiosity, beginner-relatable for FB)
+1. [specific problem callout] "Your first Python script crashes with a TypeError." + frame0 REPL `print('Age: ' + 25)` -> `TypeError: can only concatenate str (not "int") to str` — 88  <- PICKED (8 words)
+2. [curiosity gap] "4 Python errors, and the last line explains each one." — 78 (no broken output in speech)
+3. [stakes] "Your script dies on line 2 and you don't know why." — 76 (vaguer)
+4. [negative contrast] "Python errors aren't scary. You're reading the wrong line." — 70
+5. [outcome preview] "Fix the 4 most common Python errors in 40 seconds." — 60 (tutorial framing)

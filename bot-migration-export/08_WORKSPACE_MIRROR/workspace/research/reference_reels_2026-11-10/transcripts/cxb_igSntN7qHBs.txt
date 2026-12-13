@@ -1,0 +1,20 @@
+[  0.00-  4.14] What if your AI agent needs to make decisions, call different tools, remember what happened,
+[  4.46-  5.98] and even pause for human approval?
+[  6.28-  7.62] That's where LangGraph comes in.
+[  7.82- 10.94] Think of LangGraph as a way to build AI workflows as connected steps.
+[ 11.46- 15.02] LangGraph is an open source framework for building applications where an AI system
+[ 15.02- 20.02] needs to take multiple steps, make decisions, call tools, and maintain state while it works.
+[ 20.34- 22.16] And the name gives you a pretty good mental model.
+[ 22.42- 23.48] Think Lang plus Graph.
+[ 23.78- 26.44] The Lang part comes from the language models you're working with.
+[ 26.60- 29.42] And the Graph is the workflow connecting all the different steps together.
+[ 29.42- 32.52] For example, imagine you're building an AI order assistant.
+[ 32.78- 34.42] A user says, where is my order?
+[ 34.70- 38.32] The system might first understand the request, then route it to an order tracking step,
+[ 38.50- 41.08] retrieve the order status, and finally generate a response.
+[ 41.46- 44.58] But if the user says, cancel my order and recommend something else,
+[ 44.86- 46.46] the workflow becomes more interesting.
+[ 46.82- 50.34] You might need one step to handle the cancellation, another to retrieve product
+[ 50.34- 52.56] information, another to generate recommendations,
+[ 52.88- 54.50] and then bring everything back together.
+[ 54.78- 56.76] All of these connected steps form your Graph.

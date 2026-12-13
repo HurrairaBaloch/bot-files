@@ -1,0 +1,37 @@
+{
+  "file": "01_references\\instagram\\09_DfHVq9WkeM5.mp4",
+  "duration_s": 42.92,
+  "width": 1080,
+  "height": 1920,
+  "fps": 24.0,
+  "video_codec": "vp9",
+  "audio_codec": "aac",
+  "size_mb": 12.19,
+  "meta": {
+    "title": "Video by machineroom.dev",
+    "description": "A botnet of hacked routers and cameras floods the servers, and real users get a 503. You can't block just one address, so a network in front takes the flood, drops what matches the attack's pattern, and challenges the rest.\n\n#ddos #cloudflare #ddosattack #cybersecurity #systemdesign #backend #webdev #programming",
+    "uploader": "Machine Room",
+    "channel": "machineroom.dev",
+    "view_count": null,
+    "like_count": 650,
+    "tags": null,
+    "webpage_url": "https://www.instagram.com/reel/DfHVq9WkeM5/"
+  },
+  "transcript": {
+    "language": "en",
+    "words": 88,
+    "segments": 14
+  },
+  "scene_count": 2,
+  "avg_shot_len_s": 21.46,
+  "scenes": [
+    [
+      0.0,
+      8.0
+    ],
+    [
+      8.0,
+      42.92
+    ]
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "video": "/workspace/video_project/out/ig_reel_<YYYY-MM-DD>.mp4",
+  "sha256": "<64-char hex sha256>",
+  "topic": "How <topic> works",
+  "score": 87,
+  "decision": "APPROVED | REVISE | BLOCK",
+  "reviewer": "tech expert",
+  "reviewed_at": "YYYY-MM-DDTHH:MM:SS+05:00",
+  "platforms": [
+    "instagram"
+  ],
+  "window": "YYYY-MM-DD 10:30 PKT",
+  "youtube_short_repost": false,
+  "facebook": false,
+  "notes": "QC metrics and nits for next time"
+}

@@ -1,0 +1,72 @@
+# Login security checklist — TEST Reel rev2 (Recipe A), after tech expert REVISE 83. NOT POSTED; IG/FB paused. No APPROVE.json written.
+- mp4: /workspace/instagram/reels/remotion-login-security-checklist/out/reel.mp4  sha256 2ce11e62e3def0eeb6f31c97bd02f039e262b5ff481cc649687571b9ff3c6ca2  74.40s (72.51s checklist + 1.89s end card), 1080x1920, 60fps, -14.0 LUFS / TP -1.4
+- rev1 (sha eb3680a1...722d7) kept in rev1/ (local) and rev1/ (store).
+- Fix 1: hook = one spoken line 'Don't let a vibe-coded login leak the database.' (2.98s); item 1 at 2.984s. Frame 0 keeps headline, leaking DB hero, login card and '25 checks before you ship' chip. Old 'so before you ship, run these 25 checks' line + 5x5 grid beat removed; 'Not a pentest' note now on the final list only.
+- Fix 2: i21 spoken 'Secrets stay out of the repo and the client.' -> headline 'Secrets' revealed at voice onset (-0.001s).
+- Fix 3: stage now 740x820 at x120-860, y630-1450, flex-spread so the last element sits on y1450; all cards 740px (68.5%), hook DB 560px (51.9%).
+- Fix 4: in-prop text 36px minimum (labels 38-46px, code 48-66px). Exception: 25-row final list at 28px.
+- Fix 5: every acronym in a headline now opens its segment (HTTPS, HSTS, HttpOnly, SameSite, CSRF, MFA); its reveal time = TTS onset measured from the segment audio energy, not whisper. Script rewordings: i04 'HSTS blocks downgrades', i05 'HttpOnly on session cookies', i07 'SameSite: Lax or Strict', i08 'Rotate sessions on every login' (drops the mid-line 'ID'), i18 'CSRF tokens on every form', i19 'MFA via an authenticator app', i23 'Content Security Policy, always'.
+
+## Timeline (spoken line -> headline)
+-   0.00s  hook  "Don't let a vibe-coded login leak the database."  ->  Don't leak the database
+-   2.98s  i01   "Hash passwords with Argon2 or bcrypt."  ->  Hash with Argon2 or bcrypt
+-   5.79s  i02   "Use a unique random salt per user."  ->  Unique salt per user
+-   8.24s  i03   "HTTPS everywhere, no exceptions."  ->  HTTPS everywhere
+-  11.19s  i04   "HSTS blocks downgrades."  ->  HSTS blocks downgrades
+-  13.40s  i05   "HttpOnly on session cookies."  ->  HttpOnly session cookies
+-  16.31s  i06   "Add the Secure flag to every cookie."  ->  Add the Secure flag
+-  18.66s  i07   "SameSite: Lax or Strict."  ->  SameSite: Lax or Strict
+-  20.85s  i08   "Rotate sessions on every login."  ->  Rotate sessions on login
+-  23.24s  i09   "Expire idle sessions automatically."  ->  Expire idle sessions
+-  25.76s  i10   "Authorize on the server, every request."  ->  Authorize on the server
+-  28.37s  i11   "Check the user owns that record."  ->  User owns that record?
+-  30.37s  i12   "Use parameterized queries, always."  ->  Parameterized queries
+-  32.82s  i13   "Validate every input on the server."  ->  Validate every input
+-  35.16s  i14   "Give the app a least privilege database user."  ->  Least privilege database user
+-  38.01s  i15   "Rate limit login attempts per IP."  ->  Rate limit login attempts
+-  40.65s  i16   "Add backoff after repeated failures."  ->  Backoff after failures
+-  43.20s  i17   "Keep login errors generic."  ->  Keep errors generic
+-  45.20s  i18   "CSRF tokens on every form."  ->  CSRF tokens on every form
+-  47.81s  i19   "MFA via an authenticator app."  ->  MFA via an authenticator
+-  50.70s  i20   "Make reset tokens single use."  ->  Reset tokens: single use
+-  52.85s  i21   "Secrets stay out of the repo and the client."  ->  Secrets out of the repo
+-  55.40s  i22   "Rotate any key that leaks, right away."  ->  Rotate any key that leaks
+-  57.72s  i23   "Content Security Policy, always."  ->  Content Security Policy
+-  60.24s  i24   "Update dependencies and run an audit."  ->  Update dependencies
+-  62.90s  i25   "Log failed logins, never passwords."  ->  Failed logins, never passwords
+-  65.76s  outro "That's all twenty-five. Not a pentest, just a pre-ship checklist. Save it for your next launch."  ->  That's all 25
+
+## Gates (work/recipeA_gates.py)
+- format_1080x1920_60fps: PASS — 1080x1920 60.0fps
+- duration_60_90: PASS — 74.40s
+- safe_zone_x40_940_y285_1635: PASS — max_outside_px=0 fail_frames=[] samples=160
+- end_card_logo_subscribe: PASS — content ends 72.51s, video 74.40s, grab out/end_card.png
+- voice_starts_0s: PASS — first word "Don't" at 0.01s
+- voice_wps_2.2_2.8: PASS — 159 words / 71.57s voice span = 2.22 wps
+- items_25_each_2_to_3s: PASS — n=25 min=2.0 max=2.96
+- layout_change_every_4s: PASS — longest stretch without a layout/typography change=2.25s from 66.25s (pixel steps in safe box, 4fps)
+- no_hard_cuts_body_scene_0.3: PASS — body cuts=[] (end-card entry cuts=[])
+- one_typography_system_headline_cap_70_90: PASS — cap height 76-76px (font 104 Inter Black), second caption tracks=0, samples=81
+- headline_max_2_lines_in_safe_no_overlap: PASS — max lines=2 inside_safe=True headline/prop overlaps at frames=[]
+- prop_dom_in_safe: PASS — frames with prop DOM outside safe=[]
+- hero_45pct_by_1s: PASS — hero (database) width at 1.0s=560px = 51.9% of frame
+- counter_n_of_25_in_safe: PASS — counter box {'x': 60, 'y': 1474, 'w': 256, 'h': 124}
+- frame0_hook_complete: PASS — frame 0 headline words=4 lines=2, hero+payoff chip '25 checks before you ship'; see out/frame0_180.png
+- loudness_-14_LUFS: PASS — I=-14.0 LUFS TP=-1.4 dBFS
+- theme_deltaE_vs_prev_reels: PASS — bg sampled #F4F0E8; {'career-orchid': {'bg': 26.5, 'accent': 134.3}, 'java-rust': {'bg': 77.2, 'accent': 66.0}}
+- tech_spelling: PASS — clean
+- no_comment_word_card: PASS — no "Comment WORD" text in headlines/props (only "injected into a comment" XSS label)
+- code_text_min_48px: PASS — monospace sizes used=[48, 50, 52, 54, 56, 58, 60]
+- disclaimer_on_screen: PASS — final 25-item list (outro, from +3.0s)
+- fix1_hook_le_3s_payoff_frame0: PASS — item 1 starts at 2.984s (hook 2.98s); frame-0 payoff chip '25 checks before you ship' bbox={'x': 120, 'y': 1358, 'w': 740, 'h': 92}
+- fix2_i21_headline_on_voice: PASS — i21 first headline word 'Secrets' revealed -0.001s vs measured voice onset
+- fix3_hero_card_50_70pct_every_beat: PASS — hero card width 51.9-68.5% of 1080 over 27 beats (hook DB 560px, cards 740px)
+- fix3_band_1300_1450_filled: PASS — prop content bottom y=1450-1450; band non-bg pixel coverage min 5.0% (i22), median 9.6%
+- fix4_prop_text_min_36px: PASS — smallest in-prop text 36px ('alice@mail.com'); exception: 25-item final list rows 28px
+- fix5_acronym_timing_le_0.1s: PASS — word seg reveal measured_onset delta: HTTPS i03 8.25 8.248 +0.002; HSTS i04 11.2 11.205 -0.005; HttpOnly i05 13.41 13.413 -0.003; SameSite: i07 18.68 18.683 -0.003; CSRF i18 45.22 45.216 +0.004; MFA i19 47.83 47.833 -0.003
+
+## Soft
+- voice_energy_first_0.3s: PASS — rms=0.110
+- soft_hold_3s: PASS — 2.25s
+- headline_change_gaps: PASS — headline swaps every 2.0-6.75s (outro list keeps animating: ticks, note, counter turns green)
+- first_headline_word_lag_all_items: PASS — max lag 0.87s (i14); items lagging >0.3s: ['i02', 'i11', 'i14', 'i25']

@@ -1,0 +1,1 @@
+Picked the wrong first language? Comment the one you started with, one word: Python, JavaScript, Java, C, C++ or Rust. Bonus: did your first crash tell you the line number?

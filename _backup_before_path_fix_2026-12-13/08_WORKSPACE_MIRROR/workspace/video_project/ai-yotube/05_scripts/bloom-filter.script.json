@@ -1,0 +1,23 @@
+{
+  "id": "bloom-filter",
+  "title": "How a Bloom Filter Works",
+  "category": "SYSTEM DESIGN",
+  "short": "BLOOM FILTER",
+  "theme": "auto",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "gap_s": 0.25,
+  "scenes": [
+    { "id": "hook", "text": "A *billion* usernames. You type one, and the app says *taken* before it even asks the *database*. How?" },
+    { "id": "slow", "text": "Asking the database on every keystroke is *slow*, and at that scale, *expensive*." },
+    { "id": "idea", "text": "So it asks a *Bloom filter* first. It's just a row of *bits*, all starting at *zero*." },
+    { "id": "add", "text": "To add *maya*, run it through *three* hash functions. Each one picks a bit and flips it to *one*. Same for *sam*." },
+    { "id": "check", "text": "Now someone types *alex*. Hash it the same way. One bit is still *zero*, so alex is *definitely not* taken. No database needed." },
+    { "id": "catch", "text": "But here's the catch. *Zoe* lands on three bits that are *already one*, set by maya and sam. So the filter only says *maybe*." },
+    { "id": "maybe", "text": "On a maybe, the app checks the *database*. Zoe is free after all. That's a *false positive*. But a name that exists is *never* missed." },
+    { "id": "size", "text": "And it's tiny. About *ten bits* per name keeps false positives near *one percent*. A billion names fit in about *one point two gigabytes*." },
+    { "id": "real", "text": "*Cassandra*, *HBase* and *Bigtable* use Bloom filters to skip *disk reads*." },
+    { "id": "recap", "text": "*Hash* it. Check the *bits*. Any zero means *no*. All ones means *maybe*." },
+    { "id": "cta", "text": "Where would you use one? *Comment* below, and *follow* for more." }
+  ]
+}

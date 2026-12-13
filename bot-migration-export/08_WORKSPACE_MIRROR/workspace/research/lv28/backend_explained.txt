@@ -1,0 +1,20 @@
+2986390|778|SuperSimpleDev|Backend web development - a complete overview|XBu54nfzxAQ
+628171|254|Web Dev Simplified|How The Backend Works|4r6WdaY3SOA
+219291|311|CodeHead|10 Concepts EVERY Backend Dev Should Know|aJb09OHhitI
+55046|654|Code Wrap|Backend Development Explained in 11 Minutes...|2kS4Uw-aQ1k
+92430|975|AgentStax|Most Easiest Explanation Of Backend Fundamentals In Internet|lTShc8zK3WU
+198259|299|CodeHead|Learn Backend Development in 5 minutes (NO PRIOR KNOWLEDGE)|69Js7sUocf8
+7619|1239|Smoljames|The Backend Simply Explained|FdHJPlpL1hI
+970690|504|Programming with Mosh|The Complete Backend Developer Roadmap|OeEHJgzqS1k
+61619|267|Swag Professor Explainer|Every Backend Framework Explained in 5 Minutes!|x0Tjjcb-2K0
+128035|242|CodeHead|Should YOU Become a Backend Dev?|MuA2kmCkH1s
+460592|762|Cloud X Berry|I Bet Nobody Has Ever Explained the Backend Ecosystem Like This Before|mZ27vUoOEB0
+146424|326|Tamara Jost|Frontend, API, Backend and Database explained|NzEYYemQ3_8
+224082|161|Code ON 코드온|How the Backend works? Server, Application, Database, and API ( by CodeON Jason K )|gOghS3BmaxI
+313848|2892|Tiago|Fundamentals of Backend Architecture - How to Design Scalable Software|Qa-7iWxDz1A
+539282|188|mayuko|Backend Development explained in 2 minutes // Tech in 2|cbSrsYiRamo
+336462|8782|freeCodeCamp.org|Intro to Backend Web Development – Node.js & Express Tutorial for Beginners|KOutPbKc9UM
+514450|3103|Caleb Curry|API Design and Architecture  - Backend Engineering Intro (1 Hour)|XvFmUE-36Kc
+1228|773|CodeWithEphantus|Backend Development Explained for Beginners | Everything You Need to Know|GUC4IQPO5S0
+119106|75|Codecademy|Front-end vs back-end: What's the difference?|1mXrxc_sv1o
+12454|271|BitBuddy|What, When, Where, Backend For A Frontend (BFF) Architecture Pattern | BitBuddy|M2HhpVW4Rds

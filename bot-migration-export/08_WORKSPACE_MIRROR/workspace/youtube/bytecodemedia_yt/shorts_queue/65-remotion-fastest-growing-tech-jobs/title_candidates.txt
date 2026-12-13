@@ -1,0 +1,4 @@
+90 | Tech Jobs Are Shrinking? These 3 Are Growing Fast | spoken myth hook + curiosity, broad
+86 | Fastest Growing Tech Jobs (US Government Data) | search keyword first, flatter
+83 | Software Developer vs Security Analyst: Which Grows Faster? | matches the Type 1/2 pick, but hides the data science payoff
+78 | Data Science Beats Coding Jobs? 35% Growth | risks a misleading coding-vs-data angle

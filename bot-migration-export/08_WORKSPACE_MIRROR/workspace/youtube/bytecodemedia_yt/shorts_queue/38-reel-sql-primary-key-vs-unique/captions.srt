@@ -1,0 +1,35 @@
+1
+00:00:00,000 --> 00:00:04,140
+Your unique email column just stored two nulls. Why didn't it fail?
+
+2
+00:00:04,640 --> 00:00:09,620
+Run it in SQLite: the count says 2. Two users, no email, no error.
+
+3
+00:00:10,360 --> 00:00:17,340
+Like a parking lot where every plate must differ. Cars with no plate can't be compared, so they all get in.
+
+4
+00:00:17,950 --> 00:00:25,250
+Null means unknown. In Postgres, MySQL and SQLite, unique never treats two nulls as equal.
+
+5
+00:00:25,990 --> 00:00:31,950
+A primary key is unique and never null, and a table gets only one. It names each row.
+
+6
+00:00:32,690 --> 00:00:38,430
+The fix: add not null to the email column. Now an empty email fails right away.
+
+7
+00:00:39,190 --> 00:00:43,910
+Unique stops duplicates but lets nulls in. A primary key stops both.
+
+8
+00:00:44,700 --> 00:00:50,300
+Share this with whoever designs your tables. Which one allows nulls: primary, or unique?
+
+9
+00:00:51,090 --> 00:00:53,130
+Still trusting unique to block blanks?

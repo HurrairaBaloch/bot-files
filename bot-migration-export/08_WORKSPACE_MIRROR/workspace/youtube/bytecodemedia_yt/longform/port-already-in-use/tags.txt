@@ -1,0 +1,1 @@
+port already in use, eaddrinuse, address already in use, port 3000 already in use, lsof -i, ss -ltnp, netstat -ano, taskkill, kill process on port, kill -9, time_wait, so_reuseaddr, docker port already allocated, node.js, linux commands

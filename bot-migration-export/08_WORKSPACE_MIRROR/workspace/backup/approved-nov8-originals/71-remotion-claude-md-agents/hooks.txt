@@ -1,0 +1,6 @@
+5 scored hook variants (score /100: problem-first, concrete output at 0s, <=10 words, curiosity, beginner-relatable)
+1. [guess-the-output] "Just prompt harder." + frame0 BAD session card "> forgets your repo" — 93  <- PICKED (3-word problem-first sentence, code BAD→GOOD, no struck card)
+2. [number reveal] "Your AI agent forgets the repo every session." — 81
+3. [split compare] "Prompt harder, or write CLAUDE.md once?" — 78
+4. [curiosity gap] "Why does Claude Code forget your repo rules?" — 77
+5. [title-only] "CLAUDE.md explained." — 46 (no broken output)

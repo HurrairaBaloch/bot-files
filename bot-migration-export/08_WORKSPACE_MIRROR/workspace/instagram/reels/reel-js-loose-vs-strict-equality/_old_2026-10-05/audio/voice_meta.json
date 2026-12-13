@@ -1,0 +1,29 @@
+{
+ "engine": "kokoro-onnx (Kokoro-82M v1.0)",
+ "voice": "af_heart",
+ "speed": 0.82,
+ "texts": [
+  "In JavaScript, an empty array equals false. But put it in an if, and the code still runs.",
+  "Loose equals says true. That's because both sides get converted to numbers, and both become zero.",
+  "First, false becomes zero. Then the array becomes an empty string, which becomes zero. And zero equals zero, so it's true.",
+  "Yet an if checks truthiness, and every object is truthy, so it runs. Triple equals never converts types, so it's false.",
+  "Loose equality has more surprises. Empty string equals zero, null equals undefined, but null doesn't equal zero, and not a number never equals itself.",
+  "Recap. Double equals converts types first, objects are always truthy, so use triple equals by default."
+ ],
+ "files": [
+  "scene_00.wav",
+  "scene_01.wav",
+  "scene_02.wav",
+  "scene_03.wav",
+  "scene_04.wav",
+  "scene_05.wav"
+ ],
+ "durations": [
+  6.42,
+  6.83,
+  9.3,
+  8.46,
+  11.91,
+  7.62
+ ]
+}

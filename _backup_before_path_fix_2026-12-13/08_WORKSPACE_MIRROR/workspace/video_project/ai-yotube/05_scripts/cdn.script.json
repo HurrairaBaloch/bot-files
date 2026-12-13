@@ -1,0 +1,61 @@
+{
+  "id": "cdn",
+  "title": "How a CDN Works",
+  "category": "HOW IT WORKS",
+  "short": "CDN",
+  "theme": "orange",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "gap_s": 0.25,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "A *CDN* turns a *12,000 km* trip into *20 km*."
+    },
+    {
+      "id": "problem",
+      "text": "Say a website lives on one server, *12,000 km* away. Light in fiber cables moves about *200,000 km* a second. So one *round trip*, there and back, takes *120 milliseconds*. A new secure page needs about *3 round trips*. That's *360 milliseconds* before you see anything."
+    },
+    {
+      "id": "question",
+      "text": "So how does a *CDN* cut that wait? Let's build it."
+    },
+    {
+      "id": "step1",
+      "text": "Step one. Think of a *library*. The main library is far away. So your town has a small *branch* with copies of the *popular* books. A *CDN* does the same for websites. It keeps *copies* of files on *edge servers* in many cities."
+    },
+    {
+      "id": "step2",
+      "text": "Step two. You type the website's address. The CDN sends you to the *nearest* edge server. Now the trip is about *20 km*, not *12,000 km*. Light covers that in under *1 millisecond*."
+    },
+    {
+      "id": "step3",
+      "text": "Step three. The edge checks. Do I have this file? If yes, that's a *cache hit*. It sends the copy right away. If not, that's a *cache miss*. It gets the file from the main server *once*, keeps a copy, and the next person nearby gets a *hit*."
+    },
+    {
+      "id": "twist",
+      "text": "But wait. What if the website *changes* the file? The edge still has the *old* copy. So users see the *old* page."
+    },
+    {
+      "id": "step4",
+      "text": "Step four. Every copy gets an *expiry time*, like *1 hour*. This is called *TTL*, time to live. After that, the edge checks with the main server again. If it's urgent, the site can *purge*, which deletes the old copies everywhere. And that's how a CDN turns a *12,000 km* trip into *20 km*."
+    },
+    {
+      "id": "save",
+      "text": "*Save* this for your next *interview*."
+    },
+    {
+      "id": "recap",
+      "text": "So, a CDN keeps *copies* near you, sends you to the *nearest edge*, serves a *hit* or fetches on a *miss*, and lets old copies *expire*. Four steps, and that's a CDN."
+    },
+    {
+      "id": "edge",
+      "text": "Now the edge case. What if the page shows your own *bank balance*? *Comment* how you'd handle it."
+    },
+    {
+      "id": "cta",
+      "text": "Could you explain a *CDN* in an interview? *Comment* below, and *follow* for more."
+    }
+  ]
+}

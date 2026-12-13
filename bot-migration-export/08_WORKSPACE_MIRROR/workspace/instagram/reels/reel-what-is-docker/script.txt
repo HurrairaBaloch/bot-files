@@ -1,0 +1,5 @@
+Most apps break when the machine changes — different OS, missing libs, wrong runtime.
+Docker packages your app with its runtime into an image.
+That image runs as a container — same process isolation, same filesystem, same everywhere.
+Watch the flow: code, then image, then container.
+Takeaway: Docker is reproducible environments — not just virtual machines lite.

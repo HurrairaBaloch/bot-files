@@ -1,0 +1,34 @@
+[
+  {
+    "id": "hook",
+    "text": "Five languages, but still stuck building alone?"
+  },
+  {
+    "id": "payoff",
+    "text": "One language deeply beats five shallow starts. Here is the test."
+  },
+  {
+    "id": "quiz",
+    "text": "Who can finish a small app? A, someone who switches languages every week. Or B, someone who knows one well?"
+  },
+  {
+    "id": "answer",
+    "text": "Pick B. Depth means debugging errors, testing changes, and understanding your data, not just memorizing syntax."
+  },
+  {
+    "id": "analogy",
+    "text": "It is like cooking. Learn to finish one meal before collecting five recipe books."
+  },
+  {
+    "id": "action",
+    "text": "Choose one language for your goal. Build a small project, fix its bugs, then explain your decisions."
+  },
+  {
+    "id": "transfer",
+    "text": "Loops, data structures, and debugging habits transfer when you learn another language later."
+  },
+  {
+    "id": "verdict",
+    "text": "Breadth comes later. One language wins when you can actually build. Deep or shallow?"
+  }
+]

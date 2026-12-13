@@ -1,0 +1,51 @@
+{
+  "slug": "reel-java-hashmap-mutable-key",
+  "source_path": "/workspace/instagram/reels/reel-java-hashmap-mutable-key/out",
+  "title": "Java HashMap: 1 Key Change Lost My Entry",
+  "alt_titles": [
+    "Java HashMap Lost My Entry After 1 Key Change",
+    "Java HashMap Interview Question: 1 Key Change Lost It"
+  ],
+  "spoken_keyword_check": "'HashMap' spoken at ~2 s ('...and your HashMap lost the entry') and 'HashMap returns null' on screen from frame 0",
+  "description": "Java interview question #15: why does HashMap get return null after you change a key, even though size still says 1?\nHashMap uses the key's hashCode to pick a bucket. A List's hash comes from its contents, so adding \"b\" after put changes the hash. get looks in the new bucket, misses the old entry and returns null. The entry is still in the map, just filed under the old hash. Fix: never change a key after put. Use immutable keys like String or List.of.\nCode from the video (Java 17): mutated key prints null, then 1. Immutable key prints Ana.\n\nSystem design mistakes that fail interviews: https://youtu.be/0YzZpwNnViw\n\nFollow ByteCode Media:\nInstagram: https://www.instagram.com/bytecodemedia/\nFacebook: https://www.facebook.com/profile.php?id=61594163806336\n\n#shorts #coding #programming #developer #softwareengineer #tech\n\nOne word in the comments: LIST or STRING?\n",
+  "pinned_comment": "One word in the comments: LIST or STRING?",
+  "series_number": 15,
+  "tags": [
+    "java hashmap",
+    "java hashmap interview questions",
+    "java hashmap explained",
+    "java hashmap tutorial",
+    "hashmap in java",
+    "hashmap in java interview questions",
+    "java hashcode and equals",
+    "java equals and hashcode contract",
+    "java collections interview questions",
+    "java map interview questions",
+    "java interview questions",
+    "coding interview",
+    "programming",
+    "coding",
+    "software engineer"
+  ],
+  "playlist": "Interview Questions",
+  "related_video": "0YzZpwNnViw",
+  "made_for_kids": false,
+  "category": "Science & Technology",
+  "language": "English",
+  "duration_s": 54.7,
+  "resolution": "1080x1920",
+  "aspect_ratio": "9:16",
+  "has_audio": true,
+  "sha256": "ebd799069933d0622915900413a810af08199024609853b5cb9a75a8a1c1c771",
+  "thumbnail": "cover.png",
+  "problems": [
+    "HOLD 2026-10-20: tech expert REVISE 82; waiting for fb-in YouTube-ready version (see HOLD.txt). Unblock when a new sha arrives."
+  ],
+  "blocked": true,
+  "warnings": [],
+  "draft_source": "ByteCode YouTube SEO pack 2026-10-20 (awaiting tech expert APPROVE)",
+  "staged_at": "2026-10-20T09:21:15",
+  "hashtags": "#shorts #coding #programming #developer #softwareengineer #tech",
+  "length_priority": "low (>45s; target 20-35s)",
+  "planned_publish": "2026-10-20 15:00 PKT if APPROVE arrives by ~14:55, else 2026-10-21 10:00 PKT"
+}

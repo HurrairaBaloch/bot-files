@@ -1,0 +1,147 @@
+{
+  "language": "en",
+  "prob": 1,
+  "duration": 114.31325,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.48,
+      "text": "Let's build an AI data center."
+    },
+    {
+      "start": 2.48,
+      "end": 8.88,
+      "text": "Inside a vast hall with a massive supply of power and water, rows of steel racks are installed,"
+    },
+    {
+      "start": 8.88,
+      "end": 11.76,
+      "text": "each one fed by power cables running overhead."
+    },
+    {
+      "start": 11.76,
+      "end": 16.88,
+      "text": "Into those racks go the servers, packed with GPUs, the chips that power AI,"
+    },
+    {
+      "start": 16.88,
+      "end": 22.4,
+      "text": "each with its own high bandwidth memory running quadrillions of calculations every second."
+    },
+    {
+      "start": 22.4,
+      "end": 27.04,
+      "text": "Alongside them, CPUs run the system and keep the GPUs fed with work."
+    },
+    {
+      "start": 27.04,
+      "end": 30.88,
+      "text": "The biggest AI models train on thousands of GPUs together."
+    },
+    {
+      "start": 30.88,
+      "end": 34.96,
+      "text": "So NVLink switches tie GPUs together at extreme speed."
+    },
+    {
+      "start": 34.96,
+      "end": 40.72,
+      "text": "Inside each server or across an entire rack, every GPU gets its own network card."
+    },
+    {
+      "start": 40.72,
+      "end": 44.72,
+      "text": "Optical transceivers turn its data into light that races through layers of"
+    },
+    {
+      "start": 44.72,
+      "end": 51.2,
+      "text": "InfiniBand or Ethernet switches until tens of thousands of GPUs work as one giant computer."
+    },
+    {
+      "start": 51.2,
+      "end": 57.6,
+      "text": "To learn, they need data, streamed non-stop from ultra-fast NVMe storage on a network of its own."
+    },
+    {
+      "start": 57.6,
+      "end": 59.84,
+      "text": "All that computing turns into heat."
+    },
+    {
+      "start": 59.84,
+      "end": 64.88,
+      "text": "A single rack can put out over 100 kilowatts, far more than air can handle."
+    },
+    {
+      "start": 64.88,
+      "end": 69.36,
+      "text": "So coolant distribution units pump liquid through cold plates on the hottest chips,"
+    },
+    {
+      "start": 69.36,
+      "end": 73.2,
+      "text": "air handlers cool to rest, and the heat flows out to cooling towers."
+    },
+    {
+      "start": 73.2,
+      "end": 77.2,
+      "text": "And to reach the world, fiber optic cables from multiple internet providers"
+    },
+    {
+      "start": 77.2,
+      "end": 81.28,
+      "text": "enter through separate paths so no single cut can take us offline."
+    },
+    {
+      "start": 81.28,
+      "end": 83.2,
+      "text": "Finally, we protect it all."
+    },
+    {
+      "start": 83.2,
+      "end": 86.96,
+      "text": "Batteries and diesel generators keep everything running if the grid fails."
+    },
+    {
+      "start": 86.96,
+      "end": 92.08,
+      "text": "Early smoke detection and fire suppression, fences, man traps, biometric doors,"
+    },
+    {
+      "start": 92.08,
+      "end": 96.72,
+      "text": "and a control room watching every watt, every degree, every drop of coolant,"
+    },
+    {
+      "start": 96.72,
+      "end": 99.76,
+      "text": "with a separate management network that reaches every machine,"
+    },
+    {
+      "start": 99.76,
+      "end": 101.84,
+      "text": "even if the main network goes down."
+    },
+    {
+      "start": 101.84,
+      "end": 105.76,
+      "text": "Flip the switch. Power flows in. GPUs fire."
+    },
+    {
+      "start": 105.76,
+      "end": 109.12,
+      "text": "Heat flows out. And a model begins to learn."
+    },
+    {
+      "start": 109.12,
+      "end": 111.04,
+      "text": "That's an AI data center."
+    },
+    {
+      "start": 111.04,
+      "end": 114.24,
+      "text": "A factory that turns electricity into intelligence."
+    }
+  ]
+}

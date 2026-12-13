@@ -1,0 +1,45 @@
+{
+ "pass": false,
+ "me": {
+  "dir": "reels/remotion-password-already-leaked",
+  "id": "code-graphite",
+  "bg": "#16181D",
+  "bg_sampled": "#16161E",
+  "accent": "#FACC15",
+  "accent2": "#4ADE80"
+ },
+ "compared": [
+  {
+   "when": "2026-11-02 ig_10:00",
+   "other": "reels/remotion-uuid-vs-autoincrement",
+   "other_id": "network-teal",
+   "bg_dE": 13.3,
+   "min_accent_dE": 21.3,
+   "same_day": false,
+   "issues": [
+    "bg dE=13.3<20.0"
+   ]
+  },
+  {
+   "when": "2026-11-02 fb_10:30",
+   "other": "reels/remotion-laptop-specs-coding",
+   "other_id": "hardware-copper",
+   "bg_dE": 14.8,
+   "min_accent_dE": 40.9,
+   "same_day": false,
+   "issues": [
+    "bg dE=14.8<20.0"
+   ]
+  },
+  {
+   "when": "2026-11-01 ig_10:00",
+   "other": "reels/remotion-senior-code-rules",
+   "other_id": null,
+   "bg_dE": 89.8,
+   "min_accent_dE": 48.1,
+   "same_day": false,
+   "issues": []
+  }
+ ],
+ "info": "reels/remotion-uuid-vs-autoincrement: bg dE=13.3<20.0; reels/remotion-laptop-specs-coding: bg dE=14.8<20.0"
+}

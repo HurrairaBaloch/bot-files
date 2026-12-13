@@ -1,0 +1,8 @@
+Your checkout just timed out — and the email never sent.
+Message queues — Kafka and RabbitMQ — why you need one.
+You'll learn what a message queue is, and why backends use one.
+What: a message queue sits between producers and consumers. Producers publish jobs or events; consumers process them asynchronously. Kafka and RabbitMQ are common tools for this pattern.
+How: your API receives an order, puts a message on the queue, then a worker picks it up — sends the email, charges the card, updates inventory. The producer does not wait. Retries and buffering absorb traffic spikes.
+Sync call chains make every step wait. A queue decouples them so your API stays fast.
+Takeaway: queues decouple producers from consumers so spikes don't take down your API.
+Follow Bytecodemedia for more backend deep-dives.

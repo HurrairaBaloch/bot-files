@@ -1,0 +1,52 @@
+[
+ {
+  "id": "hook",
+  "text": "Your first C program crashed with no explanation.",
+  "tts": "Your first C program crashed, with no explanation."
+ },
+ {
+  "id": "tryit",
+  "text": "Run it: C says segmentation fault. Python names the line.",
+  "tts": "Run it. C says, segmentation fault. Python names the line."
+ },
+ {
+  "id": "analogy",
+  "text": "Like driving: automatic first, manual next, race car last.",
+  "tts": "Like driving. Automatic first, manual next, race car last."
+ },
+ {
+  "id": "t1",
+  "text": "Easiest: Python and JavaScript. No compile, memory cleans itself.",
+  "tts": "Easiest: Python and JavaScript. No compile, and memory cleans itself."
+ },
+ {
+  "id": "t2",
+  "text": "Next: TypeScript, Go, Java. A compiler checks your types first.",
+  "tts": "Next: TypeScript, Go, and Java. A compiler checks your types first."
+ },
+ {
+  "id": "t3",
+  "text": "Harder: C and C++. You allocate and free memory yourself.",
+  "tts": "Harder: C, and C plus plus. You allocate and free memory yourself."
+ },
+ {
+  "id": "t4",
+  "text": "Hardest: Rust. Its borrow checker blocks code until ownership is right.",
+  "tts": "Hardest: Rust. Its borrow checker blocks code until ownership is right."
+ },
+ {
+  "id": "fix",
+  "text": "So start where errors name the line. Fix it, run it, climb.",
+  "tts": "So start where errors name the line. Fix it, run it, then climb."
+ },
+ {
+  "id": "recap",
+  "text": "Easy: no compile. Medium: types. Hard: memory and ownership.",
+  "tts": "Easy: no compile. Medium: types. Hard: memory, and ownership."
+ },
+ {
+  "id": "cta",
+  "text": "Verdict: start with Python. That crash was never your fault.",
+  "tts": "My verdict? Start with Python. That crash was never your fault."
+ }
+]

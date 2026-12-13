@@ -1,0 +1,11 @@
+This cloud command failed over one word.
+AWS calls a server EC2. Azure calls it a Virtual Machine.
+Like two phone brands: different names, same calls and photos.
+One: servers. EC2 versus Azure Virtual Machines.
+Two: file storage. S3 versus Azure Blob Storage.
+Quick vote: type 1 for AWS, or 2 for Azure.
+Three: code without servers. Lambda versus Azure Functions.
+AWS wins if local jobs want it. Azure wins at Microsoft shops.
+Learn one first. The ideas carry over.
+Servers, storage, serverless. Same ideas, different names.
+So which first? Type 1 for AWS, or 2 for Azure.

@@ -1,0 +1,9 @@
+[
+ {"id":"hook","text":"Think nobody still uses the password, password? Think again."},
+ {"id":"count","text":"Have I Been Pwned has seen it in data breaches over 52 million times."},
+ {"id":"warn","text":"So is yours leaked? Never type it into a random site to find out."},
+ {"id":"hash","text":"The safe check: your device hashes it with SHA-1 and sends only the first 5 characters.","tts":"The safe check: your device hashes it with SHA 1 and sends only the first 5 characters."},
+ {"id":"match","text":"The site sends back every leaked hash with that start, and your device compares the rest locally."},
+ {"id":"do","text":"If it matches, change it everywhere, use a password manager, and turn on two-factor."},
+ {"id":"verdict","text":"Leaked passwords get tried first. Will you check yours? Yes or no?"}
+]

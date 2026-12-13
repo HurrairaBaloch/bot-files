@@ -1,0 +1,18 @@
+Unix vs Linux: same terminal feel, different lineage. Linux is not just "free Unix."
+
+Unix started at Bell Labs in 1969 and became a whole family of systems.
+Linux is a kernel Linus Torvalds started in 1991. It shares ideas with Unix, not the original Unix source code.
+UNIX in all caps is a trademark of The Open Group. Only certified systems may use that name.
+Most Linux distros are Unix-like, not certified UNIX.
+Android runs the Linux kernel. macOS is Darwin-based (Unix-family), not Linux.
+uname -s prints Linux on a Linux kernel and Darwin on macOS.
+
+Sources: The Open Group UNIX standard https://www.opengroup.org/membership/forums/platform/unix and the UNIX Certified Products register https://www.opengroup.org/openbrand/register/
+
+Watch next: Linux Folders Finally Make Sense: What /etc, /bin, /home and /var Actually Hold: https://youtu.be/jYN2qNkGYO0
+
+Subscribe: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+#shorts #coding #programming #developer #softwareengineer #tech
+
+Got it? Yes or no?

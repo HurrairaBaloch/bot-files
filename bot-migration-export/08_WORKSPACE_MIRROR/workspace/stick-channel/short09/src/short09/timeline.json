@@ -1,0 +1,29 @@
+{
+  "duration": 45,
+  "fps": 30,
+  "tries": [2.0, 6.4, 10.6],
+  "jerkDur": 0.9,
+  "backEnds": [0, 0],
+  "slumpEnd": 17.0,
+  "pickup": 17.85,
+  "ignite": 19.6,
+  "inspectEnd": 22.2,
+  "snap": 24.6,
+  "walkFreeEnd": 36.0,
+  "armsUpEnd": 39.4,
+  "ctaStart": 39.4,
+  "bubble": { "s": 12.4, "e": 14.6, "text": "I'M LOST." },
+  "captions": [
+    { "s": 2.4, "e": 4.4, "text": "STUMBLE 1 — CAN'T SEE.", "gold": ["STUMBLE", "1"] },
+    { "s": 6.8, "e": 8.6, "text": "STUMBLE 2 — SAME FOG.", "gold": ["STUMBLE", "2", "FOG"] },
+    { "s": 11.0, "e": 12.4, "text": "STUMBLE 3 — LOST.", "gold": ["STUMBLE", "3"] },
+    { "s": 14.8, "e": 17.0, "text": "HE WANTS THE WHOLE ROAD.", "gold": ["ROAD"] },
+    { "s": 17.2, "e": 19.5, "text": "BUT LOOK DOWN.", "gold": ["DOWN"] },
+    { "s": 19.7, "e": 22.2, "text": "ONE SMALL LIGHT.", "gold": ["LIGHT"] },
+    { "s": 22.4, "e": 24.5, "text": "IT SHOWS ONE STEP.", "gold": ["STEP"] },
+    { "s": 24.7, "e": 27.0, "text": "ONE STEP IS ENOUGH.", "gold": ["STEP"] },
+    { "s": 27.2, "e": 30.6, "text": "THE FOG NEVER LIFTED.", "gold": ["FOG"] },
+    { "s": 30.8, "e": 34.8, "text": "YOU DON'T NEED THE WHOLE ROAD.", "gold": ["ROAD"] },
+    { "s": 35.0, "e": 39.2, "text": "JUST LIGHT THE NEXT STEP.", "gold": ["LIGHT", "STEP"] }
+  ]
+}

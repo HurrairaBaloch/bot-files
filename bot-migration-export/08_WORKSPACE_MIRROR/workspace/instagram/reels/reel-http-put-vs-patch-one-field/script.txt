@@ -1,0 +1,9 @@
+You sent put to change one field, and your user lost their name.
+Why did the server wipe it? On a real local server, put leaves only the city.
+Put is like handing in a brand new form: every box you leave blank is erased. Patch is a sticky note on one box.
+Put means replace. The server stores exactly what you send, so city alone becomes the whole user.
+Patch means change part of it. The server merges your field into what is already there.
+The fix: for one field, send patch. Use put only when you send the full object.
+Put swaps the whole thing. Patch edits just what you send.
+Send this to whoever builds your update endpoint. Which would you ship: put, or patch?
+Still sending put for one field?

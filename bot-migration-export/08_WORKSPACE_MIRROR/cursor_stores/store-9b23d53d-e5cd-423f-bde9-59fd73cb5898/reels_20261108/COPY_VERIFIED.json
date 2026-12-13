@@ -1,0 +1,42 @@
+{
+  "/cursor/stores/store-9b23d53d-e5cd-423f-bde9-59fd73cb5898/reels_20261108/remotion-one-language-deeply": {
+    "files": 112,
+    "changed": 64,
+    "sha256": "37b287874d0fd4349ad0bde852069646bf62325dee4dcb1bc510c2c4548b08b2",
+    "strict_caption_gate_pass": true,
+    "revised_non_opening_pass": true,
+    "approval_sha_verified": true,
+    "status": "ready",
+    "score": 86
+  },
+  "/workspace/backup/reels_20261108/remotion-one-language-deeply": {
+    "files": 112,
+    "changed": 64,
+    "sha256": "37b287874d0fd4349ad0bde852069646bf62325dee4dcb1bc510c2c4548b08b2",
+    "strict_caption_gate_pass": true,
+    "revised_non_opening_pass": true,
+    "approval_sha_verified": true,
+    "status": "ready",
+    "score": 86
+  },
+  "/cursor/stores/store-9b23d53d-e5cd-423f-bde9-59fd73cb5898/reels_20261108/remotion-is-java-dead": {
+    "files": 123,
+    "changed": 67,
+    "sha256": "fd1cb722fe33410d53505e227b73df633d5ca87054dbfc27144acb57d596609c",
+    "strict_caption_gate_pass": true,
+    "revised_non_opening_pass": true,
+    "approval_sha_verified": true,
+    "status": "ready",
+    "score": 86
+  },
+  "/workspace/backup/reels_20261108/remotion-is-java-dead": {
+    "files": 123,
+    "changed": 67,
+    "sha256": "fd1cb722fe33410d53505e227b73df633d5ca87054dbfc27144acb57d596609c",
+    "strict_caption_gate_pass": true,
+    "revised_non_opening_pass": true,
+    "approval_sha_verified": true,
+    "status": "ready",
+    "score": 86
+  }
+}

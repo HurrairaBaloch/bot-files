@@ -1,0 +1,62 @@
+{
+  "date": "2026-11-08",
+  "status": "APPROVED",
+  "proposed_at": "2026-11-07 17:55 PKT",
+  "proposed_to": "tech expert",
+  "resume_note": "First IG+FB day after Nov 5 stop (Waqas restart from Nov 8: IG 10:00 + FB 10:30). Builds use the 5 rotating formats from shorts_redesign_2026-11-07/REDESIGN.md; centered icon-tile cover banned; frame 0 must read at 180px.",
+  "slots": {
+    "ig_10:00": {
+      "type": "new",
+      "bank_rank": 31,
+      "title": "Why learning one language deeply beats learning five",
+      "line": "Running scenario: a junior knows a bit of Python, JS, Java, Go and Rust and still fails interviews. Wrong idea struck out on frame 0 (\"collect languages\"). Cover verdict: \"One language wins.\" Concepts transfer (loops, data structures, debugging); depth gets the job. Close with Type 1 or 2: deep in one, or shallow in five? No salary numbers.",
+      "dup_check": "clear (checked 211 past Reel/Short items + rotation-log + PUBLISHED + shorts_queue/shorts_original): 0 content hits; only prior proposal backup mentions. Not a close variant of the Oct 29 languages-ranked Reel (#3) or \"what each language is used for\" (#24 unused).",
+      "theme_pref": "Avoid themes used Nov 4\u20135 (web-coral, network-teal/graphite, terminal-sand, AI-path colours). Strong contrast vs FB slot. Prefer a clean career/decision palette with verdict on cover.",
+      "cover_verdict": "One language wins.",
+      "approved": true,
+      "status": "APPROVED",
+      "format": "quiz"
+    },
+    "fb_10:30": {
+      "type": "new",
+      "bank_rank": 28,
+      "title": "Is Java dead? Where Java still runs the world",
+      "line": "Broad VS / Type 1 or 2 for FB: \"Dead or alive?\" Wrong idea struck out on frame 0 (\"Java is outdated\"). Where it still runs: Android (historical + ecosystem), banks/backends (Spring), Minecraft Java Edition; cite TIOBE top-5 rank at build time only (no invented numbers). Flag: Java gotcha Reels exist; this is the big-picture defence, not == vs equals / HashMap. Easy comment pick: Type 1 dead / Type 2 alive.",
+      "dup_check": "clear (flag) (checked 211 past posts): 0 hits for \"java dead\"/\"java outdated\". Flags: Java gotcha Reels (string equals, HashMap, integer cache, char+char) are syntax traps; this is language overview.",
+      "theme_pref": "Clear deltaE vs IG slot; not web-coral/terminal-sand/navy/graphite from recent days. Prefer warm amber or steel-blue Java-defence look.",
+      "cover_verdict": "Java is not dead.",
+      "approved": true,
+      "status": "APPROVED",
+      "format": "terminal"
+    }
+  },
+  "crosspost_considered": {
+    "used": false,
+    "fb_paused": true,
+    "fb_top_candidate_held": "UUID (remotion-uuid-vs-autoincrement, 10.1x IG) held until FB resume condition met",
+    "reason": "Extra IG 14:00 swapped out by tech expert: no third slot approved; weak 11.1% hold."
+  },
+  "skipped": {
+    "5": "close variant of 10-29 hired-faster; also career listicle (FB hold risk)",
+    "10": "USED as ByteCode Short 70-remotion-unix-vs-linux; also Linux repeat",
+    "13": "Top-N listicle; IG prefers X-vs-Y first",
+    "15": "USED Nov 4 IG URL vs URI",
+    "17": "USED as ByteCode Short 72-remotion-ssh-public-key-login",
+    "21": "USED as ByteCode Short 73-remotion-json-vs-jsonl",
+    "25": "USED as ByteCode Short 71-remotion-claude-md-agents",
+    "27": "close to Nov 3 fastest-growing tech jobs",
+    "35": "USED Nov 4 FB password leaked",
+    "backup_ig": "reserve Selenium vs Playwright vs Cypress (concrete X-vs-Y, 0 dup hits) if #31 swapped",
+    "backup_fb": "#18 What really happens when you run python app.py, or #16 design patterns, or #13 terminal tools"
+  },
+  "approved_at": "2026-11-07 17:51 PKT",
+  "approved_by": "tech expert (relayed approval)",
+  "swapped_out": {
+    "extra_ig_14:00": {
+      "status": "SWAPPED_OUT",
+      "title": "The tech jobs growing fastest right now (and the skill behind each)",
+      "reason": "No third daily slot approved; schedule is one Reel per platform per day. 11.1% hold is too weak. Do not create a 14:00 routine."
+    }
+  },
+  "format_decision": "Quiz IG + terminal FB avoids both possible #70 whiteboard/split readings and #71 editor; explicit corrected brief."
+}

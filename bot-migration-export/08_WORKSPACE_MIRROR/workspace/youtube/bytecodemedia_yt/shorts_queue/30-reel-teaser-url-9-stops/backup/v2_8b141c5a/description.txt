@@ -1,0 +1,13 @@
+What happens when you type a URL? I timed example.com with curl on a real machine: the whole load took 0.065 seconds, and 9 things happened in that time.
+
+DNS (0.8 ms, cached), the TCP handshake (1.0 ms), TLS (done at 45.7 ms, the slow part), the HTTP request, the first byte (65.3 ms), the download, then the browser renders the page.
+
+Full 9-stop breakdown: https://youtu.be/EQ4_VQ7Ktyc
+
+Follow ByteCode Media:
+Instagram: https://www.instagram.com/bytecodemedia/
+Facebook: https://www.facebook.com/profile.php?id=61594163806336
+
+#shorts #coding #programming #developer #softwareengineer #tech
+
+Which stop is slowest on your site?

@@ -1,0 +1,28 @@
+{
+ "frame0": [
+  "Why can't anyone change your Python?",
+  "Comments"
+ ],
+ "frame0_broken_output": "'Comments' card (red icon) struck out in red at ~1s (the wrong fix); SnackDash: 1 change, 9 files",
+ "payoff": {
+  "t": 1.6,
+  "text": "Comments struck out -> Better rules"
+ },
+ "all": [
+  "Why can't anyone change your Python?",
+  "Five rules senior devs follow",
+  "1. DRY: write it once",
+  "2. KISS: keep it simple",
+  "3. YAGNI: skip the extras",
+  "4. One job per function",
+  "5. Fail fast at the door",
+  "Five rules, easy changes",
+  "Comments",
+  "Better rules",
+  "DRY",
+  "KISS",
+  "YAGNI",
+  "One job",
+  "Fail fast"
+ ]
+}

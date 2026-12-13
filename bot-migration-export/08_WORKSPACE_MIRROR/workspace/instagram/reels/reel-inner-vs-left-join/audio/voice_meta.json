@@ -1,0 +1,29 @@
+{
+ "engine": "kokoro-onnx (Kokoro-82M v1.0)",
+ "voice": "af_heart",
+ "speed": 0.82,
+ "texts": [
+  "I joined two tables, and three customers vanished. Here's exactly where they went.",
+  "Six customers in the table. An inner join returns only three, because it keeps just the rows that match on both sides.",
+  "A left join keeps every row from the left table. When a customer has no order, the order columns are simply null.",
+  "Want the customers with no orders? Left join, then keep the rows where the order id is null. There are our three missing customers.",
+  "Now the trap. Filter the right table in the where clause, and the null rows fail, so you get two. Move that filter into the on clause, and all six stay.",
+  "Recap. Inner keeps only matches, left keeps every row with nulls, and right table filters go in the on clause."
+ ],
+ "files": [
+  "scene_00.wav",
+  "scene_01.wav",
+  "scene_02.wav",
+  "scene_03.wav",
+  "scene_04.wav",
+  "scene_05.wav"
+ ],
+ "durations": [
+  5.58,
+  8.64,
+  7.75,
+  9.08,
+  10.49,
+  7.75
+ ]
+}

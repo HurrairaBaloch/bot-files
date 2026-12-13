@@ -1,0 +1,9 @@
+This new AI model can't write a sentence. On purpose.
+Jev versus LLMs.
+You'll learn what each one does, and when to use which.
+An LLM, like ChatGPT, writes text one token at a time. Great for chat and code, but the answer is a string that could be anything.
+Jev, launched this month by TypeSafe AI, is a decision model. You send your app's state, plus typed questions: pick an option, give a score, or answer yes or no.
+Jev answers them all in one parallel pass, each with a probability, and only from the options you defined. TypeSafe says a call takes seventy to five hundred milliseconds.
+Use an LLM for words, code, and open-ended reasoning. Use Jev for fast, repeated decisions, like routing tickets or scoring risk.
+Takeaway: LLMs write. Jev decides. It's early access, so test it on your own data.
+Follow Bytecodemedia for more AI breakdowns.

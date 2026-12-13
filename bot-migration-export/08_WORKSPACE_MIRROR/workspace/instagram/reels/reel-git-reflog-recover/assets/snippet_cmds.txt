@@ -1,0 +1,4 @@
+git reflog
+git branch rescue <hash>
+# or
+git reset --hard <hash>

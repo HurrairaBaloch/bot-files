@@ -1,0 +1,17 @@
+Token costs compared across providers.
+
+All AI APIs cost about the same, right? Wrong — token costs tell the real story.
+
+WHAT: APIs bill by tokens (chunks of text). Input (your prompt) and output (the reply) are priced separately — output usually costs more.
+
+HOW (list prices per 1M tokens, Sep 2026 — numbers move):
+• GPT-5.6 Terra — $2 in / $12 out
+• Claude Sonnet 5 — $2 in / $10 out
+• Gemini 3.8 Flash — $0.75 in / $3.75 out
+• Grok 4.7 — $2 in / $6 out
+
+Takeaway: A long reply costs more than a long prompt. Pick the model to the job — don't send a flagship where a small model would do.
+
+Follow @bytecodemedia for more AI foundations.
+
+#llm #ai #backend #techtips #softwareengineer

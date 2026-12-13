@@ -1,0 +1,23 @@
+{
+ "date": "2026-10-27",
+ "status": "APPROVED",
+ "note": "Docker (reel-what-is-docker 2026-09-19 + 5 Docker Reels, Short 18) and SQL vs NoSQL (IG+FB 2026-10-04, Short 09) already posted; tech expert's approval of those is void.",
+ "slots": {
+  "ig_10:00": {
+   "type": "{Tech} in Plain English",
+   "title": "CI/CD in plain English: how code ships without anyone pressing deploy",
+   "line": "Push code, robot tests it, robot ships it; CI = test every change automatically, CD = deliver/deploy it; a growing pipeline diagram (commit, build, test, deploy) with a red failed-test stop; example tool GitHub Actions named once.",
+   "approved": true,
+   "dup_check": "clear (checked 185 past posts; prior Kubernetes Reel 2026-10-06 FB blocked the Kubernetes topic)"
+  },
+  "fb_10:30": {
+   "type": "big VS",
+   "title": "AWS vs Azure: which cloud should you learn first?",
+   "line": "Two-colour VS (orange AWS vs blue Azure); same jobs side by side (servers EC2 vs Virtual Machines, storage S3 vs Blob Storage, serverless Lambda vs Functions); fair, each wins in real cases (startups/broad ecosystem vs Microsoft-heavy companies); no market-share numbers; 'Type 1 for AWS, 2 for Azure'.",
+   "approved": true,
+   "notes": "Fair VS, AWS orange vs Azure blue, no market-share numbers, don't crown a winner.",
+   "dup_check": "clear (checked 185 past posts)"
+  }
+ },
+ "approved_by": "tech expert 2026-10-26 12:50 PKT (ig CI/CD swap), 12:47 (fb)"
+}

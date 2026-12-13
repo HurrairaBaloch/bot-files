@@ -1,0 +1,171 @@
+{
+  "formatId": "terminal",
+  "themeId": "network-teal",
+  "date": "2026-11-09",
+  "staticCam": true,
+  "hook": {
+    "big": [
+      ""
+    ],
+    "win": {
+      "title": "",
+      "lines": []
+    },
+    "out": -5,
+    "back": 9999,
+    "shake": 9999
+  },
+  "titles": [
+    [
+      0,
+      "",
+      ""
+    ]
+  ],
+  "cam": [
+    [
+      0,
+      450,
+      500,
+      1
+    ]
+  ],
+  "nodes": [],
+  "arrows": [],
+  "fitEnd": false,
+  "topCaptions": [
+    [
+      0,
+      "Public-key login sends *no* password"
+    ],
+    [
+      "@You type",
+      "Your laptop prepares *session* data"
+    ],
+    [
+      "@Your laptop",
+      "Sign *session* data with your key"
+    ],
+    [
+      "@Only the",
+      "Only a *signature* crosses"
+    ],
+    [
+      "@Password auth",
+      "Password auth still *sends* it"
+    ],
+    [
+      "@Private key stays",
+      "Private key *stays* home"
+    ]
+  ],
+  "blocks": [
+    {
+      "type": "termfull",
+      "at": -0.5,
+      "title": "ada@laptop  \u2014  ssh",
+      "prompt": "ada@laptop:~$ ",
+      "cmd": "ssh ada@prod",
+      "prefill": true,
+      "lines": [
+        {
+          "at": 0,
+          "left": "debug1: Offering public key ",
+          "right": "ed25519",
+          "tone": "amber"
+        },
+        {
+          "at": 2.2,
+          "left": "debug1: Server accepts key",
+          "tone": "dim"
+        },
+        {
+          "at": 8.5,
+          "left": "Authenticated via public key  ",
+          "right": "ed25519",
+          "tone": "green"
+        },
+        {
+          "at": 11.0,
+          "left": "Welcome to prod",
+          "tone": "dim"
+        },
+        {
+          "at": 13.0,
+          "left": "ada@prod:~$ ",
+          "right": "\u2588",
+          "tone": "prompt"
+        }
+      ],
+      "notes": [
+        {
+          "at": 12.0,
+          "text": "# private key never uploaded"
+        },
+        {
+          "at": 14.0,
+          "text": "# server checks authorized_keys"
+        }
+      ],
+      "diagramAt": "@Only the",
+      "strikePasswordAt": "@Only the+0.8",
+      "footerAt": "@Only the+1.2",
+      "footer": "0 passwords sent",
+      "top": 450,
+      "height": 1000
+    },
+    {
+      "type": "checklist",
+      "at": "@Private key stays",
+      "items": [
+        "Sign session data + session id",
+        "Private key never sent",
+        "authorized_keys verifies",
+        "Shell opens on success"
+      ],
+      "step": 0.85,
+      "start": 0.2,
+      "counterLabel": "SSH steps",
+      "top": 515,
+      "height": 1000
+    }
+  ],
+  "motions": [
+    {
+      "type": "typing",
+      "at": "@Password auth",
+      "title": "compare",
+      "prompt": "# ",
+      "cmd": "password auth: password",
+      "out": [
+        "publickey auth: signature",
+        "RFC 4252, section 7"
+      ],
+      "cps": 16,
+      "startAt": 0.2,
+      "top": 515,
+      "height": 900
+    },
+    {
+      "type": "springwords",
+      "at": "@Keys or",
+      "words": [
+        "Keys",
+        "or",
+        "passwords?"
+      ],
+      "accent": [
+        0
+      ],
+      "step": 0.45,
+      "sub": "comment below",
+      "top": 515,
+      "height": 900,
+      "size": 100
+    }
+  ],
+  "theme": {
+    "ink": "#E8EEF4",
+    "sub": "#9DB3C0"
+  }
+}

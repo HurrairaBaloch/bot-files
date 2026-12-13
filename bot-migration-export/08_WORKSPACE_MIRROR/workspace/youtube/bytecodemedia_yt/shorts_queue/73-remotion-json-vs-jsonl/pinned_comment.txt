@@ -1,0 +1,1 @@
+JSONL (NDJSON) = one JSON object per line. Fine-tune datasets prefer it because you can stream, append, and survive a bad line. Array or JSONL for your next dump? How ChatGPT works: https://youtu.be/52Esovl-QW4

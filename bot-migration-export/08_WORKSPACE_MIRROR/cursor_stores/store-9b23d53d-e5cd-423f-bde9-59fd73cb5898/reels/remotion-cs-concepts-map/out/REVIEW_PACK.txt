@@ -1,0 +1,35 @@
+REVIEW PACK reels/remotion-cs-concepts-map (ig_10:00 2026-10-31) style=remotion_smooth 1080x1920 60fps, engine pipeline/remotion/engine (safe-area + end-card build)
+mp4: /workspace/instagram/reels/remotion-cs-concepts-map/out/reel.mp4
+sha256: 1924074aeee9335f1af2ead4c68d47e61364e3ab00b222f544e7a8cabe56bd1c
+duration: 51.6s (incl. 1.8s end card)  LUFS: -14.0 (TP -1.4 dBTP), soft lofi music bed under VO
+voice: Kokoro af_heart speed 0.85
+gates: ALL PASS {"duration_35_55": true, "first_frame_check": true, "tech_spelling": true, "empty_frame_check": true, "early_payoff_6s": true, "spoken_hook_problem_first": true, "safe_zone_4x5_icons": true, "end_card_logo_subscribe": true}
+safe-zone grab: /workspace/instagram/reels/remotion-cs-concepts-map/out/safe_zone_overlay.png
+end card grab: /workspace/instagram/reels/remotion-cs-concepts-map/out/end_card.png
+review sheet: /workspace/instagram/reels/remotion-cs-concepts-map/out/review_sheet.jpg   cover: /workspace/instagram/reels/remotion-cs-concepts-map/out/cover.png
+YouTube link: https://youtu.be/0YzZpwNnViw (oEmbed 200: "System Design Interview: 5 Mistakes That Fail You")
+final map text scale: ~0.83x (2 columns, >=0.8x)
+script: Your search went from instant to forty-one seconds. Why? Six computer science ideas explain bugs like this. Here they are, in one map. Big O tells you how work grows as data grows. A loop inside a loop gets slow, fast. Recursion is a function that calls itself on a smaller piece, like folders inside folders. A hash table finds any item by its key in one step, like a coat check ticket. Trees and graphs store connections. Folders are a tree. Your friends list is a graph. The stack holds short-lived function data. The heap holds objects that live longer. Concurrency means many tasks at once. Two tasks touching the same data can collide. Learn these six, and forty-one seconds goes back to instant.
+Layout: 6 rounded cards in 2 columns x 3 rows, colour-filled icon tiles, numbered slots appear at "Here they are", each card lights as spoken, final zoom-out = full map (no arrow flow).
+
+CAPTION:
+Your search went from instant to 41 seconds. One of these 6 ideas explains why. 🧠
+
+Big-O: how work grows as data grows.
+Recursion: a function that calls itself on a smaller piece.
+Hash table: find any item by its key in one step.
+Trees & graphs: how connections are stored.
+Stack vs heap: short-lived vs long-lived memory.
+Concurrency: many tasks at once, and how they collide.
+
+Save this, and send it to a friend who is learning to code.
+
+Which one still confuses you? Comment one word.
+
+#coding #programming #developer #computerscience #softwareengineer
+
+Full deep dive on YouTube: https://youtu.be/0YzZpwNnViw
+
+
+REVISION 2026-10-30 (REVISE 80 fixes): static full-grid camera (no pans), active card highlighted; empty slots draw in during intro beat; grid scale 0.956x (~1.15x larger, width-limited — 1.5x would exceed safe box x 40-940). Facts unchanged.
+sha256: 1924074aeee9335f1af2ead4c68d47e61364e3ab00b222f544e7a8cabe56bd1c

@@ -1,0 +1,8 @@
+JavaScript sort() puts 10 before 2, while Python sorts numbers correctly. JavaScript's default sort converts numbers to strings and compares them character by character. The fix: pass a compare function, a minus b, so the numbers sort as numbers.
+
+Which language surprised you more? Comment JS or PY.
+
+Subscribe for daily coding explainers: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+Follow: Instagram https://www.instagram.com/bytecodemedia/ | Facebook https://www.facebook.com/profile.php?id=61594163806336
+
+#shorts #coding #programming #developer #softwareengineer #tech

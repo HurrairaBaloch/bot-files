@@ -1,0 +1,15 @@
+{
+  "name": "reel-typescript-any-vs-unknown",
+  "version": "1.0.0",
+  "description": "**Every new Reel must be built with this template** (VIRAL-QUALITY STANDARD, 2026-09-25; HOOK_AND_TOPIC_RULES.md §7–8). Old per-reel scripts and the Remotion setup are legacy and are kept as they were. Don't use them for new Reels.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^5.6.3"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "mindstick-short11",
+  "version": "1.0.0",
+  "description": "MindStick Animated Short #11 \u2014 Sharpen the Axe (Remotion + numpy audio)",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts AxeShort final/mindstick_short11_sharpen_the_axe.mp4 --codec=h264 --pixel-format=yuv420p --crf=18 --audio-bitrate=256k",
+    "still": "remotion still src/index.ts AxeShort"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.242",
+    "@remotion/cli": "^4.0.242",
+    "@remotion/media-utils": "^4.0.242"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.1",
+    "typescript": "^5.6.3"
+  }
+}

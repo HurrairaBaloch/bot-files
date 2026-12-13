@@ -1,0 +1,35 @@
+Mira types ssh on a cafe laptop and lands on the ShopLane staging box with no password prompt. So did SSH quietly send her password? No. With key login, nothing secret ever leaves her laptop. The server only gets a signature, and that is enough.
+
+In this video, ByteCode Media follows one real login from start to finish. We cover what password login actually sends (RFC 4252 says the password is in the packet, encrypted by the transport), how ssh-keygen -t ed25519 creates the private key id_ed25519 and the public key id_ed25519.pub (32-byte public key, 64-byte signatures), how ssh-copy-id and the authorized_keys file teach the server your key and why sshd refuses it when the file or folder is writable by others, how the publickey challenge works (the laptop signs the session identifier, user name and key, and the server checks it with the public key), how the Diffie-Hellman key exchange builds six session keys and how the host key and known_hosts prove the server, what SSH still does not hide (IP addresses, port 22, the version banner, packet sizes and timing), and how ssh-agent, ssh-add -t and agent forwarding with ssh -A really work.
+
+CHAPTERS
+0:00 Password myth struck: what SSH really sends
+0:55 Key pair created: ssh-keygen -t ed25519
+1:38 authorized_keys: teach the server your key
+2:13 Challenge and signed reply
+2:51 Session keys: the key exchange before login
+3:35 What SSH does not hide
+4:15 ssh-agent, passphrase and agent forwarding
+4:50 Recap table
+
+WHO THIS IS FOR
+Developers, students and anyone who uses git over SSH, deploys to servers, or just wants to know what ssh actually does when it logs you in.
+
+Sources:
+RFC 4252, SSH Authentication Protocol (publickey method section 7, password method section 8): https://www.rfc-editor.org/rfc/rfc4252
+RFC 4253, SSH Transport Layer Protocol (identification string 4.2, key exchange output 7.2, Diffie-Hellman exchange hash 8): https://www.rfc-editor.org/rfc/rfc4253
+RFC 8709, Ed25519 and Ed448 public key algorithms for SSH: https://www.rfc-editor.org/rfc/rfc8709
+OpenSSH ssh-keygen(1): https://man.openbsd.org/ssh-keygen.1
+OpenSSH sshd(8), AUTHORIZED_KEYS FILE FORMAT and FILES: https://man.openbsd.org/sshd.8
+OpenSSH ssh(1), host keys and known_hosts: https://man.openbsd.org/ssh.1
+OpenSSH ssh-agent(1): https://man.openbsd.org/ssh-agent.1
+OpenSSH ssh-add(1), -t life: https://man.openbsd.org/ssh-add.1
+OpenSSH ssh_config(5), ForwardAgent and ObscureKeystrokeTiming: https://man.openbsd.org/ssh_config.5
+ssh-copy-id(1): https://man7.org/linux/man-pages/man1/ssh-copy-id.1.html
+
+Watch next, JWT vs Session authentication: https://youtu.be/j757KujtgXM
+Linux folders finally make sense: https://youtu.be/jYN2qNkGYO0
+
+Subscribe for more: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+#ssh #linux #cybersecurity #devops #programming

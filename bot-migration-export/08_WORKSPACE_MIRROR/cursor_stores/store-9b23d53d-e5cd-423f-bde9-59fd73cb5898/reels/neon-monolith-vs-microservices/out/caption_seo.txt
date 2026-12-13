@@ -1,0 +1,13 @@
+Monolith vs microservices: what happens when one feature crashes?
+
+In a monolith, checkout, login and reports run in one process. If reports crashes the process, checkout goes down too.
+
+With microservices, each feature runs and deploys on its own, so a reports crash leaves checkout online. The cost: services talk over the network, so calls can fail and you need retries and monitoring.
+
+Common advice: start with a clean, modular monolith and split a service out when it needs its own scaling.
+
+Which would you ship first for a new app? Comment MONOLITH or MICRO 👇
+
+#coding #programming #developer #softwareengineer #tech
+
+Full deep dive on YouTube: https://youtu.be/0YzZpwNnViw

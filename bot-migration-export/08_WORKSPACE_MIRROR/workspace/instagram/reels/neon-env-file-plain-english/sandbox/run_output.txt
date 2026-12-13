@@ -1,0 +1,5 @@
+v20.19.2
+$ node app.js
+API key: undefined
+$ node --env-file=.env app.js
+API key: sk_test_123

@@ -1,0 +1,35 @@
+[
+ {
+  "id": "hook",
+  "text": "URL or URI? Most devs think they are rivals. They are not."
+ },
+ {
+  "id": "rfc",
+  "text": "Per RFC 3986, URI is the whole family. Any string that identifies a resource."
+ },
+ {
+  "id": "url",
+  "text": "A URL is a URI that says where to find it, like an https link.",
+  "tts": "A U R L is a U R I that says where to find it, like an H T T P S link."
+ },
+ {
+  "id": "urn",
+  "text": "A URN is a URI that only names it, like a book's ISBN. It never says where to fetch it.",
+  "tts": "A U R N is a U R I that only names it, like a book's I S B N. It never says where to fetch it."
+ },
+ {
+  "id": "both",
+  "text": "So a URI can be a locator, a name, or both.",
+  "tts": "So a U R I can be a locator, a name, or both."
+ },
+ {
+  "id": "whatwg",
+  "text": "And modern web specs, like WHATWG, just say URL for web addresses.",
+  "tts": "And modern web specs, like what-wig, just say U R L for web addresses."
+ },
+ {
+  "id": "verdict",
+  "text": "Every URL is a URI. In docs, URL is fine for anything you can fetch. URL or URI?",
+  "tts": "Every U R L is a U R I. In docs, U R L is fine for anything you can fetch. U R L or U R I?"
+ }
+]

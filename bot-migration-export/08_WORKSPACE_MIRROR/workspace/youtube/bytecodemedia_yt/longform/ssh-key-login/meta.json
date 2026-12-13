@@ -1,0 +1,93 @@
+{
+  "title": "How SSH Really Logs You In (No Password on the Wire)",
+  "tags": [
+    "how ssh works",
+    "ssh key authentication",
+    "ssh keys explained",
+    "ssh-keygen ed25519",
+    "authorized_keys",
+    "ssh public key private key",
+    "ssh login without password",
+    "ssh-agent",
+    "ssh-add",
+    "ssh agent forwarding",
+    "known_hosts",
+    "ssh key exchange",
+    "diffie hellman",
+    "openssh",
+    "linux commands"
+  ],
+  "chapters": [
+    [
+      0,
+      "Password myth struck: what SSH really sends"
+    ],
+    [
+      55,
+      "Key pair created: ssh-keygen -t ed25519"
+    ],
+    [
+      98,
+      "authorized_keys: teach the server your key"
+    ],
+    [
+      133,
+      "Challenge and signed reply"
+    ],
+    [
+      171,
+      "Session keys: the key exchange before login"
+    ],
+    [
+      215,
+      "What SSH does not hide"
+    ],
+    [
+      255,
+      "ssh-agent, passphrase and agent forwarding"
+    ],
+    [
+      290,
+      "Recap table"
+    ]
+  ],
+  "slot": "2026-11-09T18:00+05:00",
+  "playlist": "Linux & DevOps Basics",
+  "made_for_kids": false,
+  "altered": false,
+  "category": "Education",
+  "language": "English",
+  "end_screen": [
+    "j757KujtgXM",
+    "jYN2qNkGYO0",
+    "subscribe"
+  ],
+  "related_switch_shorts": [
+    "#72 SSH Short (Nov 9 11:00; not built/uploaded yet, id TBD)"
+  ],
+  "related_switch_optional": {
+    "zvW9ymy_h04": "#61 VPN, currently EQ4_VQ7Ktyc (switch only if tech expert agrees)",
+    "QwjzLk8taHo": "#67 password leaked, currently j757KujtgXM (judgement call)"
+  },
+  "theme": {
+    "id": "security-cream",
+    "bg": "#FFF8F1 cream + navy dot grid",
+    "accent": "#1E3A8A navy",
+    "laptop": "#0F766E teal",
+    "keys": "#B45309 gold",
+    "warn": "#DC2626 crimson",
+    "terminal": "#111C3D navy terminal cards",
+    "prev_longs": {
+      "port-already-in-use": "dark slate #0E1726 + amber #F5A524",
+      "uuid-vs-auto-increment": "light mint #F1F8F3 + emerald #059669"
+    }
+  },
+  "voice": "Kokoro af_heart, speed 0.89 (hook 0.95), 836 words",
+  "sha256": "494b29ef8358e751338aabadab25edc9bf1d4e513e2c4d5d68cf5840d5ff5a0c",
+  "duration": 340.27,
+  "revision": 1,
+  "status": "review_sent",
+  "composition": "/workspace/research/smooth_ref/pilot/app/src/ssh/SshLogin.tsx (id SshLogin)",
+  "status_note": "SendToAgent tool not available in the build run (2026-11-07); pack must be relayed to tech expert by the parent agent",
+  "review_sent_at": "2026-11-07 10:47 PKT"
+}

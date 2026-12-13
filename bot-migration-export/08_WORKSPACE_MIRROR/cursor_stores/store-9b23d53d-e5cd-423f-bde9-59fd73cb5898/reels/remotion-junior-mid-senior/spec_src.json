@@ -1,0 +1,321 @@
+{
+ "theme": {
+  "bg": "#FBF7F0",
+  "bgGrid": "rgba(120,80,30,0.08)",
+  "card": "#FFFFFF",
+  "ink": "#1F1A14",
+  "sub": "#6B5E4E",
+  "accent": "#EA580C",
+  "accent2": "#7C3AED",
+  "line": "#C9B9A3",
+  "bad": "#DC2626",
+  "shadow": "0 10px 30px rgba(31,26,20,0.10), 0 2px 6px rgba(31,26,20,0.06)"
+ },
+ "hook": {
+  "big": [
+   "3 years in.",
+   "Still junior?"
+  ],
+  "icon": "UserX",
+  "win": {
+   "title": "GitHub \u00b7 Pull request #212",
+   "lines": [
+    [
+     "ink",
+     "feat: checkout page"
+    ],
+    [
+     "bad",
+     "\u2715 Changes requested"
+    ],
+    [
+     "bad",
+     "14 comments from senior dev"
+    ],
+    [
+     "ink",
+     "title: Junior Developer"
+    ]
+   ]
+  },
+  "out": "@The title-0.25",
+  "back": "@Three years or-0.1",
+  "shake": 1.4
+ },
+ "titles": [
+  [
+   0,
+   "",
+   ""
+  ],
+  [
+   "@The title",
+   "Not years. ",
+   "Scope."
+  ],
+  [
+   "@A junior finishes",
+   "Junior: ",
+   "the task"
+  ],
+  [
+   "@A mid-level",
+   "Mid: ",
+   "the feature"
+  ],
+  [
+   "@A senior owns",
+   "Senior: ",
+   "the problem"
+  ],
+  [
+   "@In code",
+   "In code ",
+   "review"
+  ],
+  [
+   "@A senior fixes",
+   "Senior: ",
+   "the pattern"
+  ],
+  [
+   "@And seniors",
+   "Senior: ",
+   "says no"
+  ],
+  [
+   "@So the",
+   "Not more code. ",
+   "Ownership."
+  ]
+ ],
+ "cam": [
+  [
+   0,
+   540,
+   700,
+   1.0
+  ],
+  [
+   "@The title",
+   540,
+   700,
+   1.0
+  ],
+  [
+   "@A junior finishes",
+   540,
+   600,
+   1.0
+  ],
+  [
+   "@A mid-level",
+   540,
+   680,
+   1.0
+  ],
+  [
+   "@A senior owns",
+   540,
+   740,
+   1.0
+  ],
+  [
+   "@In code",
+   540,
+   1340,
+   1.0
+  ],
+  [
+   "@A mid explains",
+   540,
+   1500,
+   1.0
+  ],
+  [
+   "@A senior fixes",
+   540,
+   1580,
+   1.0
+  ],
+  [
+   "@And seniors",
+   540,
+   1930,
+   1.0
+  ],
+  [
+   "@So the",
+   540,
+   1455,
+   0.64
+  ],
+  [
+   "@Three years or",
+   540,
+   1455,
+   0.64
+  ]
+ ],
+ "nodes": [
+  {
+   "label": "1 \u00b7 Scope",
+   "c": "#1F2937",
+   "x": 300,
+   "y": 470,
+   "w": 420,
+   "h": 90,
+   "at": "@It's about"
+  },
+  {
+   "label": "Finishes a task",
+   "sub": "someone else planned it",
+   "icon": "ClipboardList",
+   "c": "#0284C7",
+   "x": 560,
+   "y": 640,
+   "w": 820,
+   "h": 180,
+   "at": "@A junior finishes",
+   "on": "@A junior finishes",
+   "off": "@A mid-level",
+   "badge": "JUNIOR"
+  },
+  {
+   "label": "Owns a feature",
+   "sub": "start to finish",
+   "icon": "Layers",
+   "c": "#7C3AED",
+   "x": 560,
+   "y": 860,
+   "w": 820,
+   "h": 180,
+   "at": "@A mid-level",
+   "on": "@A mid-level",
+   "off": "@A senior owns",
+   "badge": "MID"
+  },
+  {
+   "label": "Owns the problem",
+   "sub": "decides what NOT to build",
+   "icon": "Compass",
+   "c": "#EA580C",
+   "x": 560,
+   "y": 1080,
+   "w": 820,
+   "h": 180,
+   "at": "@A senior owns",
+   "on": "@A senior owns",
+   "off": "@In code",
+   "badge": "SENIOR"
+  },
+  {
+   "label": "2 \u00b7 Code review",
+   "c": "#1F2937",
+   "x": 300,
+   "y": 1310,
+   "w": 420,
+   "h": 90,
+   "at": "@In code"
+  },
+  {
+   "label": "Asks what's wrong",
+   "sub": "needs the answer",
+   "icon": "SearchCode",
+   "c": "#0284C7",
+   "x": 560,
+   "y": 1480,
+   "w": 820,
+   "h": 180,
+   "at": "@a junior asks",
+   "on": "@a junior asks",
+   "off": "@A mid explains",
+   "badge": "JUNIOR"
+  },
+  {
+   "label": "Explains why",
+   "sub": "teaches the reason",
+   "icon": "MessageSquare",
+   "c": "#7C3AED",
+   "x": 560,
+   "y": 1700,
+   "w": 820,
+   "h": 180,
+   "at": "@A mid explains",
+   "on": "@A mid explains",
+   "off": "@A senior fixes",
+   "badge": "MID"
+  },
+  {
+   "label": "Fixes the pattern",
+   "sub": "so it stops happening",
+   "icon": "Wrench",
+   "c": "#EA580C",
+   "x": 560,
+   "y": 1920,
+   "w": 820,
+   "h": 180,
+   "at": "@A senior fixes",
+   "on": "@A senior fixes",
+   "off": "@And seniors",
+   "badge": "SENIOR"
+  },
+  {
+   "label": "3 \u00b7 Saying no",
+   "c": "#1F2937",
+   "x": 300,
+   "y": 2150,
+   "w": 420,
+   "h": 90,
+   "at": "@And seniors"
+  },
+  {
+   "label": "Says no",
+   "sub": "to work that doesn't matter",
+   "icon": "Ban",
+   "c": "#EA580C",
+   "x": 560,
+   "y": 2320,
+   "w": 820,
+   "h": 180,
+   "at": "@And seniors say",
+   "on": "@say no",
+   "off": "@So the",
+   "badge": "SENIOR"
+  }
+ ],
+ "arrows": [
+  {
+   "d": "M150 690 C 90 740, 90 790, 150 830",
+   "len": 200,
+   "c": "#7C3AED",
+   "at": "@A mid-level",
+   "label": "more scope",
+   "lx": 120,
+   "ly": 760
+  },
+  {
+   "d": "M150 910 C 90 960, 90 1010, 150 1050",
+   "len": 200,
+   "c": "#EA580C",
+   "at": "@A senior owns",
+   "label": "more ownership",
+   "lx": 130,
+   "ly": 980
+  },
+  {
+   "d": "M150 1530 C 90 1580, 90 1630, 150 1670",
+   "len": 200,
+   "c": "#7C3AED",
+   "at": "@A mid explains"
+  },
+  {
+   "d": "M150 1750 C 90 1800, 90 1850, 150 1890",
+   "len": 200,
+   "c": "#EA580C",
+   "at": "@A senior fixes"
+  }
+ ],
+ "nums": [],
+ "numsAt": 999
+}

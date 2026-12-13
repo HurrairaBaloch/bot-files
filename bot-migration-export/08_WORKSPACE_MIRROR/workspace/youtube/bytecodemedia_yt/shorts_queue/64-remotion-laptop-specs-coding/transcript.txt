@@ -1,0 +1,7 @@
+Your new coding laptop freezes. Was it the price?
+No. Three specs matter first: RAM, storage, and the processor.
+RAM first. Official tool pages list 8 GB as a minimum, and 16 GB for heavy work like phone emulators.
+Storage next. They recommend a solid state drive, and one tool alone wants 32 GB free.
+For the processor, they recommend a 64 bit chip with 4 or more cores.
+So here's the easy pick. Type 1, 8 GB, for web and Python basics. Type 2, 16 GB, for apps and emulators.
+So remember. RAM, SSD, cores. Are you Type 1 or 2?

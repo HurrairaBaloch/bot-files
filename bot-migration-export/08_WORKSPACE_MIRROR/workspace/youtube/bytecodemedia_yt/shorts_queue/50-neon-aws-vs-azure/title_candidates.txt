@@ -1,0 +1,4 @@
+90 | AWS vs Azure: Which Cloud Should You Learn First? | keyword first, broad career question every beginner asks, matches the spoken CTA "So which first?"
+84 | AWS vs Azure for Beginners: Same Jobs, Different Names | search-friendly, states the payoff
+80 | AWS vs Azure: Why aws vm create Fails | hook-based, but narrow (gotcha-style, avoid while gotchas are paused)
+76 | AWS or Azure First? The Ideas Carry Over | curious, keyword weaker

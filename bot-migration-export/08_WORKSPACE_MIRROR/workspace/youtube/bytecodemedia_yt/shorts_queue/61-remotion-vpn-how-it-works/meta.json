@@ -1,0 +1,62 @@
+{
+ "slug": "remotion-vpn-how-it-works",
+ "n": 61,
+ "source_path": "/workspace/instagram/reels/remotion-vpn-how-it-works/out",
+ "source_published": "FB 2026-11-01 10:30 PKT (fb-in slot fb_10:30), https://www.facebook.com/reel/4390129227983920",
+ "title": "How a VPN Actually Works (And What It Can't Hide)",
+ "alt_titles": [
+  "Does a VPN Make You Anonymous? Here's the Truth",
+  "You Turned On a VPN. Why Do Ads Still Know You?",
+  "VPN Explained in Plain English"
+ ],
+ "description": "How a VPN actually works: you turned on a VPN, and ads still know it's you. Here is why.\nA VPN wraps your traffic in an encrypted tunnel from your phone to the VPN server.\nYour Wi-Fi and internet provider see scrambled data going to one server, not the sites you visit.\nWebsites see the VPN server's IP address, not your home IP address.\nBut it can't hide your logins, your cookies or your browser fingerprint, and the VPN company can see where your traffic goes.\nSo a VPN hides your address, not you.\n\nWatch next: What Happens When You Type a URL? Finally Makes Sense: https://youtu.be/EQ4_VQ7Ktyc\n\nFollow: Instagram https://www.instagram.com/bytecodemedia/ | Facebook https://www.facebook.com/profile.php?id=61594163806336\nSubscribe: https://www.youtube.com/@bytecodemedia?sub_confirmation=1\n\n#shorts #coding #programming #developer #softwareengineer #tech\n\nDo you use a VPN? Comment one word.\n",
+ "pinned_comment": "A VPN hides your address, not you. Do you use a VPN? Comment one word. How your request reaches a site: https://youtu.be/EQ4_VQ7Ktyc",
+ "comment_question": "Do you use a VPN? Comment one word.",
+ "tags": [
+  "vpn",
+  "how vpn works",
+  "what is a vpn",
+  "vpn explained",
+  "does a vpn make you anonymous",
+  "vpn privacy",
+  "is vpn safe",
+  "encrypted tunnel",
+  "ip address",
+  "browser fingerprinting",
+  "cybersecurity",
+  "online privacy",
+  "networking basics",
+  "tech explained"
+ ],
+ "playlist": "System Design & Backend, Explained",
+ "related_video": "EQ4_VQ7Ktyc",
+ "related_video_title": "What Happens When You Type a URL? Finally Makes Sense",
+ "related_reason": "Public long video (oEmbed title confirmed 2026-11-01 12:58 PKT). Same networking topic (how your traffic travels to a site), it is the long video fb-in linked in the FB caption, and the 2026-10-31 long-video check found its reach is the leak and suggested routing topic Shorts to it. No VPN/privacy long video exists. Runner-up: j757KujtgXM JWT vs Session Authentication (security, but logins not networking).",
+ "made_for_kids": false,
+ "altered_content": "No",
+ "category": "Science & Technology",
+ "language": "English",
+ "duration_s": 42.7,
+ "resolution": "1080x1920",
+ "fps": 60,
+ "sha256": "fa73b444e323eb670c33c32538cd839316b7d53bfdd043e8804e7f414af247b2",
+ "approved_reel": {
+  "verdict": "APPROVE",
+  "score": 87,
+  "approved_sha": "fa73b444e323eb670c33c32538cd839316b7d53bfdd043e8804e7f414af247b2",
+  "slot": "2026-11-01 fb_10:30"
+ },
+ "thumbnail": "cover.png",
+ "hashtags": "#shorts #coding #programming #developer #softwareengineer #tech",
+ "planned_publish": "2026-11-02 15:00 PKT",
+ "studio_dialog_time": "read the zone shown in the picker first (was GMT-0400 on 10-31; US DST ended Nov 1 so it may now be GMT-0500) and convert from PKT (UTC+5)",
+ "vidiq_keywords_to_check": [
+  "how vpn works",
+  "what is a vpn",
+  "vpn explained",
+  "does a vpn make you anonymous",
+  "online privacy"
+ ],
+ "vidiq": "check on YouTube search results pages during upload",
+ "draft_source": "ByteCode YouTube SEO pack 2026-11-01 (as-is repost of tech expert-approved fb-in Reel; metadata only)"
+}

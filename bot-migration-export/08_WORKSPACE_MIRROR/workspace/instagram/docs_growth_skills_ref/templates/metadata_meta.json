@@ -1,0 +1,13 @@
+{
+  "platform": "instagram_reel | facebook_reel",
+  "hook_on_screen_text": "",
+  "caption": "Line 1 hook + keyword\nLine 2-3 value\nQuestion for comments?",
+  "hashtags": ["#tag1", "#tag2", "#tag3"],
+  "alt_text": "",
+  "cover_text_3_to_5_words": "",
+  "first_comment": "link to YouTube long video / extra context",
+  "story_share": "question sticker text",
+  "ai_label_needed": false,
+  "publish_time_local": "",
+  "uniqueness_check": ""
+}

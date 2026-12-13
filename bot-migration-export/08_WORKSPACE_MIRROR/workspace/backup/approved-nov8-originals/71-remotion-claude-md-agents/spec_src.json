@@ -1,0 +1,213 @@
+{
+ "themeId": "cloud-sky",
+ "date": "2026-11-08",
+ "staticCam": true,
+ "hook": {
+  "big": [
+   ""
+  ],
+  "win": {
+   "title": "",
+   "lines": []
+  },
+  "out": -5,
+  "back": 9999,
+  "shake": 9999
+ },
+ "titles": [
+  [
+   0,
+   "",
+   ""
+  ]
+ ],
+ "cam": [
+  [
+   0,
+   450,
+   500,
+   1
+  ]
+ ],
+ "nodes": [],
+ "arrows": [],
+ "fitEnd": false,
+ "topCaptions": [
+  [
+   0,
+   "Just *prompt* the AI harder?"
+  ],
+  [
+   "@Every Claude",
+   "Every session starts *fresh*"
+  ],
+  [
+   "@Put the",
+   "Write *CLAUDE.md* just once"
+  ],
+  [
+   "@No CLAUDE.md?",
+   "Or load *AGENTS.md* instead"
+  ],
+  [
+   "@Write build",
+   "Commands, layout, and *don'ts*"
+  ],
+  [
+   "@Example:",
+   "Concrete project rules *stick*"
+  ],
+  [
+   "@Stop re-explaining",
+   "Write the rules file *once*"
+  ]
+ ],
+ "blocks": [
+  {
+   "type": "code",
+   "at": -0.5,
+   "title": "session start",
+   "bad": [
+    "# no project rules file",
+    "You: explain my repo again",
+    "Agent: \u2026fresh context\u2026"
+   ],
+   "good": [
+    "# CLAUDE.md at repo root",
+    "Agent: reads rules first",
+    "You: skip the re-brief"
+   ],
+   "key": 1,
+   "hlAt": 0.4,
+   "swapAt": 3.0,
+   "badOut": "> forgets your repo",
+   "goodOut": "> loads project rules",
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "equation",
+   "at": "@No CLAUDE.md?",
+   "a": "No CLAUDE.md",
+   "b": "AGENTS.md",
+   "result": "Rules still load",
+   "aIcon": "FileX",
+   "bIcon": "FileText",
+   "rIcon": "Check",
+   "revealAt": 1.6,
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "rail",
+   "at": "@Write build",
+   "items": [
+    {
+     "title": "Build commands",
+     "sub": "how to run the project",
+     "icon": "Terminal"
+    },
+    {
+     "title": "Folder layout",
+     "sub": "where things live",
+     "icon": "FolderTree"
+    },
+    {
+     "title": "Hard don'ts",
+     "sub": "never push to main",
+     "icon": "ShieldAlert"
+    }
+   ],
+   "step": 1.2,
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "code",
+   "at": "@Example:",
+   "title": "CLAUDE.md",
+   "bad": [
+    "# vague",
+    "Be careful with git.",
+    "Format code nicely."
+   ],
+   "good": [
+    "# concrete",
+    "Always use pnpm, not npm.",
+    "Run pnpm test before commit.",
+    "Never push straight to main."
+   ],
+   "key": 1,
+   "swapAt": 2.0,
+   "hlAt": 0.4,
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "checklist",
+   "at": "@Stop re-explaining",
+   "items": [
+    "Fresh context each session",
+    "CLAUDE.md at repo root",
+    "AGENTS.md also works",
+    "Short concrete rules"
+   ],
+   "step": 1.05,
+   "counterLabel": "remember",
+   "top": 515,
+   "height": 950
+  }
+ ],
+ "motions": [
+  {
+   "type": "springwords",
+   "at": "@Every Claude",
+   "words": [
+    "Every",
+    "session",
+    "starts",
+    "fresh"
+   ],
+   "accent": [
+    3
+   ],
+   "step": 0.65,
+   "sub": "new context window",
+   "top": 515,
+   "height": 900,
+   "size": 108
+  },
+  {
+   "type": "typing",
+   "at": "@Put the",
+   "title": "repo",
+   "cmds": [
+    "cat CLAUDE.md"
+   ],
+   "out": [
+    "# Project rules",
+    "- use pnpm",
+    "- run tests first"
+   ],
+   "cps": 8,
+   "startAt": 0.25,
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "springwords",
+   "at": "@run pnpm",
+   "words": [
+    "pnpm",
+    "tests",
+    "no main push"
+   ],
+   "accent": [
+    0
+   ],
+   "step": 0.7,
+   "top": 515,
+   "height": 900
+  }
+ ]
+}

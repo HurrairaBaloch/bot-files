@@ -1,0 +1,28 @@
+[
+  {
+    "id": "hook",
+    "text": "SSH does not email your password to the server. Watch what actually happens."
+  },
+  {
+    "id": "cmd",
+    "text": "You type ssh ada at prod. The server challenges your laptop.",
+    "tts": "You type S S H ada at prod. The server challenges your laptop."
+  },
+  {
+    "id": "sign",
+    "text": "Your laptop signs the challenge with the private key. That key never leaves the machine."
+  },
+  {
+    "id": "wire",
+    "text": "Only the signature crosses the network. The server checks authorized_keys and opens a shell.",
+    "tts": "Only the signature crosses the network. The server checks authorized keys and opens a shell."
+  },
+  {
+    "id": "vs",
+    "text": "Password auth would still send the password through the tunnel. Public-key auth never does."
+  },
+  {
+    "id": "end",
+    "text": "Private key stays home. Keys or passwords for prod? Comment below."
+  }
+]

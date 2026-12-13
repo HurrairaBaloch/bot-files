@@ -1,0 +1,54 @@
+{
+ "date": "2026-11-05",
+ "status": "APPROVED",
+ "proposed_at": "2026-11-04 18:12 PKT",
+ "proposed_to": "tech expert",
+ "slots": {
+  "ig_10:00": {
+   "type": "Why is this broken / Linux terminal (pinned)",
+   "bank_rank": "pinned (outside bank; requested by tech expert 2026-11-04 08:55 PKT)",
+   "title": "Port already in use? Find the culprit in 1 command",
+   "line": "Running scenario: `npm start`/server dies with EADDRINUSE on :80. Wrong idea struck out ('reboot the machine'). Run `sudo ss -ltnp 'sport = :80'` (or `sudo lsof -i :80`) and see apache2 holding it; then stop that service or change your port. Cover verdict: 'One command finds it.' Facts to verify at build: ss -l/-t/-n/-p flags, sudo needed to see other users' process names, lsof -i syntax. Caption deep-dive line: Linux folders long video https://youtu.be/jYN2qNkGYO0 (verify via oEmbed).",
+   "requested_by": "tech expert",
+   "dup_check": "clear (flag) (checked 354 past Reel/Short items + rotation-log + PUBLISHED + shorts_queue/shorts_original): 0 hits for EADDRINUSE/lsof/ss/netstat/'address already in use'. Flags: 10-09 FB 'kill vs kill -9' (signals; so the fix here leads with stopping the service / changing port, kill only as a 1-line aside), NGINX 'site down' and 'localhost:3000' Reels used curl connection-refused (client side, not finding who holds a port), 10-28 Linux folders (filesystem, different subject).",
+   "theme_pref": "LIGHT or strongly tinted (light terminal-green or sand canvas with dark code card), per tech expert 2026-11-04 13:11 PKT; NOT navy, graphite, copper or coral (becomes YT Short Nov 6 15:00 before graphite #67).",
+   "approved": true,
+   "status": "APPROVED",
+   "approved_by": "tech expert",
+   "approved_at": "2026-11-04 18:10 PKT",
+   "accuracy_notes": "Show the real error text 'Address already in use' (EADDRINUSE = errno/Node name; label it if shown). sudo is needed because ss -p / lsof only show processes owned by other users when run as root; binding a port <1024 is a separate fact, don't mix. Fix = `sudo systemctl stop apache2` or change the app's port; kill at most one line.",
+   "theme": "terminal-sand (light sand canvas, dark code card >=48px); not navy/graphite/copper/coral",
+   "youtube": "https://youtu.be/jYN2qNkGYO0",
+   "becomes": "YouTube Short 2026-11-06 15:00 (Related video jYN2qNkGYO0)"
+  },
+  "fb_10:30": {
+   "type": "Career roadmap (broad career, FB-distributed type)",
+   "bank_rank": 14,
+   "title": "How to become an AI engineer in 2026: the whole path in one map",
+   "line": "Wrong idea struck out at frame 0 ('you need a PhD in maths'). Growing numbered path: Python, then calling model APIs, LLM basics (tokens, context), RAG, evals, deploying it. Close with an easy 'Type 1 or 2: which step are you on?' pick. No salary or job-count numbers unless taken straight from a named source (BLS OOH / Stack Overflow Developer Survey 2025).",
+   "dup_check": "clear (flag) (checked 354 past posts): 0 hits for 'AI engineer'/roadmap. Flags: RAG series parts 1-5, agent Reels, 'finetune vs RAG vs prompt' and 10-28 FB '5 ways devs use AI' cover single concepts/workflows; this is the career map, one line per step, no deep dives.",
+   "theme_pref": "clear deltaE vs IG light green and vs Nov 4 web-coral/graphite; not navy/graphite/coral.",
+   "approved": true,
+   "status": "APPROVED",
+   "approved_by": "tech expert",
+   "approved_at": "2026-11-04 18:10 PKT",
+   "accuracy_notes": "Skills and steps only (6 steps); no salary or demand numbers unless cited. Ending question: 'Which step are you on? Comment the number.' (not Type 1 or 2).",
+   "theme": "avoid graphite, navy, copper, coral, ai-purple (#63 used ai-purple Nov 4); strong contrast vs IG sand",
+   "becomes": "YouTube Short 2026-11-07 15:00"
+  }
+ },
+ "crosspost_considered": {
+  "used": "none",
+  "reason": "Facebook cross-posts paused (CROSSPOST_STATUS: resume_earliest 2026-11-08, needs Linux re-post out of 7-day window AND last 3 new FB Reels >= FB median). FB-to-IG: no FB Reel at >=1.5x median at 48h+ that beats a new X-vs-Y build (Nov 2 laptop 0.24x; Nov 3 tech jobs at ~25h not yet 48h; older qualifiers click-a-link/tabs-vs-spaces were passed over on 11-03 for weak hold/old style). UUID stays the top FB extra candidate from Nov 8.",
+  "tech_expert": "No cross-post: agreed. Backups noted."
+ },
+ "skipped": {
+  "5": "close variant of 10-29 hired-faster Reel",
+  "10": "Unix vs Linux: Linux repeat (10-28/10-31) and IG slot is already a Linux topic tomorrow",
+  "13": "10 terminal tools: terminal topic on IG same day; Top-N",
+  "backup_ig": "#21 JSON vs JSONL vs NDJSON (X-vs-Y, verdict JSONL) if the pin is swapped",
+  "backup_fb": "#31 Why learning one language deeply beats learning five (VS, Type 1 or 2)"
+ },
+ "approved_by": "tech expert",
+ "approved_at": "2026-11-04 18:10 PKT"
+}

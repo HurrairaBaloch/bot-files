@@ -1,0 +1,15 @@
+Your code works, but nobody can change it. These 5 rules fix that. 🧠
+
+DRY: write it once, so one change means one fix.
+KISS: a plain if beats a clever one-liner.
+YAGNI: don't build what nobody asked for.
+One job per function: split save, email and log.
+Fail fast: check bad input at the door.
+
+Save this, and send it to a friend who writes code.
+
+Which rule do you break most? Comment one word.
+
+#coding #programming #developer #softwareengineer #cleancode
+
+Full deep dive on YouTube: https://youtu.be/t_uXaF6orNk

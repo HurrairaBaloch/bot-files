@@ -1,0 +1,16 @@
+Pagination done right — cursor vs offset.
+
+Offset pagination looks fine — until page 50 duplicates half your feed.
+
+WHAT: Two ways to page API lists — offset (page/LIMIT) vs cursor (after=last id).
+
+HOW:
+• Offset (?page=3&limit=20 / OFFSET 40) — simple, but inserts mid-scroll cause duplicates/skips; deep pages get slow.
+• Cursor (after=abc) — points at last seen id; stable under inserts; great for feeds.
+• Prefer cursor for feeds & large lists; offset OK for small stable admin UIs.
+
+Takeaway: Prefer cursor for feeds & large lists; offset for small stable admin UIs.
+
+Follow @bytecodemedia for more API deep-dives.
+
+#api #backend #systemdesign #techtips #softwareengineer

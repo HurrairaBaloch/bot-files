@@ -1,0 +1,511 @@
+1
+00:00:00,000 --> 00:00:02,650
+Your AI can't see your data. Forty lines of
+
+2
+00:00:02,660 --> 00:00:06,390
+Python fix that. A real MCP server, on the
+
+3
+00:00:06,400 --> 00:00:08,800
+new Python SDK, two point three.
+
+4
+00:00:09,930 --> 00:00:12,760
+Here is the real run. The client asks the
+
+5
+00:00:12,770 --> 00:00:15,620
+server what tools it has: search notes and add
+
+6
+00:00:15,630 --> 00:00:18,700
+note. Then it searches for redis, and real rows
+
+7
+00:00:18,710 --> 00:00:20,150
+come back from SQLite.
+
+8
+00:00:21,290 --> 00:00:23,660
+And if you followed an older tutorial, this is
+
+9
+00:00:23,670 --> 00:00:27,120
+what you get now. Module not found, MCP dot
+
+10
+00:00:27,130 --> 00:00:31,260
+server dot fast MCP. In version two of the
+
+11
+00:00:31,270 --> 00:00:37,240
+SDK, FastMCP was renamed to MCPServer. Every tutorial written
+
+12
+00:00:37,250 --> 00:00:39,370
+before that change breaks on line one.
+
+13
+00:00:40,540 --> 00:00:44,130
+So what is MCP? The Model Context Protocol is
+
+14
+00:00:44,140 --> 00:00:46,050
+a standard way for an AI app to call
+
+15
+00:00:46,060 --> 00:00:49,770
+your code. The app runs an MCP client. Your
+
+16
+00:00:49,780 --> 00:00:53,710
+code runs as an MCP server. They talk JSON
+
+17
+00:00:53,720 --> 00:00:57,550
+RPC. The server says: here are my tools, and
+
+18
+00:00:57,560 --> 00:00:58,720
+here is how to call them.
+
+19
+00:00:59,820 --> 00:01:02,850
+A server can expose three kinds of things. Tools,
+
+20
+00:01:02,860 --> 00:01:06,430
+which the model can call, like search notes. Resources,
+
+21
+00:01:06,440 --> 00:01:08,850
+which are read only data the app can load,
+
+22
+00:01:08,860 --> 00:01:11,890
+like a note count. And prompts, which are reusable
+
+23
+00:01:11,900 --> 00:01:15,460
+templates. Today we build two tools and one resource.
+
+24
+00:01:16,800 --> 00:01:20,330
+Setup takes one command. Make a virtual environment, then
+
+25
+00:01:20,340 --> 00:01:24,792
+pip install MCP. Check the version: two point three
+
+26
+00:01:24,802 --> 00:01:27,470
+point zero. If you see a one point something
+
+27
+00:01:27,480 --> 00:01:30,470
+version, you are on the old API, and the
+
+28
+00:01:30,480 --> 00:01:32,280
+code in this video will not import.
+
+29
+00:01:33,550 --> 00:01:38,160
+Now the server. Import MCPServer from MCP dot server
+
+30
+00:01:38,170 --> 00:01:42,030
+dot MCP server. Create it with a name, notes.
+
+31
+00:01:42,510 --> 00:01:44,680
+That name is what clients see as the server
+
+32
+00:01:44,690 --> 00:01:48,420
+info. Then a small helper opens the SQLite file
+
+33
+00:01:48,430 --> 00:01:50,130
+and makes sure the table exists.
+
+34
+00:01:51,440 --> 00:01:54,690
+Here is the first tool. One decorator, at MCP
+
+35
+00:01:54,700 --> 00:01:58,250
+dot tool. The function name becomes the tool name.
+
+36
+00:01:58,260 --> 00:02:01,630
+The type hints become the input schema. And the
+
+37
+00:02:01,640 --> 00:02:04,470
+doc string becomes the description the model reads to
+
+38
+00:02:04,480 --> 00:02:06,890
+decide when to call it. So write it like
+
+39
+00:02:06,900 --> 00:02:08,580
+an instruction, not a comment.
+
+40
+00:02:09,800 --> 00:02:12,120
+You can see that schema in the real output.
+
+41
+00:02:12,940 --> 00:02:15,930
+Query is a required string. Limit is an integer
+
+42
+00:02:15,940 --> 00:02:18,650
+with a default of five. I never wrote any
+
+43
+00:02:18,660 --> 00:02:22,330
+JSON schema. The SDK generated it from the type
+
+44
+00:02:22,340 --> 00:02:22,680
+hints.
+
+45
+00:02:23,930 --> 00:02:27,240
+Inside the tool, notice the question marks. The query
+
+46
+00:02:27,250 --> 00:02:30,280
+goes in as a parameter, never pasted into the
+
+47
+00:02:30,290 --> 00:02:34,200
+SQL string. The model writes the arguments, so treat
+
+48
+00:02:34,210 --> 00:02:37,620
+them like user input. Parameters keep it from turning
+
+49
+00:02:37,630 --> 00:02:38,730
+into an SQL injection.
+
+50
+00:02:40,640 --> 00:02:43,550
+The second tool writes. Add note takes a title
+
+51
+00:02:43,560 --> 00:02:47,010
+and a body, inserts the row, commits, and returns
+
+52
+00:02:47,020 --> 00:02:50,530
+the new ID. A tool that changes data deserves
+
+53
+00:02:50,540 --> 00:02:53,610
+a careful description, because the model will call it
+
+54
+00:02:53,620 --> 00:02:54,940
+whenever it thinks it should.
+
+55
+00:02:56,120 --> 00:02:59,350
+One more version two detail. Plain def tools now
+
+56
+00:02:59,360 --> 00:03:02,350
+run on a worker thread, so a slow tool
+
+57
+00:03:02,360 --> 00:03:05,670
+no longer freezes the whole server. That is also
+
+58
+00:03:05,680 --> 00:03:09,110
+why db opens a fresh SQLite connection on every
+
+59
+00:03:09,120 --> 00:03:13,070
+call. A SQLite connection created on one thread can't
+
+60
+00:03:13,080 --> 00:03:14,660
+be used from another by default.
+
+61
+00:03:15,910 --> 00:03:19,340
+Then a resource. At MCP dot resource, with a
+
+62
+00:03:19,350 --> 00:03:23,620
+URI, notes colon slash slash count. It returns how
+
+63
+00:03:23,630 --> 00:03:26,560
+many notes are stored. Resources are for data the
+
+64
+00:03:26,570 --> 00:03:30,460
+app reads, not actions. One honest note: not every
+
+65
+00:03:30,470 --> 00:03:33,660
+client supports resources yet, so check yours before you
+
+66
+00:03:33,670 --> 00:03:34,490
+rely on them.
+
+67
+00:03:35,570 --> 00:03:39,480
+Last line: MCP dot run. With no arguments it
+
+68
+00:03:39,490 --> 00:03:43,080
+uses the standard input and output transport. The client
+
+69
+00:03:43,090 --> 00:03:45,820
+starts the server as a child process and they
+
+70
+00:03:45,830 --> 00:03:49,640
+swap JSON messages over the pipes. No port, no
+
+71
+00:03:49,650 --> 00:03:52,760
+web server. For remote servers you would use streamable
+
+72
+00:03:52,770 --> 00:03:54,290
+HTTP instead.
+
+73
+00:03:55,490 --> 00:03:57,920
+And here is the stdio trap that breaks most
+
+74
+00:03:57,930 --> 00:04:02,280
+first servers. Standard output is the protocol channel. If
+
+75
+00:04:02,290 --> 00:04:04,960
+your tool calls print, that text lands in the
+
+76
+00:04:04,970 --> 00:04:07,660
+middle of the JSON messages and the client can
+
+77
+00:04:07,670 --> 00:04:11,130
+fail to parse them. Send logs to standard error,
+
+78
+00:04:11,310 --> 00:04:14,080
+or use the logging module, never plain print.
+
+79
+00:04:15,080 --> 00:04:18,810
+Now the client side. Stdio server parameters says how
+
+80
+00:04:18,820 --> 00:04:22,850
+to start the server: python server dot py. Stdio
+
+81
+00:04:22,860 --> 00:04:26,110
+client spawns it and gives us two streams. Client
+
+82
+00:04:26,120 --> 00:04:29,000
+session wraps them, and initialize does the handshake.
+
+83
+00:04:30,310 --> 00:04:34,660
+That handshake is plain JSON RPC. I piped raw
+
+84
+00:04:34,670 --> 00:04:38,020
+messages into the server myself. It answers with its
+
+85
+00:04:38,030 --> 00:04:42,300
+capabilities, tools and resources and prompts, the protocol version
+
+86
+00:04:42,310 --> 00:04:44,590
+it agreed on, and its name, notes.
+
+87
+00:04:45,820 --> 00:04:47,960
+And a tool call is just one more message.
+
+88
+00:04:48,680 --> 00:04:51,530
+Method tools slash call, the tool name, and the
+
+89
+00:04:51,540 --> 00:04:55,570
+arguments. The result carries the rows twice: as text
+
+90
+00:04:55,580 --> 00:04:58,410
+content for the model, and as structured content your
+
+91
+00:04:58,420 --> 00:04:59,320
+code can parse.
+
+92
+00:05:00,610 --> 00:05:03,670
+Back in Python, that is three lines. List tools.
+
+93
+00:05:04,190 --> 00:05:06,140
+Call tool with a name and a dictionary of
+
+94
+00:05:06,150 --> 00:05:10,470
+arguments. Read the structured content. Notice the snake case:
+
+95
+00:05:10,830 --> 00:05:14,300
+structured content and input schema. In version one those
+
+96
+00:05:14,310 --> 00:05:17,110
+were camel case, so old code fails here too.
+
+97
+00:05:18,310 --> 00:05:20,510
+What happens when the model calls a tool wrong?
+
+98
+00:05:20,810 --> 00:05:24,020
+Here I left out the query. Real output: is
+
+99
+00:05:24,030 --> 00:05:27,700
+error, true, with the validation message. The model reads
+
+100
+00:05:27,710 --> 00:05:31,120
+that text and can retry with fixed arguments. And
+
+101
+00:05:31,130 --> 00:05:33,540
+a search with no match just returns an empty
+
+102
+00:05:33,550 --> 00:05:34,850
+list, not a crash.
+
+103
+00:05:36,110 --> 00:05:38,180
+Here are the version two changes that will bite
+
+104
+00:05:38,190 --> 00:05:43,640
+you first. FastMCP is now MCPServer. Fields are snake
+
+105
+00:05:43,650 --> 00:05:48,290
+case. MCP error is now spelled with capital MCP.
+
+106
+00:05:48,830 --> 00:05:51,960
+And transport settings like host and port moved off
+
+107
+00:05:51,970 --> 00:05:53,610
+the constructor and onto run.
+
+108
+00:05:54,780 --> 00:05:57,050
+To plug this into a real AI app, you
+
+109
+00:05:57,060 --> 00:05:59,010
+give the app the same thing our client used:
+
+110
+00:05:59,020 --> 00:06:02,550
+a command and arguments, python and the path to
+
+111
+00:06:02,560 --> 00:06:06,010
+server dot py. The exact config file is different
+
+112
+00:06:06,020 --> 00:06:09,990
+for every app, so follow its MCP docs. The
+
+113
+00:06:10,000 --> 00:06:11,540
+server code does not change.
+
+114
+00:06:12,780 --> 00:06:15,850
+Before you ship it, three rules. Give tools the
+
+115
+00:06:15,860 --> 00:06:19,030
+smallest power they need. A read only search is
+
+116
+00:06:19,040 --> 00:06:23,230
+safer than a raw SQL tool. Validate arguments, because
+
+117
+00:06:23,240 --> 00:06:26,610
+the model writes them. And never return secrets, since
+
+118
+00:06:26,620 --> 00:06:29,290
+whatever a tool returns goes straight into the model's
+
+119
+00:06:29,300 --> 00:06:29,820
+context.
+
+120
+00:06:31,100 --> 00:06:35,394
+Recap. pip install MCP, version two point three. Create
+
+121
+00:06:35,404 --> 00:06:39,760
+an MCPServer. Decorate functions with tool and resource. Run
+
+122
+00:06:39,770 --> 00:06:43,689
+it over standard IO. Connect with a client session,
+
+123
+00:06:43,699 --> 00:06:47,057
+list tools, and call them. That is a working
+
+124
+00:06:47,067 --> 00:06:48,290
+MCP server.
+
+125
+00:06:49,290 --> 00:06:52,214
+Grab the code, swap SQLite for your own data,
+
+126
+00:06:52,224 --> 00:06:55,042
+and tell me in the comments what your first
+
+127
+00:06:55,052 --> 00:06:58,242
+tool does. Next, watch why AI coding agents ship
+
+128
+00:06:58,252 --> 00:07:01,820
+bugs to production, and subscribe for more real builds.

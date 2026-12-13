@@ -1,0 +1,17 @@
+Distributed rate limiting — here's how it works across servers.
+
+Part 3 was sliding vs fixed window. Part 4 (series ends): one shared limit across all instances.
+
+WHAT: One shared rate limit across all servers — not one limit per box.
+
+HOW:
+• Client → load balancer → Server A/B/C.
+• Each checks Redis (shared counter or token bucket) → allow or deny.
+• Local memory counters fail: each server has its own limit → 3× traffic.
+
+Takeaway: distributed limits need a shared store — usually Redis.
+
+Follow @bytecodemedia for more backend deep-dives.
+
+#ratelimiting #backend #systemdesign #redis #techtips #softwareengineer
+@bytecodemedia

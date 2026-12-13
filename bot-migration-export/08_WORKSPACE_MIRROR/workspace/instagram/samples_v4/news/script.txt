@@ -1,0 +1,3 @@
+Ten thousand requests hit your database at once. One cache key expired.
+The key expires, every request misses the cache, and the database goes down.
+The fix: one request rebuilds the key, the rest wait, and the database stays up.

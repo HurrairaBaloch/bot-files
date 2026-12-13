@@ -1,0 +1,25 @@
+hook       0.00-  3.45  card '1,600 times / a second'; board 'NOW ON CHANNEL nn' (cycles with the lit bar)  | from frame 0; label number always = lit channel bar
+problem    3.45-  5.38  'case opens'  | 'You open the case' spoken; lid lifts at 'open'
+problem    5.38-  7.73  'earbuds found' + phone shows My Earbuds  | 'Pop. Your phone shows your earbuds'
+problem    7.73-  9.28  'music plays' + ♪ PLAYING + waves  | 'Music plays'
+problem    9.28- 13.22  NO WIRES (amber plate) + wire-off icon  | 'no wires' spoken
+problem   11.02- 14.49  THE ROOM · 6 OTHER PHONES (6 phone icons pop)  | 'full of other phones' spoken
+problem   13.22- 14.49  STAY TOGETHER? (amber plate)  | 'stay together' spoken
+question  14.49- 18.22  01-04 cards, 4 STEPS  | 4 STEPS at 'build'
+step1     18.22- 29.80  'who is near?' -> 'phone searches' -> 'pairing mode' -> 'earbuds answer' -> 'shown in a list'  | search icon at 'search'; PAIRING MODE label at 'pairing'; bubble at 'answer'; list at 'shows'
+step1     26.65- 29.80  bubble "I'm here: My Earbuds"  | 'answer with their name'
+step2     29.80- 41.04  'not paired yet' -> 'tap connect' -> 'shared secret key' -> 'pairing' -> 'key saved' -> 'auto reconnect'  | CONNECT pressed at 'tap'; key 7F3A 91C2 5B0D at 'secret key'; KEY SAVED rows at 'save'
+step2     39.52- 41.04  NEXT TIME: RECONNECT ON THEIR OWN  | 'they reconnect on their own'
+twist     44.13- 46.41  SAME BAND (amber) [Wi-Fi red bars + icon from 'Wi-Fi', microwave from 'microwave']  | 'use the same radio band'
+twist     46.41- 47.49  MUSIC CUT OUT? (red plate) + 'Why doesn't it cut out?'  | 'why doesn't your music cut out'
+step3     47.49- 61.87  'one radio band' -> '79 channels' -> '1,600 hops a second' -> 'same hop pattern' -> 'busy ones skipped'  | 79-channel plate at '79 channels'; '1,600 times' card text hidden until spoken; hopping starts at '1,600 times'; red busy bars + safe hops at 'skipped'
+step3     60.85- 61.87  StampSlam SKIPPED (y 1185, right, below board; no banner covered)  | 'get skipped'
+step4     61.87- 74.75  'your music' -> 'music → packets' -> 'check code' -> '✗ P4 BROKEN' -> 'sent again' -> 'usually no gap'  | packets pop at 'cut'; ✓ OK tags at 'check'; P4 red at 'broken' -> ✓ at 'again'
+step4     70.92- 74.75  P4 sent again on the next hop  | 'sent again on the next hop'
+step4     73.33- 74.75  MOST OF THE TIME: NO GAP  | 'you never hear a gap' (shows at 'never')
+save      74.75- 76.87  SAVE THIS for your next interview + 4 step tiles  | 'Save this for your next interview'
+recap     76.87- 87.30  4 items + marks 1-4 + 'Four steps, that's Bluetooth'  | marks at asks/secret/hop/packets
+edge      87.30- 94.22  EDGE CASE card; PHONE · ROOM 2 at 'another'; WALL at 'wall'; STILL PLAYING? at 'playing'  | each on its spoken word
+cta       94.22-102.17  Guess how many Bluetooth devices? + Save/Share/Follow  | comment box types at 'comment'
+recap 'Four steps' at 85.111 -> full brightness until 87.295 2.18 s
+RESULT PASS

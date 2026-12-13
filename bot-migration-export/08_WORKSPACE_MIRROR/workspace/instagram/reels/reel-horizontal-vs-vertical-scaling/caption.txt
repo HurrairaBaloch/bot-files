@@ -1,0 +1,13 @@
+Horizontal vs vertical scaling — most teams confuse these two.
+
+WHAT: Scale up = one bigger machine. Scale out = many machines sharing the load.
+
+HOW:
+• Vertical → bigger CPU/RAM on one server. Simple, until you hit a ceiling.
+• Horizontal → add servers behind a load balancer. Handles more traffic, more moving parts.
+
+Takeaway: Vertical is simpler early; horizontal is how you grow past one machine.
+
+Follow @bytecodemedia for more system design deep-dives.
+
+#scaling #systemdesign #backend #devops #softwareengineer

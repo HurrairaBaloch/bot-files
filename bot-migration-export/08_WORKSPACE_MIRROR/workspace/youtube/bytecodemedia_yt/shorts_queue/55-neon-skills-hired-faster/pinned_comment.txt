@@ -1,0 +1,1 @@
+100 applications, 0 replies? Which of the 6 skills are you missing: Git, SQL, cloud, debugging, testing or shipping? Comment one word. Bonus: is your project live, or still localhost-only?

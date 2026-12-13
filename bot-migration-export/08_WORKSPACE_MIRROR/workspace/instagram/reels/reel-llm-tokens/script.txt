@@ -1,0 +1,5 @@
+LLM tokens — here's what they actually are.
+A token is a small piece of text the model reads or writes — not always a whole word.
+Input tokens are what you send in. Output tokens are what the model generates back.
+Billing and context windows both count in tokens — every message uses your budget.
+Remember: tokens are the unit LLMs actually work with.

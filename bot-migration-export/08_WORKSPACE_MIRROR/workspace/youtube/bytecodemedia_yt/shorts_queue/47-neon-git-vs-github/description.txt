@@ -1,0 +1,17 @@
+Git vs GitHub explained for beginners: why your first git push fails.
+Git is the tool on your computer that saves your code history. GitHub is a website that hosts a copy of your repo. Until you add a remote, git push has nowhere to go. A plain git init can also still name your branch master, so pushing main fails with: src refspec main does not match any.
+Fix, in GitHub's own order:
+git remote add origin https://github.com/you/app.git
+git branch -M main
+git push -u origin main
+
+Full video: How to Use AI as a Developer, 7 Senior Dev Rules: https://youtu.be/t_uXaF6orNk
+
+Follow ByteCode Media:
+Instagram: https://www.instagram.com/bytecodemedia/
+Facebook: https://www.facebook.com/profile.php?id=61594163806336
+Subscribe: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+#shorts #coding #programming #developer #softwareengineer #tech
+
+Which did you learn first? One word in the comments: GIT or GITHUB.

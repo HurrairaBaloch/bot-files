@@ -1,0 +1,24 @@
+{
+ "date": "2026-10-30",
+ "status": "PROPOSED",
+ "proposed_at": "2026-10-29 18:05 PKT",
+ "proposed_to": "tech expert",
+ "slots": {
+  "ig_10:00": {
+   "type": "Ecosystem map / Every X (tour topic per 10-29 48h signal)",
+   "bank_rank": 9,
+   "title": "The whole backend in one map: every layer a request passes through",
+   "line": "One growing neon map, client > DNS > load balancer > app server > cache > database > queue > file storage, one plain line per box and no deep dives; ends on the full map as the loop frame.",
+   "approved": false,
+   "dup_check": "clear (checked 210 past posts; cache and queue had their own Reels, but no whole-backend map Reel or Short)"
+  },
+  "fb_10:30": {
+   "type": "Career VS, beginner-relatable",
+   "bank_rank": 7,
+   "title": "Junior vs mid vs senior developer: what actually changes",
+   "line": "Three columns growing side by side on scope, ownership, code review, saying no and design decisions; no salary numbers (only BLS or Levels.fyi if ever added); 'Type 1 junior, 2 mid, 3 senior' pick in caption.",
+   "approved": false,
+   "dup_check": "clear (checked 210 past posts; no junior/senior Reel or Short; nearest is the 10-29 hired-faster skills Reel, different angle)"
+  }
+ }
+}

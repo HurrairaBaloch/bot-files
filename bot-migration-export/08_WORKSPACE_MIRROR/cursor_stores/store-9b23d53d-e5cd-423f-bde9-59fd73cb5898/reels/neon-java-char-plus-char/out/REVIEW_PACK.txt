@@ -1,0 +1,40 @@
+REVIEW PACK - 2026-10-26 ig_10:00 (instagram only) - prebuilt, pending tech expert review, NOT published
+slot: ig_10:00 (2026-10-26 10:00 PKT)
+topic: Java 'a' + 'b' prints 195 (chars are numbers)
+type: code gotcha (Java interview)
+mp4: /workspace/instagram/reels/neon-java-char-plus-char/out/reel.mp4
+sha256: 71052a261798a6fda1649d16d4969951b50bb948e676f915d0d9a852b29098b2
+duration: 50.63s (1080x1920 30fps)
+gates (out/gates.json):
+  duration_35_55: PASS  50.6s
+  first_frame_check: PASS  tech=['Java'] broken_output="terminal: System.out.println('a' + 'b'); -> giant red 195, tile EXPECTED: ab" lit=19.7% (manifest+pixels; no OCR on box)
+  tech_spelling: PASS  clean
+  empty_frame_check: PASS  samples=101 min_lit=5.45% empty_at=[]
+  early_payoff_6s: PASS  payoff 'EXPECTED: ab tile shakes red under the real output 195; Java tile + code visible from frame 0' at 1.5s
+  spoken_hook_problem_first: PASS  first spoken sentence='Java prints 195 when you add two letters.' words=8 title_only=False (title goes on the tile; speak the broken result first, <=10 words)
+  viral_ok: PASS  viral_checks.check_caption: clean (5 pool hashtags, 1 CTA, caps/hype ok)
+  qa_pass: PASS  -14.8 LUFS, TP -1.5 dBFS, freezes>=2s=0, black>=0.5s=0
+cover: /workspace/instagram/reels/neon-java-char-plus-char/out/cover.png
+review sheet: /workspace/instagram/reels/neon-java-char-plus-char/evidence/review_sheet.png
+evidence: /workspace/instagram/reels/neon-java-char-plus-char/evidence/EVIDENCE_PACK.json
+YouTube deep dive: https://youtu.be/NS1a8GLcyao ("5 Bugs AI Coding Agents Ship to Production", oEmbed author ByteCode Media; closest match, no exact-topic long video exists)
+caption (out/caption_seo.txt):
+-----
+Why does Java print 195 when you add 'a' + 'b'? 🤯
+
+Here's what's going on: single quotes make a char, and a char is really a number under the hood. 'a' is 97, 'b' is 98, so + does maths and you get 195. Java reads left to right, so 'a' + 'b' + "c" prints 195c.
+
+The fix: start with a String.
+System.out.println("" + 'a' + 'b'); // ab
+(or just use "ab" in double quotes)
+
+Single quotes are chars. Chars are numbers. Start with a String.
+
+Send this to a friend prepping for a Java interview.
+
+Your turn: what does 'x' + 'y' print? Comment the number 👇
+
+#coding #programming #developer #softwareengineer #tech
+
+Full deep dive on YouTube: https://youtu.be/NS1a8GLcyao
+-----

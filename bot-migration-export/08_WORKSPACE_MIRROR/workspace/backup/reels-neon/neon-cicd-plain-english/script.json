@@ -1,0 +1,49 @@
+[
+ {
+  "id": "hook",
+  "text": "A red X just stopped your code from going live."
+ },
+ {
+  "id": "tryit",
+  "text": "You pushed one commit. A robot ran the tests. One failed."
+ },
+ {
+  "id": "ci",
+  "text": "That robot is CI: every change gets tested automatically.",
+  "tts": "That robot is C I. Every change gets tested, automatically."
+ },
+ {
+  "id": "analogy",
+  "text": "Think of a bakery belt. Every cake is tasted before the shelf."
+ },
+ {
+  "id": "d1",
+  "text": "One: you push. Two: a fresh machine builds your code."
+ },
+ {
+  "id": "d2",
+  "text": "Three: tests run. One failure stops the line right here."
+ },
+ {
+  "id": "d3",
+  "text": "Four: deploy. Only green code ships. That part is CD.",
+  "tts": "Four: deploy. Only green code ships. That part is C D."
+ },
+ {
+  "id": "fix",
+  "text": "The robot is one file. GitHub Actions runs it on every push."
+ },
+ {
+  "id": "rerun",
+  "text": "Fix the bug, push again. All green, and it ships."
+ },
+ {
+  "id": "recap",
+  "text": "Push, test, ship. Red stops the line. Green goes live."
+ },
+ {
+  "id": "cta",
+  "text": "Does your project have CI yet? Comment yes or no.",
+  "tts": "Does your project have C I yet? Comment yes, or no."
+ }
+]

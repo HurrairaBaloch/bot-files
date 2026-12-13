@@ -1,0 +1,13 @@
+JavaScript interview question #12: why does setTimeout(fn, 0) print after a promise, even with a zero delay?
+The event loop finishes the current code first (A, then D), then empties the microtask (promise) queue (C), and only then runs the timer (B). A zero delay means "at least 0 ms", not "first". Need it sooner? Use queueMicrotask.
+Code from the video (Node 20): prints A, D, C, B.
+
+System design mistakes that fail interviews: https://youtu.be/0YzZpwNnViw
+
+Follow ByteCode Media:
+Instagram: https://www.instagram.com/bytecodemedia/
+Facebook: https://www.facebook.com/profile.php?id=61594163806336
+
+#shorts #coding #programming #developer #softwareengineer #tech
+
+One word in the comments: B or C?

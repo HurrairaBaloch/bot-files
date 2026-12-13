@@ -1,0 +1,20 @@
+{
+ "reviewed_at": "2026-10-26 11:50 PKT",
+ "source": "FB: Meta Business Suite Insights > Content table only (Last 28 days; table times ~12h behind PKT). IG: Reels grid view counts only. No Reel played. Screenshots not saved (browser screenshot write failed).",
+ "watch_time_unit": "table value inferred as ms (consistent with avg play column)",
+ "fb_median_views_oct15_20": 208,
+ "fb_median_3s_hold_oct15_20": 0.1043,
+ "ig_median_grid_views_recent10": 121,
+ "reels": [
+  {"platform":"facebook","slot":"fb_10:30","date":"2026-10-24","slug":"neon-monolith-vs-microservices","url":"https://www.facebook.com/reel/3025465994466893","views":82,"reach":81,"viewers":78,"views_3s":12,"hold_3s":0.146,"watch_time_ms":185303,"avg_watch_s":2.26,"avg_play_time_table_s":2,"views_15s":null,"views_1min":null,"completion":null,"reactions":0,"comments":0,"shares":0,"saves":0,"follows":0,"vs_median_views":0.39,"note":"Flat since ~25h (82 then, 82 now). 15s/1-min views not in table."},
+  {"platform":"instagram","slot":"ig_10:00","date":"2026-10-24","slug":"neon-nginx-plain-english","url":"https://www.instagram.com/bytecodemedia/reel/De3VNd_hwIr/","views":130,"completion":null,"sends":null,"saves":null,"avg_watch_s":null,"skip_rate":null,"vs_median_views":1.07,"note":"Grid count only; flat at 130 since ~26h"}
+ ],
+ "context": {
+  "fb_2026-10-25_git_vs_github_~25h":{"views":61,"reach":57,"3s":18,"hold_3s":0.295,"watch_time_ms":242614,"avg_watch_s":3.98,"saves":1,"interactions":1,"note":"first build with the Oct 24 fixes (scene<=6s, filled lower half, mid-video question); best hold and avg watch of the neon FB Reels and first FB interaction since Oct 20"},
+  "fb_2026-10-26_tabs_vs_spaces_~1h":{"views":48,"reach":10,"3s":1,"avg_watch_s":0.32},
+  "fb_2026-10-23_js_vs_python_sort_~73h":{"views":48,"3s":8,"hold_3s":0.167,"avg_watch_s":3.09},
+  "ig_grid":{"De8ezPtPOUs Java char+char Oct26 ~2h":125,"De56AgTBkxt .env Oct25":132,"De3VNd_hwIr NGINX Oct24":130,"De0wccqh0P3 round(2.5) Oct23":138,"DeyLotEuYAf Kafka":90,"Devm1FGB1sa Java Integer cache":130,"DetCCRPs5Xg":114,"DeqdSJRP_G8":117,"Den4cRrBSnd":117,"DelTrscPnnm":111}
+ },
+ "diagnosis": "IG steady: NGINX 130 (1.07x median), every neon IG Reel 125-138 except Kafka. FB monolith vs microservices froze at 82 (0.39x) with 0 interactions, avg watch 2.3s: same engagement/distribution problem as the other pre-Oct-25 FB builds, not a hook problem (hold 14.6% > 10.4% median). Early sign the Oct 24 fixes help: Git vs GitHub (first fixed build) has 29.5% hold, 4.0s avg watch and 1 save at ~25h, though views are still low (61).",
+ "fix": "No new rule today. Oct 24 fixes (scene <=6s, change every 2s, filled lower half, mid-video question) and Oct 25 FB binary 'Type 1 or 2' pick stay; confirm at the Oct 27 review (Git vs GitHub at 48h) and Oct 28 (first binary-pick FB Reel)."
+}

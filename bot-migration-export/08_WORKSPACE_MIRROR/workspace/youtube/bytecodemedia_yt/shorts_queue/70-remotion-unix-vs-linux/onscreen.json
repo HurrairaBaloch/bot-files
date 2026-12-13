@@ -1,0 +1,26 @@
+{
+ "frame0": [
+  "1969",
+  "1991",
+  "Unix",
+  "Linux",
+  "Linux is just free Unix?"
+ ],
+ "frame0_broken_output": "Static 1991 (no comma) with label YEAR LINUX SHIPS on frame 0; wrong idea spoken as 'Linux is just free Unix?'",
+ "payoff": {
+  "t": 0.0,
+  "text": "1991 year Linux ships"
+ },
+ "all": [
+  "Linux is just free Unix?",
+  "1969",
+  "1991",
+  "Unix began in 1969",
+  "Linux is a 1991 kernel",
+  "UNIX needs a certificate",
+  "Unix-like, not certified",
+  "Android = Linux kernel",
+  "macOS is Darwin, not Linux",
+  "Same feel, different lineage"
+ ]
+}

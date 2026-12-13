@@ -1,0 +1,36 @@
+{
+ "slot": "2026-10-27 10:00 PKT ig_10:00 (Instagram only)",
+ "title": "CI/CD in plain English: how code ships without anyone pressing deploy",
+ "hooks": "5 scored hook variants (score /100: problem-first, concrete output at 0s, <=10 words, curiosity, relatable)\n1. [specific problem callout] \"A red X just stopped your code from going live.\" + frame0 CI run #42: build PASS, test FAIL, deploy SKIP, AssertionError: 20 != 10, DEPLOY BLOCKED \u2014 88  <- PICKED (10 words)\n2. [curiosity gap] \"Nobody pressed deploy. The code shipped anyway.\" \u2014 82\n3. [outcome preview] \"A robot tests every push before it ships.\" \u2014 76\n4. [negative contrast] \"Your code passed on your laptop. CI said no.\" \u2014 74\n5. [definition] \"CI/CD explained in 45 seconds.\" \u2014 58 (title-only, no broken output)\n",
+ "code": [
+  [
+   "sandbox/demo.sh",
+   "code_demo.sh"
+  ],
+  [
+   "sandbox/cart.py",
+   "cart.py"
+  ],
+  [
+   "sandbox/cart_fixed.py",
+   "cart_fixed.py"
+  ],
+  [
+   "sandbox/test_cart.py",
+   "test_cart.py"
+  ],
+  [
+   "sandbox/ci.yml",
+   "ci.yml"
+  ],
+  [
+   "sandbox/run_output.txt",
+   "code_run_output.txt"
+  ],
+  [
+   "sources.txt",
+   "sources.txt"
+  ]
+ ],
+ "notes": "Type: '{Tech} Explained in Plain English' (non-gotcha). neon_motion v3; lime/green/violet/cyan palette (prev IG orange/cyan/yellow), marimba_bounce_100bpm music (prev IG lofi_chill_86bpm). Opener = browser CI run card (github.com / shop / actions, run #42 build PASS / test FAIL / deploy SKIP + AssertionError) + shaking DEPLOY BLOCKED tile at frame 0. 11 scenes, 47.1s, longest 5.11s. Growing pipeline diagram COMMIT > BUILD > TEST (red stop, LINE STOPS HERE) > DEPLOY (green, LIVE). GitHub Actions named once (fix scene). Code PASS Python 3.13.5 unittest: cart.py (s += 5 bug) -> AssertionError: 20 != 10, Ran 3 tests, FAILED (failures=1); cart_fixed.py -> Ran 3 tests OK. ci.yml: on: push, jobs test + deploy (needs: test). Facts: GitHub Docs CI; jobs.<id>.needs makes a job wait for success; CD = continuous delivery/deployment. YT https://youtu.be/t_uXaF6orNk (oEmbed author ByteCode Media; closest testing/code-review match, no CI/CD long video exists; differs from 10-26 IG NS1a8GLcyao and FB EqL0rSYmgjo)."
+}

@@ -1,0 +1,9 @@
+No maths PhD needed to become an AI engineer.
+The job is building products on top of models. Here's the path in six steps.
+Step one: Python, well enough to write and debug real scripts.
+Step two: call model APIs. Send a prompt, read the reply, handle errors and cost.
+Step three: LLM basics. Tokens, context windows, and why models make things up.
+Step four: RAG. Pull the right pieces of your own docs into the prompt.
+Step five: evals. Test outputs on real examples, so you know a change actually helped.
+Step six: deploy it behind an API, log every call, and watch speed and cost.
+Six steps, in order. Which step are you on? Comment the number.

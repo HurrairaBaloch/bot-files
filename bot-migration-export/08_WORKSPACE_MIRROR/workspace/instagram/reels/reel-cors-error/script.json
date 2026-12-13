@@ -1,0 +1,471 @@
+{
+  "title": "CORS error: works in Postman, fails in the browser",
+  "topic": "CORS error explained (works in Postman, fails in the browser)",
+  "style": "infographic",
+  "platform": "facebook",
+  "slot": "2026-10-10 fb_14:00",
+  "hook_spoken": "Your API works in Postman but fails in Chrome, so you start debugging the wrong thing. Who is actually blocking the request?",
+  "hook_options": [
+    "Your API works in Postman but fails in Chrome, so you start debugging the wrong thing. Who is actually blocking the request?",
+    "Your interviewer asks why an API works in Postman but fails in Chrome. What do you answer?",
+    "You spent an hour changing your API code, and the CORS error is still there. What did you miss?",
+    "You can fix almost any CORS error once you know these four steps. Which one is failing?",
+    "You think the server blocked your request. It never even saw the real one. So who did?"
+  ],
+  "onscreen_hook": "CROSS-ORIGIN BLOCK JS never saw the body.",
+  "search_phrase": "CORS error explained",
+  "cover_title": "BROWSER SAYS NO",
+  "cover_kicker": "",
+  "cover": {
+    "nodes": [
+      {
+        "icon": "browser",
+        "col": "cyan"
+      },
+      {
+        "icon": "api",
+        "col": "violet",
+        "fail": "down"
+      },
+      {
+        "icon": "globe",
+        "col": "amber"
+      }
+    ],
+    "fix_icon": "shield"
+  },
+  "caption": {
+    "line1": "CORS error explained: why your API works in Postman but not in Chrome",
+    "cta": "Save this for the next time a request gets blocked.",
+    "hashtags": [
+      "#cors",
+      "#api",
+      "#webdevelopment",
+      "#frontend",
+      "#backend"
+    ]
+  },
+  "alt_text": "Animated diagram: a browser on one origin calls an API on another; missing Access-Control-Allow-Origin blocks JavaScript from reading the response (red), while Postman works; then the fix in green: the server returns the allow-origin header for the real frontend origin.",
+  "loop_line": "Next time: Postman works, Chrome fails again.",
+  "sources": [
+    "MDN Web Docs, Cross-Origin Resource Sharing (CORS): browsers enforce same-origin policy; a cross-origin response is only readable by JavaScript if the server sends Access-Control-Allow-Origin. https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS \u2014 verified 2026-10-10.",
+    "MDN CORS: preflight (OPTIONS) for non-simple requests such as Content-Type application/json; credentialed requests cannot use Access-Control-Allow-Origin: *.",
+    "Postman and curl are not browsers: they do not enforce CORS, so the same request can succeed there and fail in Chrome."
+  ],
+  "palette": "frontend",
+  "scenes": [
+    {
+      "narration": "Your API works in Postman but fails in Chrome, so you start debugging the wrong thing. Who is actually blocking the request?",
+      "ig": {
+        "kind": "diagram",
+        "state": "bad",
+        "tag": "CROSS-ORIGIN BLOCK",
+        "head": "JS never saw the body.",
+        "nodes": [
+          {
+            "id": "br",
+            "icon": "browser",
+            "x": 220,
+            "y": 600,
+            "label": "Chrome",
+            "sub": "your frontend",
+            "col": "cyan"
+          },
+          {
+            "id": "api",
+            "icon": "api",
+            "x": 860,
+            "y": 600,
+            "label": "Your API",
+            "sub": "other origin",
+            "col": "violet"
+          },
+          {
+            "id": "pm",
+            "icon": "terminal",
+            "x": 540,
+            "y": 980,
+            "label": "Postman",
+            "sub": "no CORS check",
+            "col": "amber",
+            "lab": "right",
+            "cue": "Postman"
+          }
+        ],
+        "edges": [
+          {
+            "a": "br",
+            "b": "api",
+            "flow": 2,
+            "col": "cyan",
+            "packet": "token"
+          },
+          {
+            "a": "br",
+            "b": "api",
+            "flow": 0,
+            "col": "red",
+            "cue": "fails",
+            "cut": "fails",
+            "packet": "token",
+            "seq": [
+              [
+                "fails",
+                0.7,
+                "red"
+              ]
+            ],
+            "bend": 40
+          },
+          {
+            "a": "pm",
+            "b": "api",
+            "flow": 0,
+            "col": "green",
+            "cue": "debugging",
+            "packet": "doc",
+            "seq": [
+              [
+                "debugging",
+                0.7,
+                "green"
+              ]
+            ]
+          }
+        ],
+        "events": [
+          {
+            "type": "chip",
+            "x": 540,
+            "y": 470,
+            "text": "same request, different gate",
+            "col": "amber",
+            "cue": "works"
+          },
+          {
+            "type": "callout",
+            "node": "br",
+            "text": "JS can't read it",
+            "col": "red",
+            "cue": "blocking",
+            "dx": 40,
+            "dy": 160
+          },
+          {
+            "type": "xmark",
+            "node": "br",
+            "cue": "blocking"
+          },
+          {
+            "type": "stamp",
+            "x": 540,
+            "y": 780,
+            "text": "CORS",
+            "cue": "blocking"
+          },
+          {
+            "type": "check",
+            "node": "pm",
+            "cue": "debugging"
+          }
+        ],
+        "head_size": 64
+      }
+    },
+    {
+      "narration": "The mistake: blaming your API when the browser is saying no.",
+      "ig": {
+        "kind": "card",
+        "n": 1,
+        "of": 2,
+        "kicker": "THE WRONG WAY",
+        "head": "Debug the API. Ignore the browser.",
+        "sub": "tools without CORS hide the real gate",
+        "icon": "warning",
+        "col": "red",
+        "grad": "fire"
+      }
+    },
+    {
+      "narration": "Frontend on one origin, API on another. The browser blocks JavaScript from the response unless you return the allow origin header. Curl never checks that.",
+      "ig": {
+        "kind": "diagram",
+        "state": "bad",
+        "tag": "01 \u00b7 THE WRONG WAY",
+        "head": "Cross-origin, no allow header",
+        "nodes": [
+          {
+            "id": "br",
+            "icon": "browser",
+            "x": 200,
+            "y": 600,
+            "label": "app.com",
+            "sub": "frontend",
+            "col": "cyan",
+            "cue": "Frontend"
+          },
+          {
+            "id": "api",
+            "icon": "server",
+            "x": 880,
+            "y": 600,
+            "label": "api.com",
+            "sub": "backend",
+            "col": "violet",
+            "cue": "API"
+          },
+          {
+            "id": "hdr",
+            "icon": "doc",
+            "x": 540,
+            "y": 980,
+            "label": "Response",
+            "sub": "missing allow-origin",
+            "col": "red",
+            "lab": "right",
+            "cue": "return"
+          }
+        ],
+        "edges": [
+          {
+            "a": "br",
+            "b": "api",
+            "flow_type": "request",
+            "flow": 2,
+            "col": "cyan",
+            "cue": "Frontend",
+            "packet": "token"
+          },
+          {
+            "a": "api",
+            "b": "br",
+            "flow_type": "response",
+            "flow": 0,
+            "col": "red",
+            "cue": "blocks",
+            "cut": "blocks",
+            "packet": "doc",
+            "seq": [
+              [
+                "blocks",
+                0.9,
+                "red"
+              ]
+            ]
+          }
+        ],
+        "events": [
+          {
+            "type": "chip",
+            "x": 540,
+            "y": 470,
+            "text": "no allow-origin header",
+            "col": "red",
+            "cue": "allow origin",
+            "mono": true
+          },
+          {
+            "type": "callout",
+            "node": "br",
+            "text": "can't read body",
+            "col": "red",
+            "cue": "JavaScript",
+            "dx": 40,
+            "dy": 160
+          },
+          {
+            "type": "callout",
+            "node": "api",
+            "text": "other origin",
+            "col": "violet",
+            "cue": "another",
+            "dx": -20,
+            "dy": 160
+          },
+          {
+            "type": "fail",
+            "node": "br",
+            "style": "down",
+            "cue": "blocks"
+          },
+          {
+            "type": "stamp",
+            "x": 700,
+            "y": 1180,
+            "text": "BLOCKED",
+            "cue": "never"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "sound": "alarm",
+          "cue": "blocks"
+        }
+      ]
+    },
+    {
+      "narration": "The fix: make the server allow your real frontend origin.",
+      "ig": {
+        "kind": "card",
+        "n": 2,
+        "of": 2,
+        "kicker": "THE FIX",
+        "head": "Return the allow-origin header",
+        "sub": "for your site, never star with cookies",
+        "icon": "shield",
+        "col": "green",
+        "grad": "fresh"
+      }
+    },
+    {
+      "narration": "Return the allow origin header for your site. Answer the OPTIONS preflight for JSON. Never use a star with credentials.",
+      "ig": {
+        "kind": "diagram",
+        "state": "good",
+        "tag": "02 \u00b7 THE FIX",
+        "head": "Server allows your origin",
+        "nodes": [
+          {
+            "id": "br",
+            "icon": "browser",
+            "x": 200,
+            "y": 600,
+            "label": "app.com",
+            "col": "cyan"
+          },
+          {
+            "id": "api",
+            "icon": "server",
+            "x": 880,
+            "y": 600,
+            "label": "api.com",
+            "col": "green",
+            "cue": "Return"
+          },
+          {
+            "id": "ok",
+            "icon": "globe",
+            "x": 540,
+            "y": 940,
+            "label": "Allow-Origin",
+            "sub": "https://app.com",
+            "col": "green",
+            "lab": "right",
+            "cue": "your site"
+          }
+        ],
+        "edges": [
+          {
+            "a": "br",
+            "b": "api",
+            "flow_type": "request",
+            "flow": 2,
+            "col": "cyan",
+            "packet": "token"
+          },
+          {
+            "a": "api",
+            "b": "br",
+            "flow_type": "response",
+            "flow": 2,
+            "col": "green",
+            "cue": "your site",
+            "packet": "doc"
+          }
+        ],
+        "events": [
+          {
+            "type": "chip",
+            "x": 540,
+            "y": 470,
+            "text": "allow-origin: app.com",
+            "col": "green",
+            "cue": "Return",
+            "mono": true
+          },
+          {
+            "type": "steps",
+            "x": 140,
+            "y": 1120,
+            "col": "green",
+            "title": "checklist",
+            "lines": [
+              "1. Allow your real origin",
+              "2. Answer OPTIONS preflight",
+              "3. No * with credentials"
+            ],
+            "cues": [
+              "your site",
+              "preflight",
+              "star"
+            ],
+            "cue": "Return"
+          },
+          {
+            "type": "check",
+            "node": "api",
+            "cue": "preflight"
+          },
+          {
+            "type": "check",
+            "node": "ok",
+            "cue": "star"
+          }
+        ]
+      }
+    },
+    {
+      "narration": "Cheat sheet: browser enforces CORS, not your tools. Return the header, handle preflight, skip the star. Save this for the next blocked request. Next time: Postman works, Chrome fails again.",
+      "ig": {
+        "kind": "recap",
+        "head": "CORS in one page",
+        "sub": "browser vs tools",
+        "items": [
+          {
+            "n": 1,
+            "bad": "Blame the API body",
+            "fix": "Check Allow-Origin header",
+            "icon": "doc",
+            "col": "amber",
+            "cue": "browser"
+          },
+          {
+            "n": 2,
+            "bad": "Trust tools only",
+            "fix": "Test in the real browser",
+            "icon": "browser",
+            "col": "cyan",
+            "cue": "tools"
+          },
+          {
+            "n": 3,
+            "bad": "Star plus cookies",
+            "fix": "Exact origin, no star",
+            "icon": "lock",
+            "col": "green",
+            "cue": "header"
+          },
+          {
+            "n": 4,
+            "bad": "Skip preflight",
+            "fix": "Answer OPTIONS too",
+            "icon": "gear",
+            "col": "violet",
+            "cue": "blocked"
+          }
+        ],
+        "foot": {
+          "text": "Who blocked it? The browser.",
+          "col": "violet",
+          "cue": "fails"
+        },
+        "cta": {
+          "text": "Save for the next blocked request",
+          "col": "violet",
+          "cue": "Save this"
+        }
+      }
+    }
+  ]
+}

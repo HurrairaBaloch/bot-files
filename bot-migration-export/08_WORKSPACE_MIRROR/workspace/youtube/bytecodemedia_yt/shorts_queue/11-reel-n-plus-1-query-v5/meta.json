@@ -1,0 +1,40 @@
+{
+  "slug": "reel-n-plus-1-query-v5",
+  "source_path": "/workspace/instagram/reels/reel-n-plus-1-query-v5/out",
+  "title": "N+1 Query Problem: 101 Database Queries for One Page #shorts",
+  "description": "The N+1 query problem explained: one query loads 100 posts, then a loop fetches each author one at a time, so one page runs 101 database queries.\nLazy loading vs eager loading: fix it with one SQL JOIN or eager loading (select_related in Django, include in Prisma). Same 100 rows, 1 query.\nDjango docs, select_related(): https://docs.djangoproject.com/en/stable/ref/models/querysets/#select-related\nSave this before your next code review.\n#shorts #sql #database #django #orm",
+  "tags": [
+    "n+1 query problem",
+    "n+1 problem",
+    "n plus 1 query",
+    "n+1 queries",
+    "select n+1",
+    "eager loading",
+    "lazy loading",
+    "eager vs lazy loading",
+    "django select_related",
+    "prisma include",
+    "orm performance",
+    "sql join",
+    "django",
+    "prisma",
+    "database performance"
+  ],
+  "playlist": "System Design & Backend, Explained",
+  "category": "Science & Technology",
+  "made_for_kids": false,
+  "language": "English",
+  "duration_s": 57.06,
+  "resolution": "1080x1920",
+  "aspect_ratio": "9:16",
+  "has_audio": true,
+  "sha256": "89c8e9d3c91e5a47908adb57dac41718496bad69ecd4bf6ef3f413ea0b9eeca1",
+  "thumbnail": "cover.png",
+  "problems": [],
+  "blocked": false,
+  "warnings": [
+    "source has a stale BUILD_FAILED.md (13:04, safe zone/cover crop FAIL); superseded by PREBUILT_READY.md BUILD PASS at 13:06 and reel.mp4 is the 13:05 rebuild; QA contact sheet looks clean"
+  ],
+  "draft_source": "hand-written",
+  "staged_at": "2026-10-04T13:59:45"
+}

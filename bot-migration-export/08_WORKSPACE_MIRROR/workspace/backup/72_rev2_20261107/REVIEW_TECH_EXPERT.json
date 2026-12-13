@@ -1,0 +1,67 @@
+{
+  "decision": "REVISE",
+  "score": 78,
+  "sha256": "657f9b004c8c188958c3d85dd1bc4846d97906711d1531872886f2106fe3364a",
+  "file": "72-remotion-ssh-public-key-login/reel.mp4",
+  "slot": "yt_short 2026-11-09 11:00 PKT",
+  "formatId": "terminal",
+  "themeId": "network-teal",
+  "reviewer": "tech expert",
+  "reviewed_at": "2026-11-07 13:15 PKT",
+  "checks": {
+    "sha_verified": true,
+    "fps": "60/1, 1080x1920, 36.80s",
+    "icon_tile_banned": "pass \u2014 no Cover.tsx centered icon-tile hero",
+    "format_match": "partial \u2014 terminal grammar, but window floats on the old dotted-teal stage and frame 0 is a mostly empty black box, not the dense full-width F3 sample",
+    "same_day_pair": "pass \u2014 terminal + #73 quiz",
+    "adjacent_vs_71": "pass \u2014 dark terminal vs #71 light editor/session card at 180px",
+    "frame0_180px": "title readable but wraps; command ssh ada@prod is tiny; most of the thumbnail is empty black",
+    "max_hold": "1.27s official crop=1080:1350:0:285,scale=360,mpdecimate=hi=64*12:lo=64*5:frac=0.33 (pack claimed 4.25s from 8.00s \u2014 not reproduced). Holds PASS.",
+    "top_caption": "FAIL \u2014 'Password never leaves laptop' (4 words) wraps to 2 lines on frame 0 (y 347-395 and 434-469)",
+    "captions_when_spoken": "pass, key terms lit; BUT ~0:21 chips collide with the packet diagram",
+    "safe_area": "backgrounds full-bleed OK; spoken chips at ~0:21 overlap diagram boxes inside the safe area",
+    "motion_shows_concept": "partial \u2014 debug1 lines and laptop\u2192signature\u2192prod diagram are the right idea; compare scene then wraps mid-word",
+    "end_card": "pass \u2014 animated ByteCode logo + SUBSCRIBE \u2192 SUBSCRIBED",
+    "facts": "FAIL \u2014 'challenge' language is not RFC 4252 publickey (client signs session data including the session id). Private key never sent / authorized_keys / password auth still sends the password over the encrypted tunnel: correct. ed25519 / RFC 8709 OK.",
+    "description": "pass \u2014 no IG/FB Follow line; Subscribe + Related j757KujtgXM present",
+    "related": "pass \u2014 j757KujtgXM for now; switch to SSH long after it is Public Nov 9 18:00 PKT"
+  },
+  "fixes": [
+    {
+      "at": "0:00 frame 0",
+      "issue": "Top caption 'Password never leaves laptop' wraps to two lines. Rule is one 4\u20137 word line (same fix as #71 rev1).",
+      "fix": "Reword or slightly size the caption so it sits on a single line, e.g. keep the claim but fit it: 'Password stays on your laptop' only if it still fits as one line at this type size."
+    },
+    {
+      "at": "0:00 frame 0 / 180px feed",
+      "issue": "Hook is a floating terminal card on the dotted teal canvas with only `ssh ada@prod` and a huge empty interior. At 180px the command does not read; the silhouette is an empty dark box. F3 asks for a full-width terminal, not a 400px-style card.",
+      "fix": "Make the terminal full-width / fill more of y 285\u20131635. Prefill the command (keep that) and either start the first truthful debug line immediately or size the window so the prompt is a real payoff, matching samples/03_terminal_ssh.png density rather than Cover.tsx-with-a-terminal-inside."
+    },
+    {
+      "at": "0:05\u20130:10 voice + caption + checklist + description + pinned comment",
+      "issue": "Script/SRT say 'The server challenges your laptop' and 'signs the challenge'. On-screen caption is 'Type ssh, get a challenge'. Checklist item 1 is 'Client signs a challenge'. Description and pinned comment say 'the server sends a challenge'. RFC 4252 publickey does not send a separate challenge; the client signs session data that includes the session id (plus the request fields). The approved SSH long video already states this correctly.",
+      "fix": "Change voice, top caption, checklist, description.txt and pinned_comment.txt to: the laptop signs session data including the session id. Do not say the server sends/gives a challenge."
+    },
+    {
+      "at": "0:10 and 0:17",
+      "issue": "Top caption word-builds, so ~0:10 is a lone 'Sign' and ~0:17 is a lone 'Only' over the terminal. Same family as the #71 'giant word' note, even though the terminal remains visible.",
+      "fix": "Show the full 4\u20137 word top caption as soon as the phrase starts, and only light the spoken key term."
+    },
+    {
+      "at": "0:19\u20130:22",
+      "issue": "Spoken word chips ('The server checks authorized_keys') sit on top of the LAPTOP / PROD diagram boxes.",
+      "fix": "Keep diagram and chips from colliding \u2014 raise the diagram, lower/shrink the chips, or temporarily tuck the diagram so every label stays readable inside x 40\u2013940, y 285\u20131635."
+    },
+    {
+      "at": "0:23\u20130:29 compare / typing scene",
+      "issue": "The compare terminal wraps mid-word: 'passwo / rd' and 'signa / ture'. Cloud X Berry-level type would not break words like that.",
+      "fix": "Use shorter lines that fit the window, e.g. 'password auth sends the password' / 'publickey auth sends a signature' / 'RFC 4252', with no mid-word wrap."
+    },
+    {
+      "at": "0:17\u20130:23 packet diagram (soft, with the compare fix)",
+      "issue": "F3 sample strikes 'password' under the signature arrow as mid-body teaching. This cut never shows that strike (strikePasswordAt coincides with the compare scene, so it is skipped).",
+      "fix": "Either draw the struck password on the diagram when you say only the signature crosses, or drop the unused strike hook. Do not add a red-x cover hook."
+    }
+  ],
+  "notes": "REVISE 78. SHA verified 657f9b004c8c188958c3d85dd1bc4846d97906711d1531872886f2106fe3364a. 60fps 1080x1920 36.80s. Official hold scan max gap 1.27s (pack's 4.25s @8s not reproduced) \u2014 holds PASS. Format is terminal, not the banned icon-tile, and it is distinct from #71 and same-day #73 quiz at 180px. End card, no IG/FB Follow, Related j757KujtgXM all OK. Required fixes: (1) 0:00 top caption 'Password never leaves laptop' wraps to 2 lines \u2014 keep one 4\u20137 word line. (2) Frame 0 terminal is a sparse floating window on the old dotted-teal stage; make it full-width/dense so the command reads at 180px (F3). (3) Fact: do not say the server sends a challenge \u2014 RFC 4252 publickey signs session data including the session id (fix voice, caption 'Type ssh, get a challenge', checklist 'Client signs a challenge', description, pinned comment). (4) ~0:10/'Sign' and ~0:17/'Only' lone top-caption words \u2014 show the full phrase and light the key term. (5) ~0:21 spoken chips overlap the packet diagram. (6) ~0:23\u20130:29 compare text wraps mid-word ('passwo/rd', 'signa/ture'). Soft: packet diagram never shows the F3 password strike. Private-key-never-sent / authorized_keys / password-auth-still-sends-password are correct. After SSH long is Public Nov 9 18:00 PKT, switch Related to that video."
+}

@@ -1,0 +1,72 @@
+1
+00:00:00,150 --> 00:00:02,470
+Your code works, but nobody can change it.
+
+2
+00:00:02,790 --> 00:00:03,050
+Why?
+
+3
+00:00:03,720 --> 00:00:05,300
+More comments won't save it.
+
+4
+00:00:05,100 --> 00:00:08,440
+Senior developers follow five rules instead.
+
+5
+00:00:09,020 --> 00:00:10,460
+One. Don't repeat yourself.
+
+6
+00:00:11,060 --> 00:00:13,800
+The same tax math in three places means three
+
+7
+00:00:13,800 --> 00:00:15,380
+bugs. Write it once.
+
+8
+00:00:15,940 --> 00:00:17,320
+Two. Keep it simple.
+
+9
+00:00:17,980 --> 00:00:20,620
+A plain if beats a clever one-liner nobody can
+
+10
+00:00:20,620 --> 00:00:20,900
+read.
+
+11
+00:00:21,560 --> 00:00:23,280
+Three. You aren't gonna need it.
+
+12
+00:00:23,760 --> 00:00:26,160
+Don't build a plugin system nobody asked for.
+
+13
+00:00:26,730 --> 00:00:28,570
+Four. One job per function.
+
+14
+00:00:29,250 --> 00:00:31,830
+Split the one that saves, emails, and logs.
+
+15
+00:00:32,500 --> 00:00:35,940
+Five. Fail fast. Check bad input at the door,
+
+16
+00:00:36,140 --> 00:00:37,180
+not three calls later.
+
+17
+00:00:37,780 --> 00:00:40,520
+Follow these five, and your code is easy to
+
+18
+00:00:40,520 --> 00:00:41,060
+change again.
+

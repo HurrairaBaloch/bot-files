@@ -1,0 +1,40 @@
+1
+00:00:00,150 --> 00:00:05,633
+Your request took 0.07 seconds, and 9 things happened before you saw the page.
+
+2
+00:00:05,883 --> 00:00:08,507
+I timed it with curl, on example dot com.
+
+3
+00:00:08,757 --> 00:00:12,917
+Stops one and two: the browser parses the URL, and checks its cache.
+
+4
+00:00:13,167 --> 00:00:16,111
+Three, DNS. Cached, so under one millisecond.
+
+5
+00:00:16,361 --> 00:00:19,475
+Four, the TCP handshake. Done at one millisecond.
+
+6
+00:00:19,725 --> 00:00:24,547
+Five, TLS. The secure handshake is the slow part. Forty six milliseconds.
+
+7
+00:00:24,797 --> 00:00:30,173
+Six and seven: the request goes out, and the first byte comes back at sixty five milliseconds.
+
+8
+00:00:30,423 --> 00:00:33,516
+Eight, the download. Nine, the browser draws the page.
+
+9
+00:00:33,766 --> 00:00:36,283
+Which stop is slowest on your site? Comment it.
+
+10
+00:00:36,533 --> 00:00:41,760
+Full nine stops in the related video. Six of those took 0.07 seconds.
+

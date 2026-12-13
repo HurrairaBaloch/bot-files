@@ -1,0 +1,11 @@
+Your Java says two strings with the same text are not equal.
+Why does double equals lie?
+This is the classic Java string comparison interview question.
+Picture two books with the same story. Same words, different copies on the shelf.
+Step one: new String creates a brand new object in memory for each call.
+Step two: double equals asks are these the same object, so it prints false.
+Run it. Double equals is false. Equals checks the text and prints true.
+The fix: use equals to compare the text inside the string.
+Recap: double equals is identity. Equals checks the content.
+Send this to a friend learning Java. One word: identity or content?
+Look at those two equal strings again.

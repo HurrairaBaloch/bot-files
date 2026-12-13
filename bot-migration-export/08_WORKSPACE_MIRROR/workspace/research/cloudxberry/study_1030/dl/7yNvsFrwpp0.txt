@@ -1,0 +1,65 @@
+[   0.0] Have you noticed that ever since MCP became popular, people have started saying things like,
+[   4.8] MCP is replacing APIs? Or you don't need APIs anymore? But is that actually true?
+[  12.3] If APIs already allow applications to communicate with each other, why was MCP created? Does MCP
+[  18.9] replace APIs? Or do they solve completely different problems? Let's find out. Imagine you're building
+[  25.4] an e-commerce application. When a customer opens the orders page, your application calls an
+[  30.6] orders API. The API returns the order details and your application displays them on the screen.
+[  37.2] Now, suppose the customer places a new order. Your application calls a payment API.
+[  42.5] Then it calls another API to update inventory. Finally, it calls an email API to send the confirmation
+[  49.2] email. This is how traditional applications work. As the developer, you decide exactly which
+[  55.4] APIs to call, when to call them, and in what order. The workflow is predefined because you
+[  61.3] wrote it in code, and that is exactly what APIs were designed for. They allow software applications
+[  67.5] to communicate with each other. Now let's change the scenario. Instead of clicking buttons,
+[  72.5] imagine the user asks an AI assistant, find my latest order and email me the tracking details.
+[  78.8] This is a very different problem. The AI model can understand what the user wants,
+[  84.0] but it doesn't know which APIs exist. It doesn't know which API should be called first.
+[  89.6] It doesn't know what inputs those APIs expect, and it definitely shouldn't require your company's
+[  94.6] entire API documentation to be hard-coded into the model. This is the problem MCP helps solve.
+[ 102.1] Before we continue, let's understand two simple terms. The first is a tool. A tool is simply an
+[ 108.6] action that an AI application can perform. For example, if it needs to work with Gmail,
+[ 114.2] the available tools could be search emails, create draft, send email. If it needs to work
+[ 120.5] with GitHub, the tools could be get commit history, create issue, or create pull request.
+[ 127.4] Think of a tool as a capability the AI model can choose to use. The second term is MCP Server.
+[ 134.4] An MCP server is a program that exposes capabilities to AI applications using the model context protocol.
+[ 141.8] It can expose tools which perform actions, and it can expose resources which provide information
+[ 147.8] such as files, documents, or database records. For example, a Gmail MCP server could expose
+[ 154.6] Gmail-related tools. A GitHub MCP server could expose GitHub-related tools. The AI model does
+[ 161.2] not directly integrate with Gmail, GitHub, or your internal systems. Instead, the AI application
+[ 167.8] connects to the MCP server and discovers what capabilities are available. Now let's go back to
+[ 173.1] our e-commerce example. Suppose your company already has three APIs, a customer API, an orders
+[ 179.9] API, and an email API. You do not replace these APIs. They continue working exactly as they always
+[ 187.0] have. Instead, you build an MCP server that exposes three tools, get customer, get latest order,
+[ 194.7] send email. Now let's see what happens when the user asks, find my latest order and email me the
+[ 200.4] tracking details. The AI application connects to the MCP server and discovers the available tools.
+[ 207.4] It also receives descriptions of what each tool does and what inputs it requires.
+[ 212.5] Based on the user's request, the model can then select the appropriate tools. It may first use
+[ 217.8] get customer, then get latest order, and finally, send email. Behind the scenes, these tools can
+[ 225.0] still use your existing APIs. Get customer calls the customer API. Get latest order calls the
+[ 231.3] orders API. Send email calls the email API. Nothing in your existing systems needs to be replaced.
+[ 239.0] MCP exposes your existing capabilities as AI-friendly tools. And this is the biggest difference between
+[ 245.6] APIs and MCP. With traditional APIs, developers decide the workflow and write it in code. They
+[ 252.7] choose the endpoints, define the order, and control every step. With MCP, developers expose capabilities
+[ 260.1] as tools. The AI application can then make those tools available to the model,
+[ 265.0] allowing it to choose the appropriate ones based on the user's request. There is another
+[ 269.6] important difference. When developers work with APIs, they usually discover what is available by
+[ 275.0] reading documentation. They search for the correct endpoint, they understand the request format,
+[ 280.5] they handle authentication, and then they write the integration code. With MCP, the server exposes
+[ 286.9] standardized descriptions of the available tools, what each tool does, and what inputs it expects.
+[ 293.0] The AI application can discover these tools and make them available to the model. This can also
+[ 298.4] make it easier to add new capabilities. Suppose tomorrow your company adds a cancel order tool.
+[ 304.2] The next time the AI application connects to the MCP server, it can discover the new tool
+[ 309.3] and make it available to the model. Now let's answer the biggest question. Will MCP replace
+[ 315.1] APIs? No. MCP does not replace APIs. In fact, many MCP servers are built on top of existing APIs.
+[ 325.6] Think of an MCP server as an adapter between an AI application and your existing systems.
+[ 331.4] Your existing systems already know how to perform business operations.
+[ 335.4] The AI model can understand the user's goal, but it does not know how your internal systems work.
+[ 341.0] The MCP server bridges that gap. It exposes your existing capabilities as tools that the AI
+[ 347.3] application can discover and use. So when the model selects a tool, the AI application invokes
+[ 353.6] it through the MCP server. The MCP server then performs the requested operation, often by calling
+[ 360.1] one or more existing APIs, gets the result, and returns it to the AI application. In this example,
+[ 367.0] the existing APIs still handle the communication and business operations between your software
+[ 372.2] systems. MCP simply gives AI applications a standardized way to discover and use those capabilities.
+[ 379.9] So the next time someone says MCP is replacing APIs, you'll know the truth. MCP does not replace
+[ 387.4] APIs. It makes them easier for AI applications to use. APIs remain the foundation of software
+[ 394.2] integration, while MCP provides a standardized way for AI applications to discover and use
+[ 400.2] those existing capabilities.

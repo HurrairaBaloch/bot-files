@@ -1,0 +1,179 @@
+[   0.0] Imagine an IT company has been hired to build a loan management system for a bank.
+[   5.2] It will record loan details, track approvals, and manage repayment information.
+[  10.4] The developers are ready to write code, but there is no environment to run it in,
+[  14.8] no connection to the bank's existing systems, and no clear way to release or monitor it once it is live.
+[  21.3] Where should the team begin, and how do all the parts fit together?
+[  25.4] That's what DevOps is for.
+[  27.6] For years, developers focused on building features, while operations teams focused on keeping
+[  32.9] production stable. Agile helped teams deliver smaller changes, and continuous integration
+[  38.8] helped developers combine their work more often. But teams still needed to cooperate when software
+[  44.2] was released and supported. The DevOps movement gathered momentum in 2009.
+[  50.0] That year, John Alspaugh and Paul Hammond spoke about cooperation between development and operations
+[  55.7] at Flickr, and Patrick Dubois helped organize the first DevOps Day's event in Ghent.
+[  61.3] The name caught on, but the idea was bigger than a job title or a tool set.
+[  66.1] People who build and run software need to work together throughout the life of the software.
+[  71.4] DevOps is now a popular role in technology. In this video, we'll explore its ecosystem
+[  77.0] in 10 sections, from infrastructure and networking to security, containers, and releases.
+[  83.3] We'll follow James, a DevOps engineer hired by the IT company.
+[  87.7] His job is to help the developers, security specialists, and bank operations team
+[  92.7] build, release, and run the loan management system reliably.
+[  96.8] The first question is where the system will run. The bank and IT company need to decide
+[ 102.0] whether to use the bank's own data center, a cloud provider such as AWS, Azure, or Google
+[ 107.8] cloud, or a combination. Their choice depends on the bank's existing systems,
+[ 112.9] security rules, costs, and where its data is allowed to live.
+[ 117.3] At the beginning, the project has no servers, cloud accounts, access rules, or test environments.
+[ 123.7] Cloud, platform, or DevOps engineers often work with the bank's infrastructure and
+[ 128.2] security teams to prepare the foundation. This is commonly called a landing zone.
+[ 133.6] Think of it as preparing a new building before the project moves in.
+[ 137.4] It can include cloud accounts or subscriptions, basic network design, access rules,
+[ 142.7] central logging, and security controls. For the loan project, the team might have separate
+[ 148.2] accounts or subscriptions for development, testing, and production.
+[ 152.1] This helps keep the environments organized and limits the effect of a mistake in one area.
+[ 157.5] The bank may already have a landing zone, in which case, James' team works within it
+[ 162.4] and adds only the parts the project needs. James uses infrastructure as code, or IAC,
+[ 169.4] to describe the resources the project needs. With Terraform, for example, he can write
+[ 174.8] instructions for creating a test environment, its network, and its servers. The team reviews
+[ 180.4] those instructions and then applies them to create the environment. If it needs another test
+[ 185.3] environment later, it can use the same instructions instead of rebuilding everything by hand.
+[ 190.7] AWS cloud formation and Azure Bicep are other tools for defining cloud infrastructure.
+[ 197.1] The landing zone gives the project a safe place to run, but it still needs connections
+[ 201.9] to the bank's existing systems. That brings James to the next area, networking.
+[ 207.8] Networking connects the loan management system to the people and systems that need to use it.
+[ 212.9] You can think of it as the roads and gates between different parts of the bank's technology.
+[ 217.9] The network must provide the necessary routes while controlling which systems and people
+[ 222.8] are allowed through. The loan system might need to connect to the bank's identity service,
+[ 227.8] database, and existing financial systems. Developers may need a controlled way to reach
+[ 233.3] a test environment, but that does not mean the environment should be open to everyone on the
+[ 237.8] internet. A network includes subnets, which divide it into smaller areas, firewalls,
+[ 244.2] which allow or block connections, and DNS, which helps systems find each other by name.
+[ 250.7] A load balancer directs incoming requests to available servers, much like a traffic
+[ 255.5] controller sending cars toward open lanes. A private connection, or VPN, can provide a controlled
+[ 262.2] route between the IT company's environment and the bank's network. Cloud providers offer
+[ 267.5] network services, such as AWS VPC and Azure Virtual Network. Teams might also use Nginx
+[ 275.2] or HAProxy to route traffic. James works with the bank's network team to make sure the loan
+[ 280.9] system can reach the services it needs without opening unnecessary paths into the bank's network.
+[ 287.1] With the environment and its connections planned, the team needs a shared way to record how the
+[ 292.2] software and its setup change over time. That's what we're going to see next.
+[ 297.0] Source control and configuration. Developers use Git to keep a history of their code.
+[ 302.7] It works like a shared history book. The team can see what changed, who changed it, and when.
+[ 308.9] Platforms such as GitHub, GitLab, and Bitbucket give the team a place to store Git repositories
+[ 315.1] and review proposed changes. For example, when a developer changes how the system calculates
+[ 320.6] a repayment, another team member can review the change before it is added to the project.
+[ 325.8] If a problem appears later, the team has a record it can use to investigate.
+[ 330.3] The system also needs different settings in different environments.
+[ 334.1] The development version might connect to a test database, while the production version
+[ 338.3] connects to the bank's live database. These settings are called configuration. James helps
+[ 344.0] the team keep them separate from the application code so that the right settings are used in the
+[ 348.7] right place. Tools such as Ansible can also apply consistent settings to servers.
+[ 354.3] The team can keep infrastructure definitions and pipeline instructions in Git too.
+[ 359.0] That way, it can review a proposed change to an environment just as it reviews a proposed
+[ 364.0] change to the application. The team can see what is changing before it is applied.
+[ 369.4] Now the team can track its code and configuration changes. But how can it quickly tell whether a
+[ 374.8] new change works or whether it has broken something else? That brings us to continuous
+[ 380.1] integration and testing. Continuous integration, or CI, means bringing changes together frequently
+[ 387.3] and checking them automatically. James sets up a pipeline, a sequence of automated steps
+[ 392.8] that runs when a developer submits a change. It might build the application, check its formatting,
+[ 398.4] and run tests. Jenkins, GitHub actions, GitLab CI, and Azure pipelines are common tools for
+[ 405.4] running this kind of pipeline. Different tests check different parts of the system.
+[ 410.1] A unit test checks a small piece of code, such as a repayment calculation. An integration test
+[ 416.1] checks whether parts work together, such as the application connecting to its database.
+[ 421.0] A broader test can check a complete process, such as recording a repayment and updating a loan
+[ 426.2] record. The team can also run performance tests to see how the system behaves when it has a lot
+[ 431.7] of work to do. For instance, can it process the bank's expected number of repayment records
+[ 436.9] during the overnight window? If a test finds a problem, the team can fix it before the change
+[ 442.2] moves further. The pipeline gives the team regular feedback instead of saving all testing for the
+[ 447.5] end of the project. When a change passes its checks, the team needs a reliable way to store
+[ 453.1] exactly what it built. That brings us to package and artifact management. Most applications use
+[ 459.5] software components created by other teams. A Java project might use libraries for connecting
+[ 465.0] to a database, while a JavaScript project might use packages for its interface. A package manager
+[ 471.4] downloads those components and keeps track of their versions. Maven and Gradle are common in
+[ 476.9] Java projects, while NPM is common in JavaScript projects. When the loan system is built,
+[ 482.9] the result is a package, also called an artifact, that the team can test and release.
+[ 488.7] Tools such as JFrog artifactory and Sonotype Nexus store artifacts so the team can retrieve
+[ 494.6] them later. They also help track which versions of outside libraries went into the build.
+[ 500.2] James encourages the team to build the release package once, test it, and then move that same
+[ 505.6] package through the environments. If they build one package for testing and a different one for
+[ 510.5] production, it becomes harder to know whether the bank is getting the version that was actually
+[ 515.0] tested. The team can now identify and store the software it built. The next question is how to make
+[ 521.2] sure that software runs consistently on different computers and environments. That leads us to
+[ 526.6] containers and orchestration. A container packages an application in a form that can run consistently
+[ 533.0] in different environments. Docker is a popular tool for building containers. Think of a container
+[ 538.9] as a labeled box carrying the application and the pieces it needs to run. James' team can use
+[ 544.5] a container for the loan system in development, test it, and then use the same container image
+[ 549.7] when preparing a release. This helps reduce differences between the project's test environment
+[ 554.9] and the bank's production environment. If there are many containers running across many machines,
+[ 560.0] the team may need a system to manage them. Kubernetes can schedule containers, restart them if they
+[ 565.7] fail, and coordinate updates. It can also be configured to add or remove capacity as demand
+[ 571.6] changes. Docker helps package containers. Kubernetes helps manage them across a group of machines.
+[ 578.4] The bank project might use Kubernetes if its needs and approved platform call for it,
+[ 583.3] or it might use a simpler managed service or virtual machines. Whatever platform the team
+[ 588.4] chooses, it still needs to protect the application and the information it handles. That brings us to
+[ 594.3] security. The loan system handles important bank information, so the team needs to control
+[ 600.2] who can access it and protect the information it uses. Security is part of building and running the
+[ 606.1] system, not just a check added before launch. The team gives each person and service only the
+[ 612.0] access it needs. A developer might need access to a test environment, for example, without having
+[ 617.6] unrestricted access to production. Passwords, keys, and other secrets should be stored securely,
+[ 623.8] rather than written into the code. HashiCorp Vault and Cloud Secret Management Services can help
+[ 629.4] manage them. James also adds security checks to the pipeline. Code scanning looks for common
+[ 635.3] mistakes in the project's own code. Dependency scanning checks whether the outside libraries the
+[ 640.5] project uses have known security problems. Container scanning checks the packaged application for
+[ 646.4] vulnerable components. These tools cannot guarantee perfect security, but they can help the team find
+[ 652.9] and fix many issues earlier. The team works with the bank's security specialists to decide which
+[ 658.6] checks are needed and what should happen if a check finds a problem. They also agree how to
+[ 663.4] protect information as it moves between systems and how to avoid exposing sensitive details and logs.
+[ 669.7] Building security into the development and release process is often called DevSecOps. Once
+[ 675.4] the team has built and checked a secure package, it needs to decide how that package will move into
+[ 680.6] the bank's environment. Now we come to releases and deployments. A release is a version of the
+[ 686.6] software the team intends to make available. A deployment is the process of putting that version
+[ 691.8] into an environment where it can run. Continuous delivery means keeping software ready for release
+[ 697.4] through an agreed process. Continuous deployment goes further by automatically releasing changes
+[ 703.3] that pass the required checks. The bank may require a person to approve each production release,
+[ 708.9] but the pipeline can still build the software, run checks, and prepare the release for that approval.
+[ 714.6] The important part is that the steps are clear and repeatable. Teams can also introduce a new
+[ 720.1] version gradually. With a canary release, the new version handles a small amount of work first.
+[ 726.1] If it behaves as expected, the team sends more work to it. A rolling deployment updates
+[ 731.4] parts of the system one at a time, while a blue-green deployment prepares the new version alongside the
+[ 737.1] old one before switching over. James works with the bank to choose a release method that fits its
+[ 742.6] system and rules. They agree on the required checks, approvals, and release windows. Once the
+[ 748.9] software is deployed, the team needs to know how it behaves, so its attention moves to monitoring
+[ 754.6] and incident response. Monitoring helps the team see whether the running system is healthy
+[ 760.1] and alerts them when something needs attention. James wants to know, for example, if an overnight
+[ 765.8] repayment process is falling behind or taking longer than expected. The team uses metrics to
+[ 771.4] measure things over time, such as how long a process takes. Logs record events that happened
+[ 777.8] and traces show the path a request took through different parts of the system. Together, these
+[ 783.4] signals help the team understand both that something went wrong and where to investigate.
+[ 788.6] Tools such as Prometheus and Grafana can collect and display metrics. Open telemetry can help
+[ 794.6] gather information from applications, while systems such as Elastic or Splunk can help
+[ 800.0] teams search logs. Cloud providers also offer monitoring services. An alert should give the
+[ 806.0] team a reason to act. If the repayment process is falling behind, the right people need to know
+[ 811.9] and have a starting point for investigating. James helps the team write runbooks,
+[ 816.9] practical guides for common issues, and agree who should respond to an incident. Monitoring helps
+[ 822.6] the team notice and investigate a problem. The team also needs a plan for larger failures,
+[ 827.9] such as damaged data or an unavailable environment. That takes us to reliability,
+[ 833.4] recovery, and cost. The bank and IT company agree how quickly the loan system should be
+[ 839.1] restored after a serious failure and how much recent data it can afford to lose. The team backs
+[ 845.2] up important data and practices restoring it. A backup is only useful if the team knows how to
+[ 851.0] use it and has checked that it works. The team also sets a reliability target,
+[ 856.4] such as how reliably an overnight process should complete and checks whether the system is meeting
+[ 861.6] it. If problems happen too often, the team may need to focus on improving reliability
+[ 867.0] before taking on more changes. This kind of focus on dependable services is associated
+[ 872.6] with Site Reliability Engineering, or SRE. Cost needs attention too. Cloud resources can be added
+[ 880.2] when needed, but resources left running unnecessarily can keep increasing the bill.
+[ 885.5] James helps the team review what it is using, plan for busy periods, and remove resources it no longer
+[ 891.6] needs. Paying attention to cloud costs is often called FinOps. As the IT company takes on more
+[ 898.2] projects, James may help create a shared platform with useful starting points, a code repository,
+[ 904.6] test environment, pipeline, and security checks. That saves new teams from repeating
+[ 909.9] the same setup and helps them start with practices the company already understands.
+[ 915.0] Now we can see how the 10 areas connect. Infrastructure gives the system a place to run,
+[ 920.6] and networking connects it to the bank's systems. Source control tracks changes,
+[ 925.6] CI tests them, and package management stores what the team has built.
+[ 930.2] Containers help the software run consistently. Security checks help protect it,
+[ 935.0] and release practices move changes into production in a controlled way. Monitoring,
+[ 940.2] recovery, and cost planning help the team operate it over time. Different projects use different
+[ 946.2] tools. One team might use Terraform and Jenkins. Another might use a cloud provider's tools and
+[ 952.2] GitHub actions. The important thing is to understand what each part is for and choose tools that
+[ 958.2] fit the project. That is the DevOps ecosystem. People, practices, and tools working together to
+[ 965.6] build, release, and operate software. When you look at a DevOps roadmap, ask what problem each
+[ 972.2] area solves and how it connects to the others. Once you understand that, the tools become much
+[ 978.1] easier to learn. If this helped you connect the pieces, consider subscribing. We'll keep
+[ 983.3] exploring the tools and ideas behind modern software. One project at a time.

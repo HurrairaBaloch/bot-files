@@ -1,0 +1,16 @@
+Building a simple agent with tool-calling — Agentic Part 3.
+
+Part 2 plugged tools in with MCP — but how does the agent actually CALL them?
+
+WHAT: Tool-calling means the model returns a structured request (tool name + arguments) instead of only plain text.
+
+HOW:
+• User goal → LLM decides → emits a tool call
+• Your code runs the tool → result goes back into the messages
+• LLM answers — or calls again. That loop is the agent.
+
+Takeaway: The agent is the loop around the model and tools — not magic.
+
+Follow @bytecodemedia for Agentic Part 4.
+
+#aiagents #toolcalling #llm #backend #softwareengineer

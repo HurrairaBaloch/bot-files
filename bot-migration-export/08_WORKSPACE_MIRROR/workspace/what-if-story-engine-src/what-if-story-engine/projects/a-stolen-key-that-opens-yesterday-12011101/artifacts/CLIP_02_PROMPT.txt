@@ -1,0 +1,52 @@
+Use the attached final-frame image from the previous clip as the starting image. Match its composition exactly and continue the action before making the next cut.
+CONTINUITY: Keep every character's flat 2D design, clothes, hair and colors identical; keep the shop layout, props and lighting direction consistent.
+
+Create a 10-second vertical 9:16 animated story clip.
+Clip 2 of 3. Timeline outside prompt: 00:10–00:20. Local timing inside: 0–10 seconds.
+
+MANDATORY VISUAL STYLE (Mark AI Guy / RicksClips-inspired hybrid):
+A hybrid scene combining FLAT 2D illustrated characters with a fully dimensional stylized 3D environment.
+
+Every person must look like a flat hand-drawn animation cel composited into the scene:
+— Solid white circular face with a thick, consistent dark outline.
+— Flat black oval eyes, separate graphic eyebrows, simple drawn mouth.
+— Flat solid-color hair and clothing, with no gradients or modeled volume.
+— A small narrow torso and extremely thin black line arms and legs.
+— Simple rounded flat hands and minimal feet.
+— No visible character thickness, sculpted cheeks, rounded skull, cylindrical limbs, fabric volume, skin texture, or realistic anatomy.
+— No highlights, ambient shading, or realistic lighting across faces and clothing.
+
+Characters may cast shadows onto the 3D ground, but their artwork remains flat and unshaded.
+Animate them like expressive 2D puppets using joint rotations, small body bounces, head tilts, and replacement facial expressions.
+
+Only scenery, architecture, vehicles, furniture, and props are shaded 3D objects with perspective, material textures, directional light, and contact shadows.
+Keep flat characters visually distinct from shaded 3D objects.
+
+Silent picture (no burned-in captions, logos, speech bubbles, or on-screen text). Sound is mixed later.
+
+CHARACTER STYLE LOCK (repeat): characters are STRICTLY flat 2D cels — solid white circular faces, thick dark outlines, flat black oval eyes, graphic eyebrows and mouths, solid-color hair and clothes, narrow torsos, extremely thin black stick limbs, flat hands. NO 3D thickness, face shading, cylindrical limbs, fabric volume, skin texture, gradients, anime faces or photoreal people.
+ENVIRONMENT LOCK: the shop, furniture, clocks and props are stylized 3D with perspective, material textures (walnut, brass, glass), directional light and contact shadows.
+
+TOPIC / GENRE: a stolen key that opens yesterday / thriller
+TITLE: The Key That Opens Yesterday
+RULE: The stolen brass key opens any door into YESTERDAY. Turning it in a lock swings the door open onto the same place one day earlier, in daylight; every clock hand spins backwards when it is used. The doorway behind you closes for good once someone else follows you through.
+SETTING: A cramped antique clockmaker's shop rendered as a stylized 3D set: dark polished walnut floorboards, tall walnut shelves crowded with brass pocket watches, cuckoo clocks and a towering grandfather clock with a swinging brass pendulum, a glass-topped display case on a carved wooden counter, green-glass banker's lamps, and an arched wooden back door with an old iron keyhole. A big front window faces the street.
+NIGHT LIGHTING: deep teal-blue moonlight through the front window, warm amber pools from the green banker's lamps, long soft contact shadows, dust motes in the lamplight. Palette: teal, walnut brown, brass gold, amber. YESTERDAY LIGHTING (through the door): the same shop in warm golden late-afternoon sunlight, honey-yellow light beams, crisp warm contact shadows. Palette: honey gold, walnut, brass, soft cream.
+
+CAST VISIBLE IN THIS CLIP (flat 2D only):
+- Juno (hero): flat white circular face with thick dark outline, flat black oval eyes, determined graphic eyebrows, spiky solid teal hair, solid mustard-yellow trench coat, solid black trousers, narrow torso, extremely thin black stick arms and legs, small flat rounded hands
+- Pip (ally): flat white circular face with thick dark outline, flat black oval eyes, worried graphic eyebrows, puffy solid orange curly hair, solid lime-green hoodie, solid brown shorts, narrow torso, extremely thin black stick arms and legs, small flat rounded hands
+- Detective Crane (rival): flat white circular face with thick dark outline, flat black oval eyes, angry slanted graphic eyebrows, solid black moustache, solid grey fedora hat, solid navy-blue long trench coat, narrow torso, extremely thin black stick arms and legs, small flat rounded hand holding a flat flashlight
+- Mr. Hollis (elder): flat white circular face with thick dark outline, flat black oval eyes behind flat round black-rimmed spectacles, bushy solid white eyebrows, bald head with solid white side tufts, solid white shirt under a solid brown leather apron, narrow torso, extremely thin black stick arms and legs, small flat rounded hands
+
+STARTING STATE (from attached image): night shop. Detective Crane in grey fedora and navy trench coat grips Pip's shoulder at the arched wooden back door, shining his flashlight at the iron keyhole; Juno in her mustard-yellow trench coat is squeezed half-hidden behind Crane, the glowing ornate brass key in her flat hand; grandfather clock on the right.
+
+TIMED BEATS:
+0–3s: Continue from the starting image. Juno ducks under Crane's arm and jams the glowing brass key into the iron keyhole and turns it. Every clock on the shelves spins its hands rapidly backwards; the grandfather clock pendulum swings in reverse.
+3–6s: The arched door bursts open and a blast of warm golden daylight floods out. Crane staggers back, shielding his eyes with his arm, letting go of Pip. Juno grabs Pip's hand and they dive through the bright doorway.
+6–8.5s: Cut to the other side: Juno and Pip tumble into the SAME clock shop, but now in warm golden late-afternoon sunlight, calm and tidy. Behind them the open doorway still shows the dark teal night shop with Crane's silhouette. At a wooden workbench under the sunny window sits Mr. Hollis, the old clockmaker, a pocket watch in his flat hands; he slowly looks up at them over his spectacles, unsurprised.
+8.5–10s: HOLD: three-shot in the sunlit shop. Juno holds the glowing key up near her chest, Pip half hidden behind her, Mr. Hollis at his bench raising one bushy white eyebrow. On the counter behind them a glass display case still holds an identical brass key.
+
+FINAL FRAME: Sunlit clock shop. Juno (center-left) holding the brass key up, Pip behind her shoulder, Mr. Hollis (right) seated at his workbench looking at them over his spectacles. Display case with an identical brass key on the counter; behind Juno the open arched doorway shows the dark teal night shop.
+
+Silent picture. No captions, subtitles, logos, watermarks, speech bubbles, signs with writing, or any on-screen text.

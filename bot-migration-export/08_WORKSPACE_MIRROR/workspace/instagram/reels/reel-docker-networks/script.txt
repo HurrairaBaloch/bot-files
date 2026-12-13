@@ -1,0 +1,5 @@
+Two containers. Same host. Still can’t talk?
+Containers are isolated by default — no shared network means no connection.
+Put them on a Docker network. On the default bridge, they reach each other by IP.
+On a user-defined bridge, they also get DNS by container name.
+Related services belong on the same Docker network.

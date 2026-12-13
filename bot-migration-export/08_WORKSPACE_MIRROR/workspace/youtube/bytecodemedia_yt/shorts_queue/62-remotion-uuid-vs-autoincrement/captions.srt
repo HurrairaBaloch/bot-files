@@ -1,0 +1,72 @@
+1
+00:00:00,150 --> 00:00:02,130
+Your user IDs go 1, 2, 3.
+
+2
+00:00:02,530 --> 00:00:03,190
+Is that bad?
+
+3
+00:00:03,850 --> 00:00:05,670
+Auto increment just counts up.
+
+4
+00:00:06,130 --> 00:00:08,690
+But two servers can both hand out ID 7.
+
+5
+00:00:09,340 --> 00:00:12,180
+So teams switch to random UUIDs.
+
+6
+00:00:12,660 --> 00:00:16,900
+Version 4 has 122 random bits, so servers never
+
+7
+00:00:16,900 --> 00:00:17,280
+clash.
+
+8
+00:00:17,970 --> 00:00:21,130
+But random IDs scatter across the index, and the
+
+9
+00:00:21,130 --> 00:00:21,830
+B tree pays.
+
+10
+00:00:22,500 --> 00:00:25,400
+UUID version 7 fixes this.
+
+11
+00:00:26,120 --> 00:00:31,860
+RFC 9562 puts a 48 bit millisecond time stamp
+
+12
+00:00:31,860 --> 00:00:33,780
+first, then random bits.
+
+13
+00:00:34,370 --> 00:00:37,290
+So new IDs sort by time, and inserts stay
+
+14
+00:00:37,290 --> 00:00:37,870
+at the end.
+
+15
+00:00:38,410 --> 00:00:41,750
+In Postgres 18, just call UUID V7.
+
+16
+00:00:42,370 --> 00:00:44,630
+So remember. One small database?
+
+17
+00:00:45,230 --> 00:00:47,090
+Auto increment. Many servers?
+
+18
+00:00:47,630 --> 00:00:48,850
+UUID version 7.
+

@@ -1,0 +1,18 @@
+CI/CD in plain English: how code ships without anyone pressing deploy 🚀
+
+Here's the idea: you push one commit, and a robot takes over. It builds your code on a fresh machine, runs your tests, and only ships it if all tests are green.
+
+CI (continuous integration) = every change gets built and tested automatically.
+CD (continuous delivery / deployment) = passing code is ready to ship, or ships by itself.
+
+In the Reel, one bad discount line failed a test (AssertionError: 20 != 10), so deploy never started. Fix the bug, push again: all 3 tests pass, and it goes live. The "robot" is just one file, e.g. a GitHub Actions workflow in .github/workflows/.
+
+Push. Test. Ship. Red stops the line, green goes live.
+
+Send this to a friend who still deploys by hand.
+
+Does your project have CI yet? Comment yes or no 👇
+
+#coding #programming #developer #softwareengineer #tech
+
+Full deep dive on YouTube: https://youtu.be/t_uXaF6orNk

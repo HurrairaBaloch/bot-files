@@ -1,0 +1,1 @@
+rate limiting,rate limiter,rate limiting explained,design a rate limiter,system design interview,token bucket algorithm,leaky bucket algorithm,sliding window rate limiting,fixed window counter,http 429 too many requests,api rate limiting,redis rate limiter,system design,backend engineering,distributed systems

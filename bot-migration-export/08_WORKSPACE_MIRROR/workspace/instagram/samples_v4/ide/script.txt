@@ -1,0 +1,3 @@
+Ten thousand requests just made ten thousand database calls.
+The bug is this line. When the key expires, every request runs the query itself.
+The fix: share one promise per key. Now ten thousand requests make one database call.

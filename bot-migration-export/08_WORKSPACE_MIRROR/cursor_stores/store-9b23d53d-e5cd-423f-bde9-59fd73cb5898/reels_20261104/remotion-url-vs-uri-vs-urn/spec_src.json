@@ -1,0 +1,253 @@
+{
+ "themeId": "web-coral",
+ "date": "2026-11-04",
+ "staticCam": true,
+ "hook": {
+  "big": [
+   ""
+  ],
+  "win": {
+   "title": "",
+   "lines": []
+  },
+  "out": -5,
+  "back": 9999,
+  "shake": 9999
+ },
+ "titles": [
+  [
+   0,
+   "",
+   ""
+  ]
+ ],
+ "cam": [
+  [
+   0,
+   450,
+   500,
+   1
+  ]
+ ],
+ "nodes": [],
+ "arrows": [],
+ "fitEnd": false,
+ "topCaptions": [
+  [
+   0,
+   "*URL* or *URI*? Not rivals"
+  ],
+  [
+   "@Per RFC",
+   "*URI* is the whole family"
+  ],
+  [
+   "@A URL",
+   "*URL* = says where"
+  ],
+  [
+   "@A URN",
+   "*URN* = names it only"
+  ],
+  [
+   "@So a URI",
+   "Locator, name, or *both*"
+  ],
+  [
+   "@And modern",
+   "WHATWG just says *URL*"
+  ],
+  [
+   "@Every URL",
+   "Every URL is a *URI*"
+  ]
+ ],
+ "blocks": [
+  {
+   "type": "strike",
+   "tpl": "card",
+   "at": -0.6,
+   "wrong": "URL and URI are rivals",
+   "right": "Every URL is a URI",
+   "icon": "Link",
+   "swapAt": "@think they",
+   "note": "RFC 3986",
+   "lineAt": 0.2,
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "table",
+   "at": "@A URN",
+   "cols": [
+    "Type",
+    "Does",
+    "Example"
+   ],
+   "rows": [
+    [
+     "URL",
+     "locates",
+     "https://…"
+    ],
+    [
+     "URN",
+     "names",
+     "urn:isbn:…"
+    ],
+    [
+     "URI",
+     "either / both",
+     "any of these"
+    ]
+   ],
+   "key": 1,
+   "keyAt": 0.4,
+   "rowAt": [
+    0.2,
+    2.6,
+    8.3
+   ],
+   "hlRows": [
+    [
+     1,
+     0.3
+    ],
+    [
+     2,
+     2.7
+    ],
+    [
+     2,
+     5.0
+    ],
+    [
+     1,
+     8.5
+    ],
+    [
+     2,
+     9.5
+    ],
+    [
+     3,
+     10.9
+    ]
+   ],
+   "top": 515,
+   "height": 950
+  }
+ ],
+ "motions": [
+  {
+   "type": "springwords",
+   "at": "@Per RFC",
+   "words": [
+    "URI",
+    "the whole",
+    "family"
+   ],
+   "accent": [
+    0
+   ],
+   "step": 1.3,
+   "sub": "RFC 3986: identifies a resource",
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "springwords",
+   "at": "@Any string",
+   "words": [
+    "identifies",
+    "a resource"
+   ],
+   "accent": [
+    0
+   ],
+   "step": 0.8,
+   "sub": "that's a URI",
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "tree",
+   "at": "@A URL",
+   "levels": [
+    [
+     "URI"
+    ],
+    [
+     "URL",
+     "URN"
+    ]
+   ],
+   "step": 1.2,
+   "label": "every URL is a URI",
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "springwords",
+   "at": "@And modern",
+   "words": [
+    "WHATWG:",
+    "just",
+    "URL"
+   ],
+   "accent": [
+    2
+   ],
+   "step": 1.8,
+   "sub": "url.spec.whatwg.org",
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "springwords",
+   "at": "@Every URL",
+   "words": [
+    "URL ⊂ URI"
+   ],
+   "accent": [
+    0
+   ],
+   "step": 0.3,
+   "sub": "every URL is a URI",
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "springwords",
+   "at": "@In docs,",
+   "words": [
+    "In docs:",
+    "URL",
+    "for anything",
+    "you fetch"
+   ],
+   "accent": [
+    1
+   ],
+   "step": 0.9,
+   "top": 515,
+   "height": 950
+  },
+  {
+   "type": "springwords",
+   "at": "@fetch. URL or+0.79",
+   "words": [
+    "URL",
+    "or",
+    "URI?"
+   ],
+   "accent": [
+    0,
+    2
+   ],
+   "step": 0.3,
+   "top": 515,
+   "height": 950
+  }
+ ]
+}

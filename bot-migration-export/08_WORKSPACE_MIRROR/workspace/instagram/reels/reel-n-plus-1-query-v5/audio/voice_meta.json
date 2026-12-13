@@ -1,0 +1,29 @@
+{
+ "engine": "kokoro-onnx (Kokoro-82M v1.0)",
+ "voice": "af_heart",
+ "speed": 0.82,
+ "texts": [
+  "This page runs one hundred and one database queries. It should run one. That's the N plus one problem.",
+  "One query loads a hundred posts. Then the loop asks for each author, one at a time. That's one plus one hundred queries.",
+  "Every query is a round trip from your app to the database. A hundred trips add up, and the page slows down as your data grows.",
+  "The fix is to fetch posts and authors together with one join. Same hundred rows, just one query.",
+  "Lazy loading fetches each author when you touch it, one query per post. Eager loading grabs them all up front, like select related in Django or include in Prisma.",
+  "Recap. A query inside a loop is N plus one. Use a join or eager loading, and count your queries."
+ ],
+ "files": [
+  "scene_00.wav",
+  "scene_01.wav",
+  "scene_02.wav",
+  "scene_03.wav",
+  "scene_04.wav",
+  "scene_05.wav"
+ ],
+ "durations": [
+  7.37,
+  8.76,
+  8.95,
+  7.03,
+  12.0,
+  7.25
+ ]
+}

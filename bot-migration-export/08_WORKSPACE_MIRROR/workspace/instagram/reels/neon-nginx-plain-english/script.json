@@ -1,0 +1,8 @@
+[
+ {"id":"hook","text":"Users open your site and get connection refused. Your app only listens on port 3000.","tts":"Users open your site and get connection refused. Your app only listens on port three thousand."},
+ {"id":"tryit","text":"Try it: curl port 443, refused. Port 3000 answers.","tts":"Try it: curl port four forty three, refused. Port three thousand answers."},
+ {"id":"analogy","text":"NGINX is like a hotel front desk. Guests never walk straight into the rooms.","tts":"Engine-x is like a hotel front desk. Guests never walk straight into the rooms."},
+ {"id":"diagram","text":"One, NGINX takes HTTPS on port 443. Two, it serves images and CSS itself. Three, it forwards everything else to your app.","tts":"One, engine-x takes HTTPS on port four forty three. Two, it serves images and CSS itself. Three, it forwards everything else to your app."},
+ {"id":"fix","text":"The setup is a few lines: listen on 443, then proxy_pass to localhost 3000.","tts":"The setup is a few lines: listen on four forty three, then proxy pass to localhost three thousand."},
+ {"id":"recap","text":"So: NGINX is the front door, it handles HTTPS and files, and proxy_pass hands the rest to your app.","tts":"So: engine-x is the front door, it handles HTTPS and files, and proxy pass hands the rest to your app."}
+]

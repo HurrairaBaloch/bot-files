@@ -1,0 +1,303 @@
+{
+ "voice": {
+  "name": "af_heart",
+  "rate": "kokoro speed 0.82",
+  "speech_rms_dbfs": -17.2
+ },
+ "sr": 48000,
+ "assets_license": "CC0 1.0, self-generated (pipeline/assets/LICENSES.md)",
+ "music": {
+  "file": "assets/music/marimba_bounce_100bpm.wav",
+  "measured_under_speech_rel_db": -22.92
+ },
+ "sfx": [
+  {
+   "t": 2.64,
+   "sfx": "paper/pop",
+   "level_dbfs": -15.7,
+   "why": "pop:hook:locks"
+  },
+  {
+   "t": 3.64,
+   "sfx": "paper/stamp",
+   "level_dbfs": -8.7,
+   "why": "stamp:hook:freezes"
+  },
+  {
+   "t": 5.06,
+   "sfx": "paper/cut",
+   "level_dbfs": -12.7,
+   "why": "cut:q"
+  },
+  {
+   "t": 5.71,
+   "sfx": "paper/stamp",
+   "level_dbfs": -8.7,
+   "why": "stamp:q:prevent"
+  },
+  {
+   "t": 6.03,
+   "sfx": "paper/pop",
+   "level_dbfs": -15.7,
+   "why": "pop:q:deadlock"
+  },
+  {
+   "t": 7.23,
+   "sfx": "paper/cut",
+   "level_dbfs": -12.7,
+   "why": "cut:t1"
+  },
+  {
+   "t": 7.94,
+   "sfx": "paper/pop",
+   "level_dbfs": -15.7,
+   "why": "pop:t1:holds"
+  },
+  {
+   "t": 9.5,
+   "sfx": "paper/pop",
+   "level_dbfs": -15.7,
+   "why": "pop:t1:waits"
+  },
+  {
+   "t": 11.2,
+   "sfx": "paper/cut",
+   "level_dbfs": -12.7,
+   "why": "cut:t2"
+  },
+  {
+   "t": 11.97,
+   "sfx": "paper/pop",
+   "level_dbfs": -15.7,
+   "why": "pop:t2:holds"
+  },
+  {
+   "t": 13.57,
+   "sfx": "paper/pop",
+   "level_dbfs": -15.7,
+   "why": "pop:t2:waits"
+  },
+  {
+   "t": 15.24,
+   "sfx": "paper/cut",
+   "level_dbfs": -12.7,
+   "why": "cut:cycle"
+  },
+  {
+   "t": 16.03,
+   "sfx": "paper/stamp",
+   "level_dbfs": -8.7,
+   "why": "stamp:cycle:lets"
+  },
+  {
+   "t": 17.61,
+   "sfx": "paper/pop",
+   "level_dbfs": -15.7,
+   "why": "pop:cycle:cycle"
+  },
+  {
+   "t": 18.43,
+   "sfx": "paper/stamp",
+   "level_dbfs": -8.7,
+   "why": "stamp:cycle:deadlock"
+  },
+  {
+   "t": 19.48,
+   "sfx": "paper/cut",
+   "level_dbfs": -12.7,
+   "why": "cut:wrong"
+  },
+  {
+   "t": 20.11,
+   "sfx": "paper/stamp",
+   "level_dbfs": -8.7,
+   "why": "stamp:wrong:wrong"
+  },
+  {
+   "t": 21.97,
+   "sfx": "paper/stamp",
+   "level_dbfs": -8.7,
+   "why": "stamp:wrong:longer"
+  },
+  {
+   "t": 22.81,
+   "sfx": "paper/pop",
+   "level_dbfs": -15.7,
+   "why": "pop:wrong:add"
+  },
+  {
+   "t": 24.32,
+   "sfx": "paper/cut",
+   "level_dbfs": -12.7,
+   "why": "cut:why"
+  },
+  {
+   "t": 25.43,
+   "sfx": "paper/pop",
+   "level_dbfs": -15.7,
+   "why": "pop:why:changes"
+  },
+  {
+   "t": 27.03,
+   "sfx": "paper/pop",
+   "level_dbfs": -15.7,
+   "why": "pop:why:cycle"
+  },
+  {
+   "t": 27.29,
+   "sfx": "paper/bad",
+   "level_dbfs": -12.7,
+   "why": "bad:why:never"
+  },
+  {
+   "t": 28.7,
+   "sfx": "paper/cut",
+   "level_dbfs": -12.7,
+   "why": "cut:right"
+  },
+  {
+   "t": 30.13,
+   "sfx": "paper/stamp",
+   "level_dbfs": -8.7,
+   "why": "stamp:right:global"
+  },
+  {
+   "t": 30.85,
+   "sfx": "paper/stamp",
+   "level_dbfs": -8.7,
+   "why": "stamp:right:order"
+  },
+  {
+   "t": 31.77,
+   "sfx": "paper/pop",
+   "level_dbfs": -15.7,
+   "why": "pop:right:Always"
+  },
+  {
+   "t": 33.56,
+   "sfx": "paper/cut",
+   "level_dbfs": -12.7,
+   "why": "cut:demo"
+  },
+  {
+   "t": 35.47,
+   "sfx": "paper/pop",
+   "level_dbfs": -15.7,
+   "why": "pop:demo:Crossed"
+  },
+  {
+   "t": 36.41,
+   "sfx": "paper/typing",
+   "level_dbfs": -16.7,
+   "why": "typing:demo:still"
+  },
+  {
+   "t": 36.63,
+   "sfx": "paper/bad",
+   "level_dbfs": -12.7,
+   "why": "bad:demo:stuck"
+  },
+  {
+   "t": 37.47,
+   "sfx": "paper/stamp",
+   "level_dbfs": -8.7,
+   "why": "stamp:demo:seconds"
+  },
+  {
+   "t": 38.51,
+   "sfx": "paper/cut",
+   "level_dbfs": -12.7,
+   "why": "cut:demo2"
+  },
+  {
+   "t": 39.8,
+   "sfx": "paper/pop",
+   "level_dbfs": -15.7,
+   "why": "pop:demo2:same"
+  },
+  {
+   "t": 40.06,
+   "sfx": "paper/good",
+   "level_dbfs": -11.7,
+   "why": "good:demo2:order"
+  },
+  {
+   "t": 41.14,
+   "sfx": "paper/typing",
+   "level_dbfs": -16.7,
+   "why": "typing:demo2:finish"
+  },
+  {
+   "t": 42.18,
+   "sfx": "paper/cut",
+   "level_dbfs": -12.7,
+   "why": "cut:backup"
+  },
+  {
+   "t": 44.65,
+   "sfx": "paper/pop",
+   "level_dbfs": -15.7,
+   "why": "pop:backup:timeout"
+  },
+  {
+   "t": 45.65,
+   "sfx": "paper/pop",
+   "level_dbfs": -15.7,
+   "why": "pop:backup:back"
+  },
+  {
+   "t": 46.41,
+   "sfx": "paper/pop",
+   "level_dbfs": -15.7,
+   "why": "pop:backup:retry"
+  },
+  {
+   "t": 47.49,
+   "sfx": "paper/cut",
+   "level_dbfs": -12.7,
+   "why": "cut:recap"
+  },
+  {
+   "t": 48.22,
+   "sfx": "paper/pop",
+   "level_dbfs": -15.7,
+   "why": "pop:recap:crossed"
+  },
+  {
+   "t": 50.4,
+   "sfx": "paper/pop",
+   "level_dbfs": -15.7,
+   "why": "pop:recap:global"
+  },
+  {
+   "t": 52.32,
+   "sfx": "paper/cut",
+   "level_dbfs": -12.7,
+   "why": "cut:cta"
+  },
+  {
+   "t": 53.59,
+   "sfx": "paper/pop",
+   "level_dbfs": -15.7,
+   "why": "pop:cta:answer"
+  },
+  {
+   "t": 54.76,
+   "sfx": "paper/cut",
+   "level_dbfs": -12.7,
+   "why": "cut:loop"
+  },
+  {
+   "t": 55.27,
+   "sfx": "paper/stamp",
+   "level_dbfs": -8.7,
+   "why": "stamp:loop:lock"
+  },
+  {
+   "t": 55.87,
+   "sfx": "paper/pop",
+   "level_dbfs": -15.7,
+   "why": "pop:loop:every"
+  }
+ ]
+}

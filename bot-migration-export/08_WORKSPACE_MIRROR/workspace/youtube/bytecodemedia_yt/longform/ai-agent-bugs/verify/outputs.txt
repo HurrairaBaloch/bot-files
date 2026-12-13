@@ -1,0 +1,21 @@
+== b1 bad: pip install flask-jwt-guard==1.2.0
+ERROR: Could not find a version that satisfies the requirement flask-jwt-guard==1.2.0 (from versions: none)
+ERROR: No matching distribution found for flask-jwt-guard==1.2.0
+== b1 fix: pip index versions flask-jwt-extended
+flask-jwt-extended (4.7.4)
+== b2
+alice GET /invoices/2 -> 200 {"owner":"bob","total":420}
+alice GET /invoices/2 -> 404
+alice GET /invoices/1 -> 200 {"owner":"alice","total":120}
+== b3
+posts: 100  queries: 101
+posts: 100  queries: 1
+== b4
+order 1042 status: paid
+WARNING payment declined for order 1042
+order 1042 status: payment_failed
+== b5
+INFO login request: {'email': 'ana@shop.io', 'password': '<PASSWORD>'}
+INFO login ok=True user_id=17
+3 passed in 0.08s
+3 passed in 0.08s

@@ -1,0 +1,16 @@
+{
+ "frame0": ["CI/CD in plain English","github.com / shop / actions","CI #42 \"add discount code\"","PASS build","FAIL test","SKIP deploy","AssertionError: 20 != 10","DEPLOY BLOCKED","nobody pressed deploy","a robot checked it"],
+ "frame0_broken_output": "browser CI run: build PASS, test FAIL (red), deploy SKIP + 'AssertionError: 20 != 10' (red) + DEPLOY BLOCKED tile",
+ "payoff": {"t": 1.5, "text": "DEPLOY BLOCKED tile shakes red under the failed CI run (test FAIL, AssertionError: 20 != 10) visible from frame 0"},
+ "all": ["CI/CD in plain English","CI #42","PASS","FAIL","SKIP","build","test","deploy","AssertionError: 20 != 10","DEPLOY BLOCKED","nobody","pressed deploy","a robot","checked it","one bad commit never reaches users",
+ "Push one COMMIT","$ git push","CI started: python3 -m unittest","Ran 3 tests","FAILED (failures=1)","2 PASSED","1 FAILED","cart total: expected 10, got 20",
+ "That robot = CI","CI","continuous integration","every push","auto build","auto test","no human clicks needed","bugs caught minutes after the push","not days later",
+ "Think BAKERY belt","MIX","BAKE","TASTE","BAD CAKE: STOP","GOOD CAKE: SHELF","the taster = your tests",
+ "The PIPELINE","COMMIT","git push","BUILD","fresh machine","TEST","DEPLOY","next","clean machine, every time",
+ "Tests = the GATE","python3 -m unittest","TEST FAILED","20 != 10","LINE STOPS HERE","deploy never starts",
+ "Green = SHIP","3 passed","live for users","CD = continuous delivery / deployment",
+ "The robot = 1 FILE",".github/workflows/ci.yml","on: push","jobs:","test:","runs-on: ubuntu-latest","steps:","- uses: actions/checkout@v7","- run: python3 -m unittest","deploy:","needs: test   # waits for green","needs: test = gate","GitHub Actions runs it on every push",
+ "Push the FIX","- s += 5","+ s -= 5","Ran 3 tests ... OK","LIVE","nobody pressed deploy",
+ "CI/CD in 3","PUSH: ROBOT TESTS IT","RED: LINE STOPS","GREEN: GOES LIVE","tool: GitHub Actions","CI = test   CD = ship",
+ "Got CI YET?","DOES YOUR PROJECT HAVE CI?","YES","NO","comment one word","send this to a friend who deploys by hand"]
+}

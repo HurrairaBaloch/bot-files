@@ -1,0 +1,7 @@
+Double-tap Pay and your customer gets charged twice — unless your API is idempotent.
+Idempotency in APIs — why it matters.
+You'll learn what idempotency means, and how an Idempotency-Key keeps retries safe.
+What: Idempotency means repeating the same request has the same effect as doing it once. PUT and DELETE are often naturally idempotent. POST is not — unless you design it that way.
+How: the client sends a unique Idempotency-Key. The server stores the result of the first request. A retry with the same key returns the same response — no second charge, no duplicate create.
+Takeaway: design write APIs for retries — networks fail; idempotent endpoints save you.
+Follow Bytecodemedia for more backend deep-dives.

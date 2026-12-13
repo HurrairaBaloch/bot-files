@@ -1,0 +1,29 @@
+How senior developers use AI for coding in 2026: 7 rules with real code. Review AI drafts, write tests first, never paste secrets.
+AI coding best practices for Python devs: better prompts, pytest, redacting logs, reading legacy code, and checking the docs.
+Resource (OWASP LLM02, sensitive data in prompts): https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/blob/main/2_0_vulns/LLM02_SensitiveInformationDisclosure.md
+
+Chapters:
+00:00 The AI bug that skips page 1
+00:28 Rule 1: Review AI code like a PR
+01:09 Rule 2: Context, not wishes
+01:52 Rule 3: Tests before code
+02:27 Rule 4: No secrets in prompts
+03:11 Rule 5: Let AI read legacy code
+03:49 Rule 6: Verify with tools, not vibes
+04:49 Rule 7: When to skip AI
+05:13 Recap: all 7 rules
+05:25 Which rule do you break?
+
+What's covered: how to use AI for coding the way senior developers do. Reviewing an AI-written pagination bug, junior vs senior prompts, tests-first with pytest, redacting API keys and emails before you paste, using AI to explain legacy code, catching an invented requests argument, the real urllib3 Retry fix, package hallucinations (slopsquatting), and when not to use AI at all.
+Who it's for: junior and mid-level developers who already use ChatGPT, Claude, Copilot or Cursor and want fewer AI bugs in production. Examples are Python, but the rules apply to any stack.
+
+Sources:
+Package hallucinations study (USENIX Security 2025): https://arxiv.org/abs/2406.10279
+urllib3 Retry: https://urllib3.readthedocs.io/en/stable/reference/urllib3.util.html
+requests adapters: https://requests.readthedocs.io/en/latest/user/advanced/#transport-adapters
+
+Which rule do you break the most? Comment the number (1-7).
+
+#AI #programming #python #softwareengineering #coding
+
+Thumbnail photo: JJY Media / Pexels

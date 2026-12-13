@@ -1,0 +1,14 @@
+SQL interview question #16: why did a UNIQUE email column store two NULLs with no error?
+UNIQUE blocks equal values, but NULL means unknown, and NULL never equals NULL. So Postgres, MySQL and SQLite let any number of NULLs into a UNIQUE column by default. A PRIMARY KEY is unique AND never NULL, and a table gets only one. Fix: add NOT NULL to the column (or make it the primary key).
+Code from the video (SQLite): email TEXT UNIQUE, insert two NULL emails, count returns 2. With UNIQUE NOT NULL, the insert fails right away.
+
+Speed up slow SQL queries with an index: https://youtu.be/sdnCkl7NwlM
+
+Follow ByteCode Media:
+Instagram: https://www.instagram.com/bytecodemedia/
+Facebook: https://www.facebook.com/profile.php?id=61594163806336
+Subscribe: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+#shorts #coding #programming #developer #softwareengineer #tech
+
+One word in the comments: PRIMARY or UNIQUE?

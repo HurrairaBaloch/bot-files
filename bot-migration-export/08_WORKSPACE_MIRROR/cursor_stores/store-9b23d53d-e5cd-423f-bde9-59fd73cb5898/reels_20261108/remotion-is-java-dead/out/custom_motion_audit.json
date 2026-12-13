@@ -1,0 +1,9 @@
+{
+  "format": "terminal",
+  "custom_motion_kinds": [
+    "command typewriter",
+    "staggered output fade-slide"
+  ],
+  "count": 2,
+  "note": "Implemented in Nov8Production.tsx, not legacy props.motions; stock metadata gates warn. No waiver of hard QC or sha approval."
+}

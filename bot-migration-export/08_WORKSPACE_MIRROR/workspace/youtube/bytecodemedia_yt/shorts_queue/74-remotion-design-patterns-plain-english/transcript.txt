@@ -1,0 +1,15 @@
+Think design patterns are just textbook fluff?
+You already ship five of them. Here they are.
+Singleton: one shared object, like your app config.
+Every module asks for it and gets the same copy.
+Factory: ask for a payment, and it builds the right class.
+Checkout never needs to know which one it got.
+Observer: one order event, and every listener reacts.
+Same idea as YouTube pinging subscribers when you upload.
+Strategy: swap the algorithm without touching the caller.
+Maps does this: drive, walk, or bike, same app.
+Adapter: wrap an old interface so it fits a new one.
+Like a travel plug, or wrapping a legacy XML API.
+All five come from the 1994 Gang of Four book.
+Singleton, Factory, Observer, Strategy, Adapter.
+Learn these five first. Which did you use today? Comment.

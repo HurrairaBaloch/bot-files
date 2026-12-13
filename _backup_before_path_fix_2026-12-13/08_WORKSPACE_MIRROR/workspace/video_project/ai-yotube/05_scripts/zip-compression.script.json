@@ -1,0 +1,59 @@
+{
+  "id": "zip-compression",
+  "title": "How ZIP Works",
+  "category": "ALGORITHMS",
+  "short": "ZIP",
+  "theme": "purple",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "gap_s": 0.25,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "*ZIP* can squeeze *1 GB* into just *1 MB*.",
+      "speak": "Zip can squeeze one gigabyte into just one megabyte."
+    },
+    {
+      "id": "problem",
+      "text": "Files are full of *repeats*. Same words, same spaces, again and again. Every copy *wastes* space."
+    },
+    {
+      "id": "question",
+      "text": "So how do you make a file *smaller*, without losing a *single* letter? Let's zip one line.",
+      "speak": "So how do you make a file smaller, without losing a single letter? Let's zip one line."
+    },
+    {
+      "id": "window",
+      "text": "Step one. ZIP reads your file and *remembers* the last *32 KB*. A short *memory*.",
+      "speak": "Step one. Zip reads your file and remembers the last 32 kilobytes. A short memory."
+    },
+    {
+      "id": "pointer",
+      "text": "Step two, the clever *trick*. In *to be or not to be*, the second *to be* is a repeat. So ZIP doesn't write it again. It writes a tiny note: go *back 13*, copy *5*. That's a *pointer*.",
+      "speak": "Step two, the clever trick. In to be or not to be, the second to be is a repeat. So zip doesn't write it again. It writes a tiny note: go back 13, copy 5. That's a pointer."
+    },
+    {
+      "id": "huffman",
+      "text": "Step three. Common letters get *short* codes, rare ones get *longer* codes. Like *Morse code*: E is one dot. That's *Huffman* coding."
+    },
+    {
+      "id": "twist",
+      "text": "But wait. How did *1 GB* become *1 MB*? That file was one letter, *repeated*. So ZIP writes one pointer, over and over: go back 1, copy *258*. And each pointer is just *2 bits*.",
+      "speak": "But wait. How did one gigabyte become one megabyte? That file was one letter, repeated. So zip writes one pointer, over and over: go back 1, copy 258. And each pointer is just 2 bits."
+    },
+    {
+      "id": "real",
+      "text": "Real files shrink less. *Text* drops to about a *third*. *Photos* and *videos* barely shrink."
+    },
+    {
+      "id": "recap",
+      "text": "So, *remember* what you read. Swap repeats for *pointers*. Give common letters *short* codes. Smaller file, *nothing* lost."
+    },
+    {
+      "id": "cta",
+      "text": "Could you explain *ZIP* in an interview? *Comment* below, and *follow* for more.",
+      "speak": "Could you explain zip in an interview? Comment below, and follow for more."
+    }
+  ]
+}

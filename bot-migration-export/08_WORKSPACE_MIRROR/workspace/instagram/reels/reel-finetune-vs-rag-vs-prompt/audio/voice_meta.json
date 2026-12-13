@@ -1,0 +1,29 @@
+{
+ "engine": "kokoro-onnx (Kokoro-82M v1.0)",
+ "voice": "af_heart",
+ "speed": 0.82,
+ "texts": [
+  "You fine-tune a model to teach it your company docs, and it can still get the facts wrong. What should you try first?",
+  "The mistake: fine-tuning first, to add knowledge.",
+  "Fine-tuning changes how a model behaves, but it is a weak way to add facts. It can still make things up, and there is no source to check. When your docs change, you train again.",
+  "The fix: climb one step at a time.",
+  "Start with the prompt: clear instructions and a few examples. Missing knowledge? Use RAG, and fetch the right docs when the question arrives. Fine-tune last, for consistent style or format.",
+  "Cheat sheet: prompt first, then retrieval for knowledge, then fine-tuning for behavior. So, before you fine-tune on those docs, try the first two steps."
+ ],
+ "files": [
+  "scene_00.wav",
+  "scene_01.wav",
+  "scene_02.wav",
+  "scene_03.wav",
+  "scene_04.wav",
+  "scene_05.wav"
+ ],
+ "durations": [
+  7.35,
+  3.25,
+  12.21,
+  2.34,
+  13.57,
+  10.76
+ ]
+}

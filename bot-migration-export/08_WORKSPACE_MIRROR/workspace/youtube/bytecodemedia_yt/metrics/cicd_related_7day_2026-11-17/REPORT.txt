@@ -1,0 +1,66 @@
+YouTube Studio read-only recheck — 17 Nov 2026 (PKT)
+Channel: ByteCode Media (@bytecodemedia), channel ID UC74zWBZ8H5__TjldDfBUqjQ.
+Channel confirmation: Account menu showed ByteCode Media and @bytecodemedia. No sign-in, 403/permission, or wrong-channel page encountered.
+Changes: None to video content or channel settings. The Related video field was left untouched; analytics date range/report breakdowns were only changed for viewing.
+
+Related video on CI/CD Short 0eNm_CZ2od0:
+- Related video field title (exact): “Git vs GitHub: Why Your First git push Fails”.
+- The field itself did not show a video ID. The matching Studio analytics page for NlDQ3zAqyzw showed this exact title, cross-confirming the ID.
+
+Date range for each 7-day analytics report: Last 7 days, 10–16 Nov 2026 (Studio displayed “10 – 16 Nov 2026”).
+
+0eNm_CZ2od0 — “CI/CD Explained: How Code Ships Without Pressing Deploy”
+- Views: 1
+- Unique viewers: 0
+- Thumbnail impressions: 19
+- Thumbnail click-through rate: 0%
+- Average view duration: — (no value shown)
+- Average percentage viewed: — (no value shown)
+- Watch time (hours): 0.0
+- Subscribers: 0
+Traffic source rows (Studio labels):
+- YouTube search — Views 1; Watch time (hours) 0.0; Average view duration —; Thumbnail impressions 18; Thumbnail click-through rate 0%.
+- Channel pages — Views —; Watch time (hours) —; Average view duration —; Thumbnail impressions 1; Thumbnail click-through rate 0%.
+- No Shorts feed, Suggested videos, Browse, or Shorts-related-video/related-video row was listed.
+
+NlDQ3zAqyzw — “Git vs GitHub: Why Your First git push Fails”
+- Views: 0 (Insights overview)
+- Unique viewers: 0
+- Thumbnail impressions: 13
+- Thumbnail click-through rate: 0%
+- Average view duration: — (no value shown)
+- Average percentage viewed: — (no value shown)
+- Watch time (hours): 0.0 (Insights overview)
+- Subscribers: 0
+Traffic source rows:
+- YouTube search — Views —; Watch time (hours) —; Average view duration —; Thumbnail impressions 12; Thumbnail click-through rate 0%.
+- Channel pages — Views —; Watch time (hours) —; Average view duration —; Thumbnail impressions 1; Thumbnail click-through rate 0%.
+- Studio displayed “Data is still processing. Please check back later.” in this traffic-source report. It showed no Shorts-related-video row or CI/CD video source. The 7-day overview showed 0 total views, so no Git vs GitHub views were attributed to the CI/CD related-video link in the checked period.
+
+jYN2qNkGYO0 — “Linux Folders Finally Make Sense: What /etc, /bin, /home and /var Actually Hold”
+- Views: 3
+- Unique viewers: 1
+- Thumbnail impressions: 14
+- Thumbnail click-through rate: 7.1%
+- Average view duration: 2:38
+- Average percentage viewed: 49.0%
+- Watch time (hours): 0.0
+- Subscribers: 0
+Traffic source rows:
+- Suggested videos — Views 1; Average view duration 2:38; Thumbnail impressions 6; Thumbnail click-through rate 16.7%.
+- YouTube search — Views 2; Average view duration —; Thumbnail impressions 5; Thumbnail click-through rate 0%.
+- Channel pages — Views —; Average view duration —; Thumbnail impressions 3; Thumbnail click-through rate 0%.
+- No Shorts-related-video row was listed.
+Since-published context visible in Studio:
+- Views: 9; Watch time (hours): 0.2; Subscribers: 0; Impressions: 50; Click-through rate: 10.0%; Average view duration: 1:47 (33%).
+- “How viewers found this video” showed YouTube search 6 and Suggested videos 3. Unique-viewer/watch-behaviour card said “Not enough data”.
+
+Screenshots (PNG):
+- 01_related_video_0eNm.png — Related video field on Details.
+- 02_0eNm_7d_overview.png — CI/CD Short, 7-day overview.
+- 03_0eNm_7d_traffic.png — CI/CD Short, 7-day traffic-source table.
+- 04_NlDQ_7d_overview.png — Git vs GitHub Short, 7-day metric table.
+- 05_NlDQ_7d_traffic.png — Git vs GitHub Short, 7-day traffic-source table.
+- 06_jYN_7d_overview.png — Linux long video, 7-day metric table.
+- 07_jYN_7d_traffic.png — Linux long video, 7-day traffic-source table.
+- 08_jYN_since_published.png — Linux long video, since-published overview.

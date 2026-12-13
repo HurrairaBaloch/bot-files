@@ -1,0 +1,26 @@
+{
+ "theme": {
+  "kind": "gradient",
+  "bg": "linear-gradient(180deg,#DFF1FF 0%,#F4FAFF 100%)",
+  "bgBase": "#E9F5FF",
+  "bgGrid": "rgba(0,90,170,0.08)",
+  "card": "#FFFFFF",
+  "ink": "#0A2540",
+  "sub": "#4F6B86",
+  "accent": "#0284C7",
+  "accent2": "#EA580C",
+  "line": "#A9CBE6",
+  "bad": "#DC2626",
+  "shadow": "0 10px 30px rgba(10,37,64,0.10), 0 2px 6px rgba(10,37,64,0.06)",
+  "id": "cloud-sky"
+ },
+ "cover": {
+  "topic": "CLAUDE.md",
+  "topicSize": 120,
+  "icon": "FileText",
+  "h1": "Make AI agents remember",
+  "h2": "AGENTS.md works too",
+  "small": "AI coding",
+  "iconColor": "#0284C7"
+ }
+}

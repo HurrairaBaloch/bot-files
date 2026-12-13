@@ -1,0 +1,786 @@
+{
+  "themeId": "java-rust",
+  "date": "2026-11-08",
+  "formatId": "terminal",
+  "staticCam": true,
+  "hook": {
+    "big": [
+      ""
+    ],
+    "win": {
+      "title": "",
+      "lines": []
+    },
+    "out": -5,
+    "back": 9999,
+    "shake": 9999
+  },
+  "titles": [
+    [
+      0,
+      "",
+      ""
+    ]
+  ],
+  "cam": [
+    [
+      0,
+      450,
+      500,
+      1
+    ]
+  ],
+  "nodes": [],
+  "arrows": [],
+  "fitEnd": false,
+  "blocks": [],
+  "motions": [],
+  "theme": {
+    "kind": "dark",
+    "bg": "#66300A",
+    "bgBase": "#66300A",
+    "bgGrid": "transparent",
+    "card": "#3B2118",
+    "ink": "#FFF5EB",
+    "sub": "#F5C8AA",
+    "accent": "#FFD18A",
+    "accent2": "#FDC6B9",
+    "line": "#A06636",
+    "bad": "#F43F5E",
+    "shadow": "0 10px 30px rgba(0,0,0,0.50), 0 2px 6px rgba(0,0,0,0.30)",
+    "id": "java-rust"
+  },
+  "words": [
+    [
+      0.15,
+      0.49,
+      "Java"
+    ],
+    [
+      0.49,
+      0.77,
+      "is"
+    ],
+    [
+      0.77,
+      1.01,
+      "dead?"
+    ],
+    [
+      1.43,
+      1.49,
+      "The"
+    ],
+    [
+      1.49,
+      1.81,
+      "evidence"
+    ],
+    [
+      1.81,
+      2.13,
+      "says"
+    ],
+    [
+      2.13,
+      2.45,
+      "no."
+    ],
+    [
+      3.06,
+      3.48,
+      "Java"
+    ],
+    [
+      3.48,
+      3.82,
+      "ranks"
+    ],
+    [
+      3.82,
+      4.2,
+      "third"
+    ],
+    [
+      4.2,
+      4.56,
+      "in"
+    ],
+    [
+      4.56,
+      4.68,
+      "the"
+    ],
+    [
+      4.68,
+      5.0,
+      "November"
+    ],
+    [
+      5.0,
+      6.1,
+      "2026"
+    ],
+    [
+      6.1,
+      7.04,
+      "TIOBE"
+    ],
+    [
+      7.04,
+      7.4,
+      "index."
+    ],
+    [
+      8.18,
+      8.44,
+      "That"
+    ],
+    [
+      8.44,
+      8.86,
+      "measures"
+    ],
+    [
+      8.86,
+      9.66,
+      "popularity,"
+    ],
+    [
+      10.06,
+      10.36,
+      "not"
+    ],
+    [
+      10.36,
+      10.76,
+      "job"
+    ],
+    [
+      10.76,
+      11.16,
+      "openings."
+    ],
+    [
+      11.84,
+      12.3,
+      "Android"
+    ],
+    [
+      12.3,
+      12.7,
+      "still"
+    ],
+    [
+      12.7,
+      13.3,
+      "supports"
+    ],
+    [
+      13.3,
+      13.74,
+      "Java."
+    ],
+    [
+      14.7,
+      14.88,
+      "Kotlin"
+    ],
+    [
+      14.88,
+      15.1,
+      "is"
+    ],
+    [
+      15.1,
+      15.54,
+      "recommended"
+    ],
+    [
+      15.54,
+      15.9,
+      "for"
+    ],
+    [
+      15.9,
+      16.18,
+      "new"
+    ],
+    [
+      16.18,
+      16.7,
+      "Android"
+    ],
+    [
+      16.7,
+      17.24,
+      "development,"
+    ],
+    [
+      17.66,
+      17.86,
+      "but"
+    ],
+    [
+      17.86,
+      18.28,
+      "Java"
+    ],
+    [
+      18.28,
+      18.66,
+      "remains"
+    ],
+    [
+      18.66,
+      19.16,
+      "supported."
+    ],
+    [
+      19.82,
+      20.2,
+      "Spring"
+    ],
+    [
+      20.2,
+      20.6,
+      "builds"
+    ],
+    [
+      20.6,
+      21.08,
+      "Java"
+    ],
+    [
+      21.08,
+      21.52,
+      "backend"
+    ],
+    [
+      21.52,
+      22.36,
+      "applications."
+    ],
+    [
+      23.28,
+      23.34,
+      "Banks"
+    ],
+    [
+      23.34,
+      23.66,
+      "use"
+    ],
+    [
+      23.66,
+      24.06,
+      "Java"
+    ],
+    [
+      24.06,
+      24.42,
+      "too."
+    ],
+    [
+      25.22,
+      25.22,
+      "Deutsche"
+    ],
+    [
+      25.22,
+      25.62,
+      "Bank"
+    ],
+    [
+      25.62,
+      26.16,
+      "documents"
+    ],
+    [
+      26.16,
+      26.44,
+      "its"
+    ],
+    [
+      26.44,
+      26.82,
+      "Java"
+    ],
+    [
+      26.82,
+      27.3,
+      "engineering"
+    ],
+    [
+      27.3,
+      27.74,
+      "work."
+    ],
+    [
+      28.3,
+      28.9,
+      "Minecraft"
+    ],
+    [
+      28.9,
+      29.52,
+      "Java"
+    ],
+    [
+      29.52,
+      29.84,
+      "Edition"
+    ],
+    [
+      29.84,
+      30.38,
+      "still"
+    ],
+    [
+      30.38,
+      30.98,
+      "exists."
+    ],
+    [
+      31.66,
+      31.92,
+      "That"
+    ],
+    [
+      31.92,
+      32.08,
+      "is"
+    ],
+    [
+      32.08,
+      32.26,
+      "the"
+    ],
+    [
+      32.26,
+      32.72,
+      "edition"
+    ],
+    [
+      32.72,
+      33.04,
+      "name,"
+    ],
+    [
+      33.46,
+      33.68,
+      "not"
+    ],
+    [
+      33.68,
+      33.82,
+      "a"
+    ],
+    [
+      33.82,
+      34.04,
+      "claim"
+    ],
+    [
+      34.04,
+      34.34,
+      "about"
+    ],
+    [
+      34.34,
+      34.74,
+      "every"
+    ],
+    [
+      34.74,
+      35.22,
+      "Minecraft"
+    ],
+    [
+      35.22,
+      35.64,
+      "version."
+    ],
+    [
+      36.35,
+      36.55,
+      "A"
+    ],
+    [
+      36.55,
+      36.93,
+      "language"
+    ],
+    [
+      36.93,
+      37.21,
+      "can"
+    ],
+    [
+      37.21,
+      37.35,
+      "be"
+    ],
+    [
+      37.35,
+      37.73,
+      "older"
+    ],
+    [
+      37.73,
+      38.27,
+      "without"
+    ],
+    [
+      38.27,
+      38.55,
+      "being"
+    ],
+    [
+      38.55,
+      39.17,
+      "obsolete."
+    ],
+    [
+      40.03,
+      40.53,
+      "Existing"
+    ],
+    [
+      40.53,
+      41.07,
+      "systems"
+    ],
+    [
+      41.07,
+      41.49,
+      "need"
+    ],
+    [
+      41.49,
+      42.03,
+      "maintenance,"
+    ],
+    [
+      42.59,
+      42.79,
+      "and"
+    ],
+    [
+      42.79,
+      43.23,
+      "teams"
+    ],
+    [
+      43.23,
+      43.53,
+      "choose"
+    ],
+    [
+      43.53,
+      43.91,
+      "tools"
+    ],
+    [
+      43.91,
+      44.25,
+      "for"
+    ],
+    [
+      44.25,
+      44.43,
+      "their"
+    ],
+    [
+      44.43,
+      44.95,
+      "requirements."
+    ],
+    [
+      45.62,
+      45.84,
+      "Do"
+    ],
+    [
+      45.84,
+      46.06,
+      "not"
+    ],
+    [
+      46.06,
+      46.22,
+      "pick"
+    ],
+    [
+      46.22,
+      46.36,
+      "a"
+    ],
+    [
+      46.36,
+      46.56,
+      "language"
+    ],
+    [
+      46.56,
+      46.86,
+      "from"
+    ],
+    [
+      46.86,
+      46.94,
+      "a"
+    ],
+    [
+      46.94,
+      47.12,
+      "meme."
+    ],
+    [
+      47.66,
+      47.8,
+      "Check"
+    ],
+    [
+      47.8,
+      48.0,
+      "the"
+    ],
+    [
+      48.0,
+      48.5,
+      "ecosystem."
+    ],
+    [
+      49.54,
+      49.68,
+      "Java"
+    ],
+    [
+      49.68,
+      49.94,
+      "is"
+    ],
+    [
+      49.94,
+      50.16,
+      "not"
+    ],
+    [
+      50.16,
+      50.5,
+      "dead."
+    ],
+    [
+      50.92,
+      51.22,
+      "Dead"
+    ],
+    [
+      51.22,
+      51.54,
+      "or"
+    ],
+    [
+      51.54,
+      51.78,
+      "alive?"
+    ]
+  ],
+  "dur": 53.14,
+  "audio": "remotion-is-java-dead.wav",
+  "productionScenes": [
+    {
+      "at": 0,
+      "title": "cat 00-verdict.txt",
+      "lines": [
+        "Java is NOT dead.",
+        "Android / Spring / Minecraft",
+        "TIOBE #3 / Nov 2026"
+      ],
+      "note": "Source-backed notes; actual cat output."
+    },
+    {
+      "at": 3.06,
+      "title": "cat 01-tiobe.txt",
+      "lines": [
+        "Java: #3",
+        "November 2026",
+        "TIOBE popularity index",
+        "NOT a job-openings count"
+      ],
+      "note": "Source: www.tiobe.com/tiobe-index/"
+    },
+    {
+      "at": 11.837,
+      "title": "cat 02-android.txt",
+      "lines": [
+        "Android: Java supported",
+        "New apps: Kotlin-first",
+        "Java APIs still supported",
+        "Kotlin != Java removed"
+      ],
+      "note": "Source: developer.android.com/kotlin/first"
+    },
+    {
+      "at": 19.824,
+      "title": "cat 03-spring-bank.txt",
+      "lines": [
+        "Spring: Java backends",
+        "Deutsche Bank: Java",
+        "Java 21 + Spring Boot",
+        "Private Bank systems"
+      ],
+      "note": "Sources: spring.io / Deutsche Bank careers"
+    },
+    {
+      "at": 28.302,
+      "title": "cat 04-minecraft.txt",
+      "lines": [
+        "Minecraft: Java Edition",
+        "PC / Mac / Linux",
+        "A distinct edition",
+        "Not all Minecraft = Java"
+      ],
+      "note": "Source: minecraft.net \u2014 edition comparison"
+    },
+    {
+      "at": 36.353,
+      "title": "cat 05-context.txt",
+      "lines": [
+        "Older != obsolete",
+        "Systems need maintenance",
+        "Requirements first",
+        "Ecosystems matter"
+      ],
+      "note": "Advice, not a market-size or jobs claim."
+    },
+    {
+      "at": 45.621,
+      "title": "cat 06-verdict.txt",
+      "lines": [
+        "Do not pick from a meme.",
+        "Check the ecosystem.",
+        "Java is NOT dead.",
+        "Dead or alive?"
+      ],
+      "note": "No invented adoption / salary numbers."
+    }
+  ],
+  "frame0Verdict": "Java is NOT dead",
+  "revealAt": 15.77,
+  "topCaptions": [
+    [
+      0,
+      "Java is not dead. Check evidence."
+    ],
+    [
+      3.06,
+      "Java ranks #3 on TIOBE"
+    ],
+    [
+      11.84,
+      "Android still supports Java"
+    ],
+    [
+      19.82,
+      "Spring builds Java backends"
+    ],
+    [
+      23.28,
+      "Banks use Java and Spring"
+    ],
+    [
+      28.3,
+      "Minecraft Java Edition still exists"
+    ],
+    [
+      36.35,
+      "Older is not obsolete"
+    ],
+    [
+      45.62,
+      "Do not choose from memes"
+    ],
+    [
+      49.54,
+      "Java is not dead"
+    ]
+  ],
+  "topCaptionFonts": [
+    80,
+    64,
+    64,
+    64,
+    64,
+    56,
+    64,
+    64,
+    64
+  ],
+  "topCaptionWordTimes": [
+    [
+      0.15,
+      0.49,
+      0.49,
+      0.77,
+      0.88,
+      1.49
+    ],
+    [
+      3.06,
+      3.48,
+      3.82,
+      4.2,
+      6.1
+    ],
+    [
+      11.84,
+      12.3,
+      12.7,
+      13.3
+    ],
+    [
+      19.82,
+      20.2,
+      20.6,
+      21.08
+    ],
+    [
+      23.28,
+      23.34,
+      23.66,
+      24.06,
+      24.16
+    ],
+    [
+      28.3,
+      28.9,
+      29.52,
+      29.84,
+      30.38
+    ],
+    [
+      37.35,
+      37.73,
+      38.27,
+      38.55
+    ],
+    [
+      45.62,
+      45.84,
+      46.06,
+      46.56,
+      46.94
+    ],
+    [
+      49.54,
+      49.68,
+      49.94,
+      50.16
+    ]
+  ],
+  "revision": "CD_REVISE_2026-11-07_18:15_PKT",
+  "opening_title_preserved": true,
+  "captionLayoutGate": true
+}

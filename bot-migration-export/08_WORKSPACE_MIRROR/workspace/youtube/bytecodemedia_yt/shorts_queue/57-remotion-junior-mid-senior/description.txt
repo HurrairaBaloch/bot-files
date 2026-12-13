@@ -1,0 +1,16 @@
+Junior vs mid vs senior developer: 3 years of coding and still called junior? The title isn't about years. It's about scope.
+Junior: finishes a task someone else planned.
+Mid-level: owns a whole feature, start to finish.
+Senior: owns the problem and decides what not to build.
+In code review, a junior asks what's wrong, a mid explains why it's wrong, and a senior fixes the pattern so it stops happening.
+Seniors also say no to work that doesn't matter.
+So the jump isn't more code. It's more ownership. Own one thing end to end, and the title follows.
+
+Watch next: How to Use AI as a Developer: 7 Senior Dev Rules: https://youtu.be/t_uXaF6orNk
+
+Follow: Instagram https://www.instagram.com/bytecodemedia/ | Facebook https://www.facebook.com/profile.php?id=61594163806336
+Subscribe: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+#shorts #coding #programming #developer #softwareengineer #tech
+
+Which one are you right now: 1 junior, 2 mid or 3 senior? Comment one number.

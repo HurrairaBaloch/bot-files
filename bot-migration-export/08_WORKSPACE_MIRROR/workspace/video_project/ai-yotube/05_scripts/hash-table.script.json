@@ -1,0 +1,23 @@
+{
+  "id": "hash-table",
+  "title": "How a Hash Table Works",
+  "category": "DATA STRUCTURES",
+  "short": "HASH TABLE",
+  "theme": "auto",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "gap_s": 0.3,
+  "scenes": [
+    { "id": "hook", "text": "Your app has a *million* users. How does it find *one* of them, in a *single* step?" },
+    { "id": "slow", "text": "The slow way is to check every user, one by one. A million users means a million checks. Engineers call that *linear* time." },
+    { "id": "idea", "text": "A *hash table* skips the search. It runs the key through a *hash function*, and gets back a number." },
+    { "id": "hash", "text": "Say the key is *alex*. The hash function turns it into a *three*. So alex lives in *slot three*." },
+    { "id": "lookup", "text": "Next time, hash alex again. Same key, same number. Jump straight to *slot three*. One step. That's *constant* time." },
+    { "id": "collision", "text": "But what if *maya* also hashes to three? That's a *collision*. Two keys, one slot." },
+    { "id": "chain", "text": "The fix is *chaining*. Each slot holds a tiny list, so alex and maya share slot three, and we only check those *two*." },
+    { "id": "resize", "text": "And when the table is about *seventy percent* full, it *doubles* its slots, and re-hashes everything. So lookups stay *fast*." },
+    { "id": "real", "text": "This is how Python *dicts*, JavaScript *maps*, and *Redis* find things instantly." },
+    { "id": "recap", "text": "*Hash* it. *Jump* to the slot. Handle *collisions*. *Grow* when full." },
+    { "id": "cta", "text": "Which data structure should I break down *next*? *Comment* it. Save this, and *follow* for more." }
+  ]
+}

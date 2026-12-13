@@ -1,0 +1,4 @@
+That Dockerfile isn’t boilerplate — it’s the recipe for your image.
+Open it and you’ll see instructions. FROM sets the base. RUN installs packages. COPY brings in your code. Each line adds a layer.
+Docker stacks those layers and builds one image.
+Change the recipe, rebuild the image, then run new containers from it.

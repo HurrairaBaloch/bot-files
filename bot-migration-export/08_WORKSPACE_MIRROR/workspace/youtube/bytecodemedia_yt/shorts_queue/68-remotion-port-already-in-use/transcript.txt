@@ -1,0 +1,9 @@
+Your server won't start. Address already in use. Don't reboot.
+Another program is already listening on that port. One command finds it.
+Run sudo ss -ltnp, filtered to port 80.
+L means listening, T means TCP, N keeps port numbers, and P shows the process.
+Why sudo? Without root, it only shows your own processes. Other users' stay hidden.
+There it is: apache2 is holding port 80.
+Fix it: stop that service with sudo systemctl stop apache2, or move your app to another port.
+No ss? sudo lsof -i :80 works too.
+Port in use means someone is already listening. Find them first. Ever hit this? Yes or no?

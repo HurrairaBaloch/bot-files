@@ -1,0 +1,14 @@
+{
+  "video": "/workspace/video_project/out/ig_reel_2026-12-08.mp4",
+  "sha256": "f90b0aa12aea41b4dd694c4f11632ce29c861a2f04bb59bcdad246170064598d",
+  "topic": "How a hash map works",
+  "score": 87,
+  "decision": "approve",
+  "reviewer": "tech expert",
+  "reviewed_at": "2026-12-07T18:20:00+05:00",
+  "platforms": ["instagram"],
+  "window": "2026-12-08 10:30 PKT sharp (start prep ~10:00)",
+  "youtube_short_repost": "do not hand to ByteCode YouTube; Instagram only",
+  "facebook": "do not post",
+  "notes": "Post as-is at 10:30 PKT. Any rebuild voids this approval. Lean QC: sha match, -14.0 LUFS, -1.8 dBTP, no black/freeze flagged; contact sheet and cover reviewed: clear magenta theme, strong 1-million hook, readable steps and recap. Future nits: lone first caption word, board text small on phone."
+}

@@ -1,0 +1,10 @@
+{
+ "decision": "APPROVE",
+ "verdict": "APPROVE",
+ "score": 88,
+ "sha256": "e0c225d9b4151c191143cdb7c081a8f2c76f5ba0c8f85619f4ca61a0fab7e4f5",
+ "slot": "ig_10:00 2026-11-04",
+ "reviewer": "tech expert",
+ "date": "2026-11-03",
+ "notes": "Rev2 verified: sha matches, bottom caption words hidden until spoken, my hold scan max 0.83s, WHATWG respelled, URL subset frame sharp, facts per RFC 3986."
+}

@@ -1,0 +1,10 @@
+{
+  "format": "quiz",
+  "custom_motion_kinds": [
+    "answer-bar ease-out slide",
+    "wrong-answer strike",
+    "semantic step reveal"
+  ],
+  "count": 3,
+  "note": "Implemented in Nov8Production.tsx, not legacy props.motions; stock metadata gates warn. No waiver of hard QC or sha approval."
+}

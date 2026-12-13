@@ -1,0 +1,7 @@
+You pay for Cursor, but Claude models in it cost extra, at API prices.
+Cursor Premium: thirty dollars a month. Outside models cost extra.
+Claude Pro: twenty dollars, Claude Code included.
+Catch: limits reset every five hours, plus weekly.
+One meters your money. The other, your time.
+Comment one word: money or time?
+Full breakdown on our YouTube: ByteCode Media.

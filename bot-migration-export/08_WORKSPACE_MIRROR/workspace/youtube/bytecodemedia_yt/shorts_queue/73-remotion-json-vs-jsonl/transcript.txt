@@ -1,0 +1,5 @@
+AI fine-tune files. Which format streams one record at a time? Pick A or B.
+A giant JSON array looks neat. But you must load the whole file before you read one row.
+JSONL, also called NDJSON, puts one JSON object on each line.
+You can stream it, append to it, and skip a bad line without breaking the rest.
+That is why fine-tune datasets prefer JSONL. Array or JSONL for your next dump? Comment.

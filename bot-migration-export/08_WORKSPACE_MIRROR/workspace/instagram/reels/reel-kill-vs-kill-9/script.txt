@@ -1,0 +1,12 @@
+You reach for kill minus nine,
+and your app never gets a chance to clean up.
+What should you send first?
+Two signals. Plain kill is SIGTERM. Kill minus nine is SIGKILL.
+SIGTERM can be caught. Your handler runs and exits cleanly.
+SIGKILL cannot be caught. The kernel stops the process now.
+Run it. A Python handler on SIGTERM prints cleanup done.
+Send kill minus nine instead, and you get no output.
+Send plain kill first. Wait a few seconds. Only then use kill minus nine.
+Docker stop sends SIGTERM, then SIGKILL after ten seconds.
+Save this for your next on-call shift.
+Because next time, you'll reach for kill minus nine again.

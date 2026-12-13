@@ -1,0 +1,176 @@
+{
+  "title": "Docker container vs virtual machine: what's the real difference",
+  "topic": "Docker container vs virtual machine",
+  "platform": "facebook",
+  "slot": "Sun 2026-10-04 21:30 PKT (FACEBOOK only)",
+  "techs": [
+    "docker",
+    "linux"
+  ],
+  "category": "devops",
+  "cover_title": "CONTAINER vs VM",
+  "cover_kicker": "Why containers start so fast",
+  "caption": {
+    "line1": "Docker container vs virtual machine explained: one boots a whole OS, one doesn't",
+    "cta": "Share this with a dev learning Docker and follow @bytecodemedia for daily dev tips.",
+    "question": "Do you run your containers inside VMs too?",
+    "hashtags": [
+      "#docker",
+      "#virtualmachine",
+      "#containers",
+      "#virtualization",
+      "#devops"
+    ]
+  },
+  "alt_text": "Docker container vs virtual machine: a VM runs on a hypervisor with its own guest operating system and kernel; containers share the host's Linux kernel and are isolated with namespaces and cgroups, so they are lighter and start faster. Docker Desktop on Mac and Windows runs containers inside a small Linux VM.",
+  "sources": [
+    "Docker docs: What is a container? (docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-container/) - containers vs VMs",
+    "Docker docs: Docker overview / The underlying technology (namespaces, control groups)",
+    "Docker docs: Docker Desktop for Mac/Windows (Linux VM, WSL 2 backend)",
+    "Linux man pages: namespaces(7), cgroups(7)"
+  ],
+  "scenes": [
+    {
+      "type": "title",
+      "heading": "Docker vs virtual machine",
+      "headline": "NO OS TO BOOT",
+      "highlight": "NO OS",
+      "sub": "Container vs VM",
+      "narration": "A virtual machine boots a whole operating system to run your app. A Docker container doesn't."
+    },
+    {
+      "type": "layers",
+      "heading": "Virtual machine stack",
+      "layers": [
+        {
+          "label": "Your app",
+          "desc": "plus its libraries",
+          "icon": "code",
+          "cue": "app"
+        },
+        {
+          "label": "Guest OS",
+          "desc": "own kernel per VM",
+          "icon": "gear",
+          "cue": "guest"
+        },
+        {
+          "label": "Hypervisor",
+          "desc": "virtual hardware",
+          "icon": "server",
+          "cue": "hypervisor"
+        },
+        {
+          "label": "Physical server",
+          "desc": "CPU, RAM, disk",
+          "icon": "server",
+          "cue": "every"
+        }
+      ],
+      "narration": "A VM runs on a hypervisor, and every VM carries its own guest operating system with its own kernel."
+    },
+    {
+      "type": "layers",
+      "heading": "Container stack",
+      "layers": [
+        {
+          "label": "Your app",
+          "desc": "in a container",
+          "icon": "container",
+          "cue": "containers"
+        },
+        {
+          "label": "Docker Engine",
+          "desc": "runs containers",
+          "icon": "docker",
+          "cue": "skip"
+        },
+        {
+          "label": "Host Linux kernel",
+          "desc": "shared by all",
+          "icon": "linux",
+          "cue": "kernel"
+        },
+        {
+          "label": "Physical server",
+          "desc": "CPU, RAM, disk",
+          "icon": "server",
+          "cue": "namespaces"
+        }
+      ],
+      "narration": "Containers skip the guest OS. They share the host's Linux kernel, and Linux namespaces and cgroups keep them isolated."
+    },
+    {
+      "type": "compare",
+      "heading": "VM vs container",
+      "left": {
+        "title": "VM",
+        "points": [
+          {
+            "text": "Own kernel per VM",
+            "cue": "heavier"
+          },
+          {
+            "text": "Stronger isolation",
+            "cue": "stronger"
+          }
+        ]
+      },
+      "right": {
+        "title": "Container",
+        "points": [
+          {
+            "text": "Shares the host kernel",
+            "cue": "lightweight"
+          },
+          {
+            "text": "Lightweight, starts fast",
+            "cue": "start"
+          },
+          {
+            "text": "One kernel to trust",
+            "cue": "trust"
+          }
+        ]
+      },
+      "narration": "So VMs are heavier, but give stronger isolation. Containers are lightweight and start fast, but they all trust one shared kernel."
+    },
+    {
+      "type": "bullets",
+      "heading": "Docker on your laptop",
+      "items": [
+        {
+          "text": "Mac: runs a Linux VM",
+          "cue": "mac"
+        },
+        {
+          "text": "Windows: WSL 2 VM",
+          "cue": "windows"
+        },
+        {
+          "text": "Linux: runs natively",
+          "cue": "linux"
+        }
+      ],
+      "narration": "On a Mac, Docker Desktop runs containers in a small Linux VM. Windows usually uses WSL two. Only Linux runs them natively."
+    },
+    {
+      "type": "recap",
+      "heading": "Recap",
+      "items": [
+        {
+          "text": "VM = own OS and kernel",
+          "cue": "runs"
+        },
+        {
+          "text": "Container = shared kernel",
+          "cue": "shares"
+        },
+        {
+          "text": "So containers start faster"
+        }
+      ],
+      "narration": "Recap. A VM runs its own OS, while a container shares the host kernel, so it starts faster."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+ "reviewed_at": "2026-11-04 11:45 PKT",
+ "source": "FB: Meta Business Suite Insights > Content table only (matched by caption/date; 15s/1-min columns not shown; watch time inferred ms). IG: Reels grid tile view counts only. No Reel played or opened.",
+ "fb_median_views_oct26_nov1_n9": 48,
+ "fb_median_views_ref": 54.5,
+ "fb_median_3s_hold_ref": 0.18,
+ "ig_median_grid_views_last10_oct23_nov1": 131,
+ "reels": [
+  {"platform":"instagram","slot":"ig_10:00","date":"2026-11-02","slug":"remotion-uuid-vs-autoincrement","url":"https://www.instagram.com/bytecodemedia/reel/DfOgYBuhy26/","sha256":"3514602b3c1d2a7ce16b1b04397628107dfa2f9f477478a9de8d1753855b6f1d",
+   "views":1312,"completion":null,"sends":null,"saves":null,"avg_watch_s":null,"hold_3s":null,"skip_rate":null,"vs_median_views":10.0,"crosspost_candidate":true,
+   "note":"Breakout held: 1,309 at ~26h to 1,312 at ~48h (plateaued). Concrete X vs Y with the verdict on the cover. Cross-post candidate to FB, but FB cross-posts are paused until >= Nov 8."},
+  {"platform":"facebook","slot":"fb_10:30","date":"2026-11-02","slug":"remotion-laptop-specs-coding","url":"https://www.facebook.com/reel/122131408983472126","sha256":"257052ba49bafbc3be5427f07c08814169f2aa078012d64b6fc8b635a394aa96",
+   "views":13,"reach":13,"viewers":11,"views_3s":4,"hold_3s":0.308,"watch_time_ms":92930,"avg_watch_s":7.15,"avg_play_time_table_s":8,
+   "views_15s":null,"views_1min":null,"completion":null,"interactions":0,"comments":0,"shares":0,"saves":0,"sends":null,"follows":0,"vs_median_views":0.24,"crosspost_candidate":false,
+   "note":"Best hold and avg watch of any FB Reel (30.8%, 7.2s) but FB never distributed it (13 views, no growth from 24h to 48h). Weak spot is topic/slot: gear/buying advice gets no FB distribution; the content itself held viewers."}
+ ],
+ "context": {
+  "fb_2026-11-03_tech_jobs_~25h": {"views":206,"viewers":188,"views_3s":22,"hold_3s":0.107,"watch_time_ms":431485,"avg_watch_s":2.09,"note":"wide distribution, weak hold"},
+  "ig_2026-11-03_hugging_face_~26h": 107,
+  "ig_2026-11-04_url_vs_uri_~2h": 80,
+  "fb_2026-11-04_password_pwned_~1h": 2
+ },
+ "crosspost_health": "No cross-posts in the last 1-3 days (log empty; FB already paused since Nov 3). No new pause.",
+ "diagnosis": "IG: concrete X-vs-Y with verdict on cover is confirmed at 10x median. FB: content quality and hook are not the issue on laptop specs (top hold), distribution is; career/news topics (tech jobs 206, junior/mid/senior 185, Git vs GitHub 202) get FB reach but hold only ~8-12%.",
+ "fix": "MASTER rule 2026-11-04: FB topics avoid gear/buying-advice; FB favours broad career or 'X vs Y' dev topics that FB distributes, and those Reels must carry the frame-0 question + struck-out wrong idea hook plus a payoff before 3s to lift hold from ~10% toward the 18% median."
+}

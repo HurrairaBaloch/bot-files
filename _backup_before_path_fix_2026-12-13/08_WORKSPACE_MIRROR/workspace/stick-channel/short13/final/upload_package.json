@@ -1,0 +1,52 @@
+{
+  "channel": "MindStick Animated (@mindstickanimated) only",
+  "channel_id": "UCOMMY4iwu4Mteb-V9QttaJA",
+  "scheduled_for": null,
+  "video": "/workspace/stick-channel/short13/final/mindstick_short13_face_it.mp4",
+  "sha256": "3c45700355d81cff22dce999b05b368aa028864b81bdb50eb05cc6ddcb85bdf4",
+  "title": "Face Your Fear and It Shrinks #shorts",
+  "description": "His fear keeps growing. The faster he runs, the bigger the shadow behind him gets, until he trips and it towers over him.\nSo he turns around. One step toward it, and it shrinks. Four steps, and it's tiny enough to swat away. It was never that big. Run from fear and it grows. Face it and it shrinks.\n\nMusic: The Descent by Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttp://creativecommons.org/licenses/by/4.0/\n\n#shorts #motivation #mindset #faceyourfear #stickman",
+  "tags": [
+    "face your fear",
+    "fear grows when you run",
+    "face it and it shrinks",
+    "stop running from fear",
+    "overcoming fear",
+    "courage",
+    "be brave",
+    "anxiety motivation",
+    "turn around and face it",
+    "fear is a liar",
+    "motivation",
+    "mindset",
+    "self improvement",
+    "stickman animation",
+    "stick figure animation",
+    "stick figure story",
+    "motivational shorts",
+    "animated motivation",
+    "never give up",
+    "MindStick Animated"
+  ],
+  "settings": {
+    "visibility": "Public",
+    "made_for_kids": false,
+    "category": "Education",
+    "license": "Standard YouTube License",
+    "language": "English"
+  },
+  "pinned_comment": "What fear have you been running from? Take one step toward it today and watch it shrink.",
+  "music": {
+    "track": "The Descent",
+    "artist": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0 (attribution required, included in description)",
+    "source_file": "/workspace/stick-channel/music/KevinMacLeod_The_Descent.mp3",
+    "excerpt": "68.943s-94.943s"
+  },
+  "thumbnails": [
+    "final/thumb_1080x1920.jpg",
+    "final/thumb_1280x720.jpg"
+  ],
+  "thumbnail_note": "FINAL. Posted titles and thumbnails are never changed (standing rule, Waqas 2026-12-02), so get these right before upload. A custom thumbnail needs phone verification (not enabled). If it is still not enabled at upload, skip it and keep the default. The wording (FEAR GROWING? / TURN AROUND. FACE IT.) matches the on-screen hook and lesson, with FEAR and FACE gold as in the video. The hero figure is pure white with no yellow (pixel check: 0 yellow px within 24px of the figure).",
+  "notes": "Candidate render. Music: Kevin MacLeod 'The Descent' (CC BY 4.0) excerpt + numpy SFX (scripts/build_short13_audio.py). No voiceover. Do not upload until Waqas confirms after tech expert QC/APPROVE of this exact sha256. No APPROVE.json or WAQAS_GO.json has been written."
+}

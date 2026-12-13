@@ -1,0 +1,56 @@
+{
+  "id": "jpeg",
+  "title": "How JPEG Works",
+  "category": "HOW IT WORKS",
+  "short": "JPEG",
+  "theme": "lime",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "gap_s": 0.25,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "*JPEG* makes your photo about *10 times* smaller.",
+      "speak": "JPEG makes your photo about 10 times smaller."
+    },
+    {
+      "id": "problem",
+      "text": "A *12 megapixel* photo is 12 million tiny dots, called *pixels*. Each one needs 3 bytes for its color. That's *36 MB*.",
+      "speak": "A 12 megapixel photo is 12 million tiny dots, called pixels. Each one needs 3 bytes for its color. That's 36 megabytes."
+    },
+    {
+      "id": "question",
+      "text": "So how does JPEG shrink it to about *3.6 MB*, and it still looks *fine*? Let's build it.",
+      "speak": "So how does JPEG shrink it to about 3.6 megabytes, and it still looks fine? Let's build it."
+    },
+    {
+      "id": "color",
+      "text": "Step one. Split each pixel into *brightness* and *color*. Your eyes see brightness detail much better. So JPEG often keeps just *one color* for every *4 pixels*."
+    },
+    {
+      "id": "blocks",
+      "text": "Step two. Cut the picture into tiny *8 by 8* blocks. That's *64 pixels* each."
+    },
+    {
+      "id": "patterns",
+      "text": "Step three. Turn each block into a *recipe*: how much of 64 stripe *patterns* to mix. Smooth ones first, busy ones last. This math is called the *DCT*."
+    },
+    {
+      "id": "twist",
+      "text": "But wait. Blocks and patterns alone save *nothing*. The file is still *big*."
+    },
+    {
+      "id": "zero",
+      "text": "Step four. Your eyes barely notice the *busy* patterns. So JPEG rounds most of them down to *zero*. Then it packs the numbers tight, and long runs of zeros take almost no space. That's your *10 times* smaller."
+    },
+    {
+      "id": "recap",
+      "text": "So, split off the *color*, cut *8 by 8* blocks, turn them into *patterns*, and round the busy ones to *zero*. Four steps, ten times smaller."
+    },
+    {
+      "id": "cta",
+      "text": "Could you explain *JPEG* in an interview? *Comment* below, and *follow* for more."
+    }
+  ]
+}

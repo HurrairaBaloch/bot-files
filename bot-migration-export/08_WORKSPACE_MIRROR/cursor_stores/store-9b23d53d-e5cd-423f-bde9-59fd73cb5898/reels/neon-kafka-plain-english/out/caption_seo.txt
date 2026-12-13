@@ -1,0 +1,13 @@
+Kafka explained in plain English: why one slow service shouldn't break your checkout 👀
+
+Without Kafka, checkout calls email, stock and billing one by one. One of them goes down and the whole order fails.
+
+With Kafka, checkout publishes one "order placed" event to a topic and moves on. Each service reads it when it's ready, remembers where it stopped, and catches up after an outage. By default Kafka keeps events for 7 days.
+
+Producers write, topics store, consumers read when they're ready. Save this for your next system design interview.
+
+Have you used Kafka at work yet? Drop a yes or a no 👇
+
+#coding #programming #developer #softwareengineer #learntocode
+
+Full deep dive on YouTube: https://www.youtube.com/@bytecodemedia

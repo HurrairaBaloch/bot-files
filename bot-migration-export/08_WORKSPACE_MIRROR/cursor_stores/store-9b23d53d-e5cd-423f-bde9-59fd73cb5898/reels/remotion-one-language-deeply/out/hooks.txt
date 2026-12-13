@@ -1,0 +1,6 @@
+Advisory retrospective hook alternatives; rendered hook = #1. Not a pre-render auto-pick claim.
+1. Five languages, but still stuck building alone? | score=30 (WEAK)
+2. Why do five languages still leave you stuck? | score=33 (WEAK)
+3. Do you need another language, or one finished project? | score=42 (WEAK)
+4. Your next language will not finish your first app. | score=42 (WEAK)
+5. Can you build with one language before collecting five? | score=42 (WEAK)

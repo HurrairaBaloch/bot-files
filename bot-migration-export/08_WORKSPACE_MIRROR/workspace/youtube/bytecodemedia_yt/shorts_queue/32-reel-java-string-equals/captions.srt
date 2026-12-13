@@ -1,0 +1,43 @@
+1
+00:00:00,000 --> 00:00:03,700
+Your Java says two strings with the same text are not equal.
+
+2
+00:00:04,450 --> 00:00:06,009
+Why does double equals lie?
+
+3
+00:00:06,759 --> 00:00:10,560
+This is the classic Java string comparison interview question.
+
+4
+00:00:11,359 --> 00:00:16,339
+Picture two books with the same story. Same words, different copies on the shelf.
+
+5
+00:00:17,170 --> 00:00:22,010
+Step one: new String creates a brand new object in memory for each call.
+
+6
+00:00:22,699 --> 00:00:27,480
+Step two: double equals asks are these the same object, so it prints false.
+
+7
+00:00:28,309 --> 00:00:33,030
+Run it. Double equals is false. Equals checks the text and prints true.
+
+8
+00:00:33,780 --> 00:00:37,219
+The fix: use equals to compare the text inside the string.
+
+9
+00:00:38,000 --> 00:00:42,179
+Recap: double equals is identity. Equals checks the content.
+
+10
+00:00:43,000 --> 00:00:47,859
+Send this to a friend learning Java. One word: identity or content?
+
+11
+00:00:48,700 --> 00:00:50,659
+Look at those two equal strings again.

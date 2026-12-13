@@ -1,0 +1,59 @@
+{
+  "slug": "reel-poison-message-dlq",
+  "source_path": "/workspace/instagram/reels/reel-poison-message-dlq/out",
+  "title": "Dead Letter Queue Interview Question: Poison Message Fix",
+  "alt_titles": [
+    "Dead-Letter Queue Explained: Stop Poison Messages Forever",
+    "Dead Letter Queue: What Happens to a Poison Message"
+  ],
+  "spoken_keyword_check": "Confirm 'Dead-letter queue interview question' is spoken in the first 5 s and on-screen hook text = spoken hook",
+  "description": "Dead letter queue interview question: what happens when one poison message retries forever and stalls the queue?\nWrong answer: keep retrying the bad message in place. Right answer: move it to a dead-letter queue (DLQ) after N failures so the rest of the queue keeps moving, then inspect and fix the poison message separately.\nDead-letter queues unstick production message queues. How would you answer this one in an interview?\nFollow @bytecodemedia for daily backend & AI explainers\n\n#shorts #coding #programming #developer #softwareengineer #tech",
+  "tags": [
+    "dead letter queue",
+    "dead-letter queue",
+    "dead letter queue interview question",
+    "poison message",
+    "message queue",
+    "dlq",
+    "backend interview questions",
+    "system design interview",
+    "rabbitmq dead letter queue",
+    "kafka dead letter queue",
+    "coding",
+    "programming",
+    "developer",
+    "softwareengineer",
+    "tech",
+    "bytecode media"
+  ],
+  "playlist": "Coding Interview Prep",
+  "related_video": "0YzZpwNnViw",
+  "made_for_kids": false,
+  "category": "Science & Technology",
+  "language": "English",
+  "duration_s": 55.21,
+  "resolution": "1080x1920",
+  "aspect_ratio": "9:16",
+  "has_audio": true,
+  "sha256": "254cbe18095b49fa66c853ae69f9e7bfcd3f9abfb87363c6d5588e7af276ddb5",
+  "thumbnail": "cover.png",
+  "problems": [],
+  "blocked": false,
+  "warnings": [
+    "no PUBLISHED.json in source"
+  ],
+  "draft_source": "auto-template + title fix 2026-10-13 (truncated caption title)",
+  "staged_at": "2026-10-13T17:07:55",
+  "hashtags": "#shorts #coding #programming #developer #softwareengineer #tech",
+  "source_published": {
+    "platform": "facebook",
+    "url": "https://www.facebook.com/reel/1094160219990663/",
+    "published_at": "2026-10-13 10:30 PKT",
+    "slot": "fb_10:30",
+    "date": "2026-10-13",
+    "topic": "Dead-letter queue interview question: one poison message stalls the queue",
+    "cover": "out/cover.png",
+    "caption_verified": "composer only (pre-publish)",
+    "instagram_shared": false
+  }
+}

@@ -1,0 +1,8 @@
+Part 3 was sliding versus fixed window. Part 4: distributed rate limiting — here's how it works across servers.
+One node looks fine until three API servers — then those limits break.
+You'll learn why local counters fail, and how one shared limit works.
+What: one shared rate limit across all servers — not one per box.
+How: Client, load balancer, Servers A B C. Each checks Redis — shared counter or token bucket — then allow or deny.
+Local memory fails: each server has its own limit, so three boxes mean three times the traffic.
+Takeaway: distributed limits need a shared store — usually Redis.
+Follow Bytecodemedia for more backend deep-dives.

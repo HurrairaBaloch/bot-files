@@ -1,0 +1,29 @@
+{
+ "engine": "kokoro-onnx (Kokoro-82M v1.0)",
+ "voice": "af_heart",
+ "speed": 0.82,
+ "texts": [
+  "You scale your API from two to twenty instances, and the database starts refusing connections. What did you just do?",
+  "The mistake: every instance opens its own pool to the database.",
+  "Twenty instances times a pool of ten is two hundred connections. Postgres defaults to one hundred. Past the limit, new connections get: sorry, too many clients already.",
+  "The fix: fewer real connections, shared well.",
+  "Size pools from the database limit, not the instance count. Put PgBouncer in front, in transaction mode, so many app connections share a few real ones.",
+  "Cheat sheet: instances times pool stays under the limit, add a pooler, and watch the count. Send this to the dev who just scaled to twenty instances. So before you scale to twenty instances again, count the connections."
+ ],
+ "files": [
+  "scene_00.wav",
+  "scene_01.wav",
+  "scene_02.wav",
+  "scene_03.wav",
+  "scene_04.wav",
+  "scene_05.wav"
+ ],
+ "durations": [
+  8.05,
+  4.38,
+  12.32,
+  2.95,
+  11.76,
+  15.44
+ ]
+}

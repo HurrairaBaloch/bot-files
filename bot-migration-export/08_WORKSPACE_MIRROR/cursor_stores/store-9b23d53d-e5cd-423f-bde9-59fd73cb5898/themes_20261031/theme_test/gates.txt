@@ -1,0 +1,14 @@
+soft_top_caption_4_7_words: PASS  top captions word counts=[5, 5, 6, 4, 4, 5, 5]
+soft_no_camera_pan: PASS  staticCam=True camera moves=0
+soft_arrow_flow_max_1: PASS  arrows=0 flows(clustered by >3s gap)=0
+soft_patterns_2_4: PASS  pattern kinds=['equation', 'rail', 'strike', 'table'] + arrow_flow=False
+soft_theme_differs_prev3: PASS  theme=security-navy differs from 3 Reels (dE>=20.0)
+duration_35_55: PASS  42.7s
+first_frame_check: PASS  tech=['VPN'] broken_output="'Anonymous' card (red eye-off icon) struck out in red at ~1s -> 'Hidden IP'; 'Ads still know it's you'" lit=10.4% (manifest+pixels; no OCR on box)
+tech_spelling: PASS  clean
+empty_frame_check: PASS  samples=85 min_lit=0.81% empty_at=[]
+early_payoff_6s: PASS  payoff 'Anonymous struck out -> Hidden IP' at 1.6s
+spoken_hook_problem_first: PASS  first spoken sentence='You turned on a VPN, and ads still know you.' words=10 title_only=False (title goes on the tile; speak the broken result first, <=10 words)
+safe_zone_4x5_icons: PASS  max_outside_px=0 fail_frames=[] overlay=/workspace/scratch/theme_test/out/safe_zone_overlay.png
+end_card_logo_subscribe: PASS  props.dur=40.87 video=42.70s end_card_grab=/workspace/scratch/theme_test/out/end_card.png (needs Remotion engine >=2026-10-30 safe build)
+ALL_GATES: PASS

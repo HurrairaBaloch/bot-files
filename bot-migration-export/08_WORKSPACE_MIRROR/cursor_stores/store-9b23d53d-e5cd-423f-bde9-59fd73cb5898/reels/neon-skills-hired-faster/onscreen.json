@@ -1,0 +1,14 @@
+{
+ "frame0": ["Skills that get you HIRED","100 APPLICATIONS,","0 REPLIES?","resume.pdf","Skills: HTML, CSS, JavaScript","Project link: localhost:3000","NO ONE CAN OPEN IT","Git + SQL + a live link","6 skills, in order"],
+ "frame0_broken_output": "resume card: Project link: localhost:3000 (red) + red tile NO ONE CAN OPEN IT under the big pain hook 100 APPLICATIONS, 0 REPLIES?; real result shown at 6s: curl http://localhost:3000 -> curl: (7) Failed to connect to localhost port 3000 ... Could not connect to server (curl 8.14.1)",
+ "payoff": {"t": 1.5, "text": "NO ONE CAN OPEN IT tile shakes red under Project link: localhost:3000; green Git + SQL + a live link visible from frame 0"},
+ "all": ["Skills that get you HIRED","100 APPLICATIONS,","0 REPLIES?","resume.pdf","Skills: HTML, CSS, JavaScript","Project link: localhost:3000","NO ONE CAN OPEN IT","Git + SQL + a live link","6 skills, in order","Git, SQL, cloud, debug, test, ship",
+ "Try IT yourself","recruiter's laptop","$ curl http://localhost:3000","curl: (7) Failed to connect","to localhost port 3000","Could not connect to server","YOUR laptop","app running","THEIR laptop","nothing on :3000","localhost = this machine","so: deploy it",
+ "A CHEF trial","RECIPE LIST","skills on paper","THE DISH","a working app","they taste, then decide","a live link = the dish","bring the plate",
+ "Skills 1 & 2","Git","clean commits","SQL","a JOIN from memory","next...","CHECKLIST: 2/6","small commits, clear messages",
+ "Skills 3 & 4","ONE CLOUD","AWS or Azure or GCP","DEBUGGING","find the exact line","CHECKLIST: 4/6","learn one cloud deeply first",
+ "Skills 5 & 6","TESTING","a test that catches it","SHIP IT","a live link","CHECKLIST: 6/6","the live link ties it together",
+ "The FIX","check your live link","$ curl -I https://example.com","HTTP/2 200","(swap in your deployed URL)","1 DEPLOY","2 CHECK","3 LINK FIRST","resume.pdf","Live demo: your-app link","top line, before skills",
+ "The LIST in 3","GIT + SQL","ONE CLOUD","DEBUG, TEST, SHIP","skills you can show, not list","one live project",
+ "My VERDICT","1 LIVE PROJECT","beats 100 more applications","inbox","100 sent, 0 replies","ship it, then apply","send this to a friend who is job hunting"]
+}

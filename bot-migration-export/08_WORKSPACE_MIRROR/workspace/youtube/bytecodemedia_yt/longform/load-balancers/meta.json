@@ -1,0 +1,72 @@
+{
+  "topic": "Load balancers (algorithms, health checks, L4 vs L7, sticky sessions, draining, HA pair)",
+  "slug": "load-balancers",
+  "title_file": "title.txt",
+  "playlist": "System Design & Backend, Explained",
+  "category": "Education",
+  "language": "English",
+  "made_for_kids": false,
+  "altered_content": "No",
+  "end_screen": {
+    "start_hint": "last ~20 s (CTA + interview recap, from about 3:35)",
+    "elements": [
+      {
+        "type": "video",
+        "id": "j757KujtgXM",
+        "title": "JWT vs Session: Why Logout Still Returns 200 OK",
+        "why": "sessions/stateless servers tie-in from the sticky-sessions chapter"
+      },
+      {
+        "type": "video",
+        "id": "sdnCkl7NwlM",
+        "title": "Database Indexing Explained (228 ms to 0.08 ms)",
+        "why": "same System Design & Backend playlist, best-performing backend long video"
+      },
+      {
+        "type": "subscribe"
+      }
+    ]
+  },
+  "related_shorts_suggestion": "After it is live, Shorts on tail latency / hedged requests or system-design topics can point their Related video here.",
+  "pipeline": {
+    "project": "/workspace/video_project/ai-yotube",
+    "script_json": "05_scripts/load-balancers-long.script.json",
+    "composition": "LoadBalancersLong",
+    "entry": "04_projects/remotion-studio/src/videos/load-balancers-long/entry.ts",
+    "voice": "edge-tts en-US-AndrewNeural +8%",
+    "palette": {
+      "bg": "#0C0816",
+      "bg2": "#171029",
+      "accent": "#4FC3FF",
+      "alt": "#C3F53C",
+      "amber": "#FFC23D",
+      "red": "#FF4D6A"
+    }
+  },
+  "video": {
+    "file": "load-balancers.mp4",
+    "sha256": "bee06798994f35302db4edc932f72b32bdcbcd6f6402be6f20c983e88b1495b3",
+    "duration_s": 234.7,
+    "duration": "3:54.7",
+    "frames": 7039,
+    "resolution": "1920x1080",
+    "fps": 30,
+    "loudness": "-14 LUFS integrated",
+    "codec": "H.264 yuv420p + AAC 48 kHz"
+  },
+  "thumbnail": "thumbnail.png (1280x720, text: WHICH SERVER?)",
+  "chapters": [
+    "0:00 One server, one outage",
+    "0:16 What a load balancer does",
+    "0:31 Round robin and weights",
+    "0:54 Least connections",
+    "1:17 Power of two choices",
+    "1:48 Health checks: passive vs active",
+    "2:14 Layer 4 vs Layer 7",
+    "2:41 Sticky sessions vs stateless servers",
+    "3:05 Draining servers on deploy",
+    "3:16 The balancer as a single point of failure",
+    "3:29 The interview answer"
+  ],
+  "status": "Built, NOT uploaded. Waiting for tech expert review/APPROVE for this sha."
+}

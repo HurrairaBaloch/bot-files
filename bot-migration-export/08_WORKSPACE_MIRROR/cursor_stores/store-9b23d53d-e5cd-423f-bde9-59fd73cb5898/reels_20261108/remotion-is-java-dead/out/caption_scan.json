@@ -1,0 +1,1340 @@
+{
+  "gate": "top_caption_single_line_4_7_no_overlap",
+  "method": "Actual Chromium DOM Range.getClientRects after Inter fonts loaded; all full-text spans measured, including currently unrevealed words; 3 time samples per caption; intersects measured card/titlebar/progress/pill DOM bboxes.",
+  "props_sha256": "60ea9d811753a5f63923c36f91a3903d2c1dcd446d681db6b64d64ce8ac33387",
+  "pass": true,
+  "revised_non_opening_pass": true,
+  "opening_title_rule": "Only the first hook title starting at frame 0 may have up to 2 lines. All later top captions must have exactly 1 line. All require 4–7 words, safe width and zero intersections.",
+  "captions": [
+    {
+      "index": 0,
+      "at": 0,
+      "text": "Java is not dead. Check evidence.",
+      "word_count": 6,
+      "line_count": 2,
+      "bbox": {
+        "x": 52,
+        "y": 287,
+        "w": 854.28125,
+        "h": 183.390625
+      },
+      "font": "900 80px / 86.4px Inter",
+      "intersections": [],
+      "samples": [
+        {
+          "caption": "Java is not dead. Check evidence.",
+          "index": 0,
+          "time": 0,
+          "words": 6,
+          "line_count": 2,
+          "line_tops": [
+            287,
+            373.390625
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 287,
+            "w": 854.28125,
+            "h": 183.390625
+          },
+          "obstacles": [
+            {
+              "name": "terminal-and-titlebar",
+              "x": 48,
+              "y": 506,
+              "w": 884,
+              "h": 875
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 80px / 86.4px Inter",
+          "available_width": 876
+        },
+        {
+          "caption": "Java is not dead. Check evidence.",
+          "index": 0,
+          "time": 1.6,
+          "words": 6,
+          "line_count": 2,
+          "line_tops": [
+            287,
+            373.390625
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 287,
+            "w": 854.28125,
+            "h": 183.390625
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1512,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "terminal-and-titlebar",
+              "x": 48,
+              "y": 506,
+              "w": 884,
+              "h": 875
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 80px / 86.4px Inter",
+          "available_width": 876
+        },
+        {
+          "caption": "Java is not dead. Check evidence.",
+          "index": 0,
+          "time": 3.0166666666666666,
+          "words": 6,
+          "line_count": 2,
+          "line_tops": [
+            287,
+            373.390625
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 287,
+            "w": 854.28125,
+            "h": 183.390625
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1512,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "terminal-and-titlebar",
+              "x": 48,
+              "y": 506,
+              "w": 884,
+              "h": 875
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 80px / 86.4px Inter",
+          "available_width": 876
+        }
+      ],
+      "width_in_safe": true,
+      "complete_phrase_reviewed": true,
+      "opening_hook": true,
+      "allowed_max_lines": 2,
+      "pass": true,
+      "preserved_opening": true
+    },
+    {
+      "index": 1,
+      "at": 3.06,
+      "text": "Java ranks #3 on TIOBE",
+      "word_count": 5,
+      "line_count": 1,
+      "bbox": {
+        "x": 52,
+        "y": 289,
+        "w": 677.5625,
+        "h": 77
+      },
+      "font": "900 64px / 69.12px Inter",
+      "intersections": [],
+      "samples": [
+        {
+          "caption": "Java ranks #3 on TIOBE",
+          "index": 1,
+          "time": 3.066666666666667,
+          "words": 5,
+          "line_count": 1,
+          "line_tops": [
+            289
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 289,
+            "w": 677.5625,
+            "h": 77
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1512,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "terminal-and-titlebar",
+              "x": 48,
+              "y": 506,
+              "w": 884,
+              "h": 875
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 64px / 69.12px Inter",
+          "available_width": 876
+        },
+        {
+          "caption": "Java ranks #3 on TIOBE",
+          "index": 1,
+          "time": 4.65,
+          "words": 5,
+          "line_count": 1,
+          "line_tops": [
+            289
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 289,
+            "w": 677.5625,
+            "h": 77
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1512,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "terminal-and-titlebar",
+              "x": 48,
+              "y": 506,
+              "w": 884,
+              "h": 875
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 64px / 69.12px Inter",
+          "available_width": 876
+        },
+        {
+          "caption": "Java ranks #3 on TIOBE",
+          "index": 1,
+          "time": 11.8,
+          "words": 5,
+          "line_count": 1,
+          "line_tops": [
+            289
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 289,
+            "w": 677.5625,
+            "h": 77
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1512,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "terminal-and-titlebar",
+              "x": 48,
+              "y": 506,
+              "w": 884,
+              "h": 875
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 64px / 69.12px Inter",
+          "available_width": 876
+        }
+      ],
+      "width_in_safe": true,
+      "complete_phrase_reviewed": true,
+      "opening_hook": false,
+      "allowed_max_lines": 1,
+      "pass": true,
+      "preserved_opening": false
+    },
+    {
+      "index": 2,
+      "at": 11.84,
+      "text": "Android still supports Java",
+      "word_count": 4,
+      "line_count": 1,
+      "bbox": {
+        "x": 52,
+        "y": 289,
+        "w": 781.65625,
+        "h": 77
+      },
+      "font": "900 64px / 69.12px Inter",
+      "intersections": [],
+      "samples": [
+        {
+          "caption": "Android still supports Java",
+          "index": 2,
+          "time": 11.85,
+          "words": 4,
+          "line_count": 1,
+          "line_tops": [
+            289
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 289,
+            "w": 781.65625,
+            "h": 77
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1512,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "terminal-and-titlebar",
+              "x": 48,
+              "y": 506,
+              "w": 884,
+              "h": 875
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 64px / 69.12px Inter",
+          "available_width": 876
+        },
+        {
+          "caption": "Android still supports Java",
+          "index": 2,
+          "time": 13.433333333333334,
+          "words": 4,
+          "line_count": 1,
+          "line_tops": [
+            289
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 289,
+            "w": 781.65625,
+            "h": 77
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1512,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "terminal-and-titlebar",
+              "x": 48,
+              "y": 506,
+              "w": 884,
+              "h": 875
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 64px / 69.12px Inter",
+          "available_width": 876
+        },
+        {
+          "caption": "Android still supports Java",
+          "index": 2,
+          "time": 19.766666666666666,
+          "words": 4,
+          "line_count": 1,
+          "line_tops": [
+            289
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 289,
+            "w": 781.65625,
+            "h": 77
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1512,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "terminal-and-titlebar",
+              "x": 48,
+              "y": 506,
+              "w": 884,
+              "h": 875
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 64px / 69.12px Inter",
+          "available_width": 876
+        }
+      ],
+      "width_in_safe": true,
+      "complete_phrase_reviewed": true,
+      "opening_hook": false,
+      "allowed_max_lines": 1,
+      "pass": true,
+      "preserved_opening": false
+    },
+    {
+      "index": 3,
+      "at": 19.82,
+      "text": "Spring builds Java backends",
+      "word_count": 4,
+      "line_count": 1,
+      "bbox": {
+        "x": 52,
+        "y": 289,
+        "w": 832.1875,
+        "h": 77
+      },
+      "font": "900 64px / 69.12px Inter",
+      "intersections": [],
+      "samples": [
+        {
+          "caption": "Spring builds Java backends",
+          "index": 3,
+          "time": 19.833333333333332,
+          "words": 4,
+          "line_count": 1,
+          "line_tops": [
+            289
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 289,
+            "w": 832.1875,
+            "h": 77
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1512,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "terminal-and-titlebar",
+              "x": 48,
+              "y": 506,
+              "w": 884,
+              "h": 875
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 64px / 69.12px Inter",
+          "available_width": 876
+        },
+        {
+          "caption": "Spring builds Java backends",
+          "index": 3,
+          "time": 21.416666666666668,
+          "words": 4,
+          "line_count": 1,
+          "line_tops": [
+            289
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 289,
+            "w": 832.1875,
+            "h": 77
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1512,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "terminal-and-titlebar",
+              "x": 48,
+              "y": 506,
+              "w": 884,
+              "h": 875
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 64px / 69.12px Inter",
+          "available_width": 876
+        },
+        {
+          "caption": "Spring builds Java backends",
+          "index": 3,
+          "time": 23.233333333333334,
+          "words": 4,
+          "line_count": 1,
+          "line_tops": [
+            289
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 289,
+            "w": 832.1875,
+            "h": 77
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1512,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "terminal-and-titlebar",
+              "x": 48,
+              "y": 506,
+              "w": 884,
+              "h": 875
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 64px / 69.12px Inter",
+          "available_width": 876
+        }
+      ],
+      "width_in_safe": true,
+      "complete_phrase_reviewed": true,
+      "opening_hook": false,
+      "allowed_max_lines": 1,
+      "pass": true,
+      "preserved_opening": false
+    },
+    {
+      "index": 4,
+      "at": 23.28,
+      "text": "Banks use Java and Spring",
+      "word_count": 5,
+      "line_count": 1,
+      "bbox": {
+        "x": 52,
+        "y": 289,
+        "w": 774.15625,
+        "h": 77
+      },
+      "font": "900 64px / 69.12px Inter",
+      "intersections": [],
+      "samples": [
+        {
+          "caption": "Banks use Java and Spring",
+          "index": 4,
+          "time": 23.283333333333335,
+          "words": 5,
+          "line_count": 1,
+          "line_tops": [
+            289
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 289,
+            "w": 774.15625,
+            "h": 77
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1512,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "terminal-and-titlebar",
+              "x": 48,
+              "y": 506,
+              "w": 884,
+              "h": 875
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 64px / 69.12px Inter",
+          "available_width": 876
+        },
+        {
+          "caption": "Banks use Java and Spring",
+          "index": 4,
+          "time": 24.866666666666667,
+          "words": 5,
+          "line_count": 1,
+          "line_tops": [
+            289
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 289,
+            "w": 774.15625,
+            "h": 77
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1512,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "terminal-and-titlebar",
+              "x": 48,
+              "y": 506,
+              "w": 884,
+              "h": 875
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 64px / 69.12px Inter",
+          "available_width": 876
+        },
+        {
+          "caption": "Banks use Java and Spring",
+          "index": 4,
+          "time": 28.25,
+          "words": 5,
+          "line_count": 1,
+          "line_tops": [
+            289
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 289,
+            "w": 774.15625,
+            "h": 77
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1512,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "terminal-and-titlebar",
+              "x": 48,
+              "y": 506,
+              "w": 884,
+              "h": 875
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 64px / 69.12px Inter",
+          "available_width": 876
+        }
+      ],
+      "width_in_safe": true,
+      "complete_phrase_reviewed": true,
+      "opening_hook": false,
+      "allowed_max_lines": 1,
+      "pass": true,
+      "preserved_opening": false
+    },
+    {
+      "index": 5,
+      "at": 28.3,
+      "text": "Minecraft Java Edition still exists",
+      "word_count": 5,
+      "line_count": 1,
+      "bbox": {
+        "x": 52,
+        "y": 289,
+        "w": 828.65625,
+        "h": 68
+      },
+      "font": "900 56px / 60.48px Inter",
+      "intersections": [],
+      "samples": [
+        {
+          "caption": "Minecraft Java Edition still exists",
+          "index": 5,
+          "time": 28.3,
+          "words": 5,
+          "line_count": 1,
+          "line_tops": [
+            289
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 289,
+            "w": 828.65625,
+            "h": 68
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1512,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "terminal-and-titlebar",
+              "x": 48,
+              "y": 506,
+              "w": 884,
+              "h": 875
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 56px / 60.48px Inter",
+          "available_width": 876
+        },
+        {
+          "caption": "Minecraft Java Edition still exists",
+          "index": 5,
+          "time": 29.9,
+          "words": 5,
+          "line_count": 1,
+          "line_tops": [
+            289
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 289,
+            "w": 828.65625,
+            "h": 68
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1512,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "terminal-and-titlebar",
+              "x": 48,
+              "y": 506,
+              "w": 884,
+              "h": 875
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 56px / 60.48px Inter",
+          "available_width": 876
+        },
+        {
+          "caption": "Minecraft Java Edition still exists",
+          "index": 5,
+          "time": 36.3,
+          "words": 5,
+          "line_count": 1,
+          "line_tops": [
+            289
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 289,
+            "w": 828.65625,
+            "h": 68
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1512,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "terminal-and-titlebar",
+              "x": 48,
+              "y": 506,
+              "w": 884,
+              "h": 875
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 56px / 60.48px Inter",
+          "available_width": 876
+        }
+      ],
+      "width_in_safe": true,
+      "complete_phrase_reviewed": true,
+      "opening_hook": false,
+      "allowed_max_lines": 1,
+      "pass": true,
+      "preserved_opening": false
+    },
+    {
+      "index": 6,
+      "at": 36.35,
+      "text": "Older is not obsolete",
+      "word_count": 4,
+      "line_count": 1,
+      "bbox": {
+        "x": 52,
+        "y": 289,
+        "w": 594.0625,
+        "h": 77
+      },
+      "font": "900 64px / 69.12px Inter",
+      "intersections": [],
+      "samples": [
+        {
+          "caption": "Older is not obsolete",
+          "index": 6,
+          "time": 36.35,
+          "words": 4,
+          "line_count": 1,
+          "line_tops": [
+            289
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 289,
+            "w": 594.0625,
+            "h": 77
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1512,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "terminal-and-titlebar",
+              "x": 48,
+              "y": 506,
+              "w": 884,
+              "h": 875
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 64px / 69.12px Inter",
+          "available_width": 876
+        },
+        {
+          "caption": "Older is not obsolete",
+          "index": 6,
+          "time": 37.95,
+          "words": 4,
+          "line_count": 1,
+          "line_tops": [
+            289
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 289,
+            "w": 594.0625,
+            "h": 77
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1512,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "terminal-and-titlebar",
+              "x": 48,
+              "y": 506,
+              "w": 884,
+              "h": 875
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 64px / 69.12px Inter",
+          "available_width": 876
+        },
+        {
+          "caption": "Older is not obsolete",
+          "index": 6,
+          "time": 45.56666666666667,
+          "words": 4,
+          "line_count": 1,
+          "line_tops": [
+            289
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 289,
+            "w": 594.0625,
+            "h": 77
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1512,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "terminal-and-titlebar",
+              "x": 48,
+              "y": 506,
+              "w": 884,
+              "h": 875
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 64px / 69.12px Inter",
+          "available_width": 876
+        }
+      ],
+      "width_in_safe": true,
+      "complete_phrase_reviewed": true,
+      "opening_hook": false,
+      "allowed_max_lines": 1,
+      "pass": true,
+      "preserved_opening": false
+    },
+    {
+      "index": 7,
+      "at": 45.62,
+      "text": "Do not choose from memes",
+      "word_count": 5,
+      "line_count": 1,
+      "bbox": {
+        "x": 52,
+        "y": 289,
+        "w": 796.375,
+        "h": 77
+      },
+      "font": "900 64px / 69.12px Inter",
+      "intersections": [],
+      "samples": [
+        {
+          "caption": "Do not choose from memes",
+          "index": 7,
+          "time": 45.63333333333333,
+          "words": 5,
+          "line_count": 1,
+          "line_tops": [
+            289
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 289,
+            "w": 796.375,
+            "h": 77
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1512,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "terminal-and-titlebar",
+              "x": 48,
+              "y": 506,
+              "w": 884,
+              "h": 875
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 64px / 69.12px Inter",
+          "available_width": 876
+        },
+        {
+          "caption": "Do not choose from memes",
+          "index": 7,
+          "time": 47.21666666666667,
+          "words": 5,
+          "line_count": 1,
+          "line_tops": [
+            289
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 289,
+            "w": 796.375,
+            "h": 77
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1512,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "terminal-and-titlebar",
+              "x": 48,
+              "y": 506,
+              "w": 884,
+              "h": 875
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 64px / 69.12px Inter",
+          "available_width": 876
+        },
+        {
+          "caption": "Do not choose from memes",
+          "index": 7,
+          "time": 49.5,
+          "words": 5,
+          "line_count": 1,
+          "line_tops": [
+            289
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 289,
+            "w": 796.375,
+            "h": 77
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1512,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "terminal-and-titlebar",
+              "x": 48,
+              "y": 506,
+              "w": 884,
+              "h": 875
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 64px / 69.12px Inter",
+          "available_width": 876
+        }
+      ],
+      "width_in_safe": true,
+      "complete_phrase_reviewed": true,
+      "opening_hook": false,
+      "allowed_max_lines": 1,
+      "pass": true,
+      "preserved_opening": false
+    },
+    {
+      "index": 8,
+      "at": 49.54,
+      "text": "Java is not dead",
+      "word_count": 4,
+      "line_count": 1,
+      "bbox": {
+        "x": 52,
+        "y": 289,
+        "w": 464.65625,
+        "h": 77
+      },
+      "font": "900 64px / 69.12px Inter",
+      "intersections": [],
+      "samples": [
+        {
+          "caption": "Java is not dead",
+          "index": 8,
+          "time": 49.55,
+          "words": 4,
+          "line_count": 1,
+          "line_tops": [
+            289
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 289,
+            "w": 464.65625,
+            "h": 77
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1512,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "terminal-and-titlebar",
+              "x": 48,
+              "y": 506,
+              "w": 884,
+              "h": 875
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 64px / 69.12px Inter",
+          "available_width": 876
+        },
+        {
+          "caption": "Java is not dead",
+          "index": 8,
+          "time": 51.13333333333333,
+          "words": 4,
+          "line_count": 1,
+          "line_tops": [
+            289
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 289,
+            "w": 464.65625,
+            "h": 77
+          },
+          "obstacles": [
+            {
+              "name": "spoken-caption-pills",
+              "x": 50,
+              "y": 1512,
+              "w": 880,
+              "h": 73
+            },
+            {
+              "name": "terminal-and-titlebar",
+              "x": 48,
+              "y": 506,
+              "w": 884,
+              "h": 875
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 64px / 69.12px Inter",
+          "available_width": 876
+        },
+        {
+          "caption": "Java is not dead",
+          "index": 8,
+          "time": 53.1,
+          "words": 4,
+          "line_count": 1,
+          "line_tops": [
+            289
+          ],
+          "bbox": {
+            "x": 52,
+            "y": 289,
+            "w": 464.65625,
+            "h": 77
+          },
+          "obstacles": [
+            {
+              "name": "terminal-and-titlebar",
+              "x": 48,
+              "y": 506,
+              "w": 884,
+              "h": 875
+            },
+            {
+              "name": "progress-rail",
+              "x": 54,
+              "y": 1413,
+              "w": 872,
+              "h": 8
+            }
+          ],
+          "intersections": [],
+          "font": "900 64px / 69.12px Inter",
+          "available_width": 876
+        }
+      ],
+      "width_in_safe": true,
+      "complete_phrase_reviewed": true,
+      "opening_hook": false,
+      "allowed_max_lines": 1,
+      "pass": true,
+      "preserved_opening": false
+    }
+  ]
+}

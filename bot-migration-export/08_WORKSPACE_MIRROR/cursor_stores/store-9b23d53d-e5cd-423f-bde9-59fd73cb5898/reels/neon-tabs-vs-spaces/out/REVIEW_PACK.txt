@@ -1,0 +1,42 @@
+REVIEW PACK - 2026-10-26 fb_10:30 (facebook only) - prebuilt, pending tech expert review, NOT published
+slot: fb_10:30 (2026-10-26 10:30 PKT)
+topic: Tabs vs spaces: one tab crashes Python (TabError)
+type: X vs Y comparison (beginner, broad)
+mp4: /workspace/instagram/reels/neon-tabs-vs-spaces/out/reel.mp4
+sha256: fafac8a67b9ec59b6a4095eabdae55dd20cab81edec38703631ca522c29d151f
+duration: 49.47s (1080x1920 30fps)
+gates (out/gates.json):
+  duration_35_55: PASS  49.5s
+  first_frame_check: PASS  tech=['Python'] broken_output='terminal: python3 total.py -> File "total.py", line 3 / TabError: inconsistent use of tabs and spaces in indentation (red), tile PYTHON CRASHED' lit=18.9% (manifest+pixels; no OCR on box)
+  tech_spelling: PASS  clean
+  empty_frame_check: PASS  samples=99 min_lit=5.35% empty_at=[]
+  early_payoff_6s: PASS  payoff 'PYTHON CRASHED tile shakes red under the real TabError; TAB vs 4 SPACES tiles visible from frame 0' at 1.5s
+  spoken_hook_problem_first: PASS  first spoken sentence='One tab crashed this Python script.' words=6 title_only=False (title goes on the tile; speak the broken result first, <=10 words)
+  viral_ok: PASS  viral_checks.check_caption: clean (5 pool hashtags, 1 CTA, caps/hype ok)
+  qa_pass: PASS  -14.7 LUFS, TP -1.5 dBFS, freezes>=2s=0, black>=0.5s=0
+cover: /workspace/instagram/reels/neon-tabs-vs-spaces/out/cover.png
+review sheet: /workspace/instagram/reels/neon-tabs-vs-spaces/evidence/review_sheet.png
+evidence: /workspace/instagram/reels/neon-tabs-vs-spaces/evidence/EVIDENCE_PACK.json
+YouTube deep dive: https://youtu.be/EqL0rSYmgjo ("Claude Code vs Cursor: Which AI Coding Tool Wins?", oEmbed author ByteCode Media; closest match, no exact-topic long video exists)
+caption (out/caption_seo.txt = out/caption_fb.txt):
+-----
+Tabs or spaces: which one do you indent with?
+
+One tab on line 3 crashed this Python script: TabError: inconsistent use of tabs and spaces in indentation. A tab and 4 spaces look identical on screen, but Python sees different characters, and Python 3 refuses to mix them in one block.
+
+What the official style guides say:
+Python (PEP 8): 4 spaces per indentation level.
+Go (gofmt): tabs for indentation.
+
+The fix: in your editor run "Convert Indentation to Spaces", then run it again. It prints 6.
+
+Never mix them. Python: spaces. Go: tabs.
+
+Send this to a friend who still mixes tabs and spaces.
+
+Type 1 for tabs or 2 for spaces: comment below 👇
+
+#coding #programming #developer #softwareengineer #tech
+
+Full deep dive on YouTube: https://youtu.be/EqL0rSYmgjo
+-----

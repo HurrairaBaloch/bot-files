@@ -1,0 +1,87 @@
+{
+ "title": "UUID vs Auto-Increment: The Database ID Choice That Leaks Your Data",
+ "tags": [
+  "uuid vs auto increment",
+  "uuid v7",
+  "uuid vs guid",
+  "uuid vs int",
+  "auto increment id",
+  "database primary key",
+  "uuid v4 vs v7",
+  "ulid",
+  "cuid2",
+  "rfc 9562",
+  "postgres uuid",
+  "b-tree index",
+  "database design",
+  "system design",
+  "backend development"
+ ],
+ "chapters": [
+  [
+   0,
+   "Why 1, 2, 3 is the wrong default"
+  ],
+  [
+   23,
+   "Auto-increment ids leak your order count"
+  ],
+  [
+   55,
+   "Merges and shards: duplicate keys"
+  ],
+  [
+   78,
+   "UUID vs GUID: the same thing"
+  ],
+  [
+   102,
+   "UUID vs INT: UUID v4, random ids"
+  ],
+  [
+   124,
+   "Why random UUIDs split B-tree pages"
+  ],
+  [
+   155,
+   "UUID v4 vs v7: time-ordered ids"
+  ],
+  [
+   189,
+   "v7 trade-off: it reveals creation time"
+  ],
+  [
+   215,
+   "Storage: bigint vs uuid vs text"
+  ],
+  [
+   238,
+   "ULID and CUID2"
+  ],
+  [
+   262,
+   "Recap: which id to pick"
+  ]
+ ],
+ "slot": "2026-11-05T18:00+05:00",
+ "playlist": "System Design & Backend, Explained",
+ "made_for_kids": false,
+ "altered": false,
+ "end_screen": [
+  "jYN2qNkGYO0",
+  "58znTaYTDqE",
+  "subscribe"
+ ],
+ "related_shorts": [
+  "GNQDs-Rw0Xw",
+  "RztyIESxQ-c",
+  "byYhKrsHvPE"
+ ],
+ "sha256": "288e640a973a0a4c08c47b3a6f4c32588cca76f973be63f97d6e7a5f317c62ce",
+ "duration": 310.95,
+ "revision": 2,
+ "prev_sha": "3542fabf88a33f897cd4274f60d2ae40cc4b345cbeae2c9ed81134f37c9e2fae",
+ "video_id": "TFPWzC7DbWU",
+ "status": "scheduled",
+ "scheduled": "2026-11-05 18:00 PKT"
+}

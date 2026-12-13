@@ -1,0 +1,6 @@
+With SSH public-key login, no password goes to the server. Watch what actually happens.
+You type ssh ada at prod. Your laptop prepares session data.
+Your laptop signs session data, including the session identifier, with the private key. That key never leaves the machine.
+Only the signature crosses the network. The server checks authorized_keys and opens a shell.
+Password auth would still send the password through the tunnel. Public-key auth never does.
+Private key stays home. Keys or passwords for prod? Comment below.

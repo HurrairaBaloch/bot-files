@@ -1,0 +1,13 @@
+{
+  "video": "/workspace/stick-channel/long01/final/mindstick_long01_the_match_was_in_his_hand_v2.mp4",
+  "sha256": "2a47c30e740d998981b70ecbf4a7af27c60ef825269c4270b55966be7365e7a8",
+  "title": "The Match Was in His Hand the Whole Time",
+  "format": "long-form 16:9, 3:04",
+  "score": 86,
+  "decision": "approve",
+  "reviewer": "tech expert",
+  "reviewed_at": "2026-12-05T12:58:00+05:00",
+  "posting": "Only after Waqas's go-ahead in stick Channel's chat. Never change title or thumbnail after posting.",
+  "qc": "/workspace/qc_mindstick_long01/",
+  "notes": "v2 fixes verified on frames: cold-open match strike with HE HAD THE MATCH THE WHOLE TIME by ~1.5s, hands-at-fire replaced, Eli consistent, sitting stretch replaced with inserts, subtitles clean. Tech: sha match, 1920x1080 30fps, 183.97s, -14.0 LUFS, -2.2 dBTP, no freeze (n=0.003 d=2). Voice is Edge AndrewNeural (ElevenLabs not connected). Future: use ElevenLabs once connected; keep one character reference sheet per story; mild nits (steaming mug in cold room, mirrored neighbour cabin)."
+}

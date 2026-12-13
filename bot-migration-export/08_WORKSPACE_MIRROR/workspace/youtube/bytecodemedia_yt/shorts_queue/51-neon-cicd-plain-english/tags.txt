@@ -1,0 +1,1 @@
+ci/cd, ci cd explained, what is ci cd, ci cd pipeline, continuous integration, continuous delivery, continuous deployment, github actions, github actions tutorial, devops, devops for beginners, automated testing, software testing, git push, software engineer

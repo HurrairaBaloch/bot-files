@@ -1,0 +1,9 @@
+[
+ {"id":"hook","text":"Your SQL query takes five seconds. Why?"},
+ {"id":"scan","text":"Without help, the database reads every single row, one by one."},
+ {"id":"tree","text":"An index is a tree. Start at the root, pick a branch, and you reach your row in a few hops."},
+ {"id":"code","text":"One line fixes it. Create an index on the column you search."},
+ {"id":"cache","text":"Then add a cache. The first request misses and goes to the database. The next one hits the cache and comes straight back."},
+ {"id":"speed","text":"That turns five seconds into about two milliseconds."},
+ {"id":"verdict","text":"So remember. Index what you search, and cache what you read often."}
+]

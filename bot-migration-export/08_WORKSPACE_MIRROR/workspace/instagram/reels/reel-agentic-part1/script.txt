@@ -1,0 +1,7 @@
+An AI agent is NOT just ChatGPT with a fancy name.
+In under a minute: what an AI agent actually is — and how it works.
+An agent is an LLM, plus tools, plus a goal it works toward in a loop.
+Here's how: it perceives the goal, plans the next step, then acts by calling a tool.
+The tool result comes back. The model decides again. Loop until the goal is done.
+Remember: a chatbot answers once. An agent keeps using tools until the job is finished.
+Follow Bytecodemedia for Agentic Part 2.

@@ -1,0 +1,56 @@
+{
+  "id": "qr-code",
+  "title": "How QR Codes Work",
+  "category": "HOW IT WORKS",
+  "short": "QR CODES",
+  "theme": "mint",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "gap_s": 0.25,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Tear up to *30%* off a *QR code*. It still *scans*.",
+      "speak": "Tear up to 30 percent off a QR code. It still scans."
+    },
+    {
+      "id": "problem",
+      "text": "A QR code has no letters. Just *dark* and *light* squares. Yet your phone reads a full *link* from it in a second."
+    },
+    {
+      "id": "question",
+      "text": "So how do squares hold a link? And how does it *survive* damage? Let's build one."
+    },
+    {
+      "id": "bits",
+      "text": "Step one. Your link becomes *ones* and *zeros*. A *dark* square is a one. A *light* square is a zero."
+    },
+    {
+      "id": "finder",
+      "text": "Step two. Three big squares go in the *corners*. They're called *finder patterns*. They show your camera where the code is, and which way is up."
+    },
+    {
+      "id": "backup",
+      "text": "Step three. The code adds *backup data*, called *error correction*. It's clever math, named *Reed-Solomon*, that can rebuild lost pieces.",
+      "speak": "Step three. The code adds backup data, called error correction. It's clever math, named Reed Solomon, that can rebuild lost pieces."
+    },
+    {
+      "id": "twist",
+      "text": "But wait. How much can it lose? There are four levels. *L* saves 7%. *M*, 15%. *Q*, 25%. And *H*, up to *30%*. That's how some codes fit a *logo* in the middle.",
+      "speak": "But wait. How much can it lose? There are four levels. L saves 7 percent. M, 15 percent. Q, 25 percent. And H, up to 30 percent. That's how some codes fit a logo in the middle."
+    },
+    {
+      "id": "scan",
+      "text": "Step four. Your phone finds the three *corners* first, so never cover those. Then it reads every square, *fixes* the broken ones, and opens your *link*."
+    },
+    {
+      "id": "recap",
+      "text": "So, turn the link into *bits*, add *finder squares*, add *backup data*, then *scan and fix*. Four steps, one QR code."
+    },
+    {
+      "id": "cta",
+      "text": "Could you explain *QR codes* in an interview? *Comment* below, and *follow* for more."
+    }
+  ]
+}

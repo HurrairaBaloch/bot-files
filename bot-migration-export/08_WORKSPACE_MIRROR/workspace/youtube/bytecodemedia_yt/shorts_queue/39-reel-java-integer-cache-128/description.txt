@@ -1,0 +1,14 @@
+Java interview question #21: why does 127 == 127 print true but 128 == 128 print false?
+Integer is an object, so == asks "same object?", not "same value?". Java's Integer cache (Integer.valueOf) reuses objects from -128 to 127, so two 127s point to the same object. 128 is outside the default cache, so autoboxing makes two new objects and == returns false. Fix: compare values with .equals().
+Code from the video (Java 17): Integer c = 128, d = 128; c == d prints false, c.equals(d) prints true.
+
+Full video: JWT vs Session, why logout still returns 200 OK: https://youtu.be/j757KujtgXM
+
+Follow ByteCode Media:
+Instagram: https://www.instagram.com/bytecodemedia/
+Facebook: https://www.facebook.com/profile.php?id=61594163806336
+Subscribe: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+
+#shorts #coding #programming #developer #softwareengineer #tech
+
+One word in the comments: EQUALS or ==?

@@ -1,0 +1,30 @@
+Database indexing explained with a real benchmark: the same PostgreSQL query on 10 million rows went from 228 ms (Seq Scan) to 0.08 ms (Index Scan) after one CREATE INDEX line.
+
+You'll learn what a database index is (the book index analogy), how a B-tree finds one row, how to spot a missing index with EXPLAIN ANALYZE, when indexes hurt (slower writes, disk space, low-selectivity columns), why composite index column order matters, and the interview answer.
+
+Real numbers from my run (PostgreSQL 17, 10M rows, warm cache): 227.9 ms before, 0.077 ms after. The index took 4.2 s to build and uses 387 MB.
+
+Chapters
+0:00 228 ms vs 0.08 ms: the real test
+0:26 Why no index means a full scan
+0:38 A database index is a book index
+0:53 How a B-tree finds one row
+1:05 Why it's so fast
+1:21 The one-line fix: CREATE INDEX
+1:32 How to spot a missing index (EXPLAIN ANALYZE)
+1:46 Primary keys are indexed for you
+1:59 When indexes hurt
+2:18 Composite index column order
+2:40 The interview answer
+2:57 Recap + your turn
+
+Watch next:
+What happens when you type a URL: https://www.youtube.com/watch?v=EQ4_VQ7Ktyc
+5 Bugs AI Coding Agents Ship: https://www.youtube.com/watch?v=NS1a8GLcyao
+
+Subscribe for more: https://www.youtube.com/@bytecodemedia?sub_confirmation=1
+Follow ByteCode Media: Instagram https://www.instagram.com/bytecodemedia/ | Facebook https://www.facebook.com/profile.php?id=61594163806336
+
+Which query in your app is doing a full scan right now? Comment it below.
+
+#coding #programming #developer #softwareengineer #tech

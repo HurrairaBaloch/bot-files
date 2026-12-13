@@ -1,0 +1,9 @@
+Claims and sources (checked 2026-11-23 PKT; all URLs returned HTTP 200):
+- 429 Too Many Requests; response MAY include Retry-After: RFC 6585 sec 4 https://www.rfc-editor.org/rfc/rfc6585#section-4
+- Retry-After value is seconds (delay-seconds) or an HTTP-date; video uses the seconds form: RFC 9110 sec 10.2.3 https://www.rfc-editor.org/rfc/rfc9110#field.retry-after
+- Stripe uses the token bucket algorithm for its rate limiters: https://stripe.com/blog/rate-limiters ("token bucket algorithm")
+- Amazon API Gateway throttles using the token bucket algorithm: https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-request-throttling.html
+- NGINX limit_req: "The limitation is done using the 'leaky bucket' method": https://nginx.org/en/docs/http/ngx_http_limit_req_module.html
+- Redis INCR is atomic; docs show a rate limiter pattern: https://redis.io/docs/latest/commands/incr/
+- Fixed window edge burst (2x), sliding window counter weighting (80*0.75+30=90), 3 servers x 100 = 300: arithmetic shown on screen.
+- 203.0.113.7 is a documentation-only IP (RFC 5737 TEST-NET-3).

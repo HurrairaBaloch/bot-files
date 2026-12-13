@@ -1,0 +1,14 @@
+{
+  "status": "APPROVED_READY",
+  "sha256": "37b287874d0fd4349ad0bde852069646bf62325dee4dcb1bc510c2c4548b08b2",
+  "format": "quiz",
+  "publish_allowed": true,
+  "all_hard_gates_pass": true,
+  "caption_scan_pass": true,
+  "revised_non_opening_captions_pass": true,
+  "approved": true,
+  "score": 86,
+  "approval_sha_verified": true,
+  "published": false,
+  "opening_title_exception": "Frame-0 opening hook only; up to two lines. All later captions one line."
+}

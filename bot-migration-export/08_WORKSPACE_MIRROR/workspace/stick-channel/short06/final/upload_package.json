@@ -1,0 +1,45 @@
+{
+  "channel": "MindStick Animated (@mindstickanimated) only",
+  "channel_id": "UCOMMY4iwu4Mteb-V9QttaJA",
+  "scheduled_for": null,
+  "video": "/workspace/stick-channel/short06/final/mindstick_short06_youre_not_broken.mp4",
+  "sha256": "7bbc280a60e368cc0948c2a42adbefe3e026fb699c9e81873f0e21cbcb1e598b",
+  "title": "You're Not Broken, Mend It in Gold #shorts",
+  "description": "You're not broken. A stick figure finds a clay pot cracked five times. Everyone says throw it out. Instead they mend it in gold, one seam at a time: FAILED. QUIT. LOST. DOUBTED. AGAIN. Each crack becomes the brightest part of the pot.\nDon't hide the cracks. Broken things can shine. Mend it in gold.\n\n#shorts #motivation #mindset #kintsugi #nevergiveup",
+  "tags": [
+    "you're not broken",
+    "mend it in gold",
+    "the cracks are the gold",
+    "kintsugi",
+    "kintsugi motivation",
+    "broken things can shine",
+    "don't hide the cracks",
+    "stronger where it broke",
+    "healing",
+    "resilience",
+    "motivation",
+    "mindset",
+    "self improvement",
+    "stickman animation",
+    "stick figure animation",
+    "stick figure story",
+    "motivational shorts",
+    "animated motivation",
+    "never give up",
+    "MindStick Animated"
+  ],
+  "settings": {
+    "visibility": "Public",
+    "made_for_kids": false,
+    "category": "Education",
+    "license": "Standard YouTube License",
+    "language": "English"
+  },
+  "pinned_comment": "You're not broken. The cracks are where the gold goes. Mend it in gold.",
+  "thumbnails": [
+    "final/thumb_1080x1920.jpg",
+    "final/thumb_1280x720.jpg"
+  ],
+  "thumbnail_note": "FINAL. Posted titles and thumbnails are never changed (standing rule, Waqas 2026-12-02), so get these right before upload. Custom thumbnail needs phone verification (not enabled); if still not enabled at upload, skip it and keep the default. Wording matches the on-screen hook (YOU'RE NOT BROKEN. / THE CRACKS ARE THE GOLD.).",
+  "notes": "Candidate render. Fresh numpy/scipy score in scripts/build_short06_audio.py (F minor to relative Db major, 76 BPM, clay / singing-bowl / reed palette, not a reuse of #01–#05). Do not upload until Waqas confirms after tech expert QC/APPROVE of this exact sha256. No APPROVE.json or WAQAS_GO.json has been written."
+}

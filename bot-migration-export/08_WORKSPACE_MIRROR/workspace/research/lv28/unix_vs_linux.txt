@@ -1,0 +1,20 @@
+1740597|839|Gary Explains|Unix vs Linux|jowCUo_UGts
+17626|171|DevOps Mind|Linux vs Unix Explained in Simple Terms|IpWKhq2r3uI
+335812|915|The Linux Experiment|How Linux killed Unix: the UNIX Wars|NF9cus43RMY
+39469|1139|YouTux Channel|Unix Was Right. We Made Linux Too Complicated|wmmsdT93ils
+192665|845|Bit Byte Talks|Unix vs Linux difference explained for Beginners|4swfc0dD-0Y
+170350|294|Cloud X Berry|UNIX vs LINUX Explained: The Most Confused Topic Finally Makes Sense|LAQywjdmM6U
+108488|392|TeXplaiNIT|What is Unix and why does it matter? Operating System OS Explained, History, Unix vs Linux, etc.|UVyKkcPoRb8
+119987|2555|Asianometry|The Lintel Conquest of UNIX|ksx5g5WvAIw
+24138|123|Windows Developer|Why wasn't Windows built on top of Unix? | One Dev Question with Larry Osterman|hI36xNbpBoU
+57023|762|Intellipaat|Unix vs Linux | Difference Between Linux and Unix | Intellipaat|h_T0b77so4g
+311|308|VS Tech|Linux vs Unix — What’s the REAL Difference? | Full Detailed Explanation|Xl1b2JBGmHc
+9333|738|Bits & Bytes Unpacked|Unix vs Linux — what's the actual difference?|357SKJ8UH4w
+1850912|503|Fireship|Why so many distros? The Weird History of Linux|ShcR4Zfc6Dw
+70073|376|Мир ИТ с Антоном Павленко|Unix vs. Linux. What's the difference between UNIX and Unix-like systems? A little secret about M...|t9pDJ7EFQxg
+34628|1034|Brodie Robertson|Why Linux Is Unix-Like But Not Unix|X2U6zDRr3CM
+201777|634|edureka!|Unix vs Linux | Difference Between Unix & Linux | Linux Admin Certification Training | Edureka|7L5JMj82vYU
+861924|208|Fireship|FreeBSD in 100 Seconds|NKHzcXwTdB4
+1633604|162|Fireship|Linux in 100 Seconds|rrB13utjYV4
+771780|1011|Asianometry|The Rise of Unix. The Seeds of its Fall.|HADp3emVABg
+3535642|743|Fireship|100+ Linux Things you Need to Know|LKCVKw9CzFo

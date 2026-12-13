@@ -1,0 +1,1 @@
+Do you still log in to any server with a password, or is it keys everywhere now? And be honest: have you ever typed yes to a new host fingerprint without checking it?

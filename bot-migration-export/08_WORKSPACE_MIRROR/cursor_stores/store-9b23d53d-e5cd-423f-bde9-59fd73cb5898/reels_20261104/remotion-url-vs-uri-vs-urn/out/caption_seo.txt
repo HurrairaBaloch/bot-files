@@ -1,0 +1,16 @@
+URL or URI? Every URL is a URI, but not every URI is a URL 🔗
+
+Per RFC 3986:
+• URI = any string that identifies a resource (the whole family)
+• URL = a URI that says where to find it (https://…)
+• URN = a URI that only names it (urn:isbn:0451450523), never where to fetch it
+• A URI can be a locator, a name, or both
+
+Modern web specs (WHATWG) just say "URL" for web addresses. So in docs, "URL" is fine for anything you can fetch.
+
+📤 Send this to the friend who corrects everyone's "URI".
+💬 One word: URL or URI?
+
+#webdevelopment #programming #coding #developer #webdev
+
+Full deep dive on YouTube: https://youtu.be/EQ4_VQ7Ktyc

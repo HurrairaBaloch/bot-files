@@ -1,0 +1,6 @@
+5 scored hook variants (score /100: problem-first, concrete output at 0s, <=10 words, curiosity, beginner-relatable for FB)
+1. [specific problem callout] "You installed Git, but git push fails." + frame0 terminal `$ git push` -> `fatal: No configured push destination.` — 89  <- PICKED (7 words)
+2. [curiosity gap] "Git and GitHub are not the same thing." — 80 (no broken output in speech)
+3. [negative contrast] "GitHub is not Git, and your push proves it." — 74
+4. [stakes] "Your code never left your laptop." — 72 (vaguer)
+5. [outcome preview] "Push your first project to GitHub in two commands." — 58 (tutorial framing)

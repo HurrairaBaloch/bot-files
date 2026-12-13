@@ -1,0 +1,50 @@
+{
+  "id": "merkle-tree",
+  "title": "How a Merkle Tree Works",
+  "category": "DISTRIBUTED SYSTEMS",
+  "short": "MERKLE TREE",
+  "theme": "mint",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "gap_s": 0.25,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "*Merkle trees* check a million files with *one* hash.",
+      "speak": "Merkel trees check a million files with one hash."
+    },
+    {
+      "id": "build",
+      "text": "Hash every *block* of data. Then hash each *pair* of hashes together, again and again, until one hash is left: the *root*."
+    },
+    {
+      "id": "change",
+      "text": "Change a single *byte* in one block. Its hash changes, and so does every hash *above* it, right up to the *root*."
+    },
+    {
+      "id": "compare",
+      "text": "So two servers just compare *roots*. Same root? Every block *matches*. Done in one check."
+    },
+    {
+      "id": "find",
+      "text": "Different root? Walk *down* only the branches that *disagree*. A million blocks is just *twenty* levels deep."
+    },
+    {
+      "id": "twist",
+      "text": "But here's the *twist*. To prove one item is *inside* the tree, you don't need the other million. Just *twenty* hashes on its path."
+    },
+    {
+      "id": "real",
+      "text": "*Git* names every file and folder by a hash. *Bitcoin* puts a *Merkle root* in every block. *Cassandra* uses Merkle trees to *repair* replicas.",
+      "speak": "Git names every file and folder by a hash. Bitcoin puts a Merkel root in every block. Cassandra uses Merkel trees to repair replicas."
+    },
+    {
+      "id": "recap",
+      "text": "*Hash* the blocks. *Pair* them up. Compare the *roots*. Walk down the *mismatch*."
+    },
+    {
+      "id": "cta",
+      "text": "Where would you use one? *Comment* below, and *follow* for more."
+    }
+  ]
+}

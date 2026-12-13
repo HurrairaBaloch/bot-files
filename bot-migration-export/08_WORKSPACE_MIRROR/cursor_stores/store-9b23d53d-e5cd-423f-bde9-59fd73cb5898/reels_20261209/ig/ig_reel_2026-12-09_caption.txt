@@ -1,0 +1,7 @@
+Interviewer asked: how does your 2FA app make a new code every 30 seconds with no internet?
+
+Four steps: a shared secret from the QR code, a clock cut into 30-second windows, a hash that mixes both into 6 digits, and a grace window for clock drift. Save this for your next interview.
+
+Edge case: someone steals a code you just used. Can they log in with it? Comment your answer.
+
+#bytecodemedia #2fa #totp #cybersecurity #interviewprep #codinginterview #systemdesign #programming #softwareengineer #learntocode

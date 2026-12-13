@@ -1,0 +1,410 @@
+{
+  "title": "Connection pool exhaustion: too many connections after scaling up",
+  "topic": "DB connection pool exhaustion after scaling app instances",
+  "style": "infographic",
+  "platform": "facebook",
+  "slot": "2026-10-11 fb_14:00",
+  "hook_spoken": "You scale your API from two to twenty instances, and the database starts refusing connections. What did you just do?",
+  "hook_options": [
+    "You scale your API from two to twenty instances, and the database starts refusing connections. What did you just do?",
+    "Your app works fine until traffic spikes, then every request waits on a database connection. Why?",
+    "You add more servers to fix slow requests, and your database falls over instead. What happened?",
+    "Your serverless functions each open their own database connection. What happens at a thousand requests?",
+    "Your interviewer asks why adding app servers can take down the database. What's your answer?"
+  ],
+  "onscreen_hook": "CONNECTION LIMIT More servers. Less uptime.",
+  "search_phrase": "connection pool exhaustion",
+  "cover_title": "Too many clients",
+  "cover_kicker": "",
+  "cover": {
+    "nodes": [
+      {
+        "icon": "server",
+        "col": "violet"
+      },
+      {
+        "icon": "server",
+        "col": "violet"
+      },
+      {
+        "icon": "db",
+        "col": "teal",
+        "fail": "melt"
+      }
+    ],
+    "fix_icon": "gear"
+  },
+  "caption": {
+    "line1": "Connection pool exhaustion: why scaling your API can take down your database",
+    "cta": "Send this to the dev who just scaled to 20 instances.",
+    "hashtags": [
+      "#coding",
+      "#programming",
+      "#developer",
+      "#softwareengineer",
+      "#100daysofcode"
+    ]
+  },
+  "alt_text": "Animated diagram: twenty API instances each open a pool of ten connections, two hundred in total, against a Postgres limit of one hundred, and new connections fail with 'sorry, too many clients already' (red); the fix in green sizes pools from the database limit and puts PgBouncer in transaction mode in front so many app connections share a few real ones.",
+  "loop_line": "So before you scale to twenty instances again, count the connections.",
+  "sources": [
+    "PostgreSQL 18 docs, 19.3.1 max_connections: 'The default is typically 100 connections'; superuser_reserved_connections default 3. https://www.postgresql.org/docs/current/runtime-config-connection.html (verified 2026-10-11)",
+    "PostgreSQL error when the limit is reached: FATAL 53300 'sorry, too many clients already' (src/backend/storage/lmgr/proc.c).",
+    "PgBouncer features: transaction pooling assigns a server connection to a client only during a transaction, then returns it to the pool. https://www.pgbouncer.org/features.html (verified 2026-10-11)",
+    "Arithmetic 20 instances x pool 10 = 200 > 100 run and asserted in assets/demo.py (same lines as the code card)."
+  ],
+  "palette": "database",
+  "scenes": [
+    {
+      "narration": "You scale your API from two to twenty instances, and the database starts refusing connections. What did you just do?",
+      "ig": {
+        "kind": "diagram",
+        "state": "bad",
+        "tag": "CONNECTION LIMIT",
+        "head": "More servers. Less uptime.",
+        "head_size": 64,
+        "nodes": [
+          {
+            "id": "a1",
+            "icon": "server",
+            "x": 200,
+            "y": 600,
+            "label": "API 1",
+            "col": "violet"
+          },
+          {
+            "id": "a2",
+            "icon": "server",
+            "x": 200,
+            "y": 820,
+            "label": "API 2",
+            "col": "violet"
+          },
+          {
+            "id": "a3",
+            "icon": "server",
+            "x": 200,
+            "y": 1060,
+            "label": "API 20",
+            "col": "violet",
+            "cue": "twenty"
+          },
+          {
+            "id": "db",
+            "icon": "db",
+            "x": 760,
+            "y": 820,
+            "label": "Postgres",
+            "col": "teal"
+          }
+        ],
+        "edges": [
+          {
+            "a": "a1",
+            "b": "db",
+            "flow": 1,
+            "col": "violet"
+          },
+          {
+            "a": "a2",
+            "b": "db",
+            "flow": 1,
+            "col": "violet"
+          },
+          {
+            "a": "a3",
+            "b": "db",
+            "flow": 0,
+            "col": "red",
+            "burst": "refusing",
+            "cue": "twenty"
+          }
+        ],
+        "events": [
+          {
+            "type": "chip",
+            "x": 540,
+            "y": 470,
+            "text": "2 -> 20 instances",
+            "col": "amber",
+            "cue": "scale",
+            "mono": true
+          },
+          {
+            "type": "fail",
+            "node": "db",
+            "style": "overload",
+            "cue": "refusing"
+          },
+          {
+            "type": "callout",
+            "node": "db",
+            "text": "refusing connections",
+            "col": "red",
+            "cue": "connections",
+            "dx": -40,
+            "dy": 180
+          },
+          {
+            "type": "stamp",
+            "x": 600,
+            "y": 1250,
+            "text": "TOO MANY",
+            "cue": "what did"
+          }
+        ]
+      }
+    },
+    {
+      "narration": "The mistake: every instance opens its own pool to the database.",
+      "ig": {
+        "kind": "card",
+        "n": 1,
+        "of": 2,
+        "kicker": "THE WRONG WAY",
+        "head": "Every instance, its own pool",
+        "sub": "pools multiply when you scale out",
+        "icon": "warning",
+        "col": "red",
+        "grad": "fire"
+      }
+    },
+    {
+      "narration": "Twenty instances times a pool of ten is two hundred connections. Postgres defaults to one hundred. Past the limit, new connections get: sorry, too many clients already.",
+      "ig": {
+        "kind": "diagram",
+        "state": "bad",
+        "tag": "01 \u00b7 THE WRONG WAY",
+        "head": "Pools add up past the limit",
+        "nodes": [
+          {
+            "id": "a",
+            "icon": "server",
+            "x": 200,
+            "y": 600,
+            "label": "20 instances",
+            "sub": "pool of 10 each",
+            "col": "violet",
+            "cue": "Twenty"
+          },
+          {
+            "id": "db",
+            "icon": "db",
+            "x": 880,
+            "y": 600,
+            "label": "Postgres",
+            "sub": "max 100",
+            "col": "teal",
+            "cue": "Postgres"
+          }
+        ],
+        "edges": [
+          {
+            "a": "a",
+            "b": "db",
+            "flow": 0,
+            "col": "red",
+            "burst": "Past",
+            "cue": "Twenty"
+          }
+        ],
+        "events": [
+          {
+            "type": "code",
+            "y": 830,
+            "title": "pool_math.py",
+            "lines": [
+              "instances, pool = 20, 10",
+              "need = instances * pool",
+              "max_conn = 100  # Postgres default",
+              "print(need, \"needed >\", max_conn)"
+            ],
+            "output": [
+              "200 needed > 100"
+            ],
+            "cue": "times",
+            "out_cue": "hundred connections",
+            "check": {
+              "lang": "python"
+            }
+          },
+          {
+            "type": "fail",
+            "node": "db",
+            "style": "melt",
+            "cue": "Past"
+          },
+          {
+            "type": "chip",
+            "x": 540,
+            "y": 1180,
+            "text": "FATAL: too many clients already",
+            "col": "red",
+            "cue": "sorry",
+            "mono": true
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "sound": "alarm",
+          "cue": "sorry"
+        }
+      ]
+    },
+    {
+      "narration": "The fix: fewer real connections, shared well.",
+      "ig": {
+        "kind": "card",
+        "n": 2,
+        "of": 2,
+        "kicker": "THE FIX",
+        "head": "Right-size pools + a pooler",
+        "sub": "count connections before you scale",
+        "icon": "gear",
+        "col": "green",
+        "grad": "fresh"
+      }
+    },
+    {
+      "narration": "Size pools from the database limit, not the instance count. Put PgBouncer in front, in transaction mode, so many app connections share a few real ones.",
+      "ig": {
+        "kind": "diagram",
+        "state": "good",
+        "tag": "02 \u00b7 THE FIX",
+        "head": "Pooler in front",
+        "nodes": [
+          {
+            "id": "a",
+            "icon": "server",
+            "x": 200,
+            "y": 620,
+            "label": "20 instances",
+            "col": "violet"
+          },
+          {
+            "id": "pb",
+            "icon": "gear",
+            "x": 540,
+            "y": 620,
+            "label": "PgBouncer",
+            "sub": "transaction mode",
+            "col": "green",
+            "cue": "PgBouncer"
+          },
+          {
+            "id": "db",
+            "icon": "db",
+            "x": 880,
+            "y": 620,
+            "label": "Postgres",
+            "sub": "under limit",
+            "col": "green",
+            "cue": "real ones"
+          }
+        ],
+        "edges": [
+          {
+            "a": "a",
+            "b": "pb",
+            "flow": 3,
+            "col": "cyan",
+            "cue": "PgBouncer"
+          },
+          {
+            "a": "pb",
+            "b": "db",
+            "flow": 1,
+            "col": "green",
+            "cue": "share"
+          }
+        ],
+        "events": [
+          {
+            "type": "math",
+            "x": 540,
+            "y": 470,
+            "text": "pool size x instances < max_connections",
+            "cue": "limit",
+            "size": 30
+          },
+          {
+            "type": "steps",
+            "x": 140,
+            "y": 900,
+            "col": "green",
+            "title": "checklist",
+            "lines": [
+              "1. Pool size from the DB limit",
+              "2. Pooler in transaction mode",
+              "3. Few real DB connections"
+            ],
+            "cues": [
+              "database limit",
+              "transaction",
+              "real ones"
+            ],
+            "cue": "Size"
+          },
+          {
+            "type": "check",
+            "node": "pb",
+            "cue": "transaction"
+          },
+          {
+            "type": "check",
+            "node": "db",
+            "cue": "real ones"
+          }
+        ]
+      }
+    },
+    {
+      "narration": "Cheat sheet: instances times pool stays under the limit, add a pooler, and watch the count. Send this to the dev who just scaled to twenty instances. So before you scale to twenty instances again, count the connections.",
+      "ig": {
+        "kind": "recap",
+        "head": "Pools in one page",
+        "sub": "scale the app, not the connections",
+        "items": [
+          {
+            "n": 1,
+            "bad": "Pool size per instance only",
+            "fix": "Instances x pool < limit",
+            "icon": "server",
+            "col": "violet",
+            "cue": "instances"
+          },
+          {
+            "n": 2,
+            "bad": "Raise max_connections",
+            "fix": "Add a pooler",
+            "icon": "gear",
+            "col": "green",
+            "cue": "pooler"
+          },
+          {
+            "n": 3,
+            "bad": "Open one per request",
+            "fix": "Reuse pooled connections",
+            "icon": "db",
+            "col": "cyan",
+            "cue": "limit"
+          },
+          {
+            "n": 4,
+            "bad": "Find out in production",
+            "fix": "Watch connection count",
+            "icon": "chart",
+            "col": "teal",
+            "cue": "watch"
+          }
+        ],
+        "foot": {
+          "text": "20 x 10 = 200 > 100",
+          "col": "teal",
+          "cue": "before you"
+        }
+      }
+    }
+  ]
+}
